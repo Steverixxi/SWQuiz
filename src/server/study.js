@@ -13,6 +13,22 @@ import {
 
 const LEARN_AHEAD_MS = 20 * 60_000;
 
+// Stable pseudo-random rank per card and study day (FNV-1a). Open cards come in
+// random order instead of file/chapter order, but the order stays the same within
+// a day, so reloading the page does not jump to another card.
+function shuffleRank(seed, cardId) {
+  let h = 0x811c9dc5;
+  const s = `${seed}|${cardId}`;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  h ^= h >>> 15;
+  h = Math.imul(h, 0x2c1b3c6d);
+  h ^= h >>> 12;
+  return h >>> 0;
+}
+
 export class StudyService {
   constructor({ library, progress }) {
     this.library = library;
@@ -153,6 +169,12 @@ export class StudyService {
     const { states, settings, history, dayStart } = snap;
     const exams = exam === 'all' ? snap.exams.filter((e) => e.meta.archived !== true) : snap.exams.filter((e) => e.id === exam);
     if (!exams.length) return { error: 'Prüfung nicht gefunden' };
+    const rank = new Map();
+    const rankOf = (q) => {
+      if (!rank.has(q.cardId)) rank.set(q.cardId, shuffleRank(dayStart, q.cardId));
+      return rank.get(q.cardId);
+    };
+    const byRank = (a, b) => rankOf(a.q ?? a) - rankOf(b.q ?? b);
 
     const learning = [];
     const reviews = [];
@@ -182,15 +204,17 @@ export class StudyService {
         { unseen: ex.questions.filter((q) => !states.get(q.cardId) || states.get(q.cardId).status === 'new').length, introducedToday, daysLeft },
         settings,
       );
+      // random pick of today's new cards across all chapters, not file order;
       // with a chapter filter the new limit still counts for the whole topic
+      newOnes.sort(byRank);
       for (const q of newOnes.slice(0, allowed)) fresh.push({ q, st: null, daysLeft });
     }
 
-    const exam_ = (x) => (x.daysLeft == null || x.daysLeft < 0 ? 9999 : x.daysLeft);
+    // relearning steps keep their timing; everything else that is open today is
+    // shuffled (across chapters and exams) so a session never runs chapter by chapter
     learning.sort((a, b) => a.st.due - b.st.due);
-    reviews.sort((a, b) => exam_(a) - exam_(b) || a.st.due - b.st.due);
-    // interleave new cards of different exams, closest exam first
-    fresh.sort((a, b) => exam_(a) - exam_(b));
+    reviews.sort(byRank);
+    fresh.sort(byRank);
     ahead.sort((a, b) => a.st.due - b.st.due);
 
     const answeredToday = history.filter((h) => h.t >= dayStart).length;

@@ -27,17 +27,19 @@ test('queue serves new cards, then learning cards, and syncs across devices', ()
   const a = mk('mac');
   let next = a.next({});
   assert.equal(next.done, false);
-  assert.equal(next.card.cardId, 'demo/q0');
   assert.equal(next.counts.new, 3);
-  a.progress.addReview({ card: 'demo/q0', rating: 3 });
+  const first = next.card.cardId;
+  a.progress.addReview({ card: first, rating: 3 });
   next = a.next({});
-  assert.equal(next.card.cardId, 'demo/q1');
+  assert.notEqual(next.card.cardId, first);
+  assert.equal(next.counts.new, 2);
+  assert.equal(next.counts.learning, 1);
 
   // second device sees the same progress via the shared folder
   const b = mk('iphone');
   const dash = b.dashboard();
   assert.equal(dash.exams[0].counts.learning, 1);
-  b.progress.addReview({ card: 'demo/q1', rating: 4 });
+  b.progress.addReview({ card: next.card.cardId, rating: 4 });
   assert.equal(a.dashboard().exams[0].counts.young, 1);
   assert.ok(fs.existsSync(path.join(a.progress.dataDir, 'reviews-mac.jsonl')));
   assert.ok(fs.existsSync(path.join(a.progress.dataDir, 'reviews-iphone.jsonl')));
@@ -68,4 +70,32 @@ test('formerIds keeps progress of renamed or merged folders', () => {
   const c = a.dashboard().exams[0].counts;
   assert.equal(c.new, 2);
   assert.equal(c.young, 1);
+});
+
+test('open cards come in shuffled order, not chapter by chapter, and stay stable within a day', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'swquiz-'));
+  const exam = path.join(root, 'exams', 'demo');
+  fs.mkdirSync(path.join(exam, 'questions'), { recursive: true });
+  fs.writeFileSync(path.join(exam, 'meta.json'), JSON.stringify({ exam: 'Demo', topic: 'Thema', date: '2099-01-01' }));
+  for (const ch of [1, 2, 3, 4]) {
+    const qs = Array.from({ length: 10 }, (_, i) => ({
+      id: `k${ch}-q${i}`, type: 'single', question: `Frage ${i}`, options: [{ text: 'a', correct: true }, { text: 'b' }],
+    }));
+    fs.writeFileSync(path.join(exam, 'questions', `0${ch}.json`), JSON.stringify({ chapter: `K${ch}`, questions: qs }));
+  }
+  const library = new ExamLibrary(path.join(root, 'exams'));
+  const s = new StudyService({ library, progress: new ProgressStore({ dataDir: path.join(root, 'progress'), device: 'mac' }) });
+  const now = Date.now();
+  const order = [];
+  let exclude = null;
+  for (let i = 0; i < 10; i++) {
+    const n = s.next({ now, exclude });
+    assert.equal(s.next({ now, exclude }).card.cardId, n.card.cardId, 'same card on reload');
+    order.push(n.card.cardId);
+    s.progress.addReview({ card: n.card.cardId, rating: 4, now });
+    exclude = n.card.cardId;
+  }
+  assert.equal(new Set(order).size, 10);
+  const chapters = new Set(order.map((id) => id.split('/')[1].split('-')[0]));
+  assert.ok(chapters.size > 1, `expected cards from several chapters, got ${order.join(', ')}`);
 });
