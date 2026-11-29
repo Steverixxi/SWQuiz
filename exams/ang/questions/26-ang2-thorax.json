@@ -1,0 +1,3906 @@
+{
+ "chapter": "ANG 2 – Thorax: Knochen, Gelenke, Brustmuskulatur",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2t-funktionen",
+   "type": "matching",
+   "question": "Ordne die beiden Hauptfunktionen des Thorax zu.",
+   "pairs": [
+    {
+     "left": "Statische Funktion",
+     "right": "knöcherner Schutz der Organe in der Cavitas thoracis"
+    },
+    {
+     "left": "Dynamische Funktion",
+     "right": "aktive Volumenänderung als Grundlage für die Atmung"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 62"
+  },
+  {
+   "id": "a2t-kopplung",
+   "type": "single",
+   "question": "Wie ist die Lunge mechanisch an die Thoraxwand gekoppelt?",
+   "options": [
+    {
+     "text": "Über den Pleuraspalt",
+     "correct": true
+    },
+    {
+     "text": "Über Bänder zwischen Lunge und Costae"
+    },
+    {
+     "text": "Über die Mm. intercostales"
+    },
+    {
+     "text": "Über die Fascia thoracica externa"
+    }
+   ],
+   "explanation": "Deshalb folgt die Lunge jeder Volumenänderung des Thorax und kollabiert nicht.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 62"
+  },
+  {
+   "id": "a2t-volumen-atmung",
+   "type": "matching",
+   "question": "Was bewirkt die Volumenänderung des Thorax?",
+   "pairs": [
+    {
+     "left": "Vergrößerung des Thoraxvolumens",
+     "right": "Inspiration"
+    },
+    {
+     "left": "Verkleinerung des Thoraxvolumens",
+     "right": "Exspiration"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 62"
+  },
+  {
+   "id": "a2t-img-pleura-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Brusthöhle (Übersicht und Querschnitt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.2,
+     "y": 8.4,
+     "answer": "Pulmo dexter, Apex"
+    },
+    {
+     "n": 2,
+     "x": 80.1,
+     "y": 13.1,
+     "answer": "Cavitas pleuralis sinistra"
+    },
+    {
+     "n": 3,
+     "x": 21.4,
+     "y": 18.1,
+     "answer": "Pleura parietalis"
+    },
+    {
+     "n": 4,
+     "x": 28.5,
+     "y": 58.5,
+     "answer": "Mediastinum"
+    },
+    {
+     "n": 5,
+     "x": 37.0,
+     "y": 60.9,
+     "answer": "Pleura visceralis"
+    },
+    {
+     "n": 6,
+     "x": 85.4,
+     "y": 63.1,
+     "answer": "Recessus costomediastinalis"
+    }
+   ],
+   "distractors": [
+    "Trachea",
+    "Bronchus principalis dexter",
+    "Cavitas pleuralis"
+   ],
+   "image": "images/pleura-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 62"
+  },
+  {
+   "id": "a2t-img-pleura-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Brusthöhle (Übersicht und Querschnitt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 75.6,
+     "y": 10.1,
+     "answer": "Trachea"
+    },
+    {
+     "n": 2,
+     "x": 31.1,
+     "y": 17.5,
+     "answer": "Cavitas pleuralis"
+    },
+    {
+     "n": 3,
+     "x": 87.1,
+     "y": 35.5,
+     "answer": "Mediastinum"
+    },
+    {
+     "n": 4,
+     "x": 17.0,
+     "y": 60.2,
+     "answer": "Pleura parietalis"
+    },
+    {
+     "n": 5,
+     "x": 72.0,
+     "y": 71.3,
+     "answer": "Diaphragma"
+    },
+    {
+     "n": 6,
+     "x": 22.1,
+     "y": 94.7,
+     "answer": "Pulmo dexter"
+    }
+   ],
+   "distractors": [
+    "Bronchus principalis dexter",
+    "Cavitas pleuralis sinistra",
+    "Pleura visceralis"
+   ],
+   "image": "images/pleura-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 62"
+  },
+  {
+   "id": "a2t-img-pleura-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Brusthöhle (Übersicht und Querschnitt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.3,
+     "y": 12.6,
+     "answer": "Bronchus principalis dexter"
+    },
+    {
+     "n": 2,
+     "x": 35.4,
+     "y": 17.6,
+     "answer": "Pleura visceralis"
+    },
+    {
+     "n": 3,
+     "x": 32.2,
+     "y": 55.2,
+     "answer": "Recessus costomediastinalis"
+    },
+    {
+     "n": 4,
+     "x": 69.5,
+     "y": 80.8,
+     "answer": "Recessus costodiaphragmaticus"
+    },
+    {
+     "n": 5,
+     "x": 34.8,
+     "y": 94.9,
+     "answer": "Pulmo sinister"
+    }
+   ],
+   "distractors": [
+    "Cavitas pleuralis sinistra",
+    "Cavitas pleuralis",
+    "Pleura parietalis"
+   ],
+   "image": "images/pleura-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 62"
+  },
+  {
+   "id": "a2t-elemente",
+   "type": "multiple",
+   "question": "Aus welchen Elementen besteht der knöcherne Thorax?",
+   "options": [
+    {
+     "text": "Brustwirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Sternum",
+     "correct": true
+    },
+    {
+     "text": "Costae und Cartilagines costales (12 Rippenpaare)",
+     "correct": true
+    },
+    {
+     "text": "Clavicula"
+    },
+    {
+     "text": "Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-rippen-zahlen",
+   "type": "matching",
+   "question": "Wie viele Rippenpaare gehören zu den Gruppen?",
+   "pairs": [
+    {
+     "left": "Costae verae",
+     "right": "7"
+    },
+    {
+     "left": "Costae spuriae",
+     "right": "5"
+    },
+    {
+     "left": "Costae fluctuantes",
+     "right": "2"
+    }
+   ],
+   "distractors": [
+    "12",
+    "3"
+   ],
+   "explanation": "Die Costae fluctuantes sind ein Teil der Costae spuriae.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-fluctuantes",
+   "type": "single",
+   "question": "Wozu zählen die Costae fluctuantes?",
+   "options": [
+    {
+     "text": "Zu den Costae spuriae",
+     "correct": true
+    },
+    {
+     "text": "Zu den Costae verae"
+    },
+    {
+     "text": "Sie bilden eine eigene dritte Gruppe außerhalb beider"
+    },
+    {
+     "text": "Zu den Halsrippen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-bauprinzip",
+   "type": "single",
+   "question": "Nach welchem Bauprinzip ist der Thorax konstruiert?",
+   "options": [
+    {
+     "text": "Spanten- oder Gitterkonstruktion",
+     "correct": true
+    },
+    {
+     "text": "Massivbau wie die Schädelkalotte"
+    },
+    {
+     "text": "Röhrenknochenprinzip"
+    },
+    {
+     "text": "Fachwerk aus Dreiecken ohne Gelenke"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-spanten",
+   "type": "matching",
+   "question": "Ordne die Bauelemente der Spantenkonstruktion zu.",
+   "pairs": [
+    {
+     "left": "Längselemente",
+     "right": "BWS und Sternum"
+    },
+    {
+     "left": "Halbkreisförmige Spanten",
+     "right": "Costae"
+    }
+   ],
+   "explanation": "Die Gelenke zwischen den Skelettelementen lassen Bewegung im Thorax zu.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-begriffe-thorax",
+   "type": "multiple",
+   "question": "Welche Begriffe beschreiben Öffnungen und Ränder des knöchernen Thorax?",
+   "options": [
+    {
+     "text": "Apertura thoracis superior",
+     "correct": true
+    },
+    {
+     "text": "Apertura thoracis inferior",
+     "correct": true
+    },
+    {
+     "text": "Arcus costalis",
+     "correct": true
+    },
+    {
+     "text": "Angulus infrasternalis",
+     "correct": true
+    },
+    {
+     "text": "Apertura pelvis superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-img-thorax-ventral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des knöchernen Thorax (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.9,
+     "y": 8.1,
+     "answer": "Apertura thoracis superior"
+    },
+    {
+     "n": 2,
+     "x": 76.3,
+     "y": 18.4,
+     "answer": "Incisura jugularis"
+    },
+    {
+     "n": 3,
+     "x": 81.5,
+     "y": 32.1,
+     "answer": "Angulus sterni"
+    },
+    {
+     "n": 4,
+     "x": 81.5,
+     "y": 44.7,
+     "answer": "Proc. xiphoideus"
+    },
+    {
+     "n": 5,
+     "x": 84.7,
+     "y": 74.1,
+     "answer": "Arcus costalis"
+    }
+   ],
+   "distractors": [
+    "Incisura clavicularis",
+    "Manubrium sterni",
+    "Corpus sterni"
+   ],
+   "image": "images/thorax-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-img-thorax-ventral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des knöchernen Thorax (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.2,
+     "y": 9.7,
+     "answer": "Incisura clavicularis"
+    },
+    {
+     "n": 2,
+     "x": 81.5,
+     "y": 25.6,
+     "answer": "Manubrium sterni"
+    },
+    {
+     "n": 3,
+     "x": 81.5,
+     "y": 38.5,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 4,
+     "x": 84.3,
+     "y": 55.0,
+     "answer": "Cartilago costalis"
+    },
+    {
+     "n": 5,
+     "x": 44.2,
+     "y": 92.3,
+     "answer": "Apertura thoracis inferior"
+    }
+   ],
+   "distractors": [
+    "Incisura jugularis",
+    "Angulus sterni",
+    "Proc. xiphoideus"
+   ],
+   "image": "images/thorax-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-img-thorax-lateral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des knöchernen Thorax (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.0,
+     "y": 4.2,
+     "answer": "Corpus vertebrae Th I"
+    },
+    {
+     "n": 2,
+     "x": 66.6,
+     "y": 10.4,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 3,
+     "x": 73.9,
+     "y": 32.8,
+     "answer": "Discus intervertebralis"
+    },
+    {
+     "n": 4,
+     "x": 73.9,
+     "y": 75.7,
+     "answer": "Corpus vertebrae Th XII"
+    },
+    {
+     "n": 5,
+     "x": 15.0,
+     "y": 85.3,
+     "answer": "Arcus costalis"
+    }
+   ],
+   "distractors": [
+    "Costa I",
+    "Incisura jugularis",
+    "Cartilago costalis"
+   ],
+   "image": "images/thorax-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-img-thorax-lateral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des knöchernen Thorax (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.2,
+     "y": 6.7,
+     "answer": "Costa I"
+    },
+    {
+     "n": 2,
+     "x": 24.6,
+     "y": 15.0,
+     "answer": "Incisura jugularis"
+    },
+    {
+     "n": 3,
+     "x": 15.0,
+     "y": 75.7,
+     "answer": "Cartilago costalis"
+    },
+    {
+     "n": 4,
+     "x": 73.8,
+     "y": 82.1,
+     "answer": "Costa XII"
+    },
+    {
+     "n": 5,
+     "x": 73.9,
+     "y": 89.2,
+     "answer": "Corpus vertebrae L I"
+    }
+   ],
+   "distractors": [
+    "Proc. spinosus",
+    "Discus intervertebralis",
+    "Corpus vertebrae Th XII"
+   ],
+   "image": "images/thorax-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-img-oberflaeche-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Oberflächenanatomie des Thorax.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.5,
+     "y": 6.5,
+     "answer": "Sulcus intermammarius"
+    },
+    {
+     "n": 2,
+     "x": 46.7,
+     "y": 15.1,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 87.5,
+     "y": 46.5,
+     "answer": "Arcus costalis"
+    },
+    {
+     "n": 4,
+     "x": 46.0,
+     "y": 64.8,
+     "answer": "Fossa epigastrica"
+    }
+   ],
+   "distractors": [
+    "Incisura jugularis",
+    "Manubrium sterni",
+    "Angulus sterni und Symphysis manubriosternalis"
+   ],
+   "image": "images/thorax-oberflaeche.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-img-oberflaeche-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Oberflächenanatomie des Thorax.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.4,
+     "y": 9.7,
+     "answer": "Incisura jugularis"
+    },
+    {
+     "n": 2,
+     "x": 44.5,
+     "y": 27.2,
+     "answer": "Angulus sterni und Symphysis manubriosternalis"
+    },
+    {
+     "n": 3,
+     "x": 46.8,
+     "y": 51.1,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 4,
+     "x": 41.9,
+     "y": 72.6,
+     "answer": "Angulus infrasternalis"
+    }
+   ],
+   "distractors": [
+    "Clavicula",
+    "Manubrium sterni",
+    "Plica axillaris anterior"
+   ],
+   "image": "images/thorax-oberflaeche.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-img-oberflaeche-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Oberflächenanatomie des Thorax.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.0,
+     "y": 20.9,
+     "answer": "Manubrium sterni"
+    },
+    {
+     "n": 2,
+     "x": 47.4,
+     "y": 43.3,
+     "answer": "Plica axillaris anterior"
+    },
+    {
+     "n": 3,
+     "x": 46.5,
+     "y": 56.3,
+     "answer": "Symphysis xiphosternalis"
+    },
+    {
+     "n": 4,
+     "x": 45.5,
+     "y": 90.4,
+     "answer": "Linea medioclavicularis"
+    }
+   ],
+   "distractors": [
+    "Clavicula",
+    "Angulus sterni und Symphysis manubriosternalis",
+    "Arcus costalis"
+   ],
+   "image": "images/thorax-oberflaeche.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 63"
+  },
+  {
+   "id": "a2t-geschlecht",
+   "type": "matching",
+   "question": "Ordne die Thoraxform zu.",
+   "pairs": [
+    {
+     "left": "Weiblicher Thorax",
+     "right": "im Mittel kleiner und schmaler, Costae stärker geneigt"
+    },
+    {
+     "left": "Männlicher Thorax",
+     "right": "im Mittel größer, breiter und tiefer, Costae weniger geneigt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 64"
+  },
+  {
+   "id": "a2t-konstitution",
+   "type": "matching",
+   "question": "Ordne die Thoraxform dem Körperbau zu.",
+   "pairs": [
+    {
+     "left": "Schlanker Körperbau",
+     "right": "eher langer, schmaler, flacher Thorax"
+    },
+    {
+     "left": "Kräftiger Körperbau",
+     "right": "eher breiter, tiefer Thorax"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 64"
+  },
+  {
+   "id": "a2t-saeugling",
+   "type": "multiple",
+   "question": "Was kennzeichnet den Thorax von Säuglingen und Kleinkindern?",
+   "options": [
+    {
+     "text": "Kurzer Thorax mit annähernd horizontalen Costae",
+     "correct": true
+    },
+    {
+     "text": "Thoraxquerschnitt relativ rund",
+     "correct": true
+    },
+    {
+     "text": "Obere Thoraxapertur weniger geneigt",
+     "correct": true
+    },
+    {
+     "text": "Queroval abgeflachter Thoraxquerschnitt"
+    },
+    {
+     "text": "Stark nach kaudal geneigte Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 64"
+  },
+  {
+   "id": "a2t-wachstum",
+   "type": "multiple",
+   "question": "Wie verändert sich der Thorax während des Wachstums?",
+   "options": [
+    {
+     "text": "Zunehmende kaudale Neigung der Costae",
+     "correct": true
+    },
+    {
+     "text": "Obere Thoraxapertur wird mehr geneigt",
+     "correct": true
+    },
+    {
+     "text": "Thoraxquerschnitt wird queroval",
+     "correct": true
+    },
+    {
+     "text": "Die Costae werden horizontaler"
+    },
+    {
+     "text": "Der Querschnitt wird runder"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 64"
+  },
+  {
+   "id": "a2t-alter",
+   "type": "multiple",
+   "question": "Was ist beim Erwachsenen und im höheren Alter häufig?",
+   "options": [
+    {
+     "text": "Zunehmende Brustkyphose mit Senkung der Costae",
+     "correct": true
+    },
+    {
+     "text": "Abnehmende Beweglichkeit des Thorax",
+     "correct": true
+    },
+    {
+     "text": "Zunehmend horizontale Costae"
+    },
+    {
+     "text": "Zunehmende Beweglichkeit des Thorax"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 64"
+  },
+  {
+   "id": "a2t-formabweichungen",
+   "type": "matching",
+   "question": "Ordne die Formabweichungen zu.",
+   "pairs": [
+    {
+     "left": "Pectus carinatum",
+     "right": "Kielbrust"
+    },
+    {
+     "left": "Pectus excavatum",
+     "right": "Trichterbrust"
+    },
+    {
+     "left": "Fassförmiger Thorax",
+     "right": "z. B. bei Lungenemphysem"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 64"
+  },
+  {
+   "id": "a2t-saeugling-atmung",
+   "type": "single",
+   "question": "Die Costae des Säuglings stehen annähernd horizontal. Was folgt daraus für die Atemmechanik?",
+   "options": [
+    {
+     "text": "Die Costae lassen sich kaum weiter anheben, die Brustatmung ist wenig wirksam, es überwiegt die Atmung mit dem Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Die Brustatmung ist besonders wirksam"
+    },
+    {
+     "text": "Das Diaphragma ist funktionslos"
+    },
+    {
+     "text": "Die Atmung erfolgt nur über die Mm. scaleni"
+    }
+   ],
+   "explanation": "Thoraxform und Rippenorientierung beeinflussen die Atemmechanik: Nur geneigte Costae vergrößern beim Anheben die Thoraxdurchmesser.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 64"
+  },
+  {
+   "id": "a2t-sternum-teile",
+   "type": "order",
+   "question": "Ordne die Elemente des Sternum von kranial nach kaudal.",
+   "items": [
+    "Manubrium sterni",
+    "Corpus sterni",
+    "Proc. xiphoideus"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-sternum-verbindungen",
+   "type": "matching",
+   "question": "Welche Teile verbinden die Symphysen des Sternum?",
+   "pairs": [
+    {
+     "left": "Symphysis manubriosternalis",
+     "right": "Manubrium sterni und Corpus sterni"
+    },
+    {
+     "left": "Symphysis xiphosternalis",
+     "right": "Corpus sterni und Proc. xiphoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-angulus-sterni",
+   "type": "single",
+   "question": "Was ist der **Angulus sterni** und wie groß ist er etwa?",
+   "options": [
+    {
+     "text": "Der Winkel an der Symphysis manubriosternalis, etwa 164°",
+     "correct": true
+    },
+    {
+     "text": "Der Winkel zwischen den beiden Arcus costales, etwa 70°"
+    },
+    {
+     "text": "Der Winkel an der Symphysis xiphosternalis, etwa 120°"
+    },
+    {
+     "text": "Der Winkel zwischen Clavicula und Sternum, etwa 90°"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-incisurae",
+   "type": "multiple",
+   "question": "Welche Incisurae trägt das Sternum?",
+   "options": [
+    {
+     "text": "Incisura jugularis",
+     "correct": true
+    },
+    {
+     "text": "Incisurae claviculares",
+     "correct": true
+    },
+    {
+     "text": "Incisurae costales",
+     "correct": true
+    },
+    {
+     "text": "Incisura scapulae"
+    },
+    {
+     "text": "Incisura ischiadica"
+    }
+   ],
+   "image": "images/sternum-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-drosselgrube",
+   "type": "single",
+   "question": "Welche knöcherne Struktur liegt der „Drosselgrube“ zugrunde?",
+   "options": [
+    {
+     "text": "Incisura jugularis am Oberrand des Manubrium sterni",
+     "correct": true
+    },
+    {
+     "text": "Angulus sterni"
+    },
+    {
+     "text": "Fossa epigastrica"
+    },
+    {
+     "text": "Incisura clavicularis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-angulus-sterni-rippe",
+   "type": "single",
+   "question": "Welche Costa setzt auf Höhe des Angulus sterni am Sternum an?",
+   "options": [
+    {
+     "text": "Costa II",
+     "correct": true
+    },
+    {
+     "text": "Costa I"
+    },
+    {
+     "text": "Costa III"
+    },
+    {
+     "text": "Costa VII"
+    }
+   ],
+   "explanation": "Das Lig. sternocostale intraarticulare zieht vom Knorpel der Costa II zur Knorpelfuge zwischen Manubrium und Corpus sterni. Der tastbare Angulus sterni dient deshalb als Ausgangspunkt zum Abzählen der Costae.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-img-sternum-ventral",
+   "type": "image",
+   "question": "Benenne die Strukturen des Sternum (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 35.3,
+     "y": 5.4,
+     "answer": "Incisura jugularis"
+    },
+    {
+     "n": 2,
+     "x": 83.0,
+     "y": 5.4,
+     "answer": "Incisura clavicularis"
+    },
+    {
+     "n": 3,
+     "x": 31.8,
+     "y": 21.5,
+     "answer": "Manubrium sterni"
+    },
+    {
+     "n": 4,
+     "x": 31.8,
+     "y": 37.1,
+     "answer": "Angulus sterni"
+    },
+    {
+     "n": 5,
+     "x": 31.5,
+     "y": 61.1,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 6,
+     "x": 31.8,
+     "y": 90.1,
+     "answer": "Proc. xiphoideus"
+    }
+   ],
+   "distractors": [
+    "Incisura costalis I",
+    "Incisurae costales II–VII"
+   ],
+   "image": "images/sternum-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-img-sternum-lateral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Sternum (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.7,
+     "y": 5.4,
+     "answer": "Incisura clavicularis"
+    },
+    {
+     "n": 2,
+     "x": 24.6,
+     "y": 21.4,
+     "answer": "Manubrium sterni"
+    },
+    {
+     "n": 3,
+     "x": 24.6,
+     "y": 61.0,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 4,
+     "x": 33.4,
+     "y": 90.0,
+     "answer": "Proc. xiphoideus"
+    }
+   ],
+   "distractors": [
+    "Incisura jugularis",
+    "Incisura costalis I",
+    "Angulus sterni"
+   ],
+   "image": "images/sternum-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-img-sternum-lateral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Sternum (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.5,
+     "y": 14.0,
+     "answer": "Incisura costalis I"
+    },
+    {
+     "n": 2,
+     "x": 24.4,
+     "y": 37.1,
+     "answer": "Angulus sterni"
+    },
+    {
+     "n": 3,
+     "x": 70.5,
+     "y": 68.3,
+     "answer": "Incisurae costales II-VII"
+    }
+   ],
+   "distractors": [
+    "Incisura jugularis",
+    "Manubrium sterni",
+    "Corpus sterni"
+   ],
+   "image": "images/sternum-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 66"
+  },
+  {
+   "id": "a2t-costa-teile",
+   "type": "order",
+   "question": "Ordne die Abschnitte einer Costa von dorsal (Wirbelsäule) nach ventral (Sternum).",
+   "items": [
+    "Caput costae",
+    "Collum costae",
+    "Tuberculum costae",
+    "Angulus costae",
+    "Corpus costae",
+    "Cartilago costalis"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 67"
+  },
+  {
+   "id": "a2t-cartilago",
+   "type": "single",
+   "question": "Aus welchem Gewebe besteht die Cartilago costalis?",
+   "options": [
+    {
+     "text": "Hyaliner Knorpel",
+     "correct": true
+    },
+    {
+     "text": "Faserknorpel"
+    },
+    {
+     "text": "Elastischer Knorpel"
+    },
+    {
+     "text": "Straffes Bindegewebe"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 67"
+  },
+  {
+   "id": "a2t-costa-gelenkflaechen",
+   "type": "matching",
+   "question": "Welcher Teil der Costa artikuliert womit?",
+   "pairs": [
+    {
+     "left": "Caput costae",
+     "right": "Foveae costales der Corpora vertebrae"
+    },
+    {
+     "left": "Tuberculum costae",
+     "right": "Fovea costalis processus transversi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costae-1",
+   "type": "image",
+   "question": "Benenne die Strukturen an den Costae (oben Costa II, darunter weitere Costae; Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.1,
+     "y": 10.5,
+     "answer": "Tuberculum costae"
+    },
+    {
+     "n": 2,
+     "x": 36.2,
+     "y": 15.5,
+     "answer": "Angulus costae"
+    },
+    {
+     "n": 3,
+     "x": 82.6,
+     "y": 27.9,
+     "answer": "Caput costae"
+    },
+    {
+     "n": 4,
+     "x": 77.1,
+     "y": 45.5,
+     "answer": "Crista colli costae"
+    }
+   ],
+   "distractors": [
+    "Collum costae",
+    "Tuberositas m. serrati anterioris"
+   ],
+   "image": "images/costae-2-11.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 67"
+  },
+  {
+   "id": "a2t-img-costae-2",
+   "type": "image",
+   "question": "Benenne die Strukturen an den Costae (oben Costa II, darunter weitere Costae; Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.4,
+     "y": 10.5,
+     "answer": "Crista colli costae"
+    },
+    {
+     "n": 2,
+     "x": 82.6,
+     "y": 18.0,
+     "answer": "Collum costae"
+    },
+    {
+     "n": 3,
+     "x": 50.9,
+     "y": 39.2,
+     "answer": "Tuberculum costae"
+    },
+    {
+     "n": 4,
+     "x": 6.4,
+     "y": 66.6,
+     "answer": "Tuberositas m. serrati anterioris"
+    },
+    {
+     "n": 5,
+     "x": 49.1,
+     "y": 85.1,
+     "answer": "Angulus costae"
+    }
+   ],
+   "distractors": [
+    "Caput costae"
+   ],
+   "image": "images/costae-2-11.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 67"
+  },
+  {
+   "id": "a2t-foveae",
+   "type": "matching",
+   "question": "Welche Gelenkflächen für Costae tragen die Brustwirbel?",
+   "pairs": [
+    {
+     "left": "Corpus von Th 1 bis Th 10",
+     "right": "Fovea costalis superior und inferior"
+    },
+    {
+     "left": "Corpus von Th 11 und Th 12",
+     "right": "eine einzelne Fovea costalis"
+    },
+    {
+     "left": "Proc. transversus von Th 1 bis Th 10",
+     "right": "Fovea costalis processus transversi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-rippenwirbelgelenke",
+   "type": "matching",
+   "question": "Welche Gelenkpartner bilden die beiden Rippen-Wirbel-Gelenke?",
+   "pairs": [
+    {
+     "left": "Art. capitis costae",
+     "right": "Caput costae und Foveae costales superior et inferior"
+    },
+    {
+     "left": "Art. costotransversaria",
+     "right": "Tuberculum costae und Proc. transversus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-costotransversaria-fehlt",
+   "type": "single",
+   "question": "Bei welchen Costae fehlt die Art. costotransversaria?",
+   "options": [
+    {
+     "text": "Bei Costa XI und XII",
+     "correct": true
+    },
+    {
+     "text": "Bei Costa I und II"
+    },
+    {
+     "text": "Bei Costa VI und VII"
+    },
+    {
+     "text": "Bei keiner"
+    }
+   ],
+   "explanation": "Die Procc. transversi von Th 11 und Th 12 tragen keine Fovea costalis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-baender-caput",
+   "type": "matching",
+   "question": "Ordne den Bändern der Art. capitis costae ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "Lig. capitis costae radiatum",
+     "right": "vom Caput costae radiär zu den Wirbelkörpern und zum Discus intervertebralis"
+    },
+    {
+     "left": "Lig. capitis costae intraarticulare",
+     "right": "von der Crista capitis costae zum Discus intervertebralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-intraarticulare-funktion",
+   "type": "single",
+   "question": "Welche Folge hat das Lig. capitis costae intraarticulare für die Art. capitis costae?",
+   "options": [
+    {
+     "text": "Es teilt das Gelenk in zwei Kammern",
+     "correct": true
+    },
+    {
+     "text": "Es verschließt das Foramen intervertebrale"
+    },
+    {
+     "text": "Es verbindet zwei benachbarte Costae"
+    },
+    {
+     "text": "Es ersetzt die Gelenkkapsel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-intraarticulare-fehlt",
+   "type": "single",
+   "question": "Wo fehlt das Lig. capitis costae intraarticulare?",
+   "options": [
+    {
+     "text": "Bei Th 11, Th 12 und am oberen Gelenk von Th 1",
+     "correct": true
+    },
+    {
+     "text": "Bei Th 5 bis Th 8"
+    },
+    {
+     "text": "Nur bei Th 12"
+    },
+    {
+     "text": "An allen Costae verae"
+    }
+   ],
+   "explanation": "Dort artikuliert das Caput costae nur mit einem einzigen Wirbel, es gibt keine Crista capitis costae und keine zwei Kammern.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-baender-costotransversaria",
+   "type": "matching",
+   "question": "Ordne den Bändern der Art. costotransversaria ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "Lig. costotransversarium laterale",
+     "right": "verstärkt die Gelenkkapsel"
+    },
+    {
+     "left": "Lig. costotransversarium",
+     "right": "zwischen Collum costae und Proc. transversus"
+    },
+    {
+     "left": "Lig. costotransversarium superius",
+     "right": "zwischen Collum costae und nächsthöherem Proc. transversus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-typische-rippe-zwei-wirbel",
+   "type": "single",
+   "question": "Warum hat das Caput einer typischen Costa (z. B. Costa V) zwei Gelenkflächen?",
+   "options": [
+    {
+     "text": "Es artikuliert mit der Fovea costalis superior des gleichnamigen und der Fovea costalis inferior des nächsthöheren Wirbels",
+     "correct": true
+    },
+    {
+     "text": "Es artikuliert mit Corpus und Proc. spinosus desselben Wirbels"
+    },
+    {
+     "text": "Es artikuliert mit zwei Procc. transversi"
+    },
+    {
+     "text": "Es artikuliert mit Sternum und Wirbel"
+    }
+   ],
+   "image": "images/costovertebral-lateral.jpg",
+   "explanation": "Dazwischen liegt der Discus intervertebralis, an dem das Lig. capitis costae intraarticulare ansetzt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costovert-lateral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Rippen-Wirbel-Gelenke (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.0,
+     "y": 6.8,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 25.4,
+     "y": 25.2,
+     "answer": "Corpus vertebrae (Th V)"
+    },
+    {
+     "n": 3,
+     "x": 76.2,
+     "y": 39.2,
+     "answer": "Lig. costotransversarium laterale"
+    },
+    {
+     "n": 4,
+     "x": 25.3,
+     "y": 59.4,
+     "answer": "Crista capitis costae"
+    },
+    {
+     "n": 5,
+     "x": 25.4,
+     "y": 76.8,
+     "answer": "Lig. capitis costae radiatum"
+    }
+   ],
+   "distractors": [
+    "Foramen intervertebrale",
+    "Proc. transversus",
+    "Lig. costotransversarium"
+   ],
+   "image": "images/costovertebral-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costovert-lateral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Rippen-Wirbel-Gelenke (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.7,
+     "y": 12.6,
+     "answer": "Foramen intervertebrale"
+    },
+    {
+     "n": 2,
+     "x": 25.4,
+     "y": 31.9,
+     "answer": "Fovea costalis inferior"
+    },
+    {
+     "n": 3,
+     "x": 76.1,
+     "y": 45.0,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 4,
+     "x": 76.5,
+     "y": 63.4,
+     "answer": "Lig. costotransversarium superius"
+    },
+    {
+     "n": 5,
+     "x": 76.6,
+     "y": 80.6,
+     "answer": "Collum costae"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus",
+    "Lig. costotransversarium",
+    "Corpus vertebrae (Th V)"
+   ],
+   "image": "images/costovertebral-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costovert-lateral-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Rippen-Wirbel-Gelenke (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.0,
+     "y": 18.5,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 2,
+     "x": 76.4,
+     "y": 32.4,
+     "answer": "Fovea costalis processus transversi"
+    },
+    {
+     "n": 3,
+     "x": 25.5,
+     "y": 52.8,
+     "answer": "Lig. capitis costae intraarticulare"
+    },
+    {
+     "n": 4,
+     "x": 25.3,
+     "y": 69.9,
+     "answer": "Discus intervertebralis"
+    },
+    {
+     "n": 5,
+     "x": 55.1,
+     "y": 93.5,
+     "answer": "Caput costae"
+    }
+   ],
+   "distractors": [
+    "Lig. costotransversarium",
+    "Corpus vertebrae (Th V)",
+    "Fovea costalis inferior"
+   ],
+   "image": "images/costovertebral-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costovert-lateral-4",
+   "type": "image",
+   "question": "Benenne die Strukturen der Rippen-Wirbel-Gelenke (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.0,
+     "y": 24.8,
+     "answer": "Lig. costotransversarium"
+    },
+    {
+     "n": 2,
+     "x": 25.3,
+     "y": 38.9,
+     "answer": "Fovea costalis superior"
+    },
+    {
+     "n": 3,
+     "x": 76.5,
+     "y": 52.8,
+     "answer": "Facies articularis capitis costae"
+    },
+    {
+     "n": 4,
+     "x": 76.2,
+     "y": 74.9,
+     "answer": "Tuberculum costae"
+    }
+   ],
+   "distractors": [
+    "Corpus vertebrae (Th V)",
+    "Fovea costalis inferior",
+    "Fovea costalis processus transversi"
+   ],
+   "image": "images/costovertebral-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costovert-kranial-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Rippen-Wirbel-Gelenke (Ansicht von kranial, rechts aufgeschnitten).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.1,
+     "y": 8.5,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 75.5,
+     "y": 22.2,
+     "answer": "Facies articularis tuberculi costae"
+    },
+    {
+     "n": 3,
+     "x": 26.9,
+     "y": 22.8,
+     "answer": "Lig. costotransversarium laterale"
+    },
+    {
+     "n": 4,
+     "x": 74.4,
+     "y": 54.6,
+     "answer": "Collum costae"
+    },
+    {
+     "n": 5,
+     "x": 25.4,
+     "y": 68.2,
+     "answer": "Lig. capitis costae radiatum"
+    },
+    {
+     "n": 6,
+     "x": 36.6,
+     "y": 77,
+     "answer": "Nucleus pulposus"
+    }
+   ],
+   "distractors": [
+    "Art. costotransversaria",
+    "Facies articularis superior",
+    "Arcus vertebrae"
+   ],
+   "image": "images/costovertebral-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costovert-kranial-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Rippen-Wirbel-Gelenke (Ansicht von kranial, rechts aufgeschnitten).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.9,
+     "y": 11.8,
+     "answer": "Art. costotransversaria"
+    },
+    {
+     "n": 2,
+     "x": 38.2,
+     "y": 22.4,
+     "answer": "Arcus vertebrae"
+    },
+    {
+     "n": 3,
+     "x": 20.8,
+     "y": 46.5,
+     "answer": "Lig. costotransversarium superius"
+    },
+    {
+     "n": 4,
+     "x": 25.3,
+     "y": 57.0,
+     "answer": "Lig. costotransversarium"
+    },
+    {
+     "n": 5,
+     "x": 67.6,
+     "y": 69.3,
+     "answer": "Art. capitis costae"
+    },
+    {
+     "n": 6,
+     "x": 60.5,
+     "y": 87.7,
+     "answer": "Corpus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Facies articularis superior",
+    "Facies articularis tuberculi costae",
+    "Lig. costotransversarium laterale"
+   ],
+   "image": "images/costovertebral-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-img-costovert-kranial-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Rippen-Wirbel-Gelenke (Ansicht von kranial, rechts aufgeschnitten).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.8,
+     "y": 12.2,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 60.5,
+     "y": 22.6,
+     "answer": "Lig. costotransversarium"
+    },
+    {
+     "n": 3,
+     "x": 79.4,
+     "y": 47.7,
+     "answer": "Tuberculum costae"
+    },
+    {
+     "n": 4,
+     "x": 69.9,
+     "y": 62.2,
+     "answer": "Caput costae"
+    },
+    {
+     "n": 5,
+     "x": 65.1,
+     "y": 76.5,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 6,
+     "x": 35.7,
+     "y": 88,
+     "answer": "Anulus fibrosus"
+    }
+   ],
+   "distractors": [
+    "Facies articularis tuberculi costae",
+    "Arcus vertebrae",
+    "Lig. costotransversarium laterale"
+   ],
+   "image": "images/costovertebral-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 68"
+  },
+  {
+   "id": "a2t-sternocostal-typ",
+   "type": "matching",
+   "question": "Wie sind die Costae mit dem Sternum verbunden?",
+   "pairs": [
+    {
+     "left": "Costae 1, 6 und 7",
+     "right": "Synchondrosis sternocostalis"
+    },
+    {
+     "left": "Costae 2 bis 5",
+     "right": "Artt. sternocostales"
+    }
+   ],
+   "explanation": "In beiden Fällen verbindet sich die Cartilago costalis mit einer Incisura costalis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-sternocostal-baender",
+   "type": "matching",
+   "question": "Ordne den Bändern ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "Ligg. sternocostalia radiata",
+     "right": "strahlen ins Periost des Sternum ein"
+    },
+    {
+     "left": "Lig. sternocostale intraarticulare",
+     "right": "vom Knorpel der Costa II zur Knorpelfuge zwischen Manubrium und Corpus sterni"
+    },
+    {
+     "left": "Ligg. costoxiphoidea",
+     "right": "zwischen Costa VI und VII und dem Proc. xiphoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-juncturae",
+   "type": "single",
+   "question": "Was sind die Juncturae costochondrales?",
+   "options": [
+    {
+     "text": "Die Rippen-Knorpel-Verbindungen",
+     "correct": true
+    },
+    {
+     "text": "Die Gelenke zwischen Caput costae und Wirbelkörper"
+    },
+    {
+     "text": "Die Verbindungen zwischen den Rippenknorpeln"
+    },
+    {
+     "text": "Die Gelenke zwischen Sternum und Clavicula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-interchondrales",
+   "type": "single",
+   "question": "Was sind die Artt. interchondrales?",
+   "options": [
+    {
+     "text": "Synarthrosen zwischen den Rippenknorpeln 6 bis 10, die auch als Diarthrosen mit Gelenkspalt und Gelenkkapsel gebaut sein können",
+     "correct": true
+    },
+    {
+     "text": "Gelenke zwischen Costa I und Clavicula"
+    },
+    {
+     "text": "Synostosen zwischen Costa XI und XII"
+    },
+    {
+     "text": "Gelenke zwischen Rippenknorpel und Sternum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-arcus-costalis-bildung",
+   "type": "single",
+   "question": "Welche Verbindungen fügen die Knorpel der unteren Costae zum Arcus costalis zusammen?",
+   "options": [
+    {
+     "text": "Artt. interchondrales",
+     "correct": true
+    },
+    {
+     "text": "Artt. sternocostales"
+    },
+    {
+     "text": "Artt. costotransversariae"
+    },
+    {
+     "text": "Symphysis xiphosternalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-img-sternocostal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Sternum-Rippen-Verbindungen (Ansicht von ventral, rechts frontal aufgeschnitten).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69,
+     "y": 3.5,
+     "answer": "Costa I"
+    },
+    {
+     "n": 2,
+     "x": 19.5,
+     "y": 31.5,
+     "answer": "Sternum"
+    },
+    {
+     "n": 3,
+     "x": 80.4,
+     "y": 48.7,
+     "answer": "Gelenkspalt"
+    },
+    {
+     "n": 4,
+     "x": 80.1,
+     "y": 61.3,
+     "answer": "Ligg. costoxiphoidea"
+    }
+   ],
+   "distractors": [
+    "Incisura clavicularis",
+    "Ligg. sternocostalia radiata",
+    "Cartilago costalis"
+   ],
+   "image": "images/sternocostal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-img-sternocostal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Sternum-Rippen-Verbindungen (Ansicht von ventral, rechts frontal aufgeschnitten).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.1,
+     "y": 4.6,
+     "answer": "Incisura clavicularis"
+    },
+    {
+     "n": 2,
+     "x": 73.6,
+     "y": 31.5,
+     "answer": "Ligg. sternocostalia radiata"
+    },
+    {
+     "n": 3,
+     "x": 13.5,
+     "y": 50.5,
+     "answer": "Cartilago costalis"
+    },
+    {
+     "n": 4,
+     "x": 46.0,
+     "y": 80.0,
+     "answer": "Proc. xiphoideus"
+    }
+   ],
+   "distractors": [
+    "Sternum",
+    "Gelenkspalt",
+    "Ligg. costoxiphoidea"
+   ],
+   "image": "images/sternocostal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 69"
+  },
+  {
+   "id": "a2t-achse-kostovertebral",
+   "type": "single",
+   "question": "Wo verläuft die Bewegungsachse der Kostovertebralgelenke?",
+   "options": [
+    {
+     "text": "Durch das Collum costae",
+     "correct": true
+    },
+    {
+     "text": "Durch das Corpus costae"
+    },
+    {
+     "text": "Durch den Proc. spinosus"
+    },
+    {
+     "text": "Durch das Sternum"
+    }
+   ],
+   "image": "images/rippen-achsen.jpg",
+   "explanation": "Art. capitis costae und Art. costotransversaria wirken zusammen wie ein Scharnier, dessen Achse durch beide Gelenke und damit entlang des Collum costae läuft.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-drehung-grad",
+   "type": "single",
+   "question": "Wie groß ist die Drehbewegung der Costae in den Kostovertebralgelenken und wodurch wird sie eingeschränkt?",
+   "options": [
+    {
+     "text": "Etwa 15 bis 20°, eingeschränkt durch das Lig. costotransversarium",
+     "correct": true
+    },
+    {
+     "text": "Etwa 45°, eingeschränkt durch das Lig. flavum"
+    },
+    {
+     "text": "Etwa 5°, eingeschränkt durch den Discus intervertebralis"
+    },
+    {
+     "text": "Etwa 90°, nicht eingeschränkt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-sternokostal-bewegung",
+   "type": "matching",
+   "question": "Wie bewegen sich die sternalen Enden der Costae?",
+   "pairs": [
+    {
+     "left": "Costae 2 bis 5",
+     "right": "Drehung der sternalen Enden in den Artt. sternocostales"
+    },
+    {
+     "left": "Costae 1, 6 und 7",
+     "right": "Torquierung (Verdrehung) der Rippenknorpel"
+    }
+   ],
+   "explanation": "Costae 1, 6 und 7 sind über Synchondrosen mit dem Sternum verbunden, dort gibt es keinen Gelenkspalt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-pump-bucket",
+   "type": "matching",
+   "question": "Ordne die beiden Bewegungskomponenten der Costae zu.",
+   "pairs": [
+    {
+     "left": "Pump-handle-Bewegung",
+     "right": "Anhebung der ventralen Rippenenden und des Sternum, Vergrößerung des sagittalen Thoraxdurchmessers"
+    },
+    {
+     "left": "Bucket-handle-Bewegung",
+     "right": "Anhebung und Auswärtsbewegung der lateralen Rippenabschnitte, Vergrößerung des transversalen Thoraxdurchmessers"
+    }
+   ],
+   "image": "images/pump-bucket.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-achse-kranial-kaudal",
+   "type": "matching",
+   "question": "Wie ist die Bewegungsachse (Collum costae) ausgerichtet und welche Bewegung überwiegt?",
+   "pairs": [
+    {
+     "left": "Kraniale Costae",
+     "right": "Achse eher frontal, mehr Pump-handle-Bewegung"
+    },
+    {
+     "left": "Kaudale Costae",
+     "right": "Achse eher sagittal, mehr Bucket-handle-Bewegung"
+    }
+   ],
+   "image": "images/rippen-achsen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-hebung-durchmesser",
+   "type": "matching",
+   "question": "Welcher Thoraxdurchmesser nimmt bei der Hebung vor allem zu?",
+   "pairs": [
+    {
+     "left": "Hebung der kranialen Costae",
+     "right": "sagittaler Durchmesser"
+    },
+    {
+     "left": "Hebung der kaudalen Costae",
+     "right": "transversaler Durchmesser"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-caliper",
+   "type": "single",
+   "question": "Wie bewegen sich die Costae fluctuantes?",
+   "options": [
+    {
+     "text": "Seitliches Ausschwenken (Caliper-Bewegung)",
+     "correct": true
+    },
+    {
+     "text": "Reine Pump-handle-Bewegung"
+    },
+    {
+     "text": "Reine Torquierung der Knorpel"
+    },
+    {
+     "text": "Gar nicht"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-achse-verstaendnis",
+   "type": "single",
+   "question": "Warum heben sich bei den oberen Costae vor allem die ventralen Enden, bei den unteren vor allem die lateralen Abschnitte?",
+   "options": [
+    {
+     "text": "Weil das Collum costae oben eher frontal, unten eher sagittal steht und die Costa immer um diese Achse dreht",
+     "correct": true
+    },
+    {
+     "text": "Weil die oberen Costae länger sind"
+    },
+    {
+     "text": "Weil nur die unteren Costae Gelenke mit den Wirbeln haben"
+    },
+    {
+     "text": "Weil die oberen Costae keine Knorpel besitzen"
+    }
+   ],
+   "image": "images/rippen-achsen.jpg",
+   "explanation": "Eine Drehung um eine frontale Achse hebt das vordere Ende (Pumpenschwengel), eine Drehung um eine sagittale Achse hebt die Seite (Eimerhenkel).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 70"
+  },
+  {
+   "id": "a2t-inspiration-brust",
+   "type": "multiple",
+   "question": "Was geschieht bei der Inspiration der sternokostalen Atmung (Brustatmung)?",
+   "options": [
+    {
+     "text": "Drehung in den Kostovertebralgelenken durch Kontraktion der Mm. intercostales externi",
+     "correct": true
+    },
+    {
+     "text": "Hebung der sternalen Rippenenden und des Sternum",
+     "correct": true
+    },
+    {
+     "text": "Ausschwenken der Costae nach lateral und ventral",
+     "correct": true
+    },
+    {
+     "text": "Vergrößerung des sagittalen und transversalen Thoraxdurchmessers",
+     "correct": true
+    },
+    {
+     "text": "Senkung des Sternum"
+    },
+    {
+     "text": "Kontraktion der Mm. intercostales interni"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 71"
+  },
+  {
+   "id": "a2t-exspiration-brust",
+   "type": "multiple",
+   "question": "Was geschieht bei der Exspiration der sternokostalen Atmung?",
+   "options": [
+    {
+     "text": "Rückdrehung in den Kostovertebralgelenken durch elastische Rückstellkräfte",
+     "correct": true
+    },
+    {
+     "text": "Unterstützung durch die Mm. intercostales interni",
+     "correct": true
+    },
+    {
+     "text": "Senkung der Costae und des Sternum",
+     "correct": true
+    },
+    {
+     "text": "Verkleinerung des sagittalen und transversalen Thoraxdurchmessers",
+     "correct": true
+    },
+    {
+     "text": "Hebung der Costae durch die Mm. intercostales externi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 71"
+  },
+  {
+   "id": "a2t-herzmassage",
+   "type": "single",
+   "question": "Worauf beruht die externe Herzmassage anatomisch?",
+   "options": [
+    {
+     "text": "Auf der Biegungselastizität der Costae, der Torsionselastizität der Rippenknorpel sowie elastischen Kapseln und Bändern der Rippengelenke",
+     "correct": true
+    },
+    {
+     "text": "Auf der Beweglichkeit der Symphysis xiphosternalis"
+    },
+    {
+     "text": "Auf der Verschieblichkeit der Scapula"
+    },
+    {
+     "text": "Auf der Elastizität der Clavicula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 71"
+  },
+  {
+   "id": "a2t-atemstellung-bild",
+   "type": "single",
+   "question": "Die obere Reihe (a bis c) und die untere Reihe (d bis f) zeigen den Thorax in zwei Atemstellungen. Welche Reihe zeigt die **Inspirationsstellung**?",
+   "options": [
+    {
+     "text": "Die untere Reihe (d bis f): Thoraxdurchmesser und Angulus infrasternalis sind größer",
+     "correct": true
+    },
+    {
+     "text": "Die obere Reihe (a bis c): Die Costae stehen steiler"
+    },
+    {
+     "text": "Beide zeigen die Inspirationsstellung"
+    },
+    {
+     "text": "Das lässt sich an den Durchmessern nicht erkennen"
+    }
+   ],
+   "image": "images/thorax-atemstellung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 71"
+  },
+  {
+   "id": "a2t-angulus-infrasternalis-atmung",
+   "type": "single",
+   "question": "Wie verändert sich der Angulus infrasternalis bei der Inspiration?",
+   "options": [
+    {
+     "text": "Er wird größer",
+     "correct": true
+    },
+    {
+     "text": "Er wird kleiner"
+    },
+    {
+     "text": "Er bleibt gleich"
+    },
+    {
+     "text": "Er verschwindet"
+    }
+   ],
+   "image": "images/thorax-atemstellung.jpg",
+   "explanation": "Die Arcus costales weichen mit dem Ausschwenken der unteren Costae auseinander.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 71"
+  },
+  {
+   "id": "a2t-primaer-merkmale",
+   "type": "multiple",
+   "question": "Was kennzeichnet die primäre (autochthone) Brustmuskulatur?",
+   "options": [
+    {
+     "text": "„Ortsständig“, „alteingesessen“ (Brustkorbmuskulatur)",
+     "correct": true
+    },
+    {
+     "text": "Liegt in der Tiefe zwischen den Costae",
+     "correct": true
+    },
+    {
+     "text": "Segmental organisiert",
+     "correct": true
+    },
+    {
+     "text": "Von Nn. intercostales innerviert",
+     "correct": true
+    },
+    {
+     "text": "Hauptfunktion an der oberen Extremität"
+    },
+    {
+     "text": "Von Rr. dorsales innerviert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-nn-intercostales",
+   "type": "single",
+   "question": "Was sind die Nn. intercostales?",
+   "options": [
+    {
+     "text": "Die thorakalen Rr. ventrales nn. spinalium",
+     "correct": true
+    },
+    {
+     "text": "Die thorakalen Rr. dorsales nn. spinalium"
+    },
+    {
+     "text": "Äste des Plexus brachialis"
+    },
+    {
+     "text": "Äste des N. phrenicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-primaer-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Interkostalmuskulatur?",
+   "options": [
+    {
+     "text": "Rippenhebung und Rippensenkung (Atmung)",
+     "correct": true
+    },
+    {
+     "text": "Verspannen der Interkostalräume",
+     "correct": true
+    },
+    {
+     "text": "Stabilisation der Thoraxwand",
+     "correct": true
+    },
+    {
+     "text": "Rotation der BWS"
+    },
+    {
+     "text": "Bewegung des Schultergürtels"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-autochthon-vergleich",
+   "type": "single",
+   "question": "Autochthone Rückenmuskulatur und autochthone Brustmuskulatur sind beide „ortsständig“. Worin unterscheidet sich ihre Innervation?",
+   "options": [
+    {
+     "text": "Rückenmuskulatur: Rr. dorsales. Brustmuskulatur: Rr. ventrales (Nn. intercostales)",
+     "correct": true
+    },
+    {
+     "text": "Beide: Rr. dorsales"
+    },
+    {
+     "text": "Beide: Rr. ventrales"
+    },
+    {
+     "text": "Rückenmuskulatur: Rr. ventrales. Brustmuskulatur: Rr. dorsales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-intercostales-ua",
+   "type": "matching",
+   "question": "Ordne Ursprung und Ansatz zu.",
+   "pairs": [
+    {
+     "left": "Mm. intercostales externi: Ursprung",
+     "right": "Unterrand einer Costa"
+    },
+    {
+     "left": "Mm. intercostales externi: Ansatz",
+     "right": "Oberrand der nächsttieferen Costa"
+    },
+    {
+     "left": "Mm. intercostales interni: Ursprung",
+     "right": "Oberrand einer Costa"
+    },
+    {
+     "left": "Mm. intercostales interni: Ansatz",
+     "right": "Unterrand der nächsthöheren Costa"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 74"
+  },
+  {
+   "id": "a2t-intercostales-verlauf",
+   "type": "matching",
+   "question": "Ordne den Faserverlauf zu.",
+   "pairs": [
+    {
+     "left": "Mm. intercostales externi",
+     "right": "von kraniodorsal nach kaudoventral"
+    },
+    {
+     "left": "Mm. intercostales interni",
+     "right": "von kaudodorsal nach kranioventral"
+    }
+   ],
+   "image": "images/intercostales-ventral.jpg",
+   "explanation": "Die Fasern der beiden Schichten kreuzen sich annähernd rechtwinklig.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 74"
+  },
+  {
+   "id": "a2t-intercostales-ausdehnung",
+   "type": "matching",
+   "question": "Über welche Strecke des Interkostalraums reichen die Muskeln?",
+   "pairs": [
+    {
+     "left": "Mm. intercostales externi",
+     "right": "vom Tuberculum costae bis zur Cartilago costalis"
+    },
+    {
+     "left": "Mm. intercostales interni",
+     "right": "vom Sternum bis zum Angulus costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 74"
+  },
+  {
+   "id": "a2t-membrana-externa",
+   "type": "single",
+   "question": "Was ist die **Membrana intercostalis externa**?",
+   "options": [
+    {
+     "text": "Die sehnige Fortsetzung der Mm. intercostales externi zwischen den Rippenknorpeln",
+     "correct": true
+    },
+    {
+     "text": "Die Faszie auf der Innenseite der Costae"
+    },
+    {
+     "text": "Die Fortsetzung der Mm. intercostales interni dorsal des Angulus costae"
+    },
+    {
+     "text": "Ein Teil der Pleura parietalis"
+    }
+   ],
+   "image": "images/intercostales-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 73"
+  },
+  {
+   "id": "a2t-intercostales-funktion",
+   "type": "matching",
+   "question": "Ordne die Atemfunktion zu.",
+   "pairs": [
+    {
+     "left": "Mm. intercostales externi",
+     "right": "Heben der Costae (Inspiration)"
+    },
+    {
+     "left": "Mm. intercostales interni",
+     "right": "Senken der Costae (Exspiration)"
+    }
+   ],
+   "explanation": "Beide verspannen außerdem die Zwischenrippenräume und stabilisieren die Thoraxwand.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 74"
+  },
+  {
+   "id": "a2t-intercostales-innervation",
+   "type": "single",
+   "question": "Wodurch werden Mm. intercostales externi und interni innerviert?",
+   "options": [
+    {
+     "text": "Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. phrenicus"
+    },
+    {
+     "text": "Rr. dorsales nn. spinalium"
+    },
+    {
+     "text": "N. thoracicus longus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 74"
+  },
+  {
+   "id": "a2t-externi-hebel",
+   "type": "single",
+   "question": "Warum heben die Mm. intercostales externi die Costae?",
+   "options": [
+    {
+     "text": "Ihr Ansatz an der unteren Costa liegt weiter von der Drehachse (Collum costae) entfernt als ihr Ursprung an der oberen, der längere Hebel gewinnt und die untere Costa wird angehoben",
+     "correct": true
+    },
+    {
+     "text": "Sie setzen am Sternum an und ziehen es nach kranial"
+    },
+    {
+     "text": "Sie entspringen an den Wirbelkörpern"
+    },
+    {
+     "text": "Sie sind kräftiger als alle anderen Rumpfmuskeln"
+    }
+   ],
+   "explanation": "Die Fasern ziehen von kraniodorsal nach kaudoventral. Bei den Mm. intercostales interni ist es umgekehrt, sie senken die obere Costa.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 73"
+  },
+  {
+   "id": "a2t-ventral-nur-interni",
+   "type": "single",
+   "question": "Welche Muskelschicht findet man ventral zwischen den Rippenknorpeln nahe dem Sternum?",
+   "options": [
+    {
+     "text": "Nur Mm. intercostales interni, die externi sind dort durch die Membrana intercostalis externa ersetzt",
+     "correct": true
+    },
+    {
+     "text": "Nur Mm. intercostales externi"
+    },
+    {
+     "text": "Beide Schichten gleich stark"
+    },
+    {
+     "text": "Keine Muskulatur"
+    }
+   ],
+   "image": "images/intercostales-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 73"
+  },
+  {
+   "id": "a2t-img-ic-ventral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 33.2,
+     "y": 4.9,
+     "answer": "Lig. longitudinale anterius"
+    },
+    {
+     "n": 2,
+     "x": 80.1,
+     "y": 22.1,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 3,
+     "x": 87.7,
+     "y": 32.8,
+     "answer": "Mm. intercostales externi"
+    },
+    {
+     "n": 4,
+     "x": 15.1,
+     "y": 45.8,
+     "answer": "Mm. intercostales interni"
+    },
+    {
+     "n": 5,
+     "x": 71.3,
+     "y": 94.0,
+     "answer": "Cartilago costalis"
+    }
+   ],
+   "distractors": [
+    "M. scalenus posterior",
+    "M. scalenus medius",
+    "Costa I"
+   ],
+   "image": "images/intercostales-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-img-ic-ventral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.8,
+     "y": 10.1,
+     "answer": "M. scalenus posterior"
+    },
+    {
+     "n": 2,
+     "x": 19.7,
+     "y": 24.8,
+     "answer": "Costa I"
+    },
+    {
+     "n": 3,
+     "x": 15.0,
+     "y": 38.4,
+     "answer": "Ligg. sternocostalia radiata"
+    },
+    {
+     "n": 4,
+     "x": 15.1,
+     "y": 55.5,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 5,
+     "x": 51.9,
+     "y": 94.1,
+     "answer": "Lig. longitudinale anterius"
+    }
+   ],
+   "distractors": [
+    "M. scalenus anterior",
+    "Manubrium sterni",
+    "Mm. intercostales externi"
+   ],
+   "image": "images/intercostales-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-img-ic-ventral-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.1,
+     "y": 15.7,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 2,
+     "x": 17.0,
+     "y": 30.7,
+     "answer": "Manubrium sterni"
+    },
+    {
+     "n": 3,
+     "x": 87.7,
+     "y": 43.3,
+     "answer": "Membrana intercostalis externa"
+    },
+    {
+     "n": 4,
+     "x": 15.1,
+     "y": 67.6,
+     "answer": "Proc. xiphoideus"
+    }
+   ],
+   "distractors": [
+    "M. scalenus anterior",
+    "Costa I",
+    "Mm. intercostales externi"
+   ],
+   "image": "images/intercostales-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-img-ic-dorsal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.1,
+     "y": 4.8,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 2,
+     "x": 80.5,
+     "y": 16.8,
+     "answer": "Costa I"
+    },
+    {
+     "n": 3,
+     "x": 19.6,
+     "y": 45.2,
+     "answer": "Mm. intercostales externi"
+    },
+    {
+     "n": 4,
+     "x": 19.7,
+     "y": 67.5,
+     "answer": "Lig. supraspinale"
+    }
+   ],
+   "distractors": [
+    "Mm. intercostales interni",
+    "Lig. longitudinale anterius",
+    "M. scalenus posterior"
+   ],
+   "image": "images/intercostales-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-img-ic-dorsal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.1,
+     "y": 11.0,
+     "answer": "M. scalenus posterior"
+    },
+    {
+     "n": 2,
+     "x": 22.4,
+     "y": 32.7,
+     "answer": "Lig. costotransversale laterale"
+    },
+    {
+     "n": 3,
+     "x": 19.6,
+     "y": 56.9,
+     "answer": "Ligg. intertransversaria"
+    },
+    {
+     "n": 4,
+     "x": 19.7,
+     "y": 78.7,
+     "answer": "Costa XII"
+    }
+   ],
+   "distractors": [
+    "Mm. intercostales interni",
+    "Lig. longitudinale anterius",
+    "Costa I"
+   ],
+   "image": "images/intercostales-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-img-ic-innen-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von ventral, linke Hälfte der vorderen Thoraxwand entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.3,
+     "y": 5.5,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 2,
+     "x": 28.2,
+     "y": 18.7,
+     "answer": "M. scalenus posterior"
+    },
+    {
+     "n": 3,
+     "x": 86.7,
+     "y": 42.5,
+     "answer": "Mm. intercostales externi"
+    },
+    {
+     "n": 4,
+     "x": 86.6,
+     "y": 57.8,
+     "answer": "Mm. intercostales interni"
+    },
+    {
+     "n": 5,
+     "x": 17.3,
+     "y": 60.0,
+     "answer": "Sternum"
+    },
+    {
+     "n": 6,
+     "x": 37.8,
+     "y": 89.9,
+     "answer": "Vertebra thoracica XII"
+    }
+   ],
+   "distractors": [
+    "Vertebra cervicalis VII",
+    "M. scalenus anterior",
+    "Costa I"
+   ],
+   "image": "images/intercostales-innen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-img-ic-innen-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von ventral, linke Hälfte der vorderen Thoraxwand entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.4,
+     "y": 9.5,
+     "answer": "Vertebra cervicalis VII"
+    },
+    {
+     "n": 2,
+     "x": 78.1,
+     "y": 25.1,
+     "answer": "Costa I"
+    },
+    {
+     "n": 3,
+     "x": 17.3,
+     "y": 49.3,
+     "answer": "Mm. intercostales externi"
+    },
+    {
+     "n": 4,
+     "x": 86.7,
+     "y": 75.1,
+     "answer": "Cartilago costalis"
+    }
+   ],
+   "distractors": [
+    "M. scalenus anterior",
+    "M. scalenus posterior",
+    "Mm. intercostales interni"
+   ],
+   "image": "images/intercostales-innen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-img-ic-innen-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand (Ansicht von ventral, linke Hälfte der vorderen Thoraxwand entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.2,
+     "y": 12.3,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 2,
+     "x": 17.3,
+     "y": 40.1,
+     "answer": "Mm. intercostales interni"
+    },
+    {
+     "n": 3,
+     "x": 17.2,
+     "y": 75.5,
+     "answer": "Mm. subcostales"
+    }
+   ],
+   "distractors": [
+    "M. scalenus posterior",
+    "Costa I",
+    "Mm. intercostales externi"
+   ],
+   "image": "images/intercostales-innen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 72"
+  },
+  {
+   "id": "a2t-intimi",
+   "type": "multiple",
+   "question": "Was trifft auf die **Mm. intercostales intimi** zu?",
+   "options": [
+    {
+     "text": "Tiefe, innere Abspaltung der Mm. intercostales interni",
+     "correct": true
+    },
+    {
+     "text": "Umgreifen Interkostalgefäße und Interkostalnerven von innen",
+     "correct": true
+    },
+    {
+     "text": "Ausgebildet im Überlappungsbereich der Mm. intercostales externi und interni",
+     "correct": true
+    },
+    {
+     "text": "Äußerste Schicht der Thoraxwand"
+    },
+    {
+     "text": "Überspringen ein bis zwei Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-subcostales",
+   "type": "multiple",
+   "question": "Was trifft auf die **Mm. subcostales** zu?",
+   "options": [
+    {
+     "text": "Innerer Anteil der Mm. intercostales interni im kaudodorsalen Bereich",
+     "correct": true
+    },
+    {
+     "text": "Überspringen im Verlauf nach kranioventral ein bis zwei Costae",
+     "correct": true
+    },
+    {
+     "text": "Liegen an der Innenseite des Sternum"
+    },
+    {
+     "text": "Abspaltung der Mm. intercostales externi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-transversus-thoracis-ua",
+   "type": "matching",
+   "question": "Ordne Ursprung und Ansatz des **M. transversus thoracis** zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Innenseite der Rippenknorpel 2 bis 6"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-transversus-thoracis-funktion",
+   "type": "single",
+   "question": "Welche Funktion hat der M. transversus thoracis?",
+   "options": [
+    {
+     "text": "Senken der Costae (Exspiration)",
+     "correct": true
+    },
+    {
+     "text": "Heben der Costae (Inspiration)"
+    },
+    {
+     "text": "Senken des Diaphragma"
+    },
+    {
+     "text": "Heben der Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-transversus-thoracis-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern des M. transversus thoracis?",
+   "options": [
+    {
+     "text": "Horizontal (kaudaler Teil) und schräg nach kraniolateral (kranialer Teil)",
+     "correct": true
+    },
+    {
+     "text": "Senkrecht nach kaudal zum Arcus costalis"
+    },
+    {
+     "text": "Von kraniodorsal nach kaudoventral"
+    },
+    {
+     "text": "Ringförmig um die Apertura thoracis superior"
+    }
+   ],
+   "image": "images/transversus-thoracis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-exspiratoren-thorax",
+   "type": "multiple",
+   "question": "Welche Muskeln der Thoraxwand senken die Costae (Exspiration)?",
+   "options": [
+    {
+     "text": "Mm. intercostales interni",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis",
+     "correct": true
+    },
+    {
+     "text": "Mm. intercostales externi"
+    },
+    {
+     "text": "Mm. levatores costarum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-schichten-icr",
+   "type": "order",
+   "question": "Ordne die Schichten des Interkostalraums von außen nach innen.",
+   "items": [
+    "M. intercostalis externus",
+    "M. intercostalis internus",
+    "V., A. et N. intercostalis",
+    "M. intercostalis intimus",
+    "Fascia endothoracica",
+    "Pleura parietalis"
+   ],
+   "image": "images/pleura-schnitt.jpg",
+   "explanation": "Die Leitungsbahnen liegen im Sulcus costae zwischen M. intercostalis internus und intimus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-img-transversus-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (vordere Thoraxwand von innen, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 37.6,
+     "y": 9.8,
+     "answer": "Costa I"
+    },
+    {
+     "n": 2,
+     "x": 22.7,
+     "y": 32.7,
+     "answer": "Mm. intercostales interni"
+    },
+    {
+     "n": 3,
+     "x": 22.9,
+     "y": 51.4,
+     "answer": "M. transversus thoracis"
+    },
+    {
+     "n": 4,
+     "x": 37.4,
+     "y": 80.2,
+     "answer": "Cartilago costalis"
+    }
+   ],
+   "distractors": [
+    "Manubrium sterni",
+    "Corpus sterni",
+    "Proc. xiphoideus"
+   ],
+   "image": "images/transversus-thoracis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-img-transversus-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (vordere Thoraxwand von innen, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.9,
+     "y": 21.4,
+     "answer": "Manubrium sterni"
+    },
+    {
+     "n": 2,
+     "x": 22.9,
+     "y": 43.3,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 3,
+     "x": 23.0,
+     "y": 67.1,
+     "answer": "Proc. xiphoideus"
+    }
+   ],
+   "distractors": [
+    "Mm. intercostales interni",
+    "M. transversus thoracis",
+    "Cartilago costalis"
+   ],
+   "image": "images/transversus-thoracis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 75"
+  },
+  {
+   "id": "a2t-fascia-externa",
+   "type": "single",
+   "question": "Was ist die **Fascia thoracica externa**?",
+   "options": [
+    {
+     "text": "Der Teil der Körperfaszie, der ventral dem Periost der Costae und den Mm. intercostales externi aufliegt",
+     "correct": true
+    },
+    {
+     "text": "Die Faszie zwischen innerer Brustwandmuskulatur und Pleura"
+    },
+    {
+     "text": "Die Hülle der autochthonen Rückenmuskulatur"
+    },
+    {
+     "text": "Die Faszie auf dem Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-fascia-externa-unterbrochen",
+   "type": "multiple",
+   "question": "Durch die Ursprünge welcher Muskeln ist die Fascia thoracica externa unterbrochen?",
+   "options": [
+    {
+     "text": "Mm. pectorales major et minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis"
+    },
+    {
+     "text": "Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-fascia-endothoracica",
+   "type": "single",
+   "question": "Wo liegt die **Fascia endothoracica**?",
+   "options": [
+    {
+     "text": "An der Innenseite des Thorax zwischen innerer Brustwandmuskulatur und Pleura",
+     "correct": true
+    },
+    {
+     "text": "Außen auf den Mm. intercostales externi"
+    },
+    {
+     "text": "Zwischen Pleura visceralis und Lunge"
+    },
+    {
+     "text": "Zwischen M. pectoralis major und minor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-endothoracica-fortsetzung",
+   "type": "matching",
+   "question": "Wie setzt sich die Fascia endothoracica fort?",
+   "pairs": [
+    {
+     "left": "Nach kranial",
+     "right": "geht in die tiefe Halsfaszie über"
+    },
+    {
+     "left": "Nach kaudal",
+     "right": "schlägt in die Fascia phrenicopleuralis um, die auf dem Diaphragma liegt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-membrana-suprapleuralis",
+   "type": "single",
+   "question": "Was ist die **Membrana suprapleuralis**?",
+   "options": [
+    {
+     "text": "Die kraniale Verstärkung der Fascia endothoracica im Bereich der Pleurakuppel",
+     "correct": true
+    },
+    {
+     "text": "Die sehnige Fortsetzung der Mm. intercostales externi"
+    },
+    {
+     "text": "Das zentrale Sehnenfeld des Diaphragma"
+    },
+    {
+     "text": "Die Faszie des M. subclavius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-pleura",
+   "type": "matching",
+   "question": "Ordne die Pleurablätter zu.",
+   "pairs": [
+    {
+     "left": "Pleura parietalis",
+     "right": "kleidet die Thoraxwand aus und liegt der kranialen Seite des Diaphragma auf"
+    },
+    {
+     "left": "Pleura visceralis (pulmonalis)",
+     "right": "umhüllt die Lungenflügel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-img-pleura-schnitt-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand im Frontalschnitt.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.8,
+     "y": 5.4,
+     "answer": "Costa"
+    },
+    {
+     "n": 2,
+     "x": 66.5,
+     "y": 19.0,
+     "answer": "Pleura parietalis, Pars costalis"
+    },
+    {
+     "n": 3,
+     "x": 66.8,
+     "y": 36.1,
+     "answer": "Sulcus costae"
+    },
+    {
+     "n": 4,
+     "x": 66.8,
+     "y": 53.8,
+     "answer": "M. intercostalis internus"
+    },
+    {
+     "n": 5,
+     "x": 66.5,
+     "y": 71.3,
+     "answer": "Fascia phrenicopleuralis"
+    },
+    {
+     "n": 6,
+     "x": 30.5,
+     "y": 89.6,
+     "answer": "Recessus costodiaphragmaticus"
+    }
+   ],
+   "distractors": [
+    "Pulmo",
+    "Pleura visceralis (pulmonalis)",
+    "Fascia endothoracica"
+   ],
+   "image": "images/pleura-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-img-pleura-schnitt-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand im Frontalschnitt.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.0,
+     "y": 5.6,
+     "answer": "Pulmo"
+    },
+    {
+     "n": 2,
+     "x": 66.3,
+     "y": 25.6,
+     "answer": "Fascia endothoracica"
+    },
+    {
+     "n": 3,
+     "x": 66.6,
+     "y": 40.5,
+     "answer": "V., A. et N. intercostalis"
+    },
+    {
+     "n": 4,
+     "x": 66.6,
+     "y": 60.2,
+     "answer": "M. intercostalis intimus"
+    },
+    {
+     "n": 5,
+     "x": 66.8,
+     "y": 77.9,
+     "answer": "Pleura parietalis, Pars diaphragmatica"
+    }
+   ],
+   "distractors": [
+    "Pleura visceralis (pulmonalis)",
+    "Pleura parietalis, Pars costalis",
+    "Cavitas pleuralis (Pleuraspalt)"
+   ],
+   "image": "images/pleura-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-img-pleura-schnitt-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Thoraxwand im Frontalschnitt.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.9,
+     "y": 12.2,
+     "answer": "Pleura visceralis (pulmonalis)"
+    },
+    {
+     "n": 2,
+     "x": 66.9,
+     "y": 31.9,
+     "answer": "Cavitas pleuralis (Pleuraspalt)"
+    },
+    {
+     "n": 3,
+     "x": 66.9,
+     "y": 47.2,
+     "answer": "M. intercostalis externus"
+    },
+    {
+     "n": 4,
+     "x": 66.8,
+     "y": 66.9,
+     "answer": "Diaphragma"
+    },
+    {
+     "n": 5,
+     "x": 52.1,
+     "y": 89.3,
+     "answer": "Hepar"
+    }
+   ],
+   "distractors": [
+    "Pleura parietalis, Pars costalis",
+    "Fascia endothoracica",
+    "Sulcus costae"
+   ],
+   "image": "images/pleura-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-img-endothoracica-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (rechte Thoraxhälfte von innen, Ansicht von medial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.4,
+     "y": 21.9,
+     "answer": "Lig. longitudinale anterius"
+    },
+    {
+     "n": 2,
+     "x": 32.7,
+     "y": 49.6,
+     "answer": "Fascia endothoracica"
+    },
+    {
+     "n": 3,
+     "x": 33.3,
+     "y": 77.6,
+     "answer": "Pleura parietalis, Pars diaphragmatica"
+    },
+    {
+     "n": 4,
+     "x": 52.0,
+     "y": 90.1,
+     "answer": "Fascia phrenicopleuralis"
+    }
+   ],
+   "distractors": [
+    "Pleura visceralis (pulmonalis)",
+    "Fascia thoracica externa",
+    "Membrana suprapleuralis"
+   ],
+   "image": "images/fascia-endothoracica.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-img-endothoracica-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (rechte Thoraxhälfte von innen, Ansicht von medial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.2,
+     "y": 32.5,
+     "answer": "Membrana suprapleuralis"
+    },
+    {
+     "n": 2,
+     "x": 32.5,
+     "y": 69.1,
+     "answer": "Pleura parietalis, Pars costalis"
+    },
+    {
+     "n": 3,
+     "x": 32.7,
+     "y": 86.1,
+     "answer": "Fascia endothoracica"
+    }
+   ],
+   "distractors": [
+    "Pleura visceralis (pulmonalis)",
+    "Fascia thoracica externa",
+    "Pleura parietalis, Pars diaphragmatica"
+   ],
+   "image": "images/fascia-endothoracica.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 76"
+  },
+  {
+   "id": "a2t-sekundaer-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zur sekundären Brustmuskulatur?",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis"
+    },
+    {
+     "text": "Mm. intercostales externi"
+    },
+    {
+     "text": "M. serratus posterior superior",
+     "explain": "Er gehört zur sekundären Rückenmuskulatur (spinokostal)."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 77"
+  },
+  {
+   "id": "a2t-sekundaer-merkmale",
+   "type": "multiple",
+   "question": "Was kennzeichnet die sekundäre Brustmuskulatur?",
+   "options": [
+    {
+     "text": "Sekundär eingewanderte Muskulatur",
+     "correct": true
+    },
+    {
+     "text": "Hauptfunktion an der oberen Extremität",
+     "correct": true
+    },
+    {
+     "text": "Liegt oberflächlich am Thorax",
+     "correct": true
+    },
+    {
+     "text": "Segmental zwischen den Costae angeordnet"
+    },
+    {
+     "text": "Von Nn. intercostales innerviert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 77"
+  },
+  {
+   "id": "a2t-pect-major-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des **M. pectoralis major** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars clavicularis",
+     "right": "mediale Hälfte der Clavicula"
+    },
+    {
+     "left": "Pars sternocostalis",
+     "right": "Sternum und Rippenknorpel 2 bis 6"
+    },
+    {
+     "left": "Pars abdominalis",
+     "right": "Lamina anterior der Rektusscheide"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-pect-major-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. pectoralis major an?",
+   "options": [
+    {
+     "text": "An der Crista tuberculi majoris humeri",
+     "correct": true
+    },
+    {
+     "text": "An der Crista tuberculi minoris humeri"
+    },
+    {
+     "text": "Am Proc. coracoideus"
+    },
+    {
+     "text": "Am Acromion"
+    }
+   ],
+   "explanation": "Merkhilfe: M. pectoralis major an die Crista tuberculi majoris, M. latissimus dorsi an die Crista tuberculi minoris.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-pect-major-funktion",
+   "type": "multiple",
+   "question": "Welche Bewegungen bewirkt der M. pectoralis major im Schultergelenk?",
+   "options": [
+    {
+     "text": "Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Anteversion (Pars clavicularis und sternocostalis)",
+     "correct": true
+    },
+    {
+     "text": "Außenrotation"
+    },
+    {
+     "text": "Abduktion"
+    },
+    {
+     "text": "Retroversion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-pect-major-achselfalte",
+   "type": "single",
+   "question": "Welcher Muskel bildet die vordere Achselfalte?",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. serratus anterior"
+    },
+    {
+     "text": "M. pectoralis minor"
+    }
+   ],
+   "explanation": "Seine Fasern ziehen fächerförmig nach lateral zur vorderen Achselfalte zusammen.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-pect-minor-ua",
+   "type": "matching",
+   "question": "Ordne Ursprung und Ansatz des **M. pectoralis minor** zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Costae 3 bis 5, Knorpel-Knochen-Grenze"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. coracoideus scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-pect-minor-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. pectoralis minor?",
+   "options": [
+    {
+     "text": "Senken der Scapula (Angulus inferior wandert nach dorsomedial)",
+     "correct": true
+    },
+    {
+     "text": "Rückführung des elevierten Arms",
+     "correct": true
+    },
+    {
+     "text": "Bei fixiertem Schultergürtel: Heben der Costae (Hilfsmuskel der Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Adduktion im Schultergelenk"
+    },
+    {
+     "text": "Heben der Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-pectorales-innervation",
+   "type": "single",
+   "question": "Wodurch werden M. pectoralis major und M. pectoralis minor innerviert?",
+   "options": [
+    {
+     "text": "Nn. pectorales medialis et lateralis",
+     "correct": true
+    },
+    {
+     "text": "N. thoracicus longus"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "Nn. intercostales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-pect-minor-humerus",
+   "type": "single",
+   "question": "Welcher der beiden Mm. pectorales setzt **nicht** am Humerus an?",
+   "options": [
+    {
+     "text": "M. pectoralis minor (Proc. coracoideus scapulae)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "Beide setzen am Humerus an"
+    },
+    {
+     "text": "Keiner setzt am Humerus an"
+    }
+   ],
+   "explanation": "Er wirkt deshalb auf den Schultergürtel, nicht direkt auf das Schultergelenk.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-serratus-ant-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des **M. serratus anterior** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars superior",
+     "right": "Zacken von Costa 1 bis 2"
+    },
+    {
+     "left": "Pars intermedia (divergens)",
+     "right": "Zacken von Costa 2 bis 3"
+    },
+    {
+     "left": "Pars inferior (convergens)",
+     "right": "Zacken von Costa 4 bis 9"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-serratus-ant-ansatz",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. serratus anterior ihren Ansatz zu.",
+   "pairs": [
+    {
+     "left": "Pars superior",
+     "right": "Angulus superior der Scapula"
+    },
+    {
+     "left": "Pars intermedia (divergens)",
+     "right": "Margo medialis der Scapula"
+    },
+    {
+     "left": "Pars inferior (convergens)",
+     "right": "Angulus inferior und Margo medialis der Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-serratus-ant-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. serratus anterior?",
+   "options": [
+    {
+     "text": "Verschiebung der Scapula nach ventrolateral",
+     "correct": true
+    },
+    {
+     "text": "Drehung der Scapula und Schwenken des Angulus inferior (Elevation des Arms)",
+     "correct": true
+    },
+    {
+     "text": "Bei fixiertem Schultergürtel: Heben der Costae (Hilfsmuskel der Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Retraktion der Scapula nach medial"
+    },
+    {
+     "text": "Innenrotation im Schultergelenk"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-serratus-ant-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. serratus anterior innerviert?",
+   "options": [
+    {
+     "text": "N. thoracicus longus",
+     "correct": true
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "Nn. pectorales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-serratus-ant-verlauf",
+   "type": "single",
+   "question": "Wie gelangt der M. serratus anterior von den Costae zur Scapula?",
+   "options": [
+    {
+     "text": "Er zieht zwischen Thoraxwand und Scapula nach dorsal zum Margo medialis",
+     "correct": true
+    },
+    {
+     "text": "Er zieht über die Scapula hinweg zur Spina scapulae"
+    },
+    {
+     "text": "Er zieht durch die Achselhöhle zum Humerus"
+    },
+    {
+     "text": "Er zieht ventral zum Proc. coracoideus"
+    }
+   ],
+   "image": "images/serratus-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-serratus-elevation",
+   "type": "single",
+   "question": "Welche Anteile des M. serratus anterior drehen die Scapula für die Elevation des Arms?",
+   "options": [
+    {
+     "text": "Pars inferior und Pars superior",
+     "correct": true
+    },
+    {
+     "text": "Nur Pars intermedia"
+    },
+    {
+     "text": "Nur Pars superior"
+    },
+    {
+     "text": "Keiner, das macht allein der M. deltoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-inspiration-hilfe-brust",
+   "type": "multiple",
+   "question": "Welche sekundären Brustmuskeln heben bei fixiertem Schultergürtel die Costae und helfen so bei der Inspiration?",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis",
+     "explain": "Er senkt die Costae (Exspiration)."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-kutschersitz",
+   "type": "single",
+   "question": "Warum stützen Menschen mit Atemnot die Arme auf?",
+   "options": [
+    {
+     "text": "Der Schultergürtel wird fixiert, so können Mm. pectorales und M. serratus anterior die Costae heben",
+     "correct": true
+    },
+    {
+     "text": "Das Diaphragma wird dadurch entlastet und erschlafft"
+    },
+    {
+     "text": "Die Mm. intercostales interni werden dadurch gedehnt"
+    },
+    {
+     "text": "Die BWS wird dadurch gebeugt und das Thoraxvolumen größer"
+    }
+   ],
+   "explanation": "Atemhilfsmuskeln brauchen ein Widerlager: Bei fixiertem Schultergürtel wird ihr Ansatz zum Punctum fixum und der Ursprung an den Costae zum Punctum mobile.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 84"
+  },
+  {
+   "id": "a2t-img-pect-major-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. pectoralis major, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.0,
+     "y": 7.7,
+     "answer": "M. pectoralis major, Pars clavicularis"
+    },
+    {
+     "n": 2,
+     "x": 60.0,
+     "y": 15.1,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 20.1,
+     "y": 31.0,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 4,
+     "x": 20.1,
+     "y": 53.2,
+     "answer": "M. coracobrachialis"
+    },
+    {
+     "n": 5,
+     "x": 20.4,
+     "y": 77.2,
+     "answer": "Humerus"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis major, Pars sternocostalis",
+    "Proc. coracoideus",
+    "Acromion"
+   ],
+   "image": "images/pectoralis-major.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-img-pect-major-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. pectoralis major, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.9,
+     "y": 7.7,
+     "answer": "M. pectoralis major, Pars sternocostalis"
+    },
+    {
+     "n": 2,
+     "x": 23.7,
+     "y": 19.2,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 20.4,
+     "y": 37.8,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 4,
+     "x": 20.1,
+     "y": 60.7,
+     "answer": "Sternum"
+    }
+   ],
+   "distractors": [
+    "Proc. coracoideus",
+    "Clavicula",
+    "Tuberculum minus"
+   ],
+   "image": "images/pectoralis-major.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-img-pect-major-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. pectoralis major, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.9,
+     "y": 15.1,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 2,
+     "x": 20.4,
+     "y": 24.2,
+     "answer": "Tuberculum minus"
+    },
+    {
+     "n": 3,
+     "x": 20.1,
+     "y": 45.0,
+     "answer": "Crista tuberculi majoris"
+    },
+    {
+     "n": 4,
+     "x": 20.2,
+     "y": 65.4,
+     "answer": "M. pectoralis major, Pars abdominalis"
+    }
+   ],
+   "distractors": [
+    "Clavicula",
+    "Acromion",
+    "Tuberculum majus"
+   ],
+   "image": "images/pectoralis-major.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-img-pect-minor-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. pectoralis minor, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.5,
+     "y": 5.2,
+     "answer": "Costa I"
+    },
+    {
+     "n": 2,
+     "x": 20.3,
+     "y": 16.4,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 20.5,
+     "y": 34.4,
+     "answer": "M. subclavius"
+    },
+    {
+     "n": 4,
+     "x": 20.6,
+     "y": 56.7,
+     "answer": "Costae III-V"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis major, Pars clavicularis",
+    "M. serratus anterior",
+    "Clavicula"
+   ],
+   "image": "images/pectoralis-minor.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-img-pect-minor-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. pectoralis minor, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.6,
+     "y": 5.3,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 2,
+     "x": 21.0,
+     "y": 21.7,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 20.3,
+     "y": 44.9,
+     "answer": "M. pectoralis minor"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis major, Pars clavicularis",
+    "M. serratus anterior",
+    "Acromion"
+   ],
+   "image": "images/pectoralis-minor.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 78"
+  },
+  {
+   "id": "a2t-img-serratus-ant-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. serratus anterior, Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.9,
+     "y": 7.9,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 2,
+     "x": 62.0,
+     "y": 19.2,
+     "answer": "Costae I–IX"
+    },
+    {
+     "n": 3,
+     "x": 10.9,
+     "y": 31.2,
+     "answer": "Margo medialis"
+    },
+    {
+     "n": 4,
+     "x": 10.7,
+     "y": 43.7,
+     "answer": "M. serratus anterior"
+    }
+   ],
+   "distractors": [
+    "Acromion",
+    "Cavitas glenoidalis",
+    "Scapula"
+   ],
+   "image": "images/serratus-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-img-serratus-ant-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. serratus anterior, Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.2,
+     "y": 15.4,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 11.1,
+     "y": 23.3,
+     "answer": "Cavitas glenoidalis"
+    },
+    {
+     "n": 3,
+     "x": 10.9,
+     "y": 38.7,
+     "answer": "Scapula"
+    },
+    {
+     "n": 4,
+     "x": 10.8,
+     "y": 51.3,
+     "answer": "Angulus inferior"
+    }
+   ],
+   "distractors": [
+    "Costae I–IX",
+    "Margo medialis",
+    "M. serratus anterior"
+   ],
+   "image": "images/serratus-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  },
+  {
+   "id": "a2t-nerven-brust",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihren Nerv zu.",
+   "pairs": [
+    {
+     "left": "M. pectoralis major und minor",
+     "right": "Nn. pectorales medialis et lateralis"
+    },
+    {
+     "left": "M. serratus anterior",
+     "right": "N. thoracicus longus"
+    },
+    {
+     "left": "Mm. intercostales, M. transversus thoracis",
+     "right": "Nn. intercostales"
+    },
+    {
+     "left": "M. latissimus dorsi",
+     "right": "N. thoracodorsalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 79"
+  }
+ ]
+}
