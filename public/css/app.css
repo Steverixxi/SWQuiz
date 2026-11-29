@@ -160,8 +160,9 @@ details.qlist .row { padding: 10px 18px; font-size: 14px; }
 .q-kind { font-size: 12.5px; color: var(--text-3); margin-bottom: 10px; display: flex; gap: 8px; align-items: center; }
 .q-text { font-size: 19px; font-weight: 600; line-height: 1.45; margin-bottom: 22px; white-space: pre-wrap; }
 .q-hint { font-size: 13px; color: var(--text-3); margin: -14px 0 18px; }
-.q-image { position: relative; margin: 0 0 22px; border-radius: var(--radius); overflow: hidden; background: #111; cursor: zoom-in; user-select: none; border: 1px solid var(--line); }
-.q-image img { display: block; width: 100%; height: auto; max-height: 64vh; object-fit: contain; }
+/* Die Bildfläche folgt exakt dem Seitenverhältnis (--ar setzt questions.js), damit Pins auch bei Hochformaten genau sitzen */
+.q-image { position: relative; margin: 0 auto 22px; border-radius: var(--radius); overflow: hidden; background: #111; cursor: zoom-in; user-select: none; border: 1px solid var(--line); --img-maxh: 64vh; max-width: calc(var(--img-maxh) * var(--ar, 100)); }
+.q-image img { display: block; width: 100%; height: auto; }
 .q-image svg.overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .q-image .zoom-hint { position: absolute; right: 8px; bottom: 8px; color: #fff; opacity: .7; font-size: 13px; text-shadow: 0 1px 3px #000; pointer-events: none; }
 .pin { position: absolute; transform: translate(-50%, -50%); width: 26px; height: 26px; border-radius: 50%; background: #fff; color: #111; font-weight: 700; font-size: 13.5px; display: grid; place-items: center; box-shadow: 0 0 0 2px #111; pointer-events: none; font-variant-numeric: tabular-nums; }
@@ -189,8 +190,8 @@ details.qlist .row { padding: 10px 18px; font-size: 14px; }
 .assign { display: flex; flex-direction: column; }
 .assign .q-text { margin-bottom: 14px; }
 .assign .q-hint { margin: -8px 0 12px; }
-.assign .q-image { margin-bottom: 14px; }
-.assign .q-image img { max-height: 42vh; max-height: 42dvh; }
+.assign .q-image { margin-bottom: 14px; --img-maxh: 42vh; }
+@supports (height: 1dvh) { .assign .q-image { --img-maxh: 42dvh; } }
 .assign .pool { position: sticky; top: var(--study-top-h, 61px); z-index: 4; margin-bottom: 12px; box-shadow: 0 0 0 6px var(--bg); }
 .slots { display: flex; flex-direction: column; gap: 6px; }
 .slot-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; align-items: stretch; }
@@ -205,8 +206,7 @@ details.qlist .row { padding: 10px 18px; font-size: 14px; }
   .study-body:has(.assign.with-image) { max-width: 1180px; }
   .assign.with-image { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 28px; align-items: start; }
   .assign.with-image > * { grid-column: 2; }
-  .assign.with-image > .q-image { grid-column: 1; grid-row: 1 / span 30; position: sticky; top: calc(var(--study-top-h, 61px) + 16px); margin: 0; }
-  .assign.with-image .q-image img { max-height: calc(100dvh - var(--study-top-h, 61px) - 140px); }
+  .assign.with-image > .q-image { grid-column: 1; grid-row: 1 / span 30; position: sticky; top: calc(var(--study-top-h, 61px) + 16px); margin: 0 auto; width: 100%; --img-maxh: calc(100dvh - var(--study-top-h, 61px) - 140px); }
   .assign.with-image .pool { position: static; box-shadow: none; }
   .assign.with-image .slots:has(.image-row:nth-child(6)) { grid-template-columns: 1fr; }
   .assign.with-image .slots:has(.image-row:nth-child(9)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }

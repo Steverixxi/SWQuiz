@@ -22,6 +22,10 @@ function imageBlock(q, labels = []) {
   const wrap = h('div', { class: 'q-image' });
   const img = h('img', { src, alt: '', draggable: 'false' });
   wrap.append(img);
+  // Seitenverhältnis an CSS weitergeben: die Bildfläche wird über die Breite begrenzt, Pins bleiben deckungsgleich
+  const setRatio = () => { if (img.naturalWidth) wrap.style.setProperty('--ar', (img.naturalWidth / img.naturalHeight).toFixed(4)); };
+  img.addEventListener('load', setRatio);
+  setRatio();
   const pins = new Map();
   const withPos = labels.filter((l) => l.x != null && l.y != null);
   if (withPos.length) {
@@ -62,9 +66,8 @@ function lightboxWithPins(wrap) {
   const el = document.getElementById('lightbox');
   el.innerHTML = '';
   const clone = wrap.cloneNode(true);
-  clone.style.cssText = 'max-width:min(96vw,1600px);width:100%;cursor:zoom-out;box-shadow:none;background:transparent';
-  const img = clone.querySelector('img');
-  img.style.maxHeight = '92vh';
+  const ar = wrap.style.getPropertyValue('--ar') || '100';
+  clone.style.cssText = `--ar:${ar};max-width:min(96vw,1600px,calc(92vh * ${ar}));width:100%;margin:0;cursor:zoom-out;box-shadow:none;background:transparent`;
   el.append(clone);
   el.hidden = false;
   el.onclick = () => (el.hidden = true);
