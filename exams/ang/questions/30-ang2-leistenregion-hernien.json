@@ -1,0 +1,2813 @@
+{
+ "chapter": "ANG 2 – Regio inguinalis, Canalis inguinalis und Hernien",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2i-regio-definition",
+   "type": "single",
+   "question": "Was ist die Regio inguinalis?",
+   "options": [
+    {
+     "text": "Der Übergang zwischen vorderer Bauchwand und Oberschenkel",
+     "correct": true
+    },
+    {
+     "text": "Der Übergang zwischen Thorax und Abdomen"
+    },
+    {
+     "text": "Die Region um den Umbilicus"
+    },
+    {
+     "text": "Die Region zwischen den beiden Tubercula pubica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 113"
+  },
+  {
+   "id": "a2i-regio-begrenzung",
+   "type": "matching",
+   "question": "Wodurch wird die Leistenregion begrenzt bzw. unterteilt?",
+   "pairs": [
+    {
+     "left": "nach dorsal",
+     "right": "Rand des Os ilium und des Os pubis"
+    },
+    {
+     "left": "nach ventral",
+     "right": "Lig. inguinale"
+    },
+    {
+     "left": "Unterteilung",
+     "right": "Arcus iliopectineus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 113"
+  },
+  {
+   "id": "a2i-lig-inguinale-verlauf",
+   "type": "single",
+   "question": "Zwischen welchen Knochenpunkten spannt sich das **Lig. inguinale** aus?",
+   "options": [
+    {
+     "text": "Spina iliaca anterior superior und Tuberculum pubicum",
+     "correct": true
+    },
+    {
+     "text": "Spina iliaca anterior inferior und Symphysis pubica"
+    },
+    {
+     "text": "Spina iliaca anterior superior und Eminentia iliopubica"
+    },
+    {
+     "text": "Crista iliaca und Tuber ischiadicum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 113"
+  },
+  {
+   "id": "a2i-lig-inguinale-funktion",
+   "type": "single",
+   "question": "Welche Bedeutung hat das Lig. inguinale für die Bauchmuskeln?",
+   "options": [
+    {
+     "text": "Es ist Ansatzstelle für Bauchmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Es trennt M. rectus abdominis und M. pyramidalis"
+    },
+    {
+     "text": "Es bildet die Linea alba"
+    },
+    {
+     "text": "Es begrenzt die Linea arcuata"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 113"
+  },
+  {
+   "id": "a2i-arcus-iliopectineus",
+   "type": "single",
+   "question": "Was ist der **Arcus iliopectineus**?",
+   "options": [
+    {
+     "text": "Ein bogenförmiges Band (Verstärkung der Faszie des M. iliopsoas) zwischen Lig. inguinale und Eminentia iliopubica",
+     "correct": true
+    },
+    {
+     "text": "Ein Band zwischen Pecten ossis pubis und Lig. inguinale",
+     "explain": "Das ist das Lig. lacunare."
+    },
+    {
+     "text": "Eine Abspaltung des Lig. inguinale zum Tuberculum pubicum",
+     "explain": "Das ist das Lig. reflexum."
+    },
+    {
+     "text": "Ein Verstärkungszug der Fascia transversalis",
+     "explain": "Das ist das Lig. interfoveolare."
+    }
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 113"
+  },
+  {
+   "id": "a2i-durchtrittsraeume",
+   "type": "multiple",
+   "question": "Welche Durchtrittsräume liegen in der Regio inguinalis?",
+   "options": [
+    {
+     "text": "Lacuna musculorum",
+     "correct": true
+    },
+    {
+     "text": "Lacuna vasorum",
+     "correct": true
+    },
+    {
+     "text": "Canalis inguinalis",
+     "correct": true
+    },
+    {
+     "text": "Canalis obturatorius"
+    },
+    {
+     "text": "Hiatus aorticus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 113"
+  },
+  {
+   "id": "a2i-durchtritt-lage",
+   "type": "matching",
+   "question": "Wo liegen die Durchtrittsräume bezogen auf das Lig. inguinale?",
+   "pairs": [
+    {
+     "left": "Lacuna musculorum und Lacuna vasorum",
+     "right": "kaudal bzw. dorsal des Lig. inguinale"
+    },
+    {
+     "left": "Canalis inguinalis",
+     "right": "kranial des Lig. inguinale"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-lacunae-trennung",
+   "type": "single",
+   "question": "Welche Struktur trennt die Lacuna musculorum von der Lacuna vasorum?",
+   "options": [
+    {
+     "text": "Arcus iliopectineus",
+     "correct": true
+    },
+    {
+     "text": "Lig. lacunare"
+    },
+    {
+     "text": "Lig. inguinale"
+    },
+    {
+     "text": "Septum femorale"
+    }
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-lacuna-musculorum-inhalt",
+   "type": "multiple",
+   "question": "Welche Strukturen ziehen durch die **Lacuna musculorum**?",
+   "options": [
+    {
+     "text": "M. iliopsoas",
+     "correct": true
+    },
+    {
+     "text": "N. femoralis",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus femoris lateralis",
+     "correct": true
+    },
+    {
+     "text": "A. femoralis"
+    },
+    {
+     "text": "V. femoralis"
+    },
+    {
+     "text": "R. femoralis des N. genitofemoralis",
+     "explain": "Er zieht durch die Lacuna vasorum."
+    }
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-lacuna-vasorum-inhalt",
+   "type": "multiple",
+   "question": "Welche Strukturen ziehen durch die **Lacuna vasorum**?",
+   "options": [
+    {
+     "text": "A. femoralis",
+     "correct": true
+    },
+    {
+     "text": "V. femoralis",
+     "correct": true
+    },
+    {
+     "text": "R. femoralis des N. genitofemoralis",
+     "correct": true
+    },
+    {
+     "text": "Lymphgefäße und Rosenmüller-Lymphknoten",
+     "correct": true
+    },
+    {
+     "text": "N. femoralis",
+     "explain": "Er zieht durch die Lacuna musculorum."
+    },
+    {
+     "text": "M. iliopsoas"
+    },
+    {
+     "text": "N. cutaneus femoris lateralis"
+    }
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-lacunae-zuordnung",
+   "type": "matching",
+   "question": "Ordne die Strukturen der richtigen Lacuna zu.",
+   "pairs": [
+    {
+     "left": "N. femoralis",
+     "right": "Lacuna musculorum (lateral der Gefäße)"
+    },
+    {
+     "left": "A. femoralis",
+     "right": "Lacuna vasorum (lateral der Vene)"
+    },
+    {
+     "left": "Anulus femoralis",
+     "right": "Lacuna vasorum (medialer Teil)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-anulus-femoralis",
+   "type": "single",
+   "question": "Wo liegt der **Anulus femoralis**?",
+   "options": [
+    {
+     "text": "Im medialen Teil der Lacuna vasorum zwischen V. femoralis und Lig. lacunare",
+     "correct": true
+    },
+    {
+     "text": "Im lateralen Teil der Lacuna musculorum neben dem N. cutaneus femoris lateralis"
+    },
+    {
+     "text": "Zwischen A. femoralis und V. femoralis"
+    },
+    {
+     "text": "Kranial des Lig. inguinale in der Fossa inguinalis medialis"
+    }
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-lig-lacunare",
+   "type": "single",
+   "question": "Was ist das **Lig. lacunare**?",
+   "options": [
+    {
+     "text": "Ein Band zwischen Pecten ossis pubis und Lig. inguinale",
+     "correct": true
+    },
+    {
+     "text": "Ein Band zwischen Lig. inguinale und Eminentia iliopubica",
+     "explain": "Das ist der Arcus iliopectineus."
+    },
+    {
+     "text": "Ein Verstärkungszug der Fascia transversalis"
+    },
+    {
+     "text": "Der obliterierte Urachus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-septum-femorale",
+   "type": "single",
+   "question": "Wodurch ist der Anulus femoralis verschlossen?",
+   "options": [
+    {
+     "text": "Septum femorale",
+     "correct": true
+    },
+    {
+     "text": "Fascia lata"
+    },
+    {
+     "text": "Lig. reflexum"
+    },
+    {
+     "text": "Peritoneum parietale allein"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-rosenmueller",
+   "type": "single",
+   "question": "Wo liegt der Rosenmüller-Lymphknoten?",
+   "options": [
+    {
+     "text": "Im Anulus femoralis (medialer Teil der Lacuna vasorum)",
+     "correct": true
+    },
+    {
+     "text": "In der Lacuna musculorum"
+    },
+    {
+     "text": "Im Canalis inguinalis"
+    },
+    {
+     "text": "Im Anulus inguinalis superficialis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-lacunae-reihenfolge",
+   "type": "order",
+   "question": "Ordne die Strukturen unter dem Lig. inguinale von lateral nach medial.",
+   "items": [
+    "N. cutaneus femoris lateralis",
+    "M. iliopsoas mit N. femoralis",
+    "Arcus iliopectineus",
+    "A. femoralis",
+    "V. femoralis",
+    "Anulus femoralis",
+    "Lig. lacunare"
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-bild-lacunae-1",
+   "type": "image",
+   "question": "Lacuna musculorum und Lacuna vasorum: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.6,
+     "y": 5.5,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 8.5,
+     "y": 28.7,
+     "answer": "Lacuna musculorum"
+    },
+    {
+     "n": 3,
+     "x": 78.7,
+     "y": 41.0,
+     "answer": "Anulus inguinalis superficialis, Crus mediale"
+    },
+    {
+     "n": 4,
+     "x": 78.7,
+     "y": 64.1,
+     "answer": "Symphysis pubica"
+    },
+    {
+     "n": 5,
+     "x": 66.9,
+     "y": 94.9,
+     "answer": "Tuber ischiadicum"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "N. obturatorius",
+    "N. cutaneus femoris lateralis"
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-bild-lacunae-2",
+   "type": "image",
+   "question": "Lacuna musculorum und Lacuna vasorum: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.4,
+     "y": 11.3,
+     "answer": "N. cutaneus femoris lateralis"
+    },
+    {
+     "n": 2,
+     "x": 29.1,
+     "y": 30.5,
+     "answer": "M. iliacus"
+    },
+    {
+     "n": 3,
+     "x": 92.5,
+     "y": 43.4,
+     "answer": "Anulus inguinalis superficialis"
+    },
+    {
+     "n": 4,
+     "x": 78.7,
+     "y": 50.0,
+     "answer": "Lig. reflexum"
+    },
+    {
+     "n": 5,
+     "x": 39.4,
+     "y": 70.3,
+     "answer": "A. und V. femoralis"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "N. obturatorius",
+    "Aponeurosis m. obliqui externi abdominis"
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-bild-lacunae-3",
+   "type": "image",
+   "question": "Lacuna musculorum und Lacuna vasorum: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.7,
+     "y": 14.2,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 2,
+     "x": 17.5,
+     "y": 33.0,
+     "answer": "M. iliopsoas"
+    },
+    {
+     "n": 3,
+     "x": 32.6,
+     "y": 45.0,
+     "answer": "Bursa iliopectinea"
+    },
+    {
+     "n": 4,
+     "x": 78.7,
+     "y": 54.5,
+     "answer": "Anulus femoralis"
+    },
+    {
+     "n": 5,
+     "x": 32.6,
+     "y": 54.8,
+     "answer": "Fossa acetabuli"
+    },
+    {
+     "n": 6,
+     "x": 21.5,
+     "y": 70.5,
+     "answer": "Lacuna vasorum"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "N. obturatorius",
+    "Lig. inguinale"
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-bild-lacunae-4",
+   "type": "image",
+   "question": "Lacuna musculorum und Lacuna vasorum: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.4,
+     "y": 17.4,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 2,
+     "x": 78.7,
+     "y": 34.1,
+     "answer": "Fibrae intercrurales"
+    },
+    {
+     "n": 3,
+     "x": 78.7,
+     "y": 45.1,
+     "answer": "Anulus inguinalis superficialis, Crus laterale"
+    },
+    {
+     "n": 4,
+     "x": 78.7,
+     "y": 59.4,
+     "answer": "Lig. lacunare"
+    },
+    {
+     "n": 5,
+     "x": 39.4,
+     "y": 75.9,
+     "answer": "Rosenmüller-Lymphknoten"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "N. obturatorius",
+    "N. femoralis"
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-bild-lacunae-5",
+   "type": "image",
+   "question": "Lacuna musculorum und Lacuna vasorum: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.5,
+     "y": 24.4,
+     "answer": "N. femoralis"
+    },
+    {
+     "n": 2,
+     "x": 33.1,
+     "y": 35.4,
+     "answer": "M. psoas major"
+    },
+    {
+     "n": 3,
+     "x": 32.6,
+     "y": 49.8,
+     "answer": "Arcus iliopectineus"
+    },
+    {
+     "n": 4,
+     "x": 39.4,
+     "y": 61.0,
+     "answer": "N. genitofemoralis, R. femoralis"
+    },
+    {
+     "n": 5,
+     "x": 72.9,
+     "y": 79.3,
+     "answer": "Spina ischiadica"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "N. obturatorius",
+    "Lacuna musculorum"
+   ],
+   "image": "images/lacunae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 114"
+  },
+  {
+   "id": "a2i-innerste-schicht",
+   "type": "matching",
+   "question": "Was bildet die innerste muskulöse Schicht der ventrolateralen Bauchwand?",
+   "pairs": [
+    {
+     "left": "lateral",
+     "right": "M. transversus abdominis"
+    },
+    {
+     "left": "medial, kranial der Linea arcuata",
+     "right": "Lamina posterior der Vagina musculi recti abdominis"
+    },
+    {
+     "left": "medial, kaudal der Linea arcuata",
+     "right": "M. rectus abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 115"
+  },
+  {
+   "id": "a2i-schichten-innen",
+   "type": "order",
+   "question": "Ordne die Schichten, die der innersten Muskelschicht der Bauchwand nach innen folgen.",
+   "items": [
+    "Fascia transversalis",
+    "Extraperitoneales Binde- und Fettgewebe",
+    "Peritoneum parietale"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 115"
+  },
+  {
+   "id": "a2i-falten-entstehung",
+   "type": "single",
+   "question": "Wie entstehen die Falten an der Innenseite der vorderen Bauchwand?",
+   "options": [
+    {
+     "text": "Strukturen, die im extraperitonealen Gewebe verlaufen, werfen das Peritoneum parietale auf",
+     "correct": true
+    },
+    {
+     "text": "Der M. rectus abdominis wölbt die Rektusscheide vor"
+    },
+    {
+     "text": "Die Intersectiones tendineae ziehen das Peritoneum ein"
+    },
+    {
+     "text": "Die Linea arcuata schneidet in das Peritoneum ein"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 115"
+  },
+  {
+   "id": "a2i-gruben-bedeutung",
+   "type": "single",
+   "question": "Welche Bedeutung haben die Gruben zwischen den Peritonealfalten?",
+   "options": [
+    {
+     "text": "Sie sind zum Teil Schwachstellen, zum Teil Öffnungen der Bauchwand für den Durchtritt von Strukturen",
+     "correct": true
+    },
+    {
+     "text": "Sie dienen dem Ursprung des M. transversus abdominis"
+    },
+    {
+     "text": "Sie enthalten die Nll. lumbales"
+    },
+    {
+     "text": "Sie sind ohne Bedeutung"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 115"
+  },
+  {
+   "id": "a2i-bild-innenrelief-1",
+   "type": "image",
+   "question": "Vordere Bauchwand von innen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.8,
+     "y": 9.4,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 2,
+     "x": 84.6,
+     "y": 20.1,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 12.7,
+     "y": 32.4,
+     "answer": "Aponeurosis m. transversi abdominis"
+    },
+    {
+     "n": 4,
+     "x": 12.6,
+     "y": 43.0,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 12.7,
+     "y": 50.9,
+     "answer": "Linea arcuata"
+    },
+    {
+     "n": 6,
+     "x": 84.0,
+     "y": 66.7,
+     "answer": "M. iliacus"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Lig. inguinale",
+    "Peritoneum parietale"
+   ],
+   "image": "images/innenrelief-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 115"
+  },
+  {
+   "id": "a2i-bild-innenrelief-2",
+   "type": "image",
+   "question": "Vordere Bauchwand von innen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.0,
+     "y": 9.4,
+     "answer": "Peritoneum parietale"
+    },
+    {
+     "n": 2,
+     "x": 84.3,
+     "y": 27.9,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 84.7,
+     "y": 35.9,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 84.6,
+     "y": 43.8,
+     "answer": "Umbilicus"
+    },
+    {
+     "n": 5,
+     "x": 84.6,
+     "y": 54.6,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 6,
+     "x": 12.8,
+     "y": 70.0,
+     "answer": "M. rectus abdominis"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Lig. inguinale",
+    "M. obliquus externus abdominis"
+   ],
+   "image": "images/innenrelief-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 115"
+  },
+  {
+   "id": "a2i-falten-anzahl",
+   "type": "single",
+   "question": "Wie viele Peritonealfalten und Vertiefungen gibt es an der Innenseite der vorderen Bauchwand?",
+   "options": [
+    {
+     "text": "5 Falten und 6 Vertiefungen",
+     "correct": true
+    },
+    {
+     "text": "3 Falten und 4 Vertiefungen"
+    },
+    {
+     "text": "6 Falten und 5 Vertiefungen"
+    },
+    {
+     "text": "4 Falten und 3 Vertiefungen"
+    }
+   ],
+   "explanation": "Die Plica umbilicalis mediana ist unpaar, die Plicae umbilicales mediales und laterales sind paarig. Daraus ergeben sich je Seite 3 Gruben.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-falten-inhalt",
+   "type": "matching",
+   "question": "Wodurch werden die Peritonealfalten aufgeworfen?",
+   "pairs": [
+    {
+     "left": "Plica umbilicalis mediana",
+     "right": "Lig. umbilicale medianum (obliterierter Urachus)"
+    },
+    {
+     "left": "Plica umbilicalis medialis",
+     "right": "Lig. umbilicale mediale (obliterierte A. umbilicalis)"
+    },
+    {
+     "left": "Plica umbilicalis lateralis",
+     "right": "Vasa epigastrica inferiora und Lig. interfoveolare"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-falten-bild",
+   "type": "matching",
+   "question": "Ordne den Buchstaben im Bild die Falten zu.",
+   "pairs": [
+    {
+     "left": "a",
+     "right": "Plica umbilicalis mediana"
+    },
+    {
+     "left": "b",
+     "right": "Plica umbilicalis medialis"
+    },
+    {
+     "left": "c",
+     "right": "Plica umbilicalis lateralis"
+    }
+   ],
+   "image": "images/innenrelief-falten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-gruben-bild",
+   "type": "matching",
+   "question": "Ordne den Zahlen im Bild die Gruben zu.",
+   "pairs": [
+    {
+     "left": "1",
+     "right": "Fossa supravesicalis"
+    },
+    {
+     "left": "2",
+     "right": "Fossa inguinalis medialis"
+    },
+    {
+     "left": "3",
+     "right": "Fossa inguinalis lateralis"
+    }
+   ],
+   "image": "images/innenrelief-falten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-urachus",
+   "type": "single",
+   "question": "Was ist der Urachus?",
+   "options": [
+    {
+     "text": "Der Urharngang, der im Embryo Harnblase und Nabel verbindet",
+     "correct": true
+    },
+    {
+     "text": "Die Nabelarterie des Embryos"
+    },
+    {
+     "text": "Ein Verstärkungszug der Fascia transversalis"
+    },
+    {
+     "text": "Die embryonale Verbindung zwischen Darm und Dottersack"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-a-umbilicalis",
+   "type": "single",
+   "question": "Welche Aufgabe hat die A. umbilicalis im Embryo, die später zum Lig. umbilicale mediale obliteriert?",
+   "options": [
+    {
+     "text": "Sie leitet sauerstoffarmes Blut zur Plazenta",
+     "correct": true
+    },
+    {
+     "text": "Sie leitet sauerstoffreiches Blut zur Leber"
+    },
+    {
+     "text": "Sie verbindet Harnblase und Nabel"
+    },
+    {
+     "text": "Sie versorgt die Rektusscheide"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-plica-mediana-verlauf",
+   "type": "single",
+   "question": "Wie verläuft die Plica umbilicalis mediana?",
+   "options": [
+    {
+     "text": "Vom Dach der Harnblase zum Umbilicus",
+     "correct": true
+    },
+    {
+     "text": "Von der A. iliaca externa nach kranial und medial in die Rektusscheide"
+    },
+    {
+     "text": "Vom Lig. inguinale zum Proc. xiphoideus"
+    },
+    {
+     "text": "Von der Symphysis pubica zur Spina iliaca anterior superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-plica-lateralis-verlauf",
+   "type": "single",
+   "question": "Wie verläuft die Plica umbilicalis lateralis?",
+   "options": [
+    {
+     "text": "Von der A. iliaca externa nach kranial und medial in die Rektusscheide",
+     "correct": true
+    },
+    {
+     "text": "Vom Dach der Harnblase zum Umbilicus"
+    },
+    {
+     "text": "Lateral neben der Plica mediana bis zum Umbilicus",
+     "explain": "Das ist die Plica umbilicalis medialis."
+    },
+    {
+     "text": "Entlang des Lig. inguinale zum Tuberculum pubicum"
+    }
+   ],
+   "explanation": "Trotz ihres Namens erreicht sie den Umbilicus nicht. Sie enthält die Vasa epigastrica inferiora.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-lig-interfoveolare",
+   "type": "single",
+   "question": "Was ist das **Lig. interfoveolare**?",
+   "options": [
+    {
+     "text": "Ein Verstärkungszug der Fascia transversalis",
+     "correct": true
+    },
+    {
+     "text": "Die obliterierte A. umbilicalis"
+    },
+    {
+     "text": "Eine Abspaltung des Lig. inguinale"
+    },
+    {
+     "text": "Ein Band zwischen Pecten ossis pubis und Lig. inguinale"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-gruben-lage",
+   "type": "matching",
+   "question": "Zwischen welchen Falten liegen die Gruben?",
+   "pairs": [
+    {
+     "left": "Fossa supravesicalis",
+     "right": "zwischen Plica umbilicalis mediana und medialis"
+    },
+    {
+     "left": "Fossa inguinalis medialis",
+     "right": "zwischen Plica umbilicalis medialis und lateralis"
+    },
+    {
+     "left": "Fossa inguinalis lateralis",
+     "right": "lateral der Plica umbilicalis lateralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-hesselbach",
+   "type": "single",
+   "question": "Was ist das **Hesselbach-Dreieck**?",
+   "options": [
+    {
+     "text": "Eine muskelfreie Stelle in der Fossa inguinalis medialis, die nur von Fascia transversalis bedeckt ist",
+     "correct": true
+    },
+    {
+     "text": "Die Öffnung in der Externusaponeurose"
+    },
+    {
+     "text": "Der mediale Teil der Lacuna vasorum"
+    },
+    {
+     "text": "Die Grube lateral der Plica umbilicalis lateralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-fossa-lateralis-anulus",
+   "type": "single",
+   "question": "Welcher Struktur entspricht die Lage der Fossa inguinalis lateralis?",
+   "options": [
+    {
+     "text": "Anulus inguinalis profundus",
+     "correct": true
+    },
+    {
+     "text": "Anulus inguinalis superficialis"
+    },
+    {
+     "text": "Anulus femoralis"
+    },
+    {
+     "text": "Hiatus saphenus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-falten-reihenfolge",
+   "type": "order",
+   "question": "Ordne Falten und Gruben einer Seite von medial nach lateral.",
+   "items": [
+    "Plica umbilicalis mediana",
+    "Fossa supravesicalis",
+    "Plica umbilicalis medialis",
+    "Fossa inguinalis medialis",
+    "Plica umbilicalis lateralis",
+    "Fossa inguinalis lateralis"
+   ],
+   "image": "images/innenrelief-falten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-bild-falten-1",
+   "type": "image",
+   "question": "Innenrelief der vorderen Bauchwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 85.4,
+     "y": 4.0,
+     "answer": "Lig. teres hepatis, Vv. paraumbilicales"
+    },
+    {
+     "n": 2,
+     "x": 85.6,
+     "y": 27.8,
+     "answer": "Plica umbilicalis mediana"
+    },
+    {
+     "n": 3,
+     "x": 12.8,
+     "y": 40.3,
+     "answer": "Vasa epigastrica inferiora"
+    },
+    {
+     "n": 4,
+     "x": 14.6,
+     "y": 54.5,
+     "answer": "A. und V. testicularis"
+    },
+    {
+     "n": 5,
+     "x": 16.6,
+     "y": 66.2,
+     "answer": "A. und V. iliaca externa"
+    },
+    {
+     "n": 6,
+     "x": 16.3,
+     "y": 76.3,
+     "answer": "R. obturatorius (A. corona mortis)"
+    }
+   ],
+   "distractors": [
+    "Lig. inguinale",
+    "Anulus femoralis",
+    "Fascia transversalis"
+   ],
+   "image": "images/innenrelief-falten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-bild-falten-2",
+   "type": "image",
+   "question": "Innenrelief der vorderen Bauchwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.8,
+     "y": 11.8,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 2,
+     "x": 12.7,
+     "y": 30.7,
+     "answer": "Linea arcuata"
+    },
+    {
+     "n": 3,
+     "x": 85.6,
+     "y": 43.2,
+     "answer": "Plica umbilicalis lateralis"
+    },
+    {
+     "n": 4,
+     "x": 81.8,
+     "y": 55.2,
+     "answer": "Fossa inguinalis lateralis (Anulus inguinalis profundus)"
+    },
+    {
+     "n": 5,
+     "x": 81.8,
+     "y": 67.3,
+     "answer": "Fossa inguinalis medialis (Hesselbach-Dreieck)"
+    },
+    {
+     "n": 6,
+     "x": 81.5,
+     "y": 80.6,
+     "answer": "Vesica urinaria"
+    }
+   ],
+   "distractors": [
+    "Lig. inguinale",
+    "Anulus femoralis",
+    "Umbilicus"
+   ],
+   "image": "images/innenrelief-falten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-bild-falten-3",
+   "type": "image",
+   "question": "Innenrelief der vorderen Bauchwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 85.7,
+     "y": 19.6,
+     "answer": "Umbilicus"
+    },
+    {
+     "n": 2,
+     "x": 12.7,
+     "y": 35.0,
+     "answer": "M. rectus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 12.7,
+     "y": 47.4,
+     "answer": "Vasa circumflexa ilium profunda"
+    },
+    {
+     "n": 4,
+     "x": 16.6,
+     "y": 59.0,
+     "answer": "A. und V. ductus deferentis"
+    },
+    {
+     "n": 5,
+     "x": 16.4,
+     "y": 71.0,
+     "answer": "Ductus deferens"
+    },
+    {
+     "n": 6,
+     "x": 16.3,
+     "y": 84.3,
+     "answer": "N. obturatorius, A. und V. obturatoria"
+    }
+   ],
+   "distractors": [
+    "Lig. inguinale",
+    "Anulus femoralis",
+    "Vagina m. recti abdominis, Lamina posterior"
+   ],
+   "image": "images/innenrelief-falten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-bild-falten-4",
+   "type": "image",
+   "question": "Innenrelief der vorderen Bauchwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.7,
+     "y": 24.0,
+     "answer": "Vagina m. recti abdominis, Lamina posterior"
+    },
+    {
+     "n": 2,
+     "x": 85.5,
+     "y": 35.7,
+     "answer": "Plica umbilicalis medialis"
+    },
+    {
+     "n": 3,
+     "x": 83.3,
+     "y": 50.6,
+     "answer": "M. iliacus"
+    },
+    {
+     "n": 4,
+     "x": 81.8,
+     "y": 62.5,
+     "answer": "M. psoas major"
+    },
+    {
+     "n": 5,
+     "x": 81.7,
+     "y": 75.1,
+     "answer": "Fossa supravesicalis"
+    },
+    {
+     "n": 6,
+     "x": 81.4,
+     "y": 86.3,
+     "answer": "Prostata"
+    }
+   ],
+   "distractors": [
+    "Lig. inguinale",
+    "Anulus femoralis",
+    "Plica umbilicalis mediana"
+   ],
+   "image": "images/innenrelief-falten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 116"
+  },
+  {
+   "id": "a2i-ci-verlauf",
+   "type": "single",
+   "question": "Wie verläuft der **Canalis inguinalis** durch die vordere Bauchwand?",
+   "options": [
+    {
+     "text": "Schräg von dorsal, lateral und kranial nach ventral, medial und kaudal",
+     "correct": true
+    },
+    {
+     "text": "Schräg von ventral, medial und kranial nach dorsal, lateral und kaudal"
+    },
+    {
+     "text": "Senkrecht von kranial nach kaudal"
+    },
+    {
+     "text": "Horizontal von lateral nach medial"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-ci-laenge",
+   "type": "single",
+   "question": "Wie lang ist der Canalis inguinalis?",
+   "options": [
+    {
+     "text": "Beim Mann 4 bis 6 cm, bei der Frau kürzer",
+     "correct": true
+    },
+    {
+     "text": "Beim Mann 1 bis 2 cm, bei der Frau länger"
+    },
+    {
+     "text": "Bei beiden Geschlechtern 10 cm"
+    },
+    {
+     "text": "Bei der Frau 4 bis 6 cm, beim Mann kürzer"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-ci-oeffnungen",
+   "type": "matching",
+   "question": "Ordne den Öffnungen des Canalis inguinalis ihre Lage zu.",
+   "pairs": [
+    {
+     "left": "Anulus inguinalis profundus (innerer Leistenring)",
+     "right": "im Bereich der Fossa inguinalis lateralis"
+    },
+    {
+     "left": "Anulus inguinalis superficialis (äußerer Leistenring)",
+     "right": "Öffnung innerhalb der Aponeurosis m. obliqui externi abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-anulus-profundus-begrenzung",
+   "type": "multiple",
+   "question": "Wodurch wird der Anulus inguinalis profundus begrenzt?",
+   "options": [
+    {
+     "text": "Lig. inguinale",
+     "correct": true
+    },
+    {
+     "text": "Lig. interfoveolare",
+     "correct": true
+    },
+    {
+     "text": "Plica umbilicalis lateralis",
+     "correct": true
+    },
+    {
+     "text": "Crus mediale und Crus laterale",
+     "explain": "Sie begrenzen den Anulus inguinalis superficialis."
+    },
+    {
+     "text": "Lig. lacunare"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-anulus-profundus-verschluss",
+   "type": "single",
+   "question": "Womit ist der Anulus inguinalis profundus verschlossen?",
+   "options": [
+    {
+     "text": "Mit Fascia transversalis und Peritoneum",
+     "correct": true
+    },
+    {
+     "text": "Mit dem Septum femorale"
+    },
+    {
+     "text": "Mit Fibrae intercrurales"
+    },
+    {
+     "text": "Mit der Aponeurosis m. obliqui externi abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-anulus-superficialis-bau",
+   "type": "multiple",
+   "question": "Welche Strukturen begrenzen den Anulus inguinalis superficialis?",
+   "options": [
+    {
+     "text": "Crus mediale",
+     "correct": true
+    },
+    {
+     "text": "Crus laterale",
+     "correct": true
+    },
+    {
+     "text": "Fibrae intercrurales",
+     "correct": true
+    },
+    {
+     "text": "Lig. reflexum (Boden)",
+     "correct": true
+    },
+    {
+     "text": "Lig. interfoveolare"
+    },
+    {
+     "text": "Arcus iliopectineus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-lig-reflexum",
+   "type": "single",
+   "question": "Was ist das **Lig. reflexum**?",
+   "options": [
+    {
+     "text": "Eine Abspaltung des Lig. inguinale von der Externusaponeurose zum Tuberculum pubicum und Lig. lacunare",
+     "correct": true
+    },
+    {
+     "text": "Ein Verstärkungszug der Fascia transversalis"
+    },
+    {
+     "text": "Die obliterierte A. umbilicalis"
+    },
+    {
+     "text": "Ein Band zwischen Lig. inguinale und Eminentia iliopubica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-ci-waende",
+   "type": "matching",
+   "question": "Ordne den Wänden des Canalis inguinalis ihre Strukturen zu.",
+   "pairs": [
+    {
+     "left": "Boden",
+     "right": "Lig. inguinale und Lig. reflexum"
+    },
+    {
+     "left": "Dach",
+     "right": "M. obliquus internus abdominis und M. transversus abdominis"
+    },
+    {
+     "left": "Vorderwand",
+     "right": "Aponeurosis m. obliqui externi abdominis mit Crus mediale, Crus laterale und Fibrae intercrurales"
+    },
+    {
+     "left": "Hinterwand",
+     "right": "Fascia transversalis und Peritoneum"
+    }
+   ],
+   "image": "images/canalis-inguinalis-sagittal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-ci-dach",
+   "type": "single",
+   "question": "Welche Muskeln bilden das Dach des Canalis inguinalis?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis und M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis und M. rectus abdominis"
+    },
+    {
+     "text": "M. rectus abdominis und M. pyramidalis"
+    },
+    {
+     "text": "M. iliopsoas und M. pectineus"
+    }
+   ],
+   "image": "images/canalis-inguinalis-sagittal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-ci-hinterwand",
+   "type": "single",
+   "question": "Was bildet die Hinterwand des Canalis inguinalis?",
+   "options": [
+    {
+     "text": "Fascia transversalis und Peritoneum",
+     "correct": true
+    },
+    {
+     "text": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "text": "Lig. inguinale und Lig. reflexum"
+    },
+    {
+     "text": "M. obliquus internus abdominis"
+    }
+   ],
+   "explanation": "Die Hinterwand ist die schwächste Wand. Im Hesselbach-Dreieck besteht sie nur aus Fascia transversalis und Peritoneum, dort treten direkte Leistenhernien aus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-ci-vorderwand",
+   "type": "single",
+   "question": "Was bildet die Vorderwand des Canalis inguinalis?",
+   "options": [
+    {
+     "text": "Aponeurosis m. obliqui externi abdominis",
+     "correct": true
+    },
+    {
+     "text": "Fascia transversalis"
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "Lig. reflexum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-bild-ci-sagittal-1",
+   "type": "image",
+   "question": "Sagittalschnitt durch den Canalis inguinalis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 40.3,
+     "y": 10.1,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 72.7,
+     "y": 29.0,
+     "answer": "Peritoneum parietale"
+    },
+    {
+     "n": 3,
+     "x": 75.9,
+     "y": 50.0,
+     "answer": "Tela subserosa"
+    },
+    {
+     "n": 4,
+     "x": 32.8,
+     "y": 65.0,
+     "answer": "Funiculus spermaticus"
+    },
+    {
+     "n": 5,
+     "x": 36.0,
+     "y": 74.8,
+     "answer": "Lig. inguinale"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "M. rectus abdominis",
+    "M. transversus abdominis"
+   ],
+   "image": "images/canalis-inguinalis-sagittal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-bild-ci-sagittal-2",
+   "type": "image",
+   "question": "Sagittalschnitt durch den Canalis inguinalis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.8,
+     "y": 17.7,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 76.5,
+     "y": 40.1,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 3,
+     "x": 81.9,
+     "y": 56.7,
+     "answer": "Lig. pectineum (Cooper-Band)"
+    },
+    {
+     "n": 4,
+     "x": 81.9,
+     "y": 66.7,
+     "answer": "Lig. lacunare"
+    },
+    {
+     "n": 5,
+     "x": 72.2,
+     "y": 89.6,
+     "answer": "M. pectineus"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "M. rectus abdominis",
+    "Fascia abdominis superficialis"
+   ],
+   "image": "images/canalis-inguinalis-sagittal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-bild-ci-sagittal-3",
+   "type": "image",
+   "question": "Sagittalschnitt durch den Canalis inguinalis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.5,
+     "y": 27.7,
+     "answer": "Fascia abdominis superficialis"
+    },
+    {
+     "n": 2,
+     "x": 25.6,
+     "y": 42.7,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 3,
+     "x": 28.1,
+     "y": 57.4,
+     "answer": "N. ilioinguinalis"
+    },
+    {
+     "n": 4,
+     "x": 81.8,
+     "y": 73.2,
+     "answer": "R. superior ossis pubis"
+    },
+    {
+     "n": 5,
+     "x": 36.1,
+     "y": 94.3,
+     "answer": "Fascia lata"
+    }
+   ],
+   "distractors": [
+    "Lig. interfoveolare",
+    "M. rectus abdominis",
+    "Peritoneum parietale"
+   ],
+   "image": "images/canalis-inguinalis-sagittal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 117"
+  },
+  {
+   "id": "a2i-ci-inhalt-mann",
+   "type": "multiple",
+   "question": "Was enthält der Canalis inguinalis beim **Mann**?",
+   "options": [
+    {
+     "text": "N. ilioinguinalis",
+     "correct": true
+    },
+    {
+     "text": "Funiculus spermaticus",
+     "correct": true
+    },
+    {
+     "text": "Lig. teres uteri"
+    },
+    {
+     "text": "N. femoralis"
+    },
+    {
+     "text": "A. und V. femoralis"
+    }
+   ],
+   "image": "images/leistenkanal-foto-mann.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-ci-inhalt-frau",
+   "type": "multiple",
+   "question": "Was enthält der Canalis inguinalis bei der **Frau**?",
+   "options": [
+    {
+     "text": "N. ilioinguinalis",
+     "correct": true
+    },
+    {
+     "text": "Lig. teres uteri",
+     "correct": true
+    },
+    {
+     "text": "Blutgefäße, Nerven und Lymphgefäße",
+     "correct": true
+    },
+    {
+     "text": "Ductus deferens"
+    },
+    {
+     "text": "Lig. umbilicale mediale"
+    }
+   ],
+   "image": "images/leistenkanal-foto-frau.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-funiculus-inhalt",
+   "type": "multiple",
+   "question": "Was enthält der **Funiculus spermaticus**?",
+   "options": [
+    {
+     "text": "Ductus deferens",
+     "correct": true
+    },
+    {
+     "text": "Blutgefäße, Nerven und Lymphgefäße",
+     "correct": true
+    },
+    {
+     "text": "M. cremaster",
+     "correct": true
+    },
+    {
+     "text": "Lig. teres uteri"
+    },
+    {
+     "text": "Urachus"
+    },
+    {
+     "text": "N. femoralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-ci-ziel",
+   "type": "matching",
+   "question": "Wohin zieht der Inhalt des Canalis inguinalis?",
+   "pairs": [
+    {
+     "left": "beim Mann",
+     "right": "zum Skrotum"
+    },
+    {
+     "left": "bei der Frau",
+     "right": "zu den Labia majora pudendi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-ci-nerv",
+   "type": "single",
+   "question": "Welcher Nerv zieht bei beiden Geschlechtern durch den Canalis inguinalis?",
+   "options": [
+    {
+     "text": "N. ilioinguinalis",
+     "correct": true
+    },
+    {
+     "text": "N. iliohypogastricus"
+    },
+    {
+     "text": "N. femoralis"
+    },
+    {
+     "text": "N. obturatorius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-bild-leistenkanal-a-1",
+   "type": "image",
+   "question": "Canalis inguinalis nach Spaltung der Externusaponeurose: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.0,
+     "y": 11.5,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 2,
+     "x": 83.2,
+     "y": 25.8,
+     "answer": "N. iliohypogastricus, R. cutaneus anterior"
+    },
+    {
+     "n": 3,
+     "x": 16.1,
+     "y": 48.9,
+     "answer": "N. ilioinguinalis"
+    },
+    {
+     "n": 4,
+     "x": 61.9,
+     "y": 76.8,
+     "answer": "Funiculus spermaticus mit M. cremaster und Fascia cremasterica"
+    }
+   ],
+   "distractors": [
+    "N. femoralis",
+    "Lig. teres uteri",
+    "M. obliquus internus abdominis"
+   ],
+   "image": "images/leistenkanal-a.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-bild-leistenkanal-a-2",
+   "type": "image",
+   "question": "Canalis inguinalis nach Spaltung der Externusaponeurose: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.3,
+     "y": 15.8,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 16.1,
+     "y": 32.9,
+     "answer": "N. genitofemoralis, R. genitalis"
+    },
+    {
+     "n": 3,
+     "x": 83.7,
+     "y": 49.8,
+     "answer": "Anulus inguinalis superficialis (aufgeschnitten)"
+    }
+   ],
+   "distractors": [
+    "N. femoralis",
+    "Lig. teres uteri",
+    "N. iliohypogastricus, R. cutaneus anterior"
+   ],
+   "image": "images/leistenkanal-a.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-bild-leistenkanal-b-1",
+   "type": "image",
+   "question": "Canalis inguinalis nach Durchtrennung des M. obliquus internus abdominis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.0,
+     "y": 9.9,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 82.0,
+     "y": 25.7,
+     "answer": "A. und V. epigastrica inferior, Lig. interfoveolare"
+    },
+    {
+     "n": 3,
+     "x": 17.7,
+     "y": 43.9,
+     "answer": "N. ilioinguinalis"
+    },
+    {
+     "n": 4,
+     "x": 17.7,
+     "y": 56.1,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 5,
+     "x": 59.5,
+     "y": 75.0,
+     "answer": "Funiculus spermaticus, Fascia spermatica interna"
+    }
+   ],
+   "distractors": [
+    "Anulus femoralis",
+    "N. genitofemoralis, R. femoralis",
+    "M. transversus abdominis"
+   ],
+   "image": "images/leistenkanal-b.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-bild-leistenkanal-b-2",
+   "type": "image",
+   "question": "Canalis inguinalis nach Durchtrennung des M. obliquus internus abdominis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.9,
+     "y": 16.3,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 17.9,
+     "y": 28.6,
+     "answer": "Anulus inguinalis profundus"
+    },
+    {
+     "n": 3,
+     "x": 82.1,
+     "y": 45.1,
+     "answer": "Hesselbach-Dreieck"
+    },
+    {
+     "n": 4,
+     "x": 82.3,
+     "y": 56.1,
+     "answer": "Lig. reflexum"
+    },
+    {
+     "n": 5,
+     "x": 33.9,
+     "y": 75.4,
+     "answer": "A. und V. femoralis"
+    }
+   ],
+   "distractors": [
+    "Anulus femoralis",
+    "N. genitofemoralis, R. femoralis",
+    "A. und V. epigastrica inferior, Lig. interfoveolare"
+   ],
+   "image": "images/leistenkanal-b.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 118"
+  },
+  {
+   "id": "a2i-loci-minoris",
+   "type": "single",
+   "question": "Was sind Loci minoris resistentiae der Bauchwand?",
+   "options": [
+    {
+     "text": "Schwachstellen im muskulo-aponeurotischen System der Bauchwand, die zu Herniationen führen können",
+     "correct": true
+    },
+    {
+     "text": "Die Ansatzstellen der Bauchmuskeln am Lig. inguinale"
+    },
+    {
+     "text": "Die Lymphknotenstationen der Leiste"
+    },
+    {
+     "text": "Die Durchtrittsstellen des Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 119"
+  },
+  {
+   "id": "a2i-hernie-definition",
+   "type": "single",
+   "question": "Was geschieht bei einer Hernie der Bauchwand?",
+   "options": [
+    {
+     "text": "Baucheingeweide treten mit ihrem Peritoneum durch die Bauchwand",
+     "correct": true
+    },
+    {
+     "text": "Die Bauchmuskeln reißen vom Lig. inguinale ab"
+    },
+    {
+     "text": "Das Peritoneum reißt ein, die Eingeweide liegen frei unter der Haut"
+    },
+    {
+     "text": "Die Haut stülpt sich in die Bauchhöhle ein"
+    }
+   ],
+   "image": "images/hernie-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 119"
+  },
+  {
+   "id": "a2i-hernie-begriffe",
+   "type": "matching",
+   "question": "Ordne die Begriffe der Hernie zu.",
+   "pairs": [
+    {
+     "left": "Bruchpforte",
+     "right": "Durchtrittsstelle, nach der eine Hernie benannt wird"
+    },
+    {
+     "left": "Bruchsack",
+     "right": "ausgestülptes Peritoneum, das die Eingeweide umgibt, variable Größe"
+    },
+    {
+     "left": "Bruchinhalt",
+     "right": "nahezu alle Strukturen des Bauchraums, häufig Omentum majus und Dünndarmkonvolut"
+    }
+   ],
+   "image": "images/hernie-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 119"
+  },
+  {
+   "id": "a2i-bruchinhalt-haeufig",
+   "type": "multiple",
+   "question": "Was ist häufiger Bruchinhalt?",
+   "options": [
+    {
+     "text": "Omentum majus",
+     "correct": true
+    },
+    {
+     "text": "Dünndarmkonvolut",
+     "correct": true
+    },
+    {
+     "text": "Niere"
+    },
+    {
+     "text": "Pankreas"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 119"
+  },
+  {
+   "id": "a2i-bruchpforten",
+   "type": "matching",
+   "question": "Welche Hernie tritt durch welche innere Bruchpforte?",
+   "pairs": [
+    {
+     "left": "Fossa supravesicalis",
+     "right": "Hernia supravesicalis"
+    },
+    {
+     "left": "Fossa inguinalis medialis (Hesselbach-Dreieck)",
+     "right": "Hernia inguinalis directa"
+    },
+    {
+     "left": "Fossa inguinalis lateralis (Anulus inguinalis profundus)",
+     "right": "Hernia inguinalis indirecta"
+    },
+    {
+     "left": "Lacuna vasorum (Anulus femoralis)",
+     "right": "Hernia femoralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 119"
+  },
+  {
+   "id": "a2i-bild-hernie-schema-1",
+   "type": "image",
+   "question": "Aufbau einer Hernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 33.2,
+     "y": 13.1,
+     "answer": "Cutis"
+    },
+    {
+     "n": 2,
+     "x": 77.3,
+     "y": 30.1,
+     "answer": "Darmschlingen"
+    },
+    {
+     "n": 3,
+     "x": 77.5,
+     "y": 52.1,
+     "answer": "Bruchpforte"
+    },
+    {
+     "n": 4,
+     "x": 77.2,
+     "y": 81.3,
+     "answer": "Peritoneum parietale"
+    },
+    {
+     "n": 5,
+     "x": 33.1,
+     "y": 90.9,
+     "answer": "Fascia transversalis"
+    }
+   ],
+   "distractors": [
+    "Aponeurosis m. obliqui externi abdominis",
+    "Subcutis",
+    "Bruchhüllen"
+   ],
+   "image": "images/hernie-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 119"
+  },
+  {
+   "id": "a2i-bild-hernie-schema-2",
+   "type": "image",
+   "question": "Aufbau einer Hernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 33.2,
+     "y": 22.7,
+     "answer": "Subcutis"
+    },
+    {
+     "n": 2,
+     "x": 13.0,
+     "y": 30.7,
+     "answer": "Bruchhüllen"
+    },
+    {
+     "n": 3,
+     "x": 15.3,
+     "y": 58.9,
+     "answer": "Bruchsack"
+    },
+    {
+     "n": 4,
+     "x": 13.2,
+     "y": 87.5,
+     "answer": "Bruchinhalt"
+    }
+   ],
+   "distractors": [
+    "Aponeurosis m. obliqui externi abdominis",
+    "Darmschlingen",
+    "Bruchpforte"
+   ],
+   "image": "images/hernie-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 119"
+  },
+  {
+   "id": "a2i-indirekt-merkmale",
+   "type": "multiple",
+   "question": "Was trifft auf die **indirekte** Leistenhernie zu?",
+   "options": [
+    {
+     "text": "Sie tritt in der Fossa inguinalis lateralis in den Anulus inguinalis profundus ein",
+     "correct": true
+    },
+    {
+     "text": "Sie liegt lateral der Plica umbilicalis lateralis",
+     "correct": true
+    },
+    {
+     "text": "Sie verläuft durch den Canalis inguinalis",
+     "correct": true
+    },
+    {
+     "text": "Sie kann angeboren oder erworben sein",
+     "correct": true
+    },
+    {
+     "text": "Sie ist der häufigste Bruch bei Männern",
+     "correct": true
+    },
+    {
+     "text": "Sie ist immer erworben"
+    },
+    {
+     "text": "Sie tritt durch das Hesselbach-Dreieck"
+    }
+   ],
+   "image": "images/hernie-indirekt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-direkt-merkmale",
+   "type": "multiple",
+   "question": "Was trifft auf die **direkte** Leistenhernie zu?",
+   "options": [
+    {
+     "text": "Sie tritt in die Fossa inguinalis medialis (Hesselbach-Dreieck) ein",
+     "correct": true
+    },
+    {
+     "text": "Sie liegt medial der Plica umbilicalis lateralis",
+     "correct": true
+    },
+    {
+     "text": "Sie folgt dem kürzesten Weg durch die Bauchwand",
+     "correct": true
+    },
+    {
+     "text": "Sie tritt durch den Anulus inguinalis superficialis aus",
+     "correct": true
+    },
+    {
+     "text": "Sie ist immer erworben",
+     "correct": true
+    },
+    {
+     "text": "Sie kann angeboren sein"
+    },
+    {
+     "text": "Sie tritt in den Anulus inguinalis profundus ein"
+    }
+   ],
+   "image": "images/hernie-direkt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-leistenhernien-synonyme",
+   "type": "matching",
+   "question": "Ordne die Bezeichnungen der Leistenhernien zu.",
+   "pairs": [
+    {
+     "left": "Hernia inguinalis indirecta",
+     "right": "laterale, äußere Leistenhernie"
+    },
+    {
+     "left": "Hernia inguinalis directa",
+     "right": "mediale, innere Leistenhernie"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-leistenhernie-unterscheidung",
+   "type": "single",
+   "question": "Welche Struktur entscheidet an der Innenseite der Bauchwand, ob eine Leistenhernie direkt oder indirekt ist?",
+   "options": [
+    {
+     "text": "Die Plica umbilicalis lateralis mit den Vasa epigastrica inferiora",
+     "correct": true
+    },
+    {
+     "text": "Die Plica umbilicalis mediana"
+    },
+    {
+     "text": "Das Lig. inguinale"
+    },
+    {
+     "text": "Die Linea arcuata"
+    }
+   ],
+   "explanation": "Lateral der Vasa epigastrica inferiora: indirekt. Medial davon: direkt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-angeborene-hernie",
+   "type": "single",
+   "question": "Wodurch entsteht eine angeborene indirekte Leistenhernie?",
+   "options": [
+    {
+     "text": "Der Processus vaginalis peritonei hat sich nicht verschlossen, es bleibt eine offene Verbindung zur Bauchhöhle",
+     "correct": true
+    },
+    {
+     "text": "Das Hesselbach-Dreieck ist zu schwach angelegt"
+    },
+    {
+     "text": "Das Septum femorale fehlt"
+    },
+    {
+     "text": "Der Urachus ist nicht obliteriert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-erworbene-indirekte",
+   "type": "single",
+   "question": "Was geschieht bei einer erworbenen indirekten Leistenhernie?",
+   "options": [
+    {
+     "text": "Ein neuer peritonealer Bruchsack stülpt sich aus",
+     "correct": true
+    },
+    {
+     "text": "Der Processus vaginalis peritonei öffnet sich wieder"
+    },
+    {
+     "text": "Der Bruch tritt durch den Anulus femoralis"
+    },
+    {
+     "text": "Der Bruch tritt durch das Hesselbach-Dreieck"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-gemeinsame-austrittspforte",
+   "type": "single",
+   "question": "Welche äußere Austrittspforte haben direkte und indirekte Leistenhernien gemeinsam?",
+   "options": [
+    {
+     "text": "Anulus inguinalis superficialis",
+     "correct": true
+    },
+    {
+     "text": "Anulus inguinalis profundus"
+    },
+    {
+     "text": "Hiatus saphenus"
+    },
+    {
+     "text": "Anulus femoralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-hernie-maenner",
+   "type": "single",
+   "question": "Welche Hernie ist der häufigste Bruch bei Männern?",
+   "options": [
+    {
+     "text": "Indirekte Leistenhernie",
+     "correct": true
+    },
+    {
+     "text": "Direkte Leistenhernie"
+    },
+    {
+     "text": "Schenkelhernie"
+    },
+    {
+     "text": "Hernia supravesicalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-immer-erworben",
+   "type": "multiple",
+   "question": "Welche Hernien sind laut Folien **immer** erworben?",
+   "options": [
+    {
+     "text": "Direkte Leistenhernie",
+     "correct": true
+    },
+    {
+     "text": "Schenkelhernie",
+     "correct": true
+    },
+    {
+     "text": "Indirekte Leistenhernie",
+     "explain": "Sie kann angeboren (offener Processus vaginalis peritonei) oder erworben sein."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-bild-welche-hernie-a",
+   "type": "single",
+   "question": "Der Bruchsack folgt dem Verlauf des Canalis inguinalis vom Anulus inguinalis profundus aus, lateral der Vasa epigastrica inferiora. Welche Hernie zeigt die Abbildung?",
+   "options": [
+    {
+     "text": "Indirekte Leistenhernie",
+     "correct": true
+    },
+    {
+     "text": "Direkte Leistenhernie"
+    },
+    {
+     "text": "Schenkelhernie"
+    },
+    {
+     "text": "Hernia supravesicalis"
+    }
+   ],
+   "image": "images/hernie-indirekt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-bild-welche-hernie-b",
+   "type": "single",
+   "question": "Der Bruchsack tritt medial der Vasa epigastrica inferiora auf kürzestem Weg durch die Bauchwand. Welche Hernie zeigt die Abbildung?",
+   "options": [
+    {
+     "text": "Direkte Leistenhernie",
+     "correct": true
+    },
+    {
+     "text": "Indirekte Leistenhernie"
+    },
+    {
+     "text": "Schenkelhernie"
+    },
+    {
+     "text": "Hernia umbilicalis"
+    }
+   ],
+   "image": "images/hernie-direkt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-bild-hernie-indirekt-1",
+   "type": "image",
+   "question": "Indirekte Leistenhernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 83.2,
+     "y": 14.1,
+     "answer": "Vasa epigastrica inferiora"
+    },
+    {
+     "n": 2,
+     "x": 16.8,
+     "y": 33.5,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 3,
+     "x": 83.4,
+     "y": 42.9,
+     "answer": "Anulus inguinalis superficialis"
+    },
+    {
+     "n": 4,
+     "x": 16.9,
+     "y": 65.6,
+     "answer": "Vasa femoralia"
+    },
+    {
+     "n": 5,
+     "x": 83.4,
+     "y": 88.6,
+     "answer": "M. cremaster und Funiculus spermaticus"
+    }
+   ],
+   "distractors": [
+    "Hiatus saphenus",
+    "Lig. lacunare",
+    "Anulus inguinalis profundus"
+   ],
+   "image": "images/hernie-indirekt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-bild-hernie-indirekt-2",
+   "type": "image",
+   "question": "Indirekte Leistenhernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.9,
+     "y": 21.4,
+     "answer": "Anulus inguinalis profundus"
+    },
+    {
+     "n": 2,
+     "x": 17.0,
+     "y": 41.5,
+     "answer": "Canalis inguinalis (Lage)"
+    },
+    {
+     "n": 3,
+     "x": 83.5,
+     "y": 54.7,
+     "answer": "Peritoneum des Bruchsacks"
+    },
+    {
+     "n": 4,
+     "x": 83.4,
+     "y": 66.6,
+     "answer": "Fascia spermatica interna"
+    }
+   ],
+   "distractors": [
+    "Hiatus saphenus",
+    "Lig. lacunare",
+    "Lig. inguinale"
+   ],
+   "image": "images/hernie-indirekt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-bild-hernie-direkt-1",
+   "type": "image",
+   "question": "Direkte Leistenhernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.1,
+     "y": 17.2,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 2,
+     "x": 84.1,
+     "y": 37.6,
+     "answer": "Hesselbach-Dreieck (Lage)"
+    },
+    {
+     "n": 3,
+     "x": 16.2,
+     "y": 48.3,
+     "answer": "Anulus inguinalis superficialis"
+    },
+    {
+     "n": 4,
+     "x": 16.2,
+     "y": 60.2,
+     "answer": "Vasa femoralia"
+    },
+    {
+     "n": 5,
+     "x": 16.5,
+     "y": 80.4,
+     "answer": "M. sartorius und M. pectineus, Fascia lata"
+    }
+   ],
+   "distractors": [
+    "Anulus inguinalis profundus",
+    "Lig. teres uteri",
+    "Vasa epigastrica inferiora"
+   ],
+   "image": "images/hernie-direkt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-bild-hernie-direkt-2",
+   "type": "image",
+   "question": "Direkte Leistenhernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.2,
+     "y": 21.2,
+     "answer": "Vasa epigastrica inferiora"
+    },
+    {
+     "n": 2,
+     "x": 16.4,
+     "y": 40.4,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 3,
+     "x": 83.9,
+     "y": 51.4,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 4,
+     "x": 84.1,
+     "y": 64.5,
+     "answer": "Peritoneum des Bruchsacks"
+    },
+    {
+     "n": 5,
+     "x": 16.5,
+     "y": 68.4,
+     "answer": "Fascia cremasterica"
+    },
+    {
+     "n": 6,
+     "x": 84.1,
+     "y": 78.1,
+     "answer": "M. cremaster und Funiculus spermaticus"
+    }
+   ],
+   "distractors": [
+    "Anulus inguinalis profundus",
+    "Lig. teres uteri",
+    "Hesselbach-Dreieck (Lage)"
+   ],
+   "image": "images/hernie-direkt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 120"
+  },
+  {
+   "id": "a2i-femoral-lage",
+   "type": "single",
+   "question": "Wo liegt die Bruchpforte der **Schenkelhernie** bezogen auf das Lig. inguinale?",
+   "options": [
+    {
+     "text": "Kaudal des Lig. inguinale",
+     "correct": true
+    },
+    {
+     "text": "Kranial des Lig. inguinale"
+    },
+    {
+     "text": "Im Lig. inguinale selbst"
+    },
+    {
+     "text": "Lateral der Spina iliaca anterior superior"
+    }
+   ],
+   "explanation": "Leistenhernien treten kranial des Lig. inguinale aus, Schenkelhernien kaudal davon.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-femoral-innere-pforte",
+   "type": "single",
+   "question": "Wo liegt die innere Bruchpforte der Schenkelhernie?",
+   "options": [
+    {
+     "text": "Zwischen Lig. inguinale und Beckenwand, im Anulus femoralis medial der V. femoralis",
+     "correct": true
+    },
+    {
+     "text": "In der Fossa inguinalis medialis"
+    },
+    {
+     "text": "Im Anulus inguinalis profundus"
+    },
+    {
+     "text": "In der Lacuna musculorum lateral des N. femoralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-femoral-aeussere-pforte",
+   "type": "single",
+   "question": "Was ist die äußere Bruchpforte der Schenkelhernie?",
+   "options": [
+    {
+     "text": "Hiatus saphenus",
+     "correct": true
+    },
+    {
+     "text": "Anulus inguinalis superficialis"
+    },
+    {
+     "text": "Anulus femoralis"
+    },
+    {
+     "text": "Foramen obturatum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-hiatus-saphenus",
+   "type": "single",
+   "question": "Was ist der **Hiatus saphenus** (Fossa ovalis)?",
+   "options": [
+    {
+     "text": "Ein Schlitz in der Fascia lata im Trigonum femorale",
+     "correct": true
+    },
+    {
+     "text": "Eine Öffnung in der Externusaponeurose"
+    },
+    {
+     "text": "Der mediale Teil der Lacuna vasorum"
+    },
+    {
+     "text": "Eine Lücke im Lig. inguinale"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-femoral-weg",
+   "type": "order",
+   "question": "Ordne den Weg des Bruchsacks einer Schenkelhernie.",
+   "items": [
+    "Anulus femoralis (medial der V. femoralis)",
+    "Canalis femoralis",
+    "Hiatus saphenus",
+    "Unter die Haut des Oberschenkels"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-canalis-femoralis",
+   "type": "single",
+   "question": "Welche Form hat der Canalis femoralis, dem die Schenkelhernie folgt?",
+   "options": [
+    {
+     "text": "Trichterförmig",
+     "correct": true
+    },
+    {
+     "text": "Spiralförmig"
+    },
+    {
+     "text": "Zylindrisch mit zwei Ringen"
+    },
+    {
+     "text": "S-förmig"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-hernie-frauen",
+   "type": "single",
+   "question": "Welche Hernie ist der häufigste Bruch bei Frauen, und warum?",
+   "options": [
+    {
+     "text": "Schenkelhernie, wegen des breiteren Beckens und der daher größeren Lacuna vasorum",
+     "correct": true
+    },
+    {
+     "text": "Indirekte Leistenhernie, wegen des Lig. teres uteri"
+    },
+    {
+     "text": "Direkte Leistenhernie, wegen des schwächeren M. rectus abdominis"
+    },
+    {
+     "text": "Hernia supravesicalis, wegen der Lage des Uterus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-hernien-vergleich",
+   "type": "matching",
+   "question": "Vergleiche die drei Hernien nach ihrer inneren Bruchpforte.",
+   "pairs": [
+    {
+     "left": "Indirekte Leistenhernie",
+     "right": "Anulus inguinalis profundus (Fossa inguinalis lateralis)"
+    },
+    {
+     "left": "Direkte Leistenhernie",
+     "right": "Hesselbach-Dreieck (Fossa inguinalis medialis)"
+    },
+    {
+     "left": "Schenkelhernie",
+     "right": "Anulus femoralis (Lacuna vasorum)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-hernien-vergleich-aussen",
+   "type": "matching",
+   "question": "Vergleiche die Hernien nach ihrer äußeren Bruchpforte.",
+   "pairs": [
+    {
+     "left": "Leistenhernien (direkt und indirekt)",
+     "right": "Anulus inguinalis superficialis"
+    },
+    {
+     "left": "Schenkelhernie",
+     "right": "Hiatus saphenus"
+    }
+   ],
+   "distractors": [
+    "Anulus inguinalis profundus",
+    "Anulus femoralis"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-fall-schenkelhernie",
+   "type": "single",
+   "question": "Eine ältere Frau hat eine Vorwölbung am Oberschenkel direkt kaudal des Lig. inguinale, medial der tastbaren A. femoralis. Welche Hernie ist am wahrscheinlichsten?",
+   "options": [
+    {
+     "text": "Schenkelhernie",
+     "correct": true
+    },
+    {
+     "text": "Indirekte Leistenhernie"
+    },
+    {
+     "text": "Direkte Leistenhernie"
+    },
+    {
+     "text": "Hernia supravesicalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-bild-hernie-femoral-1",
+   "type": "image",
+   "question": "Schenkelhernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 83.6,
+     "y": 13.6,
+     "answer": "Vasa epigastrica inferiora"
+    },
+    {
+     "n": 2,
+     "x": 83.6,
+     "y": 28.0,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 3,
+     "x": 15.1,
+     "y": 44.1,
+     "answer": "Vasa femoralia in der Lacuna vasorum"
+    },
+    {
+     "n": 4,
+     "x": 83.4,
+     "y": 55.5,
+     "answer": "Lig. lacunare"
+    },
+    {
+     "n": 5,
+     "x": 83.4,
+     "y": 63.7,
+     "answer": "Hiatus saphenus (Fossa ovalis)"
+    },
+    {
+     "n": 6,
+     "x": 15.4,
+     "y": 84.1,
+     "answer": "Fascia lata"
+    }
+   ],
+   "distractors": [
+    "Anulus inguinalis profundus",
+    "N. femoralis",
+    "Rosenmüller-Lymphknoten"
+   ],
+   "image": "images/hernie-femoral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  },
+  {
+   "id": "a2i-bild-hernie-femoral-2",
+   "type": "image",
+   "question": "Schenkelhernie: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.3,
+     "y": 24.9,
+     "answer": "Rosenmüller-Lymphknoten"
+    },
+    {
+     "n": 2,
+     "x": 84.0,
+     "y": 35.9,
+     "answer": "Anulus inguinalis superficialis"
+    },
+    {
+     "n": 3,
+     "x": 83.3,
+     "y": 47.5,
+     "answer": "Lig. teres uteri"
+    },
+    {
+     "n": 4,
+     "x": 15.3,
+     "y": 60.0,
+     "answer": "Peritoneum des Bruchsacks"
+    },
+    {
+     "n": 5,
+     "x": 15.3,
+     "y": 72.1,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 6,
+     "x": 83.2,
+     "y": 84.1,
+     "answer": "V. saphena magna"
+    }
+   ],
+   "distractors": [
+    "Anulus inguinalis profundus",
+    "N. femoralis",
+    "Lig. inguinale"
+   ],
+   "image": "images/hernie-femoral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 121"
+  }
+ ]
+}

@@ -1,0 +1,4754 @@
+{
+ "chapter": "Muskel-Steckbriefe – Ursprung, Ansatz, Innervation, Funktion",
+ "source": "Skripte ANG 2 und ANG 3",
+ "questions": [
+  {
+   "id": "msk-rotatores-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **Mm. rotatores breves et longi thoracis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Proc. transversus in der BWS"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. spinosus des nächsten (brevis) bzw. übernächsten (longus) kranialen Wirbels"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi (vom Os sacrum bis C 2)",
+    "Proc. spinosus des 3. bis 5. nächsthöheren Wirbels",
+    "Procc. transversi der unteren BW"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 44"
+  },
+  {
+   "id": "msk-rotatores-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Proc. transversus in der BWS\nAnsatz: Proc. spinosus des nächsten (brevis) bzw. übernächsten (longus) kranialen Wirbels\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "Mm. rotatores breves et longi thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. multifidus"
+    },
+    {
+     "text": "M. semispinalis thoracis"
+    },
+    {
+     "text": "M. semispinalis cervicis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente",
+   "source": "Skript ANG 2 – Rumpf, Folie 44"
+  },
+  {
+   "id": "msk-rotatores-karte",
+   "type": "flashcard",
+   "front": "**Mm. rotatores breves et longi thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Proc. transversus in der BWS\n**Ansatz:** Proc. spinosus des nächsten (brevis) bzw. übernächsten (longus) kranialen Wirbels\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente",
+   "source": "Skript ANG 2 – Rumpf, Folie 44"
+  },
+  {
+   "id": "msk-multifidus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. multifidus**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi (vom Os sacrum bis C 2)"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. spinosus des 3. bis 5. nächsthöheren Wirbels"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi der unteren BW",
+    "Procc. spinosi der unteren HW und oberen BW",
+    "Proc. transversus in der BWS"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 44"
+  },
+  {
+   "id": "msk-multifidus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi (vom Os sacrum bis C 2)\nAnsatz: Proc. spinosus des 3. bis 5. nächsthöheren Wirbels\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. multifidus",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis thoracis"
+    },
+    {
+     "text": "Mm. rotatores breves et longi thoracis"
+    },
+    {
+     "text": "M. semispinalis cervicis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 44"
+  },
+  {
+   "id": "msk-multifidus-karte",
+   "type": "flashcard",
+   "front": "**M. multifidus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi (vom Os sacrum bis C 2)\n**Ansatz:** Proc. spinosus des 3. bis 5. nächsthöheren Wirbels\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 44"
+  },
+  {
+   "id": "msk-semispinalis-thoracis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. semispinalis thoracis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi der unteren BW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Procc. spinosi der unteren HW und oberen BW"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi der oberen BW",
+    "Procc. spinosi der HW",
+    "Procc. transversi (vom Os sacrum bis C 2)"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-thoracis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi der unteren BW\nAnsatz: Procc. spinosi der unteren HW und oberen BW\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. semispinalis thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis cervicis"
+    },
+    {
+     "text": "M. multifidus"
+    },
+    {
+     "text": "M. semispinalis capitis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-thoracis-karte",
+   "type": "flashcard",
+   "front": "**M. semispinalis thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi der unteren BW\n**Ansatz:** Procc. spinosi der unteren HW und oberen BW\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-cervicis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. semispinalis cervicis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi der oberen BW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Procc. spinosi der HW"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi der unteren HW und oberen BW",
+    "Os occipitale zwischen Linea nuchalis superior und inferior",
+    "Procc. transversi der unteren BW"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-cervicis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi der oberen BW\nAnsatz: Procc. spinosi der HW\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. semispinalis cervicis",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis capitis"
+    },
+    {
+     "text": "M. semispinalis thoracis"
+    },
+    {
+     "text": "M. longissimus thoracis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-cervicis-karte",
+   "type": "flashcard",
+   "front": "**M. semispinalis cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi der oberen BW\n**Ansatz:** Procc. spinosi der HW\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-capitis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. semispinalis capitis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi der unteren HW und oberen BW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Os occipitale zwischen Linea nuchalis superior und inferior"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis",
+    "Costae, Procc. costales der LWS, Procc. transversi der BWS",
+    "Procc. transversi der oberen BW"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-capitis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi der unteren HW und oberen BW\nAnsatz: Os occipitale zwischen Linea nuchalis superior und inferior\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. semispinalis capitis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus thoracis"
+    },
+    {
+     "text": "M. semispinalis cervicis"
+    },
+    {
+     "text": "M. longissimus cervicis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-semispinalis-capitis-karte",
+   "type": "flashcard",
+   "front": "**M. semispinalis capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi der unteren HW und oberen BW\n**Ansatz:** Os occipitale zwischen Linea nuchalis superior und inferior\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 45"
+  },
+  {
+   "id": "msk-longissimus-thoracis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. longissimus thoracis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Costae, Procc. costales der LWS, Procc. transversi der BWS"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi der oberen BW",
+    "Procc. transversi von C 2 bis C 5",
+    "Procc. transversi der unteren HW und oberen BW"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-thoracis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis\nAnsatz: Costae, Procc. costales der LWS, Procc. transversi der BWS\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. longissimus thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus cervicis"
+    },
+    {
+     "text": "M. semispinalis capitis"
+    },
+    {
+     "text": "M. longissimus capitis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-thoracis-karte",
+   "type": "flashcard",
+   "front": "**M. longissimus thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis\n**Ansatz:** Costae, Procc. costales der LWS, Procc. transversi der BWS\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-cervicis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. longissimus cervicis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi der oberen BW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Procc. transversi von C 2 bis C 5"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi der oberen BW sowie Procc. transversi und Procc. articulares der unteren HW",
+    "Proc. mastoideus",
+    "Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-cervicis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi der oberen BW\nAnsatz: Procc. transversi von C 2 bis C 5\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. longissimus cervicis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus capitis"
+    },
+    {
+     "text": "M. longissimus thoracis"
+    },
+    {
+     "text": "M. iliocostalis lumborum"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-cervicis-karte",
+   "type": "flashcard",
+   "front": "**M. longissimus cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi der oberen BW\n**Ansatz:** Procc. transversi von C 2 bis C 5\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-capitis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. longissimus capitis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi der oberen BW sowie Procc. transversi und Procc. articulares der unteren HW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. mastoideus"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Os sacrum, Crista iliaca, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)",
+    "untere Costae, Procc. costales der oberen LWS",
+    "Procc. transversi der oberen BW"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-capitis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi der oberen BW sowie Procc. transversi und Procc. articulares der unteren HW\nAnsatz: Proc. mastoideus\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. longissimus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis lumborum"
+    },
+    {
+     "text": "M. longissimus cervicis"
+    },
+    {
+     "text": "M. iliocostalis thoracis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-longissimus-capitis-karte",
+   "type": "flashcard",
+   "front": "**M. longissimus capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi der oberen BW sowie Procc. transversi und Procc. articulares der unteren HW\n**Ansatz:** Proc. mastoideus\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 46"
+  },
+  {
+   "id": "msk-iliocostalis-lumborum-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. iliocostalis lumborum**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Os sacrum, Crista iliaca, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)"
+    },
+    {
+     "left": "Ansatz",
+     "right": "untere Costae, Procc. costales der oberen LWS"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "untere Costae",
+    "obere Costae",
+    "Procc. transversi der oberen BW sowie Procc. transversi und Procc. articulares der unteren HW"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-lumborum-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Os sacrum, Crista iliaca, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)\nAnsatz: untere Costae, Procc. costales der oberen LWS\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. iliocostalis lumborum",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis thoracis"
+    },
+    {
+     "text": "M. longissimus capitis"
+    },
+    {
+     "text": "M. iliocostalis cervicis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-lumborum-karte",
+   "type": "flashcard",
+   "front": "**M. iliocostalis lumborum**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Os sacrum, Crista iliaca, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)\n**Ansatz:** untere Costae, Procc. costales der oberen LWS\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-thoracis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. iliocostalis thoracis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "untere Costae"
+    },
+    {
+     "left": "Ansatz",
+     "right": "obere Costae"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Costae III bis VII",
+    "Procc. transversi von C 4 bis C 6",
+    "Os sacrum, Crista iliaca, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-thoracis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: untere Costae\nAnsatz: obere Costae\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. iliocostalis thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis cervicis"
+    },
+    {
+     "text": "M. iliocostalis lumborum"
+    },
+    {
+     "text": "M. splenius cervicis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-thoracis-karte",
+   "type": "flashcard",
+   "front": "**M. iliocostalis thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** untere Costae\n**Ansatz:** obere Costae\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-cervicis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. iliocostalis cervicis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Costae III bis VII"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Procc. transversi von C 4 bis C 6"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi von Th 3 bis Th 6",
+    "Procc. transversi von Atlas und Axis",
+    "untere Costae"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-cervicis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Costae III bis VII\nAnsatz: Procc. transversi von C 4 bis C 6\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. iliocostalis cervicis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius cervicis"
+    },
+    {
+     "text": "M. iliocostalis thoracis"
+    },
+    {
+     "text": "M. splenius capitis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-iliocostalis-cervicis-karte",
+   "type": "flashcard",
+   "front": "**M. iliocostalis cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Costae III bis VII\n**Ansatz:** Procc. transversi von C 4 bis C 6\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
+   "source": "Skript ANG 2 – Rumpf, Folie 47"
+  },
+  {
+   "id": "msk-splenius-cervicis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. splenius cervicis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi von Th 3 bis Th 6"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Procc. transversi von Atlas und Axis"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion und Rotation"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi der unteren HW und oberen BW",
+    "Proc. mastoideus und laterale Linea nuchalis superior",
+    "Costae III bis VII"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 48"
+  },
+  {
+   "id": "msk-splenius-cervicis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi von Th 3 bis Th 6\nAnsatz: Procc. transversi von Atlas und Axis\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. splenius cervicis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis"
+    },
+    {
+     "text": "M. iliocostalis cervicis"
+    },
+    {
+     "text": "Mm. levatores costarum breves et longi"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 48"
+  },
+  {
+   "id": "msk-splenius-cervicis-karte",
+   "type": "flashcard",
+   "front": "**M. splenius cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi von Th 3 bis Th 6\n**Ansatz:** Procc. transversi von Atlas und Axis\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 48"
+  },
+  {
+   "id": "msk-splenius-capitis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. splenius capitis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi der unteren HW und oberen BW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. mastoideus und laterale Linea nuchalis superior"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion und Rotation"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi von C 7 und der oberen 10 bis 11 BW",
+    "Angulus costae der nächsttieferen (breves) bzw. übernächsten (longi) Costa",
+    "Procc. spinosi von Th 3 bis Th 6"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 48"
+  },
+  {
+   "id": "msk-splenius-capitis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi der unteren HW und oberen BW\nAnsatz: Proc. mastoideus und laterale Linea nuchalis superior\nInnervation: Rr. dorsales nervorum spinalium",
+   "options": [
+    {
+     "text": "M. splenius capitis",
+     "correct": true
+    },
+    {
+     "text": "Mm. levatores costarum breves et longi"
+    },
+    {
+     "text": "M. splenius cervicis"
+    },
+    {
+     "text": "M. iliocostalis cervicis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 48"
+  },
+  {
+   "id": "msk-splenius-capitis-karte",
+   "type": "flashcard",
+   "front": "**M. splenius capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi der unteren HW und oberen BW\n**Ansatz:** Proc. mastoideus und laterale Linea nuchalis superior\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 48"
+  },
+  {
+   "id": "msk-levatores-costarum-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **Mm. levatores costarum breves et longi**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi von C 7 und der oberen 10 bis 11 BW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Angulus costae der nächsttieferen (breves) bzw. übernächsten (longi) Costa"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. dorsales et Rr. ventrales nervorum spinalium"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension, Lateralflexion und Rotation"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi der unteren HW und oberen BW",
+    "Proc. mastoideus und laterale Linea nuchalis superior",
+    "Procc. spinosi von Th 3 bis Th 6"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 50"
+  },
+  {
+   "id": "msk-levatores-costarum-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi von C 7 und der oberen 10 bis 11 BW\nAnsatz: Angulus costae der nächsttieferen (breves) bzw. übernächsten (longi) Costa\nInnervation: Rr. dorsales et Rr. ventrales nervorum spinalium",
+   "options": [
+    {
+     "text": "Mm. levatores costarum breves et longi",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis"
+    },
+    {
+     "text": "M. splenius cervicis"
+    },
+    {
+     "text": "M. iliocostalis cervicis"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 50"
+  },
+  {
+   "id": "msk-levatores-costarum-karte",
+   "type": "flashcard",
+   "front": "**Mm. levatores costarum breves et longi**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi von C 7 und der oberen 10 bis 11 BW\n**Ansatz:** Angulus costae der nächsttieferen (breves) bzw. übernächsten (longi) Costa\n**Innervation:** Rr. dorsales et Rr. ventrales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 50"
+  },
+  {
+   "id": "msk-rectus-capitis-posterior-major-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. rectus capitis posterior major**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Proc. spinosus des Axis"
+    },
+    {
+     "left": "Ansatz",
+     "right": "mittleres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption"
+    }
+   ],
+   "distractors": [
+    "Tuberculum posterius des Atlas",
+    "inneres Drittel der Linea nuchalis inferior",
+    "Proc. transversus des Atlas"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-rectus-capitis-posterior-major-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Proc. spinosus des Axis\nAnsatz: mittleres Drittel der Linea nuchalis inferior\nInnervation: R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. obliquus capitis inferior"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-rectus-capitis-posterior-major-karte",
+   "type": "flashcard",
+   "front": "**M. rectus capitis posterior major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Proc. spinosus des Axis\n**Ansatz:** mittleres Drittel der Linea nuchalis inferior\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-rectus-capitis-posterior-minor-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. rectus capitis posterior minor**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Tuberculum posterius des Atlas"
+    },
+    {
+     "left": "Ansatz",
+     "right": "inneres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus des Atlas",
+    "oberhalb des mittleren Drittels der Linea nuchalis inferior",
+    "Proc. spinosus des Axis"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-rectus-capitis-posterior-minor-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Tuberculum posterius des Atlas\nAnsatz: inneres Drittel der Linea nuchalis inferior\nInnervation: R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior minor",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    },
+    {
+     "text": "M. obliquus capitis inferior"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-rectus-capitis-posterior-minor-karte",
+   "type": "flashcard",
+   "front": "**M. rectus capitis posterior minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Tuberculum posterius des Atlas\n**Ansatz:** inneres Drittel der Linea nuchalis inferior\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-obliquus-capitis-superior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. obliquus capitis superior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Proc. transversus des Atlas"
+    },
+    {
+     "left": "Ansatz",
+     "right": "oberhalb des mittleren Drittels der Linea nuchalis inferior"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption"
+    }
+   ],
+   "distractors": [
+    "Proc. spinosus des Axis",
+    "Tuberculum posterius des Atlas",
+    "inneres Drittel der Linea nuchalis inferior"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-obliquus-capitis-superior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Proc. transversus des Atlas\nAnsatz: oberhalb des mittleren Drittels der Linea nuchalis inferior\nInnervation: R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+   "options": [
+    {
+     "text": "M. obliquus capitis superior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior"
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-obliquus-capitis-superior-karte",
+   "type": "flashcard",
+   "front": "**M. obliquus capitis superior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Proc. transversus des Atlas\n**Ansatz:** oberhalb des mittleren Drittels der Linea nuchalis inferior\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-obliquus-capitis-inferior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. obliquus capitis inferior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Proc. spinosus des Axis"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. transversus des Atlas"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption"
+    }
+   ],
+   "distractors": [
+    "oberhalb des mittleren Drittels der Linea nuchalis inferior",
+    "Tuberculum posterius des Atlas",
+    "inneres Drittel der Linea nuchalis inferior"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-obliquus-capitis-inferior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Proc. spinosus des Axis\nAnsatz: Proc. transversus des Atlas\nInnervation: R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+   "options": [
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    }
+   ],
+   "explanation": "Funktion: Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-obliquus-capitis-inferior-karte",
+   "type": "flashcard",
+   "front": "**M. obliquus capitis inferior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Proc. spinosus des Axis\n**Ansatz:** Proc. transversus des Atlas\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-scalenus-anterior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. scalenus anterior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Tubercula anteriora von C 3 bis C 6"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberculum m. scaleni anterioris der Costa I"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "distractors": [
+    "Tubercula posteriora von C 3 bis C 7",
+    "Costa I, dorsal des Sulcus arteriae subclaviae",
+    "Tubercula posteriora von C 5 bis C 7"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-anterior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Tubercula anteriora von C 3 bis C 6\nAnsatz: Tuberculum m. scaleni anterioris der Costa I\nInnervation: Rr. ventrales nervorum spinalium (C 3 bis C 8)",
+   "options": [
+    {
+     "text": "M. scalenus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "M. scalenus posterior"
+    },
+    {
+     "text": "M. longus capitis"
+    }
+   ],
+   "explanation": "Funktion: Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-anterior-karte",
+   "type": "flashcard",
+   "front": "**M. scalenus anterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Tubercula anteriora von C 3 bis C 6\n**Ansatz:** Tuberculum m. scaleni anterioris der Costa I\n**Innervation:** Rr. ventrales nervorum spinalium (C 3 bis C 8)\n**Funktion:** Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-medius-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. scalenus medius**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Tubercula posteriora von C 3 bis C 7"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Costa I, dorsal des Sulcus arteriae subclaviae"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "distractors": [
+    "Tubercula posteriora von C 5 bis C 7",
+    "Costa II, Außenfläche",
+    "Tubercula anteriora von C 3 bis C 6"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-medius-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Tubercula posteriora von C 3 bis C 7\nAnsatz: Costa I, dorsal des Sulcus arteriae subclaviae\nInnervation: Rr. ventrales nervorum spinalium (C 3 bis C 8)",
+   "options": [
+    {
+     "text": "M. scalenus medius",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus posterior"
+    },
+    {
+     "text": "M. scalenus anterior"
+    },
+    {
+     "text": "M. longus capitis"
+    }
+   ],
+   "explanation": "Funktion: Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-medius-karte",
+   "type": "flashcard",
+   "front": "**M. scalenus medius**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Tubercula posteriora von C 3 bis C 7\n**Ansatz:** Costa I, dorsal des Sulcus arteriae subclaviae\n**Innervation:** Rr. ventrales nervorum spinalium (C 3 bis C 8)\n**Funktion:** Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-posterior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. scalenus posterior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Tubercula posteriora von C 5 bis C 7"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Costa II, Außenfläche"
+    },
+    {
+     "left": "Innervation",
+     "right": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "distractors": [
+    "Tubercula anteriora der Procc. transversi von C 3 bis C 6",
+    "Pars basilaris ossis occipitalis",
+    "Tubercula posteriora von C 3 bis C 7"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-posterior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Tubercula posteriora von C 5 bis C 7\nAnsatz: Costa II, Außenfläche\nInnervation: Rr. ventrales nervorum spinalium (C 3 bis C 8)",
+   "options": [
+    {
+     "text": "M. scalenus posterior",
+     "correct": true
+    },
+    {
+     "text": "M. longus capitis"
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "M. longus colli"
+    }
+   ],
+   "explanation": "Funktion: Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-scalenus-posterior-karte",
+   "type": "flashcard",
+   "front": "**M. scalenus posterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Tubercula posteriora von C 5 bis C 7\n**Ansatz:** Costa II, Außenfläche\n**Innervation:** Rr. ventrales nervorum spinalium (C 3 bis C 8)\n**Funktion:** Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 53"
+  },
+  {
+   "id": "msk-longus-capitis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. longus capitis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Tubercula anteriora der Procc. transversi von C 3 bis C 6"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Pars basilaris ossis occipitalis"
+    },
+    {
+     "left": "Innervation",
+     "right": "Äste aus dem Plexus cervicalis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Ventralflexion des Kopfes, Lateralflexion und Rotation"
+    }
+   ],
+   "distractors": [
+    "Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW",
+    "Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6",
+    "Tubercula posteriora von C 5 bis C 7"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-longus-capitis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Tubercula anteriora der Procc. transversi von C 3 bis C 6\nAnsatz: Pars basilaris ossis occipitalis\nInnervation: Äste aus dem Plexus cervicalis",
+   "options": [
+    {
+     "text": "M. longus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. longus colli"
+    },
+    {
+     "text": "M. scalenus posterior"
+    },
+    {
+     "text": "M. rectus capitis anterior"
+    }
+   ],
+   "explanation": "Funktion: Ventralflexion des Kopfes, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-longus-capitis-karte",
+   "type": "flashcard",
+   "front": "**M. longus capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Tubercula anteriora der Procc. transversi von C 3 bis C 6\n**Ansatz:** Pars basilaris ossis occipitalis\n**Innervation:** Äste aus dem Plexus cervicalis\n**Funktion:** Ventralflexion des Kopfes, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-longus-colli-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. longus colli**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6"
+    },
+    {
+     "left": "Innervation",
+     "right": "Äste aus dem Plexus cervicalis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Ventralflexion der HWS, Lateralflexion und Rotation"
+    }
+   ],
+   "distractors": [
+    "Massa lateralis des Atlas",
+    "Pars basilaris ossis occipitalis",
+    "Tubercula anteriora der Procc. transversi von C 3 bis C 6"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-longus-colli-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW\nAnsatz: Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6\nInnervation: Äste aus dem Plexus cervicalis",
+   "options": [
+    {
+     "text": "M. longus colli",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis anterior"
+    },
+    {
+     "text": "M. longus capitis"
+    },
+    {
+     "text": "M. rectus capitis lateralis"
+    }
+   ],
+   "explanation": "Funktion: Ventralflexion der HWS, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-longus-colli-karte",
+   "type": "flashcard",
+   "front": "**M. longus colli**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW\n**Ansatz:** Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6\n**Innervation:** Äste aus dem Plexus cervicalis\n**Funktion:** Ventralflexion der HWS, Lateralflexion und Rotation",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-rectus-capitis-anterior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. rectus capitis anterior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Massa lateralis des Atlas"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Pars basilaris ossis occipitalis"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. ventralis C 1"
+    },
+    {
+     "left": "Funktion",
+     "right": "Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus des Atlas",
+    "Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW",
+    "Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-rectus-capitis-anterior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Massa lateralis des Atlas\nAnsatz: Pars basilaris ossis occipitalis\nInnervation: R. ventralis C 1",
+   "options": [
+    {
+     "text": "M. rectus capitis anterior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis"
+    },
+    {
+     "text": "M. longus colli"
+    },
+    {
+     "text": "Platysma"
+    }
+   ],
+   "explanation": "Funktion: Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-rectus-capitis-anterior-karte",
+   "type": "flashcard",
+   "front": "**M. rectus capitis anterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Massa lateralis des Atlas\n**Ansatz:** Pars basilaris ossis occipitalis\n**Innervation:** R. ventralis C 1\n**Funktion:** Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-rectus-capitis-lateralis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. rectus capitis lateralis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Proc. transversus des Atlas"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Pars basilaris ossis occipitalis"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. ventralis C 1"
+    },
+    {
+     "left": "Funktion",
+     "right": "Lateralflexion (einseitig) und Ventralflexion (beidseitig) im oberen Kopfgelenk"
+    }
+   ],
+   "distractors": [
+    "Basis mandibulae, Fascia parotidea",
+    "Haut unterhalb der Clavicula, Fascia pectoralis",
+    "Massa lateralis des Atlas"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-rectus-capitis-lateralis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Proc. transversus des Atlas\nAnsatz: Pars basilaris ossis occipitalis\nInnervation: R. ventralis C 1",
+   "options": [
+    {
+     "text": "M. rectus capitis lateralis",
+     "correct": true
+    },
+    {
+     "text": "Platysma"
+    },
+    {
+     "text": "M. rectus capitis anterior"
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    }
+   ],
+   "explanation": "Funktion: Lateralflexion (einseitig) und Ventralflexion (beidseitig) im oberen Kopfgelenk",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-rectus-capitis-lateralis-karte",
+   "type": "flashcard",
+   "front": "**M. rectus capitis lateralis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Proc. transversus des Atlas\n**Ansatz:** Pars basilaris ossis occipitalis\n**Innervation:** R. ventralis C 1\n**Funktion:** Lateralflexion (einseitig) und Ventralflexion (beidseitig) im oberen Kopfgelenk",
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-platysma-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **Platysma**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Basis mandibulae, Fascia parotidea"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Haut unterhalb der Clavicula, Fascia pectoralis"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. facialis (VII)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe"
+    }
+   ],
+   "distractors": [
+    "Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula",
+    "Proc. mastoideus, laterale Linea nuchalis superior",
+    "Proc. transversus des Atlas"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 55"
+  },
+  {
+   "id": "msk-platysma-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Basis mandibulae, Fascia parotidea\nAnsatz: Haut unterhalb der Clavicula, Fascia pectoralis\nInnervation: N. facialis (VII)",
+   "options": [
+    {
+     "text": "Platysma",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    },
+    {
+     "text": "M. rectus capitis lateralis"
+    },
+    {
+     "text": "M. rectus capitis anterior"
+    }
+   ],
+   "explanation": "Funktion: Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe",
+   "source": "Skript ANG 2 – Rumpf, Folie 55"
+  },
+  {
+   "id": "msk-platysma-karte",
+   "type": "flashcard",
+   "front": "**Platysma**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Basis mandibulae, Fascia parotidea\n**Ansatz:** Haut unterhalb der Clavicula, Fascia pectoralis\n**Innervation:** N. facialis (VII)\n**Funktion:** Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe",
+   "source": "Skript ANG 2 – Rumpf, Folie 55"
+  },
+  {
+   "id": "msk-sternocleidomastoideus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. sternocleidomastoideus**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. mastoideus, laterale Linea nuchalis superior"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "left": "Funktion",
+     "right": "einseitig Lateralflexion ipsilateral und Rotation kontralateral, beidseitig Extension im oberen Kopfgelenk und Flexion der HWS, Atemhilfsmuskel (Inspiration)"
+    }
+   ],
+   "distractors": [
+    "Basis mandibulae, Fascia parotidea",
+    "Haut unterhalb der Clavicula, Fascia pectoralis",
+    "Proc. transversus des Atlas"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 55"
+  },
+  {
+   "id": "msk-sternocleidomastoideus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula\nAnsatz: Proc. mastoideus, laterale Linea nuchalis superior\nInnervation: R. externus des N. accessorius (XI), Äste des Plexus cervicalis",
+   "options": [
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "Platysma"
+    },
+    {
+     "text": "M. rectus capitis lateralis"
+    },
+    {
+     "text": "M. rectus capitis anterior"
+    }
+   ],
+   "explanation": "Funktion: einseitig Lateralflexion ipsilateral und Rotation kontralateral, beidseitig Extension im oberen Kopfgelenk und Flexion der HWS, Atemhilfsmuskel (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 55"
+  },
+  {
+   "id": "msk-sternocleidomastoideus-karte",
+   "type": "flashcard",
+   "front": "**M. sternocleidomastoideus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula\n**Ansatz:** Proc. mastoideus, laterale Linea nuchalis superior\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** einseitig Lateralflexion ipsilateral und Rotation kontralateral, beidseitig Extension im oberen Kopfgelenk und Flexion der HWS, Atemhilfsmuskel (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 55"
+  },
+  {
+   "id": "msk-serratus-posterior-superior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. serratus posterior superior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi von C 6, C 7, Th 1 und Th 2"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Costae II bis V auf Höhe des Angulus costae"
+    },
+    {
+     "left": "Innervation",
+     "right": "Nn. intercostales Th 1 bis Th 4"
+    },
+    {
+     "left": "Funktion",
+     "right": "Hebung der Costae, Unterstützung der Inspiration"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis",
+    "Unterrand der Costae IX bis XII",
+    "Procc. spinosi von Th 1 bis Th 4"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 58"
+  },
+  {
+   "id": "msk-serratus-posterior-superior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi von C 6, C 7, Th 1 und Th 2\nAnsatz: Costae II bis V auf Höhe des Angulus costae\nInnervation: Nn. intercostales Th 1 bis Th 4",
+   "options": [
+    {
+     "text": "M. serratus posterior superior",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior"
+    },
+    {
+     "text": "M. rhomboideus major"
+    },
+    {
+     "text": "M. rhomboideus minor"
+    }
+   ],
+   "explanation": "Funktion: Hebung der Costae, Unterstützung der Inspiration",
+   "source": "Skript ANG 2 – Rumpf, Folie 58"
+  },
+  {
+   "id": "msk-serratus-posterior-superior-karte",
+   "type": "flashcard",
+   "front": "**M. serratus posterior superior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi von C 6, C 7, Th 1 und Th 2\n**Ansatz:** Costae II bis V auf Höhe des Angulus costae\n**Innervation:** Nn. intercostales Th 1 bis Th 4\n**Funktion:** Hebung der Costae, Unterstützung der Inspiration",
+   "source": "Skript ANG 2 – Rumpf, Folie 58"
+  },
+  {
+   "id": "msk-serratus-posterior-inferior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. serratus posterior inferior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Unterrand der Costae IX bis XII"
+    },
+    {
+     "left": "Innervation",
+     "right": "Nn. intercostales Th 9 bis Th 12"
+    },
+    {
+     "left": "Funktion",
+     "right": "Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi von Th 1 bis Th 4",
+    "Margo medialis unterhalb der Spina scapulae",
+    "Procc. spinosi von C 6, C 7, Th 1 und Th 2"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 58"
+  },
+  {
+   "id": "msk-serratus-posterior-inferior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis\nAnsatz: Unterrand der Costae IX bis XII\nInnervation: Nn. intercostales Th 9 bis Th 12",
+   "options": [
+    {
+     "text": "M. serratus posterior inferior",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus major"
+    },
+    {
+     "text": "M. serratus posterior superior"
+    },
+    {
+     "text": "M. rhomboideus minor"
+    }
+   ],
+   "explanation": "Funktion: Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 58"
+  },
+  {
+   "id": "msk-serratus-posterior-inferior-karte",
+   "type": "flashcard",
+   "front": "**M. serratus posterior inferior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis\n**Ansatz:** Unterrand der Costae IX bis XII\n**Innervation:** Nn. intercostales Th 9 bis Th 12\n**Funktion:** Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 58"
+  },
+  {
+   "id": "msk-rhomboideus-major-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. rhomboideus major**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi von Th 1 bis Th 4"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Margo medialis unterhalb der Spina scapulae"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. dorsalis scapulae"
+    },
+    {
+     "left": "Funktion",
+     "right": "Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi von C 6 und C 7",
+    "Margo medialis oberhalb bzw. auf Höhe der Spina scapulae",
+    "Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-rhomboideus-major-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi von Th 1 bis Th 4\nAnsatz: Margo medialis unterhalb der Spina scapulae\nInnervation: N. dorsalis scapulae",
+   "options": [
+    {
+     "text": "M. rhomboideus major",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus minor"
+    },
+    {
+     "text": "M. serratus posterior inferior"
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "explanation": "Funktion: Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-rhomboideus-major-karte",
+   "type": "flashcard",
+   "front": "**M. rhomboideus major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi von Th 1 bis Th 4\n**Ansatz:** Margo medialis unterhalb der Spina scapulae\n**Innervation:** N. dorsalis scapulae\n**Funktion:** Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-rhomboideus-minor-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. rhomboideus minor**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi von C 6 und C 7"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Margo medialis oberhalb bzw. auf Höhe der Spina scapulae"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. dorsalis scapulae"
+    },
+    {
+     "left": "Funktion",
+     "right": "Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi von C 1 bis C 4",
+    "Angulus superior und Margo medialis der Scapula",
+    "Procc. spinosi von Th 1 bis Th 4"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-rhomboideus-minor-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi von C 6 und C 7\nAnsatz: Margo medialis oberhalb bzw. auf Höhe der Spina scapulae\nInnervation: N. dorsalis scapulae",
+   "options": [
+    {
+     "text": "M. rhomboideus minor",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae"
+    },
+    {
+     "text": "M. rhomboideus major"
+    },
+    {
+     "text": "M. trapezius, Pars descendens"
+    }
+   ],
+   "explanation": "Funktion: Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-rhomboideus-minor-karte",
+   "type": "flashcard",
+   "front": "**M. rhomboideus minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi von C 6 und C 7\n**Ansatz:** Margo medialis oberhalb bzw. auf Höhe der Spina scapulae\n**Innervation:** N. dorsalis scapulae\n**Funktion:** Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-levator-scapulae-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. levator scapulae**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. transversi von C 1 bis C 4"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Angulus superior und Margo medialis der Scapula"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. dorsalis scapulae"
+    },
+    {
+     "left": "Funktion",
+     "right": "hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite"
+    }
+   ],
+   "distractors": [
+    "Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW",
+    "laterales Drittel der Clavicula",
+    "Procc. spinosi von C 6 und C 7"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-levator-scapulae-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. transversi von C 1 bis C 4\nAnsatz: Angulus superior und Margo medialis der Scapula\nInnervation: N. dorsalis scapulae",
+   "options": [
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars descendens"
+    },
+    {
+     "text": "M. rhomboideus minor"
+    },
+    {
+     "text": "M. trapezius, Pars transversa"
+    }
+   ],
+   "explanation": "Funktion: hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-levator-scapulae-karte",
+   "type": "flashcard",
+   "front": "**M. levator scapulae**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. transversi von C 1 bis C 4\n**Ansatz:** Angulus superior und Margo medialis der Scapula\n**Innervation:** N. dorsalis scapulae\n**Funktion:** hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "msk-trapezius-descendens-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. trapezius, Pars descendens**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW"
+    },
+    {
+     "left": "Ansatz",
+     "right": "laterales Drittel der Clavicula"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "left": "Funktion",
+     "right": "hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen"
+    }
+   ],
+   "distractors": [
+    "Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5",
+    "Acromion, Spina scapulae",
+    "Procc. transversi von C 1 bis C 4"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-descendens-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW\nAnsatz: laterales Drittel der Clavicula\nInnervation: R. externus des N. accessorius (XI), Äste des Plexus cervicalis",
+   "options": [
+    {
+     "text": "M. trapezius, Pars descendens",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars transversa"
+    },
+    {
+     "text": "M. levator scapulae"
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    }
+   ],
+   "explanation": "Funktion: hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-descendens-karte",
+   "type": "flashcard",
+   "front": "**M. trapezius, Pars descendens**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW\n**Ansatz:** laterales Drittel der Clavicula\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-transversa-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. trapezius, Pars transversa**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Acromion, Spina scapulae"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "left": "Funktion",
+     "right": "verlagert die Scapula nach medial (Retraktion)"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi von Th 5 bis Th 12",
+    "Spina scapulae",
+    "Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-transversa-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5\nAnsatz: Acromion, Spina scapulae\nInnervation: R. externus des N. accessorius (XI), Äste des Plexus cervicalis",
+   "options": [
+    {
+     "text": "M. trapezius, Pars transversa",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    },
+    {
+     "text": "M. trapezius, Pars descendens"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    }
+   ],
+   "explanation": "Funktion: verlagert die Scapula nach medial (Retraktion)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-transversa-karte",
+   "type": "flashcard",
+   "front": "**M. trapezius, Pars transversa**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5\n**Ansatz:** Acromion, Spina scapulae\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** verlagert die Scapula nach medial (Retraktion)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-ascendens-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. trapezius, Pars ascendens**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi von Th 5 bis Th 12"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Spina scapulae"
+    },
+    {
+     "left": "Innervation",
+     "right": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "left": "Funktion",
+     "right": "senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae",
+    "Crista tuberculi minoris humeri",
+    "Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-ascendens-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi von Th 5 bis Th 12\nAnsatz: Spina scapulae\nInnervation: R. externus des N. accessorius (XI), Äste des Plexus cervicalis",
+   "options": [
+    {
+     "text": "M. trapezius, Pars ascendens",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. trapezius, Pars transversa"
+    },
+    {
+     "text": "M. pectoralis minor"
+    }
+   ],
+   "explanation": "Funktion: senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-trapezius-ascendens-karte",
+   "type": "flashcard",
+   "front": "**M. trapezius, Pars ascendens**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi von Th 5 bis Th 12\n**Ansatz:** Spina scapulae\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "msk-latissimus-dorsi-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. latissimus dorsi**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Crista tuberculi minoris humeri"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. thoracodorsalis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Art. humeri: Adduktion, Retroversion, Innenrotation. Bei fixiertem Arm Rippenhebung (oberer Teil) oder Rippensenkung (unterer Teil, „Hustenmuskel“)"
+    }
+   ],
+   "distractors": [
+    "Costae III bis V, Knorpel-Knochen-Grenze",
+    "Proc. coracoideus",
+    "Procc. spinosi von Th 5 bis Th 12"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-latissimus-dorsi-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae\nAnsatz: Crista tuberculi minoris humeri\nInnervation: N. thoracodorsalis",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    },
+    {
+     "text": "M. serratus anterior"
+    }
+   ],
+   "explanation": "Funktion: Art. humeri: Adduktion, Retroversion, Innenrotation. Bei fixiertem Arm Rippenhebung (oberer Teil) oder Rippensenkung (unterer Teil, „Hustenmuskel“)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-latissimus-dorsi-karte",
+   "type": "flashcard",
+   "front": "**M. latissimus dorsi**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae\n**Ansatz:** Crista tuberculi minoris humeri\n**Innervation:** N. thoracodorsalis\n**Funktion:** Art. humeri: Adduktion, Retroversion, Innenrotation. Bei fixiertem Arm Rippenhebung (oberer Teil) oder Rippensenkung (unterer Teil, „Hustenmuskel“)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-pectoralis-minor-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. pectoralis minor**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Costae III bis V, Knorpel-Knochen-Grenze"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. coracoideus"
+    },
+    {
+     "left": "Innervation",
+     "right": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Senken der Scapula, Rückführung des elevierten Arms, bei fixiertem Schultergürtel Heben der Costae (Inspiration)"
+    }
+   ],
+   "distractors": [
+    "Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX)",
+    "Angulus superior, Margo medialis und Angulus inferior der Scapula",
+    "Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "msk-pectoralis-minor-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Costae III bis V, Knorpel-Knochen-Grenze\nAnsatz: Proc. coracoideus\nInnervation: Nn. pectorales medialis und lateralis",
+   "options": [
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    }
+   ],
+   "explanation": "Funktion: Senken der Scapula, Rückführung des elevierten Arms, bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "msk-pectoralis-minor-karte",
+   "type": "flashcard",
+   "front": "**M. pectoralis minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Costae III bis V, Knorpel-Knochen-Grenze\n**Ansatz:** Proc. coracoideus\n**Innervation:** Nn. pectorales medialis und lateralis\n**Funktion:** Senken der Scapula, Rückführung des elevierten Arms, bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "msk-serratus-anterior-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. serratus anterior**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX)"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Angulus superior, Margo medialis und Angulus inferior der Scapula"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. thoracicus longus"
+    },
+    {
+     "left": "Funktion",
+     "right": "Verschiebung der Scapula nach ventrolateral, Drehung der Scapula für die Elevation des Arms (Partes inferior und superior), bei fixiertem Schultergürtel Heben der Costae"
+    }
+   ],
+   "distractors": [
+    "Costae III bis V, Knorpel-Knochen-Grenze",
+    "Proc. coracoideus",
+    "Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "msk-serratus-anterior-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX)\nAnsatz: Angulus superior, Margo medialis und Angulus inferior der Scapula\nInnervation: N. thoracicus longus",
+   "options": [
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    }
+   ],
+   "explanation": "Funktion: Verschiebung der Scapula nach ventrolateral, Drehung der Scapula für die Elevation des Arms (Partes inferior und superior), bei fixiertem Schultergürtel Heben der Costae",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "msk-serratus-anterior-karte",
+   "type": "flashcard",
+   "front": "**M. serratus anterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX)\n**Ansatz:** Angulus superior, Margo medialis und Angulus inferior der Scapula\n**Innervation:** N. thoracicus longus\n**Funktion:** Verschiebung der Scapula nach ventrolateral, Drehung der Scapula für die Elevation des Arms (Partes inferior und superior), bei fixiertem Schultergürtel Heben der Costae",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "msk-intercostales-externi-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **Mm. intercostales externi**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Unterrand einer Costa"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Oberrand der nächsten tiefer liegenden Costa"
+    },
+    {
+     "left": "Innervation",
+     "right": "Nn. intercostales"
+    },
+    {
+     "left": "Funktion",
+     "right": "Heben der Costae (Inspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand"
+    }
+   ],
+   "distractors": [
+    "Oberrand einer Costa",
+    "Unterrand der nächsten höher gelegenen Costa",
+    "Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 73"
+  },
+  {
+   "id": "msk-intercostales-externi-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Unterrand einer Costa\nAnsatz: Oberrand der nächsten tiefer liegenden Costa\nInnervation: Nn. intercostales",
+   "options": [
+    {
+     "text": "Mm. intercostales externi",
+     "correct": true
+    },
+    {
+     "text": "Mm. intercostales interni"
+    },
+    {
+     "text": "M. transversus thoracis"
+    },
+    {
+     "text": "Diaphragma"
+    }
+   ],
+   "explanation": "Funktion: Heben der Costae (Inspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
+   "source": "Skript ANG 2 – Rumpf, Folie 73"
+  },
+  {
+   "id": "msk-intercostales-externi-karte",
+   "type": "flashcard",
+   "front": "**Mm. intercostales externi**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Unterrand einer Costa\n**Ansatz:** Oberrand der nächsten tiefer liegenden Costa\n**Innervation:** Nn. intercostales\n**Funktion:** Heben der Costae (Inspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
+   "source": "Skript ANG 2 – Rumpf, Folie 73"
+  },
+  {
+   "id": "msk-intercostales-interni-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **Mm. intercostales interni**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Oberrand einer Costa"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Unterrand der nächsten höher gelegenen Costa"
+    },
+    {
+     "left": "Innervation",
+     "right": "Nn. intercostales"
+    },
+    {
+     "left": "Funktion",
+     "right": "Senken der Costae (Exspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand"
+    }
+   ],
+   "distractors": [
+    "Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)",
+    "Innenseite der Cartilagines costales II bis VI",
+    "Unterrand einer Costa"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 74"
+  },
+  {
+   "id": "msk-intercostales-interni-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Oberrand einer Costa\nAnsatz: Unterrand der nächsten höher gelegenen Costa\nInnervation: Nn. intercostales",
+   "options": [
+    {
+     "text": "Mm. intercostales interni",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis"
+    },
+    {
+     "text": "Mm. intercostales externi"
+    },
+    {
+     "text": "Diaphragma"
+    }
+   ],
+   "explanation": "Funktion: Senken der Costae (Exspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
+   "source": "Skript ANG 2 – Rumpf, Folie 74"
+  },
+  {
+   "id": "msk-intercostales-interni-karte",
+   "type": "flashcard",
+   "front": "**Mm. intercostales interni**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Oberrand einer Costa\n**Ansatz:** Unterrand der nächsten höher gelegenen Costa\n**Innervation:** Nn. intercostales\n**Funktion:** Senken der Costae (Exspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
+   "source": "Skript ANG 2 – Rumpf, Folie 74"
+  },
+  {
+   "id": "msk-transversus-thoracis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. transversus thoracis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Innenseite der Cartilagines costales II bis VI"
+    },
+    {
+     "left": "Innervation",
+     "right": "Nn. intercostales"
+    },
+    {
+     "left": "Funktion",
+     "right": "Senken der Costae (Exspiration)"
+    }
+   ],
+   "distractors": [
+    "Pars sternalis: Rückseite des Proc. xiphoideus, Vagina musculi recti abdominis. Pars costalis: Innenseite des Arcus costalis und Costae XI bis XII. Pars lumbalis: L 1 bis L 3 und Ligg. arcuata",
+    "Centrum tendineum",
+    "Oberrand einer Costa"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 75"
+  },
+  {
+   "id": "msk-transversus-thoracis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)\nAnsatz: Innenseite der Cartilagines costales II bis VI\nInnervation: Nn. intercostales",
+   "options": [
+    {
+     "text": "M. transversus thoracis",
+     "correct": true
+    },
+    {
+     "text": "Diaphragma"
+    },
+    {
+     "text": "Mm. intercostales interni"
+    },
+    {
+     "text": "Mm. intercostales externi"
+    }
+   ],
+   "explanation": "Funktion: Senken der Costae (Exspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 75"
+  },
+  {
+   "id": "msk-transversus-thoracis-karte",
+   "type": "flashcard",
+   "front": "**M. transversus thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)\n**Ansatz:** Innenseite der Cartilagines costales II bis VI\n**Innervation:** Nn. intercostales\n**Funktion:** Senken der Costae (Exspiration)",
+   "source": "Skript ANG 2 – Rumpf, Folie 75"
+  },
+  {
+   "id": "msk-diaphragma-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **Diaphragma**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Pars sternalis: Rückseite des Proc. xiphoideus, Vagina musculi recti abdominis. Pars costalis: Innenseite des Arcus costalis und Costae XI bis XII. Pars lumbalis: L 1 bis L 3 und Ligg. arcuata"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Centrum tendineum"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. phrenicus"
+    },
+    {
+     "left": "Funktion",
+     "right": "Inspiration (wichtigster Atemmuskel), Widerlager für die Bauchmuskeln bei der Bauchpresse"
+    }
+   ],
+   "distractors": [
+    "Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)",
+    "Innenseite der Cartilagines costales II bis VI",
+    "Oberrand einer Costa"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 82"
+  },
+  {
+   "id": "msk-diaphragma-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Pars sternalis: Rückseite des Proc. xiphoideus, Vagina musculi recti abdominis. Pars costalis: Innenseite des Arcus costalis und Costae XI bis XII. Pars lumbalis: L 1 bis L 3 und Ligg. arcuata\nAnsatz: Centrum tendineum\nInnervation: N. phrenicus",
+   "options": [
+    {
+     "text": "Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis"
+    },
+    {
+     "text": "Mm. intercostales interni"
+    },
+    {
+     "text": "Mm. intercostales externi"
+    }
+   ],
+   "explanation": "Funktion: Inspiration (wichtigster Atemmuskel), Widerlager für die Bauchmuskeln bei der Bauchpresse",
+   "source": "Skript ANG 2 – Rumpf, Folie 82"
+  },
+  {
+   "id": "msk-diaphragma-karte",
+   "type": "flashcard",
+   "front": "**Diaphragma**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Pars sternalis: Rückseite des Proc. xiphoideus, Vagina musculi recti abdominis. Pars costalis: Innenseite des Arcus costalis und Costae XI bis XII. Pars lumbalis: L 1 bis L 3 und Ligg. arcuata\n**Ansatz:** Centrum tendineum\n**Innervation:** N. phrenicus\n**Funktion:** Inspiration (wichtigster Atemmuskel), Widerlager für die Bauchmuskeln bei der Bauchpresse",
+   "source": "Skript ANG 2 – Rumpf, Folie 82"
+  },
+  {
+   "id": "msk-obliquus-externus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. obliquus externus abdominis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Außenfläche der Costae V/VI bis XII"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Labium externum der Crista iliaca, Lig. inguinale, über das vordere Blatt der Vagina musculi recti abdominis an der Linea alba"
+    },
+    {
+     "left": "Innervation",
+     "right": "kaudale Nn. intercostales"
+    },
+    {
+     "left": "Funktion",
+     "right": "Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung des Rumpfes nach kontralateral und Neigung nach ipsilateral"
+    }
+   ],
+   "distractors": [
+    "Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale",
+    "Unterrand der Costae IX bis XII, über vorderes und hinteres Blatt der Vagina musculi recti abdominis an der Linea alba",
+    "Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-obliquus-externus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Außenfläche der Costae V/VI bis XII\nAnsatz: Labium externum der Crista iliaca, Lig. inguinale, über das vordere Blatt der Vagina musculi recti abdominis an der Linea alba\nInnervation: kaudale Nn. intercostales",
+   "options": [
+    {
+     "text": "M. obliquus externus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis"
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    }
+   ],
+   "explanation": "Funktion: Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung des Rumpfes nach kontralateral und Neigung nach ipsilateral",
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-obliquus-externus-karte",
+   "type": "flashcard",
+   "front": "**M. obliquus externus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Außenfläche der Costae V/VI bis XII\n**Ansatz:** Labium externum der Crista iliaca, Lig. inguinale, über das vordere Blatt der Vagina musculi recti abdominis an der Linea alba\n**Innervation:** kaudale Nn. intercostales\n**Funktion:** Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung des Rumpfes nach kontralateral und Neigung nach ipsilateral",
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-obliquus-internus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. obliquus internus abdominis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Unterrand der Costae IX bis XII, über vorderes und hinteres Blatt der Vagina musculi recti abdominis an der Linea alba"
+    },
+    {
+     "left": "Innervation",
+     "right": "kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung und Neigung des Rumpfes nach ipsilateral"
+    }
+   ],
+   "distractors": [
+    "Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale",
+    "über das hintere Blatt der Vagina musculi recti abdominis (kaudal der Linea arcuata über das vordere Blatt) an der Linea alba",
+    "Außenfläche der Costae V/VI bis XII"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-obliquus-internus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale\nAnsatz: Unterrand der Costae IX bis XII, über vorderes und hinteres Blatt der Vagina musculi recti abdominis an der Linea alba\nInnervation: kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis)",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "M. obliquus externus abdominis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    }
+   ],
+   "explanation": "Funktion: Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung und Neigung des Rumpfes nach ipsilateral",
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-obliquus-internus-karte",
+   "type": "flashcard",
+   "front": "**M. obliquus internus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale\n**Ansatz:** Unterrand der Costae IX bis XII, über vorderes und hinteres Blatt der Vagina musculi recti abdominis an der Linea alba\n**Innervation:** kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis)\n**Funktion:** Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung und Neigung des Rumpfes nach ipsilateral",
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-transversus-abdominis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. transversus abdominis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale"
+    },
+    {
+     "left": "Ansatz",
+     "right": "über das hintere Blatt der Vagina musculi recti abdominis (kaudal der Linea arcuata über das vordere Blatt) an der Linea alba"
+    },
+    {
+     "left": "Innervation",
+     "right": "kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis, N. genitofemoralis)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Einschnürung der Taille, Beugung des Rumpfes, Bauchpresse, Ausatmung"
+    }
+   ],
+   "distractors": [
+    "Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea",
+    "Symphysis pubica, Tuberculum pubicum",
+    "Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-transversus-abdominis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale\nAnsatz: über das hintere Blatt der Vagina musculi recti abdominis (kaudal der Linea arcuata über das vordere Blatt) an der Linea alba\nInnervation: kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis, N. genitofemoralis)",
+   "options": [
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. obliquus internus abdominis"
+    },
+    {
+     "text": "M. pyramidalis"
+    }
+   ],
+   "explanation": "Funktion: Einschnürung der Taille, Beugung des Rumpfes, Bauchpresse, Ausatmung",
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-transversus-abdominis-karte",
+   "type": "flashcard",
+   "front": "**M. transversus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale\n**Ansatz:** über das hintere Blatt der Vagina musculi recti abdominis (kaudal der Linea arcuata über das vordere Blatt) an der Linea alba\n**Innervation:** kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis, N. genitofemoralis)\n**Funktion:** Einschnürung der Taille, Beugung des Rumpfes, Bauchpresse, Ausatmung",
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-rectus-abdominis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. rectus abdominis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Symphysis pubica, Tuberculum pubicum"
+    },
+    {
+     "left": "Innervation",
+     "right": "kaudale Nn. intercostales"
+    },
+    {
+     "left": "Funktion",
+     "right": "Beugung des Rumpfes"
+    }
+   ],
+   "distractors": [
+    "Symphysis pubica",
+    "Linea alba",
+    "Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-rectus-abdominis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea\nAnsatz: Symphysis pubica, Tuberculum pubicum\nInnervation: kaudale Nn. intercostales",
+   "options": [
+    {
+     "text": "M. rectus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. pyramidalis"
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "M. quadratus lumborum"
+    }
+   ],
+   "explanation": "Funktion: Beugung des Rumpfes",
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-rectus-abdominis-karte",
+   "type": "flashcard",
+   "front": "**M. rectus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea\n**Ansatz:** Symphysis pubica, Tuberculum pubicum\n**Innervation:** kaudale Nn. intercostales\n**Funktion:** Beugung des Rumpfes",
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-pyramidalis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. pyramidalis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Symphysis pubica"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Linea alba"
+    },
+    {
+     "left": "Innervation",
+     "right": "kaudale Nn. intercostales"
+    },
+    {
+     "left": "Funktion",
+     "right": "spannt die Linea alba"
+    }
+   ],
+   "distractors": [
+    "Labium internum der Crista iliaca",
+    "Costa XII, Procc. costales von L 1 bis L 4",
+    "Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-pyramidalis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Symphysis pubica\nAnsatz: Linea alba\nInnervation: kaudale Nn. intercostales",
+   "options": [
+    {
+     "text": "M. pyramidalis",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum"
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. psoas major"
+    }
+   ],
+   "explanation": "Funktion: spannt die Linea alba",
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-pyramidalis-karte",
+   "type": "flashcard",
+   "front": "**M. pyramidalis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Symphysis pubica\n**Ansatz:** Linea alba\n**Innervation:** kaudale Nn. intercostales\n**Funktion:** spannt die Linea alba",
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-quadratus-lumborum-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. quadratus lumborum**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Labium internum der Crista iliaca"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Costa XII, Procc. costales von L 1 bis L 4"
+    },
+    {
+     "left": "Innervation",
+     "right": "kaudale Nn. intercostales (N. subcostalis), Plexus lumbalis (direkte Äste)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Seitneigung des Rumpfes (einseitig), Extension und Stabilisierung der LWS"
+    }
+   ],
+   "distractors": [
+    "Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4",
+    "Trochanter minor des Femur",
+    "Symphysis pubica"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 88"
+  },
+  {
+   "id": "msk-quadratus-lumborum-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Labium internum der Crista iliaca\nAnsatz: Costa XII, Procc. costales von L 1 bis L 4\nInnervation: kaudale Nn. intercostales (N. subcostalis), Plexus lumbalis (direkte Äste)",
+   "options": [
+    {
+     "text": "M. quadratus lumborum",
+     "correct": true
+    },
+    {
+     "text": "M. psoas major"
+    },
+    {
+     "text": "M. pyramidalis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    }
+   ],
+   "explanation": "Funktion: Seitneigung des Rumpfes (einseitig), Extension und Stabilisierung der LWS",
+   "source": "Skript ANG 2 – Rumpf, Folie 88"
+  },
+  {
+   "id": "msk-quadratus-lumborum-karte",
+   "type": "flashcard",
+   "front": "**M. quadratus lumborum**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Labium internum der Crista iliaca\n**Ansatz:** Costa XII, Procc. costales von L 1 bis L 4\n**Innervation:** kaudale Nn. intercostales (N. subcostalis), Plexus lumbalis (direkte Äste)\n**Funktion:** Seitneigung des Rumpfes (einseitig), Extension und Stabilisierung der LWS",
+   "source": "Skript ANG 2 – Rumpf, Folie 88"
+  },
+  {
+   "id": "msk-psoas-major-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. psoas major**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Trochanter minor des Femur"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. femoralis, Plexus lumbalis (direkte Äste)"
+    },
+    {
+     "left": "Funktion",
+     "right": "Flexion und Rotation in der Art. coxae, Seitneigung und Beugung der LWS"
+    }
+   ],
+   "distractors": [
+    "Labium internum der Crista iliaca",
+    "Costa XII, Procc. costales von L 1 bis L 4",
+    "Symphysis pubica"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 88"
+  },
+  {
+   "id": "msk-psoas-major-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4\nAnsatz: Trochanter minor des Femur\nInnervation: N. femoralis, Plexus lumbalis (direkte Äste)",
+   "options": [
+    {
+     "text": "M. psoas major",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum"
+    },
+    {
+     "text": "M. pyramidalis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    }
+   ],
+   "explanation": "Funktion: Flexion und Rotation in der Art. coxae, Seitneigung und Beugung der LWS",
+   "source": "Skript ANG 2 – Rumpf, Folie 88"
+  },
+  {
+   "id": "msk-psoas-major-karte",
+   "type": "flashcard",
+   "front": "**M. psoas major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4\n**Ansatz:** Trochanter minor des Femur\n**Innervation:** N. femoralis, Plexus lumbalis (direkte Äste)\n**Funktion:** Flexion und Rotation in der Art. coxae, Seitneigung und Beugung der LWS",
+   "source": "Skript ANG 2 – Rumpf, Folie 88"
+  },
+  {
+   "id": "msk-supraspinatus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. supraspinatus**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Fossa supraspinata"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberculum majus"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. suprascapularis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Abduktion (Start)"
+    }
+   ],
+   "distractors": [
+    "Fossa infraspinata",
+    "Margo lateralis der Scapula",
+    "N. axillaris"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-supraspinatus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Fossa supraspinata\nAnsatz: Tuberculum majus\nInnervation: N. suprascapularis",
+   "options": [
+    {
+     "text": "M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. teres minor"
+    },
+    {
+     "text": "M. subscapularis"
+    }
+   ],
+   "explanation": "Funktion: Abduktion (Start)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-supraspinatus-karte",
+   "type": "flashcard",
+   "front": "**M. supraspinatus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Fossa supraspinata\n**Ansatz:** Tuberculum majus\n**Innervation:** N. suprascapularis\n**Funktion:** Abduktion (Start)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-infraspinatus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. infraspinatus**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Fossa infraspinata"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberculum majus"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. suprascapularis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Außenrotation"
+    }
+   ],
+   "distractors": [
+    "Margo lateralis der Scapula",
+    "Fossa supraspinata",
+    "N. axillaris"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-infraspinatus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Fossa infraspinata\nAnsatz: Tuberculum majus\nInnervation: N. suprascapularis",
+   "options": [
+    {
+     "text": "M. infraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor"
+    },
+    {
+     "text": "M. supraspinatus"
+    },
+    {
+     "text": "M. subscapularis"
+    }
+   ],
+   "explanation": "Funktion: Außenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-infraspinatus-karte",
+   "type": "flashcard",
+   "front": "**M. infraspinatus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Fossa infraspinata\n**Ansatz:** Tuberculum majus\n**Innervation:** N. suprascapularis\n**Funktion:** Außenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-teres-minor-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. teres minor**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Margo lateralis der Scapula"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberculum majus"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. axillaris"
+    },
+    {
+     "left": "Funktion",
+     "right": "Außenrotation, schwache Adduktion"
+    }
+   ],
+   "distractors": [
+    "Fossa subscapularis",
+    "Tuberculum minus",
+    "Fossa infraspinata"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-teres-minor-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Margo lateralis der Scapula\nAnsatz: Tuberculum majus\nInnervation: N. axillaris",
+   "options": [
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. teres major"
+    }
+   ],
+   "explanation": "Funktion: Außenrotation, schwache Adduktion",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-teres-minor-karte",
+   "type": "flashcard",
+   "front": "**M. teres minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Margo lateralis der Scapula\n**Ansatz:** Tuberculum majus\n**Innervation:** N. axillaris\n**Funktion:** Außenrotation, schwache Adduktion",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-subscapularis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. subscapularis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Fossa subscapularis"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberculum minus"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. subscapularis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Innenrotation"
+    }
+   ],
+   "distractors": [
+    "Angulus inferior scapulae",
+    "Crista tuberculi minoris (medial vom M. latissimus dorsi)",
+    "Margo lateralis der Scapula"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-subscapularis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Fossa subscapularis\nAnsatz: Tuberculum minus\nInnervation: N. subscapularis",
+   "options": [
+    {
+     "text": "M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. teres minor"
+    },
+    {
+     "text": "M. pectoralis major"
+    }
+   ],
+   "explanation": "Funktion: Innenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-subscapularis-karte",
+   "type": "flashcard",
+   "front": "**M. subscapularis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Fossa subscapularis\n**Ansatz:** Tuberculum minus\n**Innervation:** N. subscapularis\n**Funktion:** Innenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "msk-teres-major-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. teres major**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Angulus inferior scapulae"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Crista tuberculi minoris (medial vom M. latissimus dorsi)"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. thoracodorsalis oder N. subscapularis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Retroversion, Adduktion, Innenrotation"
+    }
+   ],
+   "distractors": [
+    "Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis",
+    "Crista tuberculi majoris humeri",
+    "Fossa subscapularis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-teres-major-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Angulus inferior scapulae\nAnsatz: Crista tuberculi minoris (medial vom M. latissimus dorsi)\nInnervation: N. thoracodorsalis oder N. subscapularis",
+   "options": [
+    {
+     "text": "M. teres major",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. coracobrachialis"
+    }
+   ],
+   "explanation": "Funktion: Retroversion, Adduktion, Innenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-teres-major-karte",
+   "type": "flashcard",
+   "front": "**M. teres major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Angulus inferior scapulae\n**Ansatz:** Crista tuberculi minoris (medial vom M. latissimus dorsi)\n**Innervation:** N. thoracodorsalis oder N. subscapularis\n**Funktion:** Retroversion, Adduktion, Innenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-pectoralis-major-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. pectoralis major**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Crista tuberculi majoris humeri"
+    },
+    {
+     "left": "Innervation",
+     "right": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)"
+    }
+   ],
+   "distractors": [
+    "Proc. coracoideus",
+    "medial an der Mitte des Humerus",
+    "Angulus inferior scapulae"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "msk-pectoralis-major-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis\nAnsatz: Crista tuberculi majoris humeri\nInnervation: Nn. pectorales medialis und lateralis",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis"
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. deltoideus"
+    }
+   ],
+   "explanation": "Funktion: Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "msk-pectoralis-major-karte",
+   "type": "flashcard",
+   "front": "**M. pectoralis major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis\n**Ansatz:** Crista tuberculi majoris humeri\n**Innervation:** Nn. pectorales medialis und lateralis\n**Funktion:** Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "msk-coracobrachialis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. coracobrachialis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Proc. coracoideus"
+    },
+    {
+     "left": "Ansatz",
+     "right": "medial an der Mitte des Humerus"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. musculocutaneus"
+    },
+    {
+     "left": "Funktion",
+     "right": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    }
+   ],
+   "distractors": [
+    "Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae",
+    "Tuberositas deltoidea",
+    "Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "msk-coracobrachialis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Proc. coracoideus\nAnsatz: medial an der Mitte des Humerus\nInnervation: N. musculocutaneus",
+   "options": [
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus"
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. teres major"
+    }
+   ],
+   "explanation": "Funktion: Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "msk-coracobrachialis-karte",
+   "type": "flashcard",
+   "front": "**M. coracobrachialis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Proc. coracoideus\n**Ansatz:** medial an der Mitte des Humerus\n**Innervation:** N. musculocutaneus\n**Funktion:** Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "msk-deltoideus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. deltoideus**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberositas deltoidea"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. axillaris"
+    },
+    {
+     "left": "Funktion",
+     "right": "Abduktion (Pars acromialis bis zur Horizontalen). Pars clavicularis: Anteversion, Innenrotation. Pars spinalis: Retroversion, Außenrotation"
+    }
+   ],
+   "distractors": [
+    "Proc. coracoideus",
+    "medial an der Mitte des Humerus",
+    "Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "msk-deltoideus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae\nAnsatz: Tuberositas deltoidea\nInnervation: N. axillaris",
+   "options": [
+    {
+     "text": "M. deltoideus",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis"
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. teres major"
+    }
+   ],
+   "explanation": "Funktion: Abduktion (Pars acromialis bis zur Horizontalen). Pars clavicularis: Anteversion, Innenrotation. Pars spinalis: Retroversion, Außenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "msk-deltoideus-karte",
+   "type": "flashcard",
+   "front": "**M. deltoideus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae\n**Ansatz:** Tuberositas deltoidea\n**Innervation:** N. axillaris\n**Funktion:** Abduktion (Pars acromialis bis zur Horizontalen). Pars clavicularis: Anteversion, Innenrotation. Pars spinalis: Retroversion, Außenrotation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "msk-biceps-brachii-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. biceps brachii**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberositas radii und über die Aponeurosis bicipitalis an der Fascia antebrachii"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. musculocutaneus"
+    },
+    {
+     "left": "Funktion",
+     "right": "Art. cubiti: Flexion, Supination. Art. humeri: Anteversion, schwache Abduktion (Caput longum), schwache Adduktion (Caput breve)"
+    }
+   ],
+   "distractors": [
+    "Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale",
+    "Tuberositas ulnae",
+    "Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "msk-biceps-brachii-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus\nAnsatz: Tuberositas radii und über die Aponeurosis bicipitalis an der Fascia antebrachii\nInnervation: N. musculocutaneus",
+   "options": [
+    {
+     "text": "M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. anconeus"
+    }
+   ],
+   "explanation": "Funktion: Art. cubiti: Flexion, Supination. Art. humeri: Anteversion, schwache Abduktion (Caput longum), schwache Adduktion (Caput breve)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "msk-biceps-brachii-karte",
+   "type": "flashcard",
+   "front": "**M. biceps brachii**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus\n**Ansatz:** Tuberositas radii und über die Aponeurosis bicipitalis an der Fascia antebrachii\n**Innervation:** N. musculocutaneus\n**Funktion:** Art. cubiti: Flexion, Supination. Art. humeri: Anteversion, schwache Abduktion (Caput longum), schwache Adduktion (Caput breve)",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "msk-brachialis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. brachialis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Tuberositas ulnae"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. musculocutaneus"
+    },
+    {
+     "left": "Funktion",
+     "right": "Flexion in der Art. cubiti, unabhängig von der Pro-/Supinationsstellung"
+    }
+   ],
+   "distractors": [
+    "Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri",
+    "Olecranon ulnae",
+    "Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "msk-brachialis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale\nAnsatz: Tuberositas ulnae\nInnervation: N. musculocutaneus",
+   "options": [
+    {
+     "text": "M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. biceps brachii"
+    },
+    {
+     "text": "M. anconeus"
+    }
+   ],
+   "explanation": "Funktion: Flexion in der Art. cubiti, unabhängig von der Pro-/Supinationsstellung",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "msk-brachialis-karte",
+   "type": "flashcard",
+   "front": "**M. brachialis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale\n**Ansatz:** Tuberositas ulnae\n**Innervation:** N. musculocutaneus\n**Funktion:** Flexion in der Art. cubiti, unabhängig von der Pro-/Supinationsstellung",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "msk-triceps-brachii-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. triceps brachii**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Olecranon ulnae"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. radialis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Extension in der Art. cubiti, Caput longum: Retroversion und schwache Adduktion in der Art. humeri"
+    }
+   ],
+   "distractors": [
+    "Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti",
+    "Olecranon ulnae (lateral), proximales Viertel der Ulna",
+    "Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "msk-triceps-brachii-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri\nAnsatz: Olecranon ulnae\nInnervation: N. radialis",
+   "options": [
+    {
+     "text": "M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. anconeus"
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. brachioradialis"
+    }
+   ],
+   "explanation": "Funktion: Extension in der Art. cubiti, Caput longum: Retroversion und schwache Adduktion in der Art. humeri",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "msk-triceps-brachii-karte",
+   "type": "flashcard",
+   "front": "**M. triceps brachii**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri\n**Ansatz:** Olecranon ulnae\n**Innervation:** N. radialis\n**Funktion:** Extension in der Art. cubiti, Caput longum: Retroversion und schwache Adduktion in der Art. humeri",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "msk-anconeus-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. anconeus**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Olecranon ulnae (lateral), proximales Viertel der Ulna"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. radialis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Extension in der Art. cubiti, Pronation (Führung der proximalen Ulna), Spannung der Gelenkkapsel"
+    }
+   ],
+   "distractors": [
+    "Margo lateralis des distalen Humerus, Septum intermusculare brachii laterale",
+    "Proc. styloideus radii",
+    "Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "msk-anconeus-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti\nAnsatz: Olecranon ulnae (lateral), proximales Viertel der Ulna\nInnervation: N. radialis",
+   "options": [
+    {
+     "text": "M. anconeus",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis"
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. brachialis"
+    }
+   ],
+   "explanation": "Funktion: Extension in der Art. cubiti, Pronation (Führung der proximalen Ulna), Spannung der Gelenkkapsel",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "msk-anconeus-karte",
+   "type": "flashcard",
+   "front": "**M. anconeus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti\n**Ansatz:** Olecranon ulnae (lateral), proximales Viertel der Ulna\n**Innervation:** N. radialis\n**Funktion:** Extension in der Art. cubiti, Pronation (Führung der proximalen Ulna), Spannung der Gelenkkapsel",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "msk-brachioradialis-steckbrief",
+   "type": "matching",
+   "question": "Steckbrief **M. brachioradialis**: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Margo lateralis des distalen Humerus, Septum intermusculare brachii laterale"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Proc. styloideus radii"
+    },
+    {
+     "left": "Innervation",
+     "right": "N. radialis"
+    },
+    {
+     "left": "Funktion",
+     "right": "Flexion in der Art. cubiti (in Semipronationsstellung), Pronation aus Supination und Supination aus Pronation, jeweils bis zur Semipronation"
+    }
+   ],
+   "distractors": [
+    "Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti",
+    "Olecranon ulnae (lateral), proximales Viertel der Ulna",
+    "Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "msk-brachioradialis-wer",
+   "type": "single",
+   "question": "Welcher Muskel passt zu diesem Steckbrief?\nUrsprung: Margo lateralis des distalen Humerus, Septum intermusculare brachii laterale\nAnsatz: Proc. styloideus radii\nInnervation: N. radialis",
+   "options": [
+    {
+     "text": "M. brachioradialis",
+     "correct": true
+    },
+    {
+     "text": "M. anconeus"
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. brachialis"
+    }
+   ],
+   "explanation": "Funktion: Flexion in der Art. cubiti (in Semipronationsstellung), Pronation aus Supination und Supination aus Pronation, jeweils bis zur Semipronation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "msk-brachioradialis-karte",
+   "type": "flashcard",
+   "front": "**M. brachioradialis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
+   "back": "**Ursprung:** Margo lateralis des distalen Humerus, Septum intermusculare brachii laterale\n**Ansatz:** Proc. styloideus radii\n**Innervation:** N. radialis\n**Funktion:** Flexion in der Art. cubiti (in Semipronationsstellung), Pronation aus Supination und Supination aus Pronation, jeweils bis zur Semipronation",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "msk-ort-mastoideus",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen am **Proc. mastoideus** an?",
+   "options": [
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis capitis",
+     "explain": "Os occipitale zwischen Linea nuchalis superior und inferior."
+    },
+    {
+     "text": "M. trapezius, Pars descendens",
+     "explain": "Sie entspringt an der Linea nuchalis superior."
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-ort-linea-nuchalis-superior",
+   "type": "multiple",
+   "question": "Welche Muskeln sind an der **Linea nuchalis superior** befestigt?",
+   "options": [
+    {
+     "text": "M. trapezius, Pars descendens (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus (Ansatz, lateral)",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis (Ansatz, lateral)",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor",
+     "explain": "Linea nuchalis inferior."
+    },
+    {
+     "text": "M. obliquus capitis inferior",
+     "explain": "Er zieht vom Axis zum Atlas."
+    },
+    {
+     "text": "M. longus capitis"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-ort-linea-nuchalis-inferior",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen an oder unmittelbar oberhalb der **Linea nuchalis inferior** an?",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior",
+     "explain": "Er setzt am Proc. transversus des Atlas an."
+    },
+    {
+     "text": "M. splenius capitis"
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-ort-pars-basilaris",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen an der **Pars basilaris ossis occipitalis** an?",
+   "options": [
+    {
+     "text": "M. longus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis anterior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis",
+     "correct": true
+    },
+    {
+     "text": "M. longus colli",
+     "explain": "Er endet an den Halswirbeln."
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    },
+    {
+     "text": "M. scalenus anterior"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-ort-atlas-transversus",
+   "type": "multiple",
+   "question": "Welche Muskeln sind am **Proc. transversus des Atlas** befestigt?",
+   "options": [
+    {
+     "text": "M. obliquus capitis superior (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. splenius cervicis (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor",
+     "explain": "Tuberculum posterius des Atlas."
+    },
+    {
+     "text": "M. rectus capitis anterior",
+     "explain": "Massa lateralis des Atlas."
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-ort-axis-spinosus",
+   "type": "multiple",
+   "question": "Welche Muskeln entspringen am **Proc. spinosus des Axis**?",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. splenius capitis"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 51"
+  },
+  {
+   "id": "msk-ort-costa-i",
+   "type": "multiple",
+   "question": "Welche Muskeln sind an der **Costa I** befestigt?",
+   "options": [
+    {
+     "text": "M. scalenus anterior (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus medius (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior, Pars superior (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus posterior",
+     "explain": "Costa II."
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Costae III bis V."
+    },
+    {
+     "text": "M. serratus posterior superior",
+     "explain": "Costae II bis V."
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-ort-clavicula",
+   "type": "multiple",
+   "question": "Welche Muskeln sind an der **Clavicula** befestigt?",
+   "options": [
+    {
+     "text": "M. trapezius, Pars descendens (Ansatz, laterales Drittel)",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars clavicularis (Ursprung, akromiales Drittel)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major, Pars clavicularis (Ursprung, mediale Hälfte)",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus, Caput claviculare (Ursprung, mediales Drittel)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Proc. coracoideus."
+    },
+    {
+     "text": "M. supraspinatus"
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-clavicula-abschnitte",
+   "type": "matching",
+   "question": "Vier Muskeln teilen sich die Clavicula. Ordne ihnen ihren Abschnitt zu.",
+   "pairs": [
+    {
+     "left": "M. sternocleidomastoideus, Caput claviculare",
+     "right": "Ursprung am medialen Drittel"
+    },
+    {
+     "left": "M. pectoralis major, Pars clavicularis",
+     "right": "Ursprung an der medialen Hälfte"
+    },
+    {
+     "left": "M. trapezius, Pars descendens",
+     "right": "Ansatz am lateralen Drittel"
+    },
+    {
+     "left": "M. deltoideus, Pars clavicularis",
+     "right": "Ursprung am lateralen (akromialen) Drittel"
+    }
+   ],
+   "explanation": "Am lateralen Drittel liegen sich der Ansatz des M. trapezius und der Ursprung des M. deltoideus gegenüber.",
+   "source": "Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-ort-acromion-spina",
+   "type": "multiple",
+   "question": "Welche Muskeln sind an **Acromion** oder **Spina scapulae** befestigt?",
+   "options": [
+    {
+     "text": "M. trapezius, Pars transversa (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars ascendens (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars acromialis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars spinalis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. supraspinatus",
+     "explain": "Er entspringt in der Fossa supraspinata und zieht unter dem Acromion durch."
+    },
+    {
+     "text": "M. rhomboideus major",
+     "explain": "Margo medialis."
+    },
+    {
+     "text": "M. teres minor",
+     "explain": "Margo lateralis."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-ort-margo-medialis",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen am **Margo medialis der Scapula** an?",
+   "options": [
+    {
+     "text": "M. rhomboideus major",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus minor",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars ascendens",
+     "explain": "Spina scapulae."
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. subscapularis",
+     "explain": "Er entspringt in der Fossa subscapularis."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-ort-angulus-inferior",
+   "type": "multiple",
+   "question": "Welche Muskeln sind am **Angulus inferior scapulae** befestigt?",
+   "options": [
+    {
+     "text": "M. teres major (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi, Pars scapularis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior, Pars inferior (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "explain": "Margo lateralis."
+    },
+    {
+     "text": "M. levator scapulae",
+     "explain": "Angulus superior."
+    },
+    {
+     "text": "M. infraspinatus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-ort-angulus-superior",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen am **Angulus superior scapulae** an?",
+   "options": [
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior, Pars superior",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus minor",
+     "explain": "Margo medialis auf Höhe der Spina scapulae."
+    },
+    {
+     "text": "M. supraspinatus"
+    },
+    {
+     "text": "M. trapezius, Pars descendens",
+     "explain": "Clavicula."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-humerus-proximal",
+   "type": "matching",
+   "question": "Ordne den Ansatzstellen am proximalen Humerus ihre Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Tuberculum majus",
+     "right": "M. supraspinatus, M. infraspinatus, M. teres minor"
+    },
+    {
+     "left": "Tuberculum minus",
+     "right": "M. subscapularis"
+    },
+    {
+     "left": "Crista tuberculi majoris",
+     "right": "M. pectoralis major"
+    },
+    {
+     "left": "Crista tuberculi minoris",
+     "right": "M. latissimus dorsi, M. teres major"
+    },
+    {
+     "left": "Tuberositas deltoidea",
+     "right": "M. deltoideus"
+    }
+   ],
+   "distractors": [
+    "M. coracobrachialis, M. biceps brachii"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-cristae-merksatz",
+   "type": "single",
+   "question": "Am Sulcus intertubercularis setzen drei große Muskeln an. Welche Zuordnung stimmt?",
+   "options": [
+    {
+     "text": "M. pectoralis major an der Crista tuberculi majoris, M. latissimus dorsi und M. teres major an der Crista tuberculi minoris",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi an der Crista tuberculi majoris, M. pectoralis major und M. teres major an der Crista tuberculi minoris"
+    },
+    {
+     "text": "Alle drei an der Crista tuberculi majoris"
+    },
+    {
+     "text": "M. teres major an der Crista tuberculi majoris, M. pectoralis major und M. latissimus dorsi an der Crista tuberculi minoris"
+    }
+   ],
+   "explanation": "Alle drei sind Adduktoren und Innenrotatoren der Art. humeri. Der von ventral kommende M. pectoralis major antevertiert zusätzlich, die von dorsal kommenden Mm. latissimus dorsi und teres major retrovertieren.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-ort-septa",
+   "type": "multiple",
+   "question": "Welche Muskeln entspringen an den **Septa intermuscularia brachii**?",
+   "options": [
+    {
+     "text": "M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "M. triceps brachii (Caput laterale und Caput mediale)",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii"
+    },
+    {
+     "text": "M. coracobrachialis"
+    },
+    {
+     "text": "M. anconeus",
+     "explain": "Epicondylus lateralis und Gelenkkapsel."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-unterarm-ansaetze",
+   "type": "matching",
+   "question": "Ordne den Ansatzstellen an Radius und Ulna ihre Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Tuberositas radii",
+     "right": "M. biceps brachii"
+    },
+    {
+     "left": "Tuberositas ulnae",
+     "right": "M. brachialis"
+    },
+    {
+     "left": "Olecranon",
+     "right": "M. triceps brachii und M. anconeus"
+    },
+    {
+     "left": "Proc. styloideus radii",
+     "right": "M. brachioradialis"
+    }
+   ],
+   "distractors": [
+    "M. coracobrachialis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-ort-crista-iliaca",
+   "type": "multiple",
+   "question": "Welche Muskeln sind an der **Crista iliaca** befestigt?",
+   "options": [
+    {
+     "text": "M. obliquus externus abdominis (Ansatz, Labium externum)",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis (Ursprung, Linea intermedia)",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis (Ursprung, Labium internum)",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum (Ursprung, Labium internum)",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi (Ursprung, hinteres Drittel)",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis lumborum (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis",
+     "explain": "Symphysis pubica und Tuberculum pubicum."
+    },
+    {
+     "text": "M. psoas major",
+     "explain": "Er entspringt an der Wirbelsäule."
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-crista-iliaca-lippen",
+   "type": "matching",
+   "question": "Die drei seitlichen Bauchmuskeln nutzen die drei Linien der Crista iliaca von außen nach innen. Ordne zu.",
+   "pairs": [
+    {
+     "left": "Labium externum",
+     "right": "M. obliquus externus abdominis"
+    },
+    {
+     "left": "Linea intermedia",
+     "right": "M. obliquus internus abdominis"
+    },
+    {
+     "left": "Labium internum",
+     "right": "M. transversus abdominis"
+    }
+   ],
+   "distractors": [
+    "M. rectus abdominis",
+    "M. psoas major"
+   ],
+   "explanation": "Die Reihenfolge an der Crista iliaca entspricht der Schichtung der Bauchwand von außen nach innen. Am Labium internum entspringt zusätzlich der M. quadratus lumborum.",
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-ort-lig-inguinale",
+   "type": "multiple",
+   "question": "Welche Muskeln sind am **Lig. inguinale** befestigt?",
+   "options": [
+    {
+     "text": "M. obliquus externus abdominis (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. pyramidalis"
+    },
+    {
+     "text": "M. quadratus lumborum"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 86"
+  },
+  {
+   "id": "msk-ort-ftl",
+   "type": "multiple",
+   "question": "Welche Muskeln entspringen (auch) an der **Fascia thoracolumbalis**?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis lumborum",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis",
+     "explain": "Er entspringt an der Außenfläche der Costae V/VI bis XII."
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. serratus posterior superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-ort-linea-alba",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen (direkt oder über die Vagina musculi recti abdominis) an der **Linea alba** an?",
+   "options": [
+    {
+     "text": "M. obliquus externus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. pyramidalis",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum"
+    },
+    {
+     "text": "M. psoas major"
+    },
+    {
+     "text": "M. rectus abdominis",
+     "explain": "Er liegt in der Vagina musculi recti abdominis und setzt an Symphysis pubica und Tuberculum pubicum an."
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-ort-costa-xii",
+   "type": "multiple",
+   "question": "Welche Muskeln sind an der **Costa XII** befestigt?",
+   "options": [
+    {
+     "text": "M. quadratus lumborum (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "Diaphragma, Pars costalis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi, Pars costalis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior superior",
+     "explain": "Costae II bis V."
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Costae III bis V."
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-ort-sternum",
+   "type": "multiple",
+   "question": "Welche Muskeln sind am **Sternum** befestigt?",
+   "options": [
+    {
+     "text": "M. sternocleidomastoideus, Caput sternale (Manubrium sterni)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major, Pars sternocostalis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis (Innenseite)",
+     "correct": true
+    },
+    {
+     "text": "Diaphragma, Pars sternalis (Rückseite des Proc. xiphoideus)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Costae III bis V."
+    },
+    {
+     "text": "M. serratus anterior"
+    },
+    {
+     "text": "M. obliquus externus abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-ort-symphyse",
+   "type": "multiple",
+   "question": "Welche Muskeln sind an der **Symphysis pubica** befestigt?",
+   "options": [
+    {
+     "text": "M. rectus abdominis (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. pyramidalis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis"
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "M. psoas major",
+     "explain": "Trochanter minor des Femur."
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-procc-spinosi",
+   "type": "matching",
+   "question": "Viele oberflächliche Rückenmuskeln entspringen an Procc. spinosi. Ordne ihnen ihre Höhe zu.",
+   "pairs": [
+    {
+     "left": "M. rhomboideus minor",
+     "right": "C 6 und C 7"
+    },
+    {
+     "left": "M. rhomboideus major",
+     "right": "Th 1 bis Th 4"
+    },
+    {
+     "left": "M. trapezius, Pars transversa",
+     "right": "Th 1 bis Th 5"
+    },
+    {
+     "left": "M. trapezius, Pars ascendens",
+     "right": "Th 5 bis Th 12"
+    },
+    {
+     "left": "M. latissimus dorsi, Pars vertebralis",
+     "right": "Th 7 bis Th 12 und über die Fascia thoracolumbalis die LWS"
+    }
+   ],
+   "distractors": [
+    "C 1 bis C 4"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-serrati-posteriores",
+   "type": "matching",
+   "question": "Vergleiche die beiden Mm. serrati posteriores.",
+   "pairs": [
+    {
+     "left": "M. serratus posterior superior",
+     "right": "von C 6 bis Th 2 schräg nach kaudal-lateral zu den Costae II bis V, hebt die Costae"
+    },
+    {
+     "left": "M. serratus posterior inferior",
+     "right": "von Th 11 bis L 2 schräg nach kranial-lateral zu den Costae IX bis XII, senkt die Costae"
+    }
+   ],
+   "distractors": [
+    "von den Costae I bis IX zum Margo medialis der Scapula"
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 58"
+  },
+  {
+   "id": "msk-halswirbel-tubercula",
+   "type": "matching",
+   "question": "Mehrere Halsmuskeln entspringen an den Tubercula der Procc. transversi. Ordne zu.",
+   "pairs": [
+    {
+     "left": "M. scalenus anterior",
+     "right": "Tubercula anteriora von C 3 bis C 6"
+    },
+    {
+     "left": "M. scalenus medius",
+     "right": "Tubercula posteriora von C 3 bis C 7"
+    },
+    {
+     "left": "M. scalenus posterior",
+     "right": "Tubercula posteriora von C 5 bis C 7"
+    },
+    {
+     "left": "M. levator scapulae",
+     "right": "Procc. transversi von C 1 bis C 4"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi von C 6 und C 7"
+   ],
+   "explanation": "Der M. longus capitis entspringt wie der M. scalenus anterior an den Tubercula anteriora von C 3 bis C 6, zieht aber nach kranial zur Pars basilaris ossis occipitalis.",
+   "source": "Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-scalenus-longus",
+   "type": "single",
+   "question": "M. scalenus anterior und M. longus capitis entspringen beide an den Tubercula anteriora von C 3 bis C 6. Wodurch unterscheiden sie sich?",
+   "options": [
+    {
+     "text": "Der M. scalenus anterior zieht nach kaudal zur Costa I, der M. longus capitis nach kranial zur Pars basilaris ossis occipitalis",
+     "correct": true
+    },
+    {
+     "text": "Der M. scalenus anterior zieht nach kranial zum Proc. mastoideus, der M. longus capitis nach kaudal zur Costa II"
+    },
+    {
+     "text": "Beide ziehen zur Costa I, der M. longus capitis liegt nur tiefer"
+    },
+    {
+     "text": "Der M. longus capitis wird vom N. accessorius innerviert"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 54"
+  },
+  {
+   "id": "msk-nerven-schulterguertel",
+   "type": "matching",
+   "question": "Ordne den Muskeln des Schultergürtels ihre Innervation zu.",
+   "pairs": [
+    {
+     "left": "M. trapezius",
+     "right": "R. externus des N. accessorius (XI) und Äste des Plexus cervicalis"
+    },
+    {
+     "left": "Mm. rhomboidei und M. levator scapulae",
+     "right": "N. dorsalis scapulae"
+    },
+    {
+     "left": "M. serratus anterior",
+     "right": "N. thoracicus longus"
+    },
+    {
+     "left": "M. pectoralis minor",
+     "right": "Nn. pectorales medialis und lateralis"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. suprascapularis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-nerven-schulter",
+   "type": "matching",
+   "question": "Ordne den Muskeln der Art. humeri ihre Innervation zu.",
+   "pairs": [
+    {
+     "left": "M. supraspinatus und M. infraspinatus",
+     "right": "N. suprascapularis"
+    },
+    {
+     "left": "M. deltoideus und M. teres minor",
+     "right": "N. axillaris"
+    },
+    {
+     "left": "M. subscapularis",
+     "right": "N. subscapularis"
+    },
+    {
+     "left": "M. latissimus dorsi",
+     "right": "N. thoracodorsalis"
+    },
+    {
+     "left": "M. pectoralis major",
+     "right": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "left": "M. coracobrachialis",
+     "right": "N. musculocutaneus"
+    }
+   ],
+   "distractors": [
+    "N. dorsalis scapulae",
+    "N. radialis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität"
+  },
+  {
+   "id": "msk-teres-nerven",
+   "type": "single",
+   "question": "Die beiden Mm. teretes liegen direkt nebeneinander, werden aber von verschiedenen Nerven versorgt. Welche Zuordnung stimmt?",
+   "options": [
+    {
+     "text": "M. teres minor: N. axillaris. M. teres major: N. thoracodorsalis oder N. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor: N. suprascapularis. M. teres major: N. axillaris"
+    },
+    {
+     "text": "Beide: N. axillaris"
+    },
+    {
+     "text": "M. teres minor: N. subscapularis. M. teres major: N. radialis"
+    }
+   ],
+   "explanation": "Auch die Funktion ist gegensätzlich: Der M. teres minor (Tuberculum majus) rotiert nach außen, der M. teres major (Crista tuberculi minoris) nach innen.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "msk-nerven-rumpf",
+   "type": "matching",
+   "question": "Ordne den Rumpfmuskeln ihre Innervation zu.",
+   "pairs": [
+    {
+     "left": "Autochthone Rückenmuskulatur",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Mm. intercostales",
+     "right": "Nn. intercostales"
+    },
+    {
+     "left": "Diaphragma",
+     "right": "N. phrenicus"
+    },
+    {
+     "left": "Mm. suboccipitales",
+     "right": "N. suboccipitalis (R. dorsalis von C 1)"
+    },
+    {
+     "left": "Mm. scaleni",
+     "right": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "left": "Platysma",
+     "right": "N. facialis (VII)"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. accessorius (XI)"
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-nerven-bauch",
+   "type": "matching",
+   "question": "Ordne den Bauchmuskeln ihre Innervation zu.",
+   "pairs": [
+    {
+     "left": "M. rectus abdominis",
+     "right": "nur kaudale Nn. intercostales"
+    },
+    {
+     "left": "M. obliquus internus abdominis",
+     "right": "kaudale Nn. intercostales, N. iliohypogastricus und N. ilioinguinalis"
+    },
+    {
+     "left": "M. transversus abdominis",
+     "right": "kaudale Nn. intercostales, N. iliohypogastricus, N. ilioinguinalis und N. genitofemoralis"
+    },
+    {
+     "left": "M. psoas major",
+     "right": "N. femoralis und direkte Äste des Plexus lumbalis"
+    },
+    {
+     "left": "M. quadratus lumborum",
+     "right": "N. subcostalis und direkte Äste des Plexus lumbalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 87"
+  },
+  {
+   "id": "msk-nerven-accessorius",
+   "type": "multiple",
+   "question": "Welche Muskeln innerviert der **N. accessorius** (R. externus, zusammen mit Ästen des Plexus cervicalis)?",
+   "options": [
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae",
+     "explain": "N. dorsalis scapulae."
+    },
+    {
+     "text": "Platysma",
+     "explain": "N. facialis."
+    },
+    {
+     "text": "M. splenius capitis",
+     "explain": "Rr. dorsales nervorum spinalium."
+    },
+    {
+     "text": "Mm. scaleni"
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf, Folie 55"
+  },
+  {
+   "id": "msk-nerven-intercostales",
+   "type": "multiple",
+   "question": "Welche Muskeln werden von **Nn. intercostales** innerviert?",
+   "options": [
+    {
+     "text": "Mm. intercostales externi und interni",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior superior",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis",
+     "correct": true
+    },
+    {
+     "text": "Diaphragma",
+     "explain": "N. phrenicus."
+    },
+    {
+     "text": "M. serratus anterior",
+     "explain": "N. thoracicus longus."
+    },
+    {
+     "text": "M. iliocostalis thoracis",
+     "explain": "Rr. dorsales nervorum spinalium."
+    }
+   ],
+   "source": "Skript ANG 2 – Rumpf"
+  },
+  {
+   "id": "msk-nerven-rr-dorsales",
+   "type": "multiple",
+   "question": "Welche Muskeln werden von **Rr. dorsales nervorum spinalium** innerviert?",
+   "options": [
+    {
+     "text": "M. multifidus",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius",
+     "correct": true
+    },
+    {
+     "text": "Mm. suboccipitales (R. dorsalis von C 1)",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius",
+     "explain": "N. accessorius und Plexus cervicalis."
+    },
+    {
+     "text": "M. latissimus dorsi",
+     "explain": "N. thoracodorsalis."
+    },
+    {
+     "text": "Mm. rhomboidei",
+     "explain": "N. dorsalis scapulae."
+    },
+    {
+     "text": "M. serratus posterior superior",
+     "explain": "Nn. intercostales."
+    }
+   ],
+   "explanation": "Nur die autochthone Rückenmuskulatur wird von Rr. dorsales versorgt. Die sekundär eingewanderten Rückenmuskeln behalten ihre Innervation aus Rr. ventrales bzw. dem N. accessorius.",
+   "source": "Skript ANG 2 – Rumpf"
+  }
+ ]
+}

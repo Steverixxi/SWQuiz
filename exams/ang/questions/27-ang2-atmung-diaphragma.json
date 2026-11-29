@@ -1,0 +1,1121 @@
+{
+ "chapter": "ANG 2 – Atmung und Diaphragma",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2a-atemformen",
+   "type": "matching",
+   "question": "Ordne die beiden Atemformen zu.",
+   "pairs": [
+    {
+     "left": "Sternokostale Atmung",
+     "right": "Brustatmung: Heben und Senken der Costae und des Sternum"
+    },
+    {
+     "left": "Kostodiaphragmale Atmung",
+     "right": "Bauchatmung: Kontraktion und Relaxation des Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 80"
+  },
+  {
+   "id": "a2a-wichtigster",
+   "type": "single",
+   "question": "Welcher Muskel ist der wichtigste inspiratorische Atemmuskel?",
+   "options": [
+    {
+     "text": "Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Mm. intercostales externi"
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    },
+    {
+     "text": "M. pectoralis major"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 80"
+  },
+  {
+   "id": "a2a-bauchatmung-phasen",
+   "type": "matching",
+   "question": "Was geschieht bei der kostodiaphragmalen Atmung?",
+   "pairs": [
+    {
+     "left": "Inspiration",
+     "right": "Kontraktion und Senkung des Diaphragma, Vergrößerung des Thoraxvolumens nach kaudal"
+    },
+    {
+     "left": "Exspiration",
+     "right": "Relaxation des Diaphragma, Verkleinerung des Thoraxvolumens nach kranial"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 80"
+  },
+  {
+   "id": "a2a-diaphragma-kontraktion",
+   "type": "single",
+   "question": "Was geschieht mit den Kuppeln des Diaphragma, wenn es kontrahiert?",
+   "options": [
+    {
+     "text": "Sie senken sich und flachen ab",
+     "correct": true
+    },
+    {
+     "text": "Sie steigen nach kranial"
+    },
+    {
+     "text": "Sie bleiben unverändert, nur das Centrum tendineum hebt sich"
+    },
+    {
+     "text": "Sie wölben sich stärker in den Thorax vor"
+    }
+   ],
+   "explanation": "Ein kontrahierter Muskel verkürzt sich: Die nach kranial gewölbten Kuppeln werden flacher und tiefer, das Thoraxvolumen nimmt nach kaudal zu.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  },
+  {
+   "id": "a2a-diaphragma-merkmale",
+   "type": "multiple",
+   "question": "Was trifft auf das **Diaphragma** zu?",
+   "options": [
+    {
+     "text": "Wichtigster Atemmuskel (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Trennt Thorax und Abdomen, ausgehend von der Apertura thoracis inferior",
+     "correct": true
+    },
+    {
+     "text": "Wölbt sich mit zwei Kuppeln von kaudal nach kranial",
+     "correct": true
+    },
+    {
+     "text": "Besitzt im Zentrum eine Aponeurose, die mit dem Herzbeutel verwachsen ist",
+     "correct": true
+    },
+    {
+     "text": "Wölbt sich mit zwei Kuppeln nach kaudal"
+    },
+    {
+     "text": "Wird von Nn. intercostales motorisch innerviert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 81"
+  },
+  {
+   "id": "a2a-centrum-herzbeutel",
+   "type": "single",
+   "question": "Womit ist das Centrum tendineum des Diaphragma verwachsen?",
+   "options": [
+    {
+     "text": "Mit dem Herzbeutel",
+     "correct": true
+    },
+    {
+     "text": "Mit der Leber"
+    },
+    {
+     "text": "Mit der Pleura visceralis"
+    },
+    {
+     "text": "Mit dem Sternum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 81"
+  },
+  {
+   "id": "a2a-diaphragma-teile",
+   "type": "multiple",
+   "question": "Welche Ursprungsanteile hat das Diaphragma?",
+   "options": [
+    {
+     "text": "Pars sternalis",
+     "correct": true
+    },
+    {
+     "text": "Pars costalis",
+     "correct": true
+    },
+    {
+     "text": "Pars lumbalis",
+     "correct": true
+    },
+    {
+     "text": "Pars clavicularis"
+    },
+    {
+     "text": "Pars abdominalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-diaphragma-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des Diaphragma ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars sternalis",
+     "right": "Rückseite des Proc. xiphoideus, Rektusscheide"
+    },
+    {
+     "left": "Pars costalis",
+     "right": "Innenseite des Arcus costalis (Costae VII bis X) und Costae XI bis XII"
+    },
+    {
+     "left": "Pars lumbalis",
+     "right": "Lendenwirbelkörper und Ligg. arcuata (mit Crus dextrum und Crus sinistrum)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-diaphragma-ansatz",
+   "type": "single",
+   "question": "Wo setzen alle Muskelfasern des Diaphragma an?",
+   "options": [
+    {
+     "text": "Am Centrum tendineum",
+     "correct": true
+    },
+    {
+     "text": "Am Proc. xiphoideus"
+    },
+    {
+     "text": "An der Costa XII"
+    },
+    {
+     "text": "An den Lendenwirbelkörpern"
+    }
+   ],
+   "explanation": "Das Diaphragma hat keinen knöchernen Ansatz. Seine Fasern strahlen von allen Seiten in die zentrale Sehnenplatte ein.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-pars-lumbalis",
+   "type": "matching",
+   "question": "Ordne den Anteilen der Pars lumbalis ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars medialis",
+     "right": "Lendenwirbelkörper 1 bis 3 und Lig. arcuatum medianum"
+    },
+    {
+     "left": "Pars lateralis",
+     "right": "Lendenwirbelkörper 1/2, Lig. arcuatum mediale und Lig. arcuatum laterale"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-arkaden",
+   "type": "matching",
+   "question": "Ordne die Arkaden der Pars lumbalis zu.",
+   "pairs": [
+    {
+     "left": "Psoasarkade (Lig. arcuatum mediale)",
+     "right": "vom Lendenwirbelkörper 1/2 zum Proc. costalis von L 1"
+    },
+    {
+     "left": "Quadratusarkade (Lig. arcuatum laterale)",
+     "right": "vom Proc. costalis von L 1 zur Spitze der Costa XII"
+    }
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "explanation": "Unter der Psoasarkade zieht der M. psoas major hindurch, unter der Quadratusarkade der M. quadratus lumborum.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-arkaden-muskeln",
+   "type": "matching",
+   "question": "Welcher Muskel zieht unter welcher Arkade des Diaphragma hindurch?",
+   "pairs": [
+    {
+     "left": "Psoasarkade",
+     "right": "M. psoas major"
+    },
+    {
+     "left": "Quadratusarkade",
+     "right": "M. quadratus lumborum"
+    }
+   ],
+   "distractors": [
+    "M. iliacus",
+    "M. transversus abdominis"
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-lig-arcuatum-medianum",
+   "type": "single",
+   "question": "Welche Öffnung wird vom Lig. arcuatum medianum überbrückt?",
+   "options": [
+    {
+     "text": "Hiatus aorticus",
+     "correct": true
+    },
+    {
+     "text": "Hiatus oesophageus"
+    },
+    {
+     "text": "Foramen venae cavae"
+    },
+    {
+     "text": "Trigonum lumbocostale"
+    }
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "explanation": "Das Lig. arcuatum medianum verbindet Crus dextrum und Crus sinistrum vor der Aorta.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-kuppeln-hoehe",
+   "type": "matching",
+   "question": "Auf welcher Höhe stehen die Kuppeln des Diaphragma?",
+   "pairs": [
+    {
+     "left": "Cupula dextra",
+     "right": "4. Interkostalraum (bzw. 7. Interkostalraum)"
+    },
+    {
+     "left": "Cupula sinistra",
+     "right": "5. Interkostalraum (bzw. 8. Interkostalraum)"
+    }
+   ],
+   "explanation": "Die rechte Kuppel steht höher, unter ihr liegt die Leber. Die Werte in Klammern gelten für die Projektion von dorsal.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-kuppel-hoeher",
+   "type": "single",
+   "question": "Welche Kuppel des Diaphragma steht höher?",
+   "options": [
+    {
+     "text": "Die Cupula dextra",
+     "correct": true
+    },
+    {
+     "text": "Die Cupula sinistra"
+    },
+    {
+     "text": "Beide stehen gleich hoch"
+    },
+    {
+     "text": "Das Planum cardiacum steht am höchsten"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-planum-cardiacum",
+   "type": "single",
+   "question": "Was ist das Planum cardiacum?",
+   "options": [
+    {
+     "text": "Der abgeflachte Bereich des Diaphragma zwischen den beiden Kuppeln, dem das Herz aufliegt",
+     "correct": true
+    },
+    {
+     "text": "Die Durchtrittsstelle der V. cava inferior"
+    },
+    {
+     "text": "Der Ursprung der Pars sternalis"
+    },
+    {
+     "text": "Die Rückfläche des Sternum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-diaphragma-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das Diaphragma?",
+   "options": [
+    {
+     "text": "Inspiration (wichtigster Atemmuskel)",
+     "correct": true
+    },
+    {
+     "text": "Widerlager für die Bauchmuskeln bei der Bauchpresse",
+     "correct": true
+    },
+    {
+     "text": "Exspiration durch aktive Kontraktion"
+    },
+    {
+     "text": "Hebung der Costae I und II"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-diaphragma-innervation",
+   "type": "single",
+   "question": "Wodurch wird das Diaphragma innerviert?",
+   "options": [
+    {
+     "text": "N. phrenicus",
+     "correct": true
+    },
+    {
+     "text": "Nn. intercostales"
+    },
+    {
+     "text": "N. vagus"
+    },
+    {
+     "text": "N. thoracicus longus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-oeffnungen",
+   "type": "multiple",
+   "question": "Welche Öffnungen des Diaphragma zeigen die Abbildungen?",
+   "options": [
+    {
+     "text": "Foramen venae cavae",
+     "correct": true
+    },
+    {
+     "text": "Hiatus oesophageus",
+     "correct": true
+    },
+    {
+     "text": "Hiatus aorticus",
+     "correct": true
+    },
+    {
+     "text": "Foramen obturatum"
+    },
+    {
+     "text": "Hiatus sacralis"
+    }
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-foramen-venae-cavae-lage",
+   "type": "single",
+   "question": "Welche Öffnung des Diaphragma liegt im Centrum tendineum?",
+   "options": [
+    {
+     "text": "Foramen venae cavae",
+     "correct": true
+    },
+    {
+     "text": "Hiatus aorticus"
+    },
+    {
+     "text": "Hiatus oesophageus"
+    },
+    {
+     "text": "Keine"
+    }
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "explanation": "Hiatus oesophageus und Hiatus aorticus liegen dagegen in der muskulären Pars lumbalis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-trigonum-lumbocostale",
+   "type": "single",
+   "question": "Was ist das Trigonum lumbocostale?",
+   "options": [
+    {
+     "text": "Eine muskelschwache Lücke zwischen Pars lumbalis und Pars costalis des Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Die Durchtrittsstelle der Aorta"
+    },
+    {
+     "text": "Ein Dreieck zwischen Costa XII, M. erector spinae und Crista iliaca an der Körperoberfläche"
+    },
+    {
+     "text": "Der Ursprung der Pars sternalis"
+    }
+   ],
+   "image": "images/diaphragma-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-bauchpresse",
+   "type": "single",
+   "question": "Warum ist das Diaphragma für die Bauchpresse wichtig?",
+   "options": [
+    {
+     "text": "Es bildet das Widerlager, gegen das die Bauchmuskeln den Druck im Abdomen erhöhen",
+     "correct": true
+    },
+    {
+     "text": "Es zieht die Bauchwand nach innen"
+    },
+    {
+     "text": "Es hebt das Becken an"
+    },
+    {
+     "text": "Es verschließt die Leistenkanäle"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-img-diaphragma-kaudal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Diaphragma (Ansicht von kaudal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.1,
+     "y": 6.4,
+     "answer": "Pars sternalis"
+    },
+    {
+     "n": 2,
+     "x": 16.2,
+     "y": 45.7,
+     "answer": "Foramen venae cavae"
+    },
+    {
+     "n": 3,
+     "x": 86.5,
+     "y": 56.3,
+     "answer": "Pars lumbalis, Crus sinistrum"
+    },
+    {
+     "n": 4,
+     "x": 72.9,
+     "y": 75.9,
+     "answer": "Costa XII"
+    },
+    {
+     "n": 5,
+     "x": 59.2,
+     "y": 87.4,
+     "answer": "Vertebra lumbalis III"
+    }
+   ],
+   "distractors": [
+    "Pars costalis",
+    "Centrum tendineum",
+    "Hiatus oesophageus"
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-img-diaphragma-kaudal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Diaphragma (Ansicht von kaudal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.4,
+     "y": 31.8,
+     "answer": "Pars costalis"
+    },
+    {
+     "n": 2,
+     "x": 86.3,
+     "y": 45.7,
+     "answer": "Hiatus oesophageus"
+    },
+    {
+     "n": 3,
+     "x": 86.2,
+     "y": 66.9,
+     "answer": "Quadratusarkade (Lig. arcuatum laterale)"
+    },
+    {
+     "n": 4,
+     "x": 65.9,
+     "y": 81.6,
+     "answer": "Psoasarkade (Lig. arcuatum mediale)"
+    },
+    {
+     "n": 5,
+     "x": 51.3,
+     "y": 93.4,
+     "answer": "Hiatus aorticus"
+    }
+   ],
+   "distractors": [
+    "Centrum tendineum",
+    "Foramen venae cavae",
+    "Pars lumbalis, Crus dextrum"
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-img-diaphragma-kaudal-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Diaphragma (Ansicht von kaudal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.2,
+     "y": 35.4,
+     "answer": "Centrum tendineum"
+    },
+    {
+     "n": 2,
+     "x": 16.1,
+     "y": 56.3,
+     "answer": "Pars lumbalis, Crus dextrum"
+    },
+    {
+     "n": 3,
+     "x": 26.5,
+     "y": 73.1,
+     "answer": "M. quadratus lumborum"
+    },
+    {
+     "n": 4,
+     "x": 40.3,
+     "y": 87.1,
+     "answer": "M. psoas major"
+    }
+   ],
+   "distractors": [
+    "Foramen venae cavae",
+    "Hiatus oesophageus",
+    "Pars lumbalis, Crus sinistrum"
+   ],
+   "image": "images/diaphragma-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-img-diaphragma-ventral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Diaphragma, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.7,
+     "y": 36.3,
+     "answer": "Sternum"
+    },
+    {
+     "n": 2,
+     "x": 85.0,
+     "y": 42.4,
+     "answer": "Centrum tendineum"
+    },
+    {
+     "n": 3,
+     "x": 85.0,
+     "y": 47.5,
+     "answer": "Cupula sinistra"
+    },
+    {
+     "n": 4,
+     "x": 17.2,
+     "y": 53.7,
+     "answer": "Diaphragma, Pars lumbalis"
+    },
+    {
+     "n": 5,
+     "x": 85.0,
+     "y": 58.8,
+     "answer": "Proc. costalis L I"
+    },
+    {
+     "n": 6,
+     "x": 38.9,
+     "y": 65.2,
+     "answer": "Hiatus aorticus"
+    }
+   ],
+   "distractors": [
+    "Diaphragma, Pars sternalis",
+    "Cupula dextra",
+    "Proc. xiphoideus"
+   ],
+   "image": "images/diaphragma-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-img-diaphragma-ventral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Diaphragma, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.2,
+     "y": 42.2,
+     "answer": "Diaphragma, Pars sternalis"
+    },
+    {
+     "n": 2,
+     "x": 17.3,
+     "y": 47.0,
+     "answer": "Cupula dextra"
+    },
+    {
+     "n": 3,
+     "x": 85.0,
+     "y": 52.4,
+     "answer": "Proc. xiphoideus"
+    },
+    {
+     "n": 4,
+     "x": 17.2,
+     "y": 58.4,
+     "answer": "Diaphragma, Pars costalis"
+    },
+    {
+     "n": 5,
+     "x": 16.9,
+     "y": 63.5,
+     "answer": "Costa X"
+    },
+    {
+     "n": 6,
+     "x": 66.5,
+     "y": 65.5,
+     "answer": "Vertebrae lumbales I–V"
+    }
+   ],
+   "distractors": [
+    "Centrum tendineum",
+    "Cupula sinistra",
+    "Diaphragma, Pars lumbalis"
+   ],
+   "image": "images/diaphragma-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-img-diaphragma-dorsal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Diaphragma, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.1,
+     "y": 18.1,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 2,
+     "x": 74.6,
+     "y": 42.3,
+     "answer": "Foramen venae cavae"
+    },
+    {
+     "n": 3,
+     "x": 74.7,
+     "y": 57.4,
+     "answer": "Costa XII"
+    },
+    {
+     "n": 4,
+     "x": 55.9,
+     "y": 66.1,
+     "answer": "Procc. costales"
+    },
+    {
+     "n": 5,
+     "x": 74.8,
+     "y": 77.9,
+     "answer": "Spina iliaca posterior superior"
+    }
+   ],
+   "distractors": [
+    "Scapula",
+    "Diaphragma",
+    "Trigonum lumbocostale"
+   ],
+   "image": "images/diaphragma-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-img-diaphragma-dorsal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Diaphragma, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.8,
+     "y": 30.5,
+     "answer": "Scapula"
+    },
+    {
+     "n": 2,
+     "x": 74.7,
+     "y": 49.9,
+     "answer": "Diaphragma"
+    },
+    {
+     "n": 3,
+     "x": 18.4,
+     "y": 64.5,
+     "answer": "Trigonum lumbocostale"
+    },
+    {
+     "n": 4,
+     "x": 74.7,
+     "y": 72.0,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 5,
+     "x": 75.0,
+     "y": 84.9,
+     "answer": "Os sacrum"
+    }
+   ],
+   "distractors": [
+    "Foramen venae cavae",
+    "Costa XII",
+    "Procc. costales"
+   ],
+   "image": "images/diaphragma-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 82"
+  },
+  {
+   "id": "a2a-ruhe-bedarf",
+   "type": "matching",
+   "question": "Wann überwiegt welche Atemform?",
+   "pairs": [
+    {
+     "left": "Kostodiaphragmale Atmung (Bauchatmung)",
+     "right": "wichtige Komponente bei Ruheatmung"
+    },
+    {
+     "left": "Sternokostale Atmung (Brustatmung)",
+     "right": "verstärkt bei erhöhtem Atembedarf, benötigt mehr Energie"
+    }
+   ],
+   "explanation": "Beide wirken zusammen.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  },
+  {
+   "id": "a2a-kopplung",
+   "type": "multiple",
+   "question": "Wodurch sind Lungen und Thoraxwand bzw. Diaphragma mechanisch gekoppelt?",
+   "options": [
+    {
+     "text": "Unterdruck im Pleuraspalt",
+     "correct": true
+    },
+    {
+     "text": "Dünner seröser Flüssigkeitsfilm im Pleuraspalt",
+     "correct": true
+    },
+    {
+     "text": "Bänder zwischen Lunge und Costae"
+    },
+    {
+     "text": "Muskelfasern in der Pleura"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  },
+  {
+   "id": "a2a-inspiration-kette",
+   "type": "order",
+   "question": "Ordne die Vorgänge bei der Inspiration.",
+   "items": [
+    "Kontraktion von Diaphragma und Rippenhebern",
+    "Vergrößerung des Thoraxvolumens",
+    "Lungenausdehnung",
+    "Druckabfall in den Lungenalveolen",
+    "Lufteinstrom"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  },
+  {
+   "id": "a2a-exspiration-kette",
+   "type": "order",
+   "question": "Ordne die Vorgänge bei der Exspiration in Ruhe.",
+   "items": [
+    "Relaxation des Diaphragma",
+    "Elastische Rückstellkräfte der Lungen",
+    "Anstieg des Alveolardrucks",
+    "Luftausstrom"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  },
+  {
+   "id": "a2a-ruhe-exspiration",
+   "type": "single",
+   "question": "Warum braucht die Exspiration in Ruhe kaum Muskelarbeit?",
+   "options": [
+    {
+     "text": "Sie beruht auf den elastischen Rückstellkräften der Lungen (und des Thorax)",
+     "correct": true
+    },
+    {
+     "text": "Sie wird vom Diaphragma aktiv bewirkt"
+    },
+    {
+     "text": "Sie wird von den Mm. intercostales externi bewirkt"
+    },
+    {
+     "text": "Die Luft wird vom Herz herausgedrückt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  },
+  {
+   "id": "a2a-pneumothorax",
+   "type": "single",
+   "question": "Was passiert mit der Lunge, wenn Luft in den Pleuraspalt gelangt und der Unterdruck verloren geht?",
+   "options": [
+    {
+     "text": "Die Kopplung an die Thoraxwand geht verloren, die Lunge folgt ihren Rückstellkräften und kollabiert",
+     "correct": true
+    },
+    {
+     "text": "Die Lunge dehnt sich stärker aus"
+    },
+    {
+     "text": "Das Diaphragma kontrahiert dauerhaft"
+    },
+    {
+     "text": "Nichts, die Costae halten die Lunge mechanisch fest"
+    }
+   ],
+   "explanation": "Der Pleuraspalt mit Unterdruck und Flüssigkeitsfilm verhindert den Lungenkollaps.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 62"
+  },
+  {
+   "id": "a2a-img-atmung-schema",
+   "type": "image",
+   "question": "Ordne die Stellungen von Costae und Diaphragma zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.1,
+     "y": 41.9,
+     "answer": "Costae in Exspirationsstellung"
+    },
+    {
+     "n": 2,
+     "x": 72.5,
+     "y": 52.6,
+     "answer": "Costae in Inspirationsstellung"
+    },
+    {
+     "n": 3,
+     "x": 15.3,
+     "y": 70.5,
+     "answer": "Diaphragma in Exspirationsstellung"
+    },
+    {
+     "n": 4,
+     "x": 72.6,
+     "y": 87.6,
+     "answer": "Diaphragma in Inspirationsstellung"
+    }
+   ],
+   "image": "images/atmung-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  },
+  {
+   "id": "a2a-hilfsmuskeln-prinzip",
+   "type": "multiple",
+   "question": "Was trifft auf die **Atemhilfsmuskeln** zu?",
+   "options": [
+    {
+     "text": "Sie unterstützen Inspiration und Exspiration durch Heben bzw. Senken der Costae",
+     "correct": true
+    },
+    {
+     "text": "Sie stabilisieren Strukturen (z. B. den Schultergürtel) und schaffen so ein Widerlager",
+     "correct": true
+    },
+    {
+     "text": "Sie werden besonders bei vertiefter oder forcierter Atmung aktiviert",
+     "correct": true
+    },
+    {
+     "text": "Sie sind die Hauptmuskeln der Ruheatmung"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 84"
+  },
+  {
+   "id": "a2a-hilfsmuskeln-inspiration",
+   "type": "multiple",
+   "question": "Welche Muskeln nennt die Folie als Hilfsmuskeln der **Inspiration**?",
+   "options": [
+    {
+     "text": "Mm. scaleni",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior superior et inferior",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major et minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. transversus abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 84"
+  },
+  {
+   "id": "a2a-hilfsmuskeln-exspiration",
+   "type": "multiple",
+   "question": "Welche Muskeln nennt die Folie als Hilfsmuskeln der **Exspiration**?",
+   "options": [
+    {
+     "text": "M. obliquus externus et internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi („Hustenmuskel“)",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior",
+     "correct": true
+    },
+    {
+     "text": "Mm. scaleni"
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    },
+    {
+     "text": "M. pectoralis minor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 84"
+  },
+  {
+   "id": "a2a-hilfsmuskeln-gruppen",
+   "type": "matching",
+   "question": "Ordne die Atemhilfsmuskeln ihrer Gruppe zu.",
+   "pairs": [
+    {
+     "left": "Seitliche tiefe und oberflächliche Halsmuskulatur",
+     "right": "Mm. scaleni, M. sternocleidomastoideus"
+    },
+    {
+     "left": "Spinokostale Muskulatur",
+     "right": "M. serratus posterior superior et inferior"
+    },
+    {
+     "left": "Sekundäre Brustmuskulatur",
+     "right": "M. pectoralis major et minor, M. serratus anterior"
+    },
+    {
+     "left": "Bauchmuskulatur",
+     "right": "M. obliquus externus et internus abdominis, M. transversus abdominis, M. rectus abdominis, M. quadratus lumborum"
+    },
+    {
+     "left": "Spinohumerale Muskulatur",
+     "right": "M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 84"
+  },
+  {
+   "id": "a2a-beides",
+   "type": "multiple",
+   "question": "Welche Atemhilfsmuskeln können laut Folie sowohl die Inspiration als auch die Exspiration unterstützen?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "Mm. scaleni"
+    }
+   ],
+   "explanation": "M. latissimus dorsi: oberer Teil hebt, unterer Teil senkt die Costae. M. serratus posterior inferior: senkt die Costae (Exspiration) und fixiert sie als Punctum fixum für das Diaphragma (Inspiration).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 84"
+  },
+  {
+   "id": "a2a-bauchmuskeln-exspiration",
+   "type": "single",
+   "question": "Warum sind die Bauchmuskeln Hilfsmuskeln der Exspiration?",
+   "options": [
+    {
+     "text": "Sie ziehen die Costae nach kaudal und drücken über den Bauchinhalt das Diaphragma nach kranial",
+     "correct": true
+    },
+    {
+     "text": "Sie heben das Sternum"
+    },
+    {
+     "text": "Sie kontrahieren das Diaphragma"
+    },
+    {
+     "text": "Sie erweitern die Apertura thoracis inferior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 84"
+  },
+  {
+   "id": "a2a-hauptmuskeln",
+   "type": "matching",
+   "question": "Ordne den Atemphasen ihre Hauptmuskeln zu.",
+   "pairs": [
+    {
+     "left": "Inspiration",
+     "right": "Diaphragma, Mm. intercostales externi"
+    },
+    {
+     "left": "Exspiration (forciert)",
+     "right": "Mm. intercostales interni, M. transversus thoracis"
+    }
+   ],
+   "explanation": "In Ruhe erfolgt die Exspiration überwiegend passiv über elastische Rückstellkräfte.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 83"
+  }
+ ]
+}

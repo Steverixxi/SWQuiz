@@ -1,0 +1,1444 @@
+{
+ "chapter": "ANG 1 – Allgemeine Muskellehre und Muskelmechanik",
+ "source": "Skript ANG 1 – Allgemeine Anatomie",
+ "questions": [
+  {
+   "id": "a1m-anzahl",
+   "type": "single",
+   "question": "Wie viele Muskeln hat der Mensch und welchen Anteil am Körpergewicht macht die Muskelmasse aus?",
+   "options": [
+    {
+     "text": "656 Muskeln, 30–50 % des Körpergewichts",
+     "correct": true
+    },
+    {
+     "text": "206 Muskeln, 10–20 % des Körpergewichts"
+    },
+    {
+     "text": "360 Muskeln, 60–70 % des Körpergewichts"
+    },
+    {
+     "text": "1.200 Muskeln, 30–50 % des Körpergewichts"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskulatur“"
+  },
+  {
+   "id": "a1m-trivia",
+   "type": "matching",
+   "question": "Ordne die Trivia zur Muskulatur zu.",
+   "pairs": [
+    {
+     "left": "Größter Muskel nach Fläche",
+     "right": "M. latissimus dorsi"
+    },
+    {
+     "left": "Größter Muskel nach Volumen",
+     "right": "M. gluteus maximus"
+    },
+    {
+     "left": "Stärkster Muskel",
+     "right": "M. masseter"
+    },
+    {
+     "left": "Längster Muskel",
+     "right": "M. sartorius"
+    },
+    {
+     "left": "Kleinster Muskel",
+     "right": "M. stapedius"
+    },
+    {
+     "left": "Aktivste Muskeln",
+     "right": "Äußere Augenmuskeln"
+    }
+   ],
+   "distractors": [
+    "M. quadriceps femoris",
+    "M. biceps brachii"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskulatur“"
+  },
+  {
+   "id": "a1m-nur-ziehen",
+   "type": "single",
+   "question": "Welcher Grundsatz gilt für die Arbeitsweise von Muskeln?",
+   "options": [
+    {
+     "text": "Muskeln können nur ziehen, nicht drücken",
+     "correct": true
+    },
+    {
+     "text": "Muskeln können ziehen und drücken"
+    },
+    {
+     "text": "Muskeln können nur drücken"
+    },
+    {
+     "text": "Muskeln können sich aktiv verlängern"
+    }
+   ],
+   "explanation": "Deshalb braucht jede Bewegung einen Antagonisten, der in die Gegenrichtung zieht.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskulatur“"
+  },
+  {
+   "id": "a1m-gewebearten",
+   "type": "matching",
+   "question": "Ordne die Arten von Muskelgewebe zu.",
+   "pairs": [
+    {
+     "left": "Quergestreifte Skelettmuskulatur",
+     "right": "Querstreifung, willentlich steuerbar"
+    },
+    {
+     "left": "Quergestreifte Herzmuskulatur",
+     "right": "Querstreifung, nicht willentlich beeinflussbar (autonom)"
+    },
+    {
+     "left": "Glatte Muskulatur",
+     "right": "Lichtmikroskopisch homogen, in Hohlorganen, nicht willentlich beeinflussbar"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Arten von Muskelgewebe“"
+  },
+  {
+   "id": "a1m-skelettmuskel-orte",
+   "type": "multiple",
+   "question": "Wo kommt quergestreifte Skelettmuskulatur vor?",
+   "options": [
+    {
+     "text": "Skelettmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Zunge",
+     "correct": true
+    },
+    {
+     "text": "Kraniales Drittel des Oesophagus",
+     "correct": true
+    },
+    {
+     "text": "Larynx und Pharynx",
+     "correct": true
+    },
+    {
+     "text": "Wand der Blutgefäße"
+    },
+    {
+     "text": "Kaudales Drittel des Oesophagus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Arten von Muskelgewebe“"
+  },
+  {
+   "id": "a1m-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Skelettmuskulatur?",
+   "options": [
+    {
+     "text": "Bewegung von Skelettelementen in ihren Gelenken",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung der Gelenke",
+     "correct": true
+    },
+    {
+     "text": "Energiespeicherung bei Dehnung",
+     "correct": true
+    },
+    {
+     "text": "Dämpfung im Gelenk bei dynamischer Aktivität",
+     "correct": true
+    },
+    {
+     "text": "Zuggurtung zur Reduzierung der Biegespannung",
+     "correct": true
+    },
+    {
+     "text": "Bildung von Synovia"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Funktion von Skelettmuskulatur“"
+  },
+  {
+   "id": "a1m-biegespannung",
+   "type": "single",
+   "question": "Woraus besteht die **Biegespannung** eines Knochens und wodurch entsteht sie?",
+   "options": [
+    {
+     "text": "Aus Zug und Kompression, durch eine nicht axial wirkende Kraft",
+     "correct": true
+    },
+    {
+     "text": "Nur aus Kompression, durch axiale Kraft"
+    },
+    {
+     "text": "Nur aus Zug, durch Muskelzug"
+    },
+    {
+     "text": "Aus Torsion, durch Rotation im Gelenk"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Funktion von Skelettmuskulatur“"
+  },
+  {
+   "id": "a1m-zuggurtung",
+   "type": "single",
+   "question": "Was bedeutet **Zuggurtung**?",
+   "options": [
+    {
+     "text": "Muskeln und Bänder erzeugen eine Gegenkraft, die die Zugkomponente der Biegespannung reduziert",
+     "correct": true
+    },
+    {
+     "text": "Sehnen werden durch Retinacula am Knochen gehalten"
+    },
+    {
+     "text": "Muskeln verkürzen sich gegen Widerstand"
+    },
+    {
+     "text": "Bänder begrenzen den Verkehrsraum eines Gelenks"
+    }
+   ],
+   "explanation": "Übrig bleibt vor allem Druck, den Knochen viel besser verträgt als Zug.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Funktion von Skelettmuskulatur“"
+  },
+  {
+   "id": "a1m-tractus",
+   "type": "single",
+   "question": "Wie wirkt die Zuggurtung am **Femur**?",
+   "options": [
+    {
+     "text": "Das Körpergewicht biegt die Diaphyse nach lateral (Varus-Stress), der Tractus iliotibialis erzeugt lateral Gegenspannung und reduziert die Zugkraft",
+     "correct": true
+    },
+    {
+     "text": "Das Körpergewicht biegt den Femur nach medial, der M. sartorius spannt medial dagegen"
+    },
+    {
+     "text": "Der Tractus iliotibialis erhöht die Biegespannung, um den Knochenaufbau anzuregen"
+    },
+    {
+     "text": "Der M. quadriceps femoris neutralisiert die Biegung durch Druck von ventral"
+    }
+   ],
+   "explanation": "Der Tractus iliotibialis ist die aponeurotisch verstärkte Faszie des Oberschenkels (Teil der Fascia lata).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Funktion von Skelettmuskulatur“"
+  },
+  {
+   "id": "a1m-bauch-sehne",
+   "type": "matching",
+   "question": "Ordne die Begriffe zum Bau des Muskels zu.",
+   "pairs": [
+    {
+     "left": "Venter musculi",
+     "right": "Muskelbauch aus Skelettmuskelfasern"
+    },
+    {
+     "left": "Tendo musculi",
+     "right": "Bindegewebige, bradytrophe Faserzüge, die den Muskelbauch mit dem Knochen verbinden"
+    },
+    {
+     "left": "Origo",
+     "right": "Proximale Anheftungsstelle (Ursprung)"
+    },
+    {
+     "left": "Insertio",
+     "right": "Distale Anheftungsstelle (Ansatz)"
+    },
+    {
+     "left": "Punctum fixum",
+     "right": "Anheftungsstelle am unbewegten Skelettelement"
+    },
+    {
+     "left": "Punctum mobile",
+     "right": "Anheftungsstelle am bewegten Skelettelement"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Aufbau Muskelbauch & Sehne“"
+  },
+  {
+   "id": "a1m-fixum-mobile",
+   "type": "single",
+   "question": "Beim Klimmzug zieht sich der Rumpf an die Arme heran. Was gilt für den M. latissimus dorsi?",
+   "options": [
+    {
+     "text": "Punctum fixum und Punctum mobile sind vertauscht: Der Ansatz am Humerus ist jetzt das Punctum fixum",
+     "correct": true
+    },
+    {
+     "text": "Ursprung und Ansatz sind vertauscht"
+    },
+    {
+     "text": "Das Punctum fixum liegt wie immer am Ursprung"
+    },
+    {
+     "text": "Der Muskel kann in dieser Situation nicht arbeiten"
+    }
+   ],
+   "explanation": "Ursprung (proximal) und Ansatz (distal) sind anatomisch festgelegt. Punctum fixum und mobile hängen dagegen davon ab, welches Skelettelement gerade unbewegt ist.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Aufbau Muskelbauch & Sehne“"
+  },
+  {
+   "id": "a1m-faser-masse",
+   "type": "single",
+   "question": "Welche Maße hat eine Skelettmuskelfaser?",
+   "options": [
+    {
+     "text": "Durchmesser 10–100 µm, Länge einige mm bis zu 20 cm",
+     "correct": true
+    },
+    {
+     "text": "Durchmesser 1–10 µm, Länge bis 1 cm"
+    },
+    {
+     "text": "Durchmesser 100–500 µm, Länge bis 1 m"
+    },
+    {
+     "text": "Durchmesser 10–100 nm, Länge bis 20 µm"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Muskel & Muskelfaser“"
+  },
+  {
+   "id": "a1m-faserketten",
+   "type": "single",
+   "question": "Wie überbrücken Muskelfasern die Strecke vom Ursprung zum Ansatz, obwohl sie nicht durchgehend so lang sind?",
+   "options": [
+    {
+     "text": "Durch Faserüberlappung und Faserketten mit Zwischensehnen im Endomysium oder myomyalen Kontakten",
+     "correct": true
+    },
+    {
+     "text": "Jede Faser reicht immer vom Ursprung bis zum Ansatz"
+    },
+    {
+     "text": "Durch Glanzstreifen zwischen den Fasern"
+    },
+    {
+     "text": "Durch Gap Junctions zwischen den Fasern"
+    }
+   ],
+   "explanation": "Myomyale Kontakte können End-zu-End oder End-zu-Seit verbunden sein.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Muskel & Muskelfaser“"
+  },
+  {
+   "id": "a1m-propriozeptoren",
+   "type": "matching",
+   "question": "Ordne die Propriozeptoren des Muskels zu.",
+   "pairs": [
+    {
+     "left": "Muskelspindel",
+     "right": "Im Muskelbauch, registriert Dehnung und reguliert den Ruhetonus"
+    },
+    {
+     "left": "Sehnenspindel (Golgi-Sehnenorgan)",
+     "right": "Am Übergang zwischen Sehne und Muskel"
+    }
+   ],
+   "explanation": "Propriozeptoren sind Rezeptoren der Tiefensensibilität. Sie liefern Informationen über Position und Aktivitätszustand der Muskeln.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Muskel & Muskelfaser; Tendines“"
+  },
+  {
+   "id": "a1m-muskeltypen-kriterien",
+   "type": "matching",
+   "question": "Nach welchen Kriterien werden Muskeltypen eingeteilt? Ordne die Ausprägungen zu.",
+   "pairs": [
+    {
+     "left": "Anordnung der Muskelfasern",
+     "right": "Parallelfaserig oder gefiedert"
+    },
+    {
+     "left": "Anzahl der Muskelköpfe",
+     "right": "Ein-, zwei-, mehrköpfig"
+    },
+    {
+     "left": "Anzahl der Muskelbäuche",
+     "right": "Ein-, zwei-, mehrbäuchig"
+    },
+    {
+     "left": "Gelenkbeteiligung",
+     "right": "Eingelenkig, zweigelenkig, ohne Gelenkbeteiligung"
+    },
+    {
+     "left": "Form der Muskelbäuche",
+     "right": "Platt, spindelförmig, ringförmig, sägeförmig"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Muskeltypen“"
+  },
+  {
+   "id": "a1m-muskeltypen-bsp-1",
+   "type": "matching",
+   "question": "Ordne den Muskeltypen ihre Beispiele zu (Teil 1).",
+   "pairs": [
+    {
+     "left": "Spindelförmig",
+     "right": "M. palmaris longus"
+    },
+    {
+     "left": "Zweiköpfig",
+     "right": "M. biceps femoris"
+    },
+    {
+     "left": "Dreiköpfig",
+     "right": "M. triceps surae"
+    },
+    {
+     "left": "Vierköpfig",
+     "right": "M. quadriceps femoris"
+    },
+    {
+     "left": "Zweibäuchig",
+     "right": "M. omohyoideus"
+    },
+    {
+     "left": "Vielbäuchig",
+     "right": "M. rectus abdominis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Muskeltypen“"
+  },
+  {
+   "id": "a1m-muskeltypen-bsp-2",
+   "type": "matching",
+   "question": "Ordne den Muskeltypen ihre Beispiele zu (Teil 2).",
+   "pairs": [
+    {
+     "left": "Mehrsehnig",
+     "right": "M. flexor digitorum profundus"
+    },
+    {
+     "left": "Sägemuskel",
+     "right": "M. serratus anterior"
+    },
+    {
+     "left": "Gefiedert",
+     "right": "M. tibialis anterior"
+    },
+    {
+     "left": "Einfach gefiedert",
+     "right": "M. semimembranosus"
+    },
+    {
+     "left": "Halbsehnig",
+     "right": "M. semitendinosus"
+    },
+    {
+     "left": "Platt",
+     "right": "M. latissimus dorsi"
+    },
+    {
+     "left": "Ringförmig",
+     "right": "M. sphincter ani externus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Muskeltypen“"
+  },
+  {
+   "id": "a1m-faszie-def",
+   "type": "single",
+   "question": "Was ist eine **Faszie**?",
+   "options": [
+    {
+     "text": "Straffes kollagenes Bindegewebe, das den Muskel mit scherengitterförmig angeordneten Kollagenfasern umgibt",
+     "correct": true
+    },
+    {
+     "text": "Lockeres Bindegewebe zwischen den einzelnen Muskelfasern"
+    },
+    {
+     "text": "Eine flächige Sehnenplatte am Muskelansatz",
+     "explain": "Das ist eine Aponeurose."
+    },
+    {
+     "text": "Ein Halteband für Sehnen",
+     "explain": "Das ist ein Retinaculum."
+    }
+   ],
+   "explanation": "Funktionen: Form, Struktur, Schutz, reibungsarmes Gleiten, Übertragung von Muskelkraft.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Organisation in Faszien“"
+  },
+  {
+   "id": "a1m-faszien-arten",
+   "type": "matching",
+   "question": "Ordne die Faszienarten zu.",
+   "pairs": [
+    {
+     "left": "Einzelfaszie",
+     "right": "Umgibt einen einzelnen Muskel"
+    },
+    {
+     "left": "Gruppenfaszie",
+     "right": "Umgibt mehrere Muskeln"
+    },
+    {
+     "left": "Körperfaszie",
+     "right": "Bindegewebshülle aus festen Kollagenfasern, grenzt die Muskeln gegen die Unterhaut ab"
+    },
+    {
+     "left": "Muskelloge",
+     "right": "Kompartiment aus Faszien, Septa intermuscularia und Membranae interosseae für eine Gruppe funktionell ähnlicher Muskeln"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Organisation in Faszien“"
+  },
+  {
+   "id": "a1m-koerperfaszien",
+   "type": "matching",
+   "question": "Ordne die Körperfaszien ihrer Region zu.",
+   "pairs": [
+    {
+     "left": "Fascia brachii",
+     "right": "Oberarm"
+    },
+    {
+     "left": "Fascia antebrachii",
+     "right": "Unterarm"
+    },
+    {
+     "left": "Fascia lata",
+     "right": "Oberschenkel"
+    },
+    {
+     "left": "Fascia cruris",
+     "right": "Unterschenkel"
+    },
+    {
+     "left": "Fascia dorsalis pedis",
+     "right": "Fußrücken"
+    },
+    {
+     "left": "Fascia thoracica externa",
+     "right": "Brustwand"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Organisation in Faszien“"
+  },
+  {
+   "id": "a1m-kompartment-def",
+   "type": "single",
+   "question": "Was ist ein **Kompartmentsyndrom**?",
+   "options": [
+    {
+     "text": "Ein Anstieg des Gewebedrucks in einer (osteo)faszialen Loge, der Mikrozirkulation und neuromuskuläre Funktion beeinträchtigt",
+     "correct": true
+    },
+    {
+     "text": "Eine Entzündung der Sehnenscheiden"
+    },
+    {
+     "text": "Ein Riss der Körperfaszie mit Muskelhernie"
+    },
+    {
+     "text": "Eine degenerative Gelenkerkrankung"
+    }
+   ],
+   "explanation": "Typische Lokalisationen: Unterschenkel, Unterarm, Fuß. Ursachen: begleitend bei Traumata oder bei Überbelastung. Die Faszie ist nicht dehnbar, deshalb steigt der Druck.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Kompartmentsyndrom“"
+  },
+  {
+   "id": "a1m-kompartment-pathogenese",
+   "type": "order",
+   "question": "Ordne die Pathogenese des Kompartmentsyndroms.",
+   "items": [
+    "Schwellung oder Einblutung in der Loge",
+    "Druckerhöhung",
+    "Störung des venösen Abflusses",
+    "Verminderung der arteriellen Versorgung",
+    "Ischämische Nekrose von Muskeln und Nerven"
+   ],
+   "explanation": "Venöse Stauung erhöht den Druck weiter: ein Circulus vitiosus.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Kompartmentsyndrom“"
+  },
+  {
+   "id": "a1m-kompartment-symptome",
+   "type": "multiple",
+   "question": "Welche Symptome hat das Kompartmentsyndrom?",
+   "options": [
+    {
+     "text": "Spannungsgefühl",
+     "correct": true
+    },
+    {
+     "text": "Sensibilitätsstörung (Taubheitsgefühl, Kribbeln)",
+     "correct": true
+    },
+    {
+     "text": "Bohrender Schmerz",
+     "correct": true
+    },
+    {
+     "text": "Paralyse",
+     "correct": true
+    },
+    {
+     "text": "Pulsverlust distal der betroffenen Loge",
+     "correct": true
+    },
+    {
+     "text": "Überwärmung und Rötung der Gelenke"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Kompartmentsyndrom“"
+  },
+  {
+   "id": "a1m-kompartment-therapie",
+   "type": "multiple",
+   "question": "Welche Therapien nennt das Skript beim Kompartmentsyndrom?",
+   "options": [
+    {
+     "text": "Entlastung und Kühlung",
+     "correct": true
+    },
+    {
+     "text": "Dermatofasziotomie mit Sekundärnaht oder Hauttransplantation",
+     "correct": true
+    },
+    {
+     "text": "Amputation (im Extremfall)",
+     "correct": true
+    },
+    {
+     "text": "Arthrodese"
+    },
+    {
+     "text": "Kompressionsverband"
+    }
+   ],
+   "explanation": "Die Dermatofasziotomie spaltet Haut und Faszie und nimmt so den Druck aus der Loge.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Kompartmentsyndrom“"
+  },
+  {
+   "id": "a1m-sehne-eigenschaften",
+   "type": "multiple",
+   "question": "Welche Eigenschaften hat eine Sehne (Tendo)?",
+   "options": [
+    {
+     "text": "Straffes, parallelfaseriges Bindegewebe",
+     "correct": true
+    },
+    {
+     "text": "Reißfest und elastisch",
+     "correct": true
+    },
+    {
+     "text": "Nur wenige Nerven und Blutgefäße (bradytroph)",
+     "correct": true
+    },
+    {
+     "text": "Kontraktil"
+    },
+    {
+     "text": "Reich vaskularisiert"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Tendines (Sehnen)“"
+  },
+  {
+   "id": "a1m-peritendineum",
+   "type": "single",
+   "question": "Was ist das **Peritendineum**?",
+   "options": [
+    {
+     "text": "Die Sehnenhaut aus lockerem, fibrösem Bindegewebe, das Blutgefäße und Nerven führt",
+     "correct": true
+    },
+    {
+     "text": "Die Sehnenscheide"
+    },
+    {
+     "text": "Der Übergang von Sehne zu Knochen"
+    },
+    {
+     "text": "Die äußere Muskelfaszie"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Tendines (Sehnen)“"
+  },
+  {
+   "id": "a1m-sehnenformen",
+   "type": "multiple",
+   "question": "Welche Sehnenformen gibt es?",
+   "options": [
+    {
+     "text": "Strangförmig",
+     "correct": true
+    },
+    {
+     "text": "Flächige Sehnenplatte (Aponeurose)",
+     "correct": true
+    },
+    {
+     "text": "Fleischig (makroskopisch nicht sichtbar)",
+     "correct": true
+    },
+    {
+     "text": "Zwischensehne",
+     "correct": true
+    },
+    {
+     "text": "Ringförmig"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Tendines (Sehnen)“"
+  },
+  {
+   "id": "a1m-staerkste-sehne",
+   "type": "single",
+   "question": "Welche ist die stärkste Sehne des Körpers?",
+   "options": [
+    {
+     "text": "Tendo calcaneus, mit dem der M. triceps surae am Calcaneus ansetzt",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. quadriceps femoris"
+    },
+    {
+     "text": "Sehne des M. biceps brachii"
+    },
+    {
+     "text": "Tractus iliotibialis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Tendines (Sehnen)“"
+  },
+  {
+   "id": "a1m-sehnentypen",
+   "type": "matching",
+   "question": "Ordne die Sehnentypen zu.",
+   "pairs": [
+    {
+     "left": "Zugsehne",
+     "right": "Nur auf Zug beansprucht, Zugrichtung entspricht der des Muskels"
+    },
+    {
+     "left": "Gleitsehne (Drucksehne)",
+     "right": "Auf Zug und Druck beansprucht, zieht um ein Hypomochlion und ändert die Richtung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Sehnentypen“"
+  },
+  {
+   "id": "a1m-gleitsehne-knorpel",
+   "type": "single",
+   "question": "Welche Besonderheit hat eine Gleitsehne an der Stelle, an der sie um ein Hypomochlion zieht?",
+   "options": [
+    {
+     "text": "Nicht vaskularisierten Faserknorpel auf der dem Knochen zugewandten Seite",
+     "correct": true
+    },
+    {
+     "text": "Eine besonders dichte Gefäßversorgung"
+    },
+    {
+     "text": "Eingelagerte glatte Muskelzellen"
+    },
+    {
+     "text": "Hyalinen Knorpel auf der dem Knochen abgewandten Seite"
+    }
+   ],
+   "explanation": "Der Faserknorpel hält dem Druck stand. Weil er nicht vaskularisiert ist, sind diese Zonen aber anfällig für Degeneration.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Sehnentypen“"
+  },
+  {
+   "id": "a1m-hilfsstrukturen",
+   "type": "multiple",
+   "question": "Welche Hilfsstrukturen von Muskeln und Sehnen nennt das Skript?",
+   "options": [
+    {
+     "text": "Faszien",
+     "correct": true
+    },
+    {
+     "text": "Bursae synoviales",
+     "correct": true
+    },
+    {
+     "text": "Ossa sesamoidea",
+     "correct": true
+    },
+    {
+     "text": "Vaginae tendinum",
+     "correct": true
+    },
+    {
+     "text": "Retinacula",
+     "correct": true
+    },
+    {
+     "text": "Menisci"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Hilfsstrukturen von Muskeln und Sehnen“"
+  },
+  {
+   "id": "a1m-hypomochlion",
+   "type": "single",
+   "question": "Was ist ein **Hypomochlion**?",
+   "options": [
+    {
+     "text": "Ein Widerlager, das Muskeln bzw. Sehnen umlenkt",
+     "correct": true
+    },
+    {
+     "text": "Die Anheftungsstelle am bewegten Skelettelement"
+    },
+    {
+     "text": "Eine Reservefalte der Gelenkkapsel"
+    },
+    {
+     "text": "Die Drehachse eines Gelenks"
+    }
+   ],
+   "explanation": "Hypomochlien sind Knochenkanten und -vorsprünge oder Sesambeine. Sie verlängern den Hebelarm, was den Kraftaufwand verringert.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Ossa sesamoidea“"
+  },
+  {
+   "id": "a1m-sesambeine",
+   "type": "multiple",
+   "question": "Welche Aussagen zu **Ossa sesamoidea** treffen zu?",
+   "options": [
+    {
+     "text": "In Sehnen eingelagerte Knochen",
+     "correct": true
+    },
+    {
+     "text": "Schützen vor zu großer Reibung",
+     "correct": true
+    },
+    {
+     "text": "Können als Hypomochlien wirken",
+     "correct": true
+    },
+    {
+     "text": "Variabel in Anzahl und Ausprägung",
+     "correct": true
+    },
+    {
+     "text": "Beispiele: Patella, Os pisiforme",
+     "correct": true
+    },
+    {
+     "text": "Sie sind von hyalinem Knorpel vollständig umhüllte Knorpelstücke"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Ossa sesamoidea“"
+  },
+  {
+   "id": "a1m-patella-hebel",
+   "type": "single",
+   "question": "Warum erhöht die Patella die Wirkung des M. quadriceps femoris?",
+   "options": [
+    {
+     "text": "Sie verlängert als Hypomochlion den Hebelarm der Sehne",
+     "correct": true
+    },
+    {
+     "text": "Sie verkürzt die Sehne"
+    },
+    {
+     "text": "Sie erzeugt selbst Kraft"
+    },
+    {
+     "text": "Sie verringert den physiologischen Querschnitt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Ossa sesamoidea“"
+  },
+  {
+   "id": "a1m-vagina-tendinis",
+   "type": "single",
+   "question": "Wo kommen **Vaginae tendinum** vor?",
+   "options": [
+    {
+     "text": "Wo Sehnen direkt am Knochen verlaufen, umgelenkt oder geführt werden",
+     "correct": true
+    },
+    {
+     "text": "Am Übergang von Muskel zu Sehne"
+    },
+    {
+     "text": "Nur an der Achillessehne"
+    },
+    {
+     "text": "Innerhalb von Gelenkhöhlen"
+    }
+   ],
+   "explanation": "Die röhrenförmigen Sehnenscheiden verbessern die Gleitfähigkeit, schützen und führen die Sehnen. Beispiel: karpale und digitale Sehnenscheiden.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Vaginae tendinum“"
+  },
+  {
+   "id": "a1m-tendovaginitis-ursachen",
+   "type": "multiple",
+   "question": "Welche Ursachen hat eine **Tendovaginitis**?",
+   "options": [
+    {
+     "text": "Überbelastung, Fehlhaltung, stereotyper Bewegungsablauf",
+     "correct": true
+    },
+    {
+     "text": "Postinfektiös, wenn Antikörper auf körpereigenes Gewebe reagieren",
+     "correct": true
+    },
+    {
+     "text": "Bakterielle Infektion",
+     "correct": true
+    },
+    {
+     "text": "Kalziummangel"
+    },
+    {
+     "text": "Druckanstieg in einer Muskelloge"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Vaginae tendinum“"
+  },
+  {
+   "id": "a1m-entzuendungszeichen",
+   "type": "multiple",
+   "question": "Welche typischen Entzündungszeichen zeigt eine Tendovaginitis?",
+   "options": [
+    {
+     "text": "Rötung",
+     "correct": true
+    },
+    {
+     "text": "Schwellung",
+     "correct": true
+    },
+    {
+     "text": "Schmerz",
+     "correct": true
+    },
+    {
+     "text": "Überwärmung",
+     "correct": true
+    },
+    {
+     "text": "Eingeschränkte Funktion",
+     "correct": true
+    },
+    {
+     "text": "Pulsverlust"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Vaginae tendinum“"
+  },
+  {
+   "id": "a1m-tendovaginitis-therapie",
+   "type": "multiple",
+   "question": "Wie wird eine Tendovaginitis behandelt?",
+   "options": [
+    {
+     "text": "Ruhigstellung (Schiene, Verband, Tape, Gips)",
+     "correct": true
+    },
+    {
+     "text": "Operative Öffnung des Retinakulums",
+     "correct": true
+    },
+    {
+     "text": "Dermatofasziotomie",
+     "explain": "Das ist die Therapie des Kompartmentsyndroms."
+    },
+    {
+     "text": "Reposition"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Vaginae tendinum“"
+  },
+  {
+   "id": "a1m-retinaculum",
+   "type": "single",
+   "question": "Welche Aufgabe haben **Retinacula**?",
+   "options": [
+    {
+     "text": "Sie halten und führen Sehnen und verhindern, dass diese bei Muskelkontraktion von ihrer Verlaufsrichtung abweichen",
+     "correct": true
+    },
+    {
+     "text": "Sie verbinden Knochen mit Knochen"
+    },
+    {
+     "text": "Sie produzieren Synovia"
+    },
+    {
+     "text": "Sie verlängern den Hebelarm einer Sehne"
+    }
+   ],
+   "explanation": "Beispiele: Retinaculum musculorum flexorum an der Hand, Retinaculum musculorum extensorum superius und inferius am Fuß. Ohne Retinacula würden die Sehnen bei Kontraktion wie eine Bogensehne abheben.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Hilfsstrukturen: Retinacula“"
+  },
+  {
+   "id": "a1m-fasertypen",
+   "type": "matching",
+   "question": "Ordne die Muskelfasertypen zu.",
+   "pairs": [
+    {
+     "left": "Slow-Twitch-Fasern (Typ I)",
+     "right": "Langsam zuckend, für Dauerleistung, große Ermüdungsresistenz"
+    },
+    {
+     "left": "Fast-Twitch-Fasern (Typ II)",
+     "right": "Schnell zuckend, für schnelle kraftvolle Kontraktionen, höhere Ermüdbarkeit"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Bewegungs- & Haltemuskulatur“"
+  },
+  {
+   "id": "a1m-halte-bewegung",
+   "type": "matching",
+   "question": "Ordne die Merkmale der roten Halte- und der weißen Bewegungsmuskulatur zu.",
+   "pairs": [
+    {
+     "left": "Weiße Bewegungsmuskulatur",
+     "right": "Überwiegend Typ-II-Fasern, weniger kapillarisiert, neigt zur Atrophie"
+    },
+    {
+     "left": "Rote Haltemuskulatur",
+     "right": "Überwiegend Typ-I-Fasern, sehr gute Blutgefäßversorgung, neigt zur Verkürzung"
+    }
+   ],
+   "explanation": "Daraus folgt das Training: Bewegungsmuskulatur regelmäßig **kräftigen**, Haltemuskulatur regelmäßig **dehnen**.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Bewegungs- & Haltemuskulatur“"
+  },
+  {
+   "id": "a1m-halte-bewegung-bsp",
+   "type": "matching",
+   "question": "Ordne die Beispielmuskeln zu.",
+   "pairs": [
+    {
+     "left": "Weiße Bewegungsmuskulatur",
+     "right": "M. biceps brachii, M. gluteus maximus"
+    },
+    {
+     "left": "Rote Haltemuskulatur",
+     "right": "M. iliopsoas, M. erector spinae"
+    }
+   ],
+   "distractors": [
+    "M. masseter, M. stapedius"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Bewegungs- & Haltemuskulatur“"
+  },
+  {
+   "id": "a1m-motorische-einheiten-typ",
+   "type": "single",
+   "question": "Welche motorischen Einheiten ordnet das Skript der weißen Bewegungsmuskulatur zu?",
+   "options": [
+    {
+     "text": "Kleine motorische Einheiten",
+     "correct": true
+    },
+    {
+     "text": "Große motorische Einheiten",
+     "explain": "Die nennt das Skript bei der roten Haltemuskulatur."
+    },
+    {
+     "text": "Gar keine, sie wird autonom gesteuert"
+    },
+    {
+     "text": "Nur eine einzige motorische Einheit pro Muskel"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskeln: Bewegungs- & Haltemuskulatur“"
+  },
+  {
+   "id": "a1m-zusammenspiel",
+   "type": "matching",
+   "question": "Ordne die Rollen der Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Agonist",
+     "right": "Führt die gewünschte Bewegung aus"
+    },
+    {
+     "left": "Antagonist",
+     "right": "Wirkt dieser Bewegung entgegen"
+    },
+    {
+     "left": "Synergist",
+     "right": "Unterstützt den Agonisten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelkontraktion: Zusammenspiel der Muskeln“"
+  },
+  {
+   "id": "a1m-ellbogenflexion",
+   "type": "matching",
+   "question": "Ordne die Muskeln ihrer Rolle bei der **Flexion in der Art. cubiti** zu.",
+   "pairs": [
+    {
+     "left": "Agonist",
+     "right": "M. biceps brachii"
+    },
+    {
+     "left": "Synergisten",
+     "right": "M. brachialis, M. brachioradialis"
+    },
+    {
+     "left": "Antagonisten",
+     "right": "M. triceps brachii, M. anconeus"
+    },
+    {
+     "left": "Indirekte Synergisten",
+     "right": "M. teres major, M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelkontraktion: Zusammenspiel der Muskeln“"
+  },
+  {
+   "id": "a1m-kontraktionsarten",
+   "type": "matching",
+   "question": "Ordne die Kontraktionsarten zu.",
+   "pairs": [
+    {
+     "left": "Ruhetonus",
+     "right": "Spannungszustand durch neuronale Dauererregung, durch Muskelspindeln reguliert"
+    },
+    {
+     "left": "Isometrische Kontraktion",
+     "right": "Spannung steigt, Länge der Muskelfasern bleibt gleich"
+    },
+    {
+     "left": "Isotonische Kontraktion",
+     "right": "Spannung bleibt annähernd gleich, Muskelfasern verkürzen sich"
+    },
+    {
+     "left": "Auxotonische Kontraktion",
+     "right": "Muskellänge und Spannung ändern sich während der Bewegung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelkontraktion: Arten“"
+  },
+  {
+   "id": "a1m-isotonisch-real",
+   "type": "single",
+   "question": "Welche Kontraktionsform kommt in der Realität kaum vor?",
+   "options": [
+    {
+     "text": "Die isotonische Kontraktion",
+     "correct": true
+    },
+    {
+     "text": "Die isometrische Kontraktion"
+    },
+    {
+     "text": "Die auxotonische Kontraktion"
+    },
+    {
+     "text": "Die exzentrische Kontraktion"
+    }
+   ],
+   "explanation": "Bei realen Bewegungen ändern sich wegen wechselnder Hebelverhältnisse immer Länge **und** Spannung (auxotonisch).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelkontraktion: Arten“"
+  },
+  {
+   "id": "a1m-konz-exz",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Konzentrische Kontraktion",
+     "right": "Muskel verkürzt sich, das erzeugte Drehmoment ist größer als der Widerstand"
+    },
+    {
+     "left": "Exzentrische Kontraktion",
+     "right": "Muskel verlängert sich unter Spannung, das erzeugte Drehmoment ist kleiner als der Widerstand"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelkontraktion: Arten“"
+  },
+  {
+   "id": "a1m-exzentrisch-bsp",
+   "type": "single",
+   "question": "Du senkst eine schwere Hantel langsam ab. Wie arbeitet der M. biceps brachii?",
+   "options": [
+    {
+     "text": "Exzentrisch: Er wird unter Spannung länger („nachgebend“)",
+     "correct": true
+    },
+    {
+     "text": "Konzentrisch: Er verkürzt sich"
+    },
+    {
+     "text": "Isometrisch: Seine Länge bleibt gleich"
+    },
+    {
+     "text": "Gar nicht, es arbeitet nur der M. triceps brachii"
+    }
+   ],
+   "explanation": "Die Schwerkraft streckt den Ellbogen. Der Bizeps bremst diese Bewegung, obwohl er Beuger ist.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelkontraktion: Arten“"
+  },
+  {
+   "id": "a1m-isometrisch-bsp",
+   "type": "single",
+   "question": "Wann kontrahiert ein Muskel isometrisch?",
+   "options": [
+    {
+     "text": "Bei Haltefunktion und als Vorbereitung am Beginn einer Bewegung",
+     "correct": true
+    },
+    {
+     "text": "Nur bei maximaler Verkürzung"
+    },
+    {
+     "text": "Beim langsamen Absenken einer Last"
+    },
+    {
+     "text": "Nur in Ruhe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelkontraktion: Arten“"
+  },
+  {
+   "id": "a1m-querschnitt",
+   "type": "matching",
+   "question": "Ordne die Muskelquerschnitte zu.",
+   "pairs": [
+    {
+     "left": "Anatomischer Querschnitt",
+     "right": "Senkrecht zur Hauptachse des Muskels"
+    },
+    {
+     "left": "Physiologischer Querschnitt",
+     "right": "Senkrecht zu den Muskelfasern"
+    }
+   ],
+   "explanation": "Die Muskelkraft hängt vom **physiologischen** Querschnitt ab. Bei parallelfaserigen Muskeln sind beide gleich, bei gefiederten ist der physiologische größer (A~P~ = A~A~ / cos θ).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelkraft & Verkürzungsvermögen“"
+  },
+  {
+   "id": "a1m-kraft-querschnitt",
+   "type": "single",
+   "question": "Wovon hängt die Muskelkraft (Kontraktionskraft F~M~) ab?",
+   "options": [
+    {
+     "text": "Vom physiologischen Muskelquerschnitt",
+     "correct": true
+    },
+    {
+     "text": "Vom anatomischen Muskelquerschnitt"
+    },
+    {
+     "text": "Von der Länge der Sehne"
+    },
+    {
+     "text": "Von der Anzahl der Muskelköpfe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelkraft & Verkürzungsvermögen“"
+  },
+  {
+   "id": "a1m-sehnenkraft",
+   "type": "single",
+   "question": "Wie berechnet sich die auf die Sehne übertragene **Sehnenkraft (Hubkraft) F~S~**?",
+   "options": [
+    {
+     "text": "F~S~ = F~M~ · cos θ (θ = Fiederungswinkel)",
+     "correct": true
+    },
+    {
+     "text": "F~S~ = F~M~ / cos θ"
+    },
+    {
+     "text": "F~S~ = F~M~ · sin θ"
+    },
+    {
+     "text": "F~S~ = F~M~ · Hebelarm"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelkraft & Verkürzungsvermögen“"
+  },
+  {
+   "id": "a1m-gefiedert-vorteil",
+   "type": "single",
+   "question": "Gefiederte Muskeln übertragen nur einen Teil ihrer Kontraktionskraft auf die Sehne. Warum sind sie trotzdem kräftiger als parallelfaserige?",
+   "options": [
+    {
+     "text": "Durch die Fiederung passen mehr Fasern nebeneinander: Der physiologische Querschnitt und damit F~M~ ist deutlich größer",
+     "correct": true
+    },
+    {
+     "text": "Ihre Fasern sind länger"
+    },
+    {
+     "text": "Sie haben mehr Typ-I-Fasern"
+    },
+    {
+     "text": "Ihr Fiederungswinkel beträgt immer 0°"
+    }
+   ],
+   "explanation": "Gefiederte Muskeln kompensieren die niedrigere Kraftausbeute (cos θ) durch höhere Kraftentwicklung.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelkraft & Verkürzungsvermögen“"
+  },
+  {
+   "id": "a1m-hubhoehe",
+   "type": "single",
+   "question": "Was ist die **Hubhöhe**?",
+   "options": [
+    {
+     "text": "Das physiologische Verkürzungsvermögen des Muskels",
+     "correct": true
+    },
+    {
+     "text": "Die Kraft, die auf die Sehne übertragen wird"
+    },
+    {
+     "text": "Der Abstand von der Gelenkachse zur Sehne"
+    },
+    {
+     "text": "Die Höhe des Muskelbauchs"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelkraft & Verkürzungsvermögen“"
+  },
+  {
+   "id": "a1m-kraftkomponenten",
+   "type": "matching",
+   "question": "Ordne die Kraftkomponenten der Sehnenkraft am Knochen zu.",
+   "pairs": [
+    {
+     "left": "Rotatorische Kraftkomponente",
+     "right": "Greift senkrecht zum Hebelarm an, führt zur sichtbaren Bewegung im Gelenk"
+    },
+    {
+     "left": "Longitudinale Kraftkomponente",
+     "right": "Greift längs des Hebelarms an, wirkt auf Gelenk bzw. Knochen (Zentrierung des Gelenkkopfs, Zuggurtung)"
+    }
+   ],
+   "explanation": "Weil eine Sehne nicht senkrecht, sondern im Winkel α am Knochen ansetzt, ist nur ein Teil der Hubkraft für die Bewegung wirksam.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelwirkung an Gelenken“"
+  },
+  {
+   "id": "a1m-wirksamer-hebel",
+   "type": "single",
+   "question": "Was ist der **wirksame (virtuelle) Hebelarm** eines Muskels?",
+   "options": [
+    {
+     "text": "Die senkrechte Strecke von der Drehachse zur Muskelsehne; Größe und Richtung hängen von der Gelenkstellung ab",
+     "correct": true
+    },
+    {
+     "text": "Die Länge des Knochens, an dem der Muskel ansetzt"
+    },
+    {
+     "text": "Die Länge der Sehne"
+    },
+    {
+     "text": "Der Abstand zwischen Ursprung und Ansatz"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelwirkung an Gelenken“"
+  },
+  {
+   "id": "a1m-moment-90",
+   "type": "single",
+   "question": "Wie verändern sich die virtuellen Hebelarme von Muskel und Last, wenn ein Gelenk aus der Streckung bis 90° gebeugt wird?",
+   "options": [
+    {
+     "text": "Beide werden größer, damit steigen bei konstanten Kräften beide Drehmomente",
+     "correct": true
+    },
+    {
+     "text": "Beide werden kleiner"
+    },
+    {
+     "text": "Der Muskelhebel wird größer, der Lasthebel kleiner"
+    },
+    {
+     "text": "Sie bleiben konstant"
+    }
+   ],
+   "explanation": "Bei Weiterführung über 90° wird der Lasthebel wieder kleiner (Lastmoment sinkt), während der Muskelhebel je nach Verlauf und Ansatz zunächst noch zunehmen kann: Vorteil ohne Steigerung der Sehnenkraft.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelwirkung an Gelenken“"
+  },
+  {
+   "id": "a1m-bewegung-richtung",
+   "type": "single",
+   "question": "Was passiert, wenn das Muskelmoment größer ist als das Lastmoment?",
+   "options": [
+    {
+     "text": "Das Punctum mobile bewegt sich zum Punctum fixum hin",
+     "correct": true
+    },
+    {
+     "text": "Das Punctum fixum bewegt sich zum Punctum mobile hin"
+    },
+    {
+     "text": "Es herrscht Gleichgewicht"
+    },
+    {
+     "text": "Der Muskel wird exzentrisch gedehnt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelwirkung an Gelenken“"
+  },
+  {
+   "id": "a1m-insuffizienz",
+   "type": "matching",
+   "question": "Ordne die Formen der Muskelinsuffizienz zu.",
+   "pairs": [
+    {
+     "left": "Aktive Insuffizienz",
+     "right": "Der Muskel kann sich nicht weiter verkürzen, obwohl das Gelenk seine Endstellung noch nicht erreicht hat"
+    },
+    {
+     "left": "Passive Insuffizienz",
+     "right": "Die unzureichende Dehnungsfähigkeit der Antagonisten verhindert die weitere konzentrische Kontraktion"
+    }
+   ],
+   "explanation": "Beides ist bei eingelenkigen Muskeln pathologisch, bei zwei- bzw. mehrgelenkigen Muskeln physiologisch typisch.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelinsuffizienz“"
+  },
+  {
+   "id": "a1m-aktive-insuff-bsp",
+   "type": "single",
+   "question": "Warum kann man das Kniegelenk bei vollständig gestreckter Hüfte nicht maximal beugen?",
+   "options": [
+    {
+     "text": "Aktive Insuffizienz der ischiokruralen Muskulatur: Sie ist bereits durch die Hüftextension verkürzt und hat keine Hubhöhe mehr",
+     "correct": true
+    },
+    {
+     "text": "Passive Insuffizienz der ischiokruralen Muskulatur"
+    },
+    {
+     "text": "Knochenhemmung im Kniegelenk"
+    },
+    {
+     "text": "Bandhemmung durch die Kreuzbänder"
+    }
+   ],
+   "explanation": "Die ischiokruralen Muskeln sind zweigelenkig: Extension in der Hüfte und Flexion im Knie. Erst bei Hüftflexion wird wieder eine größere Verkürzung und damit weitere Knieflexion möglich.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelinsuffizienz“"
+  },
+  {
+   "id": "a1m-passive-insuff-bsp",
+   "type": "single",
+   "question": "Warum lässt sich die Faust bei endgradiger Palmarflexion des Handgelenks kaum schließen?",
+   "options": [
+    {
+     "text": "Passive Insuffizienz: Die Fingerextensoren sind nicht dehnbar genug",
+     "correct": true
+    },
+    {
+     "text": "Aktive Insuffizienz der Fingerextensoren"
+    },
+    {
+     "text": "Knochenhemmung in den Fingergelenken"
+    },
+    {
+     "text": "Die Fingerflexoren werden nicht mehr innerviert"
+    }
+   ],
+   "explanation": "Die mehrgelenkigen Fingerextensoren sind über dem gebeugten Handgelenk bereits maximal gedehnt und lassen keine zusätzliche Fingerbeugung zu. (Zusätzlich sind die Flexoren selbst schon stark verkürzt.)",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskelmechanik: Muskelinsuffizienz“"
+  }
+ ]
+}

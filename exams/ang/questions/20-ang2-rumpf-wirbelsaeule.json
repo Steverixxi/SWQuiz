@@ -1,0 +1,3975 @@
+{
+ "chapter": "ANG 2 – Rumpf: Gliederung, Columna vertebralis, Wirbel",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2w-truncus-teile",
+   "type": "multiple",
+   "question": "Welche Abschnitte gehören zum **Truncus**?",
+   "options": [
+    {
+     "text": "Thorax",
+     "correct": true
+    },
+    {
+     "text": "Abdomen",
+     "correct": true
+    },
+    {
+     "text": "Pelvis",
+     "correct": true
+    },
+    {
+     "text": "Dorsum",
+     "correct": true
+    },
+    {
+     "text": "Collum"
+    },
+    {
+     "text": "Cingulum membri superioris"
+    }
+   ],
+   "explanation": "Truncus (Rumpf): Thorax (Brustkorb) mit Pectus (Brust), Abdomen (Bauch), Pelvis (Becken), Dorsum (Rücken).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 2"
+  },
+  {
+   "id": "a2w-membrum",
+   "type": "matching",
+   "question": "Ordne die Abschnitte der Extremitäten zu.",
+   "pairs": [
+    {
+     "left": "Cingulum membri superioris",
+     "right": "Verbindet die obere Extremität mit dem Rumpf"
+    },
+    {
+     "left": "Pars libera membri superioris",
+     "right": "Arm und Hand"
+    },
+    {
+     "left": "Cingulum membri inferioris",
+     "right": "Verbindet die untere Extremität mit dem Rumpf"
+    },
+    {
+     "left": "Pars libera membri inferioris",
+     "right": "Bein und Fuß"
+    }
+   ],
+   "explanation": "Cingulum membri superioris (Schultergürtel), Cingulum membri inferioris (Beckengürtel), Pars libera (freie Gliedmaße).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 2"
+  },
+  {
+   "id": "a2w-img-reg-ventral-1",
+   "type": "image",
+   "question": "Benenne die Regionen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.6,
+     "y": 4.3,
+     "answer": "Fossa infraclavicularis"
+    },
+    {
+     "n": 2,
+     "x": 80.5,
+     "y": 20.4,
+     "answer": "Regio deltoidea"
+    },
+    {
+     "n": 3,
+     "x": 80.4,
+     "y": 38.4,
+     "answer": "Regio inframammaria"
+    },
+    {
+     "n": 4,
+     "x": 77.0,
+     "y": 55.1,
+     "answer": "Regio hypochondriaca"
+    },
+    {
+     "n": 5,
+     "x": 16.7,
+     "y": 73.0,
+     "answer": "Regio pubica"
+    }
+   ],
+   "distractors": [
+    "Regio presternalis",
+    "Trigonum clavipectorale",
+    "Regio axillaris"
+   ],
+   "image": "images/reg-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 3"
+  },
+  {
+   "id": "a2w-img-reg-ventral-2",
+   "type": "image",
+   "question": "Benenne die Regionen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.0,
+     "y": 6.9,
+     "answer": "Regio presternalis"
+    },
+    {
+     "n": 2,
+     "x": 80.3,
+     "y": 26.2,
+     "answer": "Regio axillaris"
+    },
+    {
+     "n": 3,
+     "x": 80.4,
+     "y": 46.6,
+     "answer": "Regio pectoralis lateralis"
+    },
+    {
+     "n": 4,
+     "x": 16.7,
+     "y": 62.8,
+     "answer": "Regio umbilicalis"
+    },
+    {
+     "n": 5,
+     "x": 76.8,
+     "y": 73.0,
+     "answer": "Regio inguinalis"
+    }
+   ],
+   "distractors": [
+    "Trigonum clavipectorale",
+    "Regio deltoidea",
+    "Regio pectoralis"
+   ],
+   "image": "images/reg-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 3"
+  },
+  {
+   "id": "a2w-img-reg-ventral-3",
+   "type": "image",
+   "question": "Benenne die Regionen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.5,
+     "y": 12.2,
+     "answer": "Trigonum clavipectorale"
+    },
+    {
+     "n": 2,
+     "x": 80.4,
+     "y": 32.0,
+     "answer": "Regio pectoralis"
+    },
+    {
+     "n": 3,
+     "x": 16.7,
+     "y": 49.7,
+     "answer": "Regio epigastrica"
+    },
+    {
+     "n": 4,
+     "x": 77.0,
+     "y": 64.3,
+     "answer": "Regio abdominalis lateralis"
+    },
+    {
+     "n": 5,
+     "x": 77.2,
+     "y": 79.1,
+     "answer": "Trigonum femoris"
+    }
+   ],
+   "distractors": [
+    "Regio deltoidea",
+    "Regio axillaris",
+    "Regio inframammaria"
+   ],
+   "image": "images/reg-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 3"
+  },
+  {
+   "id": "a2w-img-reg-dorsal-1",
+   "type": "image",
+   "question": "Benenne die Regionen der dorsalen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.7,
+     "y": 7.3,
+     "answer": "Regio vertebralis"
+    },
+    {
+     "n": 2,
+     "x": 76.7,
+     "y": 15.9,
+     "answer": "Regio deltoidea"
+    },
+    {
+     "n": 3,
+     "x": 76.3,
+     "y": 28.6,
+     "answer": "Regio interscapularis"
+    },
+    {
+     "n": 4,
+     "x": 76.6,
+     "y": 47.1,
+     "answer": "Regio infrascapularis"
+    },
+    {
+     "n": 5,
+     "x": 76.4,
+     "y": 66.9,
+     "answer": "Regio sacralis"
+    },
+    {
+     "n": 6,
+     "x": 76.5,
+     "y": 82.1,
+     "answer": "Regio analis"
+    }
+   ],
+   "distractors": [
+    "Regio suprascapularis",
+    "Regio scapularis",
+    "Regio pectoralis lateralis"
+   ],
+   "image": "images/reg-rumpf-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 3"
+  },
+  {
+   "id": "a2w-img-reg-dorsal-2",
+   "type": "image",
+   "question": "Benenne die Regionen der dorsalen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.4,
+     "y": 7.4,
+     "answer": "Regio suprascapularis"
+    },
+    {
+     "n": 2,
+     "x": 76.8,
+     "y": 22.2,
+     "answer": "Regio scapularis"
+    },
+    {
+     "n": 3,
+     "x": 76.7,
+     "y": 37.9,
+     "answer": "Regio pectoralis lateralis"
+    },
+    {
+     "n": 4,
+     "x": 75.2,
+     "y": 56.4,
+     "answer": "Trigonum lumbale"
+    },
+    {
+     "n": 5,
+     "x": 76.5,
+     "y": 75.8,
+     "answer": "Regio glutealis"
+    }
+   ],
+   "distractors": [
+    "Regio deltoidea",
+    "Regio interscapularis",
+    "Regio infrascapularis"
+   ],
+   "image": "images/reg-rumpf-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 3"
+  },
+  {
+   "id": "a2w-bauprinzip",
+   "type": "matching",
+   "question": "Der Rumpf vereint scheinbar gegensätzliche Anforderungen. Ordne das Bauprinzip zu.",
+   "pairs": [
+    {
+     "left": "Stabilität und Beweglichkeit",
+     "right": "Segmentale Columna vertebralis mit Disci, beweglichen Gelenken, stabilisierenden Bändern und Muskeln"
+    },
+    {
+     "left": "Schutz und Verformbarkeit",
+     "right": "Beweglicher, knöchern-knorpeliger Thorax und nachgiebige, muskulär-aponeurotische Bauchwand"
+    },
+    {
+     "left": "Bewegung und Druckregulation",
+     "right": "Zusammenspiel von Diaphragma, Bauchmuskulatur und Beckenboden"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 4"
+  },
+  {
+   "id": "a2w-volumen",
+   "type": "multiple",
+   "question": "Wofür muss der Rumpf sein Volumen verändern können?",
+   "options": [
+    {
+     "text": "Atmung",
+     "correct": true
+    },
+    {
+     "text": "Wechselnde Füllungszustände von Verdauungsorganen, Harnblase, Uterus",
+     "correct": true
+    },
+    {
+     "text": "Lastübertragung auf die untere Extremität"
+    },
+    {
+     "text": "Schutz der Medulla spinalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 4"
+  },
+  {
+   "id": "a2w-druckaufbau",
+   "type": "multiple",
+   "question": "Wobei wird im Rumpf ein interner Druck aufgebaut?",
+   "options": [
+    {
+     "text": "Defäkation, Erbrechen",
+     "correct": true
+    },
+    {
+     "text": "Presswehen",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung der Columna vertebralis bei körperlicher Belastung",
+     "correct": true
+    },
+    {
+     "text": "Ruheatmung in Rückenlage"
+    }
+   ],
+   "explanation": "Dabei arbeiten Diaphragma, Bauchmuskulatur und Beckenboden zusammen.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 4"
+  },
+  {
+   "id": "a2w-muskulatur-einteilung",
+   "type": "matching",
+   "question": "Ordne die Muskelgruppen des Rumpfes zu.",
+   "pairs": [
+    {
+     "left": "Autochthone (primäre) Muskulatur",
+     "right": "Tiefe Rückenmuskulatur und primäre Brustmuskulatur: ortsständig entstanden"
+    },
+    {
+     "left": "Sekundäre (oberflächliche) Muskulatur",
+     "right": "Oberflächliche Brust- und Rückenmuskulatur: wirkt zum größten Teil auf die Extremitäten"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 4"
+  },
+  {
+   "id": "a2w-rumpfskelett",
+   "type": "multiple",
+   "question": "Welche Elemente bilden das Rumpfskelett?",
+   "options": [
+    {
+     "text": "Columna vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Thorax",
+     "correct": true
+    },
+    {
+     "text": "Pelvis",
+     "correct": true
+    },
+    {
+     "text": "Scapula"
+    },
+    {
+     "text": "Clavicula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 5"
+  },
+  {
+   "id": "a2w-cv-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Columna vertebralis?",
+   "options": [
+    {
+     "text": "Achsenskelett: stabile, aber bewegliche Stütze",
+     "correct": true
+    },
+    {
+     "text": "Trägt das Gewicht von Kopf, Hals, Rumpf und oberen Extremitäten",
+     "correct": true
+    },
+    {
+     "text": "Dämpft axiale Stöße",
+     "correct": true
+    },
+    {
+     "text": "Knöcherne Schutzhülle der Medulla spinalis",
+     "correct": true
+    },
+    {
+     "text": "Blutbildung als Hauptfunktion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-cv-gewicht",
+   "type": "single",
+   "question": "Worüber überträgt die Columna vertebralis das Körpergewicht auf die unteren Extremitäten?",
+   "options": [
+    {
+     "text": "Über den Beckengürtel (Cingulum membri inferioris)",
+     "correct": true
+    },
+    {
+     "text": "Über die Costae"
+    },
+    {
+     "text": "Über das Os coccygis direkt auf die Femora"
+    },
+    {
+     "text": "Über die Bauchmuskulatur"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-cv-zahl",
+   "type": "single",
+   "question": "Aus wie vielen freien Wirbeln (Einzelelementen) besteht die Columna vertebralis?",
+   "options": [
+    {
+     "text": "24",
+     "correct": true
+    },
+    {
+     "text": "33"
+    },
+    {
+     "text": "26"
+    },
+    {
+     "text": "31"
+    }
+   ],
+   "explanation": "7 Vertebrae cervicales, 12 thoracicae, 5 lumbales. Kaudal verschmelzen die Wirbel zu Os sacrum und Os coccygis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-cv-gliederung",
+   "type": "matching",
+   "question": "Wie viele Wirbel hat jeder Abschnitt?",
+   "pairs": [
+    {
+     "left": "Vertebrae cervicales",
+     "right": "7"
+    },
+    {
+     "left": "Vertebrae thoracicae",
+     "right": "12"
+    },
+    {
+     "left": "Vertebrae lumbales und Vertebrae sacrales jeweils",
+     "right": "5"
+    },
+    {
+     "left": "Vertebrae coccygeae",
+     "right": "3–5"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-cv-disci-art",
+   "type": "single",
+   "question": "Welche Gelenkart sind die Verbindungen der Wirbelkörper über die Disci intervertebrales?",
+   "options": [
+    {
+     "text": "Symphysen",
+     "correct": true
+    },
+    {
+     "text": "Synostosen"
+    },
+    {
+     "text": "Syndesmosen"
+    },
+    {
+     "text": "Diarthrosen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-img-cv-uebersicht-1",
+   "type": "image",
+   "question": "Benenne die Abschnitte und Strukturen der Columna vertebralis (Ansicht von ventral und dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 90.4,
+     "y": 3.9,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 2,
+     "x": 60.0,
+     "y": 21.2,
+     "answer": "Procc. spinosi"
+    },
+    {
+     "n": 3,
+     "x": 41.1,
+     "y": 41.2,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 12.1,
+     "y": 71.9,
+     "answer": "Vertebrae lumbales"
+    },
+    {
+     "n": 5,
+     "x": 15.3,
+     "y": 92.9,
+     "answer": "Os sacrum"
+    }
+   ],
+   "distractors": [
+    "Atlas",
+    "Vertebrae cervicales",
+    "Procc. transversi"
+   ],
+   "image": "images/cv-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-img-cv-uebersicht-2",
+   "type": "image",
+   "question": "Benenne die Abschnitte und Strukturen der Columna vertebralis (Ansicht von ventral und dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 90.6,
+     "y": 7.6,
+     "answer": "Atlas"
+    },
+    {
+     "n": 2,
+     "x": 89.3,
+     "y": 37.8,
+     "answer": "Procc. transversi"
+    },
+    {
+     "n": 3,
+     "x": 41.8,
+     "y": 64.3,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 4,
+     "x": 61.7,
+     "y": 86.9,
+     "answer": "Foramina sacralia posteriora"
+    },
+    {
+     "n": 5,
+     "x": 39.4,
+     "y": 97.5,
+     "answer": "Os coccygis"
+    }
+   ],
+   "distractors": [
+    "Vertebrae cervicales",
+    "Procc. spinosi",
+    "Vertebrae thoracicae"
+   ],
+   "image": "images/cv-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-img-cv-uebersicht-3",
+   "type": "image",
+   "question": "Benenne die Abschnitte und Strukturen der Columna vertebralis (Ansicht von ventral und dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.8,
+     "y": 11.1,
+     "answer": "Vertebrae cervicales"
+    },
+    {
+     "n": 2,
+     "x": 12.1,
+     "y": 40.2,
+     "answer": "Vertebrae thoracicae"
+    },
+    {
+     "n": 3,
+     "x": 59.9,
+     "y": 67.1,
+     "answer": "Procc. costales"
+    },
+    {
+     "n": 4,
+     "x": 41.8,
+     "y": 91.7,
+     "answer": "Foramina sacralia anteriora"
+    }
+   ],
+   "distractors": [
+    "Procc. spinosi",
+    "Procc. transversi",
+    "Proc. transversus"
+   ],
+   "image": "images/cv-uebersicht.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-img-cv-lateral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen an HWS und BWS (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.9,
+     "y": 8.2,
+     "answer": "Atlas"
+    },
+    {
+     "n": 2,
+     "x": 69.3,
+     "y": 31.7,
+     "answer": "Vertebra prominens"
+    },
+    {
+     "n": 3,
+     "x": 31.0,
+     "y": 62.5,
+     "answer": "Fovea costalis inferior"
+    },
+    {
+     "n": 4,
+     "x": 30.7,
+     "y": 77.8,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 5,
+     "x": 30.7,
+     "y": 88.5,
+     "answer": "Foramina intervertebralia"
+    }
+   ],
+   "distractors": [
+    "Axis",
+    "Fovea costalis superior",
+    "Fovea costalis processus transversi"
+   ],
+   "image": "images/cv-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-img-cv-lateral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen an HWS und BWS (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.9,
+     "y": 13.1,
+     "answer": "Axis"
+    },
+    {
+     "n": 2,
+     "x": 30.7,
+     "y": 54.1,
+     "answer": "Fovea costalis superior"
+    },
+    {
+     "n": 3,
+     "x": 30.7,
+     "y": 70.5,
+     "answer": "Fovea costalis processus transversi"
+    },
+    {
+     "n": 4,
+     "x": 30.7,
+     "y": 81.3,
+     "answer": "Proc. articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Vertebra prominens",
+    "Fovea costalis inferior",
+    "Proc. articularis superior"
+   ],
+   "image": "images/cv-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 6"
+  },
+  {
+   "id": "a2w-lordose-kyphose",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Lordose",
+     "right": "Nach ventral konvexe Krümmung"
+    },
+    {
+     "left": "Kyphose",
+     "right": "Nach ventral konkave Krümmung"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-lordosen",
+   "type": "multiple",
+   "question": "Welche Abschnitte sind physiologisch **lordotisch** gekrümmt?",
+   "options": [
+    {
+     "text": "HWS",
+     "correct": true
+    },
+    {
+     "text": "LWS",
+     "correct": true
+    },
+    {
+     "text": "BWS"
+    },
+    {
+     "text": "Os sacrum"
+    }
+   ],
+   "explanation": "Doppel-S: Zervikallordose, Thorakalkyphose, Lumballordose, Sakralkyphose.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-kruemmung-reihe",
+   "type": "order",
+   "question": "Ordne die Krümmungen der Columna vertebralis von kranial nach kaudal.",
+   "items": [
+    "Zervikallordose",
+    "Thorakalkyphose",
+    "Lumballordose",
+    "Sakralkyphose"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-kruemmung-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen haben die physiologischen Krümmungen?",
+   "options": [
+    {
+     "text": "Erhöhung der Tragfähigkeit",
+     "correct": true
+    },
+    {
+     "text": "Verbesserung der Gewichtsverteilung",
+     "correct": true
+    },
+    {
+     "text": "Bessere Federung",
+     "correct": true
+    },
+    {
+     "text": "Vergrößerung des Canalis vertebralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-schwerelot",
+   "type": "multiple",
+   "question": "Welche Strukturen liegen im **Schwerelot**?",
+   "options": [
+    {
+     "text": "Meatus acusticus externus",
+     "correct": true
+    },
+    {
+     "text": "Dens axis",
+     "correct": true
+    },
+    {
+     "text": "Zervikothorakaler Übergang",
+     "correct": true
+    },
+    {
+     "text": "Thorakolumbaler Übergang",
+     "correct": true
+    },
+    {
+     "text": "Promontorium",
+     "correct": true
+    },
+    {
+     "text": "Symphysis pubica"
+    },
+    {
+     "text": "Spina iliaca anterior superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-img-kruemmungen-1",
+   "type": "image",
+   "question": "Benenne die Krümmungen und Übergangsregionen der Columna vertebralis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.9,
+     "y": 17.0,
+     "answer": "Zervikookzipitale Übergangsregion"
+    },
+    {
+     "n": 2,
+     "x": 26.0,
+     "y": 36.1,
+     "answer": "Zervikothorakale Übergangsregion"
+    },
+    {
+     "n": 3,
+     "x": 25.8,
+     "y": 56.0,
+     "answer": "Thorakolumbale Übergangsregion"
+    },
+    {
+     "n": 4,
+     "x": 81.0,
+     "y": 83.7,
+     "answer": "Sakralkyphose"
+    }
+   ],
+   "distractors": [
+    "Zervikallordose",
+    "Thorakalkyphose",
+    "Lumballordose"
+   ],
+   "image": "images/cv-kruemmungen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-img-kruemmungen-2",
+   "type": "image",
+   "question": "Benenne die Krümmungen und Übergangsregionen der Columna vertebralis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.2,
+     "y": 24.4,
+     "answer": "Zervikallordose"
+    },
+    {
+     "n": 2,
+     "x": 72.2,
+     "y": 45.8,
+     "answer": "Thorakalkyphose"
+    },
+    {
+     "n": 3,
+     "x": 72.2,
+     "y": 69.4,
+     "answer": "Lumballordose"
+    },
+    {
+     "n": 4,
+     "x": 17.0,
+     "y": 85.0,
+     "answer": "Lumbosakrale Übergangsregion"
+    }
+   ],
+   "distractors": [
+    "Zervikothorakale Übergangsregion",
+    "Thorakolumbale Übergangsregion",
+    "Sakralkyphose"
+   ],
+   "image": "images/cv-kruemmungen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-img-schwerelot-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen und Winkel (Columna vertebralis und Pelvis im Schwerelot).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.9,
+     "y": 17.8,
+     "answer": "Meatus acusticus externus"
+    },
+    {
+     "n": 2,
+     "x": 77.1,
+     "y": 71.1,
+     "answer": "Lumbosakralwinkel"
+    },
+    {
+     "n": 3,
+     "x": 76.9,
+     "y": 77.6,
+     "answer": "Spina iliaca posterior superior"
+    },
+    {
+     "n": 4,
+     "x": 77.2,
+     "y": 86.1,
+     "answer": "Promontorium"
+    },
+    {
+     "n": 5,
+     "x": 26.8,
+     "y": 95.7,
+     "answer": "Beckenneigungswinkel"
+    }
+   ],
+   "distractors": [
+    "Schwerelot",
+    "Spina iliaca anterior superior",
+    "Sakralwinkel"
+   ],
+   "image": "images/cv-schwerelot.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-img-schwerelot-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen und Winkel (Columna vertebralis und Pelvis im Schwerelot).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 26.6,
+     "y": 46.4,
+     "answer": "Schwerelot"
+    },
+    {
+     "n": 2,
+     "x": 26.6,
+     "y": 74.5,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 3,
+     "x": 26.5,
+     "y": 83.6,
+     "answer": "Sakralwinkel"
+    },
+    {
+     "n": 4,
+     "x": 26.6,
+     "y": 89.3,
+     "answer": "Symphysis pubica"
+    }
+   ],
+   "distractors": [
+    "Lumbosakralwinkel",
+    "Spina iliaca posterior superior",
+    "Promontorium"
+   ],
+   "image": "images/cv-schwerelot.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-ebene-kruemmung",
+   "type": "single",
+   "question": "In welcher Ebene liegen die physiologischen Krümmungen der Columna vertebralis?",
+   "options": [
+    {
+     "text": "Sagittalebene",
+     "correct": true
+    },
+    {
+     "text": "Frontalebene"
+    },
+    {
+     "text": "Transversalebene"
+    },
+    {
+     "text": "In allen drei Ebenen gleichermaßen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 7"
+  },
+  {
+   "id": "a2w-patho-kruemmung",
+   "type": "matching",
+   "question": "Ordne die pathologischen Krümmungen zu.",
+   "pairs": [
+    {
+     "left": "Lumbale Hyperlordose",
+     "right": "Hohlkreuz (Sagittalebene)"
+    },
+    {
+     "left": "Thorakale Hyperkyphose",
+     "right": "Rundrücken (Sagittalebene)"
+    },
+    {
+     "left": "Skoliose",
+     "right": "Seitliche Krümmung (Frontalebene)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 8"
+  },
+  {
+   "id": "a2w-skoliose-ursache",
+   "type": "single",
+   "question": "Wie häufig ist eine Skoliose **idiopathisch**?",
+   "options": [
+    {
+     "text": "Etwa 90 %",
+     "correct": true
+    },
+    {
+     "text": "Etwa 10 %"
+    },
+    {
+     "text": "Etwa 50 %"
+    },
+    {
+     "text": "Etwa 30 %"
+    }
+   ],
+   "explanation": "Sie entsteht meist während des Wachstums. Nur etwa 10 % sind sekundär.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 8"
+  },
+  {
+   "id": "a2w-rechtskonvex",
+   "type": "single",
+   "question": "Welche geringe Krümmung in der Frontalebene ist häufig und nicht pathologisch?",
+   "options": [
+    {
+     "text": "Leichte Rechtskonvexität der mittleren BWS, wahrscheinlich durch Rechtshändigkeit",
+     "correct": true
+    },
+    {
+     "text": "Leichte Linkskonvexität der HWS"
+    },
+    {
+     "text": "Deutliche Rechtskonvexität der LWS"
+    },
+    {
+     "text": "Seitliche Krümmung des Os sacrum"
+    }
+   ],
+   "explanation": "Eventuell kompensatorisch dazu eine leichte Linkskonvexität der unteren BWS und oberen LWS.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 8"
+  },
+  {
+   "id": "a2w-totalkyphose",
+   "type": "single",
+   "question": "Welche Form hat die Columna vertebralis bei Fetus und Neugeborenem?",
+   "options": [
+    {
+     "text": "Totalkyphose: insgesamt kyphotisch gekrümmt",
+     "correct": true
+    },
+    {
+     "text": "Totallordose"
+    },
+    {
+     "text": "Bereits ausgeprägtes Doppel-S"
+    },
+    {
+     "text": "Völlig gerade"
+    }
+   ],
+   "image": "images/cv-entwicklung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 9"
+  },
+  {
+   "id": "a2w-primaer-sekundaer",
+   "type": "matching",
+   "question": "Ordne die Krümmungen als Primär- oder Sekundärkrümmung ein.",
+   "pairs": [
+    {
+     "left": "Thorakalkyphose und Sakralkyphose",
+     "right": "Primärkrümmungen: schon vorgeburtlich angelegt"
+    },
+    {
+     "left": "Zervikallordose und Lumballordose",
+     "right": "Sekundärkrümmungen: entstehen erst nach der Geburt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 9"
+  },
+  {
+   "id": "a2w-kruemmung-zeit",
+   "type": "matching",
+   "question": "Wann und wodurch bilden sich die Sekundärkrümmungen aus?",
+   "pairs": [
+    {
+     "left": "Zervikallordose",
+     "right": "Ab etwa 2./3. Lebensmonat: Kopfkontrolle, aktives Heben des Kopfes"
+    },
+    {
+     "left": "Lumballordose",
+     "right": "Ab etwa 1 Jahr: Stehen, Gehen, Laufen"
+    }
+   ],
+   "explanation": "Die Thorakalkyphose wird ab etwa dem 6. Lebensmonat beim Aufrichten und Sitzen relevant. Die Doppel-S-Form stabilisiert sich bis ins Erwachsenenalter.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 9"
+  },
+  {
+   "id": "a2w-img-wirbel-schema-1",
+   "type": "image",
+   "question": "Benenne die Bauelemente eines Wirbels (Schema).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.3,
+     "y": 11.2,
+     "answer": "Epiphysis anularis"
+    },
+    {
+     "n": 2,
+     "x": 28.7,
+     "y": 25.2,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 3,
+     "x": 29.5,
+     "y": 49.3,
+     "answer": "Pediculus arcus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 53.1,
+     "y": 78.9,
+     "answer": "Proc. articularis inferior"
+    },
+    {
+     "n": 5,
+     "x": 71.6,
+     "y": 91.8,
+     "answer": "Canalis vertebralis"
+    }
+   ],
+   "distractors": [
+    "Foramen intervertebrale",
+    "Proc. articularis superior",
+    "Proc. transversus"
+   ],
+   "image": "images/wirbel-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 10"
+  },
+  {
+   "id": "a2w-img-wirbel-schema-2",
+   "type": "image",
+   "question": "Benenne die Bauelemente eines Wirbels (Schema).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.9,
+     "y": 20.2,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 80.0,
+     "y": 41.9,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 3,
+     "x": 29.5,
+     "y": 60.1,
+     "answer": "Lamina arcus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 84.8,
+     "y": 80.5,
+     "answer": "Proc. spinosus"
+    }
+   ],
+   "distractors": [
+    "Foramen intervertebrale",
+    "Corpus vertebrae",
+    "Pediculus arcus vertebrae"
+   ],
+   "image": "images/wirbel-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 10"
+  },
+  {
+   "id": "a2w-corpus-bau",
+   "type": "multiple",
+   "question": "Was kennzeichnet das **Corpus vertebrae**?",
+   "options": [
+    {
+     "text": "Spongiosa mit rotem Knochenmark",
+     "correct": true
+    },
+    {
+     "text": "Dünne Kompakta",
+     "correct": true
+    },
+    {
+     "text": "Epiphysis anularis",
+     "correct": true
+    },
+    {
+     "text": "Boden- und Deckplatte mit hyalinem Knorpel",
+     "correct": true
+    },
+    {
+     "text": "Dicke Kompakta ohne Spongiosa"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 10"
+  },
+  {
+   "id": "a2w-arcus-teile",
+   "type": "matching",
+   "question": "Aus welchen Teilen besteht der Arcus vertebrae?",
+   "pairs": [
+    {
+     "left": "Pediculi arcus vertebrae",
+     "right": "Ventraler Anteil: verbindet den Bogen mit dem Corpus"
+    },
+    {
+     "left": "Lamina arcus vertebrae",
+     "right": "Dorsaler Anteil: schließt den Bogen bis zum Proc. spinosus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 10"
+  },
+  {
+   "id": "a2w-fortsaetze-zahl",
+   "type": "single",
+   "question": "Wie viele Fortsätze trägt der Arcus eines typischen Wirbels?",
+   "options": [
+    {
+     "text": "7: zwei Procc. articulares superiores, zwei inferiores, zwei Procc. transversi, ein Proc. spinosus",
+     "correct": true
+    },
+    {
+     "text": "5: vier Procc. articulares und ein Proc. spinosus"
+    },
+    {
+     "text": "3: zwei Procc. transversi und ein Proc. spinosus"
+    },
+    {
+     "text": "4: zwei Procc. articulares und zwei Procc. transversi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 10"
+  },
+  {
+   "id": "a2w-canalis-ausdehnung",
+   "type": "single",
+   "question": "Von wo bis wo reicht der Canalis vertebralis?",
+   "options": [
+    {
+     "text": "Vom Foramen magnum bis zum Hiatus sacralis",
+     "correct": true
+    },
+    {
+     "text": "Vom Atlas bis L 2"
+    },
+    {
+     "text": "Vom Foramen magnum bis zum Promontorium"
+    },
+    {
+     "text": "Von C 3 bis zum Os coccygis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 10"
+  },
+  {
+   "id": "a2w-for-intervertebrale",
+   "type": "single",
+   "question": "Wodurch wird ein **Foramen intervertebrale** gebildet, und was tritt hindurch?",
+   "options": [
+    {
+     "text": "Incisura vertebralis inferior des oberen und Incisura vertebralis superior des unteren Wirbels, Durchtritt des Spinalnervs",
+     "correct": true
+    },
+    {
+     "text": "Foramen vertebrale zweier Wirbel, Durchtritt der Medulla spinalis"
+    },
+    {
+     "text": "Foramina transversaria, Durchtritt der A. vertebralis"
+    },
+    {
+     "text": "Pediculus und Lamina eines Wirbels, Durchtritt des R. dorsalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 10"
+  },
+  {
+   "id": "a2w-rippenrudimente",
+   "type": "matching",
+   "question": "Welche Wirbelanteile gehen auf **Rippenrudimente** zurück?",
+   "pairs": [
+    {
+     "left": "HWS",
+     "right": "Tuberculum anterius"
+    },
+    {
+     "left": "LWS",
+     "right": "Proc. costalis"
+    },
+    {
+     "left": "Os sacrum",
+     "right": "Pars lateralis"
+    }
+   ],
+   "explanation": "An der BWS sind die Rippen als eigene Knochen (Costae) ausgebildet.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-halsrippe",
+   "type": "single",
+   "question": "Welche Variante ist dargestellt?",
+   "options": [
+    {
+     "text": "Akzessorische Rippe am 7. Halswirbel (Halsrippe)",
+     "correct": true
+    },
+    {
+     "text": "Akzessorische Rippe am 1. Lendenwirbel (Lendenrippe)"
+    },
+    {
+     "text": "Normale 1. Rippe am 1. Brustwirbel"
+    },
+    {
+     "text": "Gegabelter Proc. spinosus"
+    }
+   ],
+   "image": "images/var-halsrippe.jpg",
+   "explanation": "Erkennbar am Foramen transversarium und am gegabelten Bau des Halswirbels. Das Tuberculum anterius ist das Rippenrudiment, aus dem die zusätzliche Rippe hervorgeht.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-lendenrippe",
+   "type": "single",
+   "question": "Welche Variante ist dargestellt?",
+   "options": [
+    {
+     "text": "Akzessorische Rippe am 1. Lendenwirbel (Lendenrippe)",
+     "correct": true
+    },
+    {
+     "text": "Akzessorische Rippe am 7. Halswirbel (Halsrippe)"
+    },
+    {
+     "text": "12. Rippe am 12. Brustwirbel"
+    },
+    {
+     "text": "Sakralisation des 5. Lendenwirbels"
+    }
+   ],
+   "image": "images/var-lendenrippe.jpg",
+   "explanation": "Großes, bohnenförmiges Corpus, kein Foramen transversarium, keine Foveae costales: ein Lendenwirbel. Die Rippe geht aus dem Proc. costalis hervor.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-img-rr-hw-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von kranial, Rippenrudiment farbig).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.9,
+     "y": 20.7,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 28.5,
+     "y": 40.6,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 3,
+     "x": 69.2,
+     "y": 60.3,
+     "answer": "Tuberculum posterius"
+    },
+    {
+     "n": 4,
+     "x": 28.5,
+     "y": 78.4,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 5,
+     "x": 54.2,
+     "y": 92.6,
+     "answer": "Proc. uncinatus"
+    }
+   ],
+   "distractors": [
+    "Facies articularis superior",
+    "Foramen transversarium",
+    "Proc. transversus"
+   ],
+   "image": "images/rr-halswirbel.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-img-rr-hw-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von kranial, Rippenrudiment farbig).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.5,
+     "y": 28.9,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 28.5,
+     "y": 60.2,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 3,
+     "x": 87.4,
+     "y": 72.1,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 70.0,
+     "y": 81.1,
+     "answer": "Tuberculum anterius"
+    }
+   ],
+   "distractors": [
+    "Foramen vertebrale",
+    "Tuberculum posterius",
+    "Corpus vertebrae"
+   ],
+   "image": "images/rr-halswirbel.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-img-rr-bw-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Brustwirbel mit Rippenpaar, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.2,
+     "y": 14.3,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 67.4,
+     "y": 22.2,
+     "answer": "Fovea costalis proc. transversi"
+    },
+    {
+     "n": 3,
+     "x": 71.6,
+     "y": 63.4,
+     "answer": "Fovea costalis superior"
+    },
+    {
+     "n": 4,
+     "x": 74.7,
+     "y": 82.8,
+     "answer": "Corpus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus",
+    "Costa",
+    "Facies articularis superior"
+   ],
+   "image": "images/rr-brustwirbel.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-img-rr-bw-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Brustwirbel mit Rippenpaar, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.3,
+     "y": 16.3,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 2,
+     "x": 25.5,
+     "y": 56.7,
+     "answer": "Costa"
+    },
+    {
+     "n": 3,
+     "x": 31.8,
+     "y": 73.9,
+     "answer": "Facies articularis superior"
+    }
+   ],
+   "distractors": [
+    "Fovea costalis proc. transversi",
+    "Fovea costalis superior",
+    "Corpus vertebrae"
+   ],
+   "image": "images/rr-brustwirbel.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-img-rr-lw-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Lendenwirbels (Ansicht von kranial, Rippenrudiment farbig).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.9,
+     "y": 8.4,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 12.8,
+     "y": 25.1,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 3,
+     "x": 30.8,
+     "y": 36.1,
+     "answer": "Proc. accessorius"
+    },
+    {
+     "n": 4,
+     "x": 31.1,
+     "y": 52.6,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 5,
+     "x": 30.8,
+     "y": 72.9,
+     "answer": "Facies articularis superior"
+    }
+   ],
+   "distractors": [
+    "Proc. mammillaris",
+    "Foramen vertebrale",
+    "Proc. costalis"
+   ],
+   "image": "images/rr-lendenwirbel.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-img-rr-lw-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Lendenwirbels (Ansicht von kranial, Rippenrudiment farbig).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.8,
+     "y": 17.0,
+     "answer": "Proc. mammillaris"
+    },
+    {
+     "n": 2,
+     "x": 70.4,
+     "y": 28.7,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 3,
+     "x": 74.4,
+     "y": 49.3,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 4,
+     "x": 73.0,
+     "y": 62.4,
+     "answer": "Incisura vertebralis superior"
+    },
+    {
+     "n": 5,
+     "x": 73.1,
+     "y": 82.7,
+     "answer": "Corpus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus",
+    "Proc. accessorius",
+    "Proc. articularis superior"
+   ],
+   "image": "images/rr-lendenwirbel.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-img-rr-sacrum",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Ansicht von kranial, Rippenrudiment farbig).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.7,
+     "y": 19.6,
+     "answer": "Canalis sacralis"
+    },
+    {
+     "n": 2,
+     "x": 49.7,
+     "y": 19.6,
+     "answer": "Crista sacralis mediana"
+    },
+    {
+     "n": 3,
+     "x": 67.4,
+     "y": 19.8,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 4,
+     "x": 13.9,
+     "y": 67.1,
+     "answer": "Basis ossis sacri"
+    },
+    {
+     "n": 5,
+     "x": 85.8,
+     "y": 67.1,
+     "answer": "Pars lateralis"
+    },
+    {
+     "n": 6,
+     "x": 85.7,
+     "y": 87.1,
+     "answer": "Facies pelvica"
+    }
+   ],
+   "image": "images/rr-sacrum.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 11"
+  },
+  {
+   "id": "a2w-hw-merkmale",
+   "type": "multiple",
+   "question": "Welche Merkmale hat ein typischer Halswirbel (C 3 – C 7)?",
+   "options": [
+    {
+     "text": "Kleines, flaches Corpus mit rechteckigem Grundriss",
+     "correct": true
+    },
+    {
+     "text": "Proc. uncinatus",
+     "correct": true
+    },
+    {
+     "text": "Großes Foramen vertebrale",
+     "correct": true
+    },
+    {
+     "text": "Foramen transversarium",
+     "correct": true
+    },
+    {
+     "text": "Kurzer, zum Teil gegabelter Proc. spinosus",
+     "correct": true
+    },
+    {
+     "text": "Fovea costalis"
+    },
+    {
+     "text": "Proc. mammillaris"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-hw-proc-transversus",
+   "type": "multiple",
+   "question": "Welche Strukturen gehören zum Proc. transversus eines Halswirbels?",
+   "options": [
+    {
+     "text": "Tuberculum anterius",
+     "correct": true
+    },
+    {
+     "text": "Tuberculum posterius",
+     "correct": true
+    },
+    {
+     "text": "Foramen transversarium",
+     "correct": true
+    },
+    {
+     "text": "Sulcus n. spinalis",
+     "correct": true
+    },
+    {
+     "text": "Fovea costalis processus transversi"
+    },
+    {
+     "text": "Proc. accessorius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-hw-gelenkflaeche",
+   "type": "single",
+   "question": "Wie stehen die Gelenkflächen der Procc. articulares der HWS?",
+   "options": [
+    {
+     "text": "Plan, etwa 45° nach hinten geneigt",
+     "correct": true
+    },
+    {
+     "text": "Fast in der Sagittalebene"
+    },
+    {
+     "text": "Fast in der Frontalebene"
+    },
+    {
+     "text": "Horizontal"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-vertebra-prominens",
+   "type": "single",
+   "question": "Welcher Halswirbel hat den längsten Proc. spinosus?",
+   "options": [
+    {
+     "text": "C 7 (Vertebra prominens)",
+     "correct": true
+    },
+    {
+     "text": "C 2 (Axis)"
+    },
+    {
+     "text": "C 1 (Atlas)"
+    },
+    {
+     "text": "C 4"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-id-hw",
+   "type": "single",
+   "question": "Welcher Wirbeltyp ist dargestellt?",
+   "options": [
+    {
+     "text": "Vertebra cervicalis",
+     "correct": true
+    },
+    {
+     "text": "Vertebra thoracica"
+    },
+    {
+     "text": "Vertebra lumbalis"
+    },
+    {
+     "text": "Atlas"
+    }
+   ],
+   "image": "images/hw-superior.jpg",
+   "explanation": "Foramina transversaria, großes dreieckiges Foramen vertebrale, kleines rechteckiges Corpus, gegabelter Proc. spinosus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-img-hw-lat-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 42.7,
+     "y": 18.9,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 2,
+     "x": 19.1,
+     "y": 35.4,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 3,
+     "x": 18.9,
+     "y": 53.4,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 83.5,
+     "y": 72.2,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 5,
+     "x": 50.7,
+     "y": 86.5,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Facies articularis superior",
+    "Proc. articularis inferior"
+   ],
+   "image": "images/hw-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-img-hw-lat-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.1,
+     "y": 21.9,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 72.2,
+     "y": 38.5,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 83.3,
+     "y": 55.7,
+     "answer": "Proc. articularis inferior"
+    },
+    {
+     "n": 4,
+     "x": 29.2,
+     "y": 81.7,
+     "answer": "Sulcus n. spinalis"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus",
+    "Corpus vertebrae",
+    "Proc. spinosus"
+   ],
+   "image": "images/hw-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-img-hw-sup-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.2,
+     "y": 18.3,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 72.3,
+     "y": 30.4,
+     "answer": "Arcus vertebrae"
+    },
+    {
+     "n": 3,
+     "x": 78.7,
+     "y": 44.7,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 4,
+     "x": 78.2,
+     "y": 59.1,
+     "answer": "Tuberculum posterius"
+    },
+    {
+     "n": 5,
+     "x": 79.0,
+     "y": 71.9,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 6,
+     "x": 67.1,
+     "y": 85.5,
+     "answer": "Tuberculum anterius"
+    }
+   ],
+   "distractors": [
+    "Foramen vertebrale",
+    "Lamina arcus vertebrae",
+    "Pediculus arcus vertebrae"
+   ],
+   "image": "images/hw-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-img-hw-sup-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.4,
+     "y": 19.8,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 2,
+     "x": 22.9,
+     "y": 35.8,
+     "answer": "Lamina arcus vertebrae"
+    },
+    {
+     "n": 3,
+     "x": 22.5,
+     "y": 53.0,
+     "answer": "Pediculus arcus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 23.0,
+     "y": 67.6,
+     "answer": "Proc. transversus mit Sulcus n. spinalis"
+    },
+    {
+     "n": 5,
+     "x": 49.3,
+     "y": 85.5,
+     "answer": "Corpus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Arcus vertebrae",
+    "Facies articularis superior",
+    "Tuberculum posterius"
+   ],
+   "image": "images/hw-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-img-hw-ant-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.8,
+     "y": 20.8,
+     "answer": "Proc. uncinatus"
+    },
+    {
+     "n": 2,
+     "x": 74.4,
+     "y": 34.9,
+     "answer": "Tuberculum posterius"
+    },
+    {
+     "n": 3,
+     "x": 87.4,
+     "y": 49.5,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 26.7,
+     "y": 71.7,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 5,
+     "x": 41.8,
+     "y": 83.6,
+     "answer": "Proc. spinosus"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Sulcus n. spinalis",
+    "Tuberculum anterius"
+   ],
+   "image": "images/hw-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-img-hw-ant-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Halswirbels (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.2,
+     "y": 21.0,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 12.0,
+     "y": 44.8,
+     "answer": "Sulcus n. spinalis"
+    },
+    {
+     "n": 3,
+     "x": 74.3,
+     "y": 57.5,
+     "answer": "Tuberculum anterius"
+    },
+    {
+     "n": 4,
+     "x": 60.9,
+     "y": 71.7,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Tuberculum posterius",
+    "Proc. transversus",
+    "Corpus vertebrae"
+   ],
+   "image": "images/hw-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 12"
+  },
+  {
+   "id": "a2w-atlas-fehlt",
+   "type": "multiple",
+   "question": "Was **fehlt** dem Atlas?",
+   "options": [
+    {
+     "text": "Corpus vertebrae",
+     "correct": true
+    },
+    {
+     "text": "Proc. spinosus",
+     "correct": true
+    },
+    {
+     "text": "Foramen transversarium"
+    },
+    {
+     "text": "Proc. transversus"
+    },
+    {
+     "text": "Facies articularis superior"
+    }
+   ],
+   "explanation": "Statt des Proc. spinosus hat der Arcus posterior nur ein Tuberculum posterius.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-atlas-teile",
+   "type": "matching",
+   "question": "Ordne die Strukturen den Teilen des Atlas zu.",
+   "pairs": [
+    {
+     "left": "Arcus anterior",
+     "right": "Fovea dentis, Tuberculum anterius"
+    },
+    {
+     "left": "Arcus posterior",
+     "right": "Tuberculum posterius, Sulcus arteriae vertebralis"
+    },
+    {
+     "left": "Massae laterales",
+     "right": "Facies articulares superiores et inferiores"
+    },
+    {
+     "left": "Proc. transversus",
+     "right": "Foramen transversarium"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-sulcus-a-vert",
+   "type": "single",
+   "question": "Welche Struktur liegt im Sulcus arteriae vertebralis des Atlas?",
+   "options": [
+    {
+     "text": "A. vertebralis, nach ihrem Austritt aus dem Foramen transversarium",
+     "correct": true
+    },
+    {
+     "text": "N. spinalis C 2"
+    },
+    {
+     "text": "Lig. transversum atlantis"
+    },
+    {
+     "text": "A. carotis interna"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-fovea-dentis",
+   "type": "single",
+   "question": "Womit artikuliert die **Fovea dentis** des Atlas?",
+   "options": [
+    {
+     "text": "Mit der Facies articularis anterior des Dens axis",
+     "correct": true
+    },
+    {
+     "text": "Mit dem Condylus occipitalis"
+    },
+    {
+     "text": "Mit dem Lig. transversum atlantis"
+    },
+    {
+     "text": "Mit der Facies articularis superior des Axis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-id-atlas",
+   "type": "single",
+   "question": "Welcher Wirbel ist dargestellt?",
+   "options": [
+    {
+     "text": "Atlas (C I)",
+     "correct": true
+    },
+    {
+     "text": "Axis (C II)"
+    },
+    {
+     "text": "Vertebra prominens (C VII)"
+    },
+    {
+     "text": "Vertebra thoracica I"
+    }
+   ],
+   "image": "images/atlas-superior.jpg",
+   "explanation": "Ringförmig, ohne Corpus und ohne Proc. spinosus, mit Massae laterales.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-img-atlas-sup-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Atlas (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.0,
+     "y": 9.9,
+     "answer": "Arcus posterior atlantis"
+    },
+    {
+     "n": 2,
+     "x": 74.7,
+     "y": 27.0,
+     "answer": "Sulcus arteriae vertebralis"
+    },
+    {
+     "n": 3,
+     "x": 45.2,
+     "y": 40.1,
+     "answer": "Massae laterales atlantis"
+    },
+    {
+     "n": 4,
+     "x": 77.9,
+     "y": 60.5,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 5,
+     "x": 64.8,
+     "y": 76.3,
+     "answer": "Arcus anterior atlantis"
+    }
+   ],
+   "distractors": [
+    "Tuberculum posterius",
+    "Facies articularis superior",
+    "Proc. transversus"
+   ],
+   "image": "images/atlas-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-img-atlas-sup-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Atlas (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.9,
+     "y": 9.9,
+     "answer": "Tuberculum posterius"
+    },
+    {
+     "n": 2,
+     "x": 14.8,
+     "y": 27.1,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 84.7,
+     "y": 48.9,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 23.9,
+     "y": 76.1,
+     "answer": "Fovea dentis"
+    },
+    {
+     "n": 5,
+     "x": 46.3,
+     "y": 85.5,
+     "answer": "Tuberculum anterius"
+    }
+   ],
+   "distractors": [
+    "Sulcus arteriae vertebralis",
+    "Massae laterales atlantis",
+    "Foramen transversarium"
+   ],
+   "image": "images/atlas-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-img-atlas-lat-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Atlas (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.8,
+     "y": 13.2,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 78.2,
+     "y": 35.7,
+     "answer": "Tuberculum posterius"
+    },
+    {
+     "n": 3,
+     "x": 79.4,
+     "y": 53.9,
+     "answer": "Arcus posterior atlantis"
+    },
+    {
+     "n": 4,
+     "x": 55.5,
+     "y": 63.1,
+     "answer": "Proc. transversus"
+    }
+   ],
+   "distractors": [
+    "Sulcus arteriae vertebralis",
+    "Tuberculum anterius",
+    "Foramen transversarium"
+   ],
+   "image": "images/atlas-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-img-atlas-lat-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Atlas (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.3,
+     "y": 20.5,
+     "answer": "Sulcus arteriae vertebralis"
+    },
+    {
+     "n": 2,
+     "x": 16.3,
+     "y": 41.2,
+     "answer": "Tuberculum anterius"
+    },
+    {
+     "n": 3,
+     "x": 23.6,
+     "y": 63.1,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 4,
+     "x": 39.7,
+     "y": 75.4,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Tuberculum posterius",
+    "Arcus posterior atlantis",
+    "Proc. transversus"
+   ],
+   "image": "images/atlas-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-img-atlas-ant",
+   "type": "image",
+   "question": "Benenne die Strukturen des Atlas (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.3,
+     "y": 19.4,
+     "answer": "Arcus anterior atlantis"
+    },
+    {
+     "n": 2,
+     "x": 26.7,
+     "y": 19.9,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 17.1,
+     "y": 81.5,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 4,
+     "x": 61.0,
+     "y": 81.8,
+     "answer": "Tuberculum anterius"
+    },
+    {
+     "n": 5,
+     "x": 85.0,
+     "y": 82.0,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 6,
+     "x": 40.2,
+     "y": 82.3,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "image": "images/atlas-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 13"
+  },
+  {
+   "id": "a2w-dens-flaechen",
+   "type": "matching",
+   "question": "Womit artikulieren die Gelenkflächen des Dens axis?",
+   "pairs": [
+    {
+     "left": "Facies articularis anterior",
+     "right": "Fovea dentis am Arcus anterior atlantis"
+    },
+    {
+     "left": "Facies articularis posterior",
+     "right": "Lig. transversum atlantis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 14"
+  },
+  {
+   "id": "a2w-id-axis",
+   "type": "single",
+   "question": "Welcher Wirbel ist dargestellt?",
+   "options": [
+    {
+     "text": "Axis (C II)",
+     "correct": true
+    },
+    {
+     "text": "Atlas (C I)"
+    },
+    {
+     "text": "Vertebra cervicalis IV"
+    },
+    {
+     "text": "Vertebra lumbalis"
+    }
+   ],
+   "image": "images/axis-anterior.jpg",
+   "explanation": "Der Dens axis sitzt dem Corpus kranial auf.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 14"
+  },
+  {
+   "id": "a2w-img-axis-lat-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Axis (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.6,
+     "y": 12.6,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 2,
+     "x": 52.5,
+     "y": 23.4,
+     "answer": "Facies articularis posterior"
+    },
+    {
+     "n": 3,
+     "x": 84.6,
+     "y": 43.9,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 4,
+     "x": 21.3,
+     "y": 62.5,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 5,
+     "x": 69.7,
+     "y": 79.1,
+     "answer": "Arcus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Facies articularis anterior",
+    "Facies articularis superior",
+    "Foramen transversarium"
+   ],
+   "image": "images/axis-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 14"
+  },
+  {
+   "id": "a2w-img-axis-lat-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Axis (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.2,
+     "y": 18.1,
+     "answer": "Facies articularis anterior"
+    },
+    {
+     "n": 2,
+     "x": 21.3,
+     "y": 33.4,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 21.5,
+     "y": 47.8,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 4,
+     "x": 33.1,
+     "y": 79.1,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 5,
+     "x": 52.3,
+     "y": 79.5,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Facies articularis posterior",
+    "Proc. spinosus",
+    "Corpus vertebrae"
+   ],
+   "image": "images/axis-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 14"
+  },
+  {
+   "id": "a2w-img-axis-sup-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Axis (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.3,
+     "y": 11.7,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 18.9,
+     "y": 27.6,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 3,
+     "x": 18.7,
+     "y": 44.7,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 4,
+     "x": 78.7,
+     "y": 70.7,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 5,
+     "x": 50.9,
+     "y": 83.1,
+     "answer": "Facies articularis anterior"
+    }
+   ],
+   "distractors": [
+    "Arcus vertebrae",
+    "Proc. articularis inferior",
+    "Proc. transversus"
+   ],
+   "image": "images/axis-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 14"
+  },
+  {
+   "id": "a2w-img-axis-sup-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Axis (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.6,
+     "y": 26.8,
+     "answer": "Arcus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 78.8,
+     "y": 42.6,
+     "answer": "Proc. articularis inferior"
+    },
+    {
+     "n": 3,
+     "x": 17.0,
+     "y": 56.3,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 18.7,
+     "y": 71.1,
+     "answer": "Facies articularis superior"
+    }
+   ],
+   "distractors": [
+    "Foramen vertebrale",
+    "Dens axis",
+    "Foramen transversarium"
+   ],
+   "image": "images/axis-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 14"
+  },
+  {
+   "id": "a2w-img-axis-ant",
+   "type": "image",
+   "question": "Benenne die Strukturen des Axis (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.3,
+     "y": 13.9,
+     "answer": "Facies articularis anterior"
+    },
+    {
+     "n": 2,
+     "x": 68.6,
+     "y": 13.9,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 3,
+     "x": 24.4,
+     "y": 33.8,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 4,
+     "x": 85.5,
+     "y": 52.5,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 5,
+     "x": 75.5,
+     "y": 73.6,
+     "answer": "Facies articularis inferior"
+    },
+    {
+     "n": 6,
+     "x": 53.4,
+     "y": 83.0,
+     "answer": "Corpus vertebrae"
+    }
+   ],
+   "image": "images/axis-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 14"
+  },
+  {
+   "id": "a2w-bw-merkmale",
+   "type": "multiple",
+   "question": "Welche Merkmale hat ein Brustwirbel?",
+   "options": [
+    {
+     "text": "Corpus ventral niedriger als dorsal",
+     "correct": true
+    },
+    {
+     "text": "Herzförmiger Grundriss des Corpus",
+     "correct": true
+    },
+    {
+     "text": "Fovea costalis superior et inferior",
+     "correct": true
+    },
+    {
+     "text": "Langer, schräg nach unten gerichteter Proc. spinosus",
+     "correct": true
+    },
+    {
+     "text": "Kleineres Foramen vertebrale",
+     "correct": true
+    },
+    {
+     "text": "Foramen transversarium"
+    },
+    {
+     "text": "Proc. costalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-bw-keilform",
+   "type": "single",
+   "question": "Warum sind die Corpora der Brustwirbel ventral niedriger als dorsal?",
+   "options": [
+    {
+     "text": "Die Keilform ergibt die Thorakalkyphose",
+     "correct": true
+    },
+    {
+     "text": "Sie ergibt die Lumballordose"
+    },
+    {
+     "text": "Damit die Costae horizontal stehen"
+    },
+    {
+     "text": "Damit die Procc. spinosi kürzer sein können"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-bw-spinosus",
+   "type": "single",
+   "question": "Welche funktionelle Folge hat die dachziegelartige Anordnung der Procc. spinosi der BWS?",
+   "options": [
+    {
+     "text": "Begrenzung der Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Begrenzung der Rotation"
+    },
+    {
+     "text": "Begrenzung der Ventralflexion"
+    },
+    {
+     "text": "Vergrößerung der Lateralflexion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-bw-fovea-transversi",
+   "type": "single",
+   "question": "An welchen Brustwirbeln findet sich die Fovea costalis processus transversi?",
+   "options": [
+    {
+     "text": "Th I – X",
+     "correct": true
+    },
+    {
+     "text": "Th I – XII"
+    },
+    {
+     "text": "Th II – IX"
+    },
+    {
+     "text": "Nur Th I"
+    }
+   ],
+   "explanation": "Die 11. und 12. Rippe haben kein Gelenk mit dem Proc. transversus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-bw-gelenkflaechen",
+   "type": "single",
+   "question": "Wie sind die Gelenkflächen der Procc. articulares der BWS ausgerichtet?",
+   "options": [
+    {
+     "text": "Frontal (nach ventral bzw. dorsal)",
+     "correct": true
+    },
+    {
+     "text": "Sagittal"
+    },
+    {
+     "text": "45° nach hinten geneigt"
+    },
+    {
+     "text": "Horizontal"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-bw-transversus",
+   "type": "single",
+   "question": "Wie ist der Proc. transversus eines Brustwirbels gebaut?",
+   "options": [
+    {
+     "text": "Groß, schräg nach dorsolateral gerichtet",
+     "correct": true
+    },
+    {
+     "text": "Nur rudimentär als Proc. accessorius"
+    },
+    {
+     "text": "Mit Foramen transversarium"
+    },
+    {
+     "text": "Kurz, mit Tuberculum anterius und posterius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-id-bw",
+   "type": "single",
+   "question": "Welcher Wirbeltyp ist dargestellt?",
+   "options": [
+    {
+     "text": "Vertebra thoracica",
+     "correct": true
+    },
+    {
+     "text": "Vertebra cervicalis"
+    },
+    {
+     "text": "Vertebra lumbalis"
+    },
+    {
+     "text": "Axis"
+    }
+   ],
+   "image": "images/bw-lateral.jpg",
+   "explanation": "Foveae costales am Corpus und am Proc. transversus, langer, schräg nach kaudal gerichteter Proc. spinosus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-img-bw-lat-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Brustwirbels (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.0,
+     "y": 15.3,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 31.7,
+     "y": 23.6,
+     "answer": "Fovea costalis superior"
+    },
+    {
+     "n": 3,
+     "x": 79.9,
+     "y": 35.4,
+     "answer": "Fovea costalis processus transversi"
+    },
+    {
+     "n": 4,
+     "x": 80.5,
+     "y": 48.3,
+     "answer": "Incisura vertebralis inferior"
+    },
+    {
+     "n": 5,
+     "x": 55.5,
+     "y": 83.7,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Incisura vertebralis superior",
+    "Proc. transversus",
+    "Corpus vertebrae"
+   ],
+   "image": "images/bw-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-img-bw-lat-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Brustwirbels (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.6,
+     "y": 15.7,
+     "answer": "Incisura vertebralis superior"
+    },
+    {
+     "n": 2,
+     "x": 80.4,
+     "y": 23.8,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 3,
+     "x": 16.4,
+     "y": 48.3,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 44.4,
+     "y": 69.5,
+     "answer": "Fovea costalis inferior"
+    },
+    {
+     "n": 5,
+     "x": 87.4,
+     "y": 84.9,
+     "answer": "Proc. spinosus"
+    }
+   ],
+   "distractors": [
+    "Fovea costalis superior",
+    "Fovea costalis processus transversi",
+    "Incisura vertebralis inferior"
+   ],
+   "image": "images/bw-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-img-bw-sup-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Brustwirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.9,
+     "y": 13.0,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 13.9,
+     "y": 17.4,
+     "answer": "Fovea costalis processus transversi"
+    },
+    {
+     "n": 3,
+     "x": 76.3,
+     "y": 51.9,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 4,
+     "x": 76.2,
+     "y": 65.9,
+     "answer": "Incisura vertebralis superior"
+    },
+    {
+     "n": 5,
+     "x": 20.0,
+     "y": 79.4,
+     "answer": "Fovea costalis superior"
+    }
+   ],
+   "distractors": [
+    "Lamina arcus vertebrae",
+    "Proc. transversus",
+    "Pediculus arcus vertebrae"
+   ],
+   "image": "images/bw-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-img-bw-sup-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Brustwirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.8,
+     "y": 17.0,
+     "answer": "Lamina arcus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 83.4,
+     "y": 37.6,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 3,
+     "x": 20.1,
+     "y": 52.7,
+     "answer": "Pediculus arcus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 20.3,
+     "y": 66.2,
+     "answer": "Fovea costalis inferior"
+    },
+    {
+     "n": 5,
+     "x": 76.3,
+     "y": 80.6,
+     "answer": "Corpus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Fovea costalis processus transversi",
+    "Facies articularis superior",
+    "Incisura vertebralis superior"
+   ],
+   "image": "images/bw-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-img-bw-ant-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Brustwirbels (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 55.1,
+     "y": 16.4,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 39.2,
+     "y": 17.0,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 89.4,
+     "y": 63.3,
+     "answer": "Fovea costalis processus transversi"
+    },
+    {
+     "n": 4,
+     "x": 69.0,
+     "y": 82.5,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus",
+    "Fovea costalis superior",
+    "Fovea costalis inferior"
+   ],
+   "image": "images/bw-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-img-bw-ant-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Brustwirbels (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.3,
+     "y": 16.6,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 2,
+     "x": 11.2,
+     "y": 45.2,
+     "answer": "Fovea costalis superior"
+    },
+    {
+     "n": 3,
+     "x": 27.2,
+     "y": 64.1,
+     "answer": "Fovea costalis inferior"
+    },
+    {
+     "n": 4,
+     "x": 43.0,
+     "y": 88.9,
+     "answer": "Proc. spinosus"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Fovea costalis processus transversi",
+    "Facies articularis inferior"
+   ],
+   "image": "images/bw-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 15"
+  },
+  {
+   "id": "a2w-lw-merkmale",
+   "type": "multiple",
+   "question": "Welche Merkmale hat ein Lendenwirbel?",
+   "options": [
+    {
+     "text": "Großes Corpus mit bohnenförmigem Grundriss",
+     "correct": true
+    },
+    {
+     "text": "Kräftiger, plumper, horizontal nach hinten gerichteter Proc. spinosus",
+     "correct": true
+    },
+    {
+     "text": "Proc. costalis",
+     "correct": true
+    },
+    {
+     "text": "Proc. mammillaris",
+     "correct": true
+    },
+    {
+     "text": "Proc. accessorius",
+     "correct": true
+    },
+    {
+     "text": "Fovea costalis"
+    },
+    {
+     "text": "Foramen transversarium"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-lw-fortsaetze",
+   "type": "matching",
+   "question": "Ordne die Fortsätze des Lendenwirbels zu.",
+   "pairs": [
+    {
+     "left": "Proc. costalis",
+     "right": "Langes Rippenrudiment, sieht aus wie ein Querfortsatz"
+    },
+    {
+     "left": "Proc. accessorius",
+     "right": "Rudiment des eigentlichen Proc. transversus"
+    },
+    {
+     "left": "Proc. mammillaris",
+     "right": "Höcker am Proc. articularis superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-lw-gelenkflaechen",
+   "type": "single",
+   "question": "Wie sind die Gelenkflächen der Procc. articulares der LWS orientiert?",
+   "options": [
+    {
+     "text": "Sagittal (Ausnahme L V: frontal)",
+     "correct": true
+    },
+    {
+     "text": "Frontal (Ausnahme L V: sagittal)"
+    },
+    {
+     "text": "45° nach hinten geneigt"
+    },
+    {
+     "text": "Horizontal"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-id-lw",
+   "type": "single",
+   "question": "Welcher Wirbeltyp ist dargestellt?",
+   "options": [
+    {
+     "text": "Vertebra lumbalis",
+     "correct": true
+    },
+    {
+     "text": "Vertebra thoracica"
+    },
+    {
+     "text": "Vertebra cervicalis"
+    },
+    {
+     "text": "Os sacrum"
+    }
+   ],
+   "image": "images/lw-superior.jpg",
+   "explanation": "Großes bohnenförmiges Corpus, Procc. costales, Procc. mammillares, keine Foveae costales, keine Foramina transversaria.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-img-lw-lat-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Lendenwirbels (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.6,
+     "y": 15.7,
+     "answer": "Incisura vertebralis superior"
+    },
+    {
+     "n": 2,
+     "x": 77.3,
+     "y": 35.7,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 3,
+     "x": 48.8,
+     "y": 71.0,
+     "answer": "Incisura vertebralis inferior"
+    },
+    {
+     "n": 4,
+     "x": 61.4,
+     "y": 90.0,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Corpus vertebrae",
+    "Proc. spinosus"
+   ],
+   "image": "images/lw-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-img-lw-lat-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Lendenwirbels (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.3,
+     "y": 23.1,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 13.6,
+     "y": 45.8,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 3,
+     "x": 88.5,
+     "y": 80.6,
+     "answer": "Proc. spinosus"
+    }
+   ],
+   "distractors": [
+    "Proc. costalis",
+    "Incisura vertebralis inferior",
+    "Facies articularis inferior"
+   ],
+   "image": "images/lw-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-img-lw-sup-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Lendenwirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 37.1,
+     "y": 9.2,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 26.4,
+     "y": 19.9,
+     "answer": "Proc. articularis inferior"
+    },
+    {
+     "n": 3,
+     "x": 76.7,
+     "y": 29.4,
+     "answer": "Proc. accessorius"
+    },
+    {
+     "n": 4,
+     "x": 19.1,
+     "y": 47.0,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 5,
+     "x": 19.1,
+     "y": 57.8,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 6,
+     "x": 73.0,
+     "y": 90.0,
+     "answer": "Epiphysis anularis"
+    }
+   ],
+   "distractors": [
+    "Facies articularis superior",
+    "Proc. mammillaris",
+    "Proc. costalis"
+   ],
+   "image": "images/lw-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-img-lw-sup-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Lendenwirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 63.0,
+     "y": 15.2,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 76.8,
+     "y": 21.2,
+     "answer": "Proc. mammillaris"
+    },
+    {
+     "n": 3,
+     "x": 83.6,
+     "y": 46.0,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 4,
+     "x": 76.6,
+     "y": 54.4,
+     "answer": "Incisura vertebralis superior"
+    },
+    {
+     "n": 5,
+     "x": 22.0,
+     "y": 70.2,
+     "answer": "Facies intervertebralis"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis inferior",
+    "Proc. accessorius",
+    "Proc. articularis superior"
+   ],
+   "image": "images/lw-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-img-lw-ant",
+   "type": "image",
+   "question": "Benenne die Strukturen des Lendenwirbels (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.1,
+     "y": 11.1,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 64.2,
+     "y": 11.2,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 85.1,
+     "y": 17.4,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 4,
+     "x": 21.1,
+     "y": 70.8,
+     "answer": "Facies articularis inferior"
+    },
+    {
+     "n": 5,
+     "x": 39.9,
+     "y": 85.6,
+     "answer": "Proc. articularis inferior"
+    },
+    {
+     "n": 6,
+     "x": 57.0,
+     "y": 85.6,
+     "answer": "Proc. spinosus"
+    }
+   ],
+   "image": "images/lw-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-vergleich-corpus",
+   "type": "matching",
+   "question": "Ordne dem Wirbeltyp den Grundriss des Corpus zu.",
+   "pairs": [
+    {
+     "left": "Vertebra cervicalis",
+     "right": "Klein, flach, rechteckig"
+    },
+    {
+     "left": "Vertebra thoracica",
+     "right": "Herzförmig"
+    },
+    {
+     "left": "Vertebra lumbalis",
+     "right": "Groß, bohnenförmig"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-vergleich-spinosus",
+   "type": "matching",
+   "question": "Ordne dem Wirbeltyp den Proc. spinosus zu.",
+   "pairs": [
+    {
+     "left": "Vertebra cervicalis",
+     "right": "Kurz, zum Teil gegabelt"
+    },
+    {
+     "left": "Vertebra thoracica",
+     "right": "Lang, schräg nach unten, dachziegelartig"
+    },
+    {
+     "left": "Vertebra lumbalis",
+     "right": "Horizontal nach hinten, kräftig, plump"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-vergleich-gelenk",
+   "type": "matching",
+   "question": "Ordne dem Abschnitt die Stellung der Gelenkflächen der Artt. zygapophysiales zu.",
+   "pairs": [
+    {
+     "left": "HWS",
+     "right": "Etwa 45° nach hinten geneigt"
+    },
+    {
+     "left": "BWS",
+     "right": "Fast in der Frontalebene"
+    },
+    {
+     "left": "LWS",
+     "right": "Fast in der Sagittalebene"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 16"
+  },
+  {
+   "id": "a2w-sacrum-def",
+   "type": "single",
+   "question": "Was ist das **Os sacrum**?",
+   "options": [
+    {
+     "text": "Dreieckige, kyphotische, synostotische Verschmelzung von 5 Sakralwirbeln und Rippenrudimenten",
+     "correct": true
+    },
+    {
+     "text": "Synchondrotische Verbindung von 4 Sakralwirbeln"
+    },
+    {
+     "text": "Verschmelzung der Ossa coxae"
+    },
+    {
+     "text": "Eine Syndesmose zwischen L 5 und Os coccygis"
+    }
+   ],
+   "explanation": "Es ist der mediane Achsenskelettanteil des Beckens.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-sacrum-cristae",
+   "type": "matching",
+   "question": "Aus welchen Wirbelanteilen sind die Leisten der Facies dorsalis des Os sacrum entstanden?",
+   "pairs": [
+    {
+     "left": "Crista sacralis mediana",
+     "right": "Verschmolzene Procc. spinosi"
+    },
+    {
+     "left": "Crista sacralis medialis",
+     "right": "Verschmolzene Procc. articulares"
+    },
+    {
+     "left": "Crista sacralis lateralis",
+     "right": "Verschmolzene Procc. transversi"
+    }
+   ],
+   "explanation": "Nach dem Bau des Wirbels abgeleitet. Die Pars lateralis enthält zusätzlich die Rippenrudimente.",
+   "source": "Skript ANG 2, Folie 18 (Abbildung), ergänzt nach Schünke et al., Prometheus LernAtlas"
+  },
+  {
+   "id": "a2w-lineae-transversae",
+   "type": "single",
+   "question": "Was zeigen die Lineae transversae an der Facies pelvica des Os sacrum?",
+   "options": [
+    {
+     "text": "Die Verschmelzungsstellen der Sakralwirbelkörper",
+     "correct": true
+    },
+    {
+     "text": "Die Ansätze der Ligg. sacroiliaca"
+    },
+    {
+     "text": "Den Verlauf der Sakralnerven"
+    },
+    {
+     "text": "Die Grenze zum Os coccygis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-hiatus-sacralis",
+   "type": "single",
+   "question": "Was ist der **Hiatus sacralis**?",
+   "options": [
+    {
+     "text": "Die kaudale Öffnung des Canalis sacralis",
+     "correct": true
+    },
+    {
+     "text": "Die Verbindung zwischen Os sacrum und Os ilium"
+    },
+    {
+     "text": "Der Eingang in das kleine Becken"
+    },
+    {
+     "text": "Die Öffnung für den Spinalnerv S 1"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-art-sacrococcygea",
+   "type": "single",
+   "question": "Wie heißt die Verbindung zwischen Os sacrum und Os coccygis?",
+   "options": [
+    {
+     "text": "Art. sacrococcygea",
+     "correct": true
+    },
+    {
+     "text": "Art. sacroiliaca"
+    },
+    {
+     "text": "Symphysis pubica"
+    },
+    {
+     "text": "Art. lumbosacralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-promontorium",
+   "type": "single",
+   "question": "Was ist das **Promontorium**?",
+   "options": [
+    {
+     "text": "Der am weitesten nach ventral vorspringende Vorderrand der Basis ossis sacri",
+     "correct": true
+    },
+    {
+     "text": "Die Spitze des Os sacrum"
+    },
+    {
+     "text": "Der Unterrand der Symphysis pubica"
+    },
+    {
+     "text": "Der Dornfortsatz von L 5"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-ant-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Facies pelvica).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.5,
+     "y": 10.5,
+     "answer": "Promontorium"
+    },
+    {
+     "n": 2,
+     "x": 60.6,
+     "y": 11.0,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 89.3,
+     "y": 32.4,
+     "answer": "Pars lateralis"
+    },
+    {
+     "n": 4,
+     "x": 78.7,
+     "y": 61.2,
+     "answer": "Lineae transversae"
+    },
+    {
+     "n": 5,
+     "x": 64.1,
+     "y": 86.5,
+     "answer": "Art. sacrococcygea"
+    }
+   ],
+   "distractors": [
+    "Basis ossis sacri",
+    "Ala ossis sacri",
+    "Foramina sacralia anteriora"
+   ],
+   "image": "images/sacrum-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-ant-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Facies pelvica).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.0,
+     "y": 10.7,
+     "answer": "Basis ossis sacri"
+    },
+    {
+     "n": 2,
+     "x": 72.5,
+     "y": 11.0,
+     "answer": "Ala ossis sacri"
+    },
+    {
+     "n": 3,
+     "x": 17.7,
+     "y": 61.2,
+     "answer": "Foramina sacralia anteriora"
+    },
+    {
+     "n": 4,
+     "x": 26.6,
+     "y": 82.2,
+     "answer": "Apex ossis sacri"
+    },
+    {
+     "n": 5,
+     "x": 36.3,
+     "y": 95.1,
+     "answer": "Os coccygis"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Pars lateralis",
+    "Lineae transversae"
+   ],
+   "image": "images/sacrum-anterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-post-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Facies dorsalis).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.8,
+     "y": 11.6,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 9.5,
+     "y": 32.6,
+     "answer": "Pars lateralis"
+    },
+    {
+     "n": 3,
+     "x": 80.4,
+     "y": 56.9,
+     "answer": "Crista sacralis mediana"
+    },
+    {
+     "n": 4,
+     "x": 68.9,
+     "y": 77.3,
+     "answer": "Hiatus sacralis"
+    },
+    {
+     "n": 5,
+     "x": 61.5,
+     "y": 90.1,
+     "answer": "Art. sacrococcygea"
+    }
+   ],
+   "distractors": [
+    "Tuberositas ossis sacri",
+    "Canalis sacralis",
+    "Facies auricularis"
+   ],
+   "image": "images/sacrum-posterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-post-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Facies dorsalis).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.6,
+     "y": 11.6,
+     "answer": "Tuberositas ossis sacri"
+    },
+    {
+     "n": 2,
+     "x": 82.9,
+     "y": 38.7,
+     "answer": "Facies auricularis"
+    },
+    {
+     "n": 3,
+     "x": 17.4,
+     "y": 58.0,
+     "answer": "Foramina sacralia posteriora"
+    },
+    {
+     "n": 4,
+     "x": 61.6,
+     "y": 83.3,
+     "answer": "Cornua sacralia"
+    },
+    {
+     "n": 5,
+     "x": 35.2,
+     "y": 93.0,
+     "answer": "Os coccygis"
+    }
+   ],
+   "distractors": [
+    "Canalis sacralis",
+    "Pars lateralis",
+    "Crista sacralis lateralis"
+   ],
+   "image": "images/sacrum-posterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-post-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Facies dorsalis).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.6,
+     "y": 17.8,
+     "answer": "Canalis sacralis"
+    },
+    {
+     "n": 2,
+     "x": 80.5,
+     "y": 49.1,
+     "answer": "Crista sacralis lateralis"
+    },
+    {
+     "n": 3,
+     "x": 73.9,
+     "y": 69.5,
+     "answer": "Crista sacralis medialis"
+    },
+    {
+     "n": 4,
+     "x": 30.6,
+     "y": 87.6,
+     "answer": "Cornu coccygeum"
+    }
+   ],
+   "distractors": [
+    "Pars lateralis",
+    "Facies auricularis",
+    "Crista sacralis mediana"
+   ],
+   "image": "images/sacrum-posterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-lat-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.1,
+     "y": 13.0,
+     "answer": "Basis ossis sacri"
+    },
+    {
+     "n": 2,
+     "x": 14.9,
+     "y": 21.7,
+     "answer": "Promontorium"
+    },
+    {
+     "n": 3,
+     "x": 14.9,
+     "y": 37.6,
+     "answer": "Facies auricularis"
+    },
+    {
+     "n": 4,
+     "x": 46.2,
+     "y": 62.4,
+     "answer": "Facies pelvica"
+    },
+    {
+     "n": 5,
+     "x": 63.1,
+     "y": 93.1,
+     "answer": "Os coccygis"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Tuberositas ossis sacri",
+    "Facies dorsalis"
+   ],
+   "image": "images/sacrum-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-lat-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.8,
+     "y": 13.4,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 82.0,
+     "y": 37.5,
+     "answer": "Tuberositas ossis sacri"
+    },
+    {
+     "n": 3,
+     "x": 84.4,
+     "y": 54.3,
+     "answer": "Facies dorsalis"
+    },
+    {
+     "n": 4,
+     "x": 45.5,
+     "y": 68.5,
+     "answer": "Crista sacralis lateralis"
+    }
+   ],
+   "distractors": [
+    "Promontorium",
+    "Facies auricularis",
+    "Facies pelvica"
+   ],
+   "image": "images/sacrum-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-sup-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.2,
+     "y": 22.4,
+     "answer": "Crista sacralis mediana"
+    },
+    {
+     "n": 2,
+     "x": 26.4,
+     "y": 28.7,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 59.8,
+     "y": 87.4,
+     "answer": "Ala ossis sacri"
+    },
+    {
+     "n": 4,
+     "x": 43.0,
+     "y": 87.6,
+     "answer": "Promontorium"
+    }
+   ],
+   "distractors": [
+    "Canalis sacralis",
+    "Pars lateralis",
+    "Basis ossis sacri"
+   ],
+   "image": "images/sacrum-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-sup-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os sacrum (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.7,
+     "y": 28.5,
+     "answer": "Canalis sacralis"
+    },
+    {
+     "n": 2,
+     "x": 82.4,
+     "y": 51.7,
+     "answer": "Pars lateralis"
+    },
+    {
+     "n": 3,
+     "x": 31.8,
+     "y": 87.6,
+     "answer": "Basis ossis sacri"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Ala ossis sacri",
+    "Promontorium"
+   ],
+   "image": "images/sacrum-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-schnitt-1",
+   "type": "image",
+   "question": "Benenne die Strukturen im Transversalschnitt durch das Os sacrum.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.3,
+     "y": 22.0,
+     "answer": "Crista sacralis mediana"
+    },
+    {
+     "n": 2,
+     "x": 81.0,
+     "y": 50.7,
+     "answer": "Foramina sacralia posteriora"
+    },
+    {
+     "n": 3,
+     "x": 57.5,
+     "y": 78.7,
+     "answer": "Facies pelvica"
+    },
+    {
+     "n": 4,
+     "x": 45.3,
+     "y": 92.9,
+     "answer": "Os coccygis"
+    }
+   ],
+   "distractors": [
+    "Canalis sacralis",
+    "Pars lateralis",
+    "Foramina sacralia anteriora"
+   ],
+   "image": "images/sacrum-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  },
+  {
+   "id": "a2w-img-sacrum-schnitt-2",
+   "type": "image",
+   "question": "Benenne die Strukturen im Transversalschnitt durch das Os sacrum.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.5,
+     "y": 28.5,
+     "answer": "Canalis sacralis"
+    },
+    {
+     "n": 2,
+     "x": 81.0,
+     "y": 63.9,
+     "answer": "Pars lateralis"
+    },
+    {
+     "n": 3,
+     "x": 29.4,
+     "y": 89.7,
+     "answer": "Foramina sacralia anteriora"
+    }
+   ],
+   "distractors": [
+    "Foramina sacralia posteriora",
+    "Facies pelvica",
+    "Os coccygis"
+   ],
+   "image": "images/sacrum-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 18"
+  }
+ ]
+}

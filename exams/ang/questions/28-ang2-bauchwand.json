@@ -1,0 +1,4122 @@
+{
+ "chapter": "ANG 2 – Bauchwand und funktionelles Zusammenspiel",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2b-bauchwand-definition",
+   "type": "single",
+   "question": "Was verspannt die ventrolaterale Bauchwand?",
+   "options": [
+    {
+     "text": "Eine Funktionsgemeinschaft aus geraden und seitlichen, schrägen Bauchmuskeln mit sich verflechtenden, flächenhaften Aponeurosen",
+     "correct": true
+    },
+    {
+     "text": "Ausschließlich der M. rectus abdominis mit seinen Intersectiones tendineae"
+    },
+    {
+     "text": "Die Fascia thoracolumbalis mit den autochthonen Rückenmuskeln"
+    },
+    {
+     "text": "Das Peritoneum parietale mit der Fascia transversalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bauchwand-ausdehnung",
+   "type": "single",
+   "question": "Zwischen welchen Strukturen spannt sich die ventrolaterale Bauchwand aus?",
+   "options": [
+    {
+     "text": "Zwischen Apertura thoracis inferior und Becken",
+     "correct": true
+    },
+    {
+     "text": "Zwischen Apertura thoracis superior und Diaphragma"
+    },
+    {
+     "text": "Zwischen Diaphragma und Linea terminalis des kleinen Beckens"
+    },
+    {
+     "text": "Zwischen Clavicula und Arcus costalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-verspannungssysteme",
+   "type": "multiple",
+   "question": "Welche Verspannungssysteme der Bauchwand werden unterschieden?",
+   "options": [
+    {
+     "text": "Schräges Verspannungssystem",
+     "correct": true
+    },
+    {
+     "text": "Queres Verspannungssystem",
+     "correct": true
+    },
+    {
+     "text": "Vertikales Verspannungssystem",
+     "correct": true
+    },
+    {
+     "text": "Sagittales Verspannungssystem"
+    },
+    {
+     "text": "Zirkuläres Verspannungssystem"
+    }
+   ],
+   "image": "images/bauch-verspannung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-verspannung-muskeln",
+   "type": "matching",
+   "question": "Welche Muskeln bilden welches Verspannungssystem der Bauchwand?",
+   "pairs": [
+    {
+     "left": "Schräges Verspannungssystem",
+     "right": "M. obliquus externus abdominis und M. obliquus internus abdominis"
+    },
+    {
+     "left": "Queres Verspannungssystem",
+     "right": "M. transversus abdominis"
+    },
+    {
+     "left": "Vertikales Verspannungssystem",
+     "right": "M. rectus abdominis"
+    }
+   ],
+   "image": "images/bauch-verspannung.jpg",
+   "explanation": "Die Faserrichtung gibt den Namen: schräg (Mm. obliqui), quer (M. transversus), senkrecht (M. rectus).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-funktionen-bauchmuskulatur",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Bauchmuskulatur?",
+   "options": [
+    {
+     "text": "Spannung und Stabilisierung der Bauchwand",
+     "correct": true
+    },
+    {
+     "text": "Schutz der Bauchorgane",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung der Columna vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Unterstützung der forcierten Exspiration",
+     "correct": true
+    },
+    {
+     "text": "Bauchpresse",
+     "correct": true
+    },
+    {
+     "text": "Extension der Columna vertebralis",
+     "explain": "Die Extension leisten die autochthonen Rückenmuskeln. Die Bauchmuskeln beugen."
+    },
+    {
+     "text": "Unterstützung der ruhigen Inspiration"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bewegungen-bauchmuskulatur",
+   "type": "multiple",
+   "question": "Welche Bewegungen des Rumpfs führt die Bauchmuskulatur aus?",
+   "options": [
+    {
+     "text": "Flexion",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Extension"
+    },
+    {
+     "text": "Elevation der Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bauchpresse-definition",
+   "type": "single",
+   "question": "Was bedeutet Bauchpresse?",
+   "options": [
+    {
+     "text": "Erhöhung des intraabdominalen Drucks",
+     "correct": true
+    },
+    {
+     "text": "Senkung des intraabdominalen Drucks"
+    },
+    {
+     "text": "Erhöhung des intrathorakalen Volumens"
+    },
+    {
+     "text": "Dehnung der Bauchwand bei Inspiration"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bild-verspannung",
+   "type": "image",
+   "question": "Benenne die Muskeln und Strukturen der Bauchwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 27.7,
+     "y": 9.4,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 2,
+     "x": 27.2,
+     "y": 30.8,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 3,
+     "x": 27.4,
+     "y": 39.8,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 27.2,
+     "y": 52.6,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 27.2,
+     "y": 69.7,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 6,
+     "x": 40.6,
+     "y": 85.1,
+     "answer": "M. rectus abdominis"
+    }
+   ],
+   "image": "images/bauch-verspannung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bild-bauchwand-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 54.3,
+     "y": 4.6,
+     "answer": "M. rectus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 18.2,
+     "y": 17.4,
+     "answer": "Mm. intercostales interni"
+    },
+    {
+     "n": 3,
+     "x": 74.8,
+     "y": 34.9,
+     "answer": "Vagina musculi recti abdominis, Lamina anterior"
+    },
+    {
+     "n": 4,
+     "x": 20.6,
+     "y": 51.7,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 76.4,
+     "y": 71.3,
+     "answer": "Anulus inguinalis superficialis, Crus mediale"
+    },
+    {
+     "n": 6,
+     "x": 68.2,
+     "y": 89.3,
+     "answer": "M. pyramidalis"
+    }
+   ],
+   "distractors": [
+    "M. serratus anterior",
+    "M. psoas major",
+    "M. pectoralis major"
+   ],
+   "image": "images/bauchwand-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bild-bauchwand-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.2,
+     "y": 4.7,
+     "answer": "M. rectus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 75.7,
+     "y": 19.8,
+     "answer": "Intersectiones tendineae"
+    },
+    {
+     "n": 3,
+     "x": 20.2,
+     "y": 36.1,
+     "answer": "Vagina musculi recti abdominis, Lamina posterior"
+    },
+    {
+     "n": 4,
+     "x": 20.4,
+     "y": 57.2,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 18.2,
+     "y": 73.6,
+     "answer": "Linea arcuata"
+    }
+   ],
+   "distractors": [
+    "M. serratus anterior",
+    "M. psoas major",
+    "Mm. intercostales externi"
+   ],
+   "image": "images/bauchwand-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bild-bauchwand-3",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.7,
+     "y": 10.0,
+     "answer": "M. pectoralis major"
+    },
+    {
+     "n": 2,
+     "x": 18.0,
+     "y": 25.1,
+     "answer": "Cartilagines costales"
+    },
+    {
+     "n": 3,
+     "x": 74.7,
+     "y": 44.1,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 76.4,
+     "y": 58.5,
+     "answer": "Intersectio tendinea"
+    },
+    {
+     "n": 5,
+     "x": 18.3,
+     "y": 79.1,
+     "answer": "Vagina musculi recti abdominis, Lamina anterior"
+    },
+    {
+     "n": 6,
+     "x": 47.0,
+     "y": 94.4,
+     "answer": "M. rectus abdominis"
+    }
+   ],
+   "distractors": [
+    "M. serratus anterior",
+    "M. psoas major",
+    "Mm. intercostales interni"
+   ],
+   "image": "images/bauchwand-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bild-bauchwand-4",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.9,
+     "y": 12.0,
+     "answer": "Mm. intercostales externi"
+    },
+    {
+     "n": 2,
+     "x": 76.0,
+     "y": 28.3,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 20.2,
+     "y": 45.9,
+     "answer": "Linea semilunaris"
+    },
+    {
+     "n": 4,
+     "x": 76.4,
+     "y": 63.4,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 76.1,
+     "y": 80.2,
+     "answer": "Anulus inguinalis superficialis, Crus laterale"
+    },
+    {
+     "n": 6,
+     "x": 41.3,
+     "y": 94.5,
+     "answer": "Funiculus spermaticus"
+    }
+   ],
+   "distractors": [
+    "M. serratus anterior",
+    "M. psoas major",
+    "Mm. intercostales interni"
+   ],
+   "image": "images/bauchwand-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-bild-bauchwand-5",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der ventralen Rumpfwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 75.5,
+     "y": 15.0,
+     "answer": "M. latissimus dorsi"
+    },
+    {
+     "n": 2,
+     "x": 18.2,
+     "y": 30.7,
+     "answer": "Costae IX, X"
+    },
+    {
+     "n": 3,
+     "x": 74.7,
+     "y": 51.2,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 18.0,
+     "y": 64.1,
+     "answer": "M. obliquus internus abdominis, Aponeurosis"
+    },
+    {
+     "n": 5,
+     "x": 22.6,
+     "y": 88.8,
+     "answer": "Fascia transversalis"
+    }
+   ],
+   "distractors": [
+    "M. serratus anterior",
+    "M. psoas major",
+    "Intersectiones tendineae"
+   ],
+   "image": "images/bauchwand-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 85"
+  },
+  {
+   "id": "a2b-oea-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der **M. obliquus externus abdominis**?",
+   "options": [
+    {
+     "text": "Außenfläche der Costae V/VI bis XII",
+     "correct": true
+    },
+    {
+     "text": "Innenfläche der 6 kaudalen Rippenknorpel",
+     "explain": "Das ist der Ursprung des M. transversus abdominis."
+    },
+    {
+     "text": "Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale",
+     "explain": "Das ist der Ursprung des M. obliquus internus abdominis."
+    },
+    {
+     "text": "Außenfläche der Rippenknorpel V bis VII",
+     "explain": "Das ist der Ursprung des M. rectus abdominis."
+    }
+   ],
+   "image": "images/obliquus-externus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oea-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern des M. obliquus externus abdominis?",
+   "options": [
+    {
+     "text": "Von kraniodorsal nach kaudoventral",
+     "correct": true
+    },
+    {
+     "text": "Von kaudodorsal nach kranioventral"
+    },
+    {
+     "text": "Horizontal nach medial",
+     "explain": "So verläuft der M. transversus abdominis."
+    },
+    {
+     "text": "Senkrecht nach kaudal",
+     "explain": "So verläuft der M. rectus abdominis."
+    }
+   ],
+   "image": "images/obliquus-externus.jpg",
+   "explanation": "Merkhilfe: Die Fasern ziehen wie die Finger einer Hand, die in die Hosentasche gleitet. Sie setzen damit die Richtung der Mm. intercostales externi fort.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oea-ansatz",
+   "type": "multiple",
+   "question": "Wo setzt der M. obliquus externus abdominis an?",
+   "options": [
+    {
+     "text": "Labium externum der Crista iliaca",
+     "correct": true
+    },
+    {
+     "text": "Lig. inguinale",
+     "correct": true
+    },
+    {
+     "text": "Über die Lamina anterior der Vagina musculi recti abdominis an der Linea alba",
+     "correct": true
+    },
+    {
+     "text": "Linea intermedia der Crista iliaca",
+     "explain": "Dort entspringt der M. obliquus internus abdominis."
+    },
+    {
+     "text": "Unterrand der Costae IX bis XII",
+     "explain": "Dort setzt der M. obliquus internus abdominis an."
+    },
+    {
+     "text": "Über die Lamina posterior der Vagina musculi recti abdominis an der Linea alba"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oea-funktion-beidseitig",
+   "type": "multiple",
+   "question": "Was bewirkt die **beidseitige** Kontraktion der Mm. obliqui externi abdominis?",
+   "options": [
+    {
+     "text": "Beugung des Rumpfs",
+     "correct": true
+    },
+    {
+     "text": "Bauchpresse",
+     "correct": true
+    },
+    {
+     "text": "Ausatmung",
+     "correct": true
+    },
+    {
+     "text": "Streckung des Rumpfs"
+    },
+    {
+     "text": "Einatmung"
+    },
+    {
+     "text": "Drehung des Rumpfs"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oea-rotation",
+   "type": "single",
+   "question": "Wohin dreht der einseitig kontrahierte M. obliquus externus abdominis den Rumpf?",
+   "options": [
+    {
+     "text": "Zur Gegenseite (kontralateral)",
+     "correct": true
+    },
+    {
+     "text": "Zur gleichen Seite (ipsilateral)",
+     "explain": "Das gilt für den M. obliquus internus abdominis."
+    },
+    {
+     "text": "Er dreht nicht, er neigt nur"
+    },
+    {
+     "text": "Nach dorsal"
+    }
+   ],
+   "explanation": "Der rechte M. obliquus externus zieht die rechte Thoraxhälfte nach vorn unten zur Mitte, der Rumpf dreht sich nach links.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oea-neigung",
+   "type": "single",
+   "question": "Wohin neigt der einseitig kontrahierte M. obliquus externus abdominis den Rumpf?",
+   "options": [
+    {
+     "text": "Zur gleichen Seite (ipsilateral)",
+     "correct": true
+    },
+    {
+     "text": "Zur Gegenseite (kontralateral)"
+    },
+    {
+     "text": "Nach dorsal"
+    },
+    {
+     "text": "Er neigt nicht, er dreht nur"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oea-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. obliquus externus abdominis innerviert?",
+   "options": [
+    {
+     "text": "Kaudale Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. iliohypogastricus und N. ilioinguinalis allein"
+    },
+    {
+     "text": "N. femoralis"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    }
+   ],
+   "explanation": "Der M. obliquus externus erhält als einziger seitlicher Bauchmuskel laut Folie keine Äste aus dem Plexus lumbalis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-bild-oea-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen am M. obliquus externus abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.0,
+     "y": 11.7,
+     "answer": "Costa V"
+    },
+    {
+     "n": 2,
+     "x": 66.8,
+     "y": 31.8,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 67.1,
+     "y": 43.8,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 4,
+     "x": 67.2,
+     "y": 66.6,
+     "answer": "Crista iliaca, Labium externum"
+    },
+    {
+     "n": 5,
+     "x": 67.1,
+     "y": 85.0,
+     "answer": "Lig. inguinale"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca, Linea intermedia",
+    "Crista iliaca, Labium internum",
+    "Proc. xiphoideus"
+   ],
+   "image": "images/obliquus-externus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-bild-oea-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen am M. obliquus externus abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.4,
+     "y": 22.0,
+     "answer": "Proc. xiphoideus"
+    },
+    {
+     "n": 2,
+     "x": 17.8,
+     "y": 43.8,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 3,
+     "x": 17.7,
+     "y": 57.4,
+     "answer": "Anulus umbilicalis"
+    },
+    {
+     "n": 4,
+     "x": 67.1,
+     "y": 74.3,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 5,
+     "x": 17.5,
+     "y": 87.5,
+     "answer": "Anulus inguinalis superficialis"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca, Linea intermedia",
+    "Crista iliaca, Labium internum",
+    "M. obliquus externus abdominis"
+   ],
+   "image": "images/obliquus-externus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oia-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. obliquus internus abdominis**?",
+   "options": [
+    {
+     "text": "Fascia thoracolumbalis",
+     "correct": true
+    },
+    {
+     "text": "Linea intermedia der Crista iliaca",
+     "correct": true
+    },
+    {
+     "text": "Lig. inguinale",
+     "correct": true
+    },
+    {
+     "text": "Labium externum der Crista iliaca",
+     "explain": "Dort setzt der M. obliquus externus abdominis an."
+    },
+    {
+     "text": "Labium internum der Crista iliaca",
+     "explain": "Dort entspringt der M. transversus abdominis."
+    },
+    {
+     "text": "Außenfläche der Costae V bis XII"
+    }
+   ],
+   "image": "images/obliquus-internus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oia-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern des M. obliquus internus abdominis?",
+   "options": [
+    {
+     "text": "Fächerförmig",
+     "correct": true
+    },
+    {
+     "text": "Von kraniodorsal nach kaudoventral",
+     "explain": "So verläuft der M. obliquus externus abdominis."
+    },
+    {
+     "text": "Horizontal nach medial"
+    },
+    {
+     "text": "Senkrecht nach kranial"
+    }
+   ],
+   "image": "images/obliquus-internus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oia-ansatz",
+   "type": "multiple",
+   "question": "Wo setzt der M. obliquus internus abdominis an?",
+   "options": [
+    {
+     "text": "Unterrand der Costae IX bis XII",
+     "correct": true
+    },
+    {
+     "text": "Über Lamina anterior und Lamina posterior der Vagina musculi recti abdominis an der Linea alba",
+     "correct": true
+    },
+    {
+     "text": "Labium externum der Crista iliaca"
+    },
+    {
+     "text": "Trochanter minor"
+    },
+    {
+     "text": "Symphysis pubica und Tuberculum pubicum",
+     "explain": "Das ist der Ansatz des M. rectus abdominis."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oia-linea-arcuata",
+   "type": "single",
+   "question": "Wie verhält sich die Aponeurose des M. obliquus internus abdominis **kaudal der Linea arcuata**?",
+   "options": [
+    {
+     "text": "Sie zieht nur noch in die Lamina anterior der Vagina musculi recti abdominis",
+     "correct": true
+    },
+    {
+     "text": "Sie zieht nur noch in die Lamina posterior"
+    },
+    {
+     "text": "Sie spaltet sich weiterhin in beide Blätter"
+    },
+    {
+     "text": "Sie endet an der Linea arcuata und erreicht die Linea alba nicht"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oia-rotation",
+   "type": "single",
+   "question": "Wohin dreht der einseitig kontrahierte M. obliquus internus abdominis den Rumpf?",
+   "options": [
+    {
+     "text": "Zur gleichen Seite (ipsilateral)",
+     "correct": true
+    },
+    {
+     "text": "Zur Gegenseite (kontralateral)",
+     "explain": "Das gilt für den M. obliquus externus abdominis."
+    },
+    {
+     "text": "Nach dorsal"
+    },
+    {
+     "text": "Er dreht nicht"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-obliqui-vergleich",
+   "type": "matching",
+   "question": "Vergleiche die Wirkung der beiden schrägen Bauchmuskeln bei einseitiger Kontraktion.",
+   "pairs": [
+    {
+     "left": "M. obliquus externus abdominis: Rotation",
+     "right": "kontralateral"
+    },
+    {
+     "left": "M. obliquus internus abdominis: Rotation",
+     "right": "ipsilateral"
+    },
+    {
+     "left": "Beide Muskeln: Lateralflexion",
+     "right": "ipsilateral (bei beiden)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-oia-innervation",
+   "type": "multiple",
+   "question": "Wodurch wird der M. obliquus internus abdominis innerviert?",
+   "options": [
+    {
+     "text": "Kaudale Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. iliohypogastricus",
+     "correct": true
+    },
+    {
+     "text": "N. ilioinguinalis",
+     "correct": true
+    },
+    {
+     "text": "N. femoralis"
+    },
+    {
+     "text": "N. subcostalis allein"
+    },
+    {
+     "text": "N. obturatorius"
+    }
+   ],
+   "explanation": "N. iliohypogastricus und N. ilioinguinalis stammen aus dem Plexus lumbalis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-cremaster-herkunft",
+   "type": "single",
+   "question": "Von welchem Muskel spaltet sich der **M. cremaster** ab?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. psoas major"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-cremaster-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. cremaster innerviert?",
+   "options": [
+    {
+     "text": "N. genitofemoralis",
+     "correct": true
+    },
+    {
+     "text": "N. ilioinguinalis"
+    },
+    {
+     "text": "N. iliohypogastricus"
+    },
+    {
+     "text": "N. femoralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-cremaster-geschlecht",
+   "type": "matching",
+   "question": "Was umgreift der M. cremaster?",
+   "pairs": [
+    {
+     "left": "Beim Mann",
+     "right": "Testes (als Hodenheber)"
+    },
+    {
+     "left": "Bei der Frau",
+     "right": "Lig. teres uteri"
+    }
+   ],
+   "distractors": [
+    "Vesica urinaria",
+    "Funiculus umbilicalis"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-bild-oia-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen am M. obliquus internus abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.0,
+     "y": 9.9,
+     "answer": "Proc. xiphoideus"
+    },
+    {
+     "n": 2,
+     "x": 17.0,
+     "y": 35.1,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 3,
+     "x": 65.4,
+     "y": 48.0,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 65.5,
+     "y": 67.4,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 5,
+     "x": 16.7,
+     "y": 90.1,
+     "answer": "Symphysis pubica"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca, Labium externum",
+    "Anulus inguinalis superficialis",
+    "Costa X"
+   ],
+   "image": "images/obliquus-internus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-bild-oia-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen am M. obliquus internus abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.4,
+     "y": 27.6,
+     "answer": "Costa X"
+    },
+    {
+     "n": 2,
+     "x": 65.5,
+     "y": 35.1,
+     "answer": "Aponeurosis m. obliqui interni abdominis"
+    },
+    {
+     "n": 3,
+     "x": 65.7,
+     "y": 58.2,
+     "answer": "Crista iliaca, Linea intermedia"
+    },
+    {
+     "n": 4,
+     "x": 65.4,
+     "y": 76.0,
+     "answer": "Lig. inguinale"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca, Labium externum",
+    "Anulus inguinalis superficialis",
+    "Linea alba"
+   ],
+   "image": "images/obliquus-internus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 86"
+  },
+  {
+   "id": "a2b-ta-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. transversus abdominis**?",
+   "options": [
+    {
+     "text": "Innenfläche der 6 kaudalen Rippenknorpel",
+     "correct": true
+    },
+    {
+     "text": "Fascia thoracolumbalis",
+     "correct": true
+    },
+    {
+     "text": "Procc. costales der Lendenwirbel",
+     "correct": true
+    },
+    {
+     "text": "Labium internum der Crista iliaca",
+     "correct": true
+    },
+    {
+     "text": "Lig. inguinale",
+     "correct": true
+    },
+    {
+     "text": "Linea intermedia der Crista iliaca",
+     "explain": "Dort entspringt der M. obliquus internus abdominis."
+    },
+    {
+     "text": "Außenfläche der Costae V bis XII",
+     "explain": "Dort entspringt der M. obliquus externus abdominis."
+    }
+   ],
+   "image": "images/transversus-abdominis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ta-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern des M. transversus abdominis?",
+   "options": [
+    {
+     "text": "Horizontal nach medial",
+     "correct": true
+    },
+    {
+     "text": "Fächerförmig"
+    },
+    {
+     "text": "Von kraniodorsal nach kaudoventral"
+    },
+    {
+     "text": "Senkrecht nach kaudal"
+    }
+   ],
+   "image": "images/transversus-abdominis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ta-ansatz",
+   "type": "single",
+   "question": "Wie erreicht der M. transversus abdominis die Linea alba **kranial der Linea arcuata**?",
+   "options": [
+    {
+     "text": "Über die Lamina posterior der Vagina musculi recti abdominis",
+     "correct": true
+    },
+    {
+     "text": "Über die Lamina anterior der Vagina musculi recti abdominis",
+     "explain": "Das gilt erst kaudal der Linea arcuata."
+    },
+    {
+     "text": "Über die Intersectiones tendineae"
+    },
+    {
+     "text": "Über das Lig. inguinale"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ta-ansatz-kaudal",
+   "type": "single",
+   "question": "Wie erreicht die Aponeurose des M. transversus abdominis die Linea alba **kaudal der Linea arcuata**?",
+   "options": [
+    {
+     "text": "Über die Lamina anterior der Vagina musculi recti abdominis",
+     "correct": true
+    },
+    {
+     "text": "Über die Lamina posterior der Vagina musculi recti abdominis"
+    },
+    {
+     "text": "Sie endet an der Linea arcuata"
+    },
+    {
+     "text": "Über die Fascia transversalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ta-taille",
+   "type": "single",
+   "question": "Welcher Bauchmuskel schnürt bei beidseitiger Kontraktion die Taille ein?",
+   "options": [
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. quadratus lumborum"
+    },
+    {
+     "text": "M. pyramidalis"
+    }
+   ],
+   "explanation": "Seine Fasern laufen horizontal wie ein Gürtel um den Bauch.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ta-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. transversus abdominis (beidseitig)?",
+   "options": [
+    {
+     "text": "Einschnürung der Taille",
+     "correct": true
+    },
+    {
+     "text": "Beugung des Rumpfs",
+     "correct": true
+    },
+    {
+     "text": "Bauchpresse",
+     "correct": true
+    },
+    {
+     "text": "Ausatmung",
+     "correct": true
+    },
+    {
+     "text": "Drehung des Rumpfs kontralateral"
+    },
+    {
+     "text": "Einatmung"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ta-innervation",
+   "type": "multiple",
+   "question": "Wodurch wird der M. transversus abdominis innerviert?",
+   "options": [
+    {
+     "text": "Kaudale Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. iliohypogastricus",
+     "correct": true
+    },
+    {
+     "text": "N. ilioinguinalis",
+     "correct": true
+    },
+    {
+     "text": "N. genitofemoralis",
+     "correct": true
+    },
+    {
+     "text": "N. femoralis"
+    },
+    {
+     "text": "N. phrenicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-crista-iliaca-lippen",
+   "type": "matching",
+   "question": "Welcher seitliche Bauchmuskel ist an welcher Linie der Crista iliaca befestigt?",
+   "pairs": [
+    {
+     "left": "Labium externum",
+     "right": "M. obliquus externus abdominis (Ansatz)"
+    },
+    {
+     "left": "Linea intermedia",
+     "right": "M. obliquus internus abdominis (Ursprung)"
+    },
+    {
+     "left": "Labium internum",
+     "right": "M. transversus abdominis (Ursprung)"
+    }
+   ],
+   "explanation": "Die Reihenfolge von außen nach innen entspricht der Schichtung der drei Muskeln. Am Labium internum entspringt außerdem der M. quadratus lumborum.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-schichten-seitlich",
+   "type": "order",
+   "question": "Ordne die seitlichen Bauchmuskeln von oberflächlich nach tief.",
+   "items": [
+    "M. obliquus externus abdominis",
+    "M. obliquus internus abdominis",
+    "M. transversus abdominis"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-bild-ta-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen am M. transversus abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.3,
+     "y": 10.3,
+     "answer": "Proc. xiphoideus"
+    },
+    {
+     "n": 2,
+     "x": 74.6,
+     "y": 38.0,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 74.3,
+     "y": 47.9,
+     "answer": "Linea semilunaris"
+    },
+    {
+     "n": 4,
+     "x": 24.3,
+     "y": 59.8,
+     "answer": "Linea arcuata"
+    },
+    {
+     "n": 5,
+     "x": 24.3,
+     "y": 72.1,
+     "answer": "Vagina m. recti abdominis, Lamina anterior"
+    },
+    {
+     "n": 6,
+     "x": 24.4,
+     "y": 89.8,
+     "answer": "Symphysis pubica"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca, Linea intermedia",
+    "Intersectio tendinea",
+    "Linea alba"
+   ],
+   "image": "images/transversus-abdominis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-bild-ta-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen am M. transversus abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.6,
+     "y": 27.6,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 2,
+     "x": 24.4,
+     "y": 41.1,
+     "answer": "Aponeurosis m. transversi abdominis (Vagina m. recti abdominis, Lamina posterior)"
+    },
+    {
+     "n": 3,
+     "x": 74.3,
+     "y": 57.7,
+     "answer": "Crista iliaca, Labium internum"
+    },
+    {
+     "n": 4,
+     "x": 74.6,
+     "y": 67.1,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 5,
+     "x": 74.6,
+     "y": 75.5,
+     "answer": "Lig. inguinale"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca, Linea intermedia",
+    "Intersectio tendinea",
+    "M. transversus abdominis"
+   ],
+   "image": "images/transversus-abdominis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ra-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. rectus abdominis**?",
+   "options": [
+    {
+     "text": "Außenfläche der Rippenknorpel V bis VII",
+     "correct": true
+    },
+    {
+     "text": "Ligg. costoxiphoidea",
+     "correct": true
+    },
+    {
+     "text": "Symphysis pubica",
+     "explain": "Das ist der Ansatz."
+    },
+    {
+     "text": "Innenfläche der 6 kaudalen Rippenknorpel",
+     "explain": "Dort entspringt der M. transversus abdominis."
+    },
+    {
+     "text": "Corpus sterni"
+    }
+   ],
+   "image": "images/bauch-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ra-ansatz",
+   "type": "multiple",
+   "question": "Wo setzt der M. rectus abdominis an?",
+   "options": [
+    {
+     "text": "Symphysis pubica",
+     "correct": true
+    },
+    {
+     "text": "Tuberculum pubicum",
+     "correct": true
+    },
+    {
+     "text": "Spina iliaca anterior superior"
+    },
+    {
+     "text": "Linea alba",
+     "explain": "Dort setzt der M. pyramidalis an."
+    },
+    {
+     "text": "Trochanter minor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ra-intersectiones",
+   "type": "single",
+   "question": "Wie viele Intersectiones tendineae gliedern den M. rectus abdominis?",
+   "options": [
+    {
+     "text": "3 bis 4",
+     "correct": true
+    },
+    {
+     "text": "1 bis 2"
+    },
+    {
+     "text": "5 bis 6"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ra-intersectiones-verwachsen",
+   "type": "single",
+   "question": "Womit sind die Intersectiones tendineae des M. rectus abdominis verwachsen?",
+   "options": [
+    {
+     "text": "Mit der Lamina anterior der Vagina musculi recti abdominis",
+     "correct": true
+    },
+    {
+     "text": "Mit der Lamina posterior der Vagina musculi recti abdominis"
+    },
+    {
+     "text": "Mit dem Peritoneum parietale"
+    },
+    {
+     "text": "Mit der Fascia transversalis"
+    }
+   ],
+   "explanation": "Die Zwischensehnen sind nur vorn fixiert. Hinten kann der Muskel in seiner Scheide gleiten.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ra-funktion",
+   "type": "single",
+   "question": "Welche Funktion nennt die Folie für den M. rectus abdominis?",
+   "options": [
+    {
+     "text": "Beugung des Rumpfs",
+     "correct": true
+    },
+    {
+     "text": "Drehung des Rumpfs kontralateral"
+    },
+    {
+     "text": "Einschnürung der Taille"
+    },
+    {
+     "text": "Extension der Lendenwirbelsäule"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ra-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. rectus abdominis innerviert?",
+   "options": [
+    {
+     "text": "Kaudale Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. iliohypogastricus"
+    },
+    {
+     "text": "N. genitofemoralis"
+    },
+    {
+     "text": "N. femoralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-pyramidalis-haeufigkeit",
+   "type": "single",
+   "question": "Bei wie vielen Menschen ist ein **M. pyramidalis** vorhanden?",
+   "options": [
+    {
+     "text": "Bei etwa 25 %",
+     "correct": true
+    },
+    {
+     "text": "Bei etwa 5 %"
+    },
+    {
+     "text": "Bei etwa 75 %"
+    },
+    {
+     "text": "Bei allen Menschen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-pyramidalis-steckbrief",
+   "type": "matching",
+   "question": "Ordne für den M. pyramidalis zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Symphysis pubica"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Linea alba"
+    },
+    {
+     "left": "Funktion",
+     "right": "spannt die Linea alba"
+    },
+    {
+     "left": "Innervation",
+     "right": "kaudale Nn. intercostales"
+    }
+   ],
+   "distractors": [
+    "Tuberculum pubicum",
+    "N. genitofemoralis"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-faserverlauf",
+   "type": "matching",
+   "question": "Ordne den Bauchmuskeln ihren Faserverlauf zu.",
+   "pairs": [
+    {
+     "left": "M. obliquus externus abdominis",
+     "right": "von kraniodorsal nach kaudoventral"
+    },
+    {
+     "left": "M. obliquus internus abdominis",
+     "right": "fächerförmig"
+    },
+    {
+     "left": "M. transversus abdominis",
+     "right": "horizontal nach medial"
+    },
+    {
+     "left": "M. rectus abdominis",
+     "right": "senkrecht nach kaudal"
+    },
+    {
+     "left": "M. quadratus lumborum",
+     "right": "senkrecht nach kranial"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-ursprung-alle",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "M. obliquus externus abdominis",
+     "right": "Außenfläche der Costae V/VI bis XII"
+    },
+    {
+     "left": "M. obliquus internus abdominis",
+     "right": "Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale"
+    },
+    {
+     "left": "M. transversus abdominis",
+     "right": "Innenfläche der 6 kaudalen Rippenknorpel, Fascia thoracolumbalis, Procc. costales der Lendenwirbel, Labium internum, Lig. inguinale"
+    },
+    {
+     "left": "M. rectus abdominis",
+     "right": "Außenfläche der Rippenknorpel V bis VII, Ligg. costoxiphoidea"
+    },
+    {
+     "left": "M. pyramidalis",
+     "right": "Symphysis pubica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-lig-inguinale-ursprung",
+   "type": "multiple",
+   "question": "Welche Muskeln entspringen am Lig. inguinale?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis",
+     "explain": "Er setzt am Lig. inguinale an."
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. quadratus lumborum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-fascia-thoracolumbalis-ursprung",
+   "type": "multiple",
+   "question": "Welche Bauchmuskeln entspringen an der Fascia thoracolumbalis?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. pyramidalis"
+    }
+   ],
+   "explanation": "Über die Fascia thoracolumbalis sind die seitlichen Bauchmuskeln mit dem Rücken verbunden und übertragen Kraft.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 87"
+  },
+  {
+   "id": "a2b-plexus-lumbalis-bauch",
+   "type": "multiple",
+   "question": "Welche Bauchmuskeln erhalten laut Folien neben den kaudalen Nn. intercostales auch Äste aus dem Plexus lumbalis?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. transversus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. pyramidalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-ql-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der **M. quadratus lumborum**?",
+   "options": [
+    {
+     "text": "Labium internum der Crista iliaca",
+     "correct": true
+    },
+    {
+     "text": "Labium externum der Crista iliaca"
+    },
+    {
+     "text": "Seitenflächen von Th 12 und L 1 bis L 4",
+     "explain": "Dort entspringt der M. psoas major."
+    },
+    {
+     "text": "Fossa iliaca"
+    }
+   ],
+   "image": "images/bauch-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-ql-ansatz",
+   "type": "multiple",
+   "question": "Wo setzt der M. quadratus lumborum an?",
+   "options": [
+    {
+     "text": "Costa XII",
+     "correct": true
+    },
+    {
+     "text": "Procc. costales von L 1 bis L 4",
+     "correct": true
+    },
+    {
+     "text": "Trochanter minor",
+     "explain": "Dort setzt der M. psoas major an."
+    },
+    {
+     "text": "Costae IX bis XI"
+    },
+    {
+     "text": "Procc. spinosi der Lendenwirbel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-ql-funktion",
+   "type": "matching",
+   "question": "Was bewirkt der M. quadratus lumborum?",
+   "pairs": [
+    {
+     "left": "Einseitige Kontraktion",
+     "right": "Seitneigung des Rumpfs"
+    },
+    {
+     "left": "Beidseitige Kontraktion",
+     "right": "Extension der Lendenwirbelsäule"
+    }
+   ],
+   "distractors": [
+    "Flexion der Lendenwirbelsäule",
+    "Rotation des Rumpfs kontralateral"
+   ],
+   "explanation": "Zusätzlich stabilisiert er die Lendenwirbelsäule.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-ql-innervation",
+   "type": "multiple",
+   "question": "Wodurch wird der M. quadratus lumborum innerviert?",
+   "options": [
+    {
+     "text": "N. subcostalis (kaudaler N. intercostalis)",
+     "correct": true
+    },
+    {
+     "text": "Direkte Äste des Plexus lumbalis",
+     "correct": true
+    },
+    {
+     "text": "N. femoralis"
+    },
+    {
+     "text": "N. genitofemoralis"
+    },
+    {
+     "text": "Rr. posteriores der Spinalnerven"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-psoas-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. psoas major**?",
+   "options": [
+    {
+     "text": "Seitenflächen des 12. Brustwirbels und des 1. bis 4. Lendenwirbels",
+     "correct": true
+    },
+    {
+     "text": "Procc. costales von L 1 bis L 4",
+     "correct": true
+    },
+    {
+     "text": "Labium internum der Crista iliaca"
+    },
+    {
+     "text": "Fossa iliaca",
+     "explain": "Dort entspringt der M. iliacus."
+    },
+    {
+     "text": "Facies pelvica des Os sacrum"
+    }
+   ],
+   "image": "images/bauch-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-psoas-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. psoas major an?",
+   "options": [
+    {
+     "text": "Trochanter minor des Femur",
+     "correct": true
+    },
+    {
+     "text": "Trochanter major des Femur"
+    },
+    {
+     "text": "Tuberculum pubicum"
+    },
+    {
+     "text": "Spina iliaca anterior inferior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-psoas-lacuna",
+   "type": "single",
+   "question": "Durch welche Pforte verlässt der M. psoas major das Becken?",
+   "options": [
+    {
+     "text": "Lacuna musculorum",
+     "correct": true
+    },
+    {
+     "text": "Lacuna vasorum"
+    },
+    {
+     "text": "Canalis inguinalis"
+    },
+    {
+     "text": "Foramen obturatum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-iliopsoas",
+   "type": "single",
+   "question": "Mit welchem Muskel vereinigt sich der M. psoas major zum **M. iliopsoas**?",
+   "options": [
+    {
+     "text": "M. iliacus",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum"
+    },
+    {
+     "text": "M. psoas minor"
+    },
+    {
+     "text": "M. rectus femoris"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-psoas-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. psoas major?",
+   "options": [
+    {
+     "text": "Flexion und Rotation im Hüftgelenk",
+     "correct": true
+    },
+    {
+     "text": "Seitneigung der Lendenwirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Beugung der Lendenwirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Extension im Hüftgelenk"
+    },
+    {
+     "text": "Bauchpresse"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-psoas-innervation",
+   "type": "multiple",
+   "question": "Wodurch wird der M. psoas major innerviert?",
+   "options": [
+    {
+     "text": "N. femoralis",
+     "correct": true
+    },
+    {
+     "text": "Direkte Äste des Plexus lumbalis",
+     "correct": true
+    },
+    {
+     "text": "N. subcostalis"
+    },
+    {
+     "text": "N. obturatorius"
+    },
+    {
+     "text": "N. ilioinguinalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-psoas-gruppe",
+   "type": "single",
+   "question": "Zu welcher Muskelgruppe zählt der M. psoas major?",
+   "options": [
+    {
+     "text": "Zu den inneren Hüftmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Zu den autochthonen Rückenmuskeln"
+    },
+    {
+     "text": "Zu den seitlichen Bauchmuskeln"
+    },
+    {
+     "text": "Zu den Adduktoren"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-ql-psoas-vergleich",
+   "type": "matching",
+   "question": "Vergleiche M. quadratus lumborum und M. psoas major.",
+   "pairs": [
+    {
+     "left": "M. quadratus lumborum: Ursprung",
+     "right": "Labium internum der Crista iliaca"
+    },
+    {
+     "left": "M. quadratus lumborum: Ansatz",
+     "right": "Costa XII, Procc. costales L 1 bis L 4"
+    },
+    {
+     "left": "M. psoas major: Ursprung",
+     "right": "Seitenflächen Th 12 und L 1 bis L 4, Procc. costales L 1 bis L 4"
+    },
+    {
+     "left": "M. psoas major: Ansatz",
+     "right": "Trochanter minor"
+    }
+   ],
+   "image": "images/bauch-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-ql-lws-wirkung",
+   "type": "single",
+   "question": "Welche Wirkung haben M. quadratus lumborum und M. psoas major auf die Lendenwirbelsäule gemeinsam?",
+   "options": [
+    {
+     "text": "Seitneigung",
+     "correct": true
+    },
+    {
+     "text": "Extension"
+    },
+    {
+     "text": "Flexion"
+    },
+    {
+     "text": "Rotation"
+    }
+   ],
+   "explanation": "Bei beidseitiger Kontraktion wirken sie gegensinnig: Der M. quadratus lumborum streckt, der M. psoas major beugt die Lendenwirbelsäule.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-bild-tief-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der tiefen Bauchmuskulatur.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.4,
+     "y": 7.5,
+     "answer": "Costa V"
+    },
+    {
+     "n": 2,
+     "x": 19.6,
+     "y": 40.9,
+     "answer": "M. quadratus lumborum"
+    },
+    {
+     "n": 3,
+     "x": 12.5,
+     "y": 54.1,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 4,
+     "x": 12.5,
+     "y": 59.4,
+     "answer": "M. iliacus"
+    },
+    {
+     "n": 5,
+     "x": 12.5,
+     "y": 83.8,
+     "answer": "Tuberculum pubicum"
+    },
+    {
+     "n": 6,
+     "x": 54.4,
+     "y": 94.6,
+     "answer": "M. pyramidalis"
+    }
+   ],
+   "distractors": [
+    "M. psoas minor",
+    "Trochanter major",
+    "Proc. xiphoideus"
+   ],
+   "image": "images/bauch-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-bild-tief-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der tiefen Bauchmuskulatur.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.6,
+     "y": 17.7,
+     "answer": "Proc. xiphoideus"
+    },
+    {
+     "n": 2,
+     "x": 71.4,
+     "y": 45.2,
+     "answer": "Intersectiones tendineae"
+    },
+    {
+     "n": 3,
+     "x": 80.5,
+     "y": 54.2,
+     "answer": "Fossa iliaca"
+    },
+    {
+     "n": 4,
+     "x": 78.4,
+     "y": 68.8,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 5,
+     "x": 12.5,
+     "y": 91.8,
+     "answer": "Trochanter minor"
+    }
+   ],
+   "distractors": [
+    "M. psoas minor",
+    "Trochanter major",
+    "Linea alba"
+   ],
+   "image": "images/bauch-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-bild-tief-3",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der tiefen Bauchmuskulatur.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.3,
+     "y": 30.6,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 2,
+     "x": 19.2,
+     "y": 47.8,
+     "answer": "M. psoas major"
+    },
+    {
+     "n": 3,
+     "x": 80.5,
+     "y": 59.2,
+     "answer": "M. rectus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 12.3,
+     "y": 78.3,
+     "answer": "M. iliopsoas"
+    },
+    {
+     "n": 5,
+     "x": 43.7,
+     "y": 94.5,
+     "answer": "Symphysis pubica"
+    }
+   ],
+   "distractors": [
+    "M. psoas minor",
+    "Trochanter major",
+    "M. quadratus lumborum"
+   ],
+   "image": "images/bauch-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 88"
+  },
+  {
+   "id": "a2b-rs-definition",
+   "type": "single",
+   "question": "Was ist die **Vagina musculi recti abdominis**?",
+   "options": [
+    {
+     "text": "Eine Muskelsehnenplatte, die ventral die Apertura thoracis inferior mit dem Oberrand des Beckens verbindet",
+     "correct": true
+    },
+    {
+     "text": "Die Faszie auf der Innenseite des M. transversus abdominis"
+    },
+    {
+     "text": "Ein Sehnenstreifen in der Mediansagittalen"
+    },
+    {
+     "text": "Die Zwischensehnen des M. rectus abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-rs-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Vagina musculi recti abdominis?",
+   "options": [
+    {
+     "text": "Sie ermöglicht das funktionelle Zusammenwirken der geraden und seitlichen Bauchmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Sie verhindert eine Verschiebung des M. rectus abdominis nach lateral",
+     "correct": true
+    },
+    {
+     "text": "Sie dient dem M. psoas major als Ursprung"
+    },
+    {
+     "text": "Sie trennt die Bauchhöhle von der Brusthöhle"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-rs-bau",
+   "type": "single",
+   "question": "Woraus bestehen die beiden Blätter der Vagina musculi recti abdominis?",
+   "options": [
+    {
+     "text": "Aus den Aponeurosen der seitlichen Bauchmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Aus der Sehne des M. rectus abdominis"
+    },
+    {
+     "text": "Aus Fascia transversalis und Peritoneum parietale"
+    },
+    {
+     "text": "Aus der Fascia thoracolumbalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-linea-alba",
+   "type": "single",
+   "question": "Was ist die **Linea alba**?",
+   "options": [
+    {
+     "text": "Ein Sehnenstreifen in der Mediansagittalen, gebildet von den drei seitlichen Bauchmuskeln beider Seiten",
+     "correct": true
+    },
+    {
+     "text": "Der laterale Rand des M. rectus abdominis"
+    },
+    {
+     "text": "Die kaudale Begrenzung der Lamina posterior"
+    },
+    {
+     "text": "Eine Zwischensehne des M. rectus abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-linea-alba-ausdehnung",
+   "type": "single",
+   "question": "Von wo bis wo reicht die Linea alba?",
+   "options": [
+    {
+     "text": "Von der Symphysis pubica bis zum Proc. xiphoideus",
+     "correct": true
+    },
+    {
+     "text": "Vom Umbilicus bis zur Symphysis pubica"
+    },
+    {
+     "text": "Vom Manubrium sterni bis zum Umbilicus"
+    },
+    {
+     "text": "Von der Spina iliaca anterior superior bis zum Tuberculum pubicum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-linea-semilunaris",
+   "type": "single",
+   "question": "Was ist die **Linea semilunaris**?",
+   "options": [
+    {
+     "text": "Der Übergang zwischen dem eingescheideten M. rectus abdominis und den seitlichen Bauchmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Die kaudale bogenförmige Begrenzung der Lamina posterior",
+     "explain": "Das ist die Linea arcuata."
+    },
+    {
+     "text": "Der Sehnenstreifen in der Mediansagittalen",
+     "explain": "Das ist die Linea alba."
+    },
+    {
+     "text": "Eine der Zwischensehnen des M. rectus abdominis",
+     "explain": "Das ist eine Intersectio tendinea."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-linien",
+   "type": "matching",
+   "question": "Ordne die Linien der Bauchwand zu.",
+   "pairs": [
+    {
+     "left": "Linea alba",
+     "right": "Sehnenstreifen in der Mediansagittalen"
+    },
+    {
+     "left": "Linea semilunaris",
+     "right": "Übergang zwischen eingescheidetem M. rectus abdominis und seitlichen Bauchmuskeln"
+    },
+    {
+     "left": "Linea arcuata",
+     "right": "kaudale bogenförmige Begrenzung der Lamina posterior der Vagina musculi recti abdominis"
+    },
+    {
+     "left": "Intersectiones tendineae",
+     "right": "Zwischensehnen des M. rectus abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-bild-rs-ofl-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der oberflächlichen Bauchwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.4,
+     "y": 8.0,
+     "answer": "M. pectoralis major, Pars sternocostalis"
+    },
+    {
+     "n": 2,
+     "x": 24.6,
+     "y": 17.1,
+     "answer": "M. serratus anterior"
+    },
+    {
+     "n": 3,
+     "x": 89.0,
+     "y": 38.6,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 4,
+     "x": 24.6,
+     "y": 52.7,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 5,
+     "x": 24.4,
+     "y": 71.6,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 6,
+     "x": 73.2,
+     "y": 94.4,
+     "answer": "Lig. fundiforme penis"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "Linea semilunaris",
+    "Corpus sterni"
+   ],
+   "image": "images/rektusscheide-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-bild-rs-ofl-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen der oberflächlichen Bauchwand.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.2,
+     "y": 13.2,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 2,
+     "x": 24.4,
+     "y": 24.5,
+     "answer": "M. pectoralis major, Pars abdominalis"
+    },
+    {
+     "n": 3,
+     "x": 24.4,
+     "y": 41.0,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 88.8,
+     "y": 52.7,
+     "answer": "Umbilicus"
+    },
+    {
+     "n": 5,
+     "x": 24.2,
+     "y": 80.3,
+     "answer": "Anulus inguinalis superficialis"
+    },
+    {
+     "n": 6,
+     "x": 56.4,
+     "y": 94.5,
+     "answer": "Funiculus spermaticus, M. cremaster"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "Linea semilunaris",
+    "M. serratus anterior"
+   ],
+   "image": "images/rektusscheide-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-bild-rs-tief-1",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen nach Eröffnung der Vagina musculi recti abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.3,
+     "y": 12.9,
+     "answer": "Sternum"
+    },
+    {
+     "n": 2,
+     "x": 17.3,
+     "y": 38.3,
+     "answer": "M. rectus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 78.2,
+     "y": 45.4,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 4,
+     "x": 77.2,
+     "y": 52.3,
+     "answer": "Umbilicus"
+    },
+    {
+     "n": 5,
+     "x": 17.1,
+     "y": 67.2,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 6,
+     "x": 78.1,
+     "y": 80.1,
+     "answer": "M. pyramidalis"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Linea arcuata",
+    "Intersectiones tendineae"
+   ],
+   "image": "images/rektusscheide-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-bild-rs-tief-2",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen nach Eröffnung der Vagina musculi recti abdominis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.5,
+     "y": 33.8,
+     "answer": "Intersectiones tendineae"
+    },
+    {
+     "n": 2,
+     "x": 17.1,
+     "y": 44.1,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 17.2,
+     "y": 51.7,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 17.2,
+     "y": 59.5,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 17.2,
+     "y": 73.6,
+     "answer": "Aponeurosis m. transversi abdominis"
+    },
+    {
+     "n": 6,
+     "x": 53.9,
+     "y": 94.0,
+     "answer": "Funiculus spermaticus, M. cremaster"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Linea arcuata",
+    "M. rectus abdominis"
+   ],
+   "image": "images/rektusscheide-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 89"
+  },
+  {
+   "id": "a2b-linea-arcuata",
+   "type": "single",
+   "question": "Was ist die **Linea arcuata**?",
+   "options": [
+    {
+     "text": "Die kaudale bogenförmige Begrenzung der Lamina posterior der Vagina musculi recti abdominis",
+     "correct": true
+    },
+    {
+     "text": "Die kaudale Begrenzung der Lamina anterior"
+    },
+    {
+     "text": "Der laterale Rand des M. rectus abdominis"
+    },
+    {
+     "text": "Die Verbindung von Umbilicus und Symphysis pubica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-linea-arcuata-lage",
+   "type": "single",
+   "question": "Wo liegt die Linea arcuata?",
+   "options": [
+    {
+     "text": "Etwa 3 bis 5 cm kaudal des Umbilicus",
+     "correct": true
+    },
+    {
+     "text": "Etwa 3 bis 5 cm kranial des Umbilicus"
+    },
+    {
+     "text": "Auf Höhe des Proc. xiphoideus"
+    },
+    {
+     "text": "Unmittelbar an der Symphysis pubica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-rs-kranial-vorn",
+   "type": "multiple",
+   "question": "Woraus besteht die **Lamina anterior** der Vagina musculi recti abdominis **kranial** der Linea arcuata?",
+   "options": [
+    {
+     "text": "Aponeurosis m. obliqui externi abdominis",
+     "correct": true
+    },
+    {
+     "text": "Vordere Fasern der Aponeurosis m. obliqui interni abdominis",
+     "correct": true
+    },
+    {
+     "text": "Aponeurosis m. transversi abdominis"
+    },
+    {
+     "text": "Hintere Fasern der Aponeurosis m. obliqui interni abdominis"
+    },
+    {
+     "text": "Fascia transversalis"
+    }
+   ],
+   "image": "images/rektusscheide-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-rs-kranial-hinten",
+   "type": "multiple",
+   "question": "Woraus besteht die **Lamina posterior** der Vagina musculi recti abdominis **kranial** der Linea arcuata?",
+   "options": [
+    {
+     "text": "Aponeurosis m. transversi abdominis",
+     "correct": true
+    },
+    {
+     "text": "Hintere Fasern der Aponeurosis m. obliqui interni abdominis",
+     "correct": true
+    },
+    {
+     "text": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "text": "Vordere Fasern der Aponeurosis m. obliqui interni abdominis"
+    },
+    {
+     "text": "Peritoneum parietale"
+    }
+   ],
+   "image": "images/rektusscheide-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-rs-kaudal",
+   "type": "single",
+   "question": "Wie ist die Vagina musculi recti abdominis **kaudal** der Linea arcuata gebaut?",
+   "options": [
+    {
+     "text": "Es gibt nur die Lamina anterior, gebildet aus den Aponeurosen aller seitlichen Bauchmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Es gibt nur die Lamina posterior, gebildet aus den Aponeurosen aller seitlichen Bauchmuskeln"
+    },
+    {
+     "text": "Beide Blätter bestehen fort, aber ohne Anteil des M. transversus abdominis"
+    },
+    {
+     "text": "Der M. rectus abdominis liegt dort ganz ohne Scheide"
+    }
+   ],
+   "image": "images/rektusscheide-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-hinter-rectus-kaudal",
+   "type": "order",
+   "question": "Ordne die Schichten, die **kaudal der Linea arcuata** hinter dem M. rectus abdominis liegen, von ventral nach dorsal.",
+   "items": [
+    "Fascia transversalis",
+    "Extraperitoneales Binde- und Fettgewebe",
+    "Peritoneum parietale"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-fascia-transversalis",
+   "type": "single",
+   "question": "Was ist die Fascia transversalis?",
+   "options": [
+    {
+     "text": "Die innere Rumpffaszie",
+     "correct": true
+    },
+    {
+     "text": "Die oberflächliche Bauchfaszie"
+    },
+    {
+     "text": "Die Aponeurose des M. transversus abdominis"
+    },
+    {
+     "text": "Das Bauchfell, das die Bauchhöhle auskleidet",
+     "explain": "Das ist das Peritoneum parietale."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-rs-internus-spaltung",
+   "type": "single",
+   "question": "Welcher seitliche Bauchmuskel beteiligt sich kranial der Linea arcuata an **beiden** Blättern der Vagina musculi recti abdominis?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis"
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "Keiner"
+    }
+   ],
+   "image": "images/rektusscheide-kranial.jpg",
+   "explanation": "Seine Aponeurose spaltet sich: Die vorderen Fasern ziehen vor, die hinteren hinter dem M. rectus abdominis zur Linea alba.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-rs-schnitt-erkennen",
+   "type": "single",
+   "question": "Der Querschnitt zeigt den M. rectus abdominis, hinter dem direkt die Fascia transversalis liegt. Auf welcher Höhe liegt der Schnitt?",
+   "options": [
+    {
+     "text": "Kaudal der Linea arcuata",
+     "correct": true
+    },
+    {
+     "text": "Kranial der Linea arcuata"
+    },
+    {
+     "text": "Auf Höhe des Proc. xiphoideus"
+    },
+    {
+     "text": "Auf Höhe einer Intersectio tendinea"
+    }
+   ],
+   "image": "images/rektusscheide-kaudal.jpg",
+   "explanation": "Kaudal der Linea arcuata fehlt die Lamina posterior. Alle drei Aponeurosen ziehen vor dem Muskel zur Linea alba.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-schichten-bauchwand-seitlich",
+   "type": "order",
+   "question": "Ordne die Schichten der seitlichen Bauchwand von außen nach innen.",
+   "items": [
+    "Cutis",
+    "Subcutis",
+    "Fascia abdominis superficialis",
+    "M. obliquus externus abdominis",
+    "M. obliquus internus abdominis",
+    "M. transversus abdominis",
+    "Fascia transversalis",
+    "Peritoneum parietale"
+   ],
+   "image": "images/rektusscheide-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-bild-rs-kranial-1",
+   "type": "image",
+   "question": "Querschnitt **kranial** der Linea arcuata: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.9,
+     "y": 16.3,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 2,
+     "x": 58.6,
+     "y": 16.3,
+     "answer": "M. rectus abdominis"
+    },
+    {
+     "n": 3,
+     "x": 84.2,
+     "y": 35.8,
+     "answer": "Subcutis"
+    },
+    {
+     "n": 4,
+     "x": 92.8,
+     "y": 67.4,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 60.2,
+     "y": 68.4,
+     "answer": "Peritoneum parietale"
+    },
+    {
+     "n": 6,
+     "x": 83.4,
+     "y": 92.6,
+     "answer": "M. transversus abdominis"
+    }
+   ],
+   "distractors": [
+    "Vagina m. recti abdominis, Lamina anterior",
+    "Linea alba",
+    "Fascia abdominis superficialis"
+   ],
+   "image": "images/rektusscheide-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-bild-rs-kranial-2",
+   "type": "image",
+   "question": "Querschnitt **kranial** der Linea arcuata: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.5,
+     "y": 16.3,
+     "answer": "Vagina m. recti abdominis, Lamina anterior"
+    },
+    {
+     "n": 2,
+     "x": 70.5,
+     "y": 16.5,
+     "answer": "Fascia abdominis superficialis"
+    },
+    {
+     "n": 3,
+     "x": 92.8,
+     "y": 51.1,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 39.2,
+     "y": 68.2,
+     "answer": "Vagina m. recti abdominis, Lamina posterior"
+    },
+    {
+     "n": 5,
+     "x": 24.6,
+     "y": 68.7,
+     "answer": "Aponeurosis m. transversi abdominis"
+    }
+   ],
+   "distractors": [
+    "Linea alba",
+    "M. rectus abdominis",
+    "Cutis"
+   ],
+   "image": "images/rektusscheide-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-bild-rs-kranial-3",
+   "type": "image",
+   "question": "Querschnitt **kranial** der Linea arcuata: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.5,
+     "y": 16.3,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 2,
+     "x": 79.0,
+     "y": 29.9,
+     "answer": "Cutis"
+    },
+    {
+     "n": 3,
+     "x": 52.5,
+     "y": 58.3,
+     "answer": "präperitonealer Raum"
+    },
+    {
+     "n": 4,
+     "x": 73.9,
+     "y": 68.2,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 5,
+     "x": 20.0,
+     "y": 87.2,
+     "answer": "Aponeurosis m. obliqui interni abdominis"
+    }
+   ],
+   "distractors": [
+    "M. rectus abdominis",
+    "Fascia abdominis superficialis",
+    "Subcutis"
+   ],
+   "image": "images/rektusscheide-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-bild-rs-kaudal-1",
+   "type": "image",
+   "question": "Querschnitt **kaudal** der Linea arcuata: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 40.1,
+     "y": 16.2,
+     "answer": "Vagina m. recti abdominis, Lamina anterior"
+    },
+    {
+     "n": 2,
+     "x": 70.3,
+     "y": 16.7,
+     "answer": "Fascia abdominis superficialis"
+    },
+    {
+     "n": 3,
+     "x": 92.9,
+     "y": 64.3,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 50.1,
+     "y": 67.0,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 5,
+     "x": 20.1,
+     "y": 85.2,
+     "answer": "Aponeurosis m. obliqui interni abdominis"
+    }
+   ],
+   "distractors": [
+    "Vagina m. recti abdominis, Lamina posterior",
+    "Aponeurosis m. obliqui externi abdominis",
+    "M. rectus abdominis"
+   ],
+   "image": "images/rektusscheide-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-bild-rs-kaudal-2",
+   "type": "image",
+   "question": "Querschnitt **kaudal** der Linea arcuata: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.6,
+     "y": 16.4,
+     "answer": "Aponeurosis m. obliqui externi abdominis"
+    },
+    {
+     "n": 2,
+     "x": 78.9,
+     "y": 28.1,
+     "answer": "Cutis"
+    },
+    {
+     "n": 3,
+     "x": 24.4,
+     "y": 66.7,
+     "answer": "Aponeurosis m. transversi abdominis"
+    },
+    {
+     "n": 4,
+     "x": 59.8,
+     "y": 67.0,
+     "answer": "Peritoneum parietale"
+    },
+    {
+     "n": 5,
+     "x": 86.4,
+     "y": 89.6,
+     "answer": "M. transversus abdominis"
+    }
+   ],
+   "distractors": [
+    "Vagina m. recti abdominis, Lamina posterior",
+    "M. rectus abdominis",
+    "Fascia abdominis superficialis"
+   ],
+   "image": "images/rektusscheide-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-bild-rs-kaudal-3",
+   "type": "image",
+   "question": "Querschnitt **kaudal** der Linea arcuata: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.2,
+     "y": 16.4,
+     "answer": "M. rectus abdominis"
+    },
+    {
+     "n": 2,
+     "x": 83.4,
+     "y": 37.7,
+     "answer": "Subcutis"
+    },
+    {
+     "n": 3,
+     "x": 73.6,
+     "y": 66.7,
+     "answer": "Fascia transversalis"
+    },
+    {
+     "n": 4,
+     "x": 92.8,
+     "y": 73.4,
+     "answer": "M. obliquus internus abdominis"
+    }
+   ],
+   "distractors": [
+    "Vagina m. recti abdominis, Lamina posterior",
+    "Fascia abdominis superficialis",
+    "Cutis"
+   ],
+   "image": "images/rektusscheide-kaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 91"
+  },
+  {
+   "id": "a2b-bild-innen-1",
+   "type": "image",
+   "question": "Vordere Rumpfwand von innen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.3,
+     "y": 13.7,
+     "answer": "Manubrium sterni"
+    },
+    {
+     "n": 2,
+     "x": 78.2,
+     "y": 28.3,
+     "answer": "Pleura parietalis, Pars costalis"
+    },
+    {
+     "n": 3,
+     "x": 14.8,
+     "y": 40.2,
+     "answer": "Pars costalis diaphragmatis"
+    },
+    {
+     "n": 4,
+     "x": 78.3,
+     "y": 57.6,
+     "answer": "M. obliquus internus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 77.9,
+     "y": 66.4,
+     "answer": "Umbilicus"
+    },
+    {
+     "n": 6,
+     "x": 14.9,
+     "y": 80.9,
+     "answer": "M. rectus abdominis"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Lig. inguinale",
+    "Corpus sterni"
+   ],
+   "image": "images/bauchwand-innen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-bild-innen-2",
+   "type": "image",
+   "question": "Vordere Rumpfwand von innen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.4,
+     "y": 20.7,
+     "answer": "Corpus sterni"
+    },
+    {
+     "n": 2,
+     "x": 78.3,
+     "y": 32.5,
+     "answer": "Pleura parietalis, Pars diaphragmatica"
+    },
+    {
+     "n": 3,
+     "x": 14.8,
+     "y": 47.3,
+     "answer": "Linea alba"
+    },
+    {
+     "n": 4,
+     "x": 14.8,
+     "y": 60.1,
+     "answer": "Aponeurosis m. transversi abdominis"
+    },
+    {
+     "n": 5,
+     "x": 14.9,
+     "y": 70.3,
+     "answer": "Linea arcuata"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Lig. inguinale",
+    "Fascia endothoracica"
+   ],
+   "image": "images/bauchwand-innen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-bild-innen-3",
+   "type": "image",
+   "question": "Vordere Rumpfwand von innen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.2,
+     "y": 23.7,
+     "answer": "Fascia endothoracica"
+    },
+    {
+     "n": 2,
+     "x": 14.9,
+     "y": 33.1,
+     "answer": "Centrum tendineum"
+    },
+    {
+     "n": 3,
+     "x": 78.2,
+     "y": 47.3,
+     "answer": "Peritoneum parietale"
+    },
+    {
+     "n": 4,
+     "x": 78.4,
+     "y": 62.0,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 78.3,
+     "y": 72.4,
+     "answer": "Fascia transversalis"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Lig. inguinale",
+    "M. transversus thoracis"
+   ],
+   "image": "images/bauchwand-innen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-bild-innen-4",
+   "type": "image",
+   "question": "Vordere Rumpfwand von innen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 14.9,
+     "y": 28.1,
+     "answer": "M. transversus thoracis"
+    },
+    {
+     "n": 2,
+     "x": 78.3,
+     "y": 36.9,
+     "answer": "Diaphragma"
+    },
+    {
+     "n": 3,
+     "x": 78.3,
+     "y": 53.2,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 4,
+     "x": 14.8,
+     "y": 65.9,
+     "answer": "M. transversus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 78.0,
+     "y": 79.1,
+     "answer": "M. iliacus"
+    }
+   ],
+   "distractors": [
+    "M. psoas major",
+    "Lig. inguinale",
+    "Pleura parietalis, Pars costalis"
+   ],
+   "image": "images/bauchwand-innen.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 90"
+  },
+  {
+   "id": "a2b-zusammenspiel",
+   "type": "matching",
+   "question": "Ordne den Prinzipien des funktionellen Zusammenspiels der Rumpfmuskulatur ihre Beschreibung zu.",
+   "pairs": [
+    {
+     "left": "Bewegung",
+     "right": "koordiniertes Zusammenwirken von Agonisten, Antagonisten und Synergisten"
+    },
+    {
+     "left": "Stabilisierung",
+     "right": "gleichzeitige Aktivierung von Bauch- und Rückenmuskulatur, auch ohne sichtbare Bewegung"
+    },
+    {
+     "left": "Kraftübertragung",
+     "right": "über Muskeln, Sehnen, Aponeurosen und Faszien, insbesondere die Fascia thoracolumbalis"
+    },
+    {
+     "left": "Druckregulation",
+     "right": "Zusammenspiel von Bauchwand, Diaphragma und Beckenboden"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 93"
+  },
+  {
+   "id": "a2b-druckregulation",
+   "type": "multiple",
+   "question": "Welche Strukturen regulieren gemeinsam den intraabdominellen Druck?",
+   "options": [
+    {
+     "text": "Bauchwand",
+     "correct": true
+    },
+    {
+     "text": "Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Beckenboden",
+     "correct": true
+    },
+    {
+     "text": "Mm. intercostales externi"
+    },
+    {
+     "text": "M. erector spinae allein"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 93"
+  },
+  {
+   "id": "a2b-kraftuebertragung-faszie",
+   "type": "single",
+   "question": "Über welche Faszie erfolgt die Kraftübertragung am Rumpf insbesondere?",
+   "options": [
+    {
+     "text": "Fascia thoracolumbalis",
+     "correct": true
+    },
+    {
+     "text": "Fascia transversalis"
+    },
+    {
+     "text": "Fascia endothoracica"
+    },
+    {
+     "text": "Fascia nuchae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 93"
+  },
+  {
+   "id": "a2b-stabilisierung-lws",
+   "type": "single",
+   "question": "Welcher Abschnitt der Columna vertebralis wird durch gleichzeitige Aktivierung von Bauch- und Rückenmuskulatur vor allem stabilisiert?",
+   "options": [
+    {
+     "text": "Lendenwirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Halswirbelsäule"
+    },
+    {
+     "text": "Brustwirbelsäule"
+    },
+    {
+     "text": "Os sacrum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 93"
+  },
+  {
+   "id": "a2b-hernien-entstehung",
+   "type": "single",
+   "question": "Warum begünstigt der Bau der Bauchwand die Entstehung von Hernien?",
+   "options": [
+    {
+     "text": "Sie muss den Durchtritt von Leitungsbahnen und anderen Strukturen ermöglichen, dort ist die mechanische Widerstandsfähigkeit geringer",
+     "correct": true
+    },
+    {
+     "text": "Die Bauchmuskeln haben keine Aponeurosen"
+    },
+    {
+     "text": "Der intraabdominelle Druck ist dauerhaft niedriger als der Außendruck"
+    },
+    {
+     "text": "Das Peritoneum parietale fehlt an der vorderen Bauchwand"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 93"
+  },
+  {
+   "id": "a2b-muskelketten",
+   "type": "single",
+   "question": "Was verbinden funktionelle Muskelketten?",
+   "options": [
+    {
+     "text": "Rumpf, Schultergürtel, Becken und Extremitäten",
+     "correct": true
+    },
+    {
+     "text": "Nur die Segmente der Columna vertebralis untereinander"
+    },
+    {
+     "text": "Nur Agonist und Antagonist eines Gelenks"
+    },
+    {
+     "text": "Thorax und Schädel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 93"
+  },
+  {
+   "id": "a2b-inklination-flexor",
+   "type": "single",
+   "question": "Welcher Muskel ist der direkte Flexor des Rumpfs bei aktiver Flexion gegen Widerstand?",
+   "options": [
+    {
+     "text": "M. rectus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. psoas major"
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "M. erector spinae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 94"
+  },
+  {
+   "id": "a2b-rectus-wirbel",
+   "type": "single",
+   "question": "Wie beugt der M. rectus abdominis die Columna vertebralis, obwohl er an keinem Wirbel befestigt ist?",
+   "options": [
+    {
+     "text": "Er nähert Thorax und Becken über seinen Ursprung und Ansatz einander an",
+     "correct": true
+    },
+    {
+     "text": "Er zieht über die Fascia thoracolumbalis an den Procc. spinosi"
+    },
+    {
+     "text": "Er drückt die Bauchorgane gegen die Lendenwirbelsäule"
+    },
+    {
+     "text": "Er zieht an den Procc. costales der Lendenwirbel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 94"
+  },
+  {
+   "id": "a2b-inklination-helfer",
+   "type": "multiple",
+   "question": "Welche Muskeln unterstützen die Flexion des Rumpfs gegen Widerstand bei beidseitiger Kontraktion?",
+   "options": [
+    {
+     "text": "Mm. obliqui externi abdominis",
+     "correct": true
+    },
+    {
+     "text": "Mm. obliqui interni abdominis",
+     "correct": true
+    },
+    {
+     "text": "Mm. quadrati lumborum",
+     "explain": "Beidseitig strecken sie die Lendenwirbelsäule."
+    },
+    {
+     "text": "Mm. multifidi"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 94"
+  },
+  {
+   "id": "a2b-inklination-hws",
+   "type": "multiple",
+   "question": "Welche Muskeln bewirken die Ventralflexion der Halswirbelsäule bzw. die Flexion des Kopfs?",
+   "options": [
+    {
+     "text": "M. longus colli",
+     "correct": true
+    },
+    {
+     "text": "M. longus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis"
+    },
+    {
+     "text": "M. semispinalis capitis"
+    },
+    {
+     "text": "M. trapezius, Pars descendens"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 94"
+  },
+  {
+   "id": "a2b-vorbeugen-schwerkraft",
+   "type": "single",
+   "question": "Welche Muskeln arbeiten beim kontrollierten Vorbeugen des Rumpfs im Stehen?",
+   "options": [
+    {
+     "text": "Die autochthone Rückenmuskulatur, sie kontrahiert exzentrisch",
+     "correct": true
+    },
+    {
+     "text": "Der M. rectus abdominis, er kontrahiert konzentrisch"
+    },
+    {
+     "text": "Die Mm. obliqui abdominis, sie kontrahieren konzentrisch"
+    },
+    {
+     "text": "Der M. iliopsoas, er kontrahiert isometrisch"
+    }
+   ],
+   "explanation": "Die Schwerkraft erzeugt das Flexionsmoment. Die Rückenstrecker bremsen das Absinken, indem sie unter Spannung länger werden.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 94"
+  },
+  {
+   "id": "a2b-vorbeugen-passiv",
+   "type": "single",
+   "question": "Welche Strukturen übernehmen bei starker Flexion des Rumpfs zunehmend die Stabilisierung?",
+   "options": [
+    {
+     "text": "Passive Strukturen: Bänder, Disci intervertebrales und Faszien",
+     "correct": true
+    },
+    {
+     "text": "Die Bauchmuskeln"
+    },
+    {
+     "text": "Die Mm. intercostales"
+    },
+    {
+     "text": "Das Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 94"
+  },
+  {
+   "id": "a2b-rotation-links",
+   "type": "multiple",
+   "question": "Welche Muskeln drehen den Rumpf **nach links**?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis links",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis rechts",
+     "correct": true
+    },
+    {
+     "text": "Spinotransversales System links",
+     "correct": true
+    },
+    {
+     "text": "Transversospinales System rechts",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis rechts"
+    },
+    {
+     "text": "M. obliquus externus abdominis links"
+    },
+    {
+     "text": "Transversospinales System links"
+    }
+   ],
+   "explanation": "Ipsilateral drehen M. obliquus internus und das spinotransversale System, kontralateral drehen M. obliquus externus und das transversospinale System.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 95"
+  },
+  {
+   "id": "a2b-rotation-rechts",
+   "type": "multiple",
+   "question": "Welche Muskeln drehen den Rumpf **nach rechts**?",
+   "options": [
+    {
+     "text": "M. obliquus internus abdominis rechts",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis links",
+     "correct": true
+    },
+    {
+     "text": "Spinotransversales System rechts",
+     "correct": true
+    },
+    {
+     "text": "Transversospinales System links",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis rechts"
+    },
+    {
+     "text": "M. obliquus internus abdominis links"
+    }
+   ],
+   "explanation": "Der linke M. obliquus externus und der rechte M. obliquus internus bilden eine durchgehende schräge Muskelschlinge über die Linea alba hinweg.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 95"
+  },
+  {
+   "id": "a2b-rotation-seite",
+   "type": "matching",
+   "question": "Auf welcher Seite kontrahiert der Muskel, bezogen auf die Drehrichtung des Rumpfs?",
+   "pairs": [
+    {
+     "left": "M. obliquus internus abdominis",
+     "right": "ipsilateral (Bauchmuskel)"
+    },
+    {
+     "left": "M. obliquus externus abdominis",
+     "right": "kontralateral (Bauchmuskel)"
+    },
+    {
+     "left": "Spinotransversales System",
+     "right": "ipsilateral (autochthone Rückenmuskulatur)"
+    },
+    {
+     "left": "Transversospinales System",
+     "right": "kontralateral (autochthone Rückenmuskulatur)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 95"
+  },
+  {
+   "id": "a2b-lateralflexion-rechts",
+   "type": "multiple",
+   "question": "Welche Muskeln neigen den Rumpf **nach rechts**?",
+   "options": [
+    {
+     "text": "M. obliquus externus abdominis rechts",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus internus abdominis rechts",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum rechts",
+     "correct": true
+    },
+    {
+     "text": "Autochthone Rückenmuskulatur rechts",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus externus abdominis links"
+    },
+    {
+     "text": "M. quadratus lumborum links"
+    }
+   ],
+   "explanation": "Bei der Lateralflexion arbeiten alle beteiligten Muskeln ipsilateral.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 95"
+  },
+  {
+   "id": "a2b-becken-physiologisch-winkel",
+   "type": "single",
+   "question": "Wie steht das Becken bei physiologischer aktiver Haltung?",
+   "options": [
+    {
+     "text": "Leicht nach vorne gekippt, etwa 12° zwischen der Horizontalen und der Linie von Spina iliaca anterior superior zu Spina iliaca posterior superior",
+     "correct": true
+    },
+    {
+     "text": "Aufgerichtet, beide Spinae liegen in der Horizontalen"
+    },
+    {
+     "text": "Um etwa 45° nach vorne gekippt"
+    },
+    {
+     "text": "Leicht nach hinten gekippt, etwa 12°"
+    }
+   ],
+   "image": "images/beckenhaltung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-haltungen-bild",
+   "type": "matching",
+   "question": "Ordne den Abbildungen die Haltung zu.",
+   "pairs": [
+    {
+     "left": "a",
+     "right": "physiologische aktive Haltung"
+    },
+    {
+     "left": "b",
+     "right": "„stramme“ aktive Haltung"
+    },
+    {
+     "left": "c",
+     "right": "„schlaffe“ passive Haltung"
+    }
+   ],
+   "image": "images/beckenhaltung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-stramme-haltung",
+   "type": "multiple",
+   "question": "Was kennzeichnet die „stramme“ aktive Haltung?",
+   "options": [
+    {
+     "text": "Verstärkte Aktivierung der Bauchmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Verstärkte Aktivierung der Gesäßmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Verstärkte Aktivierung der ischiokruralen Muskulatur",
+     "correct": true
+    },
+    {
+     "text": "Das Becken wird aufgerichtet",
+     "correct": true
+    },
+    {
+     "text": "Die Lordose der Lendenwirbelsäule wird abgeschwächt",
+     "correct": true
+    },
+    {
+     "text": "Verkürzung des M. iliopsoas"
+    },
+    {
+     "text": "Hyperlordose der Lendenwirbelsäule"
+    }
+   ],
+   "image": "images/beckenhaltung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-schlaffe-haltung",
+   "type": "multiple",
+   "question": "Was kennzeichnet die „schlaffe“ passive Haltung?",
+   "options": [
+    {
+     "text": "Zu gering trainierte Bauchmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Erhöhte Spannung der autochthonen Rückenmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Verkürzung des M. iliopsoas",
+     "correct": true
+    },
+    {
+     "text": "Verkürzung des M. rectus femoris",
+     "correct": true
+    },
+    {
+     "text": "Übermäßige Beckenkippung nach vorne",
+     "correct": true
+    },
+    {
+     "text": "Hyperlordose der Lendenwirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Verstärkte Aktivierung der Gesäßmuskulatur"
+    },
+    {
+     "text": "Abgeschwächte Lordose der Lendenwirbelsäule"
+    }
+   ],
+   "image": "images/beckenhaltung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-stramm-spinae",
+   "type": "single",
+   "question": "Wie stehen Spina iliaca anterior superior und Spina iliaca posterior superior bei „strammer“ aktiver Haltung zueinander?",
+   "options": [
+    {
+     "text": "Sie liegen in der Horizontalen",
+     "correct": true
+    },
+    {
+     "text": "Ihre Verbindungslinie ist etwa 12° nach vorne geneigt"
+    },
+    {
+     "text": "Ihre Verbindungslinie ist stark nach vorne geneigt"
+    },
+    {
+     "text": "Die Spina iliaca posterior superior steht deutlich tiefer"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-becken-aufrichten",
+   "type": "multiple",
+   "question": "Welche Muskelgruppen richten das Becken auf (kippen es nach hinten)?",
+   "options": [
+    {
+     "text": "Bauchmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Gesäßmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Ischiokrurale Muskulatur",
+     "correct": true
+    },
+    {
+     "text": "M. iliopsoas",
+     "explain": "Er kippt das Becken nach vorne."
+    },
+    {
+     "text": "M. rectus femoris",
+     "explain": "Er kippt das Becken nach vorne."
+    },
+    {
+     "text": "Autochthone Rückenmuskulatur",
+     "explain": "Sie verstärkt die Lendenlordose und kippt das Becken nach vorne."
+    }
+   ],
+   "image": "images/beckenhaltung.jpg",
+   "explanation": "Bauchmuskeln ziehen das Becken vorn nach oben, Gesäß- und ischiokrurale Muskeln ziehen es hinten nach unten.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-becken-kippen",
+   "type": "multiple",
+   "question": "Welche Muskeln kippen das Becken nach vorne und verstärken die Lendenlordose?",
+   "options": [
+    {
+     "text": "M. iliopsoas",
+     "correct": true
+    },
+    {
+     "text": "M. rectus femoris",
+     "correct": true
+    },
+    {
+     "text": "Autochthone Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis"
+    },
+    {
+     "text": "M. gluteus maximus"
+    },
+    {
+     "text": "Ischiokrurale Muskulatur"
+    }
+   ],
+   "image": "images/beckenhaltung.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-hyperlordose-ursache",
+   "type": "single",
+   "question": "Eine Person hat schwache Bauchmuskeln und einen verkürzten M. iliopsoas. Welche Haltung der Lendenwirbelsäule ist zu erwarten?",
+   "options": [
+    {
+     "text": "Hyperlordose bei übermäßiger Beckenkippung nach vorne",
+     "correct": true
+    },
+    {
+     "text": "Abgeschwächte Lordose bei aufgerichtetem Becken"
+    },
+    {
+     "text": "Kyphose der Lendenwirbelsäule"
+    },
+    {
+     "text": "Skoliose"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-haltung-gleichgewicht",
+   "type": "single",
+   "question": "Welche Kräfte halten das Becken bei physiologischer aktiver Haltung im Gleichgewicht?",
+   "options": [
+    {
+     "text": "Bauch-, Rücken-, Gesäßmuskulatur sowie ventrale und dorsale Oberschenkelmuskulatur im Zusammenspiel mit Schwerkraft und passiven Strukturen",
+     "correct": true
+    },
+    {
+     "text": "Allein die Bänder des Hüftgelenks"
+    },
+    {
+     "text": "Allein die autochthone Rückenmuskulatur"
+    },
+    {
+     "text": "Allein die Schwerkraft und die Disci intervertebrales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 96"
+  },
+  {
+   "id": "a2b-bauchpresse-mechanik",
+   "type": "single",
+   "question": "Wie entsteht die Bauchpresse?",
+   "options": [
+    {
+     "text": "Durch Kontraktion der Bauchmuskulatur bei koordinierter Aktivität von Beckenbodenmuskulatur und Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Durch alleinige Kontraktion des Diaphragma bei entspannter Bauchwand"
+    },
+    {
+     "text": "Durch Kontraktion der autochthonen Rückenmuskulatur"
+    },
+    {
+     "text": "Durch Erschlaffung des Beckenbodens bei Exspiration"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-bauchpresse-effektiv",
+   "type": "single",
+   "question": "Unter welchen Bedingungen ist die Bauchpresse am effektivsten?",
+   "options": [
+    {
+     "text": "Bei tiefer Inspiration und geschlossener Stimmritze",
+     "correct": true
+    },
+    {
+     "text": "Bei maximaler Exspiration und offener Stimmritze"
+    },
+    {
+     "text": "Bei ruhiger Atmung"
+    },
+    {
+     "text": "Bei tiefer Inspiration und offener Stimmritze"
+    }
+   ],
+   "explanation": "Das tief stehende, kontrahierte Diaphragma bildet das Widerlager. Die geschlossene Stimmritze verhindert, dass die Luft entweicht und das Diaphragma nach kranial ausweicht.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-bauchpresse-funktionen",
+   "type": "multiple",
+   "question": "Wozu dient die Bauchpresse?",
+   "options": [
+    {
+     "text": "Defäkation",
+     "correct": true
+    },
+    {
+     "text": "Erbrechen",
+     "correct": true
+    },
+    {
+     "text": "Presswehen in der Austreibungsphase der Geburt",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung der Columna vertebralis beim Heben schwerer Lasten",
+     "correct": true
+    },
+    {
+     "text": "Ruhige Inspiration"
+    },
+    {
+     "text": "Schlucken"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-bauchpresse-heben",
+   "type": "single",
+   "question": "Wie stabilisiert die Bauchpresse die Columna vertebralis beim Heben schwerer Lasten?",
+   "options": [
+    {
+     "text": "Intraabdominaler Druck und Muskelaktivität erhöhen die Rumpfsteifigkeit",
+     "correct": true
+    },
+    {
+     "text": "Sie entlastet die Wirbelsäule, indem sie das Diaphragma entspannt"
+    },
+    {
+     "text": "Sie verstärkt die Lendenlordose"
+    },
+    {
+     "text": "Sie verlängert die autochthonen Rückenmuskeln"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-inspiration-bauch",
+   "type": "order",
+   "question": "Ordne die Vorgänge an der Bauchwand bei der Inspiration.",
+   "items": [
+    "Kontraktion des Diaphragma",
+    "Die abdominalen Organe werden nach kaudal verdrängt",
+    "Der intraabdominale Druck steigt",
+    "Die Bauchwand wölbt sich nach außen"
+   ],
+   "explanation": "Der Tonus der Bauchmuskeln beeinflusst, wie stark sich die Bauchwand vorwölbt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-exspiration-formen",
+   "type": "matching",
+   "question": "Ordne den Formen der Exspiration den Mechanismus zu.",
+   "pairs": [
+    {
+     "left": "Ruhige Exspiration",
+     "right": "Relaxation des Diaphragma und elastische Rückstellkräfte von Lunge und Thoraxwand, überwiegend passiv"
+    },
+    {
+     "left": "Forcierte Exspiration",
+     "right": "Kontraktion der Bauchmuskeln, Bauchorgane drücken das Diaphragma nach kranial"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-forcierte-exspiration",
+   "type": "order",
+   "question": "Ordne die Vorgänge bei der forcierten Exspiration.",
+   "items": [
+    "Kontraktion der Bauchmuskeln",
+    "Der intraabdominale Druck steigt",
+    "Die Bauchorgane drücken das Diaphragma nach kranial",
+    "Das Thoraxvolumen verkleinert sich"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-bauchmuskeln-rippen",
+   "type": "single",
+   "question": "Wie wirken die Bauchmuskeln bei der Exspiration auf die Costae?",
+   "options": [
+    {
+     "text": "Sie unterstützen die Rippensenkung",
+     "correct": true
+    },
+    {
+     "text": "Sie heben die Costae"
+    },
+    {
+     "text": "Sie haben keine Wirkung auf die Costae"
+    },
+    {
+     "text": "Sie drehen die Costae nach außen"
+    }
+   ],
+   "explanation": "Die Bauchmuskeln setzen am Arcus costalis bzw. an den kaudalen Costae an und ziehen den Thorax zum Becken.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 97"
+  },
+  {
+   "id": "a2b-tab-hws",
+   "type": "matching",
+   "question": "Halswirbelsäule: Ordne den Bewegungen die wichtigsten Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Flexion",
+     "right": "M. longus colli, M. sternocleidomastoideus (beidseits)"
+    },
+    {
+     "left": "Extension",
+     "right": "Mm. splenii, Mm. semispinales, M. erector spinae"
+    },
+    {
+     "left": "Lateralflexion",
+     "right": "Mm. scaleni, Mm. splenii, M. longissimus cervicis (ipsilateral)"
+    },
+    {
+     "left": "Rotation",
+     "right": "M. sternocleidomastoideus (kontralateral), Mm. splenii (ipsilateral), Mm. multifidi (v. a. kontralateral)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-bws",
+   "type": "matching",
+   "question": "Brustwirbelsäule: Ordne den Bewegungen die wichtigsten Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Flexion",
+     "right": "M. rectus abdominis, Mm. obliqui abdominis"
+    },
+    {
+     "left": "Extension",
+     "right": "M. erector spinae, Mm. semispinales, Mm. multifidi"
+    },
+    {
+     "left": "Lateralflexion",
+     "right": "M. erector spinae, Mm. obliqui abdominis (ipsilateral)"
+    },
+    {
+     "left": "Rotation",
+     "right": "M. obliquus externus und internus abdominis, Mm. transversospinales (v. a. kontralateral)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-lws",
+   "type": "matching",
+   "question": "Lendenwirbelsäule: Ordne den Bewegungen die wichtigsten Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Flexion",
+     "right": "M. rectus abdominis, Mm. obliqui abdominis"
+    },
+    {
+     "left": "Extension",
+     "right": "M. erector spinae, M. multifidus"
+    },
+    {
+     "left": "Lateralflexion",
+     "right": "M. quadratus lumborum, M. erector spinae, Mm. obliqui abdominis (ipsilateral)"
+    },
+    {
+     "left": "Rotation (gering)",
+     "right": "Mm. obliqui abdominis, Mm. multifidi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-hueftgelenk",
+   "type": "matching",
+   "question": "Art. coxae: Ordne den Bewegungen die wichtigsten Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Flexion",
+     "right": "M. iliopsoas, M. rectus femoris"
+    },
+    {
+     "left": "Extension",
+     "right": "M. gluteus maximus, ischiokrurale Muskulatur"
+    }
+   ],
+   "distractors": [
+    "M. quadratus lumborum, M. erector spinae",
+    "M. rectus abdominis, Mm. obliqui abdominis"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-rippen",
+   "type": "matching",
+   "question": "Artt. costovertebrales und costotransversariae: Ordne den Bewegungen die wichtigsten Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Rippenhebung (Inspiration)",
+     "right": "Mm. intercostales externi, Pars interchondralis der Mm. intercostales interni, Mm. levatores costarum"
+    },
+    {
+     "left": "Rippensenkung (v. a. forcierte Exspiration)",
+     "right": "Pars interossea der Mm. intercostales interni, Mm. subcostales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-lws-rotation",
+   "type": "single",
+   "question": "In welchem Abschnitt der Columna vertebralis ist die Rotation laut Übersicht nur gering?",
+   "options": [
+    {
+     "text": "Lendenwirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Halswirbelsäule"
+    },
+    {
+     "text": "Brustwirbelsäule"
+    },
+    {
+     "text": "In allen Abschnitten gleich"
+    }
+   ],
+   "explanation": "Die Gelenkflächen der Artt. zygapophysiales stehen in der Lendenwirbelsäule nahezu sagittal und sperren die Drehung.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-hws-rotation-scm",
+   "type": "single",
+   "question": "Der Kopf wird nach links gedreht. Welcher M. sternocleidomastoideus kontrahiert?",
+   "options": [
+    {
+     "text": "Der rechte (kontralateral)",
+     "correct": true
+    },
+    {
+     "text": "Der linke (ipsilateral)"
+    },
+    {
+     "text": "Beide gleich stark"
+    },
+    {
+     "text": "Keiner, er ist reiner Flexor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-hws-lateral",
+   "type": "single",
+   "question": "Welche Muskelgruppe ist an der Lateralflexion der Halswirbelsäule beteiligt, aber nicht an der der Lendenwirbelsäule?",
+   "options": [
+    {
+     "text": "Mm. scaleni",
+     "correct": true
+    },
+    {
+     "text": "M. erector spinae"
+    },
+    {
+     "text": "Mm. obliqui abdominis"
+    },
+    {
+     "text": "M. quadratus lumborum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  },
+  {
+   "id": "a2b-tab-gelenke",
+   "type": "multiple",
+   "question": "In welchen Gelenken finden die Bewegungen der Bewegungssegmente der Columna vertebralis statt?",
+   "options": [
+    {
+     "text": "Symphyses intervertebrales",
+     "correct": true
+    },
+    {
+     "text": "Artt. zygapophysiales",
+     "correct": true
+    },
+    {
+     "text": "Artt. costotransversariae"
+    },
+    {
+     "text": "Artt. sacroiliacae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 98"
+  }
+ ]
+}

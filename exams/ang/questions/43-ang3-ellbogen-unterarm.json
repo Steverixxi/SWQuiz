@@ -1,0 +1,2622 @@
+{
+ "chapter": "ANG 3 – Art. cubiti und Knochenverbindungen des Antebrachium",
+ "source": "Skript ANG 3 – Obere Extremität",
+ "questions": [
+  {
+   "id": "a3e-knochen",
+   "type": "single",
+   "question": "Welche Knochen bilden die **Art. cubiti**?",
+   "options": [
+    {
+     "text": "Humerus, Radius und Ulna",
+     "correct": true
+    },
+    {
+     "text": "Humerus und Ulna"
+    },
+    {
+     "text": "Humerus, Radius und Os scaphoideum"
+    },
+    {
+     "text": "Scapula, Humerus und Ulna"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-gelenktyp",
+   "type": "single",
+   "question": "Welcher Gelenktyp ist die Art. cubiti als Ganzes?",
+   "options": [
+    {
+     "text": "Art. composita, funktionell ein Trochoginglymus (Drehscharniergelenk)",
+     "correct": true
+    },
+    {
+     "text": "Art. simplex, ein reines Scharniergelenk"
+    },
+    {
+     "text": "Art. composita, funktionell ein Kugelgelenk mit drei Freiheitsgraden"
+    },
+    {
+     "text": "Amphiarthrose"
+    }
+   ],
+   "explanation": "Art. composita bedeutet: mehr als zwei Knochen artikulieren in einer gemeinsamen Gelenkkapsel.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-teilgelenke",
+   "type": "multiple",
+   "question": "Welche Teilgelenke gehören zur Art. cubiti?",
+   "options": [
+    {
+     "text": "Art. humeroulnaris",
+     "correct": true
+    },
+    {
+     "text": "Art. humeroradialis",
+     "correct": true
+    },
+    {
+     "text": "Art. radioulnaris proximalis",
+     "correct": true
+    },
+    {
+     "text": "Art. radioulnaris distalis",
+     "explain": "Sie liegt am distalen Ende des Antebrachium."
+    },
+    {
+     "text": "Art. radiocarpalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-teilgelenk-typ",
+   "type": "matching",
+   "question": "Ordne den Teilgelenken der Art. cubiti ihren Gelenktyp zu.",
+   "pairs": [
+    {
+     "left": "Art. humeroulnaris",
+     "right": "Scharniergelenk"
+    },
+    {
+     "left": "Art. humeroradialis",
+     "right": "Kugelgelenk"
+    },
+    {
+     "left": "Art. radioulnaris proximalis",
+     "right": "Rad-Dreh-Gelenk (Zapfengelenk)"
+    }
+   ],
+   "distractors": [
+    "Sattelgelenk",
+    "Eigelenk"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-gelenkflaechen",
+   "type": "matching",
+   "question": "Ordne den Teilgelenken der Art. cubiti ihre Gelenkflächen zu.",
+   "pairs": [
+    {
+     "left": "Art. humeroulnaris",
+     "right": "Trochlea humeri und Incisura trochlearis"
+    },
+    {
+     "left": "Art. humeroradialis",
+     "right": "Capitulum humeri und Fovea des Caput radii"
+    },
+    {
+     "left": "Art. radioulnaris proximalis",
+     "right": "Circumferentia articularis des Caput radii und Incisura radialis ulnae mit Lig. anulare radii"
+    }
+   ],
+   "distractors": [
+    "Capitulum humeri und Incisura trochlearis"
+   ],
+   "image": "images/cubiti-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-teilgelenk-bewegung",
+   "type": "matching",
+   "question": "Ordne den Teilgelenken der Art. cubiti ihre Bewegungen zu.",
+   "pairs": [
+    {
+     "left": "Art. humeroulnaris",
+     "right": "nur Flexion und Extension"
+    },
+    {
+     "left": "Art. humeroradialis",
+     "right": "Flexion und Extension sowie Rotation für Pronation und Supination"
+    },
+    {
+     "left": "Art. radioulnaris proximalis",
+     "right": "nur Rotation für Pronation und Supination"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-hauptgelenk",
+   "type": "single",
+   "question": "Welches Teilgelenk ist das knochengeführte Hauptgelenk der Art. cubiti?",
+   "options": [
+    {
+     "text": "Art. humeroulnaris",
+     "correct": true
+    },
+    {
+     "text": "Art. humeroradialis"
+    },
+    {
+     "text": "Art. radioulnaris proximalis"
+    },
+    {
+     "text": "Art. radioulnaris distalis"
+    }
+   ],
+   "explanation": "Die Incisura trochlearis umgreift die Trochlea humeri wie eine Zange. Das lässt nur Flexion und Extension zu.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-humeroradialis-zweiachsig",
+   "type": "single",
+   "question": "Die Art. humeroradialis ist der Form nach ein Kugelgelenk. Warum ist sie funktionell nur zweiachsig?",
+   "options": [
+    {
+     "text": "Weil die Membrana interossea antebrachii den Radius an die Ulna bindet",
+     "correct": true
+    },
+    {
+     "text": "Weil das Lig. coracohumerale die dritte Achse sperrt"
+    },
+    {
+     "text": "Weil das Capitulum humeri zylindrisch ist"
+    },
+    {
+     "text": "Weil der M. biceps brachii die Abduktion verhindert"
+    }
+   ],
+   "explanation": "Der Radius kann der Ulna nur folgen (Flexion/Extension) oder sich um sie drehen (Pronation/Supination). Eine Abduktion oder Adduktion ist nicht möglich.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-pro-sup-teilgelenke",
+   "type": "multiple",
+   "question": "In welchen Teilgelenken der Art. cubiti findet die Rotation für Pronation und Supination statt?",
+   "options": [
+    {
+     "text": "Art. humeroradialis",
+     "correct": true
+    },
+    {
+     "text": "Art. radioulnaris proximalis",
+     "correct": true
+    },
+    {
+     "text": "Art. humeroulnaris",
+     "explain": "Sie ist ein reines Scharniergelenk."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-flex-ext-teilgelenke",
+   "type": "single",
+   "question": "In welchen Teilgelenken der Art. cubiti finden Flexion und Extension statt?",
+   "options": [
+    {
+     "text": "Art. humeroulnaris und Art. humeroradialis",
+     "correct": true
+    },
+    {
+     "text": "Nur Art. humeroulnaris"
+    },
+    {
+     "text": "Art. humeroradialis und Art. radioulnaris proximalis"
+    },
+    {
+     "text": "In allen drei Teilgelenken"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-fossae",
+   "type": "matching",
+   "question": "Der distale Humerus trägt drei Gruben. Welcher Knochenteil taucht bei welcher Bewegung ein?",
+   "pairs": [
+    {
+     "left": "Fossa olecrani",
+     "right": "Olecranon bei Extension"
+    },
+    {
+     "left": "Fossa coronoidea",
+     "right": "Proc. coronoideus bei Flexion"
+    },
+    {
+     "left": "Fossa radialis",
+     "right": "Caput radii bei Flexion"
+    }
+   ],
+   "image": "images/cubiti-ventral.jpg",
+   "explanation": "Die Fossa olecrani liegt dorsal, die Fossae coronoidea und radialis liegen ventral. Die Gelenkkapsel ist am Humerus proximal der Fossae befestigt, sie liegen also intrakapsulär.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-sulcus-n-ulnaris",
+   "type": "single",
+   "question": "Wo liegt der Sulcus nervi ulnaris?",
+   "options": [
+    {
+     "text": "Dorsal am Epicondylus medialis humeri",
+     "correct": true
+    },
+    {
+     "text": "Ventral am Epicondylus lateralis humeri"
+    },
+    {
+     "text": "Am Collum radii"
+    },
+    {
+     "text": "An der Tuberositas ulnae"
+    }
+   ],
+   "image": "images/cubiti-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-ventral-1",
+   "type": "image",
+   "question": "Art. cubiti von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.9,
+     "y": 13.6,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 77.9,
+     "y": 37.9,
+     "answer": "Fossa coronoidea"
+    },
+    {
+     "n": 3,
+     "x": 77.7,
+     "y": 44.9,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 4,
+     "x": 77.6,
+     "y": 57.1,
+     "answer": "Proc. coronoideus"
+    },
+    {
+     "n": 5,
+     "x": 77.7,
+     "y": 64.7,
+     "answer": "Sulcus capitulotrochlearis"
+    },
+    {
+     "n": 6,
+     "x": 16.9,
+     "y": 90.5,
+     "answer": "Radius"
+    }
+   ],
+   "distractors": [
+    "Fossa olecrani",
+    "Olecranon",
+    "Crista supracondylaris medialis"
+   ],
+   "image": "images/cubiti-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-ventral-2",
+   "type": "image",
+   "question": "Art. cubiti von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.6,
+     "y": 27.4,
+     "answer": "Crista supracondylaris medialis"
+    },
+    {
+     "n": 2,
+     "x": 20.6,
+     "y": 39.6,
+     "answer": "Fossa radialis"
+    },
+    {
+     "n": 3,
+     "x": 20.6,
+     "y": 51.6,
+     "answer": "Capitulum humeri"
+    },
+    {
+     "n": 4,
+     "x": 20.6,
+     "y": 59.1,
+     "answer": "Caput radii"
+    },
+    {
+     "n": 5,
+     "x": 60.2,
+     "y": 75.9,
+     "answer": "Tuberositas ulnae"
+    },
+    {
+     "n": 6,
+     "x": 60.2,
+     "y": 90.5,
+     "answer": "Ulna"
+    }
+   ],
+   "distractors": [
+    "Fossa olecrani",
+    "Olecranon",
+    "Crista supracondylaris lateralis"
+   ],
+   "image": "images/cubiti-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-ventral-3",
+   "type": "image",
+   "question": "Art. cubiti von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.6,
+     "y": 29.7,
+     "answer": "Crista supracondylaris lateralis"
+    },
+    {
+     "n": 2,
+     "x": 21.0,
+     "y": 43.3,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 3,
+     "x": 77.6,
+     "y": 52.5,
+     "answer": "Trochlea humeri"
+    },
+    {
+     "n": 4,
+     "x": 20.6,
+     "y": 64.0,
+     "answer": "Collum radii"
+    },
+    {
+     "n": 5,
+     "x": 20.4,
+     "y": 76.8,
+     "answer": "Tuberositas radii"
+    }
+   ],
+   "distractors": [
+    "Fossa olecrani",
+    "Olecranon",
+    "Fossa coronoidea"
+   ],
+   "image": "images/cubiti-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-dorsal-1",
+   "type": "image",
+   "question": "Art. cubiti von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.9,
+     "y": 13.6,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 76.6,
+     "y": 38.1,
+     "answer": "Crista supracondylaris lateralis"
+    },
+    {
+     "n": 3,
+     "x": 76.7,
+     "y": 48.4,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 4,
+     "x": 20.1,
+     "y": 63.2,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 5,
+     "x": 36.1,
+     "y": 90.6,
+     "answer": "Ulna"
+    }
+   ],
+   "distractors": [
+    "Fossa coronoidea",
+    "Capitulum humeri",
+    "Margo lateralis"
+   ],
+   "image": "images/cubiti-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-dorsal-2",
+   "type": "image",
+   "question": "Art. cubiti von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.9,
+     "y": 21.0,
+     "answer": "Margo lateralis"
+    },
+    {
+     "n": 2,
+     "x": 20.8,
+     "y": 43.7,
+     "answer": "Fossa olecrani"
+    },
+    {
+     "n": 3,
+     "x": 20.6,
+     "y": 55.9,
+     "answer": "Sulcus nervi ulnaris"
+    },
+    {
+     "n": 4,
+     "x": 76.7,
+     "y": 67.3,
+     "answer": "Crista m. supinatoris"
+    }
+   ],
+   "distractors": [
+    "Fossa coronoidea",
+    "Capitulum humeri",
+    "Crista supracondylaris medialis"
+   ],
+   "image": "images/cubiti-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-dorsal-3",
+   "type": "image",
+   "question": "Art. cubiti von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.3,
+     "y": 33.9,
+     "answer": "Crista supracondylaris medialis"
+    },
+    {
+     "n": 2,
+     "x": 20.3,
+     "y": 48.4,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 3,
+     "x": 76.4,
+     "y": 57.2,
+     "answer": "Caput radii, Circumferentia articularis"
+    },
+    {
+     "n": 4,
+     "x": 76.2,
+     "y": 78.0,
+     "answer": "Radius"
+    }
+   ],
+   "distractors": [
+    "Fossa coronoidea",
+    "Capitulum humeri",
+    "Crista supracondylaris lateralis"
+   ],
+   "image": "images/cubiti-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-lateral-1",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von lateral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.0,
+     "y": 18.0,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 16.8,
+     "y": 41.4,
+     "answer": "Crista supracondylaris lateralis"
+    },
+    {
+     "n": 3,
+     "x": 65.5,
+     "y": 46.0,
+     "answer": "Crista m. supinatoris"
+    },
+    {
+     "n": 4,
+     "x": 16.9,
+     "y": 67.8,
+     "answer": "Capitulum humeri"
+    },
+    {
+     "n": 5,
+     "x": 26.5,
+     "y": 89.1,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 6,
+     "x": 43.6,
+     "y": 89.3,
+     "answer": "Art. radioulnaris proximalis"
+    }
+   ],
+   "distractors": [
+    "Trochlea humeri",
+    "Epicondylus medialis",
+    "Caput radii"
+   ],
+   "image": "images/cubiti-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-lateral-2",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von lateral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.2,
+     "y": 36.3,
+     "answer": "Caput radii"
+    },
+    {
+     "n": 2,
+     "x": 48.9,
+     "y": 46.0,
+     "answer": "Art. humeroradialis"
+    },
+    {
+     "n": 3,
+     "x": 16.8,
+     "y": 58.4,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 4,
+     "x": 16.9,
+     "y": 77.4,
+     "answer": "Art. humeroulnaris"
+    },
+    {
+     "n": 5,
+     "x": 60.3,
+     "y": 89.1,
+     "answer": "Ulna"
+    },
+    {
+     "n": 6,
+     "x": 71.5,
+     "y": 89.3,
+     "answer": "Radius"
+    }
+   ],
+   "distractors": [
+    "Trochlea humeri",
+    "Epicondylus medialis",
+    "Crista supracondylaris lateralis"
+   ],
+   "image": "images/cubiti-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-medial-1",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von medial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.5,
+     "y": 18.8,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 76.9,
+     "y": 42.0,
+     "answer": "Crista supracondylaris medialis"
+    },
+    {
+     "n": 3,
+     "x": 30.1,
+     "y": 46.7,
+     "answer": "Tuberositas radii"
+    },
+    {
+     "n": 4,
+     "x": 76.9,
+     "y": 65.0,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 5,
+     "x": 17.3,
+     "y": 89.0,
+     "answer": "Ulna"
+    },
+    {
+     "n": 6,
+     "x": 33.3,
+     "y": 89.2,
+     "answer": "Tuberculum sublimius"
+    }
+   ],
+   "distractors": [
+    "Epicondylus lateralis",
+    "Fossa olecrani",
+    "Caput radii"
+   ],
+   "image": "images/cubiti-medial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-medial-2",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von medial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.4,
+     "y": 41.9,
+     "answer": "Caput radii"
+    },
+    {
+     "n": 2,
+     "x": 12.4,
+     "y": 46.5,
+     "answer": "Radius"
+    },
+    {
+     "n": 3,
+     "x": 76.9,
+     "y": 55.3,
+     "answer": "Capitulum humeri"
+    },
+    {
+     "n": 4,
+     "x": 76.7,
+     "y": 74.8,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 5,
+     "x": 65.0,
+     "y": 89.0,
+     "answer": "Trochlea humeri"
+    },
+    {
+     "n": 6,
+     "x": 49.5,
+     "y": 89.4,
+     "answer": "Proc. coronoideus"
+    }
+   ],
+   "distractors": [
+    "Epicondylus lateralis",
+    "Fossa olecrani",
+    "Crista supracondylaris medialis"
+   ],
+   "image": "images/cubiti-medial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-radioulnar-prox-1",
+   "type": "image",
+   "question": "Proximale Gelenkflächen von Radius und Ulna, Ansicht von proximal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.0,
+     "y": 17.9,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 2,
+     "x": 32.2,
+     "y": 27.3,
+     "answer": "Fovea articularis"
+    },
+    {
+     "n": 3,
+     "x": 22.2,
+     "y": 85.0,
+     "answer": "Lig. anulare radii"
+    },
+    {
+     "n": 4,
+     "x": 64.2,
+     "y": 85.2,
+     "answer": "Proc. coronoideus"
+    }
+   ],
+   "distractors": [
+    "Capitulum humeri",
+    "Incisura radialis ulnae",
+    "Caput radii, Lunula obliqua"
+   ],
+   "image": "images/radioulnaris-prox-aufsicht.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-bild-radioulnar-prox-2",
+   "type": "image",
+   "question": "Proximale Gelenkflächen von Radius und Ulna, Ansicht von proximal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.4,
+     "y": 27.3,
+     "answer": "Caput radii, Lunula obliqua"
+    },
+    {
+     "n": 2,
+     "x": 82.4,
+     "y": 39.6,
+     "answer": "Incisura trochlearis"
+    },
+    {
+     "n": 3,
+     "x": 45.3,
+     "y": 85.2,
+     "answer": "Art. radioulnaris proximalis"
+    },
+    {
+     "n": 4,
+     "x": 85.3,
+     "y": 85.2,
+     "answer": "Tuberculum sublimius"
+    }
+   ],
+   "distractors": [
+    "Capitulum humeri",
+    "Incisura radialis ulnae",
+    "Fovea articularis"
+   ],
+   "image": "images/radioulnaris-prox-aufsicht.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 41"
+  },
+  {
+   "id": "a3e-kapsel",
+   "type": "multiple",
+   "question": "Welche Aussagen zur Capsula articularis der Art. cubiti treffen zu?",
+   "options": [
+    {
+     "text": "Sie umhüllt alle drei Teilgelenke",
+     "correct": true
+    },
+    {
+     "text": "Am Humerus ist sie proximal der Fossae fixiert",
+     "correct": true
+    },
+    {
+     "text": "An der Ulna ist sie nahe der Knochen-Knorpel-Grenze, am Proc. coronoideus und am Olecranon fixiert",
+     "correct": true
+    },
+    {
+     "text": "Am Radius zieht sie weit um die überknorpelten Gelenkflächen des Caput radii",
+     "correct": true
+    },
+    {
+     "text": "Jedes Teilgelenk besitzt eine eigene Gelenkkapsel"
+    },
+    {
+     "text": "Sie ist am Radius an der Tuberositas radii fixiert"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-recessus-sacciformis",
+   "type": "single",
+   "question": "Was ist der **Recessus sacciformis**?",
+   "options": [
+    {
+     "text": "Eine Reservefalte der Gelenkkapsel, die bis zum Collum radii reicht",
+     "correct": true
+    },
+    {
+     "text": "Eine Bursa zwischen Olecranon und Subcutis"
+    },
+    {
+     "text": "Eine Grube am distalen Humerus"
+    },
+    {
+     "text": "Ein Band zwischen Radius und Ulna"
+    }
+   ],
+   "image": "images/cubiti-baender-lateral.jpg",
+   "explanation": "Die schlaffe Kapselaussackung unter dem Lig. anulare radii erlaubt dem Radius die Drehung bei Pronation und Supination.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-kollateralbaender",
+   "type": "matching",
+   "question": "Ordne die Kollateralbänder der Art. cubiti ihrer Seite zu.",
+   "pairs": [
+    {
+     "left": "Lig. collaterale ulnare",
+     "right": "medial"
+    },
+    {
+     "left": "Lig. collaterale radiale",
+     "right": "lateral"
+    }
+   ],
+   "distractors": [
+    "dorsal",
+    "ventral"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-lig-anulare",
+   "type": "single",
+   "question": "Was trifft auf das **Lig. anulare radii** zu?",
+   "options": [
+    {
+     "text": "Es ist an der Innenseite überknorpelt, an der Incisura radialis der Ulna fixiert und umläuft das Radiusköpfchen",
+     "correct": true
+    },
+    {
+     "text": "Es zieht vom Epicondylus lateralis zum Collum radii und ist dort am Radius fixiert"
+    },
+    {
+     "text": "Es verbindet die Corpora von Radius und Ulna als Membran"
+    },
+    {
+     "text": "Es spannt sich über den Sulcus nervi ulnaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-radiale-einstrahlung",
+   "type": "single",
+   "question": "Warum setzt das Lig. collaterale radiale nicht am Radius an, sondern strahlt in das Lig. anulare radii ein?",
+   "options": [
+    {
+     "text": "Damit Pronation und Supination nicht behindert werden",
+     "correct": true
+    },
+    {
+     "text": "Damit die Flexion nicht behindert wird"
+    },
+    {
+     "text": "Weil der Radius keinen Periostüberzug besitzt"
+    },
+    {
+     "text": "Damit der N. radialis nicht eingeklemmt wird"
+    }
+   ],
+   "explanation": "Der Radius muss sich im Ring des Lig. anulare frei drehen können. Ein Band, das direkt am Radius ansetzt, würde sich bei jeder Umwendbewegung aufwickeln.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-kapselspanner",
+   "type": "matching",
+   "question": "Welche Muskeln spannen die Gelenkkapsel der Art. cubiti?",
+   "pairs": [
+    {
+     "left": "Dorsal",
+     "right": "M. triceps brachii"
+    },
+    {
+     "left": "Ventral",
+     "right": "M. brachialis"
+    }
+   ],
+   "distractors": [
+    "M. biceps brachii",
+    "M. brachioradialis"
+   ],
+   "explanation": "Auch der M. anconeus spannt die Kapsel und verhindert ihre Einklemmung.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-ulnare-anteile",
+   "type": "multiple",
+   "question": "Welche Anteile hat das Lig. collaterale ulnare?",
+   "options": [
+    {
+     "text": "Pars anterior",
+     "correct": true
+    },
+    {
+     "text": "Pars posterior",
+     "correct": true
+    },
+    {
+     "text": "Pars transversa",
+     "correct": true
+    },
+    {
+     "text": "Pars anularis"
+    },
+    {
+     "text": "Pars obliqua"
+    }
+   ],
+   "image": "images/cubiti-baender-medial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bursa-olecrani-lage",
+   "type": "single",
+   "question": "Wo liegt die **Bursa olecrani**?",
+   "options": [
+    {
+     "text": "Zwischen Olecranon und Subcutis",
+     "correct": true
+    },
+    {
+     "text": "Zwischen Olecranon und Fossa olecrani"
+    },
+    {
+     "text": "Zwischen Caput radii und Lig. anulare radii"
+    },
+    {
+     "text": "Zwischen M. triceps brachii und Humerus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bursa-olecrani",
+   "type": "multiple",
+   "question": "Welche Aussagen zur Bursa olecrani treffen zu?",
+   "options": [
+    {
+     "text": "Sie verbessert die Verschieblichkeit der Haut bei Flexion und Extension",
+     "correct": true
+    },
+    {
+     "text": "Sie kommuniziert nicht mit der Gelenkhöhle",
+     "correct": true
+    },
+    {
+     "text": "Sie ist eine Reservefalte der Gelenkkapsel"
+    },
+    {
+     "text": "Sie umgibt die Sehne des M. biceps brachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bursitis",
+   "type": "single",
+   "question": "Wodurch entsteht typischerweise die Bursitis olecrani („Studentenellenbogen“)?",
+   "options": [
+    {
+     "text": "Durch mechanische Dauerbelastung beim Abstützen auf den Ellenbogen",
+     "correct": true
+    },
+    {
+     "text": "Durch Überstreckung der Art. cubiti"
+    },
+    {
+     "text": "Durch eine Kompression des N. ulnaris"
+    },
+    {
+     "text": "Durch einen Riss des Lig. anulare radii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-kapsel-ventral-1",
+   "type": "image",
+   "question": "Art. cubiti von ventral mit Kapsel und Bändern: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.2,
+     "y": 13.7,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 22.3,
+     "y": 36.3,
+     "answer": "Capsula articularis"
+    },
+    {
+     "n": 3,
+     "x": 21.0,
+     "y": 52.5,
+     "answer": "Lig. collaterale radiale"
+    },
+    {
+     "n": 4,
+     "x": 20.6,
+     "y": 60.6,
+     "answer": "Lig. anulare radii"
+    },
+    {
+     "n": 5,
+     "x": 19.9,
+     "y": 81.3,
+     "answer": "Tuberositas radii"
+    },
+    {
+     "n": 6,
+     "x": 16.0,
+     "y": 94.1,
+     "answer": "Radius"
+    }
+   ],
+   "distractors": [
+    "Lig. collaterale ulnare, Pars transversa",
+    "Recessus sacciformis",
+    "Epicondylus medialis"
+   ],
+   "image": "images/cubiti-kapsel-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-kapsel-ventral-2",
+   "type": "image",
+   "question": "Art. cubiti von ventral mit Kapsel und Bändern: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.6,
+     "y": 33.7,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 2,
+     "x": 21.2,
+     "y": 44.3,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 3,
+     "x": 80.1,
+     "y": 55.2,
+     "answer": "Lig. collaterale ulnare"
+    },
+    {
+     "n": 4,
+     "x": 69.1,
+     "y": 72.2,
+     "answer": "Lig. collaterale accessorium"
+    },
+    {
+     "n": 5,
+     "x": 62.0,
+     "y": 82.9,
+     "answer": "Tuberositas ulnae"
+    },
+    {
+     "n": 6,
+     "x": 58.9,
+     "y": 94.2,
+     "answer": "Ulna"
+    }
+   ],
+   "distractors": [
+    "Lig. collaterale ulnare, Pars transversa",
+    "Recessus sacciformis",
+    "Capsula articularis"
+   ],
+   "image": "images/cubiti-kapsel-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-kapsel-dorsal-1",
+   "type": "image",
+   "question": "Art. cubiti von dorsal mit Kapsel und Bändern: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.7,
+     "y": 16.0,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 17.4,
+     "y": 52.0,
+     "answer": "Fossa olecrani"
+    },
+    {
+     "n": 3,
+     "x": 15.0,
+     "y": 60.6,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 4,
+     "x": 20.8,
+     "y": 76.3,
+     "answer": "Sulcus nervi ulnaris"
+    },
+    {
+     "n": 5,
+     "x": 49.4,
+     "y": 93.5,
+     "answer": "Olecranon"
+    }
+   ],
+   "distractors": [
+    "Lig. anulare radii",
+    "Fossa coronoidea",
+    "Crista supracondylaris lateralis"
+   ],
+   "image": "images/cubiti-kapsel-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-kapsel-dorsal-2",
+   "type": "image",
+   "question": "Art. cubiti von dorsal mit Kapsel und Bändern: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.7,
+     "y": 44.7,
+     "answer": "Crista supracondylaris lateralis"
+    },
+    {
+     "n": 2,
+     "x": 82.3,
+     "y": 59.9,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 3,
+     "x": 79.6,
+     "y": 71.1,
+     "answer": "Lig. collaterale radiale"
+    },
+    {
+     "n": 4,
+     "x": 31.9,
+     "y": 90.0,
+     "answer": "Lig. collaterale ulnare"
+    }
+   ],
+   "distractors": [
+    "Lig. anulare radii",
+    "Fossa coronoidea",
+    "Fossa olecrani"
+   ],
+   "image": "images/cubiti-kapsel-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-baender-medial-1",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von medial, Bandapparat: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.4,
+     "y": 27.4,
+     "answer": "Tuberositas radii"
+    },
+    {
+     "n": 2,
+     "x": 47.6,
+     "y": 32.4,
+     "answer": "Lig. anulare radii"
+    },
+    {
+     "n": 3,
+     "x": 78.2,
+     "y": 54.7,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 4,
+     "x": 78.2,
+     "y": 80.6,
+     "answer": "Lig. collaterale ulnare, Pars transversa"
+    },
+    {
+     "n": 5,
+     "x": 30.2,
+     "y": 90.4,
+     "answer": "Tuberculum sublimius"
+    },
+    {
+     "n": 6,
+     "x": 62.5,
+     "y": 90.4,
+     "answer": "Olecranon"
+    }
+   ],
+   "distractors": [
+    "Lig. collaterale radiale",
+    "Epicondylus lateralis",
+    "Radius"
+   ],
+   "image": "images/cubiti-baender-medial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-baender-medial-2",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von medial, Bandapparat: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.5,
+     "y": 32.4,
+     "answer": "Radius"
+    },
+    {
+     "n": 2,
+     "x": 78.5,
+     "y": 41.3,
+     "answer": "Lig. collaterale ulnare, Pars anterior"
+    },
+    {
+     "n": 3,
+     "x": 78.4,
+     "y": 66.5,
+     "answer": "Lig. collaterale ulnare, Pars posterior"
+    },
+    {
+     "n": 4,
+     "x": 17.6,
+     "y": 90.4,
+     "answer": "Ulna"
+    },
+    {
+     "n": 5,
+     "x": 46.4,
+     "y": 90.4,
+     "answer": "Proc. coronoideus"
+    }
+   ],
+   "distractors": [
+    "Lig. collaterale radiale",
+    "Epicondylus lateralis",
+    "Lig. anulare radii"
+   ],
+   "image": "images/cubiti-baender-medial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-baender-lateral-1",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von lateral, Bandapparat: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.3,
+     "y": 7.7,
+     "answer": "Crista supracondylaris lateralis"
+    },
+    {
+     "n": 2,
+     "x": 75.9,
+     "y": 37.5,
+     "answer": "Radius"
+    },
+    {
+     "n": 3,
+     "x": 31.5,
+     "y": 89.8,
+     "answer": "Lig. collaterale radiale"
+    },
+    {
+     "n": 4,
+     "x": 66.4,
+     "y": 90.0,
+     "answer": "Collum radii"
+    },
+    {
+     "n": 5,
+     "x": 11.7,
+     "y": 90.4,
+     "answer": "Olecranon"
+    }
+   ],
+   "distractors": [
+    "Lig. collaterale ulnare",
+    "Epicondylus medialis",
+    "Epicondylus lateralis"
+   ],
+   "image": "images/cubiti-baender-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-bild-baender-lateral-2",
+   "type": "image",
+   "question": "Art. cubiti in 90° Flexion von lateral, Bandapparat: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 32.1,
+     "y": 30.5,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 2,
+     "x": 48.5,
+     "y": 38.8,
+     "answer": "Recessus sacciformis"
+    },
+    {
+     "n": 3,
+     "x": 84.3,
+     "y": 89.8,
+     "answer": "Ulna"
+    },
+    {
+     "n": 4,
+     "x": 49.6,
+     "y": 90.2,
+     "answer": "Lig. anulare radii"
+    }
+   ],
+   "distractors": [
+    "Lig. collaterale ulnare",
+    "Epicondylus medialis",
+    "Radius"
+   ],
+   "image": "images/cubiti-baender-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 42"
+  },
+  {
+   "id": "a3e-drehung-prinzip",
+   "type": "single",
+   "question": "Was geschieht bei den Umwendbewegungen des Antebrachium?",
+   "options": [
+    {
+     "text": "Das distale Radiusende bewegt sich um das distale Ende der Ulna",
+     "correct": true
+    },
+    {
+     "text": "Das distale Ende der Ulna bewegt sich um das distale Radiusende"
+    },
+    {
+     "text": "Radius und Ulna drehen sich gemeinsam um den Humerus"
+    },
+    {
+     "text": "Die Hand dreht sich in der Art. radiocarpalis um das Antebrachium"
+    }
+   ],
+   "explanation": "Dadurch wird die Palma manus von ventral nach dorsal und umgekehrt verlagert. Die Ulna bleibt über die Art. humeroulnaris fest am Humerus geführt.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-stellungen",
+   "type": "matching",
+   "question": "Ordne den Stellungen des Antebrachium die Lage von Radius und Palma manus zu.",
+   "pairs": [
+    {
+     "left": "Semipronationsstellung",
+     "right": "Palma manus schaut nach medial, Radius liegt ventral der Ulna"
+    },
+    {
+     "left": "Pronationsstellung",
+     "right": "Palma manus schaut nach dorsal, Radius überkreuzt ventral die Ulna"
+    },
+    {
+     "left": "Supinationsstellung",
+     "right": "Palma manus schaut nach ventral, Radius liegt lateral der Ulna"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-neutral-null",
+   "type": "single",
+   "question": "Welche Stellung des Antebrachium ist die Neutral-Null-Stellung (0°)?",
+   "options": [
+    {
+     "text": "Semipronationsstellung",
+     "correct": true
+    },
+    {
+     "text": "Supinationsstellung",
+     "explain": "Sie entspricht der anatomischen Normalposition, ist aber nicht die Neutral-Null-Stellung."
+    },
+    {
+     "text": "Pronationsstellung"
+    },
+    {
+     "text": "90° Flexion in der Art. cubiti"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-normalposition",
+   "type": "single",
+   "question": "In welcher Stellung befindet sich das Antebrachium in der anatomischen Normalposition?",
+   "options": [
+    {
+     "text": "Supinationsstellung",
+     "correct": true
+    },
+    {
+     "text": "Pronationsstellung"
+    },
+    {
+     "text": "Semipronationsstellung"
+    },
+    {
+     "text": "Maximale Flexion"
+    }
+   ],
+   "explanation": "Radius und Ulna liegen dann parallel nebeneinander, der Radius lateral.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-pro-sup-definition",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Pronation",
+     "right": "Einwärtsdrehung mit der Daumenseite nach medial"
+    },
+    {
+     "left": "Supination",
+     "right": "Auswärtsdrehung mit der Daumenseite nach lateral"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-merkspruch",
+   "type": "matching",
+   "question": "In welcher Stellung des Antebrachium führt man die Tätigkeit aus?",
+   "pairs": [
+    {
+     "left": "Brot schneiden",
+     "right": "Pronationsstellung"
+    },
+    {
+     "left": "Suppe löffeln",
+     "right": "Supinationsstellung"
+    }
+   ],
+   "distractors": [
+    "Semipronationsstellung"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-bild-drehung",
+   "type": "matching",
+   "question": "Welche Stellung des Antebrachium zeigt die jeweilige Teilabbildung?",
+   "pairs": [
+    {
+     "left": "a",
+     "right": "Supinationsstellung"
+    },
+    {
+     "left": "b",
+     "right": "Pronationsstellung"
+    }
+   ],
+   "distractors": [
+    "Semipronationsstellung"
+   ],
+   "image": "images/unterarm-drehung.jpg",
+   "explanation": "In a liegen Radius und Ulna parallel, in b überkreuzt der Radius die Ulna.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-umfang",
+   "type": "single",
+   "question": "Wie groß ist der Umfang von Pronation und Supination aus der Neutral-Null-Stellung jeweils etwa?",
+   "options": [
+    {
+     "text": "90°",
+     "correct": true
+    },
+    {
+     "text": "30°"
+    },
+    {
+     "text": "45°"
+    },
+    {
+     "text": "180°"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-funktionelle-einheit",
+   "type": "multiple",
+   "question": "Welche Verbindungen ermöglichen als funktionelle Einheit die Umwendbewegungen des Antebrachium?",
+   "options": [
+    {
+     "text": "Syndesmosis radioulnaris",
+     "correct": true
+    },
+    {
+     "text": "Art. radioulnaris proximalis",
+     "correct": true
+    },
+    {
+     "text": "Art. radioulnaris distalis",
+     "correct": true
+    },
+    {
+     "text": "Art. humeroulnaris"
+    },
+    {
+     "text": "Art. mediocarpalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-bild-drehung-strukturen",
+   "type": "image",
+   "question": "Antebrachium in Supinationsstellung: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.8,
+     "y": 17.9,
+     "answer": "Caput radii"
+    },
+    {
+     "n": 2,
+     "x": 39.9,
+     "y": 29.4,
+     "answer": "Bewegungsachse"
+    },
+    {
+     "n": 3,
+     "x": 36.9,
+     "y": 45.3,
+     "answer": "Proc. styloideus ulnae"
+    }
+   ],
+   "distractors": [
+    "Caput ulnae",
+    "Proc. styloideus radii"
+   ],
+   "image": "images/unterarm-drehung.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 52"
+  },
+  {
+   "id": "a3e-syndesmosis",
+   "type": "single",
+   "question": "Was ist die **Syndesmosis radioulnaris**?",
+   "options": [
+    {
+     "text": "Die bindegewebige Membran zwischen Radius und Ulna (Membrana interossea antebrachii)",
+     "correct": true
+    },
+    {
+     "text": "Das Zapfengelenk zwischen Caput radii und Ulna"
+    },
+    {
+     "text": "Der Discus zwischen Ulna und Handwurzel"
+    },
+    {
+     "text": "Die gemeinsame Gelenkkapsel der Art. cubiti"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-membrana-ansatz",
+   "type": "single",
+   "question": "Zwischen welchen Kanten spannt sich die Membrana interossea antebrachii aus?",
+   "options": [
+    {
+     "text": "Margo interosseus radii und Margo interosseus ulnae",
+     "correct": true
+    },
+    {
+     "text": "Margo anterior radii und Margo posterior ulnae"
+    },
+    {
+     "text": "Margo lateralis humeri und Margo interosseus radii"
+    },
+    {
+     "text": "Crista m. supinatoris und Tuberositas radii"
+    }
+   ],
+   "image": "images/unterarm-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-membrana-fasern",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern der Membrana interossea antebrachii überwiegend?",
+   "options": [
+    {
+     "text": "Schräg vom Radius nach medio-distal zur Ulna",
+     "correct": true
+    },
+    {
+     "text": "Schräg von der Ulna nach latero-distal zum Radius",
+     "explain": "So verläuft die Chorda obliqua."
+    },
+    {
+     "text": "Horizontal"
+    },
+    {
+     "text": "Longitudinal parallel zu den Knochen"
+    }
+   ],
+   "image": "images/unterarm-supiniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-membrana-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Membrana interossea antebrachii?",
+   "options": [
+    {
+     "text": "Sie verbindet und stabilisiert die Ossa antebrachii",
+     "correct": true
+    },
+    {
+     "text": "Sie dient als Ursprungsfläche von Muskeln des Antebrachium",
+     "correct": true
+    },
+    {
+     "text": "Sie ist die Bewegungsachse für Pronation und Supination"
+    },
+    {
+     "text": "Sie umschließt als Ring das Caput radii"
+    }
+   ],
+   "explanation": "Zusammen mit der Fascia antebrachii grenzt sie außerdem die Muskellogen des Antebrachium ab.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-chorda-verlauf",
+   "type": "single",
+   "question": "Wie verläuft die **Chorda obliqua**?",
+   "options": [
+    {
+     "text": "Von der Ulna distal des Proc. coronoideus zum Radius distal der Tuberositas radii",
+     "correct": true
+    },
+    {
+     "text": "Vom Epicondylus medialis zum Proc. coronoideus"
+    },
+    {
+     "text": "Vom Caput ulnae zum Proc. styloideus radii"
+    },
+    {
+     "text": "Von der Incisura radialis ulnae um das Caput radii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-chorda-fasern",
+   "type": "single",
+   "question": "Wie verhalten sich die Fasern der Chorda obliqua zu denen der Membrana interossea antebrachii?",
+   "options": [
+    {
+     "text": "Sie verlaufen entgegengesetzt",
+     "correct": true
+    },
+    {
+     "text": "Sie verlaufen parallel"
+    },
+    {
+     "text": "Sie verlaufen senkrecht zur Längsachse des Antebrachium"
+    },
+    {
+     "text": "Sie bilden einen Ring um den Radius"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-chorda-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Chorda obliqua?",
+   "options": [
+    {
+     "text": "Sie begrenzt die Supination",
+     "correct": true
+    },
+    {
+     "text": "Sie verhindert die Parallelverschiebung der Ossa antebrachii",
+     "correct": true
+    },
+    {
+     "text": "Sie begrenzt die Pronation"
+    },
+    {
+     "text": "Sie begrenzt die Extension in der Art. cubiti"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-radioulnar-gelenke",
+   "type": "matching",
+   "question": "Ordne den beiden Radioulnargelenken ihre Gelenkflächen zu.",
+   "pairs": [
+    {
+     "left": "Art. radioulnaris proximalis",
+     "right": "Circumferentia articularis des Caput radii und Incisura radialis ulnae mit Lig. anulare radii"
+    },
+    {
+     "left": "Art. radioulnaris distalis",
+     "right": "Caput ulnae und Epiphysis distalis radii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 54"
+  },
+  {
+   "id": "a3e-radioulnar-typ",
+   "type": "matching",
+   "question": "Ordne den beiden Radioulnargelenken ihren Gelenktyp zu.",
+   "pairs": [
+    {
+     "left": "Art. radioulnaris proximalis",
+     "right": "Zapfengelenk"
+    },
+    {
+     "left": "Art. radioulnaris distalis",
+     "right": "Radgelenk"
+    }
+   ],
+   "distractors": [
+    "Scharniergelenk",
+    "Eigelenk"
+   ],
+   "explanation": "Proximal dreht sich der Radius als Zapfen im Ring aus Incisura radialis und Lig. anulare radii. Distal läuft der Radius wie ein Rad um das Caput ulnae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 54"
+  },
+  {
+   "id": "a3e-radioulnar-bewegung",
+   "type": "single",
+   "question": "Welche Bewegung findet in beiden Radioulnargelenken statt?",
+   "options": [
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Flexion und Extension"
+    },
+    {
+     "text": "Abduktion und Adduktion"
+    },
+    {
+     "text": "Translation in Längsrichtung"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 54"
+  },
+  {
+   "id": "a3e-achse",
+   "type": "single",
+   "question": "Wie verläuft die Bewegungsachse der Pronation und Supination?",
+   "options": [
+    {
+     "text": "Vom Capitulum humeri durch die Fovea capitis radii zum Proc. styloideus ulnae",
+     "correct": true
+    },
+    {
+     "text": "Von der Trochlea humeri durch das Olecranon zum Proc. styloideus radii"
+    },
+    {
+     "text": "Durch die Längsachse der Ulna"
+    },
+    {
+     "text": "Vom Epicondylus medialis zum Os pisiforme"
+    }
+   ],
+   "image": "images/unterarm-proniert.jpg",
+   "explanation": "Die Achse läuft schräg durch das Antebrachium: proximal durch das Radiusköpfchen, distal durch das Ulnaende. Deshalb dreht sich proximal das Radiusköpfchen auf der Stelle, distal schwenkt der Radius um die Ulna.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-achse-folgen",
+   "type": "matching",
+   "question": "Was geschieht bei der Umwendbewegung am proximalen und am distalen Ende des Radius?",
+   "pairs": [
+    {
+     "left": "Proximal",
+     "right": "Rotation des Radiusköpfchens auf der Stelle"
+    },
+    {
+     "left": "Distal",
+     "right": "Drehung des distalen Radiusendes um das distale Ende der Ulna"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-tfcc",
+   "type": "multiple",
+   "question": "Welche Strukturen bilden den **triangulären fibrokartilaginären Komplex**?",
+   "options": [
+    {
+     "text": "Discus ulnocarpalis",
+     "correct": true
+    },
+    {
+     "text": "Lig. radioulnare palmare",
+     "correct": true
+    },
+    {
+     "text": "Lig. radioulnare dorsale",
+     "correct": true
+    },
+    {
+     "text": "Lig. anulare radii"
+    },
+    {
+     "text": "Chorda obliqua"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-tfcc-funktion",
+   "type": "single",
+   "question": "Welche Aufgabe hat der trianguläre fibrokartilaginäre Komplex?",
+   "options": [
+    {
+     "text": "Stabilisierung und Sicherung der Ossa antebrachii am distalen Ende",
+     "correct": true
+    },
+    {
+     "text": "Begrenzung der Flexion in der Art. cubiti"
+    },
+    {
+     "text": "Führung der Sehne des M. biceps brachii"
+    },
+    {
+     "text": "Verstärkung der Membrana interossea am proximalen Ende"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-sicherung",
+   "type": "matching",
+   "question": "Welche Struktur sichert die Verbindung von Radius und Ulna an der jeweiligen Stelle?",
+   "pairs": [
+    {
+     "left": "Proximal",
+     "right": "Lig. anulare radii"
+    },
+    {
+     "left": "Mitte",
+     "right": "Membrana interossea antebrachii"
+    },
+    {
+     "left": "Distal",
+     "right": "Triangulärer fibrokartilaginärer Komplex"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-bild-querschnitt-1",
+   "type": "image",
+   "question": "Querschnitt durch Radius und Ulna: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.2,
+     "y": 15.0,
+     "answer": "Facies posterior"
+    },
+    {
+     "n": 2,
+     "x": 56.5,
+     "y": 20.4,
+     "answer": "Margo interosseus ulnae"
+    },
+    {
+     "n": 3,
+     "x": 38.6,
+     "y": 70.6,
+     "answer": "Radius"
+    },
+    {
+     "n": 4,
+     "x": 51.5,
+     "y": 78.8,
+     "answer": "Membrana interossea antebrachii"
+    },
+    {
+     "n": 5,
+     "x": 34.9,
+     "y": 83.6,
+     "answer": "Facies anterior"
+    },
+    {
+     "n": 6,
+     "x": 20.3,
+     "y": 91.1,
+     "answer": "Margo anterior"
+    }
+   ],
+   "distractors": [
+    "Margo posterior",
+    "Chorda obliqua",
+    "Margo interosseus radii"
+   ],
+   "image": "images/unterarm-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-bild-querschnitt-2",
+   "type": "image",
+   "question": "Querschnitt durch Radius und Ulna: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.7,
+     "y": 15.3,
+     "answer": "Facies posterior"
+    },
+    {
+     "n": 2,
+     "x": 41.8,
+     "y": 20.7,
+     "answer": "Margo interosseus radii"
+    },
+    {
+     "n": 3,
+     "x": 79.6,
+     "y": 76.8,
+     "answer": "Ulna"
+    },
+    {
+     "n": 4,
+     "x": 5.7,
+     "y": 83.6,
+     "answer": "Facies lateralis"
+    },
+    {
+     "n": 5,
+     "x": 90.8,
+     "y": 83.6,
+     "answer": "Facies medialis"
+    },
+    {
+     "n": 6,
+     "x": 68.1,
+     "y": 84.1,
+     "answer": "Facies anterior"
+    }
+   ],
+   "distractors": [
+    "Margo posterior",
+    "Chorda obliqua",
+    "Radius"
+   ],
+   "image": "images/unterarm-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-bild-supiniert-1",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.0,
+     "y": 2.9,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 2,
+     "x": 21.5,
+     "y": 15.1,
+     "answer": "Fovea articularis (Fovea capitis radii)"
+    },
+    {
+     "n": 3,
+     "x": 21.3,
+     "y": 27.2,
+     "answer": "Tuberositas radii"
+    },
+    {
+     "n": 4,
+     "x": 74.4,
+     "y": 46.8,
+     "answer": "Corpus ulnae"
+    },
+    {
+     "n": 5,
+     "x": 74.6,
+     "y": 88.2,
+     "answer": "Caput ulnae"
+    }
+   ],
+   "distractors": [
+    "Lig. radioulnare dorsale",
+    "Tuberculum dorsale",
+    "Incisura trochlearis"
+   ],
+   "image": "images/unterarm-supiniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-bild-supiniert-2",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.5,
+     "y": 9.9,
+     "answer": "Incisura trochlearis"
+    },
+    {
+     "n": 2,
+     "x": 83.2,
+     "y": 17.2,
+     "answer": "Lig. collaterale ulnare"
+    },
+    {
+     "n": 3,
+     "x": 74.4,
+     "y": 32.8,
+     "answer": "Chorda obliqua"
+    },
+    {
+     "n": 4,
+     "x": 74.3,
+     "y": 56.5,
+     "answer": "Margo interosseus"
+    },
+    {
+     "n": 5,
+     "x": 74.4,
+     "y": 92.2,
+     "answer": "Lig. radioulnare palmare"
+    }
+   ],
+   "distractors": [
+    "Lig. radioulnare dorsale",
+    "Tuberculum dorsale",
+    "Lig. collaterale radiale"
+   ],
+   "image": "images/unterarm-supiniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-bild-supiniert-3",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.9,
+     "y": 11.7,
+     "answer": "Lig. collaterale radiale"
+    },
+    {
+     "n": 2,
+     "x": 21.1,
+     "y": 21.5,
+     "answer": "Lig. anulare radii"
+    },
+    {
+     "n": 3,
+     "x": 74.4,
+     "y": 38.8,
+     "answer": "Pro-/Supinationsachse"
+    },
+    {
+     "n": 4,
+     "x": 21.5,
+     "y": 61.5,
+     "answer": "Margo interosseus"
+    },
+    {
+     "n": 5,
+     "x": 74.3,
+     "y": 94.2,
+     "answer": "Proc. styloideus ulnae"
+    }
+   ],
+   "distractors": [
+    "Lig. radioulnare dorsale",
+    "Tuberculum dorsale",
+    "Proc. coronoideus"
+   ],
+   "image": "images/unterarm-supiniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-bild-supiniert-4",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.7,
+     "y": 13.7,
+     "answer": "Proc. coronoideus"
+    },
+    {
+     "n": 2,
+     "x": 74.4,
+     "y": 26.4,
+     "answer": "Tuberositas ulnae"
+    },
+    {
+     "n": 3,
+     "x": 21.3,
+     "y": 46.8,
+     "answer": "Margo anterior"
+    },
+    {
+     "n": 4,
+     "x": 74.3,
+     "y": 67.3,
+     "answer": "Membrana interossea antebrachii"
+    },
+    {
+     "n": 5,
+     "x": 43.4,
+     "y": 96.4,
+     "answer": "Proc. styloideus radii"
+    }
+   ],
+   "distractors": [
+    "Lig. radioulnare dorsale",
+    "Tuberculum dorsale",
+    "Fovea articularis (Fovea capitis radii)"
+   ],
+   "image": "images/unterarm-supiniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 53"
+  },
+  {
+   "id": "a3e-bild-proniert-1",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.1,
+     "y": 3.0,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 2,
+     "x": 18.2,
+     "y": 18.7,
+     "answer": "Lig. anulare radii"
+    },
+    {
+     "n": 3,
+     "x": 29.9,
+     "y": 50.4,
+     "answer": "Margo interosseus"
+    },
+    {
+     "n": 4,
+     "x": 75.8,
+     "y": 74.3,
+     "answer": "Margo posterior"
+    },
+    {
+     "n": 5,
+     "x": 83.5,
+     "y": 89.5,
+     "answer": "Tuberculum dorsale"
+    }
+   ],
+   "distractors": [
+    "Chorda obliqua",
+    "Lig. radioulnare palmare",
+    "Pro-/Supinationsachse"
+   ],
+   "image": "images/unterarm-proniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 54"
+  },
+  {
+   "id": "a3e-bild-proniert-2",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 26.8,
+     "y": 4.4,
+     "answer": "Pro-/Supinationsachse"
+    },
+    {
+     "n": 2,
+     "x": 18.1,
+     "y": 21.3,
+     "answer": "Collum radii"
+    },
+    {
+     "n": 3,
+     "x": 76.2,
+     "y": 62.4,
+     "answer": "Margo interosseus"
+    },
+    {
+     "n": 4,
+     "x": 76.2,
+     "y": 78.4,
+     "answer": "Facies posterior"
+    },
+    {
+     "n": 5,
+     "x": 34.6,
+     "y": 91.7,
+     "answer": "Caput ulnae"
+    }
+   ],
+   "distractors": [
+    "Chorda obliqua",
+    "Lig. radioulnare palmare",
+    "Lig. collaterale radiale"
+   ],
+   "image": "images/unterarm-proniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 54"
+  },
+  {
+   "id": "a3e-bild-proniert-3",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.7,
+     "y": 10.1,
+     "answer": "Lig. collaterale radiale"
+    },
+    {
+     "n": 2,
+     "x": 61.5,
+     "y": 26.4,
+     "answer": "Tuberositas ulnae"
+    },
+    {
+     "n": 3,
+     "x": 34.6,
+     "y": 67.3,
+     "answer": "Membrana interossea antebrachii"
+    },
+    {
+     "n": 4,
+     "x": 83.5,
+     "y": 84.6,
+     "answer": "Art. radioulnaris distalis"
+    },
+    {
+     "n": 5,
+     "x": 34.6,
+     "y": 94.2,
+     "answer": "Proc. styloideus ulnae"
+    }
+   ],
+   "distractors": [
+    "Chorda obliqua",
+    "Lig. radioulnare palmare",
+    "Art. radioulnaris proximalis"
+   ],
+   "image": "images/unterarm-proniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 54"
+  },
+  {
+   "id": "a3e-bild-proniert-4",
+   "type": "image",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.7,
+     "y": 18.0,
+     "answer": "Art. radioulnaris proximalis"
+    },
+    {
+     "n": 2,
+     "x": 17.7,
+     "y": 27.2,
+     "answer": "Tuberositas radii"
+    },
+    {
+     "n": 3,
+     "x": 76.2,
+     "y": 70.3,
+     "answer": "Facies lateralis"
+    },
+    {
+     "n": 4,
+     "x": 34.3,
+     "y": 88.0,
+     "answer": "Lig. radioulnare dorsale"
+    },
+    {
+     "n": 5,
+     "x": 74.7,
+     "y": 96.2,
+     "answer": "Proc. styloideus radii"
+    }
+   ],
+   "distractors": [
+    "Chorda obliqua",
+    "Lig. radioulnare palmare",
+    "Lig. anulare radii"
+   ],
+   "image": "images/unterarm-proniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 54"
+  },
+  {
+   "id": "a3e-bild-distal-b-1",
+   "type": "image",
+   "question": "Art. radioulnaris distalis, Ansicht der distalen Gelenkflächen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.3,
+     "y": 6.9,
+     "answer": "Proc. styloideus radii"
+    },
+    {
+     "n": 2,
+     "x": 73.0,
+     "y": 27.4,
+     "answer": "Radius, Facies articularis carpalis"
+    },
+    {
+     "n": 3,
+     "x": 68.6,
+     "y": 62.4,
+     "answer": "Discus ulnocarpalis"
+    },
+    {
+     "n": 4,
+     "x": 64.0,
+     "y": 73.4,
+     "answer": "Lig. radioulnare dorsale"
+    },
+    {
+     "n": 5,
+     "x": 47.8,
+     "y": 88.6,
+     "answer": "Proc. styloideus ulnae"
+    }
+   ],
+   "distractors": [
+    "Os scaphoideum",
+    "Lig. anulare radii",
+    "Tuberculum dorsale"
+   ],
+   "image": "images/radioulnaris-distalis-b.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-bild-distal-b-2",
+   "type": "image",
+   "question": "Art. radioulnaris distalis, Ansicht der distalen Gelenkflächen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.0,
+     "y": 27.4,
+     "answer": "Tuberculum dorsale"
+    },
+    {
+     "n": 2,
+     "x": 72.4,
+     "y": 50.1,
+     "answer": "Lig. radioulnare palmare"
+    },
+    {
+     "n": 3,
+     "x": 31.5,
+     "y": 62.6,
+     "answer": "Caput ulnae"
+    },
+    {
+     "n": 4,
+     "x": 31.3,
+     "y": 74.2,
+     "answer": "Sehne des M. extensor carpi ulnaris"
+    }
+   ],
+   "distractors": [
+    "Os scaphoideum",
+    "Lig. anulare radii",
+    "Radius, Facies articularis carpalis"
+   ],
+   "image": "images/radioulnaris-distalis-b.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-bild-distal-proniert-1",
+   "type": "image",
+   "question": "Art. radioulnaris distalis in Pronation, Ansicht von distal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.9,
+     "y": 15.2,
+     "answer": "Tuberculum dorsale"
+    },
+    {
+     "n": 2,
+     "x": 90.3,
+     "y": 15.7,
+     "answer": "Proc. styloideus radii"
+    },
+    {
+     "n": 3,
+     "x": 20.1,
+     "y": 45.4,
+     "answer": "Discus ulnocarpalis"
+    },
+    {
+     "n": 4,
+     "x": 31.0,
+     "y": 85.6,
+     "answer": "Proc. styloideus ulnae"
+    },
+    {
+     "n": 5,
+     "x": 78.9,
+     "y": 85.8,
+     "answer": "Radius, Facies articularis carpalis"
+    }
+   ],
+   "distractors": [
+    "Os lunatum",
+    "Lig. anulare radii",
+    "Lig. radioulnare dorsale"
+   ],
+   "image": "images/radioulnaris-distalis-proniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-bild-distal-proniert-2",
+   "type": "image",
+   "question": "Art. radioulnaris distalis in Pronation, Ansicht von distal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.8,
+     "y": 15.7,
+     "answer": "Lig. radioulnare dorsale"
+    },
+    {
+     "n": 2,
+     "x": 26.5,
+     "y": 26.2,
+     "answer": "Caput ulnae"
+    },
+    {
+     "n": 3,
+     "x": 19.7,
+     "y": 64.1,
+     "answer": "Sehne des M. extensor carpi ulnaris"
+    },
+    {
+     "n": 4,
+     "x": 51.0,
+     "y": 85.8,
+     "answer": "Lig. radioulnare palmare"
+    }
+   ],
+   "distractors": [
+    "Os lunatum",
+    "Lig. anulare radii",
+    "Proc. styloideus radii"
+   ],
+   "image": "images/radioulnaris-distalis-proniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-bild-distal-supiniert-1",
+   "type": "image",
+   "question": "Art. radioulnaris distalis in Supination, Ansicht von distal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 55.4,
+     "y": 15.6,
+     "answer": "Discus ulnocarpalis"
+    },
+    {
+     "n": 2,
+     "x": 77.7,
+     "y": 44.6,
+     "answer": "Caput ulnae"
+    },
+    {
+     "n": 3,
+     "x": 16.4,
+     "y": 72.9,
+     "answer": "Proc. styloideus radii"
+    },
+    {
+     "n": 4,
+     "x": 33.3,
+     "y": 86.0,
+     "answer": "Tuberculum dorsale"
+    }
+   ],
+   "distractors": [
+    "Lig. radioulnare palmare",
+    "Lig. radioulnare dorsale",
+    "Radius, Facies articularis carpalis"
+   ],
+   "image": "images/radioulnaris-distalis-supiniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  },
+  {
+   "id": "a3e-bild-distal-supiniert-2",
+   "type": "image",
+   "question": "Art. radioulnaris distalis in Supination, Ansicht von distal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.8,
+     "y": 15.9,
+     "answer": "Radius, Facies articularis carpalis"
+    },
+    {
+     "n": 2,
+     "x": 77.2,
+     "y": 65.4,
+     "answer": "Proc. styloideus ulnae"
+    },
+    {
+     "n": 3,
+     "x": 57.5,
+     "y": 80.7,
+     "answer": "Sehne des M. extensor carpi ulnaris"
+    }
+   ],
+   "distractors": [
+    "Lig. radioulnare palmare",
+    "Lig. radioulnare dorsale",
+    "Caput ulnae"
+   ],
+   "image": "images/radioulnaris-distalis-supiniert.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 55"
+  }
+ ]
+}

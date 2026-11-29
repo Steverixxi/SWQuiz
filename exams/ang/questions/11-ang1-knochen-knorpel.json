@@ -1,0 +1,955 @@
+{
+ "chapter": "ANG 1 – Muskuloskelettales System, Knochen und Knorpel",
+ "source": "Skript ANG 1 – Allgemeine Anatomie",
+ "questions": [
+  {
+   "id": "a1k-msk-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das muskuloskelettale System?",
+   "options": [
+    {
+     "text": "Stütze und Formgebung",
+     "correct": true
+    },
+    {
+     "text": "Bewegung, Fortbewegung und Körperhaltung",
+     "correct": true
+    },
+    {
+     "text": "Schutz innerer Organe",
+     "correct": true
+    },
+    {
+     "text": "Speicherung von Mineralstoffen",
+     "correct": true
+    },
+    {
+     "text": "Blutbildung",
+     "correct": true
+    },
+    {
+     "text": "Wärmeproduktion",
+     "correct": true
+    },
+    {
+     "text": "Bildung von Liquor serosus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskuloskelettales System“"
+  },
+  {
+   "id": "a1k-passiv-aktiv",
+   "type": "matching",
+   "question": "Ordne die Bauelemente dem passiven bzw. aktiven Bewegungsapparat zu.",
+   "pairs": [
+    {
+     "left": "Passiver Bewegungsapparat",
+     "right": "Knochen, Knorpel, Bänder"
+    },
+    {
+     "left": "Aktiver Bewegungsapparat",
+     "right": "Skelettmuskulatur, Sehnen"
+    }
+   ],
+   "distractors": [
+    "Glatte Muskulatur, Faszien",
+    "Nerven, Gefäße"
+   ],
+   "explanation": "Prinzip: Muskeln wirken über Sehnen auf Knochen. Knochen sind über Gelenke beweglich miteinander verbunden.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Muskuloskelettales System“"
+  },
+  {
+   "id": "a1k-anzahl-knochen",
+   "type": "single",
+   "question": "Wie viele Knochen hat das Skelett des Erwachsenen und wie viel wiegt es?",
+   "options": [
+    {
+     "text": "206 Knochen, 7–9 kg",
+     "correct": true
+    },
+    {
+     "text": "106 Knochen, 3–4 kg"
+    },
+    {
+     "text": "306 Knochen, 12–15 kg"
+    },
+    {
+     "text": "260 Knochen, 5–6 kg"
+    }
+   ],
+   "explanation": "Babys haben rund 100 Knochen mehr, die später verschmelzen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen des Skeletts“"
+  },
+  {
+   "id": "a1k-trivia",
+   "type": "matching",
+   "question": "Ordne die Trivia zum Skelett zu.",
+   "pairs": [
+    {
+     "left": "Längster Knochen",
+     "right": "Femur"
+    },
+    {
+     "left": "Kleinster Knochen",
+     "right": "Stapes"
+    },
+    {
+     "left": "Knochen ohne Verbindung zu einem anderen Knochen",
+     "right": "Os hyoideum"
+    },
+    {
+     "left": "Anzahl der Handknochen",
+     "right": "27"
+    },
+    {
+     "left": "Anzahl der Fußknochen",
+     "right": "26"
+    }
+   ],
+   "distractors": [
+    "Tibia",
+    "Patella",
+    "Os pisiforme"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen des Skeletts“"
+  },
+  {
+   "id": "a1k-haeufige-frakturen",
+   "type": "multiple",
+   "question": "Welche Knochen zählen laut Skript zu den am häufigsten gebrochenen?",
+   "options": [
+    {
+     "text": "Radius",
+     "correct": true
+    },
+    {
+     "text": "Clavicula",
+     "correct": true
+    },
+    {
+     "text": "Humerus",
+     "correct": true
+    },
+    {
+     "text": "Femur"
+    },
+    {
+     "text": "Scapula"
+    },
+    {
+     "text": "Sternum"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen des Skeletts“"
+  },
+  {
+   "id": "a1k-knochentypen",
+   "type": "matching",
+   "question": "Ordne die Knochentypen ihrer Beschreibung zu.",
+   "pairs": [
+    {
+     "left": "Ossa longa",
+     "right": "Röhrenknochen mit Corpus samt Cavitas medullaris und Extremitates"
+    },
+    {
+     "left": "Ossa brevia",
+     "right": "Kurze Knochen ohne Cavitas medullaris, stattdessen Spongiosa im Kern"
+    },
+    {
+     "left": "Ossa plana",
+     "right": "Flache Knochen aus zwei kompakten Lamellen und innen liegender Spongiosa"
+    },
+    {
+     "left": "Ossa irregularia",
+     "right": "Unregelmäßige Knochen, die in keine andere Kategorie passen"
+    },
+    {
+     "left": "Ossa pneumatica",
+     "right": "Enthalten Luft und mit Schleimhaut ausgekleidete Räume"
+    },
+    {
+     "left": "Ossa sesamoidea",
+     "right": "In Sehnen eingelagert"
+    },
+    {
+     "left": "Ossa accessoria",
+     "right": "Kommen nicht bei jedem Menschen vor"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochentypen und Knochenstrukturen“"
+  },
+  {
+   "id": "a1k-ossa-brevia",
+   "type": "single",
+   "question": "Was haben **Ossa brevia** anstelle einer Cavitas medullaris?",
+   "options": [
+    {
+     "text": "Spongiosa im Kern",
+     "correct": true
+    },
+    {
+     "text": "Luftgefüllte, mit Schleimhaut ausgekleidete Räume"
+    },
+    {
+     "text": "Hyalinen Knorpel"
+    },
+    {
+     "text": "Gelbes Knochenmark in einer zentralen Höhle"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochentypen und Knochenstrukturen“"
+  },
+  {
+   "id": "a1k-strukturen-1",
+   "type": "matching",
+   "question": "Ordne die Bezeichnungen für Knochenstrukturen zu (Teil 1).",
+   "pairs": [
+    {
+     "left": "Tuberculum",
+     "right": "Höckerchen"
+    },
+    {
+     "left": "Condylus",
+     "right": "Knorren"
+    },
+    {
+     "left": "Capitulum",
+     "right": "Köpfchen"
+    },
+    {
+     "left": "Tuberositas",
+     "right": "Rauigkeit"
+    },
+    {
+     "left": "Crista",
+     "right": "Kamm"
+    },
+    {
+     "left": "Labrum",
+     "right": "Lippe"
+    },
+    {
+     "left": "Linea",
+     "right": "Linie"
+    },
+    {
+     "left": "Processus",
+     "right": "Fortsatz"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochentypen und Knochenstrukturen“"
+  },
+  {
+   "id": "a1k-strukturen-2",
+   "type": "matching",
+   "question": "Ordne die Bezeichnungen für Knochenstrukturen zu (Teil 2).",
+   "pairs": [
+    {
+     "left": "Incisura",
+     "right": "Einschnitt"
+    },
+    {
+     "left": "Sulcus",
+     "right": "Rinne"
+    },
+    {
+     "left": "Fossa",
+     "right": "Vertiefung, Grube"
+    },
+    {
+     "left": "Foramen",
+     "right": "Loch"
+    },
+    {
+     "left": "Margo",
+     "right": "Kante"
+    },
+    {
+     "left": "Spina",
+     "right": "Spitze"
+    },
+    {
+     "left": "Facies",
+     "right": "Fläche"
+    },
+    {
+     "left": "Angulus",
+     "right": "Winkel"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochentypen und Knochenstrukturen“"
+  },
+  {
+   "id": "a1k-strukturen-zweck",
+   "type": "single",
+   "question": "Wozu dienen Knochenstrukturen wie Tubercula, Cristae, Sulci und Foramina?",
+   "options": [
+    {
+     "text": "Zur Fixierung von Muskeln, Sehnen und Bändern oder als Durchtrittsöffnungen für Leitungsbahnen",
+     "correct": true
+    },
+    {
+     "text": "Ausschließlich zur Gewichtsersparnis"
+    },
+    {
+     "text": "Zur Blutbildung"
+    },
+    {
+     "text": "Zur Vergrößerung der Gelenkfläche"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochentypen und Knochenstrukturen“"
+  },
+  {
+   "id": "a1k-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der Knochen?",
+   "options": [
+    {
+     "text": "Mechanische Stabilität und Beweglichkeit",
+     "correct": true
+    },
+    {
+     "text": "Schutz von Organen",
+     "correct": true
+    },
+    {
+     "text": "Hämatopoese",
+     "correct": true
+    },
+    {
+     "text": "Homöostase von Mineralien (Kalzium, Phosphat)",
+     "correct": true
+    },
+    {
+     "text": "Bildung von Synovia",
+     "explain": "Das leisten die Synovialozyten der Membrana synovialis."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Funktionen“"
+  },
+  {
+   "id": "a1k-kalzium",
+   "type": "single",
+   "question": "Welche Aussage zur Mineralhomöostase des Knochens trifft zu?",
+   "options": [
+    {
+     "text": "Der Knochen ist der wichtigste Kalziumspeicher, Kalzium und Phosphat werden eingebaut und wieder freigegeben",
+     "correct": true
+    },
+    {
+     "text": "Der Knochen gibt Kalzium nur ab, kann es aber nicht wieder einbauen"
+    },
+    {
+     "text": "Der wichtigste Kalziumspeicher ist die Skelettmuskulatur"
+    },
+    {
+     "text": "Die Regulation erfolgt rein mechanisch ohne Hormone",
+     "explain": "Sie wird über Hormone reguliert."
+    }
+   ],
+   "explanation": "Der Knochen wirkt selbst hormonell mit, z. B. kann er die Insulinproduktion im Pankreas anregen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Funktionen“"
+  },
+  {
+   "id": "a1k-aufbau-abschnitte",
+   "type": "matching",
+   "question": "Ordne die Abschnitte eines Röhrenknochens zu.",
+   "pairs": [
+    {
+     "left": "Diaphyse",
+     "right": "Schaft mit der Cavitas medullaris"
+    },
+    {
+     "left": "Epiphyse",
+     "right": "Proximales bzw. distales Ende mit hyalinem Gelenkknorpel"
+    },
+    {
+     "left": "Metaphyse",
+     "right": "Abschnitt zwischen Diaphyse und Epiphyse"
+    },
+    {
+     "left": "Apophyse",
+     "right": "Knochenvorsprung als Ansatzstelle für Sehnen und Bänder"
+    },
+    {
+     "left": "Epiphysenlinie",
+     "right": "Rest der verknöcherten Wachstumsfuge"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Aufbau“"
+  },
+  {
+   "id": "a1k-mark-hoehle",
+   "type": "matching",
+   "question": "Wo liegt welches Knochenmark im Röhrenknochen des Erwachsenen?",
+   "pairs": [
+    {
+     "left": "Substantia spongiosa der Epiphysen",
+     "right": "Medulla ossium rubra"
+    },
+    {
+     "left": "Cavitas medullaris der Diaphyse",
+     "right": "Medulla ossium flava"
+    }
+   ],
+   "distractors": [
+    "Hyaliner Knorpel",
+    "Periost"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Aufbau“"
+  },
+  {
+   "id": "a1k-compacta-spongiosa",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Substantia compacta",
+     "right": "Etwa 80 % des Knochengesamtgewichts, dicht gepackt, an der Knochenoberfläche, 0,5–3 mm dick"
+    },
+    {
+     "left": "Substantia spongiosa",
+     "right": "Etwa 20 % des Knochengesamtgewichts, schwammartiges Netz aus Trabekeln im Knocheninneren"
+    }
+   ],
+   "explanation": "Synonyme: Kompakta = Kortikalis, Spongiosa = Diploë (am Schädeldach).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-wasser",
+   "type": "single",
+   "question": "Wie hoch ist der Wasseranteil des Knochens?",
+   "options": [
+    {
+     "text": "10–20 %",
+     "correct": true
+    },
+    {
+     "text": "1–2 %"
+    },
+    {
+     "text": "40–50 %"
+    },
+    {
+     "text": "65 %"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-matrix-anteile",
+   "type": "single",
+   "question": "Wie setzt sich die wasserfreie Knochenmatrix zusammen?",
+   "options": [
+    {
+     "text": "65 % anorganische (mineralische) Substanzen, 35 % organische Matrixkomponenten",
+     "correct": true
+    },
+    {
+     "text": "35 % anorganische, 65 % organische Substanzen"
+    },
+    {
+     "text": "90 % anorganische, 10 % organische Substanzen"
+    },
+    {
+     "text": "50 % anorganische, 50 % organische Substanzen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-hydroxylapatit",
+   "type": "single",
+   "question": "Was ist **Hydroxylapatit**?",
+   "options": [
+    {
+     "text": "Ein hydroxyliertes Calciumphosphatsalz, Ca~10~(PO~4~)~6~(OH)~2~",
+     "correct": true
+    },
+    {
+     "text": "Ein Calciumcarbonat-Salz"
+    },
+    {
+     "text": "Ein Glykoprotein der organischen Matrix"
+    },
+    {
+     "text": "Eine Form von Kollagen Typ 1"
+    }
+   ],
+   "explanation": "Der Knochen eines Erwachsenen enthält etwa 1 kg Calcium.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-organisch",
+   "type": "single",
+   "question": "Woraus besteht die organische Knochenmatrix?",
+   "options": [
+    {
+     "text": "90 % Kollagen (v. a. Typ 1), 10 % Proteoglykane und Glykoproteine",
+     "correct": true
+    },
+    {
+     "text": "90 % Proteoglykane, 10 % Kollagen"
+    },
+    {
+     "text": "Zu gleichen Teilen aus Kollagen Typ 2 und Elastin"
+    },
+    {
+     "text": "90 % Kollagen Typ 2, 10 % Hydroxylapatit"
+    }
+   ],
+   "explanation": "Beispiele für Glykoproteine: Osteonektin, Osteocalcin.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-mineral-kollagen",
+   "type": "matching",
+   "question": "Welche mechanische Eigenschaft liefert welcher Matrixanteil?",
+   "pairs": [
+    {
+     "left": "Anorganische Substanzen (Hydroxylapatit)",
+     "right": "Steifigkeit, Druckfestigkeit"
+    },
+    {
+     "left": "Organische Matrix (Kollagen)",
+     "right": "Elastizität, Zugfestigkeit, Verformbarkeit"
+    }
+   ],
+   "explanation": "Erst die Kombination macht den Knochen gleichzeitig hart und bruchfest. Ohne Mineral wäre er biegsam wie Gummi, ohne Kollagen spröde wie Glas.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-zellen",
+   "type": "multiple",
+   "question": "Welche Zellen sind Knochenzellen?",
+   "options": [
+    {
+     "text": "Osteoblasten",
+     "correct": true
+    },
+    {
+     "text": "Osteozyten",
+     "correct": true
+    },
+    {
+     "text": "Osteoklasten",
+     "correct": true
+    },
+    {
+     "text": "Chondrozyten"
+    },
+    {
+     "text": "Synovialozyten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-gewebearten",
+   "type": "multiple",
+   "question": "Welche Knochengewebearten gibt es?",
+   "options": [
+    {
+     "text": "Geflechtknochen",
+     "correct": true
+    },
+    {
+     "text": "Lamellenknochen",
+     "correct": true
+    },
+    {
+     "text": "Faserknochen"
+    },
+    {
+     "text": "Hyaliner Knochen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars ossea“"
+  },
+  {
+   "id": "a1k-periost",
+   "type": "matching",
+   "question": "Ordne die Schichten der Knochenhäute zu.",
+   "pairs": [
+    {
+     "left": "Stratum fibrosum des Periosts",
+     "right": "Geflechtartiges straffes Bindegewebe mit Sharpey-Fasern, Ansatz für Sehnen und Bänder"
+    },
+    {
+     "left": "Stratum osteogenicum des Periosts",
+     "right": "Mesenchymale Knochenstammzellen und Osteoblast-Vorläuferzellen, stark innerviert und reich vaskularisiert"
+    },
+    {
+     "left": "Endost",
+     "right": "Dünne Bindegewebsschicht aus abgeplatteten osteogenen Zellen, kleidet die Binnenräume aus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars membranacea“"
+  },
+  {
+   "id": "a1k-sharpey",
+   "type": "single",
+   "question": "Welche Aufgabe haben die **Sharpey-Fasern**?",
+   "options": [
+    {
+     "text": "Sie verbinden das Periost fest mit dem Knochen",
+     "correct": true
+    },
+    {
+     "text": "Sie verbinden die Epiphyse mit der Diaphyse"
+    },
+    {
+     "text": "Sie bilden die Trabekel der Spongiosa"
+    },
+    {
+     "text": "Sie leiten Schmerzreize aus dem Knochen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars membranacea“"
+  },
+  {
+   "id": "a1k-periost-schmerz",
+   "type": "single",
+   "question": "Warum ist ein Schlag gegen die Tibia so schmerzhaft?",
+   "options": [
+    {
+     "text": "Das Stratum osteogenicum des Periosts ist stark innerviert",
+     "correct": true
+    },
+    {
+     "text": "Die Substantia compacta enthält viele Schmerzrezeptoren"
+    },
+    {
+     "text": "Das Endost ist stark innerviert"
+    },
+    {
+     "text": "Die Medulla ossium flava ist schmerzempfindlich"
+    }
+   ],
+   "explanation": "Das Periost ist stark innerviert und reich vaskularisiert, damit schmerzempfindlich.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars membranacea“"
+  },
+  {
+   "id": "a1k-periost-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen haben Periost und Endost?",
+   "options": [
+    {
+     "text": "Kraftübertragung",
+     "correct": true
+    },
+    {
+     "text": "Blutversorgung",
+     "correct": true
+    },
+    {
+     "text": "Wachstum und Regeneration",
+     "correct": true
+    },
+    {
+     "text": "Frakturheilung",
+     "correct": true
+    },
+    {
+     "text": "Hämatopoese"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Pars membranacea“"
+  },
+  {
+   "id": "a1k-knochenmark",
+   "type": "matching",
+   "question": "Ordne die Arten des Knochenmarks zu.",
+   "pairs": [
+    {
+     "left": "Medulla ossium rubra",
+     "right": "Blutbildend ab dem 4. Schwangerschaftsmonat"
+    },
+    {
+     "left": "Medulla ossium flava",
+     "right": "„Inaktives“ Mark mit Fetteinlagerung durch Retikulumzellen, nicht mehr zur Blutbildung fähig"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochenmark (Medulla ossium)“"
+  },
+  {
+   "id": "a1k-rotes-mark-orte",
+   "type": "multiple",
+   "question": "Wo liegt beim Erwachsenen **Medulla ossium rubra**?",
+   "options": [
+    {
+     "text": "Epiphysen der Röhrenknochen",
+     "correct": true
+    },
+    {
+     "text": "Spongiosa der Vertebrae",
+     "correct": true
+    },
+    {
+     "text": "Costae",
+     "correct": true
+    },
+    {
+     "text": "Sternum",
+     "correct": true
+    },
+    {
+     "text": "Beckenknochen",
+     "correct": true
+    },
+    {
+     "text": "Diaphysen der Röhrenknochen",
+     "explain": "Dort liegt Medulla ossium flava."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochenmark (Medulla ossium)“"
+  },
+  {
+   "id": "a1k-mark-geburt",
+   "type": "single",
+   "question": "Welches Knochenmark findet man bei der Geburt?",
+   "options": [
+    {
+     "text": "Fast ausschließlich rotes Knochenmark",
+     "correct": true
+    },
+    {
+     "text": "Fast ausschließlich gelbes Knochenmark"
+    },
+    {
+     "text": "Je zur Hälfte rotes und gelbes Knochenmark"
+    },
+    {
+     "text": "Noch gar kein Knochenmark"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Knochenmark (Medulla ossium)“"
+  },
+  {
+   "id": "a1k-knorpel-eigenschaften",
+   "type": "single",
+   "question": "Welche mechanischen Eigenschaften hat Knorpel (Cartilago)?",
+   "options": [
+    {
+     "text": "Formkonstant und druckelastisch",
+     "correct": true
+    },
+    {
+     "text": "Zugfest und starr"
+    },
+    {
+     "text": "Kontraktil"
+    },
+    {
+     "text": "Plastisch verformbar ohne Rückstellung"
+    }
+   ],
+   "explanation": "Er dient als Stoßdämpfer und dem Formerhalt.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knorpel (Cartilago)“"
+  },
+  {
+   "id": "a1k-knorpel-vorkommen",
+   "type": "multiple",
+   "question": "Wo kommt Knorpel vor bzw. welche Funktion hat er dort?",
+   "options": [
+    {
+     "text": "Gelenkknorpel: Reibungsreduktion und Gleitfähigkeit",
+     "correct": true
+    },
+    {
+     "text": "Formgebende Skelettelemente im Primordialskelett",
+     "correct": true
+    },
+    {
+     "text": "Formgebende Teile im adulten Skelett (Rippenknorpel, Larynx)",
+     "correct": true
+    },
+    {
+     "text": "Knorpelhaften als Verbindung zwischen Knochen",
+     "correct": true
+    },
+    {
+     "text": "Füllgewebe der Cavitas medullaris"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knorpel (Cartilago)“"
+  },
+  {
+   "id": "a1k-knorpelarten",
+   "type": "matching",
+   "question": "Ordne die Knorpelarten ihren Merkmalen zu.",
+   "pairs": [
+    {
+     "left": "Elastischer Knorpel",
+     "right": "Zellreich, mit Perichondrium"
+    },
+    {
+     "left": "Faserknorpel",
+     "right": "Zellarm, ohne Perichondrium"
+    },
+    {
+     "left": "Hyaliner Knorpel",
+     "right": "Milchig-bläulich, mit Zellgruppen und maskierten Kollagenfasern"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knorpel (Cartilago)“"
+  },
+  {
+   "id": "a1k-knorpel-orte",
+   "type": "matching",
+   "question": "Ordne die Knorpelarten ihrem Vorkommen zu.",
+   "pairs": [
+    {
+     "left": "Elastischer Knorpel",
+     "right": "Ohrmuschel, äußerer Gehörgang, Ohrtrompete, Epiglottis"
+    },
+    {
+     "left": "Faserknorpel",
+     "right": "Menisci, Labra articularia, Symphysen, Disci intervertebrales"
+    },
+    {
+     "left": "Hyaliner Knorpel mit Perichondrium",
+     "right": "Nase, Larynx, Trachea, Bronchien, Costae"
+    },
+    {
+     "left": "Hyaliner Knorpel ohne Perichondrium",
+     "right": "Gelenkknorpel an artikulierenden Knochen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knorpel (Cartilago)“"
+  },
+  {
+   "id": "a1k-gelenkknorpel-perichondrium",
+   "type": "single",
+   "question": "Welche Besonderheit hat der hyaline **Gelenkknorpel**?",
+   "options": [
+    {
+     "text": "Er besitzt kein Perichondrium",
+     "correct": true
+    },
+    {
+     "text": "Er ist elastischer Knorpel"
+    },
+    {
+     "text": "Er ist stark vaskularisiert"
+    },
+    {
+     "text": "Er besteht aus Faserknorpel"
+    }
+   ],
+   "explanation": "Ohne Perichondrium und ohne Gefäße (bradytroph) kann er kaum regenerieren. Das ist die Grundlage der Arthrose.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knorpel (Cartilago)“"
+  },
+  {
+   "id": "a1k-wolff",
+   "type": "single",
+   "question": "Was besagt das **Wolffsche Gesetz** (Gesetz der Transformation der Knochen)?",
+   "options": [
+    {
+     "text": "Knochen wird je nach mechanischer Belastung auf- und abgebaut, die Trabekel richten sich entlang der Druck- und Zugtrajektorien aus",
+     "correct": true
+    },
+    {
+     "text": "Knochen wächst nur bis zum Schluss der Epiphysenfugen und bleibt danach unverändert"
+    },
+    {
+     "text": "Die Knochenmasse hängt ausschließlich vom Kalziumspiegel ab"
+    },
+    {
+     "text": "Kompakta kann sich im Gegensatz zur Spongiosa nicht anpassen",
+     "explain": "Auch die Kortikalis kann dicker oder dünner werden."
+    }
+   ],
+   "explanation": "„Form follows function“: Belastung (z. B. Sport) baut Knochen auf, Entlastung (z. B. Schwerelosigkeit, Bettruhe) baut ihn ab.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Mechanik“"
+  },
+  {
+   "id": "a1k-trabekel-winkel",
+   "type": "single",
+   "question": "Wie verlaufen Zug- und Drucktrabekel der Spongiosa zueinander?",
+   "options": [
+    {
+     "text": "Ungefähr rechtwinkelig",
+     "correct": true
+    },
+    {
+     "text": "Parallel"
+    },
+    {
+     "text": "In einem Winkel von etwa 45°"
+    },
+    {
+     "text": "Völlig ungeordnet"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Mechanik“"
+  },
+  {
+   "id": "a1k-leichtbau",
+   "type": "multiple",
+   "question": "Durch welche Konstruktionen verwirklicht der Knochen die **Leichtbauweise** (wenig Material, hohe Stabilität)?",
+   "options": [
+    {
+     "text": "Lamellenknochen",
+     "correct": true
+    },
+    {
+     "text": "Spongiosa",
+     "correct": true
+    },
+    {
+     "text": "Röhrenknochen",
+     "correct": true
+    },
+    {
+     "text": "Massive Kompakta im gesamten Querschnitt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Mechanik“"
+  },
+  {
+   "id": "a1k-neutrale-faser",
+   "type": "single",
+   "question": "Warum kann ein Röhrenknochen innen hohl sein, ohne an Biegefestigkeit zu verlieren?",
+   "options": [
+    {
+     "text": "Bei Biegung treten Zug und Druck an den Rändern auf, im Zentrum (neutrale Faser) herrscht kaum Spannung",
+     "correct": true
+    },
+    {
+     "text": "Weil das Knochenmark den Druck aufnimmt"
+    },
+    {
+     "text": "Weil nur die Spongiosa Biegekräfte trägt"
+    },
+    {
+     "text": "Weil Knochen nur auf Druck belastet werden"
+    }
+   ],
+   "explanation": "Die Biegespannung besteht aus Zug auf der einen und Kompression auf der anderen Seite. In der Mitte liegt die neutrale Faser, dort kann Material eingespart werden.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Mechanik“"
+  },
+  {
+   "id": "a1k-astronaut",
+   "type": "single",
+   "question": "Was passiert laut Wolffschem Gesetz mit den Knochen eines Astronauten nach Monaten in der Schwerelosigkeit?",
+   "options": [
+    {
+     "text": "Knochensubstanz wird abgebaut, weil die mechanische Belastung fehlt",
+     "correct": true
+    },
+    {
+     "text": "Knochensubstanz wird aufgebaut, weil die Muskeln stärker arbeiten"
+    },
+    {
+     "text": "Nichts, Knochen ist nach dem Wachstum inert"
+    },
+    {
+     "text": "Nur die Gelenkknorpel verändern sich"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochen: Mechanik“"
+  }
+ ]
+}

@@ -1,0 +1,1999 @@
+{
+ "chapter": "ANG 1 – Nervensystem",
+ "source": "Skript ANG 1 – Allgemeine Anatomie",
+ "questions": [
+  {
+   "id": "a1n-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen des Nervensystems nennt das Skript?",
+   "options": [
+    {
+     "text": "Reizaufnahme, -weiterleitung, -verarbeitung und -beantwortung",
+     "correct": true
+    },
+    {
+     "text": "Steuerung von Muskulatur und Eingeweiden",
+     "correct": true
+    },
+    {
+     "text": "Kommunikation mit Umwelt und Körperinnerem",
+     "correct": true
+    },
+    {
+     "text": "Komplexe Funktionen wie Gedächtnis, Denken, Emotionen",
+     "correct": true
+    },
+    {
+     "text": "Bildung des Liquor cerebrospinalis als Hauptaufgabe der Neurone",
+     "explain": "Liquor bilden die Ependymzellen (Glia)."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem“"
+  },
+  {
+   "id": "a1n-topo",
+   "type": "matching",
+   "question": "Ordne die Strukturen der **topographischen** Gliederung zu.",
+   "pairs": [
+    {
+     "left": "Zentrales Nervensystem (ZNS)",
+     "right": "Encephalon und Medulla spinalis"
+    },
+    {
+     "left": "Peripheres Nervensystem (PNS)",
+     "right": "Hirn- und Spinalnerven, Spinalganglien und autonome Ganglien, periphere Nerven"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Gliederung“"
+  },
+  {
+   "id": "a1n-ganglion",
+   "type": "single",
+   "question": "Was ist ein **Ganglion**?",
+   "options": [
+    {
+     "text": "Eine Ansammlung von Nervenzellkörpern außerhalb des ZNS",
+     "correct": true
+    },
+    {
+     "text": "Eine Ansammlung von Nervenzellkörpern innerhalb des ZNS",
+     "explain": "Das wäre ein Nucleus (Kerngebiet)."
+    },
+    {
+     "text": "Ein Bündel myelinisierter Axone im ZNS",
+     "explain": "Das wäre ein Tractus."
+    },
+    {
+     "text": "Eine Verflechtung von Rr. anteriores",
+     "explain": "Das ist ein Plexus."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Gliederung“"
+  },
+  {
+   "id": "a1n-funkt-gliederung",
+   "type": "matching",
+   "question": "Ordne die **funktionelle** Gliederung zu.",
+   "pairs": [
+    {
+     "left": "Somatisches Nervensystem",
+     "right": "Kommunikation mit der Umwelt: bewusste Sensibilität, Steuerung der Skelettmuskulatur"
+    },
+    {
+     "left": "Autonomes (viszerales, vegetatives) Nervensystem",
+     "right": "Steuert weitgehend unbewusst die Funktionen der inneren Organe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Gliederung“"
+  },
+  {
+   "id": "a1n-vns-teile",
+   "type": "matching",
+   "question": "Ordne die Anteile des autonomen Nervensystems ihrem Merkwort zu.",
+   "pairs": [
+    {
+     "left": "Sympathikus",
+     "right": "„fight or flight“: erhöhte Leistungsbereitschaft, verbraucht Energie"
+    },
+    {
+     "left": "Parasympathikus",
+     "right": "„rest and digest“: Regeneration, Aufbau von Energiereserven"
+    },
+    {
+     "left": "Enterales Nervensystem",
+     "right": "„Gehirn des Darms“: Regulierung der Darmaktivität"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Gliederung“"
+  },
+  {
+   "id": "a1n-afferent-efferent",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Afferenzen",
+     "right": "Zufluss von Informationen: aus der Peripherie zum ZNS (sensibel)"
+    },
+    {
+     "left": "Efferenzen",
+     "right": "Wegleitung von Informationen: vom ZNS in die Peripherie (motorisch = steuernd)"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Informationsflüsse“"
+  },
+  {
+   "id": "a1n-thalamus-cortex",
+   "type": "single",
+   "question": "Eine Faserbahn leitet sensible Information vom Thalamus zur Großhirnrinde. Wie ist sie zu bezeichnen?",
+   "options": [
+    {
+     "text": "Afferent für den Cortex, efferent für den Thalamus",
+     "correct": true
+    },
+    {
+     "text": "Afferent für beide"
+    },
+    {
+     "text": "Efferent für den Cortex, afferent für den Thalamus"
+    },
+    {
+     "text": "Weder afferent noch efferent, weil sie im ZNS liegt"
+    }
+   ],
+   "explanation": "Innerhalb des ZNS hängt afferent/efferent vom Bezugspunkt ab: Zufluss für den Cortex, Wegleitung für den Thalamus („Tor zum Bewusstsein“).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Informationsflüsse“"
+  },
+  {
+   "id": "a1n-faserqual-1",
+   "type": "matching",
+   "question": "Ordne den **Faserqualitäten** peripherer Nerven ihr Ziel bzw. ihren Inhalt zu.",
+   "pairs": [
+    {
+     "left": "Somatomotorisch",
+     "right": "Efferent zur Skelettmuskulatur"
+    },
+    {
+     "left": "Allgemein somatosensibel",
+     "right": "Afferent: Schmerz, Temperatur, Druck, Vibration aus Haut, Gelenken, Skelettmuskulatur"
+    },
+    {
+     "left": "Speziell somatosensibel",
+     "right": "Afferent: Sehen, Hören, Gleichgewicht"
+    },
+    {
+     "left": "Allgemein viszeromotorisch",
+     "right": "Efferent zu glatter Muskulatur, Herz und Drüsen"
+    },
+    {
+     "left": "Speziell viszeromotorisch",
+     "right": "Efferent zu Muskeln, die aus Schlundbögen hervorgegangen sind"
+    },
+    {
+     "left": "Allgemein viszerosensibel",
+     "right": "Afferent aus Eingeweiden, Gefäßen, Drüsen: Dehnung, chemische Reize, Durchblutung"
+    },
+    {
+     "left": "Speziell viszerosensibel",
+     "right": "Afferent: Geschmack, Geruch"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Faserqualitäten peripherer Nerven“"
+  },
+  {
+   "id": "a1n-speziell-viszeromot",
+   "type": "single",
+   "question": "Welchen Fasern entsprechen die **speziell viszeromotorischen** Fasern funktionell?",
+   "options": [
+    {
+     "text": "Den somatomotorischen Fasern",
+     "correct": true
+    },
+    {
+     "text": "Den allgemein viszeromotorischen Fasern"
+    },
+    {
+     "text": "Den speziell viszerosensiblen Fasern"
+    },
+    {
+     "text": "Den sympathischen postganglionären Fasern"
+    }
+   ],
+   "explanation": "Sie innervieren quergestreifte Muskeln, die aus den Schlundbögen stammen. Der Name „viszeromotorisch“ bezieht sich nur auf die Herkunft.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Faserqualitäten peripherer Nerven“"
+  },
+  {
+   "id": "a1n-efferente-qual",
+   "type": "multiple",
+   "question": "Welche Faserqualitäten sind **efferent**?",
+   "options": [
+    {
+     "text": "Somatomotorisch",
+     "correct": true
+    },
+    {
+     "text": "Allgemein viszeromotorisch",
+     "correct": true
+    },
+    {
+     "text": "Speziell viszeromotorisch",
+     "correct": true
+    },
+    {
+     "text": "Allgemein somatosensibel"
+    },
+    {
+     "text": "Speziell viszerosensibel"
+    },
+    {
+     "text": "Allgemein viszerosensibel"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Faserqualitäten peripherer Nerven“"
+  },
+  {
+   "id": "a1n-viszerosens-bewusst",
+   "type": "single",
+   "question": "Was gilt für allgemein viszerosensible Informationen meistens?",
+   "options": [
+    {
+     "text": "Sie werden meist nicht bewusst wahrgenommen",
+     "correct": true
+    },
+    {
+     "text": "Sie werden immer als Schmerz wahrgenommen"
+    },
+    {
+     "text": "Sie verlaufen in efferenten Fasern"
+    },
+    {
+     "text": "Sie betreffen nur Geschmack und Geruch",
+     "explain": "Das sind die speziell viszerosensiblen Fasern."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Faserqualitäten peripherer Nerven“"
+  },
+  {
+   "id": "a1n-sens-ort",
+   "type": "matching",
+   "question": "Ordne nach dem **Ort der Reizentstehung** zu.",
+   "pairs": [
+    {
+     "left": "Exterozeption",
+     "right": "Äußere Reize über Haut und körperöffnungsnahe Schleimhaut, z. B. Berührung, Schmerz"
+    },
+    {
+     "left": "Propriozeption",
+     "right": "Reize aus dem Bewegungsapparat: Position und Aktivitätszustand von Gelenken, Muskeln, Sehnen"
+    },
+    {
+     "left": "Interozeption",
+     "right": "Reize aus dem Körperinneren, z. B. Hunger, Durst, Müdigkeit, Atemnot, Blutdruck"
+    },
+    {
+     "left": "Viszerozeption",
+     "right": "Reize aus inneren Organen, z. B. Blasendehnung, Darmkolik"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: «Fühlen»“"
+  },
+  {
+   "id": "a1n-proto-epi",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Protopathische Sensibilität",
+     "right": "Grobwahrnehmung von Schmerz und Temperatur (Schutzwirkung)"
+    },
+    {
+     "left": "Epikritische Sensibilität",
+     "right": "Feinwahrnehmung von Druck, Berührung, Vibration (Differenzierung)"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: «Fühlen»“"
+  },
+  {
+   "id": "a1n-reizart",
+   "type": "matching",
+   "question": "Ordne den Reizarten Beispiele zu.",
+   "pairs": [
+    {
+     "left": "Mechanisch",
+     "right": "Berührung, Druck, Vibration, Dehnung"
+    },
+    {
+     "left": "Thermisch",
+     "right": "Kälte und Wärme"
+    },
+    {
+     "left": "Nozizeptiv",
+     "right": "Schmerz"
+    },
+    {
+     "left": "Chemisch",
+     "right": "pH-Wert, O~2~- oder CO~2~-Konzentration, Osmolalität"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: «Fühlen»“"
+  },
+  {
+   "id": "a1n-tiefensens",
+   "type": "single",
+   "question": "Wie heißt die Tiefensensibilität mit Fachbegriff?",
+   "options": [
+    {
+     "text": "Propriozeption",
+     "correct": true
+    },
+    {
+     "text": "Exterozeption",
+     "explain": "Das ist die Oberflächensensibilität."
+    },
+    {
+     "text": "Interozeption"
+    },
+    {
+     "text": "Nozizeption"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: «Fühlen»“"
+  },
+  {
+   "id": "a1n-extero-streng",
+   "type": "single",
+   "question": "Worin unterscheidet sich Exterozeption streng genommen von der klinischen Oberflächensensibilität?",
+   "options": [
+    {
+     "text": "Exterozeption umfasst alle Umweltreize (taktil, visuell, auditiv, olfaktorisch, gustatorisch), Oberflächensensibilität nur taktile Hautreize",
+     "correct": true
+    },
+    {
+     "text": "Exterozeption umfasst nur Schmerz, Oberflächensensibilität nur Temperatur"
+    },
+    {
+     "text": "Oberflächensensibilität schließt die Propriozeption ein"
+    },
+    {
+     "text": "Es gibt keinen Unterschied, auch nicht streng genommen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: «Fühlen»“"
+  },
+  {
+   "id": "a1n-neuron-aufbau",
+   "type": "matching",
+   "question": "Ordne die Abschnitte eines Neurons ihrer Aufgabe zu.",
+   "pairs": [
+    {
+     "left": "Perikaryon (Soma)",
+     "right": "Metabolische Zentrale und Verrechnungsstation"
+    },
+    {
+     "left": "Dendriten",
+     "right": "Viele verzweigte Fortsätze: Kontaktstellen für Synapsen, leiten zum Soma hin"
+    },
+    {
+     "left": "Axonhügel",
+     "right": "Entstehung des Aktionspotenzials"
+    },
+    {
+     "left": "Axon (Neurit)",
+     "right": "Meist ein langer Fortsatz: leitet elektrische Impulse zur Zielzelle"
+    },
+    {
+     "left": "Axonterminale",
+     "right": "Synaptische Kontakte mit der Zielzelle"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-polaritaet",
+   "type": "single",
+   "question": "Was bedeutet **neuronale Polarität**?",
+   "options": [
+    {
+     "text": "Klare Richtung der Informationsverarbeitung: von den dendritischen Eingängen über das Soma zum axonalen Ausgang",
+     "correct": true
+    },
+    {
+     "text": "Das Ruhemembranpotential ist innen negativ"
+    },
+    {
+     "text": "Neurone besitzen genau zwei Fortsätze"
+    },
+    {
+     "text": "Erregung kann im Axon nur von Schnürring zu Schnürring springen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-exz-inh",
+   "type": "matching",
+   "question": "Ordne den funktionellen Neuronentypen Wirkung und Beispieltransmitter zu.",
+   "pairs": [
+    {
+     "left": "Exzitatorisch",
+     "right": "Fördert die Erregung der Zielzelle, z. B. Glutamat"
+    },
+    {
+     "left": "Inhibitorisch",
+     "right": "Hemmt die Erregung der Zielzelle, z. B. GABA"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-glia-def",
+   "type": "single",
+   "question": "Was sind **Gliazellen**?",
+   "options": [
+    {
+     "text": "Nicht erregbare Zellen des Nervensystems, die Neurone strukturell, funktionell und metabolisch unterstützen",
+     "correct": true
+    },
+    {
+     "text": "Erregbare Zellen, die Aktionspotenziale über kurze Strecken leiten"
+    },
+    {
+     "text": "Bindegewebszellen des Epineuriums"
+    },
+    {
+     "text": "Sensible Neurone der Spinalganglien"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-glia",
+   "type": "matching",
+   "question": "Ordne den Gliazellen ihre Funktion zu.",
+   "pairs": [
+    {
+     "left": "Schwann-Zelle",
+     "right": "PNS: Myelinscheide um **ein** Axon, elektrische Isolation und Regeneration"
+    },
+    {
+     "left": "Mantelzelle",
+     "right": "PNS: umgibt Somata von Neuronen in Ganglien"
+    },
+    {
+     "left": "Astrozyt",
+     "right": "ZNS: Regulation von Stoffwechsel und Neurotransmittern"
+    },
+    {
+     "left": "Oligodendrozyt",
+     "right": "ZNS: Myelinscheiden um **mehrere** Axone"
+    },
+    {
+     "left": "Mikroglia",
+     "right": "ZNS: „Immunzellen“"
+    },
+    {
+     "left": "Ependymzelle",
+     "right": "ZNS: bildet Liquor cerebrospinalis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-glia-pns",
+   "type": "multiple",
+   "question": "Welche Gliazellen gehören zum **PNS**?",
+   "options": [
+    {
+     "text": "Schwann-Zellen",
+     "correct": true
+    },
+    {
+     "text": "Mantelzellen",
+     "correct": true
+    },
+    {
+     "text": "Astrozyten"
+    },
+    {
+     "text": "Oligodendrozyten"
+    },
+    {
+     "text": "Mikroglia"
+    },
+    {
+     "text": "Ependymzellen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-schwann-oligo",
+   "type": "single",
+   "question": "Was unterscheidet Schwann-Zelle und Oligodendrozyt bei der Myelinisierung?",
+   "options": [
+    {
+     "text": "Die Schwann-Zelle myelinisiert ein Axon (PNS), der Oligodendrozyt mehrere Axone (ZNS)",
+     "correct": true
+    },
+    {
+     "text": "Die Schwann-Zelle myelinisiert mehrere Axone (ZNS), der Oligodendrozyt eines (PNS)"
+    },
+    {
+     "text": "Beide myelinisieren je genau ein Axon, nur an verschiedenen Orten"
+    },
+    {
+     "text": "Nur der Oligodendrozyt bildet echtes Myelin"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-myelin",
+   "type": "single",
+   "question": "Wie wirkt **Myelin** elektrisch?",
+   "options": [
+    {
+     "text": "Es verringert die elektrische Kapazität und erhöht den elektrischen Widerstand",
+     "correct": true
+    },
+    {
+     "text": "Es erhöht die Kapazität und verringert den Widerstand"
+    },
+    {
+     "text": "Es erzeugt selbst Aktionspotenziale"
+    },
+    {
+     "text": "Es öffnet Na^+^-Kanäle im Internodium"
+    }
+   ],
+   "explanation": "Myelin ist eine fetthaltige Isolierschicht. Dadurch geht weniger Strom über die Membran verloren und die Erregung kann von Schnürring zu Schnürring springen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-ranvier",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ranvier-Schnürring",
+     "right": "Unterbrechung der Myelinscheide zwischen zwei Schwann-Zellen"
+    },
+    {
+     "left": "Internodium",
+     "right": "Abschnitt zwischen zwei Ranvier-Schnürringen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“"
+  },
+  {
+   "id": "a1n-verschaltung",
+   "type": "matching",
+   "question": "Ordne den **Verschaltungsmustern** ihre Definition zu.",
+   "pairs": [
+    {
+     "left": "Divergenz",
+     "right": "Ein Neuron sendet Signale an viele nachgeschaltete Zielzellen"
+    },
+    {
+     "left": "Konvergenz",
+     "right": "Ein Neuron erhält Signale von vielen vorgeschalteten Zellen"
+    },
+    {
+     "left": "Rekurrente Hemmung",
+     "right": "Ein Neuron hemmt sich über ein Interneuron indirekt selbst"
+    },
+    {
+     "left": "Laterale Hemmung",
+     "right": "Ein Neuron hemmt über ein Interneuron benachbarte Neurone"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Verschaltungsmuster“"
+  },
+  {
+   "id": "a1n-verschaltung-zweck",
+   "type": "matching",
+   "question": "Ordne den Verschaltungsmustern ihren Zweck zu.",
+   "pairs": [
+    {
+     "left": "Divergenz",
+     "right": "Signalverteilung und -verstärkung"
+    },
+    {
+     "left": "Konvergenz",
+     "right": "Signalbündelung, Informationsintegration"
+    },
+    {
+     "left": "Rekurrente Hemmung",
+     "right": "Aktivitätskontrolle, Schutz vor Übererregung"
+    },
+    {
+     "left": "Laterale Hemmung",
+     "right": "Kontrastverstärkung, Reizschärfung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Verschaltungsmuster“"
+  },
+  {
+   "id": "a1n-verschaltung-bsp",
+   "type": "matching",
+   "question": "Ordne den Verschaltungsmustern das Beispiel aus dem Skript zu.",
+   "pairs": [
+    {
+     "left": "Divergenz",
+     "right": "Ein Motoneuron verzweigt sich auf mehrere Muskelfasern"
+    },
+    {
+     "left": "Konvergenz",
+     "right": "Purkinje-Zelle im Cerebellum mit Eingängen von bis zu 100.000 Neuronen"
+    },
+    {
+     "left": "Rekurrente Hemmung",
+     "right": "Motoneuron aktiviert eine Renshaw-Zelle"
+    },
+    {
+     "left": "Laterale Hemmung",
+     "right": "Fotorezeptor der Retina hemmt über ein Interneuron die Nachbarbahnen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Verschaltungsmuster“"
+  },
+  {
+   "id": "a1n-renshaw",
+   "type": "single",
+   "question": "Was bewirkt die **Renshaw-Zelle** im Rückenmark?",
+   "options": [
+    {
+     "text": "Sie wird vom Motoneuron aktiviert und hemmt dieses und benachbarte Motoneurone",
+     "correct": true
+    },
+    {
+     "text": "Sie erregt das Motoneuron zusätzlich"
+    },
+    {
+     "text": "Sie leitet Schmerzreize zum Thalamus"
+    },
+    {
+     "text": "Sie bildet die Myelinscheide der Motoneurone"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Verschaltungsmuster“"
+  },
+  {
+   "id": "a1n-ruhepot",
+   "type": "single",
+   "question": "Wie groß ist das **Ruhemembranpotential** ungefähr?",
+   "options": [
+    {
+     "text": "Etwa −70 bis −80 mV",
+     "correct": true
+    },
+    {
+     "text": "Etwa +30 mV"
+    },
+    {
+     "text": "Etwa 0 mV"
+    },
+    {
+     "text": "Etwa −10 bis −20 mV"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-nakatpase",
+   "type": "single",
+   "question": "Wodurch wird das Ruhemembranpotential aufrechterhalten?",
+   "options": [
+    {
+     "text": "Na^+^/K^+^-ATPase in der Membran",
+     "correct": true
+    },
+    {
+     "text": "Spannungsgesteuerte Na^+^-Kanäle"
+    },
+    {
+     "text": "Acetylcholin-Rezeptoren"
+    },
+    {
+     "text": "Myelinscheide"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-ap-phasen",
+   "type": "order",
+   "question": "Ordne die Phasen eines **Aktionspotentials**.",
+   "items": [
+    "Depolarisation: Na^+^-Kanäle öffnen, Na^+^-Einstrom",
+    "Repolarisation: Na^+^-Kanäle schließen, K^+^-Kanäle öffnen, K^+^-Ausstrom",
+    "Hyperpolarisation: K^+^-Kanäle noch offen, Potential kurz unter Ruhepotential",
+    "Rückkehr zum Ruhepotential durch die Na^+^/K^+^-Pumpe"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-ap-ionen",
+   "type": "matching",
+   "question": "Ordne den Phasen des Aktionspotentials den Ionenstrom zu.",
+   "pairs": [
+    {
+     "left": "Depolarisation",
+     "right": "Na^+^-Einstrom, Zellinneres wird positiv"
+    },
+    {
+     "left": "Repolarisation",
+     "right": "K^+^-Ausstrom nach Schließen der Na^+^-Kanäle"
+    },
+    {
+     "left": "Hyperpolarisation",
+     "right": "K^+^-Kanäle noch offen, Potential unter dem Ruhepotential"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-saltatorisch",
+   "type": "single",
+   "question": "Was ist **saltatorische Erregungsleitung**?",
+   "options": [
+    {
+     "text": "Erregungsleitung in Sprüngen von einem Ranvier-Schnürring zum nächsten",
+     "correct": true
+    },
+    {
+     "text": "Kontinuierliche Erregungsleitung an marklosen Fasern"
+    },
+    {
+     "text": "Übertragung der Erregung über den synaptischen Spalt"
+    },
+    {
+     "text": "Erregungsleitung über Gap Junctions"
+    }
+   ],
+   "explanation": "Sie erhöht die Leitungsgeschwindigkeit im Vergleich zu marklosen Fasern.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-signal-summe",
+   "type": "single",
+   "question": "Was entscheidet darüber, ob am Axonhügel ein Aktionspotential entsteht?",
+   "options": [
+    {
+     "text": "Die Summe der ankommenden exzitatorischen (depolarisierenden) und inhibitorischen (hyperpolarisierenden) Signale",
+     "correct": true
+    },
+    {
+     "text": "Allein das zuletzt eingetroffene Signal"
+    },
+    {
+     "text": "Die Länge des Axons"
+    },
+    {
+     "text": "Die Zahl der Ranvier-Schnürringe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-synapse-art",
+   "type": "matching",
+   "question": "Ordne die Synapsenarten zu.",
+   "pairs": [
+    {
+     "left": "Elektrische Synapse (Gap Junction, Nexus)",
+     "right": "Ionenfluss zwischen eng aneinanderliegenden Zellen über porenbildende Proteinkomplexe"
+    },
+    {
+     "left": "Chemische Synapse",
+     "right": "Übertragung über einen synaptischen Spalt mit Hilfe eines Neurotransmitters"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-transmitter-exz",
+   "type": "multiple",
+   "question": "Welche Transmitter nennt das Skript als **exzitatorisch** (fördern die Depolarisation)?",
+   "options": [
+    {
+     "text": "Glutamat",
+     "correct": true
+    },
+    {
+     "text": "Acetylcholin",
+     "correct": true
+    },
+    {
+     "text": "GABA"
+    },
+    {
+     "text": "Glycin"
+    }
+   ],
+   "explanation": "GABA (γ-Aminobuttersäure) und Glycin wirken inhibitorisch, sie fördern die Hyperpolarisation.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-synapse-ort",
+   "type": "matching",
+   "question": "Ordne den Synapsentypen den Kontaktort zu.",
+   "pairs": [
+    {
+     "left": "Axodendritisch",
+     "right": "Axon an Dendrit"
+    },
+    {
+     "left": "Axosomatisch",
+     "right": "Axon an Soma"
+    },
+    {
+     "left": "Axoaxonisch",
+     "right": "Axon an Axon"
+    },
+    {
+     "left": "Dendrodendritisch",
+     "right": "Dendrit an Dendrit"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-synapse-ziel",
+   "type": "multiple",
+   "question": "Welche Zielstrukturen einer Synapse nennt das Skript?",
+   "options": [
+    {
+     "text": "Neuron",
+     "correct": true
+    },
+    {
+     "text": "Muskelfaser (neuromuskuläre Endplatte)",
+     "correct": true
+    },
+    {
+     "text": "Drüsenzelle",
+     "correct": true
+    },
+    {
+     "text": "Knorpelzelle"
+    },
+    {
+     "text": "Erythrozyt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Erregungsweiterleitung“"
+  },
+  {
+   "id": "a1n-mot-einheit",
+   "type": "single",
+   "question": "Was ist eine **motorische Einheit**?",
+   "options": [
+    {
+     "text": "Ein Motoneuron mit allen von ihm innervierten Muskelfasern",
+     "correct": true
+    },
+    {
+     "text": "Ein Muskel mit allen ihn innervierenden Nerven"
+    },
+    {
+     "text": "Eine Muskelfaser mit allen an ihr endenden Motoneuronen"
+    },
+    {
+     "text": "Alle Muskeln, die von einem Rückenmarkssegment innerviert werden",
+     "explain": "Das ist ein Myotom."
+    }
+   ],
+   "explanation": "Alle Fasern einer Einheit kontrahieren gleichzeitig. Ein Axon erreicht einige bis zu 1000 Muskelfasern.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Innervation von Muskelfasern“"
+  },
+  {
+   "id": "a1n-mot-einheit-zahl",
+   "type": "single",
+   "question": "Wie viele Muskelfasern erreicht ein motorisches Axon?",
+   "options": [
+    {
+     "text": "Einige bis zu 1000",
+     "correct": true
+    },
+    {
+     "text": "Immer genau eine"
+    },
+    {
+     "text": "Immer genau 100"
+    },
+    {
+     "text": "Mehr als 100.000"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Innervation von Muskelfasern“"
+  },
+  {
+   "id": "a1n-endplatte-transmitter",
+   "type": "single",
+   "question": "Welcher Transmitter überträgt die Erregung an der **motorischen Endplatte**?",
+   "options": [
+    {
+     "text": "Acetylcholin",
+     "correct": true
+    },
+    {
+     "text": "Noradrenalin"
+    },
+    {
+     "text": "Glutamat"
+    },
+    {
+     "text": "GABA"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Innervation von Muskelfasern“"
+  },
+  {
+   "id": "a1n-endplatte-ablauf",
+   "type": "order",
+   "question": "Ordne den Ablauf an der motorischen Endplatte.",
+   "items": [
+    "Aktionspotential erreicht das Axonterminal",
+    "Acetylcholin wird aus synaptischen Vesikeln in den synaptischen Spalt freigesetzt",
+    "Acetylcholin bindet an Rezeptoren der postsynaptischen Membran (Rezeptorpotential)",
+    "Aktionspotential der Muskelfaser",
+    "Kontraktion der Muskelfaser"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Innervation von Muskelfasern“"
+  },
+  {
+   "id": "a1n-endplatte-falten",
+   "type": "single",
+   "question": "Wozu dienen die Einfaltungen des Sarkolemms an der motorischen Endplatte?",
+   "options": [
+    {
+     "text": "Sie vergrößern die postsynaptische Membran mit ihren Acetylcholin-Rezeptoren",
+     "correct": true
+    },
+    {
+     "text": "Sie speichern Acetylcholin in Vesikeln"
+    },
+    {
+     "text": "Sie bilden die Myelinscheide des Axons"
+    },
+    {
+     "text": "Sie leiten das Aktionspotential zurück zum Motoneuron"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Innervation von Muskelfasern“"
+  },
+  {
+   "id": "a1n-grau-weiss",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Substantia grisea",
+     "right": "Hauptsächlich Nervenzellkörper: synaptische Verschaltung und Informationsverarbeitung"
+    },
+    {
+     "left": "Substantia alba",
+     "right": "Überwiegend myelinisierte Axone: Signalweiterleitung über längere Distanzen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zentralnervensystem (ZNS)“"
+  },
+  {
+   "id": "a1n-neuropil",
+   "type": "single",
+   "question": "Was ist das **Neuropil**?",
+   "options": [
+    {
+     "text": "Netzwerk aus nicht myelinisierten Axonen, Dendriten, Synapsen und Gliazellfortsätzen zwischen den Somata",
+     "correct": true
+    },
+    {
+     "text": "Die Gesamtheit der Myelinscheiden der weißen Substanz"
+    },
+    {
+     "text": "Die Bindegewebshülle eines Nervenfaserbündels"
+    },
+    {
+     "text": "Der zentrale Kanal des Rückenmarks"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zentralnervensystem (ZNS)“"
+  },
+  {
+   "id": "a1n-grau-lage",
+   "type": "single",
+   "question": "Wie sind graue und weiße Substanz in Gehirn und Rückenmark angeordnet?",
+   "options": [
+    {
+     "text": "Gehirn: grau außen (Cortex) und als Kerne in der Tiefe. Medulla spinalis: weiß außen, grau innen",
+     "correct": true
+    },
+    {
+     "text": "Gehirn und Medulla spinalis: grau außen, weiß innen"
+    },
+    {
+     "text": "Gehirn: weiß außen. Medulla spinalis: grau außen"
+    },
+    {
+     "text": "Gehirn und Medulla spinalis: weiß außen, grau innen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zentralnervensystem (ZNS)“"
+  },
+  {
+   "id": "a1n-pns-entsprechung",
+   "type": "matching",
+   "question": "Welche Struktur des PNS entspricht funktionell der grauen bzw. weißen Substanz?",
+   "pairs": [
+    {
+     "left": "Substantia grisea",
+     "right": "Ganglien"
+    },
+    {
+     "left": "Substantia alba",
+     "right": "Peripherer Nerv"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zentralnervensystem (ZNS)“"
+  },
+  {
+   "id": "a1n-rm-grau",
+   "type": "matching",
+   "question": "Ordne den Abschnitten der grauen Substanz der Medulla spinalis ihre Neurone zu.",
+   "pairs": [
+    {
+     "left": "Cornu posterius",
+     "right": "Projektions- und Interneurone, hier enden afferente Fasern"
+    },
+    {
+     "left": "Cornu anterius",
+     "right": "Moto- und Interneurone, von hier ziehen efferente Fasern in die Peripherie"
+    },
+    {
+     "left": "Cornu laterale",
+     "right": "Viszeromotorische (sympathische) Neurone"
+    }
+   ],
+   "explanation": "Cornu posterius (Hinterhorn), Cornu anterius (Vorderhorn), Cornu laterale (Seitenhorn).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-cornu-laterale",
+   "type": "single",
+   "question": "In welchen Abschnitten der Medulla spinalis gibt es ein **Cornu laterale**?",
+   "options": [
+    {
+     "text": "Nur im thorakalen und oberen lumbalen Abschnitt (Th 1 bis L 2/L 3)",
+     "correct": true
+    },
+    {
+     "text": "In allen Segmenten"
+    },
+    {
+     "text": "Nur im Zervikalmark"
+    },
+    {
+     "text": "Nur im Sakralmark (S 2 bis S 4)"
+    }
+   ],
+   "explanation": "Dort liegen die Somata der sympathischen Neurone. Der Sympathikus entspringt deshalb thorakolumbal.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-afferent-soma",
+   "type": "single",
+   "question": "Wo liegen die Somata der Neurone, deren afferente Fasern im Cornu posterius enden?",
+   "options": [
+    {
+     "text": "Im Spinalganglion",
+     "correct": true
+    },
+    {
+     "text": "Im Cornu anterius"
+    },
+    {
+     "text": "Im Cornu laterale"
+    },
+    {
+     "text": "Im Grenzstrangganglion"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-funiculi",
+   "type": "matching",
+   "question": "Ordne die Stränge der Substantia alba zu.",
+   "pairs": [
+    {
+     "left": "Funiculus posterior",
+     "right": "Hinterstrang"
+    },
+    {
+     "left": "Funiculus lateralis",
+     "right": "Seitenstrang"
+    },
+    {
+     "left": "Funiculus anterior",
+     "right": "Vorderstrang"
+    }
+   ],
+   "explanation": "In den Funiculi verlaufen die auf- und absteigenden Bahnen (Tractus) vom und zum Gehirn.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-canalis-centralis",
+   "type": "single",
+   "question": "Wo liegt der Canalis centralis?",
+   "options": [
+    {
+     "text": "In der Commissura grisea der Substantia intermedia",
+     "correct": true
+    },
+    {
+     "text": "Im Funiculus posterior"
+    },
+    {
+     "text": "Im Cornu anterius"
+    },
+    {
+     "text": "Im Spinalganglion"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-rm-ende",
+   "type": "single",
+   "question": "Bis wohin reicht die Medulla spinalis beim Erwachsenen?",
+   "options": [
+    {
+     "text": "Bis zum 1./2. Lendenwirbelkörper",
+     "correct": true
+    },
+    {
+     "text": "Bis zum 12. Brustwirbelkörper"
+    },
+    {
+     "text": "Bis zum 5. Lendenwirbelkörper"
+    },
+    {
+     "text": "Bis zum 1. Coccygealwirbel",
+     "explain": "Bis dorthin zieht nur das Filum terminale."
+    }
+   ],
+   "explanation": "Sie endet als Conus medullaris. Darunter liegt nur noch die Cauda equina, deshalb kann man tiefer gefahrlos punktieren.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-rm-begriffe",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Conus medullaris",
+     "right": "Kegelförmiges Ende der Medulla spinalis"
+    },
+    {
+     "left": "Filum terminale",
+     "right": "Bindegewebsstrang (Dura mater und Pia mater) vom Conus medullaris zum 1. Coccygealwirbel"
+    },
+    {
+     "left": "Cauda equina",
+     "right": "Bündel aus Spinalnervenwurzeln unterhalb des Conus medullaris"
+    },
+    {
+     "left": "Medulla oblongata",
+     "right": "Kaudalster Teil des Gehirns, setzt sich in die Medulla spinalis fort"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-cauda-warum",
+   "type": "single",
+   "question": "Warum entsteht die **Cauda equina**?",
+   "options": [
+    {
+     "text": "Weil die Medulla spinalis kürzer ist als die Columna vertebralis und die unteren Wurzeln bis zu ihrem Foramen absteigen müssen",
+     "correct": true
+    },
+    {
+     "text": "Weil die lumbalen Spinalnerven doppelt angelegt sind"
+    },
+    {
+     "text": "Weil die Medulla spinalis im Sakralkanal verdickt ist"
+    },
+    {
+     "text": "Weil das Filum terminale Nervenzellkörper enthält"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-meningen",
+   "type": "order",
+   "question": "Ordne die Rückenmarkshäute von außen nach innen.",
+   "items": [
+    "Dura mater spinalis",
+    "Arachnoidea mater spinalis",
+    "Pia mater spinalis"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-foramen-magnum",
+   "type": "single",
+   "question": "Durch welche Öffnung tritt die Medulla spinalis aus dem Schädel in den Canalis vertebralis?",
+   "options": [
+    {
+     "text": "Foramen magnum",
+     "correct": true
+    },
+    {
+     "text": "Foramen intervertebrale"
+    },
+    {
+     "text": "Foramen transversarium"
+    },
+    {
+     "text": "Hiatus sacralis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: ZNS – Rückenmark“"
+  },
+  {
+   "id": "a1n-spinalnerven-zahl",
+   "type": "matching",
+   "question": "Wie viele Spinalnervenpaare gibt es je Abschnitt?",
+   "pairs": [
+    {
+     "left": "Zervikal",
+     "right": "8"
+    },
+    {
+     "left": "Thorakal",
+     "right": "12"
+    },
+    {
+     "left": "Lumbal und sakral jeweils",
+     "right": "5"
+    },
+    {
+     "left": "Kokzygeal",
+     "right": "1–2"
+    }
+   ],
+   "explanation": "Insgesamt 31–32 Spinalnervenpaare. Es gibt 8 Zervikalnerven, aber nur 7 Halswirbel.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Peripheres Nervensystem“"
+  },
+  {
+   "id": "a1n-spinalnerven-gesamt",
+   "type": "single",
+   "question": "Wie viele Spinalnervenpaare gibt es insgesamt?",
+   "options": [
+    {
+     "text": "31–32",
+     "correct": true
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "24"
+    },
+    {
+     "text": "33–35"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Peripheres Nervensystem“"
+  },
+  {
+   "id": "a1n-austritt-zervikal",
+   "type": "single",
+   "question": "Wo treten die Zervikalnerven C 1 bis C 7 aus?",
+   "options": [
+    {
+     "text": "Oberhalb des gleichnamigen Wirbelkörpers",
+     "correct": true
+    },
+    {
+     "text": "Unterhalb des gleichnamigen Wirbelkörpers"
+    },
+    {
+     "text": "Durch die Foramina transversaria"
+    },
+    {
+     "text": "Alle gemeinsam durch das Foramen magnum"
+    }
+   ],
+   "explanation": "Ausnahme C 8: Er tritt unterhalb von C 7 aus (es gibt keinen 8. Halswirbel). Ab Th 1 treten alle Spinalnerven unterhalb des gleichnamigen Wirbels aus.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Peripheres Nervensystem“"
+  },
+  {
+   "id": "a1n-austritt-c8",
+   "type": "single",
+   "question": "Wo tritt der Spinalnerv **C 8** aus?",
+   "options": [
+    {
+     "text": "Zwischen C 7 und Th 1",
+     "correct": true
+    },
+    {
+     "text": "Zwischen C 6 und C 7"
+    },
+    {
+     "text": "Oberhalb des Atlas"
+    },
+    {
+     "text": "Zwischen Th 1 und Th 2"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Peripheres Nervensystem“"
+  },
+  {
+   "id": "a1n-hirnnerven",
+   "type": "single",
+   "question": "Welche Aussage über die 12 Hirnnerven (Nn. craniales) stimmt laut Skript?",
+   "options": [
+    {
+     "text": "Sie versorgen den Kopf-Hals-Bereich, Ausnahmen sind N. vagus und N. accessorius",
+     "correct": true
+    },
+    {
+     "text": "Alle zwölf sind Teil des PNS im strengen Sinn",
+     "explain": "Hirnnerv I und II sind streng genommen nicht Teil des PNS."
+    },
+    {
+     "text": "Sie entspringen alle aus dem Rückenmark"
+    },
+    {
+     "text": "Sie versorgen ausschließlich die Eingeweide"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Peripheres Nervensystem“"
+  },
+  {
+   "id": "a1n-hn-nicht-pns",
+   "type": "single",
+   "question": "Welche Hirnnerven sind streng genommen **nicht** Teil des PNS?",
+   "options": [
+    {
+     "text": "Hirnnerv I und II",
+     "correct": true
+    },
+    {
+     "text": "Hirnnerv X und XI"
+    },
+    {
+     "text": "Hirnnerv III und VII"
+    },
+    {
+     "text": "Hirnnerv IX und XII"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Peripheres Nervensystem“"
+  },
+  {
+   "id": "a1n-spinalnerv-bildung",
+   "type": "single",
+   "question": "Wo wird der Spinalnerv aus Radix anterior und Radix posterior gebildet?",
+   "options": [
+    {
+     "text": "Beim Durchtritt durch das Foramen intervertebrale",
+     "correct": true
+    },
+    {
+     "text": "Im Canalis centralis"
+    },
+    {
+     "text": "Im Grenzstrangganglion"
+    },
+    {
+     "text": "Im Foramen transversarium"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“"
+  },
+  {
+   "id": "a1n-radices",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Radix anterior (ventralis, motoria)",
+     "right": "Efferenzen aus dem Cornu anterius treten aus"
+    },
+    {
+     "left": "Radix posterior (dorsalis, sensoria)",
+     "right": "Afferenzen treten in das Cornu posterius ein"
+    },
+    {
+     "left": "Spinalganglion",
+     "right": "Somata pseudounipolarer sensibler Neurone, von Mantelzellen umhüllt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“"
+  },
+  {
+   "id": "a1n-spinalnerv-aeste",
+   "type": "matching",
+   "question": "Ordne den Ästen des Spinalnervs ihr Versorgungsgebiet zu.",
+   "pairs": [
+    {
+     "left": "R. anterior",
+     "right": "Extremitäten, ventrolateraler Rumpf"
+    },
+    {
+     "left": "R. posterior",
+     "right": "Dorsaler Rumpf"
+    },
+    {
+     "left": "R. meningeus",
+     "right": "Wirbelkanal, Rückenmarkshäute"
+    },
+    {
+     "left": "Rr. communicantes",
+     "right": "Verbindung zum autonomen Nervensystem"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“"
+  },
+  {
+   "id": "a1n-spinalganglion-neurone",
+   "type": "single",
+   "question": "Welcher Neuronentyp liegt im Spinalganglion?",
+   "options": [
+    {
+     "text": "Pseudounipolare sensible Neurone",
+     "correct": true
+    },
+    {
+     "text": "Multipolare Motoneurone"
+    },
+    {
+     "text": "Postganglionäre sympathische Neurone"
+    },
+    {
+     "text": "Interneurone"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“"
+  },
+  {
+   "id": "a1n-hinterwurzel-laesion",
+   "type": "single",
+   "question": "Die Radix posterior eines Spinalnervs wird durchtrennt. Was fällt aus?",
+   "options": [
+    {
+     "text": "Die Sensibilität im zugehörigen Dermatom",
+     "correct": true
+    },
+    {
+     "text": "Die Motorik im zugehörigen Myotom",
+     "explain": "Motorische Fasern laufen über die Radix anterior."
+    },
+    {
+     "text": "Sensibilität und Motorik gleichermaßen"
+    },
+    {
+     "text": "Nur die Schweißsekretion"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“"
+  },
+  {
+   "id": "a1n-nervenhuellen",
+   "type": "order",
+   "question": "Ordne die Hüllen eines peripheren Nervs von innen nach außen.",
+   "items": [
+    "Endoneurium",
+    "Perineurium",
+    "Epineurium"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Aufbau eines peripheren Nervs“"
+  },
+  {
+   "id": "a1n-nervenhuellen-fkt",
+   "type": "matching",
+   "question": "Ordne den Hüllen des peripheren Nervs zu, was sie umhüllen und leisten.",
+   "pairs": [
+    {
+     "left": "Endoneurium",
+     "right": "Einzelne Nervenfaser: Ernährung und Regeneration"
+    },
+    {
+     "left": "Perineurium",
+     "right": "Nervenfaserbündel (10 bis einige 100 Axone): Diffusionsbarriere, Schranke für Toxine"
+    },
+    {
+     "left": "Epineurium",
+     "right": "Viele Faserbündel: mechanische Stabilität, Schutz, Einbettung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Aufbau eines peripheren Nervs“"
+  },
+  {
+   "id": "a1n-lokalanaesthetika",
+   "type": "single",
+   "question": "Welche Hülle müssen Lokalanästhetika als Diffusionsbarriere überwinden?",
+   "options": [
+    {
+     "text": "Perineurium",
+     "correct": true
+    },
+    {
+     "text": "Endoneurium"
+    },
+    {
+     "text": "Epineurium"
+    },
+    {
+     "text": "Dura mater"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Aufbau eines peripheren Nervs“"
+  },
+  {
+   "id": "a1n-epineurium-dura",
+   "type": "single",
+   "question": "Mit welcher Struktur steht das Epineurium proximal in Verbindung?",
+   "options": [
+    {
+     "text": "Dura mater",
+     "correct": true
+    },
+    {
+     "text": "Pia mater"
+    },
+    {
+     "text": "Arachnoidea mater"
+    },
+    {
+     "text": "Periost der Wirbelkörper"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Aufbau eines peripheren Nervs“"
+  },
+  {
+   "id": "a1n-rein-motorisch",
+   "type": "multiple",
+   "question": "Welche Aussagen über „rein motorische“ und „rein sensible“ periphere Nerven stimmen?",
+   "options": [
+    {
+     "text": "„Rein motorische“ Nerven führen auch afferente (propriozeptive) Fasern",
+     "correct": true
+    },
+    {
+     "text": "„Rein sensible“ Hautnerven führen auch efferente vegetative Fasern (Schweißsekretion, Vasokonstriktion, Haaraufrichtung)",
+     "correct": true
+    },
+    {
+     "text": "Manche Hirnnerven sind tatsächlich rein afferent oder rein efferent",
+     "correct": true
+    },
+    {
+     "text": "„Rein sensible“ Hautnerven enthalten nie efferente Fasern"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Aufbau eines peripheren Nervs“"
+  },
+  {
+   "id": "a1n-soma-lage",
+   "type": "matching",
+   "question": "Wo liegen die Somata der Neurone eines peripheren Nervs?",
+   "pairs": [
+    {
+     "left": "Efferente Neurone",
+     "right": "Graue Substanz der Medulla spinalis"
+    },
+    {
+     "left": "Afferente Neurone",
+     "right": "Spinalganglion"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Aufbau eines peripheren Nervs“"
+  },
+  {
+   "id": "a1n-dermatom-myotom",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Dermatom",
+     "right": "Hautbereich, der sensibel von den Fasern eines Rückenmarkssegments (eines Spinalnervs) versorgt wird"
+    },
+    {
+     "left": "Myotom",
+     "right": "Muskel oder Muskelgruppe, die von einem Rückenmarkssegment innerviert wird"
+    },
+    {
+     "left": "Kennmuskel",
+     "right": "Muskel, der vorwiegend von einem Segment (monosegmental) innerviert wird"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale Innervation“"
+  },
+  {
+   "id": "a1n-interkostal",
+   "type": "single",
+   "question": "Warum bleibt die Innervation am Rumpf rein segmental?",
+   "options": [
+    {
+     "text": "Die Rr. ventrales ziehen als Interkostalnerven einzeln in ihren Interkostalraum, ohne sich zu einem Plexus zu verflechten",
+     "correct": true
+    },
+    {
+     "text": "Am Rumpf gibt es keine Spinalnerven"
+    },
+    {
+     "text": "Die Rr. posteriores bilden dort einen Plexus"
+    },
+    {
+     "text": "Jeder Interkostalnerv führt Fasern aus mindestens drei Segmenten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale Innervation“"
+  },
+  {
+   "id": "a1n-plexus-def",
+   "type": "single",
+   "question": "Wie entsteht ein somatischer Nervenplexus?",
+   "options": [
+    {
+     "text": "Die Rr. anteriores mehrerer Spinalnerven verflechten sich",
+     "correct": true
+    },
+    {
+     "text": "Die Rr. posteriores mehrerer Spinalnerven verflechten sich"
+    },
+    {
+     "text": "Die Radices anteriores und posteriores eines Segments vereinigen sich",
+     "explain": "So entsteht der Spinalnerv."
+    },
+    {
+     "text": "Prä- und postganglionäre Fasern verflechten sich um eine Arterie",
+     "explain": "Das wäre ein vegetativer Plexus."
+    }
+   ],
+   "explanation": "Ergebnis sind gemischt-segmentale periphere Nerven, also Nerven mit Fasern aus mehreren Segmenten.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Periphere Innervation“"
+  },
+  {
+   "id": "a1n-plexus-ordnung",
+   "type": "single",
+   "question": "Was geschieht mit der segmentalen Ordnung der Fasern in einem Plexusnerv?",
+   "options": [
+    {
+     "text": "Sie bleibt erhalten: Die Fasern enden in der Extremität wieder segmental geordnet, deshalb gibt es auch dort Dermatome und Myotome",
+     "correct": true
+    },
+    {
+     "text": "Sie geht vollständig verloren"
+    },
+    {
+     "text": "Sie besteht nur für motorische Fasern weiter"
+    },
+    {
+     "text": "Sie wird im Spinalganglion neu sortiert"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Periphere Innervation“"
+  },
+  {
+   "id": "a1n-plexus-segmente",
+   "type": "matching",
+   "question": "Ordne den somatischen Plexus ihre Segmente zu.",
+   "pairs": [
+    {
+     "left": "Plexus cervicalis",
+     "right": "C 1 – C 4"
+    },
+    {
+     "left": "Plexus brachialis",
+     "right": "C 5 – Th 1"
+    },
+    {
+     "left": "Plexus lumbalis",
+     "right": "L 1 – L 4"
+    },
+    {
+     "left": "Plexus sacralis",
+     "right": "L 4 – S 4"
+    },
+    {
+     "left": "Plexus coccygeus",
+     "right": "S 5 – Co 2"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Periphere Innervation“"
+  },
+  {
+   "id": "a1n-plexus-gebiete",
+   "type": "matching",
+   "question": "Ordne den Plexus ihre Versorgungsgebiete zu.",
+   "pairs": [
+    {
+     "left": "Plexus cervicalis",
+     "right": "Kopf, Hals, Diaphragma"
+    },
+    {
+     "left": "Plexus brachialis",
+     "right": "Schulter, Ober- und Unterarm, Brust und Rücken"
+    },
+    {
+     "left": "Plexus lumbalis",
+     "right": "Hüfte und Genitalien, Ober- und Unterschenkel"
+    },
+    {
+     "left": "Plexus sacralis",
+     "right": "Gesäß, Ober- und Unterschenkel, Fuß"
+    },
+    {
+     "left": "Plexus coccygeus",
+     "right": "Haut über Os coccygis und Anus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Periphere Innervation“"
+  },
+  {
+   "id": "a1n-zwerchfell-plexus",
+   "type": "single",
+   "question": "Aus welchem Plexus wird das Diaphragma innerviert?",
+   "options": [
+    {
+     "text": "Plexus cervicalis",
+     "correct": true
+    },
+    {
+     "text": "Plexus brachialis"
+    },
+    {
+     "text": "Plexus lumbalis"
+    },
+    {
+     "text": "Interkostalnerven allein"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Periphere Innervation“"
+  },
+  {
+   "id": "a1n-femoralis-segmente",
+   "type": "single",
+   "question": "Aus welchen Segmenten stammt der N. femoralis?",
+   "options": [
+    {
+     "text": "L 2 – L 4",
+     "correct": true
+    },
+    {
+     "text": "L 4 – S 3"
+    },
+    {
+     "text": "Th 12 – L 1"
+    },
+    {
+     "text": "S 2 – S 4"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale & periphere Innervation“"
+  },
+  {
+   "id": "a1n-femoralis",
+   "type": "multiple",
+   "question": "Was innerviert der N. femoralis laut Skript?",
+   "options": [
+    {
+     "text": "M. quadriceps femoris",
+     "correct": true
+    },
+    {
+     "text": "Haut der Vorderseite des Oberschenkels",
+     "correct": true
+    },
+    {
+     "text": "Haut der medialen Seite von Unterschenkel und Fuß",
+     "correct": true
+    },
+    {
+     "text": "Haut der lateralen Oberschenkelseite",
+     "explain": "Das ist das Gebiet des N. cutaneus femoris lateralis."
+    },
+    {
+     "text": "Gesäßmuskulatur"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale & periphere Innervation“"
+  },
+  {
+   "id": "a1n-grenzen",
+   "type": "single",
+   "question": "Worin unterscheiden sich Rumpf und Extremitäten bei segmentaler und peripherer Innervation?",
+   "options": [
+    {
+     "text": "An den Extremitäten gibt es beides, die Grenzen stimmen aber nicht überein. Am Rumpf decken sie sich",
+     "correct": true
+    },
+    {
+     "text": "Am Rumpf gibt es nur periphere, an den Extremitäten nur segmentale Innervation"
+    },
+    {
+     "text": "An den Extremitäten decken sich die Grenzen, am Rumpf nicht"
+    },
+    {
+     "text": "Es gibt keinen Unterschied"
+    }
+   ],
+   "explanation": "Ein Dermatom der Extremität wird durch die segmental endenden Fasern mehrerer peripherer Nerven gebildet.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale & periphere Innervation“"
+  },
+  {
+   "id": "a1n-laesion-sens",
+   "type": "matching",
+   "question": "Ordne der Läsion das Muster der Empfindungsstörung zu.",
+   "pairs": [
+    {
+     "left": "Läsion eines Spinalnervs oder seiner Radix posterior",
+     "right": "Ausfall im Dermatom des betroffenen Segments"
+    },
+    {
+     "left": "Läsion eines peripheren Nervs",
+     "right": "Ausfall im Innervationsgebiet dieses Nervs"
+    }
+   ],
+   "explanation": "Typische Ursachen: Bandscheibenvorfall oder Foramenstenose (radikulär) bzw. Druck, Kompression, Durchtrennung (peripher).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale & periphere Innervation“"
+  },
+  {
+   "id": "a1n-parese-warum",
+   "type": "single",
+   "question": "Warum führt die Läsion **eines** Spinalnervs meist nur zu einer Parese und nicht zu einer Paralyse?",
+   "options": [
+    {
+     "text": "Weil die meisten Muskeln polysegmental innerviert sind und die übrigen Segmente erhalten bleiben",
+     "correct": true
+    },
+    {
+     "text": "Weil die Radix posterior die Motorik übernimmt"
+    },
+    {
+     "text": "Weil die Muskeln von der Gegenseite mitinnerviert werden"
+    },
+    {
+     "text": "Weil Motoneurone sich innerhalb von Stunden regenerieren"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale & periphere Innervation“"
+  },
+  {
+   "id": "a1n-parese-paralyse",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Parese",
+     "right": "Inkompletter Ausfall"
+    },
+    {
+     "left": "Paralyse",
+     "right": "Komplette Lähmung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale & periphere Innervation“"
+  },
+  {
+   "id": "a1n-kennmuskel-nutzen",
+   "type": "single",
+   "question": "Wozu dienen **Kennmuskeln** klinisch?",
+   "options": [
+    {
+     "text": "Zur Erkennung und Einordnung der Schädigung einzelner Rückenmarkssegmente",
+     "correct": true
+    },
+    {
+     "text": "Zur Bestimmung der Muskelkraft im Seitenvergleich"
+    },
+    {
+     "text": "Zur Prüfung der Hautsensibilität"
+    },
+    {
+     "text": "Zur Unterscheidung von Sympathikus und Parasympathikus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Segmentale & periphere Innervation“"
+  },
+  {
+   "id": "a1n-reflex-def",
+   "type": "single",
+   "question": "Was ist ein **Reflex**?",
+   "options": [
+    {
+     "text": "Eine schnelle, unwillkürliche Reaktion auf einen Reiz, vermittelt über einen Reflexbogen",
+     "correct": true
+    },
+    {
+     "text": "Eine willkürliche, erlernte Bewegung"
+    },
+    {
+     "text": "Eine langsame hormonelle Anpassung"
+    },
+    {
+     "text": "Eine bewusste Schmerzwahrnehmung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Reflexe“"
+  },
+  {
+   "id": "a1n-reflexbogen",
+   "type": "order",
+   "question": "Ordne die Stationen des Reflexbogens (Muskeleigenreflex).",
+   "items": [
+    "Muskelspindel registriert die Dehnung",
+    "Weiterleitung über afferente Fasern zur Medulla spinalis",
+    "Übertragung auf das Motoneuron",
+    "Weiterleitung über efferente Fasern zum Muskel",
+    "Muskelkontraktion"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Reflexe“"
+  },
+  {
+   "id": "a1n-eigen-fremd",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Eigenreflex",
+     "right": "Monosynaptisch, Ort der Reizaufnahme und Effektor sind identisch"
+    },
+    {
+     "left": "Fremdreflex",
+     "right": "Polysynaptisch, Reiz in einem anderen Gewebe (z. B. Haut), Verschaltung über Interneurone"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Reflexe“"
+  },
+  {
+   "id": "a1n-psr",
+   "type": "single",
+   "question": "Welche Segmente prüft der Patellarsehnenreflex?",
+   "options": [
+    {
+     "text": "L 3/L 4",
+     "correct": true
+    },
+    {
+     "text": "L 5/S 1"
+    },
+    {
+     "text": "C 5/C 6"
+    },
+    {
+     "text": "S 2 – S 4"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Reflexe“"
+  },
+  {
+   "id": "a1n-reflex-rezeptor",
+   "type": "single",
+   "question": "Welcher Rezeptor nimmt beim Muskeleigenreflex den Reiz auf?",
+   "options": [
+    {
+     "text": "Muskelspindel (registriert die Muskeldehnung)",
+     "correct": true
+    },
+    {
+     "text": "Schmerzrezeptor der Haut"
+    },
+    {
+     "text": "Motorische Endplatte"
+    },
+    {
+     "text": "Renshaw-Zelle"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Reflexe“"
+  }
+ ]
+}

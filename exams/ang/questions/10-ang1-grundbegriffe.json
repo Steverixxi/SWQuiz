@@ -1,0 +1,1931 @@
+{
+ "chapter": "ANG 1 – Grundbegriffe, Bauplan, Körperhöhlen",
+ "source": "Skript ANG 1 – Allgemeine Anatomie",
+ "questions": [
+  {
+   "id": "a1g-def-faecher",
+   "type": "matching",
+   "question": "Ordne die Begriffe ihrer Definition zu.",
+   "pairs": [
+    {
+     "left": "Morphologie",
+     "right": "Lehre von Form und Struktur von Organismen"
+    },
+    {
+     "left": "Anatomie",
+     "right": "Zergliederung zum Erkenntnisgewinn der Morphologie"
+    },
+    {
+     "left": "Histologie",
+     "right": "Lehre der Gewebe"
+    },
+    {
+     "left": "Zytologie",
+     "right": "Lehre der Zellen"
+    },
+    {
+     "left": "Embryologie",
+     "right": "Beschreibt die Entwicklung von Organismen"
+    },
+    {
+     "left": "Topographie",
+     "right": "Lehre von den räumlichen Lagebeziehungen anatomischer Strukturen innerhalb einer Körperregion"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-anatomie-wort",
+   "type": "single",
+   "question": "Aus welchen altgriechischen Wortteilen setzt sich **Anatomie** zusammen?",
+   "options": [
+    {
+     "text": "ana („auf“) und tome („Schnitt, Schneiden“)",
+     "correct": true
+    },
+    {
+     "text": "morphe („Gestalt“) und logos („Lehre“)",
+     "explain": "Das ist Morphologie."
+    },
+    {
+     "text": "topos („Ort“) und graphein („beschreiben“)",
+     "explain": "Das ist Topographie."
+    },
+    {
+     "text": "ana („auf“) und logos („Lehre“)"
+    }
+   ],
+   "explanation": "Anatomie bedeutet wörtlich „Aufschneiden“: die Zergliederung zum Erkenntnisgewinn der Morphologie.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-morphologie-wort",
+   "type": "single",
+   "question": "Was bedeuten die Wortteile von **Morphologie**?",
+   "options": [
+    {
+     "text": "morphe = Gestalt, Form; logos = Lehre",
+     "correct": true
+    },
+    {
+     "text": "morphe = Schnitt; logos = Lehre"
+    },
+    {
+     "text": "morphe = Ort; logos = beschreiben"
+    },
+    {
+     "text": "morphe = Gewebe; logos = Lehre"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-topographie-wort",
+   "type": "single",
+   "question": "Woher stammt der Begriff **Topographie**?",
+   "options": [
+    {
+     "text": "topos („Ort, Platz“) und graphein („zeichnen, beschreiben“)",
+     "correct": true
+    },
+    {
+     "text": "tome („Schnitt“) und graphein („zeichnen“)"
+    },
+    {
+     "text": "topos („Ort“) und logos („Lehre“)"
+    },
+    {
+     "text": "morphe („Form“) und graphein („beschreiben“)"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-mikroskopisch",
+   "type": "multiple",
+   "question": "Welche Teilgebiete gehören zur **mikroskopischen Anatomie**?",
+   "options": [
+    {
+     "text": "Histologie",
+     "correct": true
+    },
+    {
+     "text": "Zytologie",
+     "correct": true
+    },
+    {
+     "text": "Molekulare Anatomie",
+     "correct": true
+    },
+    {
+     "text": "Topographische Anatomie"
+    },
+    {
+     "text": "Makroskopische Anatomie",
+     "explain": "Sie beschreibt die mit bloßem Auge sichtbaren Strukturen."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-makroskopisch",
+   "type": "single",
+   "question": "Was beschreibt die **makroskopische Anatomie**?",
+   "options": [
+    {
+     "text": "Die mit bloßem Auge sichtbaren Strukturen",
+     "correct": true
+    },
+    {
+     "text": "Die mit Mikroskopen sichtbaren Strukturen"
+    },
+    {
+     "text": "Die Entwicklung von Organismen"
+    },
+    {
+     "text": "Die Baupläne verschiedener Organismen im Vergleich"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-teilgebiete",
+   "type": "matching",
+   "question": "Ordne die Betrachtungsweisen der Anatomie zu.",
+   "pairs": [
+    {
+     "left": "Deskriptive Anatomie",
+     "right": "Beschreibt anatomische Strukturen"
+    },
+    {
+     "left": "Vergleichende Anatomie",
+     "right": "Vergleicht Baupläne verschiedener Organismen"
+    },
+    {
+     "left": "Topographische Anatomie",
+     "right": "Beschreibt räumliche Lage von und Beziehungen zwischen Strukturen"
+    },
+    {
+     "left": "Systematische Anatomie",
+     "right": "Gruppiert Strukturen zu funktionell zusammenhängenden Organsystemen"
+    },
+    {
+     "left": "Funktionelle Anatomie",
+     "right": "Stellt Zusammenhänge zwischen Struktur und Funktion her"
+    },
+    {
+     "left": "Klinische Anatomie",
+     "right": "Angewandte Anatomie mit topographischen, systematischen und funktionellen Aspekten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-systematisch-vs-topo",
+   "type": "single",
+   "question": "Du lernst alle Arterien des Körpers als zusammenhängendes Gefäßsystem. Welche Betrachtungsweise ist das?",
+   "options": [
+    {
+     "text": "Systematische Anatomie",
+     "correct": true
+    },
+    {
+     "text": "Topographische Anatomie",
+     "explain": "Sie würde alle Strukturen einer Region (z. B. der Fossa axillaris) gemeinsam betrachten."
+    },
+    {
+     "text": "Vergleichende Anatomie"
+    },
+    {
+     "text": "Mikroskopische Anatomie"
+    }
+   ],
+   "explanation": "Die **systematische** Anatomie gruppiert Strukturen zu Organsystemen, die **topographische** betrachtet die Lagebeziehungen aller Strukturen einer Region.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Was ist Anatomie? Definitionen“"
+  },
+  {
+   "id": "a1g-hierarchie",
+   "type": "order",
+   "question": "Ordne die Hierarchie des Körperbauplans vom Kleinsten zum Größten.",
+   "items": [
+    "Zellen",
+    "Gewebe",
+    "Organe",
+    "Organsysteme",
+    "Organismus"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bauplan des menschlichen Körpers“"
+  },
+  {
+   "id": "a1g-bauplan-1",
+   "type": "matching",
+   "question": "Ordne die Bauprinzipien des menschlichen Körpers ihrer Beschreibung zu (Teil 1).",
+   "pairs": [
+    {
+     "left": "Symmetrie",
+     "right": "Bilateraler Grundbauplan mit rechter und linker Körperhälfte"
+    },
+    {
+     "left": "Segmentierung",
+     "right": "Serielle Wiederholung ähnlicher Strukturen"
+    },
+    {
+     "left": "Röhrenbau",
+     "right": "Hohlorgane mit Wand und Lumen"
+    },
+    {
+     "left": "Schichtung",
+     "right": "Funktionell unterschiedliche Gewebeschichten"
+    },
+    {
+     "left": "Spezialisierung",
+     "right": "Unterschiedliche Struktur für unterschiedliche Funktionen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bauplan des menschlichen Körpers“"
+  },
+  {
+   "id": "a1g-bauplan-2",
+   "type": "matching",
+   "question": "Ordne die Bauprinzipien des menschlichen Körpers ihrer Beschreibung zu (Teil 2).",
+   "pairs": [
+    {
+     "left": "Kompartimentierung",
+     "right": "Abgrenzung anatomischer und funktioneller Räume"
+    },
+    {
+     "left": "Zentralisierung",
+     "right": "Bündelung von Steuerung und Verarbeitung"
+    },
+    {
+     "left": "Vernetzung",
+     "right": "Verbindung einzelner Strukturen zu funktionellen Netzwerken"
+    },
+    {
+     "left": "Oberflächenoptimierung",
+     "right": "Oberflächenvergrößerung bei begrenztem Volumen"
+    },
+    {
+     "left": "Hierarchie",
+     "right": "Zellen > Gewebe > Organe > Organsysteme > Organismus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bauplan des menschlichen Körpers“"
+  },
+  {
+   "id": "a1g-bauplan-beispiele",
+   "type": "matching",
+   "question": "Ordne jedem Bauprinzip die im Skript genannten Beispiele zu.",
+   "pairs": [
+    {
+     "left": "Segmentierung",
+     "right": "Vertebrae, Costae, Nn. spinales"
+    },
+    {
+     "left": "Röhrenbau",
+     "right": "Gefäße, Darm, Atemwege, Harnwege"
+    },
+    {
+     "left": "Schichtung",
+     "right": "Mukosa, Muskelschichten, Bindegewebe"
+    },
+    {
+     "left": "Kompartimentierung",
+     "right": "Körperhöhlen, Faszienräume"
+    },
+    {
+     "left": "Zentralisierung",
+     "right": "Gehirn, Rückenmark, zentrale Kreislauforgane"
+    },
+    {
+     "left": "Vernetzung",
+     "right": "Nerven, Gefäße, Lymphbahnen"
+    },
+    {
+     "left": "Oberflächenoptimierung",
+     "right": "Falten, Zotten, Alveolen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bauplan des menschlichen Körpers“"
+  },
+  {
+   "id": "a1g-symmetrie-abweichung",
+   "type": "single",
+   "question": "Wo weicht der Körper vom bilateral-symmetrischen Grundbauplan ab?",
+   "options": [
+    {
+     "text": "Bei den inneren Organen",
+     "correct": true
+    },
+    {
+     "text": "Bei den Extremitäten"
+    },
+    {
+     "text": "Bei der Columna vertebralis"
+    },
+    {
+     "text": "Bei den Nn. spinales"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bauplan des menschlichen Körpers“"
+  },
+  {
+   "id": "a1g-plastinat-def",
+   "type": "single",
+   "question": "Was geschieht bei der **Plastination** mit dem Gewebe?",
+   "options": [
+    {
+     "text": "Wasser und lösliche Fette werden durch Kunststoffe (Polymere) wie Silikon oder Epoxidharz ersetzt",
+     "correct": true
+    },
+    {
+     "text": "Das Gewebe wird in Formalin dauerhaft eingelegt",
+     "explain": "Formalin dient nur der Fixierung im ersten Schritt."
+    },
+    {
+     "text": "Das Gewebe wird gefriergetrocknet und lackiert"
+    },
+    {
+     "text": "Proteine werden durch Aceton ersetzt",
+     "explain": "Aceton entfernt Wasser und Fette und wird danach selbst durch Kunststoff ersetzt."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Plastinate“"
+  },
+  {
+   "id": "a1g-plastination-schritte",
+   "type": "order",
+   "question": "Ordne die Schritte der Plastination.",
+   "items": [
+    "Fixierung (Formalin) und Präparation",
+    "Entwässerung und Entfettung mit Aceton",
+    "Forcierte Imprägnierung im Vakuum",
+    "Positionierung",
+    "Aushärtung"
+   ],
+   "explanation": "Im Vakuum wird das Aceton durch flüssigen Kunststoff (z. B. Silikon) ersetzt. Erst nach der Positionierung wird der Kunststoff ausgehärtet.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Plastinate“"
+  },
+  {
+   "id": "a1g-plastination-impraegnierung",
+   "type": "single",
+   "question": "Was passiert bei der **forcierten Imprägnierung**?",
+   "options": [
+    {
+     "text": "Im Vakuum wird das Aceton durch flüssigen Kunststoff (z. B. Silikon) ersetzt",
+     "correct": true
+    },
+    {
+     "text": "Wasser wird durch Aceton ersetzt",
+     "explain": "Das ist der Schritt davor (Entwässerung und Entfettung)."
+    },
+    {
+     "text": "Der Kunststoff wird durch Gas, Wärme oder Licht ausgehärtet",
+     "explain": "Das ist der letzte Schritt."
+    },
+    {
+     "text": "Das Gewebe wird mit Formalin konserviert"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Plastinate“"
+  },
+  {
+   "id": "a1g-plastination-aushaertung",
+   "type": "multiple",
+   "question": "Wodurch kann der Kunststoff bei der Plastination **ausgehärtet** werden?",
+   "options": [
+    {
+     "text": "Gas",
+     "correct": true
+    },
+    {
+     "text": "Wärme",
+     "correct": true
+    },
+    {
+     "text": "Licht",
+     "correct": true
+    },
+    {
+     "text": "Aceton"
+    },
+    {
+     "text": "Vakuum"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Plastinate“"
+  },
+  {
+   "id": "a1g-plastination-zeit",
+   "type": "single",
+   "question": "Wie groß ist der Zeitaufwand für Präparation und Plastination eines ganzen menschlichen Körpers?",
+   "options": [
+    {
+     "text": "Rund 1.500 Arbeitsstunden, etwa ein Jahr",
+     "correct": true
+    },
+    {
+     "text": "Rund 150 Arbeitsstunden, etwa ein Monat"
+    },
+    {
+     "text": "Rund 500 Arbeitsstunden, etwa drei Monate"
+    },
+    {
+     "text": "Rund 15.000 Arbeitsstunden, etwa fünf Jahre"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Plastinate“"
+  },
+  {
+   "id": "a1g-plastinat-eigenschaften",
+   "type": "multiple",
+   "question": "Welche Eigenschaften haben Plastinate?",
+   "options": [
+    {
+     "text": "Langlebig",
+     "correct": true
+    },
+    {
+     "text": "Trocken",
+     "correct": true
+    },
+    {
+     "text": "Weitgehend geruchlos",
+     "correct": true
+    },
+    {
+     "text": "Detailgetreue Darstellung anatomischer Strukturen",
+     "correct": true
+    },
+    {
+     "text": "Müssen feucht gelagert werden"
+    },
+    {
+     "text": "Nur aus tierischem Gewebe herstellbar"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Plastinate“"
+  },
+  {
+   "id": "a1g-plastinat-umgang",
+   "type": "multiple",
+   "question": "Welche Regeln gelten im Umgang mit Plastinaten und Scheiben?",
+   "options": [
+    {
+     "text": "Zum Zeigen nur Holzsonden verwenden",
+     "correct": true
+    },
+    {
+     "text": "Scheiben auf Leuchttischen betrachten",
+     "correct": true
+    },
+    {
+     "text": "Kein Social Media",
+     "correct": true
+    },
+    {
+     "text": "Im Unterrichtsraum nicht essen und trinken (Ausnahme: Wasser)",
+     "correct": true
+    },
+    {
+     "text": "Plastinate dürfen grundsätzlich nicht angefasst werden",
+     "explain": "Sie sind auch zum Anfassen da, damit man Anatomie „begreifen“ kann. Auf saubere Hände achten."
+    },
+    {
+     "text": "Metallsonden sind zum Zeigen erlaubt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Plastinate“"
+  },
+  {
+   "id": "a1g-norm-variation",
+   "type": "matching",
+   "question": "Ordne die Begriffe zu.",
+   "pairs": [
+    {
+     "left": "Norm",
+     "right": "Typische anatomische Ausprägung von Strukturen hinsichtlich Form, Größe, Lage und Aufbau"
+    },
+    {
+     "left": "Anatomische Variation",
+     "right": "Abweichung von der häufigsten Ausprägung innerhalb der natürlichen Variationsbreite, ohne Krankheitswert"
+    },
+    {
+     "left": "Anomalie",
+     "right": "Deutlich abweichende Ausbildung einer Struktur, häufig entwicklungsbedingt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Norm und Variation“"
+  },
+  {
+   "id": "a1g-anomalie-funktion",
+   "type": "single",
+   "question": "Welche Aussage zur **Anomalie** trifft zu?",
+   "options": [
+    {
+     "text": "Sie ist nicht zwingend mit einer Funktionsstörung verbunden",
+     "correct": true
+    },
+    {
+     "text": "Sie hat immer Krankheitswert"
+    },
+    {
+     "text": "Sie liegt innerhalb der natürlichen Variationsbreite",
+     "explain": "Das gilt für die anatomische Variation."
+    },
+    {
+     "text": "Sie entsteht fast immer erst im Alter",
+     "explain": "Sie ist häufig entwicklungsbedingt."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Norm und Variation“"
+  },
+  {
+   "id": "a1g-variation-regel",
+   "type": "single",
+   "question": "Welche Kernaussage gilt für anatomische Variation?",
+   "options": [
+    {
+     "text": "Variation ist die Regel, nicht jede Abweichung von der Norm ist pathologisch",
+     "correct": true
+    },
+    {
+     "text": "Variation ist selten und meist pathologisch"
+    },
+    {
+     "text": "Jede Abweichung von der Norm ist eine Anomalie"
+    },
+    {
+     "text": "Variation betrifft nur innere Organe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Norm und Variation“"
+  },
+  {
+   "id": "a1g-variation-faktoren",
+   "type": "matching",
+   "question": "Ordne die Einflussfaktoren auf die anatomische Variation ihren Beispielen zu.",
+   "pairs": [
+    {
+     "left": "Geschlecht",
+     "right": "Beckenform, Muskelmasse, Fettverteilung"
+    },
+    {
+     "left": "Alter",
+     "right": "Veränderungen während Wachstum, Reifung und Alterung, z. B. Knochenstruktur, Organvolumen"
+    },
+    {
+     "left": "Konstitution",
+     "right": "Individueller Körperbau, z. B. schmal oder breit"
+    },
+    {
+     "left": "Körpermaße",
+     "right": "Körpergröße, Körpergewicht, Organmaße, Extremitätenlängen"
+    },
+    {
+     "left": "Körperproportionen",
+     "right": "Größenverhältnisse von Caput, Truncus und Extremitäten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Norm und Variation“"
+  },
+  {
+   "id": "a1g-truncus-teile",
+   "type": "multiple",
+   "question": "Welche Abschnitte gehören zum **Truncus**?",
+   "options": [
+    {
+     "text": "Thorax",
+     "correct": true
+    },
+    {
+     "text": "Abdomen",
+     "correct": true
+    },
+    {
+     "text": "Pelvis",
+     "correct": true
+    },
+    {
+     "text": "Collum"
+    },
+    {
+     "text": "Caput"
+    },
+    {
+     "text": "Cingulum membri superioris",
+     "explain": "Der Schultergürtel gehört zum Membrum superius."
+    }
+   ],
+   "explanation": "Partes corporis: Caput (Kopf), Collum (Hals), Truncus (Rumpf) mit Thorax, Abdomen und Pelvis, Membrum superius und Membrum inferius.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Topographische Gliederung“"
+  },
+  {
+   "id": "a1g-membra",
+   "type": "matching",
+   "question": "Ordne die Abschnitte der Extremitäten zu.",
+   "pairs": [
+    {
+     "left": "Cingulum membri superioris",
+     "right": "Verbindet die obere Extremität mit dem Truncus (Clavicula, Scapula)"
+    },
+    {
+     "left": "Pars libera membri superioris",
+     "right": "Freier Teil der oberen Extremität"
+    },
+    {
+     "left": "Cingulum membri inferioris",
+     "right": "Verbindet die untere Extremität mit dem Truncus (Ossa coxae)"
+    },
+    {
+     "left": "Pars libera membri inferioris",
+     "right": "Freier Teil der unteren Extremität"
+    }
+   ],
+   "explanation": "Cingulum = Gürtel (Schulter- bzw. Beckengürtel), Pars libera = freie Gliedmaße.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Topographische Gliederung“"
+  },
+  {
+   "id": "a1g-cavitas-def",
+   "type": "single",
+   "question": "Was ist eine **Cavitas corporis**?",
+   "options": [
+    {
+     "text": "Ein Raum, der von Knochen, Muskeln und/oder Bindegewebe begrenzt wird, um die enthaltenen Organe zu schützen, zu stabilisieren und ihre Bewegung zu ermöglichen",
+     "correct": true
+    },
+    {
+     "text": "Ein mit Luft gefüllter Hohlraum in einem Knochen",
+     "explain": "Das sind Ossa pneumatica."
+    },
+    {
+     "text": "Das Lumen eines Hohlorgans"
+    },
+    {
+     "text": "Ein Spalt zwischen zwei Gelenkflächen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Topographische Gliederung“"
+  },
+  {
+   "id": "a1g-cavitates-liste",
+   "type": "multiple",
+   "question": "Welche Körperhöhlen (Cavitates corporis) nennt das Skript?",
+   "options": [
+    {
+     "text": "Cavitas cranii",
+     "correct": true
+    },
+    {
+     "text": "Canalis vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Cavitas thoracis",
+     "correct": true
+    },
+    {
+     "text": "Cavitas abdominalis",
+     "correct": true
+    },
+    {
+     "text": "Cavitas pelvis",
+     "correct": true
+    },
+    {
+     "text": "Cavitas medullaris",
+     "explain": "Das ist die Markhöhle eines Röhrenknochens."
+    },
+    {
+     "text": "Cavitas glenoidalis",
+     "explain": "Das ist die Gelenkpfanne der Scapula."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Topographische Gliederung“"
+  },
+  {
+   "id": "a1g-serosa",
+   "type": "matching",
+   "question": "Ordne die Begriffe zur Serosa zu.",
+   "pairs": [
+    {
+     "left": "Serosa",
+     "right": "Mesothel, das eine Körperhöhle auskleidet"
+    },
+    {
+     "left": "Parietale Serosa",
+     "right": "Kleidet die Wand der Körperhöhle aus"
+    },
+    {
+     "left": "Viszerale Serosa",
+     "right": "Bedeckt die Oberfläche der Organe"
+    },
+    {
+     "left": "Seröser Spalt",
+     "right": "Liegt zwischen parietaler und viszeraler Serosa"
+    },
+    {
+     "left": "Liquor serosus",
+     "right": "Von der Serosa produzierte Flüssigkeit im serösen Spalt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Topographische Gliederung“"
+  },
+  {
+   "id": "a1g-seroeser-spalt-funktion",
+   "type": "single",
+   "question": "Welche Funktion hat der mit Liquor serosus gefüllte **seröse Spalt**?",
+   "options": [
+    {
+     "text": "Reduktion der Reibung zwischen Organen und Höhlenwand, dadurch Beweglichkeit der Organe",
+     "correct": true
+    },
+    {
+     "text": "Ernährung der Organe über Diffusion"
+    },
+    {
+     "text": "Fixierung der Organe an der Höhlenwand"
+    },
+    {
+     "text": "Speicherung von Lymphe"
+    }
+   ],
+   "explanation": "Deshalb können sich z. B. Pulmones, Cor und Darm gegen die Wand ihrer Höhle verschieben.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Topographische Gliederung“"
+  },
+  {
+   "id": "a1g-thorax-raeume",
+   "type": "matching",
+   "question": "Ordne die Räume der Cavitas thoracis ihrem Inhalt zu.",
+   "pairs": [
+    {
+     "left": "Cavitates pleurales",
+     "right": "Pulmones"
+    },
+    {
+     "left": "Mediastinum",
+     "right": "Teile von Oesophagus und Trachea, Thymus, Leitungsbahnen"
+    },
+    {
+     "left": "Cavitas pericardiaca",
+     "right": "Cor"
+    }
+   ],
+   "explanation": "Die Cavitates pleurales (mit Pleura) und die Cavitas pericardiaca (mit Perikard) sind **seröse Höhlen**. Das Mediastinum (Mittelfellraum zwischen den Pleurahöhlen) ist ein **Bindegewebsraum**.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Brusthöhle“"
+  },
+  {
+   "id": "a1g-mediastinum",
+   "type": "single",
+   "question": "Was ist das **Mediastinum**?",
+   "options": [
+    {
+     "text": "Der Bindegewebsraum zwischen den beiden Cavitates pleurales",
+     "correct": true
+    },
+    {
+     "text": "Die seröse Höhle um das Cor",
+     "explain": "Das ist die Cavitas pericardiaca."
+    },
+    {
+     "text": "Der Raum zwischen Pleura parietalis und Pleura visceralis"
+    },
+    {
+     "text": "Die Trennwand zwischen Cavitas thoracis und Cavitas abdominalis",
+     "explain": "Das ist das Diaphragma."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Brusthöhle“"
+  },
+  {
+   "id": "a1g-diaphragma-trennt",
+   "type": "single",
+   "question": "Welche Struktur trennt die Cavitas thoracis von der Cavitas abdominalis?",
+   "options": [
+    {
+     "text": "Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Mediastinum"
+    },
+    {
+     "text": "Peritoneum parietale"
+    },
+    {
+     "text": "Linea terminalis",
+     "explain": "Sie trennt Pelvis major und Pelvis minor."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Brusthöhle“"
+  },
+  {
+   "id": "a1g-seroese-hoehlen",
+   "type": "multiple",
+   "question": "Welche Räume sind **seröse Höhlen** (mit seröser Haut ausgekleidet)?",
+   "options": [
+    {
+     "text": "Cavitas pleuralis",
+     "correct": true
+    },
+    {
+     "text": "Cavitas pericardiaca",
+     "correct": true
+    },
+    {
+     "text": "Cavitas peritonealis",
+     "correct": true
+    },
+    {
+     "text": "Mediastinum",
+     "explain": "Bindegewebsraum."
+    },
+    {
+     "text": "Spatium retroperitoneale",
+     "explain": "Bindegewebsraum."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folien „Körperhöhlen“"
+  },
+  {
+   "id": "a1g-peritoneum",
+   "type": "matching",
+   "question": "Ordne die Begriffe zum Peritoneum zu.",
+   "pairs": [
+    {
+     "left": "Peritoneum parietale",
+     "right": "Kleidet die Bauchwand aus"
+    },
+    {
+     "left": "Peritoneum viscerale",
+     "right": "Umgibt die intraperitonealen Bauchorgane"
+    },
+    {
+     "left": "Meso (Mesenterium)",
+     "right": "Peritonealduplikatur zwischen Organ und hinterer Bauchwand, in der Leitungsbahnen verlaufen"
+    }
+   ],
+   "explanation": "Das Meso (Gekröse) hängt die Organe auf und führt ihre Gefäße und Nerven.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-peritonealverhaeltnisse",
+   "type": "matching",
+   "question": "Ordne die Peritonealverhältnisse zu.",
+   "pairs": [
+    {
+     "left": "Intraperitoneal",
+     "right": "Von Peritoneum viscerale umgeben und über ein Meso fixiert"
+    },
+    {
+     "left": "Primär retroperitoneal",
+     "right": "Liegt von Anfang an dorsal der Cavitas peritonealis im Spatium retroperitoneale"
+    },
+    {
+     "left": "Sekundär retroperitoneal",
+     "right": "Nur noch zum Teil von Peritoneum bedeckt, weil die Hinterwand während des Wachstums mit der hinteren Bauchwand verwachsen ist"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-intraperitoneal",
+   "type": "multiple",
+   "question": "Welche Organe liegen **intraperitoneal** (in der Cavitas peritonealis abdominis)?",
+   "options": [
+    {
+     "text": "Hepar",
+     "correct": true
+    },
+    {
+     "text": "Splen",
+     "correct": true
+    },
+    {
+     "text": "Gaster",
+     "correct": true
+    },
+    {
+     "text": "Jejunum und Ileum",
+     "correct": true
+    },
+    {
+     "text": "Colon transversum",
+     "correct": true
+    },
+    {
+     "text": "Ren"
+    },
+    {
+     "text": "Pankreas"
+    },
+    {
+     "text": "Colon ascendens"
+    }
+   ],
+   "explanation": "Intraperitoneal: Hepar, Vesica biliaris, Splen, Gaster, ein Teil des Duodenums, Jejunum, Ileum, Caecum, Colon transversum, Colon sigmoideum.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-primaer-retro",
+   "type": "multiple",
+   "question": "Welche Strukturen liegen **primär retroperitoneal**?",
+   "options": [
+    {
+     "text": "Ren",
+     "correct": true
+    },
+    {
+     "text": "Ureter",
+     "correct": true
+    },
+    {
+     "text": "Glandula suprarenalis",
+     "correct": true
+    },
+    {
+     "text": "Aorta",
+     "correct": true
+    },
+    {
+     "text": "V. cava inferior",
+     "correct": true
+    },
+    {
+     "text": "Pankreas",
+     "explain": "Sekundär retroperitoneal."
+    },
+    {
+     "text": "Splen",
+     "explain": "Intraperitoneal."
+    },
+    {
+     "text": "Colon descendens",
+     "explain": "Sekundär retroperitoneal."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-sekundaer-retro",
+   "type": "multiple",
+   "question": "Welche Organe liegen **sekundär retroperitoneal**?",
+   "options": [
+    {
+     "text": "Pankreas",
+     "correct": true
+    },
+    {
+     "text": "Teile des Duodenums",
+     "correct": true
+    },
+    {
+     "text": "Colon ascendens",
+     "correct": true
+    },
+    {
+     "text": "Colon descendens",
+     "correct": true
+    },
+    {
+     "text": "Teile des Rektums",
+     "correct": true
+    },
+    {
+     "text": "Colon transversum",
+     "explain": "Intraperitoneal."
+    },
+    {
+     "text": "Glandula suprarenalis",
+     "explain": "Primär retroperitoneal."
+    },
+    {
+     "text": "Caecum",
+     "explain": "Intraperitoneal."
+    }
+   ],
+   "explanation": "Sekundär retroperitoneale Organe lagen ursprünglich intraperitoneal und sind erst durch Verlagerung mit der hinteren Bauchwand verwachsen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-colon-lage",
+   "type": "matching",
+   "question": "Ordne die Abschnitte des Dickdarms ihrer Lage zum Peritoneum zu.",
+   "pairs": [
+    {
+     "left": "Caecum",
+     "right": "Intraperitoneal (Blinddarm)"
+    },
+    {
+     "left": "Colon ascendens",
+     "right": "Sekundär retroperitoneal (aufsteigend)"
+    },
+    {
+     "left": "Colon transversum",
+     "right": "Intraperitoneal (quer)"
+    },
+    {
+     "left": "Colon descendens",
+     "right": "Sekundär retroperitoneal (absteigend)"
+    },
+    {
+     "left": "Colon sigmoideum",
+     "right": "Intraperitoneal (S-förmig)"
+    }
+   ],
+   "explanation": "Merkhilfe: Die beweglichen Abschnitte (Caecum, Colon transversum, Colon sigmoideum) liegen intraperitoneal, die an der Rückwand fixierten (ascendens, descendens) sekundär retroperitoneal.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-duodenum-lage",
+   "type": "single",
+   "question": "Wie liegt das **Duodenum** zum Peritoneum?",
+   "options": [
+    {
+     "text": "Ein Teil intraperitoneal, die übrigen Teile sekundär retroperitoneal",
+     "correct": true
+    },
+    {
+     "text": "Vollständig intraperitoneal"
+    },
+    {
+     "text": "Vollständig primär retroperitoneal"
+    },
+    {
+     "text": "Vollständig subperitoneal"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-pankreas-lage",
+   "type": "single",
+   "question": "Wie liegt das **Pankreas**?",
+   "options": [
+    {
+     "text": "Sekundär retroperitoneal",
+     "correct": true
+    },
+    {
+     "text": "Intraperitoneal"
+    },
+    {
+     "text": "Primär retroperitoneal"
+    },
+    {
+     "text": "Subperitoneal im Pelvis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-retro-verstaendnis",
+   "type": "single",
+   "question": "Warum ist ein sekundär retroperitoneales Organ nur noch an der Vorderseite von Peritoneum bedeckt?",
+   "options": [
+    {
+     "text": "Seine Hinterwand ist durch Verlagerung während des Wachstums mit der hinteren Bauchwand verwachsen",
+     "correct": true
+    },
+    {
+     "text": "Es hat sich von Anfang an hinter dem Peritoneum entwickelt",
+     "explain": "Das wäre primär retroperitoneal."
+    },
+    {
+     "text": "Das Peritoneum viscerale bildet sich im Alter zurück"
+    },
+    {
+     "text": "Es liegt im Mediastinum"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Bauchhöhle“"
+  },
+  {
+   "id": "a1g-becken-peritoneal",
+   "type": "multiple",
+   "question": "Welche Organe liegen in der **Cavitas peritonealis pelvis** (von Peritoneum überzogen)?",
+   "options": [
+    {
+     "text": "Großteil des Uterus",
+     "correct": true
+    },
+    {
+     "text": "Ovarien",
+     "correct": true
+    },
+    {
+     "text": "Tuba uterina",
+     "correct": true
+    },
+    {
+     "text": "Vesica urinaria"
+    },
+    {
+     "text": "Prostata"
+    },
+    {
+     "text": "Vagina"
+    },
+    {
+     "text": "Cervix uteri"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Beckenhöhle“"
+  },
+  {
+   "id": "a1g-becken-extraperitoneal",
+   "type": "multiple",
+   "question": "Welche Organe liegen im **Spatium extraperitoneale pelvis** (retro-/subperitoneal)?",
+   "options": [
+    {
+     "text": "Vesica urinaria",
+     "correct": true
+    },
+    {
+     "text": "Teile des Rektums",
+     "correct": true
+    },
+    {
+     "text": "Cervix uteri",
+     "correct": true
+    },
+    {
+     "text": "Vagina",
+     "correct": true
+    },
+    {
+     "text": "Prostata",
+     "correct": true
+    },
+    {
+     "text": "Glandula vesiculosa",
+     "correct": true
+    },
+    {
+     "text": "Ovarien"
+    },
+    {
+     "text": "Tuba uterina"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Beckenhöhle“"
+  },
+  {
+   "id": "a1g-peritonealhoehle-kontinuierlich",
+   "type": "single",
+   "question": "Wie sind Cavitas peritonealis abdominis und Cavitas peritonealis pelvis gegeneinander abgegrenzt?",
+   "options": [
+    {
+     "text": "Gar nicht: Sie haben eine kontinuierliche seröse Auskleidung ohne muskuläre oder membranöse Trennung",
+     "correct": true
+    },
+    {
+     "text": "Durch das Diaphragma pelvis"
+    },
+    {
+     "text": "Durch eine Peritonealduplikatur auf Höhe der Linea terminalis"
+    },
+    {
+     "text": "Durch die Fascia transversalis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Körperhöhlen: Beckenhöhle“"
+  },
+  {
+   "id": "a1g-funktionelle-gliederung",
+   "type": "matching",
+   "question": "Ordne die Systeme den Apparaten der funktionellen Gliederung zu.",
+   "pairs": [
+    {
+     "left": "Bewegungsapparat",
+     "right": "Muskuloskelettales System"
+    },
+    {
+     "left": "Stoffwechselapparat",
+     "right": "Respirations-, kardiovaskuläres, Gastrointestinal-, hämolymphatisches, uropoetisches und endokrines System"
+    },
+    {
+     "left": "Fortpflanzungsapparat",
+     "right": "Genitalsystem"
+    },
+    {
+     "left": "Kommunikationsapparat",
+     "right": "Nervensystem, Sinnesorgane, Integumentsystem"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Funktionelle Gliederung“"
+  },
+  {
+   "id": "a1g-bewegungsapparat-passiv-aktiv",
+   "type": "single",
+   "question": "Wie gliedert sich der Bewegungsapparat?",
+   "options": [
+    {
+     "text": "Passiv: Skelett mit Bandverbindungen; aktiv: quergestreifte Skelettmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Passiv: Skelettmuskulatur; aktiv: Skelett"
+    },
+    {
+     "text": "Passiv: Sehnen; aktiv: Bänder"
+    },
+    {
+     "text": "Passiv: glatte Muskulatur; aktiv: Skelettmuskulatur"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Funktionelle Gliederung“"
+  },
+  {
+   "id": "a1g-stoffwechselapparat",
+   "type": "multiple",
+   "question": "Welche Systeme gehören zum **Stoffwechselapparat** (Eingeweide)?",
+   "options": [
+    {
+     "text": "Respirationssystem",
+     "correct": true
+    },
+    {
+     "text": "Kardiovaskuläres System",
+     "correct": true
+    },
+    {
+     "text": "Hämolymphatisches System",
+     "correct": true
+    },
+    {
+     "text": "Uropoetisches System",
+     "correct": true
+    },
+    {
+     "text": "Endokrines System",
+     "correct": true
+    },
+    {
+     "text": "Integumentsystem",
+     "explain": "Kommunikationsapparat."
+    },
+    {
+     "text": "Genitalsystem",
+     "explain": "Fortpflanzungsapparat."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Funktionelle Gliederung“"
+  },
+  {
+   "id": "a1g-integument",
+   "type": "single",
+   "question": "Zu welchem Apparat zählt das Skript das **Integumentsystem**?",
+   "options": [
+    {
+     "text": "Kommunikationsapparat",
+     "correct": true
+    },
+    {
+     "text": "Bewegungsapparat"
+    },
+    {
+     "text": "Stoffwechselapparat"
+    },
+    {
+     "text": "Fortpflanzungsapparat"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Funktionelle Gliederung“"
+  },
+  {
+   "id": "a1g-ta",
+   "type": "multiple",
+   "question": "Welche Aussagen zur **Terminologia Anatomica (TA)** treffen zu?",
+   "options": [
+    {
+     "text": "Sie gilt seit 1998",
+     "correct": true
+    },
+    {
+     "text": "Sie umfasst etwa 8000 Begriffe",
+     "correct": true
+    },
+    {
+     "text": "Die Begriffe sind vor allem lateinisch, aber auch griechisch",
+     "correct": true
+    },
+    {
+     "text": "Sie umfasst etwa 80.000 Begriffe"
+    },
+    {
+     "text": "Sie verwendet ausschließlich Latein"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Terminologie“"
+  },
+  {
+   "id": "a1g-benennung",
+   "type": "single",
+   "question": "Wie ist ein anatomischer Name aufgebaut?",
+   "options": [
+    {
+     "text": "Grundbegriff (Art der Struktur) groß geschrieben, Zusätze als Adjektive klein geschrieben angefügt",
+     "correct": true
+    },
+    {
+     "text": "Alle Wörter werden groß geschrieben"
+    },
+    {
+     "text": "Zusatz zuerst, Grundbegriff am Ende"
+    },
+    {
+     "text": "Grundbegriff klein, Zusätze groß geschrieben"
+    }
+   ],
+   "explanation": "Beispiel: **A**rteria **b**rachialis. Zusätze beschreiben Lage, Form, Größe, Verlauf, Richtung, Funktion, Zahl usw.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Terminologie“"
+  },
+  {
+   "id": "a1g-sulcus-fhl",
+   "type": "single",
+   "question": "Was bezeichnet **Sulcus tendinis musculi flexoris hallucis longi**?",
+   "options": [
+    {
+     "text": "Die Rinne für die Sehne des langen Großzehenbeugers",
+     "correct": true
+    },
+    {
+     "text": "Die Sehne des langen Großzehenbeugers"
+    },
+    {
+     "text": "Den Ursprung des langen Daumenbeugers"
+    },
+    {
+     "text": "Das Loch für die Sehne des langen Zehenstreckers"
+    }
+   ],
+   "explanation": "Sulcus = Rinne, Tendo = Sehne, Musculus flexor = Beugemuskel, Hallux = Großzehe, longus = lang.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Terminologie“"
+  },
+  {
+   "id": "a1g-neutralposition",
+   "type": "multiple",
+   "question": "Welche Merkmale hat die **anatomische Neutralposition (Normalposition)**?",
+   "options": [
+    {
+     "text": "Aufrechter Stand, Blick nach vorne",
+     "correct": true
+    },
+    {
+     "text": "Arme hängen seitlich herab",
+     "correct": true
+    },
+    {
+     "text": "Handflächen zeigen nach vorne (anterior)",
+     "correct": true
+    },
+    {
+     "text": "Daumen zeigen nach lateral",
+     "correct": true
+    },
+    {
+     "text": "Füße hüftbreit und parallel, Zehen nach vorne",
+     "correct": true
+    },
+    {
+     "text": "Handflächen zeigen zur Körpermitte",
+     "explain": "Das ist die Neutral-Null-Stellung."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Neutralposition“"
+  },
+  {
+   "id": "a1g-neutral-null-unterschied",
+   "type": "single",
+   "question": "Worin unterscheidet sich die **Neutral-Null-Stellung** von der anatomischen Neutralposition?",
+   "options": [
+    {
+     "text": "Die Handflächen zeigen zur Körpermitte (nach medial) statt nach vorne",
+     "correct": true
+    },
+    {
+     "text": "Die Füße stehen geschlossen statt hüftbreit"
+    },
+    {
+     "text": "Der Blick geht nach unten"
+    },
+    {
+     "text": "Die Arme sind um 90° abduziert"
+    }
+   ],
+   "explanation": "In der anatomischen Normalposition ist der Unterarm supiniert, in der Neutral-Null-Stellung steht er in Mittelstellung.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Neutralposition“"
+  },
+  {
+   "id": "a1g-neutral-null-zweck",
+   "type": "single",
+   "question": "Von welcher Stellung aus wird das Bewegungsausmaß eines Gelenks in Winkelgraden dokumentiert?",
+   "options": [
+    {
+     "text": "Von der Neutral-Null-Stellung",
+     "correct": true
+    },
+    {
+     "text": "Von der anatomischen Neutralposition"
+    },
+    {
+     "text": "Von der maximalen Flexion"
+    },
+    {
+     "text": "Von der Ruhestellung im Liegen"
+    }
+   ],
+   "explanation": "ACHTUNG laut Skript: Dokumentiert wird ab der Neutral-Null-Stellung, **nicht** ab der anatomischen Neutralposition.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Neutralposition“"
+  },
+  {
+   "id": "a1g-achsen",
+   "type": "matching",
+   "question": "Ordne die Körperachsen ihrem Verlauf zu.",
+   "pairs": [
+    {
+     "left": "Longitudinalachse (Vertikalachse)",
+     "right": "Verläuft von kranial nach kaudal"
+    },
+    {
+     "left": "Transversalachse (Horizontalachse)",
+     "right": "Verläuft von links nach rechts"
+    },
+    {
+     "left": "Sagittalachse",
+     "right": "Verläuft von ventral nach dorsal"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Achsen und Ebenen“"
+  },
+  {
+   "id": "a1g-ebenen",
+   "type": "matching",
+   "question": "Ordne die Körperebenen zu.",
+   "pairs": [
+    {
+     "left": "Sagittalebene",
+     "right": "Längsschnitt, teilt in einen rechten und linken Teil"
+    },
+    {
+     "left": "Medianebene",
+     "right": "Die Sagittalebene genau in der Körpermitte"
+    },
+    {
+     "left": "Frontalebene (Coronalebene)",
+     "right": "Stirnschnitt, teilt in einen vorderen und hinteren Teil"
+    },
+    {
+     "left": "Transversalebene (Axialebene)",
+     "right": "Querschnitt, teilt in einen oberen und unteren Teil"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Achsen und Ebenen“"
+  },
+  {
+   "id": "a1g-medianebene",
+   "type": "single",
+   "question": "Wie viele Medianebenen gibt es?",
+   "options": [
+    {
+     "text": "Genau eine, sie teilt den Körper in zwei spiegelbildliche Hälften",
+     "correct": true
+    },
+    {
+     "text": "Beliebig viele, parallel zur Stirn"
+    },
+    {
+     "text": "Zwei, eine pro Körperhälfte"
+    },
+    {
+     "text": "Drei, entsprechend den drei Achsen"
+    }
+   ],
+   "explanation": "Es gibt beliebig viele Sagittalebenen, aber nur eine davon ist die Medianebene.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Achsen und Ebenen“"
+  },
+  {
+   "id": "a1g-radiologische-ebenen",
+   "type": "multiple",
+   "question": "Wie heißen die drei radiologischen Schnittebenen?",
+   "options": [
+    {
+     "text": "Koronare Ebene",
+     "correct": true
+    },
+    {
+     "text": "Sagittale Ebene",
+     "correct": true
+    },
+    {
+     "text": "Axiale Ebene",
+     "correct": true
+    },
+    {
+     "text": "Mediale Ebene"
+    },
+    {
+     "text": "Laterale Ebene"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Schnittbilder“"
+  },
+  {
+   "id": "a1g-ct-ansicht",
+   "type": "single",
+   "question": "Aus welcher Richtung werden axiale CT- und MRT-Schnittbilder des Truncus betrachtet?",
+   "options": [
+    {
+     "text": "Von kaudal",
+     "correct": true
+    },
+    {
+     "text": "Von kranial"
+    },
+    {
+     "text": "Von ventral"
+    },
+    {
+     "text": "Von dorsal"
+    }
+   ],
+   "explanation": "Man blickt von den Füßen her auf den Schnitt. Deshalb liegt die linke Körperseite im Bild rechts. Schnitte der Extremitäten werden entsprechend von distal betrachtet.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Schnittbilder“"
+  },
+  {
+   "id": "a1g-lage-1",
+   "type": "matching",
+   "question": "Ordne die Lage- und Richtungsbezeichnungen ihrer Bedeutung zu (Teil 1).",
+   "pairs": [
+    {
+     "left": "cranial",
+     "right": "Zum Kopf hin"
+    },
+    {
+     "left": "caudal",
+     "right": "Zum Steiß hin (schwanzwärts)"
+    },
+    {
+     "left": "ventral",
+     "right": "Bauchwärts"
+    },
+    {
+     "left": "dorsal",
+     "right": "Rückenwärts"
+    },
+    {
+     "left": "rostral",
+     "right": "Schnabel- bzw. schnauzenwärts"
+    },
+    {
+     "left": "occipital",
+     "right": "Zum Hinterkopf hin"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Lagebezeichnungen & Richtungen“"
+  },
+  {
+   "id": "a1g-lage-2",
+   "type": "matching",
+   "question": "Ordne die Lage- und Richtungsbezeichnungen ihrer Bedeutung zu (Teil 2).",
+   "pairs": [
+    {
+     "left": "medial",
+     "right": "Zur Medianebene hin"
+    },
+    {
+     "left": "lateral",
+     "right": "Von der Medianebene weg"
+    },
+    {
+     "left": "proximal",
+     "right": "Rumpfnah"
+    },
+    {
+     "left": "distal",
+     "right": "Rumpffern"
+    },
+    {
+     "left": "dexter",
+     "right": "Rechts"
+    },
+    {
+     "left": "sinister",
+     "right": "Links"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Lagebezeichnungen & Richtungen“"
+  },
+  {
+   "id": "a1g-lage-3",
+   "type": "matching",
+   "question": "Ordne die Lage- und Richtungsbezeichnungen ihrer Bedeutung zu (Teil 3).",
+   "pairs": [
+    {
+     "left": "superior",
+     "right": "Der Obere"
+    },
+    {
+     "left": "inferior",
+     "right": "Der Untere"
+    },
+    {
+     "left": "anterior",
+     "right": "Der Vordere"
+    },
+    {
+     "left": "posterior",
+     "right": "Der Hintere"
+    },
+    {
+     "left": "medius",
+     "right": "Der Mittlere"
+    },
+    {
+     "left": "transversus",
+     "right": "Der Quere"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Lagebezeichnungen & Richtungen“"
+  },
+  {
+   "id": "a1g-lage-4",
+   "type": "matching",
+   "question": "Ordne die Lage- und Richtungsbezeichnungen der Extremitäten zu.",
+   "pairs": [
+    {
+     "left": "palmar",
+     "right": "Zur Hohlhand hin"
+    },
+    {
+     "left": "plantar",
+     "right": "Zur Fußsohle hin"
+    },
+    {
+     "left": "radialis",
+     "right": "Zum Radius hin (Daumenseite)"
+    },
+    {
+     "left": "ulnaris",
+     "right": "Zur Ulna hin (Kleinfingerseite)"
+    },
+    {
+     "left": "tibialis",
+     "right": "Zur Tibia hin (Großzehenseite)"
+    },
+    {
+     "left": "fibularis",
+     "right": "Zur Fibula hin (Kleinzehenseite)"
+    }
+   ],
+   "explanation": "Dorsal bedeutet an Hand und Fuß: zum Hand- bzw. Fußrücken hin.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Lagebezeichnungen & Richtungen“"
+  },
+  {
+   "id": "a1g-lage-5",
+   "type": "matching",
+   "question": "Ordne die Bezeichnungen für Tiefe und Lage zu.",
+   "pairs": [
+    {
+     "left": "superficialis",
+     "right": "Oberflächlich"
+    },
+    {
+     "left": "profundus",
+     "right": "Tief"
+    },
+    {
+     "left": "externus",
+     "right": "Außen gelegen"
+    },
+    {
+     "left": "internus",
+     "right": "Innen gelegen"
+    },
+    {
+     "left": "intermedius",
+     "right": "Dazwischen gelegen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Lagebezeichnungen & Richtungen“"
+  },
+  {
+   "id": "a1g-lage-ellbogen",
+   "type": "single",
+   "question": "Wie liegt die Art. cubiti im Verhältnis zur Art. humeri?",
+   "options": [
+    {
+     "text": "Distal",
+     "correct": true
+    },
+    {
+     "text": "Proximal"
+    },
+    {
+     "text": "Kranial",
+     "explain": "Kranial und kaudal werden am Truncus verwendet, an den Extremitäten proximal und distal."
+    },
+    {
+     "text": "Medial"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Lagebezeichnungen & Richtungen“"
+  },
+  {
+   "id": "a1g-lage-daumen",
+   "type": "single",
+   "question": "Auf welcher Seite des Unterarms liegt in anatomischer Neutralposition der Daumen?",
+   "options": [
+    {
+     "text": "Radial, also lateral",
+     "correct": true
+    },
+    {
+     "text": "Ulnar, also medial"
+    },
+    {
+     "text": "Radial, also medial"
+    },
+    {
+     "text": "Ulnar, also lateral"
+    }
+   ],
+   "explanation": "In der anatomischen Neutralposition zeigen die Handflächen nach vorne und die Daumen nach lateral. Der Radius liegt dann lateral der Ulna.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Neutralposition“"
+  },
+  {
+   "id": "a1g-rostral",
+   "type": "single",
+   "question": "Wofür wird die Richtungsbezeichnung **rostral** vor allem gebraucht?",
+   "options": [
+    {
+     "text": "Für Lagebeschreibungen am Gehirn: zur Stirn bzw. „Schnauze“ hin",
+     "correct": true
+    },
+    {
+     "text": "Für die Fußsohle"
+    },
+    {
+     "text": "Für die Richtung zum Steißbein"
+    },
+    {
+     "text": "Für die Kleinfingerseite der Hand"
+    }
+   ],
+   "explanation": "Am Gehirn knickt die Längsachse ab (Forel-Achse), deshalb verwendet man dort rostral (frontal) und caudal (occipital).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Lagebezeichnungen & Richtungen“"
+  },
+  {
+   "id": "a1g-hueft-typ",
+   "type": "single",
+   "question": "Welcher Gelenktyp ist die Art. coxae und welche Gelenkkörper bilden sie?",
+   "options": [
+    {
+     "text": "Nussgelenk aus Acetabulum und Caput femoris",
+     "correct": true
+    },
+    {
+     "text": "Kugelgelenk aus Cavitas glenoidalis und Caput humeri",
+     "explain": "Das ist die Art. humeri."
+    },
+    {
+     "text": "Scharniergelenk aus Acetabulum und Collum femoris"
+    },
+    {
+     "text": "Eigelenk aus Acetabulum und Trochanter major"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“"
+  },
+  {
+   "id": "a1g-achsen-bewegungen",
+   "type": "matching",
+   "question": "Ordne jeder Bewegungsachse die Ebene und die Bewegungen zu, die um sie stattfinden.",
+   "pairs": [
+    {
+     "left": "Axis transversalis",
+     "right": "Planum sagittale: Flexion und Extension"
+    },
+    {
+     "left": "Axis longitudinalis",
+     "right": "Planum transversale: Lateral- und Medialrotation"
+    },
+    {
+     "left": "Axis sagittalis",
+     "right": "Planum frontale: Abduktion und Adduktion"
+    }
+   ],
+   "explanation": "Die Bewegung findet immer in der Ebene statt, die senkrecht auf der Achse steht.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“"
+  },
+  {
+   "id": "a1g-freiheitsgrade-hueft",
+   "type": "single",
+   "question": "Wie viele Hauptachsen (Freiheitsgrade) und Hauptbewegungen hat die Art. coxae?",
+   "options": [
+    {
+     "text": "3 Hauptachsen und 6 Hauptbewegungen",
+     "correct": true
+    },
+    {
+     "text": "2 Hauptachsen und 4 Hauptbewegungen"
+    },
+    {
+     "text": "1 Hauptachse und 2 Hauptbewegungen"
+    },
+    {
+     "text": "6 Hauptachsen und 12 Hauptbewegungen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“"
+  },
+  {
+   "id": "a1g-abduktion-achse",
+   "type": "single",
+   "question": "Um welche Achse und in welcher Ebene findet die **Abduktion** statt?",
+   "options": [
+    {
+     "text": "Um die Sagittalachse, in der Frontalebene",
+     "correct": true
+    },
+    {
+     "text": "Um die Transversalachse, in der Sagittalebene",
+     "explain": "Das gilt für Flexion und Extension."
+    },
+    {
+     "text": "Um die Longitudinalachse, in der Transversalebene",
+     "explain": "Das gilt für die Rotation."
+    },
+    {
+     "text": "Um die Sagittalachse, in der Sagittalebene"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“"
+  },
+  {
+   "id": "a1g-bewegungen-def",
+   "type": "matching",
+   "question": "Ordne die Bewegungen zu.",
+   "pairs": [
+    {
+     "left": "Flexion",
+     "right": "Beugung"
+    },
+    {
+     "left": "Extension",
+     "right": "Streckung"
+    },
+    {
+     "left": "Abduktion",
+     "right": "Wegführen von der Körpermitte"
+    },
+    {
+     "left": "Adduktion",
+     "right": "Heranführen an die Körpermitte"
+    },
+    {
+     "left": "Lateralrotation",
+     "right": "Rotation nach außen"
+    },
+    {
+     "left": "Medialrotation",
+     "right": "Rotation nach innen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“"
+  },
+  {
+   "id": "a1g-weitere-bewegungen",
+   "type": "multiple",
+   "question": "Welche „weiteren Bewegungen“ nennt das Skript neben den sechs Hauptbewegungen?",
+   "options": [
+    {
+     "text": "Zirkumduktion",
+     "correct": true
+    },
+    {
+     "text": "Anteversion und Retroversion",
+     "correct": true
+    },
+    {
+     "text": "Supination und Pronation",
+     "correct": true
+    },
+    {
+     "text": "Elevation und Depression",
+     "correct": true
+    },
+    {
+     "text": "Protraktion und Retraktion",
+     "correct": true
+    },
+    {
+     "text": "Nutation und Kontranutation",
+     "explain": "Diese Begriffe kommen erst bei der Art. sacroiliaca vor."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“"
+  }
+ ]
+}

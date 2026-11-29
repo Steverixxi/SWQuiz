@@ -1,0 +1,805 @@
+{
+ "chapter": "ANG 1 – Vegetatives Nervensystem",
+ "source": "Skript ANG 1 – Allgemeine Anatomie",
+ "questions": [
+  {
+   "id": "a1s-funktionen",
+   "type": "multiple",
+   "question": "Welche Aufgaben hat das vegetative Nervensystem?",
+   "options": [
+    {
+     "text": "Unbewusste Steuerung lebenswichtiger Funktionen (Atmung, Kreislauf, Temperatur, Verdauung)",
+     "correct": true
+    },
+    {
+     "text": "Anpassung der Organfunktionen an wechselnde Umwelterfordernisse",
+     "correct": true
+    },
+    {
+     "text": "Aufrechterhaltung der Homöostase",
+     "correct": true
+    },
+    {
+     "text": "Willkürliche Steuerung der Skelettmuskulatur"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Vegetatives Nervensystem“"
+  },
+  {
+   "id": "a1s-sympathikus-wirkung",
+   "type": "multiple",
+   "question": "Welche Wirkungen hat der **Sympathikus**?",
+   "options": [
+    {
+     "text": "Erhöhung von Herzfrequenz und Blutdruck",
+     "correct": true
+    },
+    {
+     "text": "Erweiterung der Bronchien",
+     "correct": true
+    },
+    {
+     "text": "Mydriasis",
+     "correct": true
+    },
+    {
+     "text": "Freisetzung von Glukose aus der Leber",
+     "correct": true
+    },
+    {
+     "text": "Hemmung der Verdauung",
+     "correct": true
+    },
+    {
+     "text": "Stimulierung der Harnblasenentleerung"
+    },
+    {
+     "text": "Miosis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Vegetatives Nervensystem“"
+  },
+  {
+   "id": "a1s-parasympathikus-wirkung",
+   "type": "multiple",
+   "question": "Welche Wirkungen hat der **Parasympathikus**?",
+   "options": [
+    {
+     "text": "Verlangsamung der Herzfrequenz",
+     "correct": true
+    },
+    {
+     "text": "Steigerung der Peristaltik und Speichelproduktion",
+     "correct": true
+    },
+    {
+     "text": "Aktivierung der Drüsentätigkeit",
+     "correct": true
+    },
+    {
+     "text": "Miosis",
+     "correct": true
+    },
+    {
+     "text": "Stimulierung der Harnblasenentleerung",
+     "correct": true
+    },
+    {
+     "text": "Erweiterung der Bronchien"
+    },
+    {
+     "text": "Freisetzung von Glukose aus der Leber"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Vegetatives Nervensystem“"
+  },
+  {
+   "id": "a1s-pupille",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Mydriasis",
+     "right": "Erweiterung der Pupille (Sympathikus)"
+    },
+    {
+     "left": "Miosis",
+     "right": "Verengung der Pupille (Parasympathikus)"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Vegetatives Nervensystem“"
+  },
+  {
+   "id": "a1s-viszerosensibel",
+   "type": "single",
+   "question": "Für welchen Anteil des VNS gilt die Gliederung in Sympathikus und Parasympathikus **nicht**?",
+   "options": [
+    {
+     "text": "Für den viszerosensiblen Anteil",
+     "correct": true
+    },
+    {
+     "text": "Für den viszeromotorischen Anteil"
+    },
+    {
+     "text": "Für die präganglionären Fasern"
+    },
+    {
+     "text": "Für die postganglionären Fasern"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Vegetatives Nervensystem“"
+  },
+  {
+   "id": "a1s-enteral",
+   "type": "single",
+   "question": "Was kennzeichnet das enterale Nervensystem?",
+   "options": [
+    {
+     "text": "Es liegt intramural im Gastrointestinaltrakt und arbeitet zum Teil unabhängig von Sympathikus und Parasympathikus",
+     "correct": true
+    },
+    {
+     "text": "Es liegt im Cornu laterale des Lumbalmarks"
+    },
+    {
+     "text": "Es innerviert die Skelettmuskulatur der Bauchwand"
+    },
+    {
+     "text": "Es besteht nur aus präganglionären Fasern des N. vagus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Vegetatives Nervensystem“"
+  },
+  {
+   "id": "a1s-neuronenzahl",
+   "type": "single",
+   "question": "Aus wie vielen hintereinandergeschalteten Neuronen bestehen die motorischen Bahnen in der Peripherie?",
+   "options": [
+    {
+     "text": "Somatomotorisch: ein Neuron. Viszeromotorisch: zwei Neurone, Umschaltung im vegetativen Ganglion",
+     "correct": true
+    },
+    {
+     "text": "Somatomotorisch: zwei Neurone. Viszeromotorisch: ein Neuron"
+    },
+    {
+     "text": "Beide: ein Neuron"
+    },
+    {
+     "text": "Beide: zwei Neurone"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – viszeromotorische Verschaltung“"
+  },
+  {
+   "id": "a1s-ganglion-lage",
+   "type": "matching",
+   "question": "Ordne die Lage des Ganglions und die Faserlängen zu.",
+   "pairs": [
+    {
+     "left": "Sympathikus",
+     "right": "Ganglion organfern: kurze präganglionäre, lange postganglionäre Strecke"
+    },
+    {
+     "left": "Parasympathikus",
+     "right": "Ganglion organnah oder intramural: lange präganglionäre, kurze postganglionäre Strecke"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – viszeromotorische Verschaltung“"
+  },
+  {
+   "id": "a1s-transmitter",
+   "type": "matching",
+   "question": "Ordne den Transmitter zu.",
+   "pairs": [
+    {
+     "left": "Umschaltung im Ganglion (Sympathikus und Parasympathikus)",
+     "right": "Acetylcholin (in beiden Systemen)"
+    },
+    {
+     "left": "Sympathikus am Erfolgsorgan",
+     "right": "Noradrenalin"
+    },
+    {
+     "left": "Parasympathikus am Erfolgsorgan",
+     "right": "Acetylcholin (lokal, schnell, kurz)"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – viszeromotorische Verschaltung“"
+  },
+  {
+   "id": "a1s-schweiss",
+   "type": "single",
+   "question": "Welche Ausnahme gilt für die sympathische Innervation der **Schweißdrüsen**?",
+   "options": [
+    {
+     "text": "Sie erfolgt postganglionär über Acetylcholin",
+     "correct": true
+    },
+    {
+     "text": "Sie erfolgt präganglionär über Noradrenalin"
+    },
+    {
+     "text": "Sie erfolgt ohne Umschaltung in einem Ganglion"
+    },
+    {
+     "text": "Sie erfolgt über den N. vagus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – viszeromotorische Verschaltung“"
+  },
+  {
+   "id": "a1s-divergenz",
+   "type": "single",
+   "question": "Wie viele postganglionäre Neurone erreicht ein präganglionäres sympathisches Neuron?",
+   "options": [
+    {
+     "text": "Bis zu 20",
+     "correct": true
+    },
+    {
+     "text": "Genau eines"
+    },
+    {
+     "text": "Bis zu 1000"
+    },
+    {
+     "text": "Bis zu 100.000"
+    }
+   ],
+   "explanation": "Starke Signaldivergenz. Beim Parasympathikus sind es nur ein bis wenige postganglionäre Neurone.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – viszeromotorische Verschaltung“"
+  },
+  {
+   "id": "a1s-noradrenalin",
+   "type": "single",
+   "question": "Warum wirkt der Sympathikus länger und diffuser als der Parasympathikus?",
+   "options": [
+    {
+     "text": "Starke Signaldivergenz und Noradrenalin, das langsam abgebaut wird",
+     "correct": true
+    },
+    {
+     "text": "Geringe Divergenz und Acetylcholin, das rasch abgebaut wird"
+    },
+    {
+     "text": "Weil seine Ganglien in der Organwand liegen"
+    },
+    {
+     "text": "Weil seine Fasern nicht myelinisiert sind"
+    }
+   ],
+   "explanation": "Ideal für eine länger wirkende, weitreichende Reaktion auf Stress und Gefahr. Der Parasympathikus ist für gezielte, lokale Feinsteuerung in Ruhe gebaut.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – viszeromotorische Verschaltung“"
+  },
+  {
+   "id": "a1s-ursprung",
+   "type": "matching",
+   "question": "Ordne den Ursprung im ZNS zu.",
+   "pairs": [
+    {
+     "left": "Sympathikus",
+     "right": "Thorakolumbal: Cornu laterale Th 1 – L 2"
+    },
+    {
+     "left": "Parasympathikus, kranialer Anteil",
+     "right": "Hirnnervenkerne im Hirnstamm"
+    },
+    {
+     "left": "Parasympathikus, sakraler Anteil",
+     "right": "Substantia intermedia lateralis des Sakralmarks S 2 – S 4"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-symp-weg",
+   "type": "order",
+   "question": "Ordne den Weg einer präganglionären sympathischen Faser.",
+   "items": [
+    "Cornu laterale (Th 1 – L 2)",
+    "Radix ventralis",
+    "Truncus n. spinalis",
+    "R. communicans albus",
+    "Paravertebrales Ganglion des Truncus sympathicus"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-rami",
+   "type": "matching",
+   "question": "Ordne die Rami des Truncus sympathicus zu.",
+   "pairs": [
+    {
+     "left": "Rr. interganglionares",
+     "right": "Verbindung zwischen den Ganglien"
+    },
+    {
+     "left": "Rr. communicantes albi",
+     "right": "Präganglionäre, myelinisierte Fasern vom Spinalnerv zum Ganglion"
+    },
+    {
+     "left": "Rr. communicantes grisei",
+     "right": "Postganglionäre, unmyelinisierte Fasern vom Ganglion zurück zum Spinalnerv"
+    }
+   ],
+   "explanation": "albus = weiß (myelinisiert), griseus = grau (unmyelinisiert).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-albus-warum",
+   "type": "single",
+   "question": "Warum heißt der R. communicans **albus** „weiß“?",
+   "options": [
+    {
+     "text": "Weil er präganglionäre, myelinisierte Fasern führt",
+     "correct": true
+    },
+    {
+     "text": "Weil er postganglionäre, unmyelinisierte Fasern führt"
+    },
+    {
+     "text": "Weil er nur sensible Fasern führt"
+    },
+    {
+     "text": "Weil er aus dem Funiculus anterior entspringt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-grenzstrang",
+   "type": "single",
+   "question": "Was ist der **Truncus sympathicus**?",
+   "options": [
+    {
+     "text": "Paarige Kette von 22–25 vegetativen Ganglien beidseits der Columna vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Unpaarer Nervenstrang vor der Aorta"
+    },
+    {
+     "text": "Der sakrale Anteil des Parasympathikus"
+    },
+    {
+     "text": "Die Fortsetzung der Medulla spinalis unterhalb von L 2"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-ganglien-zahl",
+   "type": "matching",
+   "question": "Wie viele paravertebrale Ganglien gibt es je Abschnitt?",
+   "pairs": [
+    {
+     "left": "Zervikal",
+     "right": "3"
+    },
+    {
+     "left": "Thorakal",
+     "right": "11"
+    },
+    {
+     "left": "Lumbal und sakral jeweils",
+     "right": "4"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-ganglien-namen",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Ggl. stellatum",
+     "right": "Verschmelzung von Ggl. cervicale inferius und 1. thorakalem Ganglion"
+    },
+    {
+     "left": "Ggl. impar",
+     "right": "Verschmolzene kokzygeale Ganglien"
+    },
+    {
+     "left": "Ggl. coeliacum",
+     "right": "Prävertebrales Ganglion am Abgang einer großen Arterie aus der Aorta"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-umschaltung-symp",
+   "type": "matching",
+   "question": "Ordne dem Zielgebiet den Ort der sympathischen Umschaltung und den Weg der postganglionären Fasern zu.",
+   "pairs": [
+    {
+     "left": "Glatte Muskulatur und Drüsen der Peripherie (Haut, Gefäße)",
+     "right": "Paravertebrales Ganglion, weiter über R. communicans griseus und R. ventralis/dorsalis"
+    },
+    {
+     "left": "Thorakale Organe",
+     "right": "Paravertebrales Ganglion, weiter über direkte viszerale Äste"
+    },
+    {
+     "left": "Bauch- und Beckenorgane",
+     "right": "Prävertebrales Ganglion, weiter entlang großer Arterien"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-splanchnici",
+   "type": "single",
+   "question": "Was sind die **Nn. splanchnici** des Sympathikus?",
+   "options": [
+    {
+     "text": "Präganglionäre Fasern, die ohne Umschaltung durch das paravertebrale Ganglion ziehen und erst im prävertebralen Ganglion umgeschaltet werden",
+     "correct": true
+    },
+    {
+     "text": "Postganglionäre Fasern zu den Schweißdrüsen"
+    },
+    {
+     "text": "Viszerosensible Fasern des N. vagus"
+    },
+    {
+     "text": "Verbindungsäste zwischen den Grenzstrangganglien"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-nebennierenmark",
+   "type": "single",
+   "question": "Welche Besonderheit gilt für das Nebennierenmark?",
+   "options": [
+    {
+     "text": "Es wird direkt von präganglionären sympathischen Fasern erreicht",
+     "correct": true
+    },
+    {
+     "text": "Es wird ausschließlich parasympathisch innerviert"
+    },
+    {
+     "text": "Es wird von postganglionären Fasern aus dem Ggl. impar innerviert"
+    },
+    {
+     "text": "Es hat keine vegetative Innervation"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-aufstieg",
+   "type": "single",
+   "question": "Wie erreichen sympathische Fasern Kopf und Hals, obwohl der Sympathikus nur aus Th 1 – L 2 entspringt?",
+   "options": [
+    {
+     "text": "Präganglionäre Fasern steigen im Truncus sympathicus auf und werden in den zervikalen Ganglien umgeschaltet",
+     "correct": true
+    },
+    {
+     "text": "Über den N. vagus"
+    },
+    {
+     "text": "Über eigene Seitenhörner im Zervikalmark"
+    },
+    {
+     "text": "Über die Rr. communicantes albi der Zervikalnerven"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“"
+  },
+  {
+   "id": "a1s-para-hirnnerven",
+   "type": "matching",
+   "question": "Ordne den parasympathischen Hirnnerven ihr Zielgebiet zu.",
+   "pairs": [
+    {
+     "left": "N. oculomotorius (III)",
+     "right": "Auge"
+    },
+    {
+     "left": "N. facialis (VII)",
+     "right": "Tränen-, Nasen-, Gaumen- und Speicheldrüsen"
+    },
+    {
+     "left": "N. glossopharyngeus (IX)",
+     "right": "Glandula parotidea"
+    },
+    {
+     "left": "N. vagus (X)",
+     "right": "Herz, Lunge, Gastrointestinaltrakt bis zur Flexura coli sinistra"
+    }
+   ],
+   "explanation": "Glandula parotidea (Ohrspeicheldrüse).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Parasympathikus“"
+  },
+  {
+   "id": "a1s-para-hn-welche",
+   "type": "multiple",
+   "question": "Welche Hirnnerven führen präganglionäre parasympathische Fasern?",
+   "options": [
+    {
+     "text": "N. oculomotorius (III)",
+     "correct": true
+    },
+    {
+     "text": "N. facialis (VII)",
+     "correct": true
+    },
+    {
+     "text": "N. glossopharyngeus (IX)",
+     "correct": true
+    },
+    {
+     "text": "N. vagus (X)",
+     "correct": true
+    },
+    {
+     "text": "N. trigeminus (V)"
+    },
+    {
+     "text": "N. accessorius (XI)"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Parasympathikus“"
+  },
+  {
+   "id": "a1s-vagus-grenze",
+   "type": "single",
+   "question": "Bis wohin reicht das parasympathische Versorgungsgebiet des N. vagus im Darm?",
+   "options": [
+    {
+     "text": "Bis zur Flexura coli sinistra",
+     "correct": true
+    },
+    {
+     "text": "Bis zum Pylorus"
+    },
+    {
+     "text": "Bis zur Flexura coli dextra"
+    },
+    {
+     "text": "Bis zum Rectum"
+    }
+   ],
+   "explanation": "Der aborale Darm (Colon descendens, Colon sigmoideum, Rectum) wird vom sakralen Parasympathikus versorgt.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Parasympathikus“"
+  },
+  {
+   "id": "a1s-pelvici",
+   "type": "single",
+   "question": "Wie heißen die präganglionären Nerven des **sakralen** Parasympathikus?",
+   "options": [
+    {
+     "text": "Nn. splanchnici pelvici",
+     "correct": true
+    },
+    {
+     "text": "Nn. splanchnici major et minor",
+     "explain": "Das sind sympathische Nerven."
+    },
+    {
+     "text": "Nn. hypogastrici"
+    },
+    {
+     "text": "Rr. communicantes grisei"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Parasympathikus“"
+  },
+  {
+   "id": "a1s-pelvici-ziele",
+   "type": "multiple",
+   "question": "Welche Organe versorgt der sakrale Parasympathikus?",
+   "options": [
+    {
+     "text": "Colon descendens, Colon sigmoideum, Rectum",
+     "correct": true
+    },
+    {
+     "text": "Harnblase",
+     "correct": true
+    },
+    {
+     "text": "Geschlechtsorgane",
+     "correct": true
+    },
+    {
+     "text": "Herz"
+    },
+    {
+     "text": "Magen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Parasympathikus“"
+  },
+  {
+   "id": "a1s-para-umschaltung",
+   "type": "matching",
+   "question": "Wo werden die parasympathischen Fasern auf das 2. Neuron umgeschaltet?",
+   "pairs": [
+    {
+     "left": "N. III, VII, IX",
+     "right": "Lokale Kopfganglien: Ggl. ciliare, pterygopalatinum, submandibulare, oticum"
+    },
+    {
+     "left": "N. X und sakraler Parasympathikus",
+     "right": "Organnahe Ganglien oder intramural"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Parasympathikus & vegetative Plexus“"
+  },
+  {
+   "id": "a1s-veg-plexus",
+   "type": "multiple",
+   "question": "Was enthält ein **vegetativer Nervenplexus**?",
+   "options": [
+    {
+     "text": "Sympathische postganglionäre Fasern",
+     "correct": true
+    },
+    {
+     "text": "Parasympathische präganglionäre Fasern",
+     "correct": true
+    },
+    {
+     "text": "Viszerosensible Fasern",
+     "correct": true
+    },
+    {
+     "text": "Sympathische (prävertebrale) Ganglien",
+     "correct": true
+    },
+    {
+     "text": "Somatomotorische Fasern zur Skelettmuskulatur"
+    }
+   ],
+   "explanation": "Beispiele: Plexus cardiacus, Plexus oesophageus, Plexus mesentericus superior.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Parasympathikus & vegetative Plexus“"
+  },
+  {
+   "id": "a1s-viszeroafferent",
+   "type": "order",
+   "question": "Ordne den Weg einer **spinalen viszeroafferenten** Faser.",
+   "items": [
+    "Inneres Organ",
+    "Paravertebrales Ganglion (ohne Umschaltung)",
+    "R. communicans albus",
+    "Spinalganglion (Soma)",
+    "Radix posterior",
+    "Cornu posterius"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Viszerosensible Innervation“"
+  },
+  {
+   "id": "a1s-viszeroafferent-kranial",
+   "type": "multiple",
+   "question": "Über welche Hirnnerven gelangen viszeroafferente Fasern zum Ncl. tractus solitarii?",
+   "options": [
+    {
+     "text": "N. vagus (X)",
+     "correct": true
+    },
+    {
+     "text": "N. glossopharyngeus (IX)",
+     "correct": true
+    },
+    {
+     "text": "N. facialis (VII)",
+     "correct": true
+    },
+    {
+     "text": "N. oculomotorius (III)"
+    },
+    {
+     "text": "N. hypoglossus (XII)"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Viszerosensible Innervation“"
+  },
+  {
+   "id": "a1s-reflexe",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Viszerokutaner Reflex",
+     "right": "Reiz aus einem inneren Organ löst eine Reaktion an der Körperoberfläche aus"
+    },
+    {
+     "left": "Kutanoviszeraler Reflex",
+     "right": "Reiz an der Körperoberfläche löst eine Reaktion in einem inneren Organ aus"
+    }
+   ],
+   "explanation": "Der kutanoviszerale Reflex gilt als anatomische Grundlage für Akupressur und Akupunktur.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Viszerosensible Innervation“"
+  },
+  {
+   "id": "a1s-uebertragener-schmerz",
+   "type": "single",
+   "question": "Warum wird der Schmerz beim Herzinfarkt in linker Brust, Schulter und linkem Arm gespürt?",
+   "options": [
+    {
+     "text": "Kardiale Schmerzfasern und sensible Hautfasern konvergieren im Cornu posterius auf dasselbe Neuron der Schmerzbahn, das ZNS kann die Quelle nicht unterscheiden",
+     "correct": true
+    },
+    {
+     "text": "Der N. vagus innerviert auch die Haut des Arms"
+    },
+    {
+     "text": "Der Schmerz breitet sich über die Blutgefäße in den Arm aus"
+    },
+    {
+     "text": "Der Plexus brachialis innerviert das Herz motorisch"
+    }
+   ],
+   "explanation": "Der Schmerz wird auf die Dermatome C 8 – Th 5 „übertragen“.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Viszerosensible Innervation“"
+  },
+  {
+   "id": "a1s-head-def",
+   "type": "single",
+   "question": "Was ist eine **HEAD-Zone**?",
+   "options": [
+    {
+     "text": "Ein Hautareal, in dem bei Erkrankung eines inneren Organs übertragene Schmerzen auftreten",
+     "correct": true
+    },
+    {
+     "text": "Das Hautareal, das ein einzelner peripherer Nerv versorgt"
+    },
+    {
+     "text": "Das Versorgungsgebiet der Hirnnerven am Kopf"
+    },
+    {
+     "text": "Ein Areal ohne sensible Innervation"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – HEAD-Zonen“"
+  },
+  {
+   "id": "a1s-head-zonen",
+   "type": "matching",
+   "question": "Ordne den Organen ihre HEAD-Zone zu.",
+   "pairs": [
+    {
+     "left": "Herz",
+     "right": "Th 1 – 5: linke Brust, Arm und Schulter"
+    },
+    {
+     "left": "Magen",
+     "right": "Th 6 – 9: rechtes Epigastrium, mittlere Rückenregion"
+    },
+    {
+     "left": "Leber",
+     "right": "Th 8 – 11: rechter Rippenbogen"
+    },
+    {
+     "left": "Harnblase",
+     "right": "Th 11 – L 1: Unterbauch"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – HEAD-Zonen“"
+  },
+  {
+   "id": "a1s-enterisch",
+   "type": "matching",
+   "question": "Ordne die Plexus des enterischen Nervensystems zu.",
+   "pairs": [
+    {
+     "left": "Plexus myentericus (Auerbach)",
+     "right": "Zwischen Längs- und Ringmuskelschicht, steuert die Peristaltik"
+    },
+    {
+     "left": "Plexus submucosus (Meissner)",
+     "right": "In der Submukosa, reguliert Sekretion und Durchblutung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Enterisches Nervensystem“"
+  }
+ ]
+}

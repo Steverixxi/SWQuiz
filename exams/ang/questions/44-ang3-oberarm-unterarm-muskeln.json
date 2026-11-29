@@ -1,0 +1,2988 @@
+{
+ "chapter": "ANG 3 – Muskulatur von Brachium und Antebrachium",
+ "source": "Skript ANG 3 – Obere Extremität",
+ "questions": [
+  {
+   "id": "a3m-gruppen",
+   "type": "matching",
+   "question": "Ordne die Muskelgruppen des Brachium ihren Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Dorsale Muskelgruppe (Extensorenloge)",
+     "right": "M. triceps brachii und M. anconeus"
+    },
+    {
+     "left": "Ventrale Muskelgruppe (Flexorenloge)",
+     "right": "M. brachialis und M. biceps brachii"
+    }
+   ],
+   "distractors": [
+    "M. coracobrachialis und M. deltoideus",
+    "M. brachioradialis und M. supinator"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-flexorenloge",
+   "type": "multiple",
+   "question": "Welche Muskeln liegen in der Flexorenloge des Brachium?",
+   "options": [
+    {
+     "text": "M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. anconeus"
+    },
+    {
+     "text": "M. brachioradialis",
+     "explain": "Er ist ein radialer Muskel des Antebrachium, unterstützt aber die Flexion in der Art. cubiti."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-extensorenloge",
+   "type": "multiple",
+   "question": "Welche Muskeln liegen in der Extensorenloge des Brachium?",
+   "options": [
+    {
+     "text": "M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. anconeus",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. biceps brachii"
+    },
+    {
+     "text": "M. teres major"
+    }
+   ],
+   "image": "images/oberarm-foto.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-oberarm-wirkung",
+   "type": "multiple",
+   "question": "Welche Aussagen zur Muskulatur des Brachium treffen zu?",
+   "options": [
+    {
+     "text": "Sie ist vor allem für Bewegungen in der Art. cubiti zuständig",
+     "correct": true
+    },
+    {
+     "text": "Sie wirkt auch in der Art. humeri",
+     "correct": true
+    },
+    {
+     "text": "Bei Bewegungen in der Art. cubiti wird sie von Muskeln des Antebrachium unterstützt, vor allem vom M. brachioradialis",
+     "correct": true
+    },
+    {
+     "text": "Sie wirkt ausschließlich in der Art. cubiti",
+     "explain": "Die an der Scapula entspringenden Capita (M. biceps brachii, Caput longum des M. triceps brachii) überspannen auch die Art. humeri."
+    },
+    {
+     "text": "Sie wird von den Muskeln der Rotatorenmanschette in der Art. cubiti unterstützt"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 44"
+  },
+  {
+   "id": "a3m-fascia-brachii",
+   "type": "multiple",
+   "question": "Welche Aussagen zur **Fascia brachii** treffen zu?",
+   "options": [
+    {
+     "text": "Sie ist eine derbe Körperfaszie, die die Muskulatur des Brachium umgibt",
+     "correct": true
+    },
+    {
+     "text": "Sie grenzt die Muskeln von der Subcutis ab",
+     "correct": true
+    },
+    {
+     "text": "Sie setzt sich distal in die Fascia antebrachii fort",
+     "correct": true
+    },
+    {
+     "text": "Sie entsendet zwei Septa intermuscularia zum Humerus",
+     "correct": true
+    },
+    {
+     "text": "Sie ist ein Teil der Subcutis"
+    },
+    {
+     "text": "Sie endet am Collum chirurgicum humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-fascia-fortsetzung",
+   "type": "multiple",
+   "question": "Von welchen kranial gelegenen Faszien ist die Fascia brachii die Fortsetzung?",
+   "options": [
+    {
+     "text": "Fascia axillaris",
+     "correct": true
+    },
+    {
+     "text": "Fascia deltoidea",
+     "correct": true
+    },
+    {
+     "text": "Fascia pectoralis",
+     "correct": true
+    },
+    {
+     "text": "Fascia thoracolumbalis"
+    },
+    {
+     "text": "Fascia antebrachii",
+     "explain": "In sie setzt sich die Fascia brachii nach distal fort."
+    },
+    {
+     "text": "Fascia nuchae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-septa",
+   "type": "matching",
+   "question": "Ordne den Septa intermuscularia brachii ihre Anheftung am Humerus zu.",
+   "pairs": [
+    {
+     "left": "Septum intermusculare brachii laterale",
+     "right": "von der Crista tuberculi majoris bis zum Epicondylus lateralis"
+    },
+    {
+     "left": "Septum intermusculare brachii mediale",
+     "right": "von der Crista tuberculi minoris bis zum Epicondylus medialis"
+    }
+   ],
+   "distractors": [
+    "vom Collum anatomicum bis zum Capitulum humeri",
+    "vom Tuberculum infraglenoidale bis zum Olecranon"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-septa-sinn",
+   "type": "single",
+   "question": "Was entsteht durch die beiden Septa intermuscularia brachii zusammen mit der Fascia brachii?",
+   "options": [
+    {
+     "text": "Zwei Muskellogen: eine für die Flexoren und eine für die Extensoren",
+     "correct": true
+    },
+    {
+     "text": "Drei Muskellogen: je eine für M. biceps brachii, M. brachialis und M. triceps brachii"
+    },
+    {
+     "text": "Die mediale und die laterale Achsellücke"
+    },
+    {
+     "text": "Der Sulcus intertubercularis"
+    }
+   ],
+   "image": "images/fascia-brachii-quer.jpg",
+   "explanation": "Die Septa ziehen von der Fascia brachii zum Humerus und teilen das Brachium in eine ventrale Flexorenloge und eine dorsale Extensorenloge. Zugleich dienen sie als zusätzliche Ursprungsfläche für M. brachialis und M. triceps brachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-septa-ursprung",
+   "type": "multiple",
+   "question": "Welche Muskeln entspringen (auch) an den Septa intermuscularia brachii?",
+   "options": [
+    {
+     "text": "M. brachialis (Septum mediale und laterale)",
+     "correct": true
+    },
+    {
+     "text": "M. triceps brachii, Caput laterale (Septum laterale)",
+     "correct": true
+    },
+    {
+     "text": "M. triceps brachii, Caput mediale (Septum mediale)",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis (Septum laterale)",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii",
+     "explain": "Beide Köpfe entspringen an der Scapula."
+    },
+    {
+     "text": "M. coracobrachialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46, 48 und 50"
+  },
+  {
+   "id": "a3m-bild-fascia",
+   "type": "image",
+   "question": "Querschnitt durch das Brachium: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.8,
+     "y": 18.3,
+     "answer": "Septum intermusculare brachii laterale"
+    },
+    {
+     "n": 2,
+     "x": 79.0,
+     "y": 39.4,
+     "answer": "Fascia brachii"
+    },
+    {
+     "n": 3,
+     "x": 79.0,
+     "y": 50.0,
+     "answer": "Septum intermusculare brachii mediale"
+    },
+    {
+     "n": 4,
+     "x": 79.0,
+     "y": 78.0,
+     "answer": "Cutis"
+    },
+    {
+     "n": 5,
+     "x": 78.8,
+     "y": 87.4,
+     "answer": "Corpus humeri"
+    }
+   ],
+   "distractors": [
+    "Fascia antebrachii",
+    "Membrana interossea antebrachii"
+   ],
+   "image": "images/fascia-brachii-quer.jpg",
+   "explanation": "Die ventrale Loge enthält die Flexoren, die dorsale Loge die Extensoren.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 45"
+  },
+  {
+   "id": "a3m-schema-flexoren",
+   "type": "image",
+   "question": "Schema der Flexoren des Brachium: Benenne die nummerierten Muskeln.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 2,
+     "answer": "M. brachialis"
+    }
+   ],
+   "distractors": [
+    "M. coracobrachialis",
+    "M. brachioradialis",
+    "M. triceps brachii"
+   ],
+   "image": "images/schema-flexoren.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-urspruenge",
+   "type": "matching",
+   "question": "Ordne den Capita des **M. biceps brachii** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Caput longum",
+     "right": "Tuberculum supraglenoidale"
+    },
+    {
+     "left": "Caput breve",
+     "right": "Proc. coracoideus"
+    }
+   ],
+   "distractors": [
+    "Tuberculum infraglenoidale",
+    "Acromion",
+    "Tuberculum minus"
+   ],
+   "image": "images/biceps-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-ansatz",
+   "type": "multiple",
+   "question": "Wo setzt der M. biceps brachii an?",
+   "options": [
+    {
+     "text": "Tuberositas radii (runde Sehne)",
+     "correct": true
+    },
+    {
+     "text": "Fascia antebrachii über die Aponeurosis bicipitalis (Lacertus fibrosus)",
+     "correct": true
+    },
+    {
+     "text": "Tuberositas ulnae",
+     "explain": "Dort setzt der M. brachialis an."
+    },
+    {
+     "text": "Proc. styloideus radii",
+     "explain": "Dort setzt der M. brachioradialis an."
+    },
+    {
+     "text": "Olecranon",
+     "explain": "Dort setzt der M. triceps brachii an."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-lacertus",
+   "type": "single",
+   "question": "Was ist die **Aponeurosis bicipitalis** (Lacertus fibrosus)?",
+   "options": [
+    {
+     "text": "Die flächige zweite Ansatzsehne des M. biceps brachii, die in die Fascia antebrachii einstrahlt",
+     "correct": true
+    },
+    {
+     "text": "Die Ursprungssehne des Caput longum im Sulcus intertubercularis"
+    },
+    {
+     "text": "Das Septum zwischen Flexoren- und Extensorenloge"
+    },
+    {
+     "text": "Die gemeinsame Ursprungssehne der Flexoren des Antebrachium am Epicondylus medialis"
+    }
+   ],
+   "image": "images/unterarm-ventral.jpg",
+   "explanation": "Über diese Aponeurose spannt der M. biceps brachii die Fascia antebrachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-cubiti",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. biceps brachii an der Art. cubiti und am Antebrachium?",
+   "options": [
+    {
+     "text": "Flexion",
+     "correct": true
+    },
+    {
+     "text": "Supination",
+     "correct": true
+    },
+    {
+     "text": "Spannung der Fascia antebrachii",
+     "correct": true
+    },
+    {
+     "text": "Pronation"
+    },
+    {
+     "text": "Extension"
+    },
+    {
+     "text": "Fixierung der proximalen Ulna"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-humeri",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. biceps brachii an der Art. humeri?",
+   "options": [
+    {
+     "text": "Anteversion",
+     "correct": true
+    },
+    {
+     "text": "schwache Abduktion (Caput longum)",
+     "correct": true
+    },
+    {
+     "text": "schwache Adduktion (Caput breve)",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung der Art. humeri (Caput longum)",
+     "correct": true
+    },
+    {
+     "text": "Retroversion",
+     "explain": "Das leistet am Brachium das Caput longum des M. triceps brachii."
+    },
+    {
+     "text": "Außenrotation"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-koepfe-humeri",
+   "type": "matching",
+   "question": "Die beiden Capita des M. biceps brachii wirken in der Frontalebene der Art. humeri gegensinnig. Ordne zu.",
+   "pairs": [
+    {
+     "left": "Caput longum",
+     "right": "schwache Abduktion"
+    },
+    {
+     "left": "Caput breve",
+     "right": "schwache Adduktion"
+    }
+   ],
+   "distractors": [
+    "Retroversion",
+    "Innenrotation"
+   ],
+   "explanation": "Das Caput longum zieht lateral über das Caput humeri (Abduktion), das Caput breve kommt vom medial gelegenen Proc. coracoideus (Adduktion).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. biceps brachii innerviert?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. radialis",
+     "explain": "Er versorgt die Extensoren und den M. brachioradialis."
+    },
+    {
+     "text": "N. medianus"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-gelenke",
+   "type": "single",
+   "question": "Über wie viele Gelenke wirkt der M. biceps brachii?",
+   "options": [
+    {
+     "text": "Über die Art. humeri, die Art. cubiti und die Radioulnargelenke",
+     "correct": true
+    },
+    {
+     "text": "Nur über die Art. cubiti"
+    },
+    {
+     "text": "Nur über die Art. humeri und die Art. cubiti, nicht auf die Drehung des Antebrachium"
+    },
+    {
+     "text": "Über die Art. cubiti und die Art. radiocarpalis"
+    }
+   ],
+   "explanation": "Er entspringt an der Scapula und setzt am Radius an. Den Humerus berührt er mit keinem Ursprung und keinem Ansatz.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-kein-humerus",
+   "type": "single",
+   "question": "Welcher Muskel des Brachium hat weder Ursprung noch Ansatz am Humerus?",
+   "options": [
+    {
+     "text": "M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. coracobrachialis"
+    }
+   ],
+   "explanation": "Ursprünge: Tuberculum supraglenoidale und Proc. coracoideus der Scapula. Ansätze: Tuberositas radii und Fascia antebrachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-biceps-flexion-staerke",
+   "type": "single",
+   "question": "In welcher Stellung des Antebrachium ist die Flexionswirkung des M. biceps brachii am stärksten?",
+   "options": [
+    {
+     "text": "In Supination",
+     "correct": true
+    },
+    {
+     "text": "In Pronation"
+    },
+    {
+     "text": "Sie ist unabhängig von der Pro-/Supinationsstellung",
+     "explain": "Das gilt für den M. brachialis."
+    },
+    {
+     "text": "In maximaler Pronation bei extendierter Art. cubiti"
+    }
+   ],
+   "image": "images/biceps-supination.jpg",
+   "explanation": "In Pronation ist die Ansatzsehne um den Radius gewickelt. Ein Teil der Kraft geht dann in die Drehung des Radius und fehlt für die Flexion.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 47"
+  },
+  {
+   "id": "a3m-biceps-supination-staerke",
+   "type": "single",
+   "question": "Wann ist die Supinationswirkung des M. biceps brachii am stärksten?",
+   "options": [
+    {
+     "text": "Bei flektierter Art. cubiti",
+     "correct": true
+    },
+    {
+     "text": "Bei extendierter Art. cubiti"
+    },
+    {
+     "text": "Bei retrovertiertem Arm"
+    },
+    {
+     "text": "Sie ist unabhängig von der Stellung der Art. cubiti"
+    }
+   ],
+   "image": "images/biceps-supination.jpg",
+   "explanation": "Bei flektierter Art. cubiti zieht die Sehne etwa im rechten Winkel zur Pro-/Supinationsachse und kann den Radius am besten zurückdrehen. Deshalb werden Schrauben mit flektierter Art. cubiti festgezogen.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 47"
+  },
+  {
+   "id": "a3m-biceps-supination-mechanik",
+   "type": "single",
+   "question": "Warum kann der M. biceps brachii supinieren?",
+   "options": [
+    {
+     "text": "In Pronation ist seine Ansatzsehne um den Radius gewickelt. Bei Kontraktion wickelt sie sich ab und dreht den Radius zurück",
+     "correct": true
+    },
+    {
+     "text": "Weil er an der Tuberositas ulnae ansetzt und die Ulna um den Radius dreht"
+    },
+    {
+     "text": "Weil das Caput longum durch den Sulcus intertubercularis verläuft"
+    },
+    {
+     "text": "Weil die Aponeurosis bicipitalis den Proc. styloideus radii nach lateral zieht"
+    }
+   ],
+   "image": "images/biceps-supination.jpg",
+   "explanation": "In Pronation ist die Tuberositas radii weggedreht, die Sehne zieht um den Radius herum zu ihr. Der Zug an der Sehne dreht den Radius zurück, wie bei einer Spule, von der ein Faden abgezogen wird.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 47"
+  },
+  {
+   "id": "a3m-biceps-bild-teile",
+   "type": "matching",
+   "question": "Die Abbildung zeigt die Wirkung des M. biceps brachii auf die Drehung des Antebrachium. Ordne die Teilbilder zu.",
+   "pairs": [
+    {
+     "left": "b",
+     "right": "Querschnitt in Pronationsstellung: Die Ansatzsehne ist um den Radius gewickelt"
+    },
+    {
+     "left": "d",
+     "right": "Querschnitt in Supinationsstellung: Die Ansatzsehne ist abgewickelt"
+    }
+   ],
+   "distractors": [
+    "Querschnitt durch das Brachium mit Flexoren- und Extensorenloge"
+   ],
+   "image": "images/biceps-supination.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 47"
+  },
+  {
+   "id": "a3m-bild-biceps-1",
+   "type": "image",
+   "question": "M. biceps brachii und M. brachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.5,
+     "y": 3.9,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 2,
+     "x": 15.0,
+     "y": 13.4,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 3,
+     "x": 20.1,
+     "y": 35.6,
+     "answer": "M. biceps brachii, Caput longum"
+    },
+    {
+     "n": 4,
+     "x": 66.4,
+     "y": 73.1,
+     "answer": "M. brachialis"
+    },
+    {
+     "n": 5,
+     "x": 59.8,
+     "y": 87.8,
+     "answer": "Aponeurosis bicipitalis (Lacertus fibrosus)"
+    }
+   ],
+   "distractors": [
+    "Tuberculum infraglenoidale",
+    "M. coracobrachialis",
+    "Scapula, Facies anterior"
+   ],
+   "image": "images/biceps-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-bild-biceps-2",
+   "type": "image",
+   "question": "M. biceps brachii und M. brachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.1,
+     "y": 3.9,
+     "answer": "Scapula, Facies anterior"
+    },
+    {
+     "n": 2,
+     "x": 15.2,
+     "y": 17.8,
+     "answer": "Tuberculum minus"
+    },
+    {
+     "n": 3,
+     "x": 61.5,
+     "y": 35.7,
+     "answer": "M. biceps brachii, Caput breve"
+    },
+    {
+     "n": 4,
+     "x": 19.9,
+     "y": 77.4,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 5,
+     "x": 20.1,
+     "y": 91.4,
+     "answer": "Tuberositas radii mit Ansatzsehne des M. biceps brachii"
+    }
+   ],
+   "distractors": [
+    "Tuberculum infraglenoidale",
+    "M. coracobrachialis",
+    "Tuberculum supraglenoidale"
+   ],
+   "image": "images/biceps-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-bild-biceps-3",
+   "type": "image",
+   "question": "M. biceps brachii und M. brachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.9,
+     "y": 4.1,
+     "answer": "Tuberculum supraglenoidale"
+    },
+    {
+     "n": 2,
+     "x": 15.2,
+     "y": 22.5,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 3,
+     "x": 66.2,
+     "y": 61.6,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 4,
+     "x": 66.4,
+     "y": 77.4,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 5,
+     "x": 59.3,
+     "y": 91.4,
+     "answer": "Tuberositas ulnae mit Ansatzsehne des M. brachialis"
+    }
+   ],
+   "distractors": [
+    "Tuberculum infraglenoidale",
+    "M. coracobrachialis",
+    "Tuberculum majus"
+   ],
+   "image": "images/biceps-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-brachialis-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. brachialis**?",
+   "options": [
+    {
+     "text": "Margo und Facies anterior humeri",
+     "correct": true
+    },
+    {
+     "text": "Septum intermusculare brachii mediale",
+     "correct": true
+    },
+    {
+     "text": "Septum intermusculare brachii laterale",
+     "correct": true
+    },
+    {
+     "text": "Proc. coracoideus",
+     "explain": "Dort entspringen das Caput breve des M. biceps brachii und der M. coracobrachialis."
+    },
+    {
+     "text": "Tuberculum supraglenoidale"
+    },
+    {
+     "text": "Epicondylus lateralis humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-brachialis-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. brachialis an?",
+   "options": [
+    {
+     "text": "Tuberositas ulnae",
+     "correct": true
+    },
+    {
+     "text": "Tuberositas radii",
+     "explain": "Dort setzt der M. biceps brachii an."
+    },
+    {
+     "text": "Olecranon",
+     "explain": "Dort setzt der M. triceps brachii an."
+    },
+    {
+     "text": "Proc. styloideus radii",
+     "explain": "Dort setzt der M. brachioradialis an."
+    }
+   ],
+   "image": "images/brachialis-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-brachialis-funktion",
+   "type": "single",
+   "question": "Welche Funktion hat der M. brachialis?",
+   "options": [
+    {
+     "text": "Flexion in der Art. cubiti",
+     "correct": true
+    },
+    {
+     "text": "Flexion in der Art. cubiti und Supination"
+    },
+    {
+     "text": "Flexion in der Art. cubiti und Anteversion in der Art. humeri"
+    },
+    {
+     "text": "Extension in der Art. cubiti"
+    }
+   ],
+   "explanation": "Er ist eingelenkig: Ursprung am Humerus, Ansatz an der Ulna. Er überspannt nur die Art. cubiti.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-brachialis-unabhaengig",
+   "type": "single",
+   "question": "Warum ist die Flexionswirkung des M. brachialis unabhängig von der Pro-/Supinationsstellung?",
+   "options": [
+    {
+     "text": "Er setzt an der Ulna an, und die Ulna dreht sich bei Pronation und Supination nicht mit",
+     "correct": true
+    },
+    {
+     "text": "Er setzt am Radius an, und der Radius bleibt bei Pronation und Supination unbewegt"
+    },
+    {
+     "text": "Er ist zweigelenkig und gleicht die Drehung in der Art. humeri aus"
+    },
+    {
+     "text": "Er wird vom N. radialis innerviert"
+    }
+   ],
+   "explanation": "Bei Pronation und Supination dreht sich der Radius um die Ulna. Der Ansatz des M. brachialis an der Tuberositas ulnae ändert seine Lage dabei nicht. Die Tuberositas radii (M. biceps brachii) wandert dagegen mit.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-brachialis-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. brachialis innerviert?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. radialis"
+    },
+    {
+     "text": "N. ulnaris"
+    },
+    {
+     "text": "N. medianus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-brachialis-lage",
+   "type": "single",
+   "question": "Wie liegen M. biceps brachii und M. brachialis zueinander?",
+   "options": [
+    {
+     "text": "Der M. brachialis liegt in der Tiefe direkt dem Humerus an, der M. biceps brachii liegt oberflächlich darüber",
+     "correct": true
+    },
+    {
+     "text": "Der M. biceps brachii liegt direkt dem Humerus an, der M. brachialis liegt oberflächlich darüber"
+    },
+    {
+     "text": "Beide liegen nebeneinander in der Extensorenloge"
+    },
+    {
+     "text": "Der M. brachialis liegt proximal, der M. biceps brachii distal am Humerus"
+    }
+   ],
+   "image": "images/schema-flexoren.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-flexoren-vergleich",
+   "type": "matching",
+   "question": "Vergleiche die beiden Flexoren des Brachium.",
+   "pairs": [
+    {
+     "left": "M. biceps brachii",
+     "right": "Ansatz am Radius, flektiert und supiniert, Flexion in Supination am stärksten"
+    },
+    {
+     "left": "M. brachialis",
+     "right": "Ansatz an der Ulna, flektiert nur, unabhängig von der Stellung des Antebrachium"
+    }
+   ],
+   "distractors": [
+    "Ansatz am Olecranon, extendiert"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-bild-brachialis-1",
+   "type": "image",
+   "question": "M. brachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.3,
+     "y": 8.5,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 2,
+     "x": 23.1,
+     "y": 18.0,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 3,
+     "x": 68.5,
+     "y": 24.4,
+     "answer": "Crista tuberculi minoris"
+    },
+    {
+     "n": 4,
+     "x": 78.1,
+     "y": 59.4,
+     "answer": "M. brachialis"
+    },
+    {
+     "n": 5,
+     "x": 23.1,
+     "y": 76.1,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 6,
+     "x": 66.9,
+     "y": 90.8,
+     "answer": "Tuberositas ulnae"
+    }
+   ],
+   "distractors": [
+    "Tuberculum supraglenoidale",
+    "Olecranon",
+    "Tuberculum minus"
+   ],
+   "image": "images/brachialis-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-bild-brachialis-2",
+   "type": "image",
+   "question": "M. brachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.1,
+     "y": 13.0,
+     "answer": "Tuberculum minus"
+    },
+    {
+     "n": 2,
+     "x": 23.1,
+     "y": 23.0,
+     "answer": "Crista tuberculi majoris"
+    },
+    {
+     "n": 3,
+     "x": 67.3,
+     "y": 33.4,
+     "answer": "Corpus humeri"
+    },
+    {
+     "n": 4,
+     "x": 78.9,
+     "y": 73.5,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 5,
+     "x": 23.1,
+     "y": 90.8,
+     "answer": "Tuberositas radii"
+    }
+   ],
+   "distractors": [
+    "Tuberculum supraglenoidale",
+    "Olecranon",
+    "Sulcus intertubercularis"
+   ],
+   "image": "images/brachialis-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-coracobrachialis-cubiti",
+   "type": "single",
+   "question": "Der M. coracobrachialis liegt am Brachium und wird deshalb manchmal zu den Muskeln des Brachium gezählt. Welche Wirkung hat er auf die Art. cubiti?",
+   "options": [
+    {
+     "text": "Keine, er setzt medial an der Mitte des Humerus an und überspannt die Art. cubiti nicht",
+     "correct": true
+    },
+    {
+     "text": "Schwache Flexion"
+    },
+    {
+     "text": "Schwache Supination"
+    },
+    {
+     "text": "Schwache Extension"
+    }
+   ],
+   "explanation": "Er wirkt nur auf die Art. humeri (Adduktion, Anteversion) und fixiert das Caput humeri in der Cavitas glenoidalis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-musculocutaneus-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln innerviert der **N. musculocutaneus**?",
+   "options": [
+    {
+     "text": "M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis",
+     "explain": "N. radialis."
+    },
+    {
+     "text": "M. triceps brachii",
+     "explain": "N. radialis."
+    },
+    {
+     "text": "M. anconeus",
+     "explain": "N. radialis."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-proc-coracoideus",
+   "type": "multiple",
+   "question": "Welche Muskeln entspringen am Proc. coracoideus?",
+   "options": [
+    {
+     "text": "M. biceps brachii, Caput breve",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii, Caput longum",
+     "explain": "Tuberculum supraglenoidale."
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. triceps brachii, Caput longum",
+     "explain": "Tuberculum infraglenoidale."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+  },
+  {
+   "id": "a3m-schema-extensoren",
+   "type": "image",
+   "question": "Schema der Extensoren des Brachium: Benenne die nummerierten Muskeln.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. triceps brachii"
+    },
+    {
+     "n": 2,
+     "answer": "M. anconeus"
+    }
+   ],
+   "distractors": [
+    "M. brachialis",
+    "M. supinator",
+    "M. teres major"
+   ],
+   "image": "images/schema-extensoren.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-urspruenge",
+   "type": "matching",
+   "question": "Ordne den Capita des **M. triceps brachii** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Caput longum",
+     "right": "Tuberculum infraglenoidale"
+    },
+    {
+     "left": "Caput laterale",
+     "right": "oberes Drittel der Facies posterior und Margo lateralis humeri, Septum intermusculare laterale"
+    },
+    {
+     "left": "Caput mediale",
+     "right": "mittleres Drittel der Facies posterior und Margo medialis humeri, Septum intermusculare mediale"
+    }
+   ],
+   "distractors": [
+    "Tuberculum supraglenoidale",
+    "Proc. coracoideus"
+   ],
+   "image": "images/triceps-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-longum",
+   "type": "single",
+   "question": "Welches Caput des M. triceps brachii entspringt an der Scapula und ist deshalb zweigelenkig?",
+   "options": [
+    {
+     "text": "Caput longum",
+     "correct": true
+    },
+    {
+     "text": "Caput laterale"
+    },
+    {
+     "text": "Caput mediale"
+    },
+    {
+     "text": "Alle drei Capita"
+    }
+   ],
+   "explanation": "Nur das Caput longum (Tuberculum infraglenoidale) überspannt neben der Art. cubiti auch die Art. humeri.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. triceps brachii an?",
+   "options": [
+    {
+     "text": "Olecranon ulnae",
+     "correct": true
+    },
+    {
+     "text": "Proc. coronoideus ulnae"
+    },
+    {
+     "text": "Tuberositas ulnae",
+     "explain": "Dort setzt der M. brachialis an."
+    },
+    {
+     "text": "Epicondylus lateralis humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-longum-verlauf",
+   "type": "single",
+   "question": "Zwischen welchen Muskeln zieht das Caput longum des M. triceps brachii nach distal?",
+   "options": [
+    {
+     "text": "Zwischen M. teres major und M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "Zwischen M. supraspinatus und M. infraspinatus"
+    },
+    {
+     "text": "Zwischen M. deltoideus und M. pectoralis major"
+    },
+    {
+     "text": "Zwischen M. biceps brachii und M. brachialis"
+    }
+   ],
+   "explanation": "Dadurch teilt es den Raum zwischen den beiden Mm. teretes in die mediale und die laterale Achsellücke. Distal strahlt es zwischen Caput mediale und Caput laterale ein.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. triceps brachii?",
+   "options": [
+    {
+     "text": "Extension in der Art. cubiti",
+     "correct": true
+    },
+    {
+     "text": "Fixierung der Art. cubiti bei Feinbewegungen der Hand",
+     "correct": true
+    },
+    {
+     "text": "Retroversion in der Art. humeri (Caput longum)",
+     "correct": true
+    },
+    {
+     "text": "schwache Adduktion in der Art. humeri (Caput longum)",
+     "correct": true
+    },
+    {
+     "text": "Supination"
+    },
+    {
+     "text": "Anteversion in der Art. humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-humeri",
+   "type": "single",
+   "question": "Welcher Teil des M. triceps brachii wirkt auf die Art. humeri, und wie?",
+   "options": [
+    {
+     "text": "Caput longum: Retroversion und schwache Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Caput laterale: Abduktion"
+    },
+    {
+     "text": "Caput mediale: Anteversion"
+    },
+    {
+     "text": "Alle drei Capita: Retroversion"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. triceps brachii innerviert?",
+   "options": [
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus",
+     "explain": "Er versorgt die Flexoren des Brachium."
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. ulnaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-triceps-feinbewegung",
+   "type": "single",
+   "question": "Warum ist der M. triceps brachii auch beim Schreiben aktiv, obwohl die Art. cubiti dabei nicht extendiert wird?",
+   "options": [
+    {
+     "text": "Er fixiert die Art. cubiti bei Feinbewegungen der Hand",
+     "correct": true
+    },
+    {
+     "text": "Er supiniert das Antebrachium"
+    },
+    {
+     "text": "Er spannt die Fascia antebrachii"
+    },
+    {
+     "text": "Er beugt die Finger über die Fascia brachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-supra-infra",
+   "type": "matching",
+   "question": "Zwei Höcker an der Cavitas glenoidalis dienen den Capita longa zweier Muskeln als Ursprung. Ordne zu.",
+   "pairs": [
+    {
+     "left": "Tuberculum supraglenoidale",
+     "right": "M. biceps brachii, Caput longum"
+    },
+    {
+     "left": "Tuberculum infraglenoidale",
+     "right": "M. triceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "M. coracobrachialis",
+    "M. teres minor"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46 und 48"
+  },
+  {
+   "id": "a3m-anconeus-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. anconeus**?",
+   "options": [
+    {
+     "text": "Epicondylus lateralis humeri",
+     "correct": true
+    },
+    {
+     "text": "Gelenkkapsel der Art. cubiti",
+     "correct": true
+    },
+    {
+     "text": "Epicondylus medialis humeri"
+    },
+    {
+     "text": "Tuberculum infraglenoidale"
+    },
+    {
+     "text": "Septum intermusculare brachii mediale"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-anconeus-ansatz",
+   "type": "multiple",
+   "question": "Wo setzt der M. anconeus an?",
+   "options": [
+    {
+     "text": "Olecranon ulnae (lateral)",
+     "correct": true
+    },
+    {
+     "text": "proximales Viertel der Ulna (posterior und radial)",
+     "correct": true
+    },
+    {
+     "text": "Proc. styloideus ulnae"
+    },
+    {
+     "text": "Caput radii"
+    },
+    {
+     "text": "Tuberositas ulnae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-anconeus-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. anconeus?",
+   "options": [
+    {
+     "text": "Extension in der Art. cubiti",
+     "correct": true
+    },
+    {
+     "text": "Pronation (Führung der proximalen Ulna)",
+     "correct": true
+    },
+    {
+     "text": "Spannung der Gelenkkapsel (verhindert ihre Einklemmung)",
+     "correct": true
+    },
+    {
+     "text": "Supination"
+    },
+    {
+     "text": "Flexion in der Art. cubiti"
+    },
+    {
+     "text": "Retroversion in der Art. humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-anconeus-kapsel",
+   "type": "single",
+   "question": "Warum ist es sinnvoll, dass der M. anconeus an der Gelenkkapsel der Art. cubiti entspringt?",
+   "options": [
+    {
+     "text": "Er spannt die Kapsel bei der Extension und verhindert, dass sie eingeklemmt wird",
+     "correct": true
+    },
+    {
+     "text": "Er verschließt damit die Fossa coronoidea"
+    },
+    {
+     "text": "Er überträgt so die Supination auf den Radius"
+    },
+    {
+     "text": "Er fixiert damit das Lig. anulare radii am Humerus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-anconeus-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. anconeus innerviert?",
+   "options": [
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "N. ulnaris"
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. medianus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-olecranon-ansatz",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen am Olecranon an?",
+   "options": [
+    {
+     "text": "M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. anconeus (lateral)",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. biceps brachii"
+    },
+    {
+     "text": "M. brachioradialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-bild-triceps-1",
+   "type": "image",
+   "question": "M. triceps brachii und M. anconeus von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.2,
+     "y": 3.9,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 2,
+     "x": 33.3,
+     "y": 4.0,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 3,
+     "x": 77.5,
+     "y": 19.9,
+     "answer": "Tuberculum infraglenoidale"
+    },
+    {
+     "n": 4,
+     "x": 77.6,
+     "y": 38.1,
+     "answer": "M. triceps brachii, Caput mediale"
+    },
+    {
+     "n": 5,
+     "x": 39.4,
+     "y": 79.3,
+     "answer": "Epicondylus medialis"
+    },
+    {
+     "n": 6,
+     "x": 82.0,
+     "y": 84.0,
+     "answer": "M. anconeus"
+    }
+   ],
+   "distractors": [
+    "Tuberculum supraglenoidale",
+    "M. brachialis",
+    "Acromion"
+   ],
+   "image": "images/triceps-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-bild-triceps-2",
+   "type": "image",
+   "question": "M. triceps brachii und M. anconeus von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.8,
+     "y": 3.9,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 77.6,
+     "y": 12.8,
+     "answer": "Caput humeri"
+    },
+    {
+     "n": 3,
+     "x": 77.5,
+     "y": 31.0,
+     "answer": "Corpus humeri"
+    },
+    {
+     "n": 4,
+     "x": 35.1,
+     "y": 44.0,
+     "answer": "M. triceps brachii, Caput longum"
+    },
+    {
+     "n": 5,
+     "x": 82.0,
+     "y": 79.3,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 6,
+     "x": 53.0,
+     "y": 95.4,
+     "answer": "Ulna"
+    }
+   ],
+   "distractors": [
+    "Tuberculum supraglenoidale",
+    "M. brachialis",
+    "Scapula, Facies posterior"
+   ],
+   "image": "images/triceps-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-bild-triceps-3",
+   "type": "image",
+   "question": "M. triceps brachii und M. anconeus von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.1,
+     "y": 4.0,
+     "answer": "Scapula, Facies posterior"
+    },
+    {
+     "n": 2,
+     "x": 77.5,
+     "y": 15.9,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 3,
+     "x": 28.9,
+     "y": 37.6,
+     "answer": "Margo lateralis"
+    },
+    {
+     "n": 4,
+     "x": 77.6,
+     "y": 44.0,
+     "answer": "M. triceps brachii, Caput laterale"
+    },
+    {
+     "n": 5,
+     "x": 39.4,
+     "y": 83.7,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 6,
+     "x": 82.0,
+     "y": 95.4,
+     "answer": "Radius"
+    }
+   ],
+   "distractors": [
+    "Tuberculum supraglenoidale",
+    "M. brachialis",
+    "Spina scapulae"
+   ],
+   "image": "images/triceps-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-ua-oberfl-extensoren",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zu den **oberflächlichen Extensoren** des Antebrachium?",
+   "options": [
+    {
+     "text": "M. extensor digitorum",
+     "correct": true
+    },
+    {
+     "text": "M. extensor digiti minimi",
+     "correct": true
+    },
+    {
+     "text": "M. extensor carpi ulnaris",
+     "correct": true
+    },
+    {
+     "text": "M. extensor indicis",
+     "explain": "Tiefer Extensor."
+    },
+    {
+     "text": "M. extensor carpi radialis longus",
+     "explain": "Radiale Gruppe."
+    },
+    {
+     "text": "M. supinator",
+     "explain": "Tiefer Extensor."
+    },
+    {
+     "text": "M. extensor pollicis longus",
+     "explain": "Tiefer Extensor."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-tiefe-extensoren",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zu den **tiefen Extensoren** des Antebrachium?",
+   "options": [
+    {
+     "text": "M. supinator",
+     "correct": true
+    },
+    {
+     "text": "M. abductor pollicis longus",
+     "correct": true
+    },
+    {
+     "text": "M. extensor pollicis brevis",
+     "correct": true
+    },
+    {
+     "text": "M. extensor pollicis longus",
+     "correct": true
+    },
+    {
+     "text": "M. extensor indicis",
+     "correct": true
+    },
+    {
+     "text": "M. extensor digitorum",
+     "explain": "Oberflächlicher Extensor."
+    },
+    {
+     "text": "M. extensor carpi radialis brevis",
+     "explain": "Radiale Gruppe."
+    },
+    {
+     "text": "M. pronator quadratus",
+     "explain": "Tiefer Flexor."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-oberfl-flexoren",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zu den **oberflächlichen Flexoren** des Antebrachium?",
+   "options": [
+    {
+     "text": "M. pronator teres",
+     "correct": true
+    },
+    {
+     "text": "M. flexor carpi radialis",
+     "correct": true
+    },
+    {
+     "text": "M. flexor carpi ulnaris",
+     "correct": true
+    },
+    {
+     "text": "M. palmaris longus",
+     "correct": true
+    },
+    {
+     "text": "M. flexor digitorum superficialis",
+     "correct": true
+    },
+    {
+     "text": "M. flexor digitorum profundus",
+     "explain": "Tiefer Flexor."
+    },
+    {
+     "text": "M. flexor pollicis longus",
+     "explain": "Tiefer Flexor."
+    },
+    {
+     "text": "M. brachioradialis",
+     "explain": "Radiale Gruppe."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-tiefe-flexoren",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zu den **tiefen Flexoren** des Antebrachium?",
+   "options": [
+    {
+     "text": "M. flexor digitorum profundus",
+     "correct": true
+    },
+    {
+     "text": "M. flexor pollicis longus",
+     "correct": true
+    },
+    {
+     "text": "M. pronator quadratus",
+     "correct": true
+    },
+    {
+     "text": "M. pronator teres",
+     "explain": "Oberflächlicher Flexor."
+    },
+    {
+     "text": "M. flexor digitorum superficialis",
+     "explain": "Oberflächlicher Flexor."
+    },
+    {
+     "text": "M. supinator",
+     "explain": "Tiefer Extensor."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-radiale",
+   "type": "multiple",
+   "question": "Welche Muskeln bilden die **radiale Gruppe** des Antebrachium?",
+   "options": [
+    {
+     "text": "M. brachioradialis",
+     "correct": true
+    },
+    {
+     "text": "M. extensor carpi radialis longus",
+     "correct": true
+    },
+    {
+     "text": "M. extensor carpi radialis brevis",
+     "correct": true
+    },
+    {
+     "text": "M. flexor carpi radialis",
+     "explain": "Oberflächlicher Flexor."
+    },
+    {
+     "text": "M. extensor carpi ulnaris",
+     "explain": "Oberflächlicher Extensor."
+    },
+    {
+     "text": "M. abductor pollicis longus",
+     "explain": "Tiefer Extensor."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-gruppen-1",
+   "type": "matching",
+   "question": "Ordne jeden Muskel seiner Gruppe am Antebrachium zu.",
+   "pairs": [
+    {
+     "left": "M. extensor digitorum",
+     "right": "oberflächliche Extensoren"
+    },
+    {
+     "left": "M. supinator",
+     "right": "tiefe Extensoren"
+    },
+    {
+     "left": "M. pronator teres",
+     "right": "oberflächliche Flexoren"
+    },
+    {
+     "left": "M. pronator quadratus",
+     "right": "tiefe Flexoren"
+    },
+    {
+     "left": "M. brachioradialis",
+     "right": "radiale Gruppe"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-gruppen-2",
+   "type": "matching",
+   "question": "Ordne jeden Muskel seiner Gruppe am Antebrachium zu.",
+   "pairs": [
+    {
+     "left": "M. extensor carpi ulnaris",
+     "right": "oberflächliche Extensoren"
+    },
+    {
+     "left": "M. extensor indicis",
+     "right": "tiefe Extensoren"
+    },
+    {
+     "left": "M. palmaris longus",
+     "right": "oberflächliche Flexoren"
+    },
+    {
+     "left": "M. flexor pollicis longus",
+     "right": "tiefe Flexoren"
+    },
+    {
+     "left": "M. extensor carpi radialis brevis",
+     "right": "radiale Gruppe"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-gruppen-3",
+   "type": "matching",
+   "question": "Ordne jeden Muskel seiner Gruppe am Antebrachium zu.",
+   "pairs": [
+    {
+     "left": "M. extensor digiti minimi",
+     "right": "oberflächliche Extensoren"
+    },
+    {
+     "left": "M. abductor pollicis longus",
+     "right": "tiefe Extensoren"
+    },
+    {
+     "left": "M. flexor digitorum superficialis",
+     "right": "oberflächliche Flexoren"
+    },
+    {
+     "left": "M. flexor digitorum profundus",
+     "right": "tiefe Flexoren"
+    },
+    {
+     "left": "M. extensor carpi radialis longus",
+     "right": "radiale Gruppe"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-supinator-gruppe",
+   "type": "single",
+   "question": "Zu welcher Gruppe gehört der M. supinator?",
+   "options": [
+    {
+     "text": "Tiefe Extensoren",
+     "correct": true
+    },
+    {
+     "text": "Oberflächliche Extensoren"
+    },
+    {
+     "text": "Tiefe Flexoren",
+     "explain": "Dort liegt der M. pronator quadratus."
+    },
+    {
+     "text": "Radiale Gruppe"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-pronatoren-gruppe",
+   "type": "matching",
+   "question": "Die beiden Mm. pronatores liegen in verschiedenen Schichten. Ordne zu.",
+   "pairs": [
+    {
+     "left": "M. pronator teres",
+     "right": "oberflächliche Flexoren"
+    },
+    {
+     "left": "M. pronator quadratus",
+     "right": "tiefe Flexoren"
+    }
+   ],
+   "distractors": [
+    "tiefe Extensoren",
+    "radiale Gruppe"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-daumen",
+   "type": "matching",
+   "question": "Die langen Daumenmuskeln verteilen sich auf zwei Gruppen. Ordne zu.",
+   "pairs": [
+    {
+     "left": "M. flexor pollicis longus",
+     "right": "tiefe Flexoren"
+    },
+    {
+     "left": "M. extensor pollicis longus",
+     "right": "tiefe Extensoren"
+    }
+   ],
+   "distractors": [
+    "oberflächliche Flexoren",
+    "oberflächliche Extensoren",
+    "radiale Gruppe"
+   ],
+   "explanation": "Auch M. extensor pollicis brevis und M. abductor pollicis longus gehören zu den tiefen Extensoren.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-anzahl",
+   "type": "single",
+   "question": "Wie viele Muskeln zählt das Skript in den fünf Gruppen des Antebrachium (oberflächliche Extensoren, tiefe Extensoren, oberflächliche Flexoren, tiefe Flexoren, radiale Gruppe)?",
+   "options": [
+    {
+     "text": "3, 5, 5, 3 und 3",
+     "correct": true
+    },
+    {
+     "text": "5, 3, 3, 5 und 3"
+    },
+    {
+     "text": "4, 4, 4, 4 und 3"
+    },
+    {
+     "text": "3, 3, 5, 5 und 3"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-logen",
+   "type": "multiple",
+   "question": "Wodurch werden die Muskellogen des Antebrachium gebildet?",
+   "options": [
+    {
+     "text": "Membrana interossea antebrachii",
+     "correct": true
+    },
+    {
+     "text": "Fascia antebrachii mit Muskelfaszien in die Tiefe",
+     "correct": true
+    },
+    {
+     "text": "Septum intermusculare brachii mediale",
+     "explain": "Es gehört zum Brachium."
+    },
+    {
+     "text": "Lig. anulare radii"
+    },
+    {
+     "text": "Aponeurosis palmaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-ua-einteilung",
+   "type": "single",
+   "question": "Wie gliedert das Skript die Muskulatur des Antebrachium?",
+   "options": [
+    {
+     "text": "In dorsale Muskeln (Extensoren), ventrale Muskeln (Flexoren) und radiale Muskeln",
+     "correct": true
+    },
+    {
+     "text": "In mediale und laterale Muskeln"
+    },
+    {
+     "text": "In Pronatoren und Supinatoren"
+    },
+    {
+     "text": "In proximale und distale Muskeln"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 49"
+  },
+  {
+   "id": "a3m-schema-brachioradialis",
+   "type": "image",
+   "question": "Schema der radialen Muskelgruppe: Benenne die nummerierten Muskeln.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. brachioradialis"
+    },
+    {
+     "n": 2,
+     "answer": "M. extensor carpi radialis longus"
+    },
+    {
+     "n": 3,
+     "answer": "M. extensor carpi radialis brevis"
+    }
+   ],
+   "distractors": [
+    "M. extensor carpi ulnaris",
+    "M. supinator",
+    "M. flexor carpi radialis"
+   ],
+   "image": "images/schema-brachioradialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. brachioradialis**?",
+   "options": [
+    {
+     "text": "Margo lateralis des distalen Humerus",
+     "correct": true
+    },
+    {
+     "text": "Septum intermusculare brachii laterale",
+     "correct": true
+    },
+    {
+     "text": "Epicondylus medialis humeri"
+    },
+    {
+     "text": "Margo medialis des distalen Humerus"
+    },
+    {
+     "text": "Tuberositas radii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. brachioradialis an?",
+   "options": [
+    {
+     "text": "Proc. styloideus radii",
+     "correct": true
+    },
+    {
+     "text": "Tuberositas radii",
+     "explain": "Dort setzt der M. biceps brachii an."
+    },
+    {
+     "text": "Proc. styloideus ulnae"
+    },
+    {
+     "text": "Basis ossis metacarpi II"
+    }
+   ],
+   "image": "images/unterarm-radial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-kreuzung",
+   "type": "single",
+   "question": "Welche Sehne überkreuzt den M. brachioradialis kurz vor seinem Ansatz?",
+   "options": [
+    {
+     "text": "Sehne des M. abductor pollicis longus",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. flexor carpi radialis"
+    },
+    {
+     "text": "Sehne des M. palmaris longus"
+    },
+    {
+     "text": "Sehne des M. biceps brachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-flexion",
+   "type": "single",
+   "question": "In welcher Stellung des Antebrachium flektiert der M. brachioradialis in der Art. cubiti?",
+   "options": [
+    {
+     "text": "In Semipronationsstellung",
+     "correct": true
+    },
+    {
+     "text": "In maximaler Supination"
+    },
+    {
+     "text": "In maximaler Pronation"
+    },
+    {
+     "text": "Er flektiert nicht, er streckt"
+    }
+   ],
+   "explanation": "Die Semipronationsstellung ist die Mittelstellung zwischen Pronation und Supination, bei flektierter Art. cubiti zeigt der Daumen dann nach oben.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-drehung",
+   "type": "matching",
+   "question": "Der M. brachioradialis kann pronieren und supinieren. Ordne zu.",
+   "pairs": [
+    {
+     "left": "Aus der Supinationsstellung",
+     "right": "Pronation bis zur Semipronation"
+    },
+    {
+     "left": "Aus der Pronationsstellung",
+     "right": "Supination bis zur Semipronation"
+    }
+   ],
+   "distractors": [
+    "Pronation bis zur vollen Pronation",
+    "Supination bis zur vollen Supination"
+   ],
+   "explanation": "Er zieht das Antebrachium aus beiden Endstellungen in die Mittelstellung zurück.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-prinzip",
+   "type": "single",
+   "question": "Welches gemeinsame Prinzip steckt hinter den Drehwirkungen des M. brachioradialis?",
+   "options": [
+    {
+     "text": "Er führt das Antebrachium aus jeder Endstellung in die Semipronationsstellung",
+     "correct": true
+    },
+    {
+     "text": "Er verstärkt immer die Drehrichtung, in der das Antebrachium gerade steht"
+    },
+    {
+     "text": "Er supiniert immer, unabhängig von der Ausgangsstellung"
+    },
+    {
+     "text": "Er proniert immer, unabhängig von der Ausgangsstellung"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. brachioradialis innerviert?",
+   "options": [
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus",
+     "explain": "Er versorgt M. biceps brachii, M. brachialis und M. coracobrachialis."
+    },
+    {
+     "text": "N. medianus"
+    },
+    {
+     "text": "N. ulnaris"
+    }
+   ],
+   "explanation": "Der M. brachioradialis ist ein Flexor der Art. cubiti, wird aber wie die Extensoren vom N. radialis versorgt.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-besonderheit",
+   "type": "single",
+   "question": "Was ist am M. brachioradialis in Bezug auf Funktion und Innervation bemerkenswert?",
+   "options": [
+    {
+     "text": "Er flektiert in der Art. cubiti, wird aber vom N. radialis innerviert, der sonst die Extensoren versorgt",
+     "correct": true
+    },
+    {
+     "text": "Er extendiert in der Art. cubiti, wird aber vom N. musculocutaneus innerviert"
+    },
+    {
+     "text": "Er hat keine Wirkung auf die Art. cubiti"
+    },
+    {
+     "text": "Er wird von zwei Nerven innerviert"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-gelenke",
+   "type": "single",
+   "question": "Welche Gelenke überspannt der M. brachioradialis?",
+   "options": [
+    {
+     "text": "Die Art. cubiti und die Radioulnargelenke, aber nicht die Art. radiocarpalis",
+     "correct": true
+    },
+    {
+     "text": "Die Art. humeri und die Art. cubiti"
+    },
+    {
+     "text": "Die Art. cubiti und die Art. radiocarpalis"
+    },
+    {
+     "text": "Nur die Art. radioulnaris distalis"
+    }
+   ],
+   "explanation": "Ursprung am distalen Humerus, Ansatz am Proc. styloideus radii, also noch proximal der Art. radiocarpalis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-brachioradialis-verlauf",
+   "type": "order",
+   "question": "Ordne die Stationen des M. brachioradialis von proximal nach distal.",
+   "items": [
+    "Ursprung am Margo lateralis des distalen Humerus und am Septum intermusculare brachii laterale",
+    "Verlauf entlang des Radius",
+    "Überkreuzung durch die Sehne des M. abductor pollicis longus",
+    "Ansatz am Proc. styloideus radii"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-bild-unterarm-ventral-1",
+   "type": "image",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.0,
+     "y": 5.4,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 2,
+     "x": 23.6,
+     "y": 16.4,
+     "answer": "Ansatzsehne des M. biceps brachii"
+    },
+    {
+     "n": 3,
+     "x": 73.2,
+     "y": 24.3,
+     "answer": "M. pronator teres"
+    },
+    {
+     "n": 4,
+     "x": 73.4,
+     "y": 35.9,
+     "answer": "M. flexor carpi ulnaris"
+    },
+    {
+     "n": 5,
+     "x": 69.5,
+     "y": 67.1,
+     "answer": "M. palmaris longus"
+    }
+   ],
+   "distractors": [
+    "M. supinator",
+    "M. pronator quadratus",
+    "M. triceps brachii"
+   ],
+   "image": "images/unterarm-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-bild-unterarm-ventral-2",
+   "type": "image",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.2,
+     "y": 5.4,
+     "answer": "M. triceps brachii"
+    },
+    {
+     "n": 2,
+     "x": 73.4,
+     "y": 17.7,
+     "answer": "Aponeurosis bicipitalis (Lacertus fibrosus)"
+    },
+    {
+     "n": 3,
+     "x": 23.6,
+     "y": 28.1,
+     "answer": "M. extensor carpi radialis longus"
+    },
+    {
+     "n": 4,
+     "x": 66.3,
+     "y": 42.7,
+     "answer": "M. flexor digitorum superficialis"
+    },
+    {
+     "n": 5,
+     "x": 75.1,
+     "y": 79.8,
+     "answer": "Ansatzsehnen des M. flexor digitorum superficialis"
+    }
+   ],
+   "distractors": [
+    "M. supinator",
+    "M. pronator quadratus",
+    "M. brachialis"
+   ],
+   "image": "images/unterarm-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-bild-unterarm-ventral-3",
+   "type": "image",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.4,
+     "y": 8.7,
+     "answer": "M. brachialis"
+    },
+    {
+     "n": 2,
+     "x": 23.8,
+     "y": 21.1,
+     "answer": "M. brachioradialis"
+    },
+    {
+     "n": 3,
+     "x": 73.0,
+     "y": 28.2,
+     "answer": "M. flexor carpi radialis"
+    },
+    {
+     "n": 4,
+     "x": 23.8,
+     "y": 48.0,
+     "answer": "M. flexor pollicis longus"
+    },
+    {
+     "n": 5,
+     "x": 14.4,
+     "y": 85.9,
+     "answer": "Ansatzsehne des M. flexor pollicis longus"
+    }
+   ],
+   "distractors": [
+    "M. supinator",
+    "M. pronator quadratus",
+    "Epicondylus medialis, Caput commune der Flexoren"
+   ],
+   "image": "images/unterarm-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-bild-unterarm-ventral-4",
+   "type": "image",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.0,
+     "y": 11.1,
+     "answer": "Epicondylus medialis, Caput commune der Flexoren"
+    },
+    {
+     "n": 2,
+     "x": 23.8,
+     "y": 24.3,
+     "answer": "M. extensor carpi radialis brevis"
+    },
+    {
+     "n": 3,
+     "x": 73.0,
+     "y": 31.9,
+     "answer": "M. palmaris longus"
+    },
+    {
+     "n": 4,
+     "x": 23.8,
+     "y": 51.8,
+     "answer": "M. abductor pollicis longus"
+    },
+    {
+     "n": 5,
+     "x": 75.5,
+     "y": 92.8,
+     "answer": "Ansatzsehnen des M. flexor digitorum profundus"
+    }
+   ],
+   "distractors": [
+    "M. supinator",
+    "M. pronator quadratus",
+    "Ansatzsehne des M. biceps brachii"
+   ],
+   "image": "images/unterarm-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-bild-unterarm-radial-1",
+   "type": "image",
+   "question": "Radiale Muskelgruppe von lateral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.7,
+     "y": 4.6,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 17.1,
+     "y": 20.9,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 3,
+     "x": 17.1,
+     "y": 37.8,
+     "answer": "Ulna"
+    },
+    {
+     "n": 4,
+     "x": 49.8,
+     "y": 76.5,
+     "answer": "Proc. styloideus radii"
+    },
+    {
+     "n": 5,
+     "x": 63.3,
+     "y": 87.4,
+     "answer": "Os metacarpi II"
+    }
+   ],
+   "distractors": [
+    "Epicondylus medialis",
+    "Proc. styloideus ulnae",
+    "Crista supracondylaris lateralis"
+   ],
+   "image": "images/unterarm-radial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-bild-unterarm-radial-2",
+   "type": "image",
+   "question": "Radiale Muskelgruppe von lateral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.0,
+     "y": 11.0,
+     "answer": "Crista supracondylaris lateralis"
+    },
+    {
+     "n": 2,
+     "x": 62.6,
+     "y": 26.6,
+     "answer": "M. brachioradialis"
+    },
+    {
+     "n": 3,
+     "x": 62.3,
+     "y": 41.7,
+     "answer": "M. extensor carpi radialis brevis"
+    },
+    {
+     "n": 4,
+     "x": 16.9,
+     "y": 80.9,
+     "answer": "Basis ossis metacarpi III"
+    },
+    {
+     "n": 5,
+     "x": 21.8,
+     "y": 89.8,
+     "answer": "Os metacarpi III"
+    }
+   ],
+   "distractors": [
+    "Epicondylus medialis",
+    "Proc. styloideus ulnae",
+    "Epicondylus lateralis"
+   ],
+   "image": "images/unterarm-radial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-bild-unterarm-radial-3",
+   "type": "image",
+   "question": "Radiale Muskelgruppe von lateral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.9,
+     "y": 16.0,
+     "answer": "Epicondylus lateralis"
+    },
+    {
+     "n": 2,
+     "x": 62.4,
+     "y": 33.5,
+     "answer": "M. extensor carpi radialis longus"
+    },
+    {
+     "n": 3,
+     "x": 17.1,
+     "y": 60.2,
+     "answer": "Radius"
+    },
+    {
+     "n": 4,
+     "x": 57.6,
+     "y": 82.2,
+     "answer": "Basis ossis metacarpi II"
+    }
+   ],
+   "distractors": [
+    "Epicondylus medialis",
+    "Proc. styloideus ulnae",
+    "Olecranon"
+   ],
+   "image": "images/unterarm-radial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+  },
+  {
+   "id": "a3m-pronatoren",
+   "type": "multiple",
+   "question": "Welche Muskeln pronieren das Antebrachium?",
+   "options": [
+    {
+     "text": "M. pronator quadratus",
+     "correct": true
+    },
+    {
+     "text": "M. pronator teres",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis (je nach Stellung)",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii",
+     "explain": "Er supiniert."
+    },
+    {
+     "text": "M. supinator"
+    },
+    {
+     "text": "M. brachialis",
+     "explain": "Er flektiert nur."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 57"
+  },
+  {
+   "id": "a3m-supinatoren",
+   "type": "multiple",
+   "question": "Welche Muskeln supinieren das Antebrachium?",
+   "options": [
+    {
+     "text": "M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. supinator",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis (je nach Stellung)",
+     "correct": true
+    },
+    {
+     "text": "M. pronator teres"
+    },
+    {
+     "text": "M. pronator quadratus"
+    },
+    {
+     "text": "M. brachialis",
+     "explain": "Er flektiert nur."
+    },
+    {
+     "text": "M. triceps brachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 57"
+  },
+  {
+   "id": "a3m-beide-richtungen",
+   "type": "single",
+   "question": "Welcher Muskel kann je nach Ausgangsstellung sowohl pronieren als auch supinieren?",
+   "options": [
+    {
+     "text": "M. brachioradialis",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii"
+    },
+    {
+     "text": "M. pronator teres"
+    },
+    {
+     "text": "M. supinator"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 57"
+  },
+  {
+   "id": "a3m-pro-sup-zuordnung",
+   "type": "matching",
+   "question": "Ordne die Muskeln ihrer Wirkung auf die Drehung des Antebrachium zu.",
+   "pairs": [
+    {
+     "left": "M. pronator quadratus",
+     "right": "Pronation"
+    },
+    {
+     "left": "M. supinator",
+     "right": "Supination"
+    },
+    {
+     "left": "M. brachioradialis",
+     "right": "Pronation oder Supination, je nach Stellung"
+    },
+    {
+     "left": "M. brachialis",
+     "right": "keine Drehwirkung"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 57"
+  },
+  {
+   "id": "a3m-bild-pro-sup",
+   "type": "image",
+   "question": "Pronatoren und Supinatoren am rechten Antebrachium in Pronation und Supination: Benenne die markierten Muskeln.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 54.4,
+     "y": 10.5,
+     "answer": "M. brachioradialis"
+    },
+    {
+     "n": 2,
+     "x": 68.0,
+     "y": 21.8,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 3,
+     "x": 79.8,
+     "y": 24.8,
+     "answer": "M. supinator"
+    },
+    {
+     "n": 4,
+     "x": 49.7,
+     "y": 79.7,
+     "answer": "M. pronator quadratus"
+    },
+    {
+     "n": 5,
+     "x": 81.9,
+     "y": 92.5,
+     "answer": "M. pronator teres"
+    }
+   ],
+   "distractors": [
+    "M. brachialis",
+    "M. anconeus"
+   ],
+   "image": "images/pro-supinatoren.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 57"
+  },
+  {
+   "id": "a3m-pro-sup-prinzip",
+   "type": "single",
+   "question": "Was haben alle Pronatoren und Supinatoren gemeinsam?",
+   "options": [
+    {
+     "text": "Sie ziehen schräg zur Pro-/Supinationsachse und setzen am Radius an, den sie um die Ulna drehen",
+     "correct": true
+    },
+    {
+     "text": "Sie setzen an der Ulna an und drehen sie um den Radius"
+    },
+    {
+     "text": "Sie entspringen alle am Epicondylus medialis humeri"
+    },
+    {
+     "text": "Sie verlaufen parallel zur Membrana interossea antebrachii an der Ulna"
+    }
+   ],
+   "image": "images/pro-supinatoren.jpg",
+   "explanation": "Bei Pronation und Supination bewegt sich der Radius um die feststehende Ulna. Muskeln mit Ansatz an der Ulna (M. brachialis, M. triceps brachii) haben deshalb keine Drehwirkung.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 57"
+  },
+  {
+   "id": "a3m-cubiti-flexoren",
+   "type": "multiple",
+   "question": "Welche Muskeln flektieren in der Art. cubiti?",
+   "options": [
+    {
+     "text": "M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis",
+     "explain": "Er überspannt die Art. cubiti nicht."
+    },
+    {
+     "text": "M. anconeus"
+    },
+    {
+     "text": "M. triceps brachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46 bis 50"
+  },
+  {
+   "id": "a3m-cubiti-extensoren",
+   "type": "multiple",
+   "question": "Welche Muskeln extendieren in der Art. cubiti?",
+   "options": [
+    {
+     "text": "M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. anconeus",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. brachioradialis"
+    },
+    {
+     "text": "M. biceps brachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-ansaetze",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihren Ansatz zu.",
+   "pairs": [
+    {
+     "left": "M. biceps brachii",
+     "right": "Tuberositas radii und Fascia antebrachii"
+    },
+    {
+     "left": "M. brachialis",
+     "right": "Tuberositas ulnae"
+    },
+    {
+     "left": "M. triceps brachii",
+     "right": "Olecranon ulnae"
+    },
+    {
+     "left": "M. brachioradialis",
+     "right": "Proc. styloideus radii"
+    },
+    {
+     "left": "M. coracobrachialis",
+     "right": "medial an der Mitte des Humerus"
+    }
+   ],
+   "distractors": [
+    "Proc. styloideus ulnae",
+    "Proc. coronoideus ulnae"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46 bis 50"
+  },
+  {
+   "id": "a3m-innervation",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihre Innervation zu.",
+   "pairs": [
+    {
+     "left": "M. biceps brachii, M. brachialis und M. coracobrachialis",
+     "right": "N. musculocutaneus"
+    },
+    {
+     "left": "M. triceps brachii, M. anconeus und M. brachioradialis",
+     "right": "N. radialis"
+    }
+   ],
+   "distractors": [
+    "N. medianus",
+    "N. ulnaris",
+    "N. axillaris"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46 bis 50"
+  },
+  {
+   "id": "a3m-radialis-muskeln",
+   "type": "multiple",
+   "question": "Welche der genannten Muskeln innerviert der **N. radialis**?",
+   "options": [
+    {
+     "text": "M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. anconeus",
+     "correct": true
+    },
+    {
+     "text": "M. brachioradialis",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis",
+     "explain": "N. musculocutaneus."
+    },
+    {
+     "text": "M. biceps brachii",
+     "explain": "N. musculocutaneus."
+    },
+    {
+     "text": "M. coracobrachialis",
+     "explain": "N. musculocutaneus."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 48 und 50"
+  },
+  {
+   "id": "a3m-ausfall-musculocutaneus",
+   "type": "single",
+   "question": "Der N. musculocutaneus fällt aus. Welche Flexion in der Art. cubiti bleibt erhalten?",
+   "options": [
+    {
+     "text": "Eine abgeschwächte Flexion, vor allem durch den M. brachioradialis (N. radialis)",
+     "correct": true
+    },
+    {
+     "text": "Keine, alle Flexoren der Art. cubiti fallen aus"
+    },
+    {
+     "text": "Die volle Flexion, weil der M. brachialis vom N. radialis versorgt wird"
+    },
+    {
+     "text": "Eine abgeschwächte Flexion durch den M. coracobrachialis"
+    }
+   ],
+   "explanation": "M. biceps brachii und M. brachialis fallen aus. Der M. brachioradialis wird vom N. radialis innerviert und kann noch beugen, am besten in Semipronationsstellung.",
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46 und 50"
+  },
+  {
+   "id": "a3m-ausfall-musculocutaneus-sup",
+   "type": "single",
+   "question": "Der N. musculocutaneus fällt aus. Welche Bewegung des Antebrachium ist neben der Flexion besonders geschwächt?",
+   "options": [
+    {
+     "text": "Supination, weil der M. biceps brachii ausfällt",
+     "correct": true
+    },
+    {
+     "text": "Pronation, weil der M. pronator teres ausfällt"
+    },
+    {
+     "text": "Extension, weil der M. anconeus ausfällt"
+    },
+    {
+     "text": "Keine, die Drehung des Antebrachium ist unabhängig vom N. musculocutaneus"
+    }
+   ],
+   "explanation": "Der M. supinator bleibt erhalten, der M. biceps brachii als kräftiger Supinator bei flektierter Art. cubiti fehlt aber.",
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46 und 57"
+  },
+  {
+   "id": "a3m-ausfall-radialis",
+   "type": "single",
+   "question": "Der N. radialis ist proximal am Brachium geschädigt. Welche Bewegung in der Art. cubiti fällt aus?",
+   "options": [
+    {
+     "text": "Extension, weil M. triceps brachii und M. anconeus ausfallen",
+     "correct": true
+    },
+    {
+     "text": "Flexion, weil M. biceps brachii und M. brachialis ausfallen"
+    },
+    {
+     "text": "Supination, weil der M. biceps brachii ausfällt"
+    },
+    {
+     "text": "Keine, der N. radialis versorgt am Arm nur Haut"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+  },
+  {
+   "id": "a3m-ein-zweigelenkig",
+   "type": "matching",
+   "question": "Welche Gelenke überspannen die Muskeln? Ordne zu.",
+   "pairs": [
+    {
+     "left": "M. brachialis",
+     "right": "nur Art. cubiti"
+    },
+    {
+     "left": "M. coracobrachialis",
+     "right": "nur Art. humeri"
+    },
+    {
+     "left": "M. triceps brachii, Caput longum",
+     "right": "Art. humeri und Art. cubiti"
+    }
+   ],
+   "distractors": [
+    "Art. cubiti und Art. radiocarpalis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 46 und 48"
+  },
+  {
+   "id": "a3m-schraube",
+   "type": "single",
+   "question": "Mit welcher Armhaltung lässt sich eine Schraube mit der rechten Hand am kräftigsten festdrehen (Supination), und welcher Muskel leistet dabei die Hauptarbeit?",
+   "options": [
+    {
+     "text": "Mit flektierter Art. cubiti, M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "Mit extendierter Art. cubiti, M. biceps brachii"
+    },
+    {
+     "text": "Mit flektierter Art. cubiti, M. brachialis"
+    },
+    {
+     "text": "Mit extendierter Art. cubiti, M. pronator teres"
+    }
+   ],
+   "explanation": "Die Supinationswirkung des M. biceps brachii ist bei flektierter Art. cubiti am stärksten.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 47"
+  },
+  {
+   "id": "a3m-klimmzug",
+   "type": "single",
+   "question": "Bei welchem Griff kann der M. biceps brachii beim Klimmzug am kräftigsten beugen?",
+   "options": [
+    {
+     "text": "Im Untergriff (Antebrachium supiniert)",
+     "correct": true
+    },
+    {
+     "text": "Im Obergriff (Antebrachium proniert)"
+    },
+    {
+     "text": "Der Griff spielt keine Rolle"
+    },
+    {
+     "text": "Im Obergriff mit extendierter Art. cubiti"
+    }
+   ],
+   "explanation": "Die Flexionswirkung des M. biceps brachii ist in Supination stärker als in Pronation. Der M. brachialis beugt dagegen in jeder Stellung gleich.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 47"
+  }
+ ]
+}

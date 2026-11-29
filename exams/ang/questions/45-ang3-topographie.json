@@ -1,0 +1,2964 @@
+{
+ "chapter": "ANG 3 – Regio axillaris und Leitungsbahnen des Brachium",
+ "source": "Skript ANG 3 – Obere Extremität",
+ "questions": [
+  {
+   "id": "a3t-axilla-form",
+   "type": "single",
+   "question": "Welche Form hat die **Fossa axillaris** (Spatium axillare)?",
+   "options": [
+    {
+     "text": "Ein pyramidenförmiger Bindegewebsraum",
+     "correct": true
+    },
+    {
+     "text": "Ein zylindrischer, von Synovia ausgekleideter Raum"
+    },
+    {
+     "text": "Ein flacher Spalt zwischen zwei Faszienblättern"
+    },
+    {
+     "text": "Ein kugelförmiger Hohlraum in der Scapula"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-basis",
+   "type": "single",
+   "question": "Was bildet die kaudale Basis der Fossa axillaris?",
+   "options": [
+    {
+     "text": "Haut und Fascia axillaris",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior und Thorax"
+    },
+    {
+     "text": "Fascia clavipectoralis"
+    },
+    {
+     "text": "M. latissimus dorsi und M. teres major"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-spitze",
+   "type": "single",
+   "question": "Wo liegt die kraniale Spitze der Fossa axillaris?",
+   "options": [
+    {
+     "text": "Zwischen Costa I, Clavicula und Scapula",
+     "correct": true
+    },
+    {
+     "text": "Zwischen Costa II, Sternum und Humerus"
+    },
+    {
+     "text": "Zwischen Acromion, Proc. coracoideus und Caput humeri"
+    },
+    {
+     "text": "Zwischen M. scalenus anterior und M. scalenus medius"
+    }
+   ],
+   "explanation": "Durch diese Öffnung treten die Leitungsbahnen vom Hals und Rumpf in die Fossa axillaris ein (zervikoaxilläre Straße).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-vorderwand",
+   "type": "multiple",
+   "question": "Was bildet die **Vorderwand** der Fossa axillaris?",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "Fascia clavipectoralis",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "explain": "Mediale Wand."
+    },
+    {
+     "text": "M. subscapularis",
+     "explain": "Hinterwand."
+    },
+    {
+     "text": "M. coracobrachialis",
+     "explain": "Laterale Wand."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-medial",
+   "type": "multiple",
+   "question": "Was bildet die **mediale Wand** der Fossa axillaris?",
+   "options": [
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "Thorax (Costae I bis IV und Mm. intercostales)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Vorderwand."
+    },
+    {
+     "text": "M. latissimus dorsi",
+     "explain": "Hinterwand."
+    },
+    {
+     "text": "M. biceps brachii, Caput breve",
+     "explain": "Laterale Wand."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-hinterwand",
+   "type": "multiple",
+   "question": "Was bildet die **Hinterwand** der Fossa axillaris?",
+   "options": [
+    {
+     "text": "M. teres major",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "explain": "Mediale Wand."
+    },
+    {
+     "text": "M. pectoralis major",
+     "explain": "Vorderwand."
+    },
+    {
+     "text": "M. coracobrachialis",
+     "explain": "Laterale Wand."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-lateral",
+   "type": "multiple",
+   "question": "Was bildet die **laterale Wand** der Fossa axillaris?",
+   "options": [
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii, Caput breve",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii, Caput longum"
+    },
+    {
+     "text": "M. teres major",
+     "explain": "Hinterwand."
+    },
+    {
+     "text": "M. serratus anterior",
+     "explain": "Mediale Wand."
+    },
+    {
+     "text": "M. deltoideus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-waende",
+   "type": "matching",
+   "question": "Ordne jeder Wand der Fossa axillaris einen ihrer Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Vorderwand",
+     "right": "M. pectoralis minor"
+    },
+    {
+     "left": "Mediale Wand",
+     "right": "M. serratus anterior"
+    },
+    {
+     "left": "Hinterwand",
+     "right": "M. subscapularis"
+    },
+    {
+     "left": "Laterale Wand",
+     "right": "M. coracobrachialis"
+    }
+   ],
+   "distractors": [
+    "M. deltoideus",
+    "M. trapezius"
+   ],
+   "image": "images/axilla-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-plicae",
+   "type": "matching",
+   "question": "Ordne die Plicae axillares ihrem Muskel zu.",
+   "pairs": [
+    {
+     "left": "Plica axillaris anterior",
+     "right": "M. pectoralis major"
+    },
+    {
+     "left": "Plica axillaris posterior",
+     "right": "M. latissimus dorsi"
+    }
+   ],
+   "distractors": [
+    "M. serratus anterior",
+    "M. teres minor",
+    "M. deltoideus"
+   ],
+   "image": "images/axilla-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-bedeutung",
+   "type": "single",
+   "question": "Welche Bedeutung hat die Fossa axillaris?",
+   "options": [
+    {
+     "text": "Hier verlaufen wichtige Leitungsbahnen vom Rumpf zum Arm",
+     "correct": true
+    },
+    {
+     "text": "Sie ist ein Gleitlager für die Scapula auf dem Thorax"
+    },
+    {
+     "text": "Sie enthält die Bursa subacromialis"
+    },
+    {
+     "text": "Sie ist der Ursprung der Rotatorenmanschette"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-axilla-schmal",
+   "type": "single",
+   "question": "Warum ist die laterale Wand der Fossa axillaris so schmal?",
+   "options": [
+    {
+     "text": "Vorder- und Hinterwand laufen lateral am Humerus zusammen, dazwischen liegen nur M. coracobrachialis und Caput breve des M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "Weil der M. deltoideus die laterale Wand vollständig bildet"
+    },
+    {
+     "text": "Weil die Clavicula die Fossa axillaris lateral verschließt"
+    },
+    {
+     "text": "Weil der Thorax lateral in die Fossa axillaris vorragt"
+    }
+   ],
+   "image": "images/axilla-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-bild-axilla-ventral-1",
+   "type": "image",
+   "question": "Regio axillaris und vordere Schulterregion von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 37.2,
+     "y": 5.5,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 2,
+     "x": 86.9,
+     "y": 20.9,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 86.9,
+     "y": 44.1,
+     "answer": "M. pectoralis major"
+    },
+    {
+     "n": 4,
+     "x": 87.1,
+     "y": 57.4,
+     "answer": "Plica axillaris anterior (M. pectoralis major)"
+    },
+    {
+     "n": 5,
+     "x": 44.2,
+     "y": 87.2,
+     "answer": "M. serratus anterior"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "M. pectoralis minor",
+    "Fossa infraclavicularis"
+   ],
+   "image": "images/axilla-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-bild-axilla-ventral-2",
+   "type": "image",
+   "question": "Regio axillaris und vordere Schulterregion von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.1,
+     "y": 12.5,
+     "answer": "Fossa infraclavicularis"
+    },
+    {
+     "n": 2,
+     "x": 19.4,
+     "y": 27.5,
+     "answer": "M. coracobrachialis"
+    },
+    {
+     "n": 3,
+     "x": 11.3,
+     "y": 47.6,
+     "answer": "Fascia brachii"
+    },
+    {
+     "n": 4,
+     "x": 11.3,
+     "y": 60.6,
+     "answer": "M. triceps brachii"
+    },
+    {
+     "n": 5,
+     "x": 86.8,
+     "y": 90.4,
+     "answer": "M. obliquus externus abdominis"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "M. pectoralis minor",
+    "Sulcus deltoideopectoralis (V. cephalica)"
+   ],
+   "image": "images/axilla-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-bild-axilla-ventral-3",
+   "type": "image",
+   "question": "Regio axillaris und vordere Schulterregion von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 27.4,
+     "y": 13.1,
+     "answer": "Sulcus deltoideopectoralis (V. cephalica)"
+    },
+    {
+     "n": 2,
+     "x": 14.5,
+     "y": 38.8,
+     "answer": "Fascia axillaris"
+    },
+    {
+     "n": 3,
+     "x": 11.2,
+     "y": 53.5,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 4,
+     "x": 39.4,
+     "y": 73.9,
+     "answer": "Plica axillaris posterior (M. latissimus dorsi)"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "M. pectoralis minor",
+    "Clavicula"
+   ],
+   "image": "images/axilla-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-bild-regionen",
+   "type": "image",
+   "question": "Regionen der vorderen Schulter: Benenne die markierten Regionen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.7,
+     "y": 10.6,
+     "answer": "Regio deltoidea"
+    },
+    {
+     "n": 2,
+     "x": 72.0,
+     "y": 35.7,
+     "answer": "Trigonum clavipectorale"
+    },
+    {
+     "n": 3,
+     "x": 72.0,
+     "y": 54.9,
+     "answer": "Regio infraclavicularis"
+    },
+    {
+     "n": 4,
+     "x": 71.4,
+     "y": 73.8,
+     "answer": "Regio axillaris"
+    },
+    {
+     "n": 5,
+     "x": 56.9,
+     "y": 94.0,
+     "answer": "Regio pectoralis"
+    }
+   ],
+   "distractors": [
+    "Regio scapularis",
+    "Regio brachialis anterior"
+   ],
+   "image": "images/regionen-schulter.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 59"
+  },
+  {
+   "id": "a3t-bild-axilla-quer-1",
+   "type": "image",
+   "question": "Querschnitt durch die Fossa axillaris: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.6,
+     "y": 10.9,
+     "answer": "M. pectoralis minor"
+    },
+    {
+     "n": 2,
+     "x": 67.4,
+     "y": 28.6,
+     "answer": "N. pectoralis lateralis"
+    },
+    {
+     "n": 3,
+     "x": 77.6,
+     "y": 45.7,
+     "answer": "M. biceps brachii, Caput breve"
+    },
+    {
+     "n": 4,
+     "x": 19.8,
+     "y": 65.4,
+     "answer": "M. subscapularis und N. subscapularis"
+    },
+    {
+     "n": 5,
+     "x": 83.4,
+     "y": 81.2,
+     "answer": "Caput humeri"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "N. axillaris",
+    "M. pectoralis major"
+   ],
+   "image": "images/axilla-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-quer-2",
+   "type": "image",
+   "question": "Querschnitt durch die Fossa axillaris: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.5,
+     "y": 11.1,
+     "answer": "M. pectoralis major"
+    },
+    {
+     "n": 2,
+     "x": 20.0,
+     "y": 37.1,
+     "answer": "N. pectoralis medialis"
+    },
+    {
+     "n": 3,
+     "x": 20.0,
+     "y": 49.1,
+     "answer": "M. serratus anterior und N. thoracicus longus"
+    },
+    {
+     "n": 4,
+     "x": 83.1,
+     "y": 72.5,
+     "answer": "A. und V. axillaris"
+    },
+    {
+     "n": 5,
+     "x": 68.2,
+     "y": 88.8,
+     "answer": "Fasciculus posterior"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "N. axillaris",
+    "Fasciculus medialis und lateralis"
+   ],
+   "image": "images/axilla-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-quer-3",
+   "type": "image",
+   "question": "Querschnitt durch die Fossa axillaris: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.2,
+     "y": 20.5,
+     "answer": "Fasciculus medialis und lateralis"
+    },
+    {
+     "n": 2,
+     "x": 72.3,
+     "y": 37.3,
+     "answer": "M. coracobrachialis"
+    },
+    {
+     "n": 3,
+     "x": 83.0,
+     "y": 57.6,
+     "answer": "M. biceps brachii, Caput longum"
+    },
+    {
+     "n": 4,
+     "x": 20.4,
+     "y": 77.3,
+     "answer": "Costa"
+    },
+    {
+     "n": 5,
+     "x": 55.5,
+     "y": 92.7,
+     "answer": "Scapula"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "N. axillaris",
+    "N. pectoralis lateralis"
+   ],
+   "image": "images/axilla-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-zervikoaxillaer",
+   "type": "multiple",
+   "question": "Welche Bestandteile hat die **zervikoaxilläre Straße**?",
+   "options": [
+    {
+     "text": "A. subclavia, die zur A. axillaris wird",
+     "correct": true
+    },
+    {
+     "text": "V. axillaris, die zur V. subclavia wird",
+     "correct": true
+    },
+    {
+     "text": "Anteile des Plexus brachialis",
+     "correct": true
+    },
+    {
+     "text": "Truncus subclavius",
+     "correct": true
+    },
+    {
+     "text": "A. carotis communis"
+    },
+    {
+     "text": "N. phrenicus"
+    },
+    {
+     "text": "V. basilica"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-arterie-richtung",
+   "type": "single",
+   "question": "In welcher Richtung gehen Arterie und Vene der zervikoaxillären Straße ineinander über?",
+   "options": [
+    {
+     "text": "A. subclavia wird zur A. axillaris, V. axillaris wird zur V. subclavia",
+     "correct": true
+    },
+    {
+     "text": "A. axillaris wird zur A. subclavia, V. subclavia wird zur V. axillaris"
+    },
+    {
+     "text": "A. subclavia wird zur A. brachialis, V. brachialis wird zur V. subclavia"
+    },
+    {
+     "text": "A. axillaris wird zur A. profunda brachii, V. cephalica wird zur V. axillaris"
+    }
+   ],
+   "explanation": "Die Namen folgen der Stromrichtung: arterielles Blut fließt zum Arm, venöses Blut zum Herzen.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-hauptbuendel",
+   "type": "single",
+   "question": "An welcher Wand der Fossa axillaris liegt das Hauptbündel der Leitungsbahnen?",
+   "options": [
+    {
+     "text": "An der lateralen Wand",
+     "correct": true
+    },
+    {
+     "text": "An der medialen Wand"
+    },
+    {
+     "text": "An der Vorderwand"
+    },
+    {
+     "text": "An der Hinterwand"
+    }
+   ],
+   "image": "images/axilla-querschnitt.jpg",
+   "explanation": "Von dort gibt es Äste nach allen Seiten ab und verlässt die Fossa axillaris als axillobrachiale Straße.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-axillobrachial-ort",
+   "type": "single",
+   "question": "Wo verläuft die **axillobrachiale Straße**?",
+   "options": [
+    {
+     "text": "Im Sulcus bicipitalis medialis",
+     "correct": true
+    },
+    {
+     "text": "Im Sulcus bicipitalis lateralis"
+    },
+    {
+     "text": "Im Sulcus intertubercularis"
+    },
+    {
+     "text": "Im Sulcus nervi radialis"
+    }
+   ],
+   "explanation": "Der Sulcus bicipitalis medialis ist die Rinne zwischen M. biceps brachii und M. triceps brachii an der medialen Seite des Brachium.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-axillobrachial-inhalt",
+   "type": "multiple",
+   "question": "Welche Bestandteile hat die axillobrachiale Straße?",
+   "options": [
+    {
+     "text": "A. brachialis",
+     "correct": true
+    },
+    {
+     "text": "V. brachialis",
+     "correct": true
+    },
+    {
+     "text": "N. medianus",
+     "correct": true
+    },
+    {
+     "text": "N. ulnaris",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus brachii medialis",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus antebrachii medialis",
+     "correct": true
+    },
+    {
+     "text": "Lymphgefäße",
+     "correct": true
+    },
+    {
+     "text": "N. radialis",
+     "explain": "Er verlässt die Fossa axillaris nach dorsal durch den Trizepsschlitz."
+    },
+    {
+     "text": "N. axillaris",
+     "explain": "Er zieht durch die laterale Achsellücke."
+    },
+    {
+     "text": "N. musculocutaneus",
+     "explain": "Er durchbohrt den M. coracobrachialis."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-arterienkette",
+   "type": "order",
+   "question": "Ordne die Abschnitte der Arterienstraße zum Arm in Stromrichtung.",
+   "items": [
+    "A. subclavia",
+    "A. axillaris",
+    "A. brachialis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-bahnen-1",
+   "type": "image",
+   "question": "Leitungsbahnen der Fossa axillaris von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.4,
+     "y": 4.5,
+     "answer": "A. thoracica lateralis"
+    },
+    {
+     "n": 2,
+     "x": 70.3,
+     "y": 9.4,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 88.9,
+     "y": 23.7,
+     "answer": "A. thoracica superior"
+    },
+    {
+     "n": 4,
+     "x": 11.5,
+     "y": 47.3,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 5,
+     "x": 88.8,
+     "y": 65.2,
+     "answer": "A. circumflexa scapulae"
+    },
+    {
+     "n": 6,
+     "x": 41.3,
+     "y": 80.9,
+     "answer": "Fasciculus posterior"
+    }
+   ],
+   "distractors": [
+    "N. axillaris",
+    "A. profunda brachii",
+    "V. brachialis"
+   ],
+   "image": "images/axilla-leitungsbahnen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-bahnen-2",
+   "type": "image",
+   "question": "Leitungsbahnen der Fossa axillaris von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 40.8,
+     "y": 4.6,
+     "answer": "V. brachialis"
+    },
+    {
+     "n": 2,
+     "x": 35.6,
+     "y": 11.3,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 3,
+     "x": 23.4,
+     "y": 26.0,
+     "answer": "Sehne des Caput longum des M. biceps brachii"
+    },
+    {
+     "n": 4,
+     "x": 11.5,
+     "y": 52.1,
+     "answer": "N. radialis"
+    },
+    {
+     "n": 5,
+     "x": 15.1,
+     "y": 68.1,
+     "answer": "Fascia brachii"
+    },
+    {
+     "n": 6,
+     "x": 88.8,
+     "y": 85.4,
+     "answer": "N. thoracicus longus"
+    }
+   ],
+   "distractors": [
+    "N. axillaris",
+    "A. profunda brachii",
+    "A. subclavia"
+   ],
+   "image": "images/axilla-leitungsbahnen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-bahnen-3",
+   "type": "image",
+   "question": "Leitungsbahnen der Fossa axillaris von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.5,
+     "y": 4.6,
+     "answer": "A. subclavia"
+    },
+    {
+     "n": 2,
+     "x": 59.1,
+     "y": 11.8,
+     "answer": "A. thoracoacromialis"
+    },
+    {
+     "n": 3,
+     "x": 17.7,
+     "y": 32.9,
+     "answer": "Schnittrand des M. pectoralis major"
+    },
+    {
+     "n": 4,
+     "x": 88.8,
+     "y": 54.4,
+     "answer": "M. pectoralis minor"
+    },
+    {
+     "n": 5,
+     "x": 88.8,
+     "y": 72.0,
+     "answer": "A. thoracodorsalis"
+    },
+    {
+     "n": 6,
+     "x": 46.6,
+     "y": 93.5,
+     "answer": "M. latissimus dorsi"
+    }
+   ],
+   "distractors": [
+    "N. axillaris",
+    "A. profunda brachii",
+    "V. subclavia"
+   ],
+   "image": "images/axilla-leitungsbahnen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-bahnen-4",
+   "type": "image",
+   "question": "Leitungsbahnen der Fossa axillaris von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.3,
+     "y": 4.6,
+     "answer": "V. subclavia"
+    },
+    {
+     "n": 2,
+     "x": 29.7,
+     "y": 15.9,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 3,
+     "x": 88.9,
+     "y": 37.2,
+     "answer": "M. pectoralis major"
+    },
+    {
+     "n": 4,
+     "x": 11.5,
+     "y": 57.1,
+     "answer": "N. medianus"
+    },
+    {
+     "n": 5,
+     "x": 32.2,
+     "y": 73.7,
+     "answer": "N. cutaneus brachii posterior"
+    },
+    {
+     "n": 6,
+     "x": 65.3,
+     "y": 93.8,
+     "answer": "M. obliquus externus abdominis"
+    }
+   ],
+   "distractors": [
+    "N. axillaris",
+    "A. profunda brachii",
+    "M. subclavius"
+   ],
+   "image": "images/axilla-leitungsbahnen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-bahnen-5",
+   "type": "image",
+   "question": "Leitungsbahnen der Fossa axillaris von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 79.5,
+     "y": 8.9,
+     "answer": "M. subclavius"
+    },
+    {
+     "n": 2,
+     "x": 88.9,
+     "y": 15.9,
+     "answer": "N. thoracicus longus"
+    },
+    {
+     "n": 3,
+     "x": 13.7,
+     "y": 39.9,
+     "answer": "Aa. circumflexae humeri anterior und posterior"
+    },
+    {
+     "n": 4,
+     "x": 88.8,
+     "y": 61.0,
+     "answer": "N. subscapularis"
+    },
+    {
+     "n": 5,
+     "x": 88.8,
+     "y": 78.6,
+     "answer": "N. thoracodorsalis"
+    },
+    {
+     "n": 6,
+     "x": 56.2,
+     "y": 93.9,
+     "answer": "M. serratus anterior"
+    }
+   ],
+   "distractors": [
+    "N. axillaris",
+    "A. profunda brachii",
+    "A. und V. axillaris"
+   ],
+   "image": "images/axilla-leitungsbahnen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-bild-axilla-bahnen-6",
+   "type": "image",
+   "question": "Leitungsbahnen der Fossa axillaris von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.8,
+     "y": 9.4,
+     "answer": "A. und V. axillaris"
+    },
+    {
+     "n": 2,
+     "x": 26.6,
+     "y": 20.9,
+     "answer": "V. cephalica"
+    },
+    {
+     "n": 3,
+     "x": 88.8,
+     "y": 45.2,
+     "answer": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "n": 4,
+     "x": 13.1,
+     "y": 62.4,
+     "answer": "N. ulnaris"
+    },
+    {
+     "n": 5,
+     "x": 27.2,
+     "y": 80.4,
+     "answer": "M. triceps brachii"
+    }
+   ],
+   "distractors": [
+    "N. axillaris",
+    "A. profunda brachii",
+    "Clavicula"
+   ],
+   "image": "images/axilla-leitungsbahnen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 60"
+  },
+  {
+   "id": "a3t-luecken-grenzen",
+   "type": "matching",
+   "question": "Ordne die Durchtrittsstellen der Fossa axillaris ihren Grenzen zu.",
+   "pairs": [
+    {
+     "left": "Trizepsschlitz",
+     "right": "zwischen M. teres major, Caput longum des M. triceps brachii und Humerus"
+    },
+    {
+     "left": "Mediale Achsellücke",
+     "right": "zwischen M. teres major, M. teres minor und Caput longum des M. triceps brachii"
+    },
+    {
+     "left": "Laterale Achsellücke",
+     "right": "zwischen M. teres major, M. teres minor, Caput longum des M. triceps brachii und Humerus"
+    }
+   ],
+   "image": "images/achselluecken.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-luecken-inhalt",
+   "type": "matching",
+   "question": "Ordne die Durchtrittsstellen der Fossa axillaris ihrem Inhalt zu.",
+   "pairs": [
+    {
+     "left": "Trizepsschlitz",
+     "right": "N. radialis und A. profunda brachii"
+    },
+    {
+     "left": "Mediale Achsellücke",
+     "right": "A. circumflexa scapulae"
+    },
+    {
+     "left": "Laterale Achsellücke",
+     "right": "N. axillaris und A. circumflexa humeri posterior"
+    }
+   ],
+   "distractors": [
+    "N. musculocutaneus und A. brachialis",
+    "N. suprascapularis und A. suprascapularis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-luecken-arterien",
+   "type": "matching",
+   "question": "Ordne den Arterien der Durchtrittsstellen ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "A. profunda brachii",
+     "right": "A. brachialis"
+    },
+    {
+     "left": "A. circumflexa scapulae",
+     "right": "A. subscapularis"
+    },
+    {
+     "left": "A. circumflexa humeri posterior",
+     "right": "A. axillaris"
+    }
+   ],
+   "distractors": [
+    "A. thoracica interna",
+    "A. subclavia"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-mediale-luecke-form",
+   "type": "single",
+   "question": "Wie viele Seiten hat die mediale Achsellücke, und welche Struktur fehlt ihr im Vergleich zur lateralen Achsellücke als Grenze?",
+   "options": [
+    {
+     "text": "Drei Seiten, der Humerus fehlt",
+     "correct": true
+    },
+    {
+     "text": "Vier Seiten, der M. teres minor fehlt"
+    },
+    {
+     "text": "Drei Seiten, das Caput longum des M. triceps brachii fehlt"
+    },
+    {
+     "text": "Vier Seiten, der M. teres major fehlt"
+    }
+   ],
+   "image": "images/achselluecken.jpg",
+   "explanation": "Mediale Achsellücke: M. teres minor (kranial), M. teres major (kaudal), Caput longum (lateral). Die laterale Achsellücke wird zusätzlich lateral vom Humerus begrenzt und ist deshalb viereckig.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-luecken-trennung",
+   "type": "single",
+   "question": "Welche Struktur trennt die mediale von der lateralen Achsellücke?",
+   "options": [
+    {
+     "text": "Caput longum des M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "Caput laterale des M. triceps brachii"
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "Sehne des Caput longum des M. biceps brachii"
+    }
+   ],
+   "image": "images/achselluecken.jpg",
+   "explanation": "Das Caput longum zieht vom Tuberculum infraglenoidale zwischen M. teres minor und M. teres major nach distal.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-trizepsschlitz-lage",
+   "type": "single",
+   "question": "Wo liegt der Trizepsschlitz im Verhältnis zu den Achsellücken?",
+   "options": [
+    {
+     "text": "Kaudal des M. teres major",
+     "correct": true
+    },
+    {
+     "text": "Kranial des M. teres minor"
+    },
+    {
+     "text": "Zwischen M. teres minor und M. teres major, medial des Caput longum"
+    },
+    {
+     "text": "Zwischen M. supraspinatus und M. infraspinatus"
+    }
+   ],
+   "image": "images/achselluecken.jpg",
+   "explanation": "Der M. teres major ist die kaudale Grenze beider Achsellücken und zugleich die kraniale Grenze des Trizepsschlitzes.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-n-axillaris-weg",
+   "type": "single",
+   "question": "Durch welche Öffnung verlässt der N. axillaris die Fossa axillaris?",
+   "options": [
+    {
+     "text": "Laterale Achsellücke",
+     "correct": true
+    },
+    {
+     "text": "Mediale Achsellücke"
+    },
+    {
+     "text": "Trizepsschlitz"
+    },
+    {
+     "text": "Incisura scapulae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-n-axillaris-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln innerviert der N. axillaris nach seinem Durchtritt durch die laterale Achsellücke?",
+   "options": [
+    {
+     "text": "M. deltoideus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. triceps brachii, Caput longum"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-n-radialis-weg",
+   "type": "single",
+   "question": "Durch welche Öffnung gelangt der N. radialis aus der Fossa axillaris zur Streckseite des Brachium?",
+   "options": [
+    {
+     "text": "Trizepsschlitz",
+     "correct": true
+    },
+    {
+     "text": "Laterale Achsellücke",
+     "explain": "Dort zieht der N. axillaris durch."
+    },
+    {
+     "text": "Mediale Achsellücke",
+     "explain": "Dort zieht nur die A. circumflexa scapulae durch."
+    },
+    {
+     "text": "Hiatus basilicus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-mediale-luecke-nerv",
+   "type": "single",
+   "question": "Welcher Nerv zieht durch die mediale Achsellücke?",
+   "options": [
+    {
+     "text": "Keiner, sie enthält die A. circumflexa scapulae",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. radialis"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-collum-chirurgicum",
+   "type": "single",
+   "question": "Die laterale Achsellücke wird lateral vom Humerus begrenzt. Welche Leitungsbahnen sind deshalb bei Verletzungen des proximalen Humerus an dieser Stelle gefährdet?",
+   "options": [
+    {
+     "text": "N. axillaris und A. circumflexa humeri posterior",
+     "correct": true
+    },
+    {
+     "text": "N. radialis und A. profunda brachii"
+    },
+    {
+     "text": "N. ulnaris und A. collateralis ulnaris superior"
+    },
+    {
+     "text": "N. medianus und A. brachialis"
+    }
+   ],
+   "explanation": "Fällt der N. axillaris aus, fehlen M. deltoideus und M. teres minor. Die Abduktion ist dann stark geschwächt.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-bild-luecken-1",
+   "type": "image",
+   "question": "Achsellücken und Trizepsschlitz von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.3,
+     "y": 4.0,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 2,
+     "x": 12.1,
+     "y": 23.2,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 3,
+     "x": 12.1,
+     "y": 40.2,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 4,
+     "x": 12.1,
+     "y": 50.8,
+     "answer": "Margo medialis"
+    },
+    {
+     "n": 5,
+     "x": 79.4,
+     "y": 60.3,
+     "answer": "laterale Achsellücke"
+    },
+    {
+     "n": 6,
+     "x": 80.5,
+     "y": 82.9,
+     "answer": "M. triceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "A. thoracodorsalis",
+    "M. supraspinatus"
+   ],
+   "image": "images/achselluecken.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-bild-luecken-2",
+   "type": "image",
+   "question": "Achsellücken und Trizepsschlitz von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.2,
+     "y": 16.7,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 2,
+     "x": 79.2,
+     "y": 27.0,
+     "answer": "A. und N. suprascapularis"
+    },
+    {
+     "n": 3,
+     "x": 79.1,
+     "y": 41.1,
+     "answer": "M. teres minor"
+    },
+    {
+     "n": 4,
+     "x": 79.3,
+     "y": 52.4,
+     "answer": "A. circumflexa humeri posterior und N. axillaris"
+    },
+    {
+     "n": 5,
+     "x": 79.4,
+     "y": 66.0,
+     "answer": "A. profunda brachii und N. radialis im Trizepsschlitz"
+    },
+    {
+     "n": 6,
+     "x": 38.6,
+     "y": 86.5,
+     "answer": "mediale Achsellücke"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "A. thoracodorsalis",
+    "Acromion"
+   ],
+   "image": "images/achselluecken.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-bild-luecken-3",
+   "type": "image",
+   "question": "Achsellücken und Trizepsschlitz von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.6,
+     "y": 17.4,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 79.6,
+     "y": 32.8,
+     "answer": "Capsula articularis der Art. humeri"
+    },
+    {
+     "n": 3,
+     "x": 78.8,
+     "y": 46.7,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 4,
+     "x": 12.2,
+     "y": 59.7,
+     "answer": "A. circumflexa scapulae"
+    },
+    {
+     "n": 5,
+     "x": 12.2,
+     "y": 69.5,
+     "answer": "M. teres major"
+    },
+    {
+     "n": 6,
+     "x": 80.5,
+     "y": 88.8,
+     "answer": "M. triceps brachii, Caput laterale"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "A. thoracodorsalis",
+    "Spina scapulae"
+   ],
+   "image": "images/achselluecken.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-sbm-definition",
+   "type": "single",
+   "question": "Was ist der **Sulcus bicipitalis medialis**?",
+   "options": [
+    {
+     "text": "Eine Weichteilrinne in der Regio brachialis anterior an der medialen Seite des Brachium",
+     "correct": true
+    },
+    {
+     "text": "Eine Knochenrinne zwischen Tuberculum majus und Tuberculum minus",
+     "explain": "Das ist der Sulcus intertubercularis."
+    },
+    {
+     "text": "Eine Knochenrinne an der Dorsalseite des Humerus",
+     "explain": "Das ist der Sulcus nervi radialis."
+    },
+    {
+     "text": "Eine Rinne zwischen M. deltoideus und M. pectoralis major",
+     "explain": "Das ist der Sulcus deltoideopectoralis."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-sbm-grenzen",
+   "type": "single",
+   "question": "Zwischen welchen Strukturen liegt der Sulcus bicipitalis medialis?",
+   "options": [
+    {
+     "text": "Zwischen M. biceps brachii / M. brachialis und Septum intermusculare brachii mediale / M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "Zwischen M. brachialis und Septum intermusculare brachii laterale / M. brachioradialis",
+     "explain": "Das ist der Sulcus bicipitalis lateralis."
+    },
+    {
+     "text": "Zwischen M. deltoideus und M. pectoralis major"
+    },
+    {
+     "text": "Zwischen Caput longum und Caput laterale des M. triceps brachii"
+    }
+   ],
+   "image": "images/sulcus-medialis-foto.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-sbm-inhalt",
+   "type": "multiple",
+   "question": "Welche Leitungsbahnen liegen im Sulcus bicipitalis medialis?",
+   "options": [
+    {
+     "text": "A. brachialis und Vv. brachiales",
+     "correct": true
+    },
+    {
+     "text": "N. medianus",
+     "correct": true
+    },
+    {
+     "text": "N. ulnaris",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus brachii medialis und N. cutaneus antebrachii medialis",
+     "correct": true
+    },
+    {
+     "text": "V. basilica",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus",
+     "explain": "Er durchbohrt den M. coracobrachialis und zieht zwischen M. biceps brachii und M. brachialis nach distal."
+    },
+    {
+     "text": "N. radialis",
+     "explain": "Er zieht dorsal um den Humerus und erscheint im Sulcus bicipitalis lateralis."
+    },
+    {
+     "text": "V. cephalica",
+     "explain": "Sie verläuft lateral."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-sbm-nicht",
+   "type": "single",
+   "question": "Welcher Nerv des Plexus brachialis versorgt die Flexoren des Brachium, verläuft aber **nicht** im Sulcus bicipitalis medialis?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. medianus"
+    },
+    {
+     "text": "N. ulnaris"
+    },
+    {
+     "text": "N. cutaneus antebrachii medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-musculocutaneus-verlauf",
+   "type": "order",
+   "question": "Ordne die Stationen des N. musculocutaneus von proximal nach distal.",
+   "items": [
+    "Abgang aus dem Fasciculus lateralis",
+    "Verlauf entlang des M. pectoralis minor",
+    "Durchbohrt den M. coracobrachialis",
+    "Zieht zwischen M. biceps brachii und M. brachialis nach distal und lateral"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-musculocutaneus-muskel",
+   "type": "single",
+   "question": "Welchen Muskel durchbohrt der N. musculocutaneus?",
+   "options": [
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Er verläuft an ihm entlang, durchbohrt ihn aber nicht."
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. biceps brachii, Caput breve"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-musculocutaneus-schicht",
+   "type": "single",
+   "question": "Zwischen welchen Muskeln zieht der N. musculocutaneus am Brachium nach distal und lateral?",
+   "options": [
+    {
+     "text": "Zwischen M. biceps brachii und M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "Zwischen M. brachialis und M. triceps brachii"
+    },
+    {
+     "text": "Zwischen M. brachioradialis und M. brachialis",
+     "explain": "Dort liegt der N. radialis."
+    },
+    {
+     "text": "Zwischen Caput mediale und Caput laterale des M. triceps brachii"
+    }
+   ],
+   "explanation": "Dort gibt er seine Äste an die beiden Flexoren ab.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-medianus-lage",
+   "type": "single",
+   "question": "Wie liegt der N. medianus am Brachium zur A. brachialis?",
+   "options": [
+    {
+     "text": "Zunächst lateral der Arterie, nach Überkreuzung in der Fossa cubitalis medial der Arterie",
+     "correct": true
+    },
+    {
+     "text": "Zunächst medial der Arterie, in der Fossa cubitalis lateral der Arterie"
+    },
+    {
+     "text": "Durchgehend dorsal der Arterie"
+    },
+    {
+     "text": "Er verläuft getrennt von der Arterie im Sulcus bicipitalis lateralis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-ulnaris-verlauf",
+   "type": "order",
+   "question": "Ordne die Stationen des N. ulnaris von proximal nach distal.",
+   "items": [
+    "Von der Fossa axillaris im Sulcus bicipitalis medialis nach distal",
+    "Im mittleren Drittel des Brachium durch das Septum intermusculare brachii mediale nach dorsal",
+    "Unter dem Epicondylus medialis im Sulcus nervi ulnaris",
+    "Zwischen den beiden Capita des M. flexor carpi ulnaris nach ventral"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-ulnaris-septum",
+   "type": "single",
+   "question": "Wo durchstößt der N. ulnaris das Septum intermusculare brachii mediale, und in welche Richtung?",
+   "options": [
+    {
+     "text": "Im mittleren Drittel des Brachium nach dorsal",
+     "correct": true
+    },
+    {
+     "text": "Im proximalen Drittel des Brachium nach ventral"
+    },
+    {
+     "text": "Im distalen Drittel des Brachium nach lateral"
+    },
+    {
+     "text": "Er durchstößt das Septum intermusculare brachii laterale nach ventral",
+     "explain": "Das trifft auf den N. radialis zu."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-ulnaris-begleiter",
+   "type": "multiple",
+   "question": "Welche Gefäße durchstoßen mit dem N. ulnaris das Septum intermusculare brachii mediale?",
+   "options": [
+    {
+     "text": "A. collateralis ulnaris superior",
+     "correct": true
+    },
+    {
+     "text": "R. posterior der A. collateralis ulnaris inferior",
+     "correct": true
+    },
+    {
+     "text": "A. collateralis radialis",
+     "explain": "Sie durchstößt das Septum intermusculare brachii laterale."
+    },
+    {
+     "text": "A. collateralis media",
+     "explain": "Sie durchstößt das Caput mediale des M. triceps brachii."
+    },
+    {
+     "text": "A. profunda brachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-boandl",
+   "type": "single",
+   "question": "Beim Anstoßen des Ellenbogens kribbelt es bis in die Finger („narrisches Boandl“). Welcher Nerv wird wo gereizt?",
+   "options": [
+    {
+     "text": "N. ulnaris im Sulcus nervi ulnaris unter dem Epicondylus medialis",
+     "correct": true
+    },
+    {
+     "text": "N. radialis im Sulcus nervi radialis"
+    },
+    {
+     "text": "N. medianus in der Fossa cubitalis"
+    },
+    {
+     "text": "N. musculocutaneus im M. coracobrachialis"
+    }
+   ],
+   "image": "images/humerus-nerven.jpg",
+   "explanation": "Der Nerv liegt dort direkt unter der Haut dem Knochen auf und ist ungeschützt.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-ulnaris-fcu",
+   "type": "single",
+   "question": "Zwischen welchen Strukturen gelangt der N. ulnaris vom Sulcus nervi ulnaris wieder nach ventral?",
+   "options": [
+    {
+     "text": "Zwischen den beiden Capita des M. flexor carpi ulnaris",
+     "correct": true
+    },
+    {
+     "text": "Zwischen den beiden Capita des M. pronator teres"
+    },
+    {
+     "text": "Zwischen M. brachioradialis und M. brachialis"
+    },
+    {
+     "text": "Durch die Membrana interossea antebrachii"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-basilica-verlauf",
+   "type": "order",
+   "question": "Ordne die Stationen der V. basilica von distal nach proximal.",
+   "items": [
+    "Vom Antebrachium kommend",
+    "Epifaszial am distalen Brachium nach proximal",
+    "Durchtritt durch den Hiatus basilicus etwa in der Mitte des Brachium",
+    "Weiter nach proximal zur V. axillaris"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-hiatus-basilicus",
+   "type": "single",
+   "question": "Was ist der **Hiatus basilicus**?",
+   "options": [
+    {
+     "text": "Die Durchtrittsstelle der V. basilica durch die Fascia brachii etwa in der Mitte des Brachium",
+     "correct": true
+    },
+    {
+     "text": "Die Durchtrittsstelle des N. ulnaris durch das Septum intermusculare brachii mediale"
+    },
+    {
+     "text": "Die Durchtrittsstelle der V. cephalica durch die Fascia clavipectoralis"
+    },
+    {
+     "text": "Die Lücke zwischen den Capita des M. flexor carpi ulnaris"
+    }
+   ],
+   "explanation": "Distal davon liegt die V. basilica epifaszial (auf der Faszie), proximal davon subfaszial im Sulcus bicipitalis medialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 64"
+  },
+  {
+   "id": "a3t-hautvenen",
+   "type": "matching",
+   "question": "Vergleiche die beiden großen Hautvenen des Arms.",
+   "pairs": [
+    {
+     "left": "V. basilica",
+     "right": "tritt etwa in der Mitte des Brachium durch den Hiatus basilicus in die Tiefe"
+    },
+    {
+     "left": "V. cephalica",
+     "right": "zieht im Sulcus deltoideopectoralis ins Trigonum clavipectorale und durchbricht die Fascia clavipectoralis"
+    }
+   ],
+   "distractors": [
+    "verläuft durch die laterale Achsellücke"
+   ],
+   "explanation": "Beide münden letztlich in die V. axillaris.",
+   "source": "Skript ANG 3 – Obere Extremität, Folien 64 und 65"
+  },
+  {
+   "id": "a3t-bild-sbm-1",
+   "type": "image",
+   "question": "Sulcus bicipitalis medialis und Leitungsbahnen des Brachium von ventromedial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.2,
+     "y": 5.6,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 2,
+     "x": 90.4,
+     "y": 18.3,
+     "answer": "A. und V. subclavia"
+    },
+    {
+     "n": 3,
+     "x": 30.7,
+     "y": 38.7,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 4,
+     "x": 90.4,
+     "y": 52.8,
+     "answer": "M. coracobrachialis"
+    },
+    {
+     "n": 5,
+     "x": 90.4,
+     "y": 67.7,
+     "answer": "N. cutaneus brachii posterior"
+    },
+    {
+     "n": 6,
+     "x": 21.9,
+     "y": 88.5,
+     "answer": "M. brachialis"
+    }
+   ],
+   "distractors": [
+    "N. radialis",
+    "N. axillaris",
+    "Proc. coracoideus"
+   ],
+   "image": "images/sulcus-bicipitalis-medialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-bild-sbm-2",
+   "type": "image",
+   "question": "Sulcus bicipitalis medialis und Leitungsbahnen des Brachium von ventromedial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.9,
+     "y": 5.6,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 2,
+     "x": 44.6,
+     "y": 21.4,
+     "answer": "Schnittrand des M. deltoideus"
+    },
+    {
+     "n": 3,
+     "x": 90.6,
+     "y": 42.1,
+     "answer": "A. axillaris"
+    },
+    {
+     "n": 4,
+     "x": 12.3,
+     "y": 55.6,
+     "answer": "Fossa cubitalis"
+    },
+    {
+     "n": 5,
+     "x": 57.2,
+     "y": 70.8,
+     "answer": "M. triceps brachii, Caput longum"
+    },
+    {
+     "n": 6,
+     "x": 15.1,
+     "y": 93.6,
+     "answer": "N. ulnaris im Sulcus nervi ulnaris"
+    }
+   ],
+   "distractors": [
+    "N. radialis",
+    "N. axillaris",
+    "Sehne des Caput longum des M. biceps brachii"
+   ],
+   "image": "images/sulcus-bicipitalis-medialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-bild-sbm-3",
+   "type": "image",
+   "question": "Sulcus bicipitalis medialis und Leitungsbahnen des Brachium von ventromedial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.2,
+     "y": 8.0,
+     "answer": "Sehne des Caput longum des M. biceps brachii"
+    },
+    {
+     "n": 2,
+     "x": 90.6,
+     "y": 24.6,
+     "answer": "N. cutaneus brachii medialis"
+    },
+    {
+     "n": 3,
+     "x": 22.9,
+     "y": 43.3,
+     "answer": "Septum intermusculare brachii mediale"
+    },
+    {
+     "n": 4,
+     "x": 5.3,
+     "y": 55.7,
+     "answer": "Aponeurosis bicipitalis (Lacertus fibrosus)"
+    },
+    {
+     "n": 5,
+     "x": 43.6,
+     "y": 73.4,
+     "answer": "A. collateralis ulnaris superior"
+    },
+    {
+     "n": 6,
+     "x": 27.7,
+     "y": 94.0,
+     "answer": "A. collateralis ulnaris inferior"
+    }
+   ],
+   "distractors": [
+    "N. radialis",
+    "N. axillaris",
+    "M. pectoralis minor"
+   ],
+   "image": "images/sulcus-bicipitalis-medialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-bild-sbm-4",
+   "type": "image",
+   "question": "Sulcus bicipitalis medialis und Leitungsbahnen des Brachium von ventromedial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 90.6,
+     "y": 11.8,
+     "answer": "M. pectoralis minor"
+    },
+    {
+     "n": 2,
+     "x": 37.4,
+     "y": 32.8,
+     "answer": "Höhe des Durchbruchs des N. ulnaris durch das Septum intermusculare brachii mediale"
+    },
+    {
+     "n": 3,
+     "x": 90.4,
+     "y": 46.2,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 4,
+     "x": 90.6,
+     "y": 59.8,
+     "answer": "N. medianus"
+    },
+    {
+     "n": 5,
+     "x": 90.6,
+     "y": 76.3,
+     "answer": "M. teres major"
+    },
+    {
+     "n": 6,
+     "x": 67.8,
+     "y": 94.1,
+     "answer": "M. latissimus dorsi"
+    }
+   ],
+   "distractors": [
+    "N. radialis",
+    "N. axillaris",
+    "Schnittrand des M. pectoralis major"
+   ],
+   "image": "images/sulcus-bicipitalis-medialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-bild-sbm-5",
+   "type": "image",
+   "question": "Sulcus bicipitalis medialis und Leitungsbahnen des Brachium von ventromedial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.3,
+     "y": 14.3,
+     "answer": "Schnittrand des M. pectoralis major"
+    },
+    {
+     "n": 2,
+     "x": 90.5,
+     "y": 33.1,
+     "answer": "N. cutaneus antebrachii medialis"
+    },
+    {
+     "n": 3,
+     "x": 17.6,
+     "y": 48.3,
+     "answer": "A. brachialis"
+    },
+    {
+     "n": 4,
+     "x": 90.5,
+     "y": 63.9,
+     "answer": "N. ulnaris"
+    },
+    {
+     "n": 5,
+     "x": 33.4,
+     "y": 86.2,
+     "answer": "M. triceps brachii, Caput mediale"
+    },
+    {
+     "n": 6,
+     "x": 77.3,
+     "y": 94.1,
+     "answer": "M. serratus anterior"
+    }
+   ],
+   "distractors": [
+    "N. radialis",
+    "N. axillaris",
+    "A. und V. subclavia"
+   ],
+   "image": "images/sulcus-bicipitalis-medialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 62"
+  },
+  {
+   "id": "a3t-bild-humerus-nerven-1",
+   "type": "image",
+   "question": "Nerven mit engem Kontakt zum Humerus: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 26.3,
+     "y": 4.7,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 2,
+     "x": 26.3,
+     "y": 11.9,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 3,
+     "x": 26.6,
+     "y": 49.0,
+     "answer": "N. radialis im Sulcus nervi radialis"
+    },
+    {
+     "n": 4,
+     "x": 70.6,
+     "y": 76.3,
+     "answer": "N. ulnaris"
+    }
+   ],
+   "distractors": [
+    "N. medianus",
+    "N. musculocutaneus",
+    "Tuberculum minus"
+   ],
+   "image": "images/humerus-nerven.jpg",
+   "explanation": "N. axillaris am Collum chirurgicum, N. radialis im Sulcus nervi radialis am Corpus humeri, N. ulnaris im Sulcus nervi ulnaris am Epicondylus medialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-bild-humerus-nerven-2",
+   "type": "image",
+   "question": "Nerven mit engem Kontakt zum Humerus: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.6,
+     "y": 6.2,
+     "answer": "Tuberculum minus"
+    },
+    {
+     "n": 2,
+     "x": 70.6,
+     "y": 14.6,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 3,
+     "x": 64.8,
+     "y": 55.4,
+     "answer": "Humerus"
+    },
+    {
+     "n": 4,
+     "x": 70.1,
+     "y": 86.7,
+     "answer": "Epicondylus medialis"
+    }
+   ],
+   "distractors": [
+    "N. medianus",
+    "N. musculocutaneus",
+    "Sulcus intertubercularis"
+   ],
+   "image": "images/humerus-nerven.jpg",
+   "explanation": "N. axillaris am Collum chirurgicum, N. radialis im Sulcus nervi radialis am Corpus humeri, N. ulnaris im Sulcus nervi ulnaris am Epicondylus medialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-humerus-nerven",
+   "type": "matching",
+   "question": "Drei Nerven liegen dem Humerus direkt an. Ordne sie ihrer Stelle zu.",
+   "pairs": [
+    {
+     "left": "N. axillaris",
+     "right": "proximaler Humerus, auf Höhe der lateralen Achsellücke"
+    },
+    {
+     "left": "N. radialis",
+     "right": "Sulcus nervi radialis am Corpus humeri"
+    },
+    {
+     "left": "N. ulnaris",
+     "right": "Sulcus nervi ulnaris am Epicondylus medialis"
+    }
+   ],
+   "distractors": [
+    "Sulcus intertubercularis"
+   ],
+   "image": "images/humerus-nerven.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-sbl-definition",
+   "type": "single",
+   "question": "Was ist der **Sulcus bicipitalis lateralis**?",
+   "options": [
+    {
+     "text": "Eine Weichteilrinne am lateralen Brachium",
+     "correct": true
+    },
+    {
+     "text": "Eine Knochenrinne am Tuberculum majus"
+    },
+    {
+     "text": "Die Rinne zwischen M. deltoideus und M. pectoralis major"
+    },
+    {
+     "text": "Eine Rinne an der Dorsalseite des Olecranon"
+    }
+   ],
+   "image": "images/oberarm-lateral-3d.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-sbl-grenzen",
+   "type": "matching",
+   "question": "Der Sulcus bicipitalis lateralis liegt lateral des M. brachialis. Was begrenzt ihn auf der anderen Seite?",
+   "pairs": [
+    {
+     "left": "Im proximalen Bereich",
+     "right": "Septum intermusculare brachii laterale und M. triceps brachii"
+    },
+    {
+     "left": "Im distalen Bereich",
+     "right": "M. brachioradialis"
+    }
+   ],
+   "distractors": [
+    "M. biceps brachii, Caput breve",
+    "M. coracobrachialis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-sbl-inhalt",
+   "type": "multiple",
+   "question": "Welche Leitungsbahnen liegen im Sulcus bicipitalis lateralis?",
+   "options": [
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "A. profunda brachii",
+     "correct": true
+    },
+    {
+     "text": "A. collateralis radialis (Endast der A. profunda brachii)",
+     "correct": true
+    },
+    {
+     "text": "N. medianus"
+    },
+    {
+     "text": "A. brachialis"
+    },
+    {
+     "text": "N. ulnaris"
+    },
+    {
+     "text": "V. basilica"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-sbl-zugang",
+   "type": "single",
+   "question": "Auf welchem Weg erreichen N. radialis und A. profunda brachii den Sulcus bicipitalis lateralis?",
+   "options": [
+    {
+     "text": "Über den Trizepsschlitz und den Canalis radialis",
+     "correct": true
+    },
+    {
+     "text": "Über die laterale Achsellücke und den Sulcus intertubercularis"
+    },
+    {
+     "text": "Über die mediale Achsellücke und den Hiatus basilicus"
+    },
+    {
+     "text": "Über den Sulcus bicipitalis medialis und die Fossa cubitalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-radialiskanal",
+   "type": "single",
+   "question": "Was ist der **Radialiskanal** (Canalis radialis)?",
+   "options": [
+    {
+     "text": "Der Weg von N. radialis und A. profunda brachii im Sulcus nervi radialis um das Corpus humeri, profund zu den Capita mediale und laterale des M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "Der Kanal im M. coracobrachialis, durch den der N. musculocutaneus zieht"
+    },
+    {
+     "text": "Die Rinne zwischen Radius und Ulna unter der Membrana interossea antebrachii"
+    },
+    {
+     "text": "Die Durchtrittsstelle des N. radialis durch die laterale Achsellücke"
+    }
+   ],
+   "image": "images/radialis-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-radialis-verlauf",
+   "type": "order",
+   "question": "Ordne die Stationen des N. radialis von proximal nach distal.",
+   "items": [
+    "Durch den Trizepsschlitz aus der Fossa axillaris",
+    "Im Sulcus nervi radialis um das Corpus humeri (Radialiskanal)",
+    "Durchbricht das Septum intermusculare brachii laterale nach ventral",
+    "In der Rinne zwischen M. brachioradialis und M. brachialis",
+    "Fossa cubitalis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-radialis-septum",
+   "type": "single",
+   "question": "Welches Septum durchbricht der N. radialis, und in welche Richtung?",
+   "options": [
+    {
+     "text": "Septum intermusculare brachii laterale, nach ventral",
+     "correct": true
+    },
+    {
+     "text": "Septum intermusculare brachii mediale, nach dorsal",
+     "explain": "Das trifft auf den N. ulnaris zu."
+    },
+    {
+     "text": "Septum intermusculare brachii laterale, nach dorsal"
+    },
+    {
+     "text": "Septum intermusculare brachii mediale, nach ventral"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-septum-durchtritte",
+   "type": "matching",
+   "question": "Zwei Nerven wechseln am Brachium die Loge. Ordne zu.",
+   "pairs": [
+    {
+     "left": "N. ulnaris",
+     "right": "durch das Septum intermusculare brachii mediale von ventral nach dorsal"
+    },
+    {
+     "left": "N. radialis",
+     "right": "durch das Septum intermusculare brachii laterale von dorsal nach ventral"
+    }
+   ],
+   "distractors": [
+    "durch die Membrana interossea antebrachii nach dorsal"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 64 und 65"
+  },
+  {
+   "id": "a3t-radialis-rinne",
+   "type": "single",
+   "question": "Zwischen welchen Muskeln zieht der N. radialis distal in die Fossa cubitalis?",
+   "options": [
+    {
+     "text": "Zwischen M. brachioradialis und M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "Zwischen M. biceps brachii und M. brachialis",
+     "explain": "Dort verläuft der N. musculocutaneus."
+    },
+    {
+     "text": "Zwischen M. pronator teres und M. flexor carpi radialis"
+    },
+    {
+     "text": "Zwischen M. triceps brachii und M. anconeus"
+    }
+   ],
+   "image": "images/sulcus-bicipitalis-lateralis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-radialis-fraktur",
+   "type": "single",
+   "question": "Bei einer Fraktur des Corpus humeri ist ein Nerv besonders gefährdet, weil er dem Knochen direkt anliegt. Welcher?",
+   "options": [
+    {
+     "text": "N. radialis im Sulcus nervi radialis",
+     "correct": true
+    },
+    {
+     "text": "N. medianus im Sulcus bicipitalis medialis"
+    },
+    {
+     "text": "N. musculocutaneus im M. coracobrachialis"
+    },
+    {
+     "text": "N. axillaris in der lateralen Achsellücke"
+    }
+   ],
+   "image": "images/humerus-nerven.jpg",
+   "explanation": "Der N. radialis umläuft das Corpus humeri im Sulcus nervi radialis in direktem Knochenkontakt.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-profunda-endaeste",
+   "type": "matching",
+   "question": "Die A. profunda brachii teilt sich in zwei Endäste. Ordne ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "A. collateralis radialis",
+     "right": "durchstößt das Septum intermusculare brachii laterale und verläuft zwischen M. brachialis und M. brachioradialis nach distal"
+    },
+    {
+     "left": "A. collateralis media",
+     "right": "durchstößt das Caput mediale des M. triceps brachii und gelangt so nach distal"
+    }
+   ],
+   "distractors": [
+    "durchstößt mit dem N. ulnaris das Septum intermusculare brachii mediale"
+   ],
+   "explanation": "Beide erreichen das Rete articulare cubiti.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-collateralis-radialis",
+   "type": "single",
+   "question": "Welche Arterie begleitet den N. radialis durch das Septum intermusculare brachii laterale in den Sulcus bicipitalis lateralis?",
+   "options": [
+    {
+     "text": "A. collateralis radialis",
+     "correct": true
+    },
+    {
+     "text": "A. collateralis media"
+    },
+    {
+     "text": "A. collateralis ulnaris superior",
+     "explain": "Sie begleitet den N. ulnaris."
+    },
+    {
+     "text": "A. circumflexa humeri posterior",
+     "explain": "Sie begleitet den N. axillaris."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-nerv-arterie",
+   "type": "matching",
+   "question": "Ordne jedem Nerv seine Begleitarterie zu.",
+   "pairs": [
+    {
+     "left": "N. axillaris",
+     "right": "A. circumflexa humeri posterior"
+    },
+    {
+     "left": "N. radialis",
+     "right": "A. profunda brachii"
+    },
+    {
+     "left": "N. ulnaris",
+     "right": "A. collateralis ulnaris superior"
+    },
+    {
+     "left": "N. medianus",
+     "right": "A. brachialis"
+    }
+   ],
+   "distractors": [
+    "A. circumflexa scapulae",
+    "A. thoracodorsalis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 61 bis 65"
+  },
+  {
+   "id": "a3t-rete",
+   "type": "single",
+   "question": "Was ist das **Rete articulare cubiti**?",
+   "options": [
+    {
+     "text": "Ein arterielles Geflecht aus anastomosierenden Ästen der Aa. brachialis, radialis und ulnaris",
+     "correct": true
+    },
+    {
+     "text": "Ein Venengeflecht in der Fossa cubitalis"
+    },
+    {
+     "text": "Ein Nervengeflecht aus N. medianus und N. ulnaris"
+    },
+    {
+     "text": "Das Lymphknotenpaket der Fossa axillaris"
+    }
+   ],
+   "explanation": "Über die Anastomosen erreicht das Blut die Regio cubitalis auf mehreren Wegen (Kollateralkreislauf).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-rete-zufluesse",
+   "type": "multiple",
+   "question": "Welche Arterien erreichen laut Skript das Rete articulare cubiti?",
+   "options": [
+    {
+     "text": "A. collateralis radialis",
+     "correct": true
+    },
+    {
+     "text": "A. collateralis media",
+     "correct": true
+    },
+    {
+     "text": "A. circumflexa scapulae"
+    },
+    {
+     "text": "A. thoracodorsalis"
+    },
+    {
+     "text": "A. circumflexa humeri anterior"
+    }
+   ],
+   "explanation": "Beide sind Endäste der A. profunda brachii. Das Rete wird insgesamt aus Ästen der Aa. brachialis, radialis und ulnaris gespeist.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-cephalica-verlauf",
+   "type": "order",
+   "question": "Ordne die Stationen der V. cephalica von distal nach proximal.",
+   "items": [
+    "Vom Antebrachium kommend",
+    "Sulcus deltoideopectoralis",
+    "Trigonum clavipectorale",
+    "Durchbricht die Fascia clavipectoralis",
+    "Mündung in die V. axillaris"
+   ],
+   "image": "images/v-cephalica.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-cephalica-rinne",
+   "type": "single",
+   "question": "In welcher Rinne zieht die V. cephalica an der Schulter nach proximal?",
+   "options": [
+    {
+     "text": "Sulcus deltoideopectoralis, zwischen M. deltoideus und M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "Sulcus bicipitalis medialis"
+    },
+    {
+     "text": "Sulcus intertubercularis"
+    },
+    {
+     "text": "Sulcus nervi radialis"
+    }
+   ],
+   "image": "images/v-cephalica.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-cephalica-faszie",
+   "type": "single",
+   "question": "Welche Faszie durchbricht die V. cephalica vor ihrer Mündung, und wohin mündet sie?",
+   "options": [
+    {
+     "text": "Fascia clavipectoralis, Mündung in die V. axillaris",
+     "correct": true
+    },
+    {
+     "text": "Fascia brachii am Hiatus basilicus, Mündung in die V. brachialis"
+    },
+    {
+     "text": "Fascia axillaris, Mündung in die V. subclavia"
+    },
+    {
+     "text": "Fascia deltoidea, Mündung in die V. jugularis externa"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-bild-radialis-dorsal-1",
+   "type": "image",
+   "question": "N. radialis und A. profunda brachii von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.1,
+     "y": 7.6,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 2,
+     "x": 10.1,
+     "y": 33.5,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 3,
+     "x": 82.1,
+     "y": 47.4,
+     "answer": "M. triceps brachii, Caput laterale"
+    },
+    {
+     "n": 4,
+     "x": 10.1,
+     "y": 60.1,
+     "answer": "M. teres major"
+    },
+    {
+     "n": 5,
+     "x": 44.5,
+     "y": 75.6,
+     "answer": "M. triceps brachii, Caput mediale"
+    }
+   ],
+   "distractors": [
+    "N. ulnaris",
+    "M. latissimus dorsi",
+    "Spina scapulae"
+   ],
+   "image": "images/radialis-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-bild-radialis-dorsal-2",
+   "type": "image",
+   "question": "N. radialis und A. profunda brachii von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.4,
+     "y": 15.7,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 2,
+     "x": 82.1,
+     "y": 37.3,
+     "answer": "A. circumflexa humeri posterior und N. axillaris"
+    },
+    {
+     "n": 3,
+     "x": 10.2,
+     "y": 49.6,
+     "answer": "A. circumflexa scapulae"
+    },
+    {
+     "n": 4,
+     "x": 82.0,
+     "y": 61.4,
+     "answer": "A. profunda brachii und N. radialis im Sulcus nervi radialis"
+    },
+    {
+     "n": 5,
+     "x": 44.5,
+     "y": 80.9,
+     "answer": "M. triceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "N. ulnaris",
+    "M. latissimus dorsi",
+    "M. deltoideus"
+   ],
+   "image": "images/radialis-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-bild-radialis-dorsal-3",
+   "type": "image",
+   "question": "N. radialis und A. profunda brachii von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.6,
+     "y": 26.1,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 2,
+     "x": 10.1,
+     "y": 41.6,
+     "answer": "M. teres minor"
+    },
+    {
+     "n": 3,
+     "x": 82.0,
+     "y": 54.3,
+     "answer": "Rr. musculares des N. radialis"
+    },
+    {
+     "n": 4,
+     "x": 81.8,
+     "y": 74.3,
+     "answer": "Septum intermusculare brachii laterale"
+    },
+    {
+     "n": 5,
+     "x": 44.5,
+     "y": 85.0,
+     "answer": "M. triceps brachii, Caput laterale"
+    }
+   ],
+   "distractors": [
+    "N. ulnaris",
+    "M. latissimus dorsi",
+    "M. infraspinatus"
+   ],
+   "image": "images/radialis-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 63"
+  },
+  {
+   "id": "a3t-bild-sbl-1",
+   "type": "image",
+   "question": "Sulcus bicipitalis lateralis und Querschnitt des Brachium: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 85.5,
+     "y": 9.3,
+     "answer": "Fasciculus lateralis"
+    },
+    {
+     "n": 2,
+     "x": 34.5,
+     "y": 21.6,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 3,
+     "x": 18.9,
+     "y": 48.5,
+     "answer": "Septum intermusculare brachii laterale"
+    },
+    {
+     "n": 4,
+     "x": 48.0,
+     "y": 62.0,
+     "answer": "M. brachialis"
+    },
+    {
+     "n": 5,
+     "x": 14.1,
+     "y": 73.4,
+     "answer": "N. cutaneus antebrachii lateralis"
+    },
+    {
+     "n": 6,
+     "x": 42.7,
+     "y": 84.5,
+     "answer": "A. brachialis"
+    }
+   ],
+   "distractors": [
+    "N. ulnaris",
+    "N. medianus",
+    "Fasciculus posterior"
+   ],
+   "image": "images/sulcus-bicipitalis-lateralis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-bild-sbl-2",
+   "type": "image",
+   "question": "Sulcus bicipitalis lateralis und Querschnitt des Brachium: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.2,
+     "y": 12.4,
+     "answer": "Fasciculus posterior"
+    },
+    {
+     "n": 2,
+     "x": 24.8,
+     "y": 27.5,
+     "answer": "N. radialis und A. profunda brachii im Sulcus nervi radialis"
+    },
+    {
+     "n": 3,
+     "x": 54.4,
+     "y": 51.2,
+     "answer": "Fascia brachii um die Flexorenloge"
+    },
+    {
+     "n": 4,
+     "x": 45.6,
+     "y": 68.0,
+     "answer": "M. biceps brachii"
+    },
+    {
+     "n": 5,
+     "x": 44.9,
+     "y": 74.1,
+     "answer": "Fascia brachii"
+    },
+    {
+     "n": 6,
+     "x": 42.9,
+     "y": 92.0,
+     "answer": "Sehne des M. biceps brachii"
+    }
+   ],
+   "distractors": [
+    "N. ulnaris",
+    "N. medianus",
+    "Humerus"
+   ],
+   "image": "images/sulcus-bicipitalis-lateralis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-bild-sbl-3",
+   "type": "image",
+   "question": "Sulcus bicipitalis lateralis und Querschnitt des Brachium: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 35.9,
+     "y": 14.6,
+     "answer": "Humerus"
+    },
+    {
+     "n": 2,
+     "x": 22.9,
+     "y": 33.3,
+     "answer": "Fascia brachii um die Extensorenloge"
+    },
+    {
+     "n": 3,
+     "x": 54.3,
+     "y": 56.1,
+     "answer": "Septum intermusculare brachii mediale"
+    },
+    {
+     "n": 4,
+     "x": 12.7,
+     "y": 68.5,
+     "answer": "M. brachioradialis"
+    },
+    {
+     "n": 5,
+     "x": 44.8,
+     "y": 78.8,
+     "answer": "Epicondylus medialis humeri"
+    }
+   ],
+   "distractors": [
+    "N. ulnaris",
+    "N. medianus",
+    "Fasciculus medialis"
+   ],
+   "image": "images/sulcus-bicipitalis-lateralis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-bild-sbl-4",
+   "type": "image",
+   "question": "Sulcus bicipitalis lateralis und Querschnitt des Brachium: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.0,
+     "y": 14.9,
+     "answer": "Fasciculus medialis"
+    },
+    {
+     "n": 2,
+     "x": 54.1,
+     "y": 46.8,
+     "answer": "A. brachialis"
+    },
+    {
+     "n": 3,
+     "x": 18.9,
+     "y": 60.5,
+     "answer": "M. brachioradialis"
+    },
+    {
+     "n": 4,
+     "x": 8.9,
+     "y": 71.4,
+     "answer": "M. brachialis"
+    }
+   ],
+   "distractors": [
+    "N. ulnaris",
+    "N. medianus",
+    "N. axillaris"
+   ],
+   "image": "images/sulcus-bicipitalis-lateralis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 65"
+  },
+  {
+   "id": "a3t-rinnen-vergleich",
+   "type": "matching",
+   "question": "Vergleiche die beiden Bizepsrinnen.",
+   "pairs": [
+    {
+     "left": "Sulcus bicipitalis medialis",
+     "right": "A. brachialis, N. medianus, N. ulnaris, V. basilica"
+    },
+    {
+     "left": "Sulcus bicipitalis lateralis",
+     "right": "N. radialis, A. profunda brachii mit A. collateralis radialis"
+    }
+   ],
+   "distractors": [
+    "N. axillaris, A. circumflexa humeri posterior",
+    "N. musculocutaneus, V. cephalica"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 62 und 63"
+  },
+  {
+   "id": "a3t-nerven-wege",
+   "type": "matching",
+   "question": "Ordne jedem Nerv seinen charakteristischen Weg am Brachium zu.",
+   "pairs": [
+    {
+     "left": "N. musculocutaneus",
+     "right": "durchbohrt den M. coracobrachialis"
+    },
+    {
+     "left": "N. axillaris",
+     "right": "laterale Achsellücke"
+    },
+    {
+     "left": "N. radialis",
+     "right": "Trizepsschlitz und Sulcus nervi radialis"
+    },
+    {
+     "left": "N. ulnaris",
+     "right": "Sulcus bicipitalis medialis, dann durch das Septum intermusculare brachii mediale nach dorsal"
+    },
+    {
+     "left": "N. medianus",
+     "right": "Sulcus bicipitalis medialis bis in die Fossa cubitalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 61 bis 65"
+  },
+  {
+   "id": "a3t-fossa-cubitalis",
+   "type": "multiple",
+   "question": "Welche der genannten Nerven erreichen laut Skript die Fossa cubitalis?",
+   "options": [
+    {
+     "text": "N. medianus (mit der A. brachialis)",
+     "correct": true
+    },
+    {
+     "text": "N. radialis (zwischen M. brachioradialis und M. brachialis)",
+     "correct": true
+    },
+    {
+     "text": "N. ulnaris",
+     "explain": "Er zieht dorsal des Epicondylus medialis im Sulcus nervi ulnaris."
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 64 und 65"
+  },
+  {
+   "id": "a3t-radialis-extensoren",
+   "type": "single",
+   "question": "Welcher Nerv verlässt die Fossa axillaris durch den Trizepsschlitz und versorgt die Extensoren des Brachium?",
+   "options": [
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. medianus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 61"
+  },
+  {
+   "id": "a3t-sulci",
+   "type": "matching",
+   "question": "Vier Rinnen am Arm werden leicht verwechselt. Ordne sie zu.",
+   "pairs": [
+    {
+     "left": "Sulcus intertubercularis",
+     "right": "Knochenrinne zwischen Tuberculum majus und Tuberculum minus mit der Sehne des Caput longum des M. biceps brachii"
+    },
+    {
+     "left": "Sulcus nervi radialis",
+     "right": "Knochenrinne am Corpus humeri mit N. radialis und A. profunda brachii"
+    },
+    {
+     "left": "Sulcus nervi ulnaris",
+     "right": "Knochenrinne am Epicondylus medialis mit dem N. ulnaris"
+    },
+    {
+     "left": "Sulcus deltoideopectoralis",
+     "right": "Weichteilrinne zwischen M. deltoideus und M. pectoralis major mit der V. cephalica"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folien 59 bis 65"
+  }
+ ]
+}

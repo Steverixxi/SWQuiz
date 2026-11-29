@@ -1,0 +1,724 @@
+{
+ "chapter": "ANG 1 – Leitungsbahnen: Kardiovaskuläres und lymphatisches System",
+ "source": "Skript ANG 1 – Allgemeine Anatomie",
+ "questions": [
+  {
+   "id": "a1v-leitungsbahnen",
+   "type": "single",
+   "question": "Was sind **Leitungsbahnen**?",
+   "options": [
+    {
+     "text": "Anatomische Strukturen zur Weiterleitung von Körperflüssigkeiten oder elektrischer Erregung: Blutgefäße, Lymphgefäße, Nerven",
+     "correct": true
+    },
+    {
+     "text": "Nur die Blutgefäße"
+    },
+    {
+     "text": "Sehnen und Bänder"
+    },
+    {
+     "text": "Die Faserbahnen der weißen Substanz"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Übersicht über Leitungsbahnen“"
+  },
+  {
+   "id": "a1v-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das kardiovaskuläre System?",
+   "options": [
+    {
+     "text": "Bluttransport",
+     "correct": true
+    },
+    {
+     "text": "Versorgung mit Sauerstoff und Nährstoffen",
+     "correct": true
+    },
+    {
+     "text": "Abtransport von CO~2~ und Stoffwechselprodukten",
+     "correct": true
+    },
+    {
+     "text": "Transport von Hormonen, Gerinnungsfaktoren, Abwehrzellen",
+     "correct": true
+    },
+    {
+     "text": "Thermoregulation",
+     "correct": true
+    },
+    {
+     "text": "Bildung der Lymphozyten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System“"
+  },
+  {
+   "id": "a1v-herz",
+   "type": "single",
+   "question": "Wie beschreibt das Skript den Bau des Herzens (Cor)?",
+   "options": [
+    {
+     "text": "Muskuläre Druck- und Saugpumpe mit 2 Kammern und 2 Vorhöfen",
+     "correct": true
+    },
+    {
+     "text": "Muskuläre Druckpumpe mit 1 Kammer und 2 Vorhöfen"
+    },
+    {
+     "text": "Saugpumpe mit 4 Kammern ohne Vorhöfe"
+    },
+    {
+     "text": "Druckpumpe mit 2 Kammern und 4 Vorhöfen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System“"
+  },
+  {
+   "id": "a1v-vasa",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Vasa publica",
+     "right": "Gefäße für Funktionen, die dem gesamten Kreislauf bzw. Körper dienen, z. B. Aorta, Vv. cavae"
+    },
+    {
+     "left": "Vasa privata",
+     "right": "Gefäße zur Eigenversorgung eines Organs, z. B. Aa. und Vv. coronariae"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System“"
+  },
+  {
+   "id": "a1v-lungenkreislauf",
+   "type": "order",
+   "question": "Ordne die Stationen des **Lungenkreislaufs**.",
+   "items": [
+    "Ventriculus dexter",
+    "Truncus pulmonalis, Aa. pulmonales",
+    "Pulmo",
+    "Vv. pulmonales",
+    "Atrium sinistrum"
+   ],
+   "explanation": "Die Aa. pulmonales führen sauerstoffarmes, die Vv. pulmonales sauerstoffreiches Blut. Arterie heißt: vom Herzen weg, unabhängig vom Sauerstoffgehalt.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Kreislauf“"
+  },
+  {
+   "id": "a1v-koerperkreislauf",
+   "type": "order",
+   "question": "Ordne die Stationen des **Körperkreislaufs**.",
+   "items": [
+    "Ventriculus sinister",
+    "Aorta",
+    "Körper",
+    "Vv. cavae superior et inferior",
+    "Atrium dextrum"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Kreislauf“"
+  },
+  {
+   "id": "a1v-aorta-abschnitte",
+   "type": "order",
+   "question": "Ordne die Abschnitte der Aorta vom Herzen ausgehend.",
+   "items": [
+    "Aorta ascendens",
+    "Arcus aortae",
+    "Aorta descendens, Pars thoracica",
+    "Aorta descendens, Pars abdominalis"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Kreislauf“"
+  },
+  {
+   "id": "a1v-pulmonalarterie-blut",
+   "type": "single",
+   "question": "Welches Blut führen die Aa. pulmonales?",
+   "options": [
+    {
+     "text": "Sauerstoffarmes, CO~2~-reiches Blut",
+     "correct": true
+    },
+    {
+     "text": "Sauerstoffreiches, CO~2~-armes Blut"
+    },
+    {
+     "text": "Mischblut"
+    },
+    {
+     "text": "Lymphe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Kreislauf“"
+  },
+  {
+   "id": "a1v-portal",
+   "type": "order",
+   "question": "Ordne den Weg des Blutes im **portalen Venensystem**.",
+   "items": [
+    "Magen, Darm, Pankreas, Milz",
+    "V. portae hepatis",
+    "Hepar (Verstoffwechselung)",
+    "Vv. hepaticae",
+    "V. cava inferior"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Kreislauf“"
+  },
+  {
+   "id": "a1v-portal-sinn",
+   "type": "single",
+   "question": "Warum fließt das venöse Blut aus Magen und Darm zuerst durch die Leber?",
+   "options": [
+    {
+     "text": "Damit die aufgenommenen Stoffe im Hepar verstoffwechselt werden, bevor sie in den Körperkreislauf gelangen",
+     "correct": true
+    },
+    {
+     "text": "Damit es dort mit Sauerstoff angereichert wird"
+    },
+    {
+     "text": "Weil die V. cava inferior keine Zuflüsse aus dem Bauchraum hat"
+    },
+    {
+     "text": "Damit die Leber Blutzellen bilden kann"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Kreislauf“"
+  },
+  {
+   "id": "a1v-kollateral",
+   "type": "single",
+   "question": "Was ist ein **Kollateralkreislauf**?",
+   "options": [
+    {
+     "text": "Ein Umgehungskreislauf über alternative Gefäße",
+     "correct": true
+    },
+    {
+     "text": "Der Kreislauf zwischen Herz und Lunge"
+    },
+    {
+     "text": "Die Eigenversorgung eines Organs"
+    },
+    {
+     "text": "Eine direkte Verbindung zwischen Arterie und Vene ohne Kapillarbett",
+     "explain": "Das ist eine arteriovenöse Anastomose."
+    }
+   ],
+   "explanation": "Physiologisch z. B. im Bereich von Gelenken, vorteilhaft bei Verschluss eines Gefäßes.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Kreislauf“"
+  },
+  {
+   "id": "a1v-wandbau",
+   "type": "matching",
+   "question": "Ordne die Schichten der Gefäßwand ihrem Bau zu.",
+   "pairs": [
+    {
+     "left": "Tunica intima",
+     "right": "Längsgerichtete Endothelzellen auf einer Basalmembran"
+    },
+    {
+     "left": "Tunica media",
+     "right": "Zirkulär angeordnete glatte Muskelzellen, elastische und kollagene Fasern"
+    },
+    {
+     "left": "Tunica adventitia",
+     "right": "Längsgerichtetes kollagenes Bindegewebe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Wandbau von Blutgefäßen“"
+  },
+  {
+   "id": "a1v-wandbau-funktion",
+   "type": "matching",
+   "question": "Ordne die Schichten der Gefäßwand ihrer Funktion zu.",
+   "pairs": [
+    {
+     "left": "Tunica intima",
+     "right": "Stoff-, Flüssigkeits- und Gasaustausch"
+    },
+    {
+     "left": "Tunica media",
+     "right": "Regulation des Blutflusses"
+    },
+    {
+     "left": "Tunica adventitia",
+     "right": "Verankerung in der Umgebung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Wandbau von Blutgefäßen“"
+  },
+  {
+   "id": "a1v-elastica",
+   "type": "single",
+   "question": "Wo liegen Membrana elastica interna und externa und bei welchen Gefäßen kommen sie vor?",
+   "options": [
+    {
+     "text": "Interna in der Intima, externa in der Media; nur bei Arterien des muskulären Typs",
+     "correct": true
+    },
+    {
+     "text": "Beide in der Adventitia; bei allen Gefäßen"
+    },
+    {
+     "text": "Interna in der Media, externa in der Adventitia; nur bei Venen"
+    },
+    {
+     "text": "Beide in der Intima; nur bei Arterien des elastischen Typs"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Wandbau von Blutgefäßen“"
+  },
+  {
+   "id": "a1v-arterie-vene",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Arterie",
+     "right": "Führt das Blut vom Herzen weg"
+    },
+    {
+     "left": "Vene",
+     "right": "Führt das Blut zum Herzen zurück"
+    }
+   ],
+   "distractors": [
+    "Führt immer sauerstoffreiches Blut"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-arterientypen",
+   "type": "matching",
+   "question": "Ordne die Arterientypen zu.",
+   "pairs": [
+    {
+     "left": "A. elastotypica",
+     "right": "Viele elastische Fasern in der Media, speichert bei der Systole kurz Energie durch Wanddehnung (Aorta, herznahe Gefäße)"
+    },
+    {
+     "left": "A. myotypica",
+     "right": "Blutdruckregulation durch Vasokonstriktion"
+    },
+    {
+     "left": "Sperrarterie",
+     "right": "Kann den Blutfluss zu nachgeschalteten Bereichen reduzieren oder verhindern, z. B. Schwellkörper"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-windkessel",
+   "type": "single",
+   "question": "Welchen Effekt hat die elastische Wand der Aorta auf den Blutfluss?",
+   "options": [
+    {
+     "text": "Der pulsatile Blutfluss wird kontinuierlicher, weil die bei der Systole gedehnte Wand die Energie danach wieder abgibt",
+     "correct": true
+    },
+    {
+     "text": "Der Blutdruck wird durch aktive Vasokonstriktion geregelt"
+    },
+    {
+     "text": "Der Blutfluss wird in der Diastole vollständig gestoppt"
+    },
+    {
+     "text": "Das Blut wird durch Klappen am Rückfluss gehindert"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-vaso",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Vasodilatation",
+     "right": "Vergrößerung des Lumens eines Blutgefäßes"
+    },
+    {
+     "left": "Vasokonstriktion",
+     "right": "Verengung des Lumens eines Blutgefäßes"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-venoeser-rueckstrom",
+   "type": "multiple",
+   "question": "Welche Mechanismen fördern den venösen Rückstrom zum Herzen?",
+   "options": [
+    {
+     "text": "Venenklappen (Ausklappungen der Intima)",
+     "correct": true
+    },
+    {
+     "text": "Arteriovenöse Kopplung",
+     "correct": true
+    },
+    {
+     "text": "Muskelpumpe",
+     "correct": true
+    },
+    {
+     "text": "Sogwirkung des Herzens",
+     "correct": true
+    },
+    {
+     "text": "Druckunterschiede beim Atmen",
+     "correct": true
+    },
+    {
+     "text": "Kräftige Tunica media der Venen",
+     "explain": "Venen sind weniger muskulös als Arterien."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-venenklappen",
+   "type": "single",
+   "question": "Woraus bestehen Venenklappen?",
+   "options": [
+    {
+     "text": "Aus Ausklappungen der Tunica intima",
+     "correct": true
+    },
+    {
+     "text": "Aus Muskelzügen der Tunica media"
+    },
+    {
+     "text": "Aus Faserknorpel"
+    },
+    {
+     "text": "Aus der Tunica adventitia"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-venenarten",
+   "type": "matching",
+   "question": "Ordne die Venenbegriffe zu.",
+   "pairs": [
+    {
+     "left": "Vv. profundae",
+     "right": "Tiefe Venen"
+    },
+    {
+     "left": "Vv. superficiales",
+     "right": "Oberflächliche Venen"
+    },
+    {
+     "left": "Vv. comitantes",
+     "right": "Begleitvenen, verlaufen häufig mit Arterien"
+    },
+    {
+     "left": "Drosselvenen",
+     "right": "Können den Blutabfluss aus dem Kapillargebiet reduzieren oder verhindern, z. B. Darmschleimhaut"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-pulsader",
+   "type": "single",
+   "question": "Welchen Hinweis gibt das Skript zu den Begriffen „Pulsader“ und „Schlagader“?",
+   "options": [
+    {
+     "text": "Sie sind kein anatomisch korrekter Terminus",
+     "correct": true
+    },
+    {
+     "text": "Sie bezeichnen nur Arterien des elastischen Typs"
+    },
+    {
+     "text": "Sie sind die offiziellen TA-Begriffe für Arterie"
+    },
+    {
+     "text": "Sie bezeichnen Venen mit Klappen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Arterien & Venen“"
+  },
+  {
+   "id": "a1v-terminale-strombahn",
+   "type": "order",
+   "question": "Ordne die Abschnitte der **terminalen Strombahn** in Flussrichtung.",
+   "items": [
+    "Arteriolen",
+    "Metarteriolen",
+    "Kapillaren (mit Sphinkter)",
+    "Venolen"
+   ],
+   "explanation": "Hier finden Stoff- und Gasaustausch sowie die Flüssigkeitsverschiebung statt.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Terminale Strombahn“"
+  },
+  {
+   "id": "a1v-sinusoid",
+   "type": "single",
+   "question": "Was ist ein **Sinusoid**?",
+   "options": [
+    {
+     "text": "Ein kapillarähnliches Blutgefäß mit diskontinuierlichem Endothel ohne Basallamina",
+     "correct": true
+    },
+    {
+     "text": "Eine Arteriole mit Sphinkter"
+    },
+    {
+     "text": "Eine erweiterte Vene mit Klappen"
+    },
+    {
+     "text": "Ein blind beginnendes Lymphgefäß"
+    }
+   ],
+   "explanation": "Vorkommen: endokrine und lymphatische Gewebe, Leber. Sinusoide ermöglichen den Übertritt von Makromolekülen zwischen Gewebe und Blut.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Terminale Strombahn“"
+  },
+  {
+   "id": "a1v-lymph-anteil",
+   "type": "single",
+   "question": "Welcher Anteil der in der terminalen Strombahn filtrierten Flüssigkeit wird über das Lymphsystem wieder aufgenommen?",
+   "options": [
+    {
+     "text": "Etwa 2 %",
+     "correct": true
+    },
+    {
+     "text": "Etwa 20 %"
+    },
+    {
+     "text": "Etwa 50 %"
+    },
+    {
+     "text": "Etwa 90 %"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Terminale Strombahn“"
+  },
+  {
+   "id": "a1v-ava",
+   "type": "multiple",
+   "question": "Welche Funktionen hat eine **arteriovenöse Anastomose** (Verbindung von Arterie und Vene ohne Kapillarbett)?",
+   "options": [
+    {
+     "text": "Wärmeregulation",
+     "correct": true
+    },
+    {
+     "text": "Regulation der Organdurchblutung",
+     "correct": true
+    },
+    {
+     "text": "Regulation des Blutdrucks",
+     "correct": true
+    },
+    {
+     "text": "Gasaustausch"
+    },
+    {
+     "text": "Filtration von Lymphe"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Kardiovaskuläres System: Terminale Strombahn“"
+  },
+  {
+   "id": "a1v-lymph-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das Lymphgefäßsystem?",
+   "options": [
+    {
+     "text": "Flüssigkeitsdrainage aus dem Interstitium als Lymphe",
+     "correct": true
+    },
+    {
+     "text": "Abtransport von im Darm resorbiertem Fett als Chylus",
+     "correct": true
+    },
+    {
+     "text": "Transport von Lymphozyten von lymphatischen Organen ins Blut",
+     "correct": true
+    },
+    {
+     "text": "Transport von Sauerstoff"
+    },
+    {
+     "text": "Bildung von Erythrozyten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  },
+  {
+   "id": "a1v-lymph-weg",
+   "type": "order",
+   "question": "Ordne die Abschnitte des Lymphgefäßsystems von der Peripherie zum Venenwinkel.",
+   "items": [
+    "Vasa lymphocapillaria",
+    "Lymphkollektoren",
+    "Vasa lymphatica",
+    "Trunci lymphatici",
+    "Ductus thoracicus bzw. Ductus lymphaticus dexter"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  },
+  {
+   "id": "a1v-lymphkapillaren",
+   "type": "single",
+   "question": "Wie beginnen die **Vasa lymphocapillaria**?",
+   "options": [
+    {
+     "text": "Als blinde Röhren im Interstitium",
+     "correct": true
+    },
+    {
+     "text": "Als Abzweigung der Venolen"
+    },
+    {
+     "text": "Als Fortsetzung der Arteriolen"
+    },
+    {
+     "text": "In den Lymphknoten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  },
+  {
+   "id": "a1v-trunci",
+   "type": "multiple",
+   "question": "Welche Lymphstämme (Trunci lymphatici) nennt das Skript?",
+   "options": [
+    {
+     "text": "Trunci lumbales",
+     "correct": true
+    },
+    {
+     "text": "Trunci intestinales",
+     "correct": true
+    },
+    {
+     "text": "Trunci bronchomediastinales",
+     "correct": true
+    },
+    {
+     "text": "Trunci subclavii",
+     "correct": true
+    },
+    {
+     "text": "Trunci jugulares",
+     "correct": true
+    },
+    {
+     "text": "Trunci femorales"
+    },
+    {
+     "text": "Trunci axillares"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  },
+  {
+   "id": "a1v-cisterna",
+   "type": "single",
+   "question": "Was ist die **Cisterna chyli**?",
+   "options": [
+    {
+     "text": "Eine Erweiterung am kaudalen Ende des Ductus thoracicus",
+     "correct": true
+    },
+    {
+     "text": "Die Mündung des Ductus thoracicus in den Venenwinkel"
+    },
+    {
+     "text": "Ein Sammellymphknoten der Leiste"
+    },
+    {
+     "text": "Der Lymphstamm des Darms"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  },
+  {
+   "id": "a1v-lymphknoten",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Nodus lymphaticus",
+     "right": "Filterstation für Antigene"
+    },
+    {
+     "left": "Regionärer Lymphknoten",
+     "right": "Erhält Lymphe aus einer bestimmten Region"
+    },
+    {
+     "left": "Sammellymphknoten",
+     "right": "Erhält Lymphe aus mehreren regionären Lymphknoten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  },
+  {
+   "id": "a1v-lymph-organe",
+   "type": "multiple",
+   "question": "Welche Strukturen sind lymphatische Organe?",
+   "options": [
+    {
+     "text": "Knochenmark",
+     "correct": true
+    },
+    {
+     "text": "Thymus",
+     "correct": true
+    },
+    {
+     "text": "Milz",
+     "correct": true
+    },
+    {
+     "text": "Lymphknoten",
+     "correct": true
+    },
+    {
+     "text": "Tonsillen",
+     "correct": true
+    },
+    {
+     "text": "GALT",
+     "correct": true
+    },
+    {
+     "text": "Hepar"
+    },
+    {
+     "text": "Pankreas"
+    }
+   ],
+   "explanation": "Lymphatische Organe bilden, differenzieren, vermehren oder beinhalten Lymphozyten für die Immunabwehr.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  },
+  {
+   "id": "a1v-chylus",
+   "type": "single",
+   "question": "Was ist **Chylus**?",
+   "options": [
+    {
+     "text": "Lymphe mit im Darm resorbiertem Fett",
+     "correct": true
+    },
+    {
+     "text": "Lymphe aus der Haut"
+    },
+    {
+     "text": "Venöses Blut der V. portae"
+    },
+    {
+     "text": "Liquor serosus der Peritonealhöhle"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Lymphatisches System“"
+  }
+ ]
+}

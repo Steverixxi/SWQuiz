@@ -1,0 +1,2808 @@
+{
+ "chapter": "ANG 3 – Plexus brachialis und Funktionen der oberen Extremität",
+ "source": "Skript ANG 3 – Obere Extremität",
+ "questions": [
+  {
+   "id": "a3p-definition",
+   "type": "single",
+   "question": "Woraus besteht der **Plexus brachialis**?",
+   "options": [
+    {
+     "text": "Aus den Rr. ventrales der Spinalnerven C5 bis Th1",
+     "correct": true
+    },
+    {
+     "text": "Aus den Rr. dorsales der Spinalnerven C5 bis Th1"
+    },
+    {
+     "text": "Aus den Rr. ventrales der Spinalnerven C1 bis C4",
+     "explain": "Das ist der Plexus cervicalis."
+    },
+    {
+     "text": "Aus den Rr. ventrales der Spinalnerven Th1 bis Th12",
+     "explain": "Das sind die Nn. intercostales."
+    }
+   ],
+   "image": "images/plexus-foto.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-variation",
+   "type": "single",
+   "question": "Aus welchen Segmenten kann der Plexus brachialis variabel zusätzliche Anteile erhalten?",
+   "options": [
+    {
+     "text": "C4 und Th2",
+     "correct": true
+    },
+    {
+     "text": "C3 und Th3"
+    },
+    {
+     "text": "C2 und Th1"
+    },
+    {
+     "text": "C7 und Th4"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-versorgungsgebiet",
+   "type": "multiple",
+   "question": "Welche Gebiete versorgen die peripheren Nerven aus dem Plexus brachialis?",
+   "options": [
+    {
+     "text": "Freie obere Extremität",
+     "correct": true
+    },
+    {
+     "text": "Schulterregion",
+     "correct": true
+    },
+    {
+     "text": "Teile der Thoraxwand mit Brust",
+     "correct": true
+    },
+    {
+     "text": "Autochthone Rückenmuskulatur"
+    },
+    {
+     "text": "Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-durchmischung",
+   "type": "single",
+   "question": "Was bedeutet die Durchmischung der Nervenfasern im Plexus für die peripheren Nerven?",
+   "options": [
+    {
+     "text": "Ein peripherer Nerv führt meist Fasern aus mehreren Rückenmarkssegmenten, und die Fasern eines Segments verteilen sich auf mehrere periphere Nerven",
+     "correct": true
+    },
+    {
+     "text": "Jeder periphere Nerv führt Fasern aus genau einem Rückenmarkssegment"
+    },
+    {
+     "text": "Die Fasern eines Segments ziehen immer gemeinsam in einem einzigen Nerv"
+    },
+    {
+     "text": "Motorische und sensible Fasern werden im Plexus auf getrennte Nerven verteilt"
+    }
+   ],
+   "explanation": "Darum unterscheidet sich die segmentale Innervation (Dermatome, Kennmuskeln) von der peripheren Innervation.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-faserqualitaeten",
+   "type": "multiple",
+   "question": "Welche Faserqualitäten führen die peripheren Nerven des Plexus brachialis?",
+   "options": [
+    {
+     "text": "Somatomotorische Fasern",
+     "correct": true
+    },
+    {
+     "text": "Somatosensible Fasern",
+     "correct": true
+    },
+    {
+     "text": "Viszeroefferente (sympathische) Fasern",
+     "correct": true
+    },
+    {
+     "text": "Parasympathische Fasern"
+    },
+    {
+     "text": "Spezielle viszeromotorische Fasern"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-entwicklung",
+   "type": "order",
+   "question": "Ordne die Schritte der embryonalen Entwicklung der Innervation der oberen Extremität.",
+   "items": [
+    "Myogene Vorläuferzellen aus den Somiten wandern in die Extremitätenknospe",
+    "Nervenfasern der Rr. ventrales wachsen in die Extremitätenknospe ein",
+    "Die Nervenfasern teilen sich entsprechend den dorsalen und ventralen Muskelanlagen auf",
+    "Neuorganisation und Verflechtung der Fasern im Zuge von Wachstum und Differenzierung"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-entwicklung-aufteilung",
+   "type": "single",
+   "question": "Wonach teilen sich die einwachsenden Nervenfasern in der Extremitätenknospe auf?",
+   "options": [
+    {
+     "text": "Nach dorsalen und ventralen Muskelanlagen",
+     "correct": true
+    },
+    {
+     "text": "Nach proximalen und distalen Skelettelementen"
+    },
+    {
+     "text": "Nach radialer und ulnarer Seite"
+    },
+    {
+     "text": "Nach oberflächlicher und tiefer Schicht"
+    }
+   ],
+   "explanation": "Daraus erklären sich die Divisiones posteriores (Extensoren) und Divisiones anteriores (Flexoren) des Plexus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der Plexus brachialis?",
+   "options": [
+    {
+     "text": "Somatomotorische Innervation der Skelettmuskulatur der oberen Extremität und extremitätennaher Rumpfmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Somatosensible Innervation (u. a. Hautsensibilität und Propriozeption)",
+     "correct": true
+    },
+    {
+     "text": "Sympathische Innervation (u. a. Gefäße, Schweißdrüsen, Mm. arrectores pilorum)",
+     "correct": true
+    },
+    {
+     "text": "Parasympathische Innervation der Schweißdrüsen"
+    },
+    {
+     "text": "Motorische Innervation des M. trapezius",
+     "explain": "Er wird vom N. accessorius (XI) innerviert."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 3"
+  },
+  {
+   "id": "a3p-gliederung",
+   "type": "order",
+   "question": "Ordne die Abschnitte des Plexus brachialis von proximal nach distal.",
+   "items": [
+    "Rr. ventrales (C5 bis Th1)",
+    "Trunci",
+    "Divisiones anteriores und posteriores",
+    "Fasciculi",
+    "Lange Äste (Endäste)"
+   ],
+   "image": "images/plexus-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 8"
+  },
+  {
+   "id": "a3p-trunci",
+   "type": "matching",
+   "question": "Aus welchen Rr. ventrales entstehen die Trunci?",
+   "pairs": [
+    {
+     "left": "Truncus superior",
+     "right": "C5 und C6"
+    },
+    {
+     "left": "Truncus medius",
+     "right": "C7"
+    },
+    {
+     "left": "Truncus inferior",
+     "right": "C8 und Th1"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 5"
+  },
+  {
+   "id": "a3p-truncus-medius",
+   "type": "single",
+   "question": "Welcher Truncus entsteht aus nur einem R. ventralis?",
+   "options": [
+    {
+     "text": "Truncus medius (C7)",
+     "correct": true
+    },
+    {
+     "text": "Truncus superior"
+    },
+    {
+     "text": "Truncus inferior"
+    },
+    {
+     "text": "Keiner"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 5"
+  },
+  {
+   "id": "a3p-divisiones",
+   "type": "single",
+   "question": "In welche Anteile teilt sich jeder Truncus?",
+   "options": [
+    {
+     "text": "In eine Divisio anterior und eine Divisio posterior",
+     "correct": true
+    },
+    {
+     "text": "In eine Divisio lateralis und eine Divisio medialis"
+    },
+    {
+     "text": "In drei Fasciculi"
+    },
+    {
+     "text": "In einen R. ventralis und einen R. dorsalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 6"
+  },
+  {
+   "id": "a3p-fasciculi-herkunft",
+   "type": "matching",
+   "question": "Aus welchen Divisiones entstehen die Fasciculi?",
+   "pairs": [
+    {
+     "left": "Fasciculus lateralis",
+     "right": "Divisiones anteriores von Truncus superior und Truncus medius"
+    },
+    {
+     "left": "Fasciculus medialis",
+     "right": "Divisio anterior des Truncus inferior"
+    },
+    {
+     "left": "Fasciculus posterior",
+     "right": "Divisiones posteriores aller drei Trunci"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 7"
+  },
+  {
+   "id": "a3p-fasciculi-segmente",
+   "type": "matching",
+   "question": "Welche Segmente führen die Fasciculi?",
+   "pairs": [
+    {
+     "left": "Fasciculus lateralis",
+     "right": "C5 bis C7"
+    },
+    {
+     "left": "Fasciculus medialis",
+     "right": "C8 bis Th1"
+    },
+    {
+     "left": "Fasciculus posterior",
+     "right": "C5 bis Th1"
+    }
+   ],
+   "explanation": "Der Fasciculus posterior erhält die Divisiones posteriores aller Trunci und führt darum alle Segmente.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-lange-aeste",
+   "type": "matching",
+   "question": "Aus welchem Fasciculus entspringen die langen Äste?",
+   "pairs": [
+    {
+     "left": "N. musculocutaneus",
+     "right": "Fasciculus lateralis"
+    },
+    {
+     "left": "N. medianus",
+     "right": "Fasciculus lateralis und Fasciculus medialis"
+    },
+    {
+     "left": "N. ulnaris",
+     "right": "Fasciculus medialis"
+    },
+    {
+     "left": "N. axillaris und N. radialis",
+     "right": "Fasciculus posterior"
+    }
+   ],
+   "image": "images/plexus-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 8"
+  },
+  {
+   "id": "a3p-medianus-wurzeln",
+   "type": "single",
+   "question": "Aus welchen beiden Wurzeln entsteht der N. medianus?",
+   "options": [
+    {
+     "text": "Radix lateralis (Fasciculus lateralis) und Radix medialis (Fasciculus medialis)",
+     "correct": true
+    },
+    {
+     "text": "Radix anterior und Radix posterior (Fasciculus posterior)"
+    },
+    {
+     "text": "Truncus superior und Truncus inferior direkt"
+    },
+    {
+     "text": "Radix superior und Radix inferior der Ansa cervicalis"
+    }
+   ],
+   "explanation": "Die Vereinigung der beiden Wurzeln vor der A. axillaris heißt Medianusgabel.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-posterior-aeste",
+   "type": "multiple",
+   "question": "Welche Nerven entspringen aus dem **Fasciculus posterior**?",
+   "options": [
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris",
+     "correct": true
+    },
+    {
+     "text": "N. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "N. thoracodorsalis",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. ulnaris"
+    },
+    {
+     "text": "N. pectoralis medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-lateralis-aeste",
+   "type": "multiple",
+   "question": "Welche Nerven entspringen aus dem **Fasciculus lateralis**?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. pectoralis lateralis",
+     "correct": true
+    },
+    {
+     "text": "Radix lateralis n. mediani",
+     "correct": true
+    },
+    {
+     "text": "N. ulnaris"
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. cutaneus brachii medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-medialis-aeste",
+   "type": "multiple",
+   "question": "Welche Nerven entspringen aus dem **Fasciculus medialis**?",
+   "options": [
+    {
+     "text": "Radix medialis n. mediani",
+     "correct": true
+    },
+    {
+     "text": "N. ulnaris",
+     "correct": true
+    },
+    {
+     "text": "N. pectoralis medialis",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus brachii medialis",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus antebrachii medialis",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. radialis"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-eselsbruecke-posterior",
+   "type": "single",
+   "question": "Die Divisiones posteriores versorgen entwicklungsgeschichtlich die dorsalen Muskelanlagen. Welche Muskelgruppe innerviert folglich der N. radialis aus dem Fasciculus posterior?",
+   "options": [
+    {
+     "text": "Die Extensoren von Oberarm und Unterarm",
+     "correct": true
+    },
+    {
+     "text": "Die Flexoren des Oberarms"
+    },
+    {
+     "text": "Die Flexoren des Unterarms"
+    },
+    {
+     "text": "Die Muskeln des Thenar"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 7"
+  },
+  {
+   "id": "a3p-schema-kurze-aeste",
+   "type": "image",
+   "question": "Weitere Äste der Pars infraclavicularis: Ordne den Zahlen im Schema die Nerven zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "N. pectoralis lateralis"
+    },
+    {
+     "n": 2,
+     "answer": "N. subscapularis superior"
+    },
+    {
+     "n": 3,
+     "answer": "N. thoracodorsalis"
+    },
+    {
+     "n": 4,
+     "answer": "N. subscapularis inferior"
+    },
+    {
+     "n": 5,
+     "answer": "N. pectoralis medialis"
+    },
+    {
+     "n": 6,
+     "answer": "N. cutaneus brachii medialis"
+    },
+    {
+     "n": 7,
+     "answer": "N. cutaneus antebrachii medialis"
+    }
+   ],
+   "distractors": [
+    "N. dorsalis scapulae",
+    "N. suprascapularis"
+   ],
+   "image": "images/plexus-schema-voll.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 9"
+  },
+  {
+   "id": "a3p-schema-supraclav",
+   "type": "matching",
+   "question": "Äste der Pars supraclavicularis: Ordne den Buchstaben im Schema die Nerven zu.",
+   "pairs": [
+    {
+     "left": "A",
+     "right": "N. dorsalis scapulae"
+    },
+    {
+     "left": "B",
+     "right": "N. thoracicus longus"
+    },
+    {
+     "left": "C",
+     "right": "N. suprascapularis"
+    },
+    {
+     "left": "D",
+     "right": "N. subclavius"
+    }
+   ],
+   "image": "images/plexus-schema-voll.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 10"
+  },
+  {
+   "id": "a3p-kurze-aeste-fasciculus",
+   "type": "matching",
+   "question": "Aus welchem Fasciculus entspringen die kurzen Äste?",
+   "pairs": [
+    {
+     "left": "N. pectoralis lateralis",
+     "right": "Fasciculus lateralis"
+    },
+    {
+     "left": "N. pectoralis medialis",
+     "right": "Fasciculus medialis"
+    },
+    {
+     "left": "N. thoracodorsalis",
+     "right": "Fasciculus posterior"
+    }
+   ],
+   "explanation": "Die Nn. pectorales heißen nach dem Fasciculus, aus dem sie entspringen, nicht nach ihrer Lage an der Brust.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 9"
+  },
+  {
+   "id": "a3p-bild-schema-1",
+   "type": "image",
+   "question": "Benenne die markierten Abschnitte und Nerven im Schema des Plexus brachialis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.1,
+     "y": 17.0,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 2,
+     "x": 25.3,
+     "y": 22.8,
+     "answer": "Truncus superior"
+    },
+    {
+     "n": 3,
+     "x": 25.3,
+     "y": 48.9,
+     "answer": "Truncus medius"
+    },
+    {
+     "n": 4,
+     "x": 84.1,
+     "y": 54.3,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 5,
+     "x": 25.2,
+     "y": 75.5,
+     "answer": "Truncus inferior"
+    },
+    {
+     "n": 6,
+     "x": 84.1,
+     "y": 86.6,
+     "answer": "N. ulnaris"
+    }
+   ],
+   "distractors": [
+    "Fasciculus lateralis",
+    "N. medianus",
+    "Fasciculus posterior"
+   ],
+   "image": "images/plexus-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 8"
+  },
+  {
+   "id": "a3p-bild-schema-2",
+   "type": "image",
+   "question": "Benenne die markierten Abschnitte und Nerven im Schema des Plexus brachialis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.1,
+     "y": 22.6,
+     "answer": "Fasciculus lateralis"
+    },
+    {
+     "n": 2,
+     "x": 84.2,
+     "y": 39.4,
+     "answer": "N. medianus"
+    },
+    {
+     "n": 3,
+     "x": 62.2,
+     "y": 49.2,
+     "answer": "Fasciculus posterior"
+    },
+    {
+     "n": 4,
+     "x": 84.1,
+     "y": 67.9,
+     "answer": "N. radialis"
+    },
+    {
+     "n": 5,
+     "x": 62.2,
+     "y": 77.1,
+     "answer": "Fasciculus medialis"
+    }
+   ],
+   "distractors": [
+    "Truncus superior",
+    "Truncus medius",
+    "N. axillaris"
+   ],
+   "image": "images/plexus-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 8"
+  },
+  {
+   "id": "a3p-pars",
+   "type": "matching",
+   "question": "Ordne die beiden Teile des Plexus brachialis zu.",
+   "pairs": [
+    {
+     "left": "Pars supraclavicularis",
+     "right": "Nerven, die direkt aus den Rr. ventrales oder dem Truncus superior kranial der Clavicula entspringen"
+    },
+    {
+     "left": "Pars infraclavicularis",
+     "right": "Nerven, die aus den Fasciculi kaudal der Clavicula entspringen"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-supraclav-nerven",
+   "type": "multiple",
+   "question": "Welche Nerven gehören zur **Pars supraclavicularis**?",
+   "options": [
+    {
+     "text": "N. dorsalis scapulae",
+     "correct": true
+    },
+    {
+     "text": "N. suprascapularis",
+     "correct": true
+    },
+    {
+     "text": "N. thoracicus longus",
+     "correct": true
+    },
+    {
+     "text": "N. subclavius",
+     "correct": true
+    },
+    {
+     "text": "Kurze Äste zu Mm. scaleni und M. longus colli",
+     "correct": true
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. pectoralis medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-supraclav-segmente",
+   "type": "matching",
+   "question": "Pars supraclavicularis: Ordne den Nerven ihre Segmente zu.",
+   "pairs": [
+    {
+     "left": "N. dorsalis scapulae",
+     "right": "C3 bis C5"
+    },
+    {
+     "left": "N. suprascapularis",
+     "right": "C4 bis C6"
+    },
+    {
+     "left": "N. thoracicus longus",
+     "right": "C5 bis C7"
+    },
+    {
+     "left": "N. subclavius",
+     "right": "C5 bis C6"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-lange-segmente",
+   "type": "matching",
+   "question": "Lange Äste: Ordne den Nerven ihre Segmente zu.",
+   "pairs": [
+    {
+     "left": "N. musculocutaneus",
+     "right": "C5 bis C7"
+    },
+    {
+     "left": "N. axillaris",
+     "right": "C5 bis C6"
+    },
+    {
+     "left": "N. radialis",
+     "right": "C5 bis Th1"
+    },
+    {
+     "left": "N. ulnaris",
+     "right": "C8 bis Th1"
+    }
+   ],
+   "explanation": "Der N. medianus führt mit Radix lateralis (C6 bis C7) und Radix medialis (C8 bis Th1) die Segmente C6 bis Th1.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-kurze-segmente",
+   "type": "matching",
+   "question": "Kurze Äste der Pars infraclavicularis: Ordne den Nerven ihre Segmente zu.",
+   "pairs": [
+    {
+     "left": "N. pectoralis lateralis",
+     "right": "C5 bis C7"
+    },
+    {
+     "left": "N. pectoralis medialis",
+     "right": "C8 bis Th1"
+    },
+    {
+     "left": "N. thoracodorsalis",
+     "right": "C6 bis C8"
+    },
+    {
+     "left": "N. cutaneus brachii medialis",
+     "right": "Th1"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-kurz-lang",
+   "type": "matching",
+   "question": "Was unterscheidet kurze und lange Äste der Pars infraclavicularis?",
+   "pairs": [
+    {
+     "left": "Kurze Äste",
+     "right": "gehen auf Höhe der Fasciculi vom Plexus ab"
+    },
+    {
+     "left": "Lange Äste",
+     "right": "sind die Endäste der Fasciculi"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-nerv-muskel",
+   "type": "matching",
+   "question": "Welcher Nerv des Plexus brachialis innerviert welchen Muskel?",
+   "pairs": [
+    {
+     "left": "N. dorsalis scapulae",
+     "right": "Mm. rhomboidei und M. levator scapulae"
+    },
+    {
+     "left": "N. suprascapularis",
+     "right": "M. supraspinatus und M. infraspinatus"
+    },
+    {
+     "left": "N. thoracicus longus",
+     "right": "M. serratus anterior"
+    },
+    {
+     "left": "N. thoracodorsalis",
+     "right": "M. latissimus dorsi"
+    },
+    {
+     "left": "N. axillaris",
+     "right": "M. deltoideus und M. teres minor"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-bild-plexus-1",
+   "type": "image",
+   "question": "Plexus brachialis: Benenne die markierten Abschnitte und Nerven.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.5,
+     "y": 4.5,
+     "answer": "N. dorsalis scapulae"
+    },
+    {
+     "n": 2,
+     "x": 49.4,
+     "y": 23.0,
+     "answer": "Truncus superior"
+    },
+    {
+     "n": 3,
+     "x": 24,
+     "y": 36.1,
+     "answer": "N. subclavius"
+    },
+    {
+     "n": 4,
+     "x": 38.4,
+     "y": 48.9,
+     "answer": "Fasciculus posterior"
+    },
+    {
+     "n": 5,
+     "x": 19.9,
+     "y": 78.0,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 6,
+     "x": 38.3,
+     "y": 95.8,
+     "answer": "N. ulnaris"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. pectoralis medialis",
+    "C5"
+   ],
+   "image": "images/plexus-prometheus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-bild-plexus-2",
+   "type": "image",
+   "question": "Plexus brachialis: Benenne die markierten Abschnitte und Nerven.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 94.5,
+     "y": 11.9,
+     "answer": "C5"
+    },
+    {
+     "n": 2,
+     "x": 94.5,
+     "y": 28.2,
+     "answer": "C7"
+    },
+    {
+     "n": 3,
+     "x": 94.5,
+     "y": 36.7,
+     "answer": "C8"
+    },
+    {
+     "n": 4,
+     "x": 94.5,
+     "y": 55.3,
+     "answer": "Th2"
+    },
+    {
+     "n": 5,
+     "x": 19.8,
+     "y": 84.0,
+     "answer": "N. medianus"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. pectoralis medialis",
+    "Truncus medius"
+   ],
+   "image": "images/plexus-prometheus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-bild-plexus-3",
+   "type": "image",
+   "question": "Plexus brachialis: Benenne die markierten Abschnitte und Nerven.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.6,
+     "y": 16.0,
+     "answer": "Truncus medius"
+    },
+    {
+     "n": 2,
+     "x": 35.5,
+     "y": 30.8,
+     "answer": "Truncus inferior"
+    },
+    {
+     "n": 3,
+     "x": 41.1,
+     "y": 41.5,
+     "answer": "Fasciculus medialis"
+    },
+    {
+     "n": 4,
+     "x": 35.1,
+     "y": 55.9,
+     "answer": "Fasciculus lateralis"
+    },
+    {
+     "n": 5,
+     "x": 79.5,
+     "y": 86,
+     "answer": "N. thoracicus longus"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. pectoralis medialis",
+    "C6"
+   ],
+   "image": "images/plexus-prometheus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-bild-plexus-4",
+   "type": "image",
+   "question": "Plexus brachialis: Benenne die markierten Abschnitte und Nerven.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 94.5,
+     "y": 19.7,
+     "answer": "C6"
+    },
+    {
+     "n": 2,
+     "x": 24,
+     "y": 30.9,
+     "answer": "N. suprascapularis"
+    },
+    {
+     "n": 3,
+     "x": 94.5,
+     "y": 48.5,
+     "answer": "Th1"
+    },
+    {
+     "n": 4,
+     "x": 20.0,
+     "y": 71.9,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 5,
+     "x": 29.2,
+     "y": 90.0,
+     "answer": "N. radialis"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. pectoralis medialis",
+    "Truncus superior"
+   ],
+   "image": "images/plexus-prometheus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 11"
+  },
+  {
+   "id": "a3p-haut-oberarm",
+   "type": "matching",
+   "question": "Welcher Hautnerv versorgt welches Gebiet an Schulter und Oberarm?",
+   "pairs": [
+    {
+     "left": "kraniale Schulterregion",
+     "right": "Nn. supraclaviculares (Plexus cervicalis, C3 bis C4)"
+    },
+    {
+     "left": "Schulter und lateraler proximaler Oberarm",
+     "right": "N. cutaneus brachii lateralis superior"
+    },
+    {
+     "left": "lateraler distaler Oberarm",
+     "right": "N. cutaneus brachii lateralis inferior"
+    },
+    {
+     "left": "dorsaler Oberarm",
+     "right": "N. cutaneus brachii posterior"
+    },
+    {
+     "left": "medialer Oberarm",
+     "right": "N. cutaneus brachii medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-haut-herkunft",
+   "type": "matching",
+   "question": "Aus welchem Nerv stammen die Hautnerven?",
+   "pairs": [
+    {
+     "left": "N. cutaneus brachii lateralis superior",
+     "right": "N. axillaris"
+    },
+    {
+     "left": "N. cutaneus brachii lateralis inferior",
+     "right": "N. radialis (wie die Nn. cutanei brachii und antebrachii posteriores)"
+    },
+    {
+     "left": "N. cutaneus antebrachii lateralis",
+     "right": "N. musculocutaneus"
+    },
+    {
+     "left": "N. cutaneus antebrachii medialis",
+     "right": "Fasciculus medialis (direkt)"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-radialis-hautaeste",
+   "type": "multiple",
+   "question": "Welche Hautnerven sind Äste des N. radialis?",
+   "options": [
+    {
+     "text": "N. cutaneus brachii lateralis inferior",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus brachii posterior",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus antebrachii posterior",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus brachii lateralis superior",
+     "explain": "Er stammt aus dem N. axillaris."
+    },
+    {
+     "text": "N. cutaneus antebrachii lateralis",
+     "explain": "Er stammt aus dem N. musculocutaneus."
+    },
+    {
+     "text": "N. cutaneus antebrachii medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-haut-axilla",
+   "type": "single",
+   "question": "Welcher Nerv versorgt die Haut der Axilla und des proximalen medialen Oberarms?",
+   "options": [
+    {
+     "text": "Ein Hautast des N. intercostalis Th2",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "Nn. supraclaviculares"
+    }
+   ],
+   "explanation": "Dieses Gebiet stammt also nicht aus dem Plexus brachialis, sondern von einem Interkostalnerv.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-haut-unterarm-lateral",
+   "type": "single",
+   "question": "Welcher Nerv versorgt die Haut des lateralen Unterarms?",
+   "options": [
+    {
+     "text": "N. cutaneus antebrachii lateralis des N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. cutaneus antebrachii medialis"
+    },
+    {
+     "text": "N. radialis, R. superficialis"
+    },
+    {
+     "text": "N. ulnaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-haut-hand",
+   "type": "multiple",
+   "question": "Äste welcher Nerven versorgen die Haut der Hand?",
+   "options": [
+    {
+     "text": "N. medianus",
+     "correct": true
+    },
+    {
+     "text": "N. ulnaris",
+     "correct": true
+    },
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-haut-schulter-plexus",
+   "type": "single",
+   "question": "Aus welchem Plexus stammen die Nn. supraclaviculares, die die Haut der kranialen Schulterregion versorgen?",
+   "options": [
+    {
+     "text": "Plexus cervicalis (C3 bis C4)",
+     "correct": true
+    },
+    {
+     "text": "Plexus brachialis (C5 bis C6)"
+    },
+    {
+     "text": "Nn. intercostales (Th1 bis Th2)"
+    },
+    {
+     "text": "N. accessorius (XI)"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-bild-hautnerven-1",
+   "type": "image",
+   "question": "Sensible Hautinnervation der oberen Extremität (links von ventral, rechts von dorsal): Welcher Nerv versorgt das markierte Hautgebiet?",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.5,
+     "y": 14.3,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 2,
+     "x": 16.6,
+     "y": 28.7,
+     "answer": "N. radialis"
+    },
+    {
+     "n": 3,
+     "x": 79.8,
+     "y": 55.5,
+     "answer": "N. cutaneus antebrachii medialis"
+    },
+    {
+     "n": 4,
+     "x": 85.3,
+     "y": 86.9,
+     "answer": "N. medianus"
+    }
+   ],
+   "distractors": [
+    "N. thoracicus longus",
+    "Nn. supraclaviculares",
+    "N. cutaneus brachii medialis"
+   ],
+   "image": "images/hautnerven-arm.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-bild-hautnerven-2",
+   "type": "image",
+   "question": "Sensible Hautinnervation der oberen Extremität (links von ventral, rechts von dorsal): Welcher Nerv versorgt das markierte Hautgebiet?",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.9,
+     "y": 19.2,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 2,
+     "x": 16.4,
+     "y": 33.9,
+     "answer": "N. cutaneus brachii medialis"
+    },
+    {
+     "n": 3,
+     "x": 79.8,
+     "y": 42.4,
+     "answer": "N. radialis"
+    },
+    {
+     "n": 4,
+     "x": 13.4,
+     "y": 45.6,
+     "answer": "N. cutaneus antebrachii medialis"
+    },
+    {
+     "n": 5,
+     "x": 13.4,
+     "y": 55.6,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 6,
+     "x": 21.4,
+     "y": 95.3,
+     "answer": "N. medianus"
+    }
+   ],
+   "distractors": [
+    "N. thoracicus longus",
+    "Nn. supraclaviculares",
+    "N. ulnaris"
+   ],
+   "image": "images/hautnerven-arm.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-bild-hautnerven-3",
+   "type": "image",
+   "question": "Sensible Hautinnervation der oberen Extremität (links von ventral, rechts von dorsal): Welcher Nerv versorgt das markierte Hautgebiet?",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.7,
+     "y": 26.8,
+     "answer": "N. radialis"
+    },
+    {
+     "n": 2,
+     "x": 76.9,
+     "y": 34.1,
+     "answer": "N. cutaneus brachii medialis"
+    },
+    {
+     "n": 3,
+     "x": 79.8,
+     "y": 47.7,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 4,
+     "x": 10.5,
+     "y": 63.8,
+     "answer": "N. ulnaris"
+    }
+   ],
+   "distractors": [
+    "N. thoracicus longus",
+    "Nn. supraclaviculares",
+    "N. medianus"
+   ],
+   "image": "images/hautnerven-arm.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-bild-hautnerven-4",
+   "type": "image",
+   "question": "Sensible Hautinnervation der oberen Extremität (links von ventral, rechts von dorsal): Welcher Nerv versorgt das markierte Hautgebiet?",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.5,
+     "y": 68.9,
+     "answer": "N. radialis"
+    }
+   ],
+   "distractors": [
+    "N. thoracicus longus",
+    "Nn. supraclaviculares",
+    "N. musculocutaneus"
+   ],
+   "image": "images/hautnerven-arm.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-bild-hautnerven-5",
+   "type": "image",
+   "question": "Sensible Hautinnervation der oberen Extremität (links von ventral, rechts von dorsal): Welcher Nerv versorgt das markierte Hautgebiet?",
+   "labels": [
+    {
+     "n": 1,
+     "x": 85.5,
+     "y": 69.4,
+     "answer": "N. radialis"
+    },
+    {
+     "n": 2,
+     "x": 88.5,
+     "y": 76.1,
+     "answer": "N. ulnaris"
+    }
+   ],
+   "distractors": [
+    "N. thoracicus longus",
+    "Nn. supraclaviculares",
+    "N. medianus"
+   ],
+   "image": "images/hautnerven-arm.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 12"
+  },
+  {
+   "id": "a3p-topo-skalenus",
+   "type": "single",
+   "question": "Zwischen welchen Muskeln ziehen die Rr. ventrales C5 bis Th1 nach lateral und kaudal?",
+   "options": [
+    {
+     "text": "Zwischen M. scalenus anterior und M. scalenus medius",
+     "correct": true
+    },
+    {
+     "text": "Zwischen M. scalenus medius und M. scalenus posterior"
+    },
+    {
+     "text": "Zwischen M. sternocleidomastoideus und M. scalenus anterior"
+    },
+    {
+     "text": "Zwischen M. longus colli und M. scalenus anterior"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-topo-regionen",
+   "type": "matching",
+   "question": "Was geschieht mit dem Plexus brachialis in welcher Region?",
+   "pairs": [
+    {
+     "left": "Lateraler Rand der Skalenuslücke",
+     "right": "die Rr. ventrales vereinigen sich zu den Trunci"
+    },
+    {
+     "left": "Regio cervicalis lateralis, kranial und dorsal der Clavicula",
+     "right": "die Trunci gruppieren sich zu den Fasciculi um"
+    },
+    {
+     "left": "Regio axillaris",
+     "right": "aus den Fasciculi gehen die Nerven hervor und verlassen die Fossa axillaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-topo-weg-axilla",
+   "type": "single",
+   "question": "Auf welchem Weg gelangen die Fasciculi in die Fossa axillaris?",
+   "options": [
+    {
+     "text": "Zwischen Clavicula und Costae, dorsal des M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "Ventral des M. pectoralis major"
+    },
+    {
+     "text": "Zwischen M. trapezius und M. levator scapulae"
+    },
+    {
+     "text": "Durch die vordere Skalenuslücke gemeinsam mit der V. subclavia"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-fasciculi-name",
+   "type": "single",
+   "question": "Wonach sind die Fasciculi benannt?",
+   "options": [
+    {
+     "text": "Nach ihrer Lage zur A. axillaris",
+     "correct": true
+    },
+    {
+     "text": "Nach ihrer Lage zur Clavicula"
+    },
+    {
+     "text": "Nach ihrer Lage zum Humerus"
+    },
+    {
+     "text": "Nach den Trunci, aus denen sie entstehen"
+    }
+   ],
+   "image": "images/fasciculi-axillaris.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-fasciculi-1",
+   "type": "image",
+   "question": "Fasciculi und A. axillaris: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.1,
+     "y": 7.8,
+     "answer": "Fasciculus lateralis"
+    },
+    {
+     "n": 2,
+     "x": 36.5,
+     "y": 33.1,
+     "answer": "Fasciculus medialis"
+    },
+    {
+     "n": 3,
+     "x": 18.6,
+     "y": 54.2,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 4,
+     "x": 18.6,
+     "y": 69.0,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 5,
+     "x": 18.6,
+     "y": 88.9,
+     "answer": "N. radialis"
+    }
+   ],
+   "distractors": [
+    "V. axillaris",
+    "N. thoracodorsalis",
+    "Fasciculus posterior"
+   ],
+   "image": "images/fasciculi-axillaris.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-fasciculi-2",
+   "type": "image",
+   "question": "Fasciculi und A. axillaris: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.2,
+     "y": 20.6,
+     "answer": "Fasciculus posterior"
+    },
+    {
+     "n": 2,
+     "x": 71.6,
+     "y": 54.1,
+     "answer": "A. axillaris"
+    },
+    {
+     "n": 3,
+     "x": 65.3,
+     "y": 63.0,
+     "answer": "Medianusgabel"
+    },
+    {
+     "n": 4,
+     "x": 57.9,
+     "y": 75.9,
+     "answer": "N. ulnaris"
+    },
+    {
+     "n": 5,
+     "x": 53.2,
+     "y": 88.9,
+     "answer": "N. medianus"
+    }
+   ],
+   "distractors": [
+    "V. axillaris",
+    "N. thoracodorsalis",
+    "Fasciculus medialis"
+   ],
+   "image": "images/fasciculi-axillaris.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-topographie-1",
+   "type": "image",
+   "question": "Verlauf des Plexus brachialis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.1,
+     "y": 18.5,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 2,
+     "x": 51.3,
+     "y": 32.9,
+     "answer": "N. suprascapularis"
+    },
+    {
+     "n": 3,
+     "x": 13.2,
+     "y": 50.1,
+     "answer": "Fasciculus lateralis"
+    },
+    {
+     "n": 4,
+     "x": 87.9,
+     "y": 64.6,
+     "answer": "N. thoracicus longus"
+    },
+    {
+     "n": 5,
+     "x": 11.1,
+     "y": 78.6,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 6,
+     "x": 34.0,
+     "y": 95.6,
+     "answer": "N. ulnaris"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "N. phrenicus"
+   ],
+   "image": "images/plexus-topographie.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-topographie-2",
+   "type": "image",
+   "question": "Verlauf des Plexus brachialis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 88.2,
+     "y": 18.6,
+     "answer": "N. phrenicus"
+    },
+    {
+     "n": 2,
+     "x": 49.5,
+     "y": 35.9,
+     "answer": "Truncus inferior"
+    },
+    {
+     "n": 3,
+     "x": 88.1,
+     "y": 50.7,
+     "answer": "Truncus brachiocephalicus"
+    },
+    {
+     "n": 4,
+     "x": 11.1,
+     "y": 66.2,
+     "answer": "A. axillaris"
+    },
+    {
+     "n": 5,
+     "x": 87.9,
+     "y": 81.8,
+     "answer": "N. pectoralis medialis"
+    },
+    {
+     "n": 6,
+     "x": 42.3,
+     "y": 95.6,
+     "answer": "N. thoracodorsalis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "N. dorsalis scapulae"
+   ],
+   "image": "images/plexus-topographie.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-topographie-3",
+   "type": "image",
+   "question": "Verlauf des Plexus brachialis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.0,
+     "y": 22.2,
+     "answer": "N. dorsalis scapulae"
+    },
+    {
+     "n": 2,
+     "x": 47.6,
+     "y": 39.4,
+     "answer": "Skalenuslücke"
+    },
+    {
+     "n": 3,
+     "x": 10.9,
+     "y": 55.8,
+     "answer": "N. subscapularis"
+    },
+    {
+     "n": 4,
+     "x": 10.8,
+     "y": 69.7,
+     "answer": "N. axillaris"
+    },
+    {
+     "n": 5,
+     "x": 10.7,
+     "y": 84.0,
+     "answer": "N. radialis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "M. scalenus anterior"
+   ],
+   "image": "images/plexus-topographie.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-topographie-4",
+   "type": "image",
+   "question": "Verlauf des Plexus brachialis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.9,
+     "y": 22.6,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 2,
+     "x": 87.9,
+     "y": 41.8,
+     "answer": "A. carotis communis"
+    },
+    {
+     "n": 3,
+     "x": 87.9,
+     "y": 56.6,
+     "answer": "N. subclavius"
+    },
+    {
+     "n": 4,
+     "x": 88.1,
+     "y": 70.4,
+     "answer": "N. intercostobrachialis"
+    },
+    {
+     "n": 5,
+     "x": 10.8,
+     "y": 87.5,
+     "answer": "N. medianus"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "Truncus superior"
+   ],
+   "image": "images/plexus-topographie.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-topographie-5",
+   "type": "image",
+   "question": "Verlauf des Plexus brachialis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 55.0,
+     "y": 25.8,
+     "answer": "Truncus superior"
+    },
+    {
+     "n": 2,
+     "x": 17.0,
+     "y": 44.2,
+     "answer": "Fasciculus posterior"
+    },
+    {
+     "n": 3,
+     "x": 87.7,
+     "y": 60.5,
+     "answer": "Costa I"
+    },
+    {
+     "n": 4,
+     "x": 10.8,
+     "y": 73.0,
+     "answer": "A. circumflexa humeri posterior"
+    },
+    {
+     "n": 5,
+     "x": 51.6,
+     "y": 95.4,
+     "answer": "N. pectoralis lateralis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "Truncus medius"
+   ],
+   "image": "images/plexus-topographie.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-bild-topographie-6",
+   "type": "image",
+   "question": "Verlauf des Plexus brachialis: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.1,
+     "y": 29.3,
+     "answer": "Truncus medius"
+    },
+    {
+     "n": 2,
+     "x": 88.0,
+     "y": 47.2,
+     "answer": "A. subclavia"
+    },
+    {
+     "n": 3,
+     "x": 11.0,
+     "y": 60.9,
+     "answer": "Fasciculus medialis"
+    },
+    {
+     "n": 4,
+     "x": 87.9,
+     "y": 76.2,
+     "answer": "N. cutaneus brachii medialis"
+    },
+    {
+     "n": 5,
+     "x": 25.5,
+     "y": 95.6,
+     "answer": "N. cutaneus antebrachii medialis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "N. suprascapularis"
+   ],
+   "image": "images/plexus-topographie.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 13"
+  },
+  {
+   "id": "a3p-hintere-luecke-grenzen",
+   "type": "multiple",
+   "question": "Wodurch wird die **hintere Skalenuslücke** begrenzt?",
+   "options": [
+    {
+     "text": "M. scalenus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus medius",
+     "correct": true
+    },
+    {
+     "text": "Costa I",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "explain": "Er begrenzt die vordere Skalenuslücke."
+    },
+    {
+     "text": "Clavicula"
+    },
+    {
+     "text": "M. scalenus posterior"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-hintere-luecke-inhalt",
+   "type": "multiple",
+   "question": "Was zieht durch die **hintere Skalenuslücke**?",
+   "options": [
+    {
+     "text": "A. subclavia",
+     "correct": true
+    },
+    {
+     "text": "Fasern des Plexus brachialis",
+     "correct": true
+    },
+    {
+     "text": "V. subclavia",
+     "explain": "Sie zieht durch die vordere Skalenuslücke."
+    },
+    {
+     "text": "N. phrenicus"
+    },
+    {
+     "text": "V. jugularis interna"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-vordere-luecke-grenzen",
+   "type": "multiple",
+   "question": "Wodurch wird die **vordere Skalenuslücke** begrenzt?",
+   "options": [
+    {
+     "text": "M. scalenus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "Costa I",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "M. omohyoideus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-vordere-luecke-inhalt",
+   "type": "single",
+   "question": "Was zieht durch die **vordere Skalenuslücke**?",
+   "options": [
+    {
+     "text": "V. subclavia",
+     "correct": true
+    },
+    {
+     "text": "A. subclavia"
+    },
+    {
+     "text": "Plexus brachialis"
+    },
+    {
+     "text": "A. carotis communis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-luecken-trennung",
+   "type": "single",
+   "question": "Welcher Muskel trennt die V. subclavia von der A. subclavia und dem Plexus brachialis?",
+   "options": [
+    {
+     "text": "M. scalenus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    },
+    {
+     "text": "M. subclavius"
+    }
+   ],
+   "explanation": "Die Vene läuft vor, Arterie und Plexus laufen hinter dem M. scalenus anterior über die Costa I.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-halsrippe",
+   "type": "single",
+   "question": "Die Abbildung zeigt eine Halsrippe an C VII. Welche Strukturen kann sie in der hinteren Skalenuslücke einengen?",
+   "options": [
+    {
+     "text": "A. subclavia und Plexus brachialis",
+     "correct": true
+    },
+    {
+     "text": "V. subclavia und Ductus thoracicus"
+    },
+    {
+     "text": "A. carotis communis und N. vagus"
+    },
+    {
+     "text": "V. jugularis interna und N. phrenicus"
+    }
+   ],
+   "image": "images/skalenusluecke-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-schema-1",
+   "type": "image",
+   "question": "Skalenuslücke mit Halsrippe: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.9,
+     "y": 8.0,
+     "answer": "Halsrippe"
+    },
+    {
+     "n": 2,
+     "x": 64.3,
+     "y": 27.2,
+     "answer": "ligamentäre Verbindung zur Costa I"
+    },
+    {
+     "n": 3,
+     "x": 46.9,
+     "y": 59.8,
+     "answer": "A. subclavia"
+    },
+    {
+     "n": 4,
+     "x": 47.0,
+     "y": 83.9,
+     "answer": "Sternum"
+    },
+    {
+     "n": 5,
+     "x": 69.1,
+     "y": 94.4,
+     "answer": "Costa I"
+    }
+   ],
+   "distractors": [
+    "V. subclavia",
+    "M. scalenus medius",
+    "Ansatz der Mm. scaleni"
+   ],
+   "image": "images/skalenusluecke-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-schema-2",
+   "type": "image",
+   "question": "Skalenuslücke mit Halsrippe: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 6.3,
+     "y": 18.4,
+     "answer": "Ansatz der Mm. scaleni"
+    },
+    {
+     "n": 2,
+     "x": 46.8,
+     "y": 36.0,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 3,
+     "x": 86.8,
+     "y": 39.7,
+     "answer": "Halsrippe"
+    },
+    {
+     "n": 4,
+     "x": 47.0,
+     "y": 47.9,
+     "answer": "Plexus brachialis"
+    },
+    {
+     "n": 5,
+     "x": 86.8,
+     "y": 63.1,
+     "answer": "A. subclavia"
+    },
+    {
+     "n": 6,
+     "x": 14.0,
+     "y": 89.4,
+     "answer": "Cartilago costalis"
+    }
+   ],
+   "distractors": [
+    "V. subclavia",
+    "M. scalenus medius",
+    "C VII"
+   ],
+   "image": "images/skalenusluecke-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-schema-3",
+   "type": "image",
+   "question": "Skalenuslücke mit Halsrippe: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.0,
+     "y": 25.6,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 2,
+     "x": 23.4,
+     "y": 38.9,
+     "answer": "C VII"
+    },
+    {
+     "n": 3,
+     "x": 87.1,
+     "y": 50.4,
+     "answer": "Plexus brachialis"
+    },
+    {
+     "n": 4,
+     "x": 47.1,
+     "y": 71.1,
+     "answer": "Truncus brachiocephalicus"
+    },
+    {
+     "n": 5,
+     "x": 29.3,
+     "y": 94.2,
+     "answer": "Costa I"
+    }
+   ],
+   "distractors": [
+    "V. subclavia",
+    "M. scalenus medius",
+    "ligamentäre Verbindung zur Costa I"
+   ],
+   "image": "images/skalenusluecke-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-situs-1",
+   "type": "image",
+   "question": "Seitliche Halsregion und Achselregion: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.7,
+     "y": 6.0,
+     "answer": "Skalenuslücke"
+    },
+    {
+     "n": 2,
+     "x": 34.0,
+     "y": 14.6,
+     "answer": "A. axillaris"
+    },
+    {
+     "n": 3,
+     "x": 84.8,
+     "y": 31.5,
+     "answer": "A. cervicalis ascendens"
+    },
+    {
+     "n": 4,
+     "x": 85.1,
+     "y": 51.2,
+     "answer": "V. subclavia"
+    },
+    {
+     "n": 5,
+     "x": 12.1,
+     "y": 68.8,
+     "answer": "N. medianus"
+    },
+    {
+     "n": 6,
+     "x": 38.7,
+     "y": 93.8,
+     "answer": "A. subscapularis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "A. suprascapularis"
+   ],
+   "image": "images/skalenus-situs.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-situs-2",
+   "type": "image",
+   "question": "Seitliche Halsregion und Achselregion: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.4,
+     "y": 6.4,
+     "answer": "A. suprascapularis"
+    },
+    {
+     "n": 2,
+     "x": 84.1,
+     "y": 16.1,
+     "answer": "Mm. scaleni"
+    },
+    {
+     "n": 3,
+     "x": 85.1,
+     "y": 36.6,
+     "answer": "A. transversa cervicis"
+    },
+    {
+     "n": 4,
+     "x": 12.0,
+     "y": 52.7,
+     "answer": "N. musculocutaneus"
+    },
+    {
+     "n": 5,
+     "x": 84.9,
+     "y": 71.2,
+     "answer": "N. thoracicus longus"
+    },
+    {
+     "n": 6,
+     "x": 47.1,
+     "y": 94.0,
+     "answer": "A. thoracica lateralis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "V. jugularis interna"
+   ],
+   "image": "images/skalenus-situs.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-situs-3",
+   "type": "image",
+   "question": "Seitliche Halsregion und Achselregion: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 85.0,
+     "y": 7.8,
+     "answer": "V. jugularis interna"
+    },
+    {
+     "n": 2,
+     "x": 44.3,
+     "y": 19.8,
+     "answer": "M. trapezius"
+    },
+    {
+     "n": 3,
+     "x": 12.1,
+     "y": 40.3,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 4,
+     "x": 85.0,
+     "y": 56.1,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 5,
+     "x": 12.1,
+     "y": 74.2,
+     "answer": "N. ulnaris"
+    },
+    {
+     "n": 6,
+     "x": 57.8,
+     "y": 94.1,
+     "answer": "Nn. pectorales medialis und lateralis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "A. carotis communis"
+   ],
+   "image": "images/skalenus-situs.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-situs-4",
+   "type": "image",
+   "question": "Seitliche Halsregion und Achselregion: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 85.0,
+     "y": 12.3,
+     "answer": "A. carotis communis"
+    },
+    {
+     "n": 2,
+     "x": 84.7,
+     "y": 21.6,
+     "answer": "N. phrenicus"
+    },
+    {
+     "n": 3,
+     "x": 84.9,
+     "y": 41.3,
+     "answer": "V. jugularis externa"
+    },
+    {
+     "n": 4,
+     "x": 12.1,
+     "y": 60.6,
+     "answer": "M. pectoralis major (Schnittrand)"
+    },
+    {
+     "n": 5,
+     "x": 12.0,
+     "y": 79.6,
+     "answer": "A. und V. axillaris"
+    },
+    {
+     "n": 6,
+     "x": 23.0,
+     "y": 94.2,
+     "answer": "A. circumflexa scapulae"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "Plexus brachialis"
+   ],
+   "image": "images/skalenus-situs.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-situs-5",
+   "type": "image",
+   "question": "Seitliche Halsregion und Achselregion: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.4,
+     "y": 14.0,
+     "answer": "Plexus brachialis"
+    },
+    {
+     "n": 2,
+     "x": 29.6,
+     "y": 22.3,
+     "answer": "A. thoracoacromialis"
+    },
+    {
+     "n": 3,
+     "x": 85.2,
+     "y": 46.3,
+     "answer": "Truncus thyrocervicalis"
+    },
+    {
+     "n": 4,
+     "x": 85.1,
+     "y": 61.3,
+     "answer": "M. subclavius"
+    },
+    {
+     "n": 5,
+     "x": 85.5,
+     "y": 80.2,
+     "answer": "M. pectoralis major"
+    },
+    {
+     "n": 6,
+     "x": 31.5,
+     "y": 94.2,
+     "answer": "A. thoracodorsalis"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "M. omohyoideus"
+   ],
+   "image": "images/skalenus-situs.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-bild-skalenus-situs-6",
+   "type": "image",
+   "question": "Seitliche Halsregion und Achselregion: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.9,
+     "y": 14.1,
+     "answer": "M. omohyoideus"
+    },
+    {
+     "n": 2,
+     "x": 85.0,
+     "y": 26.9,
+     "answer": "A. thyroidea inferior"
+    },
+    {
+     "n": 3,
+     "x": 12.0,
+     "y": 47.1,
+     "answer": "V. cephalica"
+    },
+    {
+     "n": 4,
+     "x": 85.0,
+     "y": 66.3,
+     "answer": "A. thoracica superior"
+    },
+    {
+     "n": 5,
+     "x": 85.1,
+     "y": 87.2,
+     "answer": "M. pectoralis minor"
+    }
+   ],
+   "distractors": [
+    "N. accessorius",
+    "A. vertebralis",
+    "A. axillaris"
+   ],
+   "image": "images/skalenus-situs.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 14"
+  },
+  {
+   "id": "a3p-funktionen-liste",
+   "type": "multiple",
+   "question": "Welche Funktionen der oberen Extremität nennt die Folie?",
+   "options": [
+    {
+     "text": "Positionieren und Erreichen",
+     "correct": true
+    },
+    {
+     "text": "Greifen und Halten",
+     "correct": true
+    },
+    {
+     "text": "Manipulieren",
+     "correct": true
+    },
+    {
+     "text": "Kommunizieren",
+     "correct": true
+    },
+    {
+     "text": "Kraft ausüben",
+     "correct": true
+    },
+    {
+     "text": "Wahrnehmen und Erkunden",
+     "correct": true
+    },
+    {
+     "text": "Schützen und Abstützen",
+     "correct": true
+    },
+    {
+     "text": "Fortbewegung als Hauptfunktion"
+    },
+    {
+     "text": "Tragen des Körpergewichts im Stand"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 15"
+  },
+  {
+   "id": "a3p-funktionen-prinzip",
+   "type": "matching",
+   "question": "Ordne den Funktionen der oberen Extremität ihr funktionelles Prinzip zu.",
+   "pairs": [
+    {
+     "left": "Positionieren und Erreichen",
+     "right": "große Beweglichkeit der proximalen Gelenke"
+    },
+    {
+     "left": "Greifen und Halten",
+     "right": "kraftvolle Fingerflexion mit Daumenopposition und anpassungsfähigen Kontaktflächen"
+    },
+    {
+     "left": "Manipulieren",
+     "right": "Handgelenkstellung und differenzierte Beweglichkeit der Finger mit Feinabstimmung"
+    },
+    {
+     "left": "Kraft ausüben",
+     "right": "große Muskeln erzeugen Kraft, stabilisierte Gelenke übertragen sie"
+    },
+    {
+     "left": "Wahrnehmen und Erkunden",
+     "right": "hohe Rezeptordichte an den Fingern und differenzierte sensible Innervation"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 16"
+  },
+  {
+   "id": "a3p-schulterguertel-beweglich",
+   "type": "single",
+   "question": "Warum ist der Schultergürtel so beweglich?",
+   "options": [
+    {
+     "text": "Die Scapula ist über die Clavicula und das thorakoskapuläre Gleitlager beweglich mit dem Rumpf verbunden, statt fest in das Rumpfskelett eingebaut zu sein",
+     "correct": true
+    },
+    {
+     "text": "Die Scapula ist über eine Syndesmose fest mit den Costae verbunden"
+    },
+    {
+     "text": "Die Clavicula ist mit der Columna vertebralis gelenkig verbunden"
+    },
+    {
+     "text": "Der Humerus artikuliert direkt mit dem Sternum"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 16"
+  },
+  {
+   "id": "a3p-art-humeri-prinzip",
+   "type": "single",
+   "question": "Was kennzeichnet die Art. humeri funktionell?",
+   "options": [
+    {
+     "text": "Kugelgelenk mit großer Bewegungsfreiheit, relativ flacher Cavitas glenoidalis und umfangreicher muskulärer Stabilisierung",
+     "correct": true
+    },
+    {
+     "text": "Scharniergelenk mit knöcherner Führung"
+    },
+    {
+     "text": "Kugelgelenk mit tiefer Pfanne und straffer Bandführung"
+    },
+    {
+     "text": "Eigelenk mit zwei Freiheitsgraden"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 16"
+  },
+  {
+   "id": "a3p-art-cubiti-prinzip",
+   "type": "single",
+   "question": "Welchen Beitrag leisten Flexion und Extension in der Art. cubiti zum Positionieren der Hand?",
+   "options": [
+    {
+     "text": "Sie verändern den Abstand der Hand zum Körper",
+     "correct": true
+    },
+    {
+     "text": "Sie drehen die Hand um die Längsachse des Unterarms"
+    },
+    {
+     "text": "Sie heben den Arm über die Horizontale"
+    },
+    {
+     "text": "Sie stellen den Daumen den Fingern gegenüber"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 16"
+  },
+  {
+   "id": "a3p-greifen",
+   "type": "multiple",
+   "question": "Welche Strukturen ermöglichen stabile Kraft- und Präzisionsgriffe?",
+   "options": [
+    {
+     "text": "Opponierbarer Daumen",
+     "correct": true
+    },
+    {
+     "text": "Lange und kräftige Fingerflexoren aus dem Unterarm",
+     "correct": true
+    },
+    {
+     "text": "Sehnenscheiden und Ringbänder",
+     "correct": true
+    },
+    {
+     "text": "Handgewölbe und bewegliche Finger",
+     "correct": true
+    },
+    {
+     "text": "Fingerbeeren und palmare Haut",
+     "correct": true
+    },
+    {
+     "text": "Thorakoskapuläres Gleitlager"
+    },
+    {
+     "text": "Rotatorenmanschette"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 17"
+  },
+  {
+   "id": "a3p-ringbaender",
+   "type": "single",
+   "question": "Welche Aufgabe haben Sehnenscheiden und Ringbänder der Finger?",
+   "options": [
+    {
+     "text": "Sie führen die Beugesehnen eng am Fingerknochen und verhindern ihr Abheben beim Beugen",
+     "correct": true
+    },
+    {
+     "text": "Sie strecken die Finger"
+    },
+    {
+     "text": "Sie stellen den Daumen in Opposition"
+    },
+    {
+     "text": "Sie erhöhen die Reibung der Haut beim Greifen"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 17"
+  },
+  {
+   "id": "a3p-extrinsisch",
+   "type": "single",
+   "question": "Was sind extrinsische Fingermuskeln?",
+   "options": [
+    {
+     "text": "Muskeln, die im Unterarm liegen und über lange Sehnen auf die Finger wirken",
+     "correct": true
+    },
+    {
+     "text": "Muskeln, die vollständig in der Hand liegen"
+    },
+    {
+     "text": "Muskeln des Oberarms, die den Ellbogen beugen"
+    },
+    {
+     "text": "Muskeln des Schultergürtels"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 17"
+  },
+  {
+   "id": "a3p-pro-supination-gelenke",
+   "type": "single",
+   "question": "In welchen Gelenken finden Pronation und Supination statt?",
+   "options": [
+    {
+     "text": "Im proximalen und distalen Radioulnargelenk",
+     "correct": true
+    },
+    {
+     "text": "In der Art. humeroulnaris"
+    },
+    {
+     "text": "Im proximalen Handgelenk"
+    },
+    {
+     "text": "In der Art. humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 18"
+  },
+  {
+   "id": "a3p-dorsalaponeurose",
+   "type": "single",
+   "question": "Welche Aufgabe hat die Dorsalaponeurose der Finger?",
+   "options": [
+    {
+     "text": "Sie ermöglicht das koordinierte Zusammenwirken extrinsischer und intrinsischer Muskeln bei der Fingerextension",
+     "correct": true
+    },
+    {
+     "text": "Sie führt die Beugesehnen am Knochen"
+    },
+    {
+     "text": "Sie verteilt den Druck in der Handfläche"
+    },
+    {
+     "text": "Sie stabilisiert das distale Radioulnargelenk"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 18"
+  },
+  {
+   "id": "a3p-unabhaengige-finger",
+   "type": "single",
+   "question": "Welche Finger lassen sich besonders selektiv steuern?",
+   "options": [
+    {
+     "text": "Zeigefinger und Daumen",
+     "correct": true
+    },
+    {
+     "text": "Ringfinger und Kleinfinger"
+    },
+    {
+     "text": "Mittelfinger und Ringfinger"
+    },
+    {
+     "text": "Alle Finger gleich"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 18"
+  },
+  {
+   "id": "a3p-kraft",
+   "type": "multiple",
+   "question": "Welche Strukturen dienen dem Ausüben und Übertragen von Kraft?",
+   "options": [
+    {
+     "text": "Große proximale Muskelgruppen zwischen Rumpf, Schultergürtel und Oberarm",
+     "correct": true
+    },
+    {
+     "text": "Schultergürtel als Kraftübertragungssystem",
+     "correct": true
+    },
+    {
+     "text": "Kräftige Ellbogenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Rotatorenmanschette zur Stabilisierung",
+     "correct": true
+    },
+    {
+     "text": "Papillarleisten der Fingerbeeren"
+    },
+    {
+     "text": "Mechanorezeptoren der Haut"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 19"
+  },
+  {
+   "id": "a3p-hebelarme",
+   "type": "single",
+   "question": "Was bestimmen Muskelansätze und Gelenkachsen?",
+   "options": [
+    {
+     "text": "Die Kraft- und Geschwindigkeitsübersetzung",
+     "correct": true
+    },
+    {
+     "text": "Die Rezeptordichte der Haut"
+    },
+    {
+     "text": "Die Länge der Extremität"
+    },
+    {
+     "text": "Die Anzahl der Freiheitsgrade eines Gelenks"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 19"
+  },
+  {
+   "id": "a3p-wahrnehmen",
+   "type": "multiple",
+   "question": "Welche Merkmale ermöglichen die aktive haptische Exploration mit der Hand?",
+   "options": [
+    {
+     "text": "Unbehaarte Haut der Handinnenfläche und Fingerbeeren mit hoher Dichte an Mechanorezeptoren",
+     "correct": true
+    },
+    {
+     "text": "Kleine rezeptive Felder mit hoher räumlicher Auflösung",
+     "correct": true
+    },
+    {
+     "text": "Ausgeprägte kortikale Repräsentation",
+     "correct": true
+    },
+    {
+     "text": "Fingerbeeren und Papillarleisten",
+     "correct": true
+    },
+    {
+     "text": "Propriozeptoren",
+     "correct": true
+    },
+    {
+     "text": "Große rezeptive Felder mit geringer Auflösung"
+    },
+    {
+     "text": "Fehlende kortikale Repräsentation der Finger"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 20"
+  },
+  {
+   "id": "a3p-propriozeptoren-hand",
+   "type": "single",
+   "question": "Welche Informationen liefern die Propriozeptoren der oberen Extremität?",
+   "options": [
+    {
+     "text": "Stellung, Bewegung und Belastung",
+     "correct": true
+    },
+    {
+     "text": "Temperatur und Schmerz"
+    },
+    {
+     "text": "Reibung und Oberflächenstruktur"
+    },
+    {
+     "text": "Farbe und Form"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 20"
+  },
+  {
+   "id": "a3p-kommunizieren-daumen",
+   "type": "single",
+   "question": "Wofür ist der opponierbare Daumen beim Kommunizieren wesentlich?",
+   "options": [
+    {
+     "text": "Für das Halten und präzise Führen eines Schreibgeräts",
+     "correct": true
+    },
+    {
+     "text": "Für weit ausladende Gesten"
+    },
+    {
+     "text": "Für die Ausrichtung der Handflächen"
+    },
+    {
+     "text": "Für die Stabilisierung des Schultergelenks"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 20"
+  },
+  {
+   "id": "a3p-schuetzen",
+   "type": "multiple",
+   "question": "Welche Strukturen ermöglichen Schutzreaktionen und das Abfangen eines Sturzes?",
+   "options": [
+    {
+     "text": "Schnell beweglicher Schultergürtel",
+     "correct": true
+    },
+    {
+     "text": "Schulter- und Ellbogengelenk zum Abfedern äußerer Kräfte",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierende Muskulatur",
+     "correct": true
+    },
+    {
+     "text": "Handwurzel und Handfläche zur Kraftverteilung",
+     "correct": true
+    },
+    {
+     "text": "Palmarseitige Weichteile zur Druckverteilung",
+     "correct": true
+    },
+    {
+     "text": "Dorsalaponeurose der Finger"
+    },
+    {
+     "text": "Papillarleisten"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 21"
+  }
+ ]
+}
