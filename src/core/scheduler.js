@@ -29,6 +29,19 @@ export const DEFAULT_SETTINGS = Object.freeze({
   minNewPerDay: 10,
   maxNewPerDay: 200,
   newPerDayAfterExam: 20,
+  // "Learned" cards skip the pre-exam sweep. A Good/Easy review releases a card
+  // from the exam cap only if all of these hold:
+  // - at least `learnedMinStreak` successful (Good/Easy) reviews in a row in the
+  //   review phase, counting this one (Hard or Again reset the streak),
+  // - the normal (uncapped) next interval is at least `learnedMinInterval` days,
+  // - the predicted recall on exam day is at least `learnedRetention`. The
+  //   normal interval is treated as the point where recall drops to 90 %
+  //   (forgetting curve R(t) = 1 / (1 + t / (9 * interval))). 0.95 means the
+  //   interval must be about 2.1x the days left until the exam.
+  // The card then gets its normal interval and comes back after the exam.
+  learnedMinStreak: 3,
+  learnedMinInterval: 21, // days
+  learnedRetention: 0.95,
 });
 
 export function newCardState() {
@@ -42,6 +55,7 @@ export function newCardState() {
     lapses: 0,
     lastReview: null,
     lastRating: null,
+    streak: 0, // successful review-phase reviews in a row
   };
 }
 
@@ -78,6 +92,24 @@ export function daysUntilExam(now, examDate, s = DEFAULT_SETTINGS) {
   const today = new Date(studyDayStart(now, s));
   today.setHours(0, 0, 0, 0);
   return Math.round((exam - today.getTime()) / DAY);
+}
+
+/** Predicted recall after `elapsedDays` for a card whose interval is `intervalDays`. */
+export function predictedRecall(elapsedDays, intervalDays) {
+  if (elapsedDays <= 0) return 1;
+  if (!(intervalDays > 0)) return 0;
+  return 1 / (1 + elapsedDays / (9 * intervalDays));
+}
+
+/**
+ * Whether a review card has earned its normal interval past the exam instead
+ * of the exam cap (see the learned* settings).
+ */
+export function isLearnedForExam({ streak, interval }, daysLeft, s = DEFAULT_SETTINGS) {
+  if (daysLeft == null || daysLeft < 0) return false; // no cap to skip anyway
+  if ((streak ?? 0) < s.learnedMinStreak) return false;
+  if (interval < s.learnedMinInterval) return false;
+  return predictedRecall(daysLeft, interval) >= s.learnedRetention;
 }
 
 /**
@@ -174,6 +206,7 @@ export function review(state, rating, now, ctx = {}, settings = DEFAULT_SETTINGS
       status: 'relearning',
       step: 0,
       lapses: base.lapses + 1,
+      streak: 0,
       ease: clampEase(ease - 0.2, s),
       interval: 1,
       due: now + s.relearningSteps[0] * MINUTE,
@@ -186,6 +219,7 @@ export function review(state, rating, now, ctx = {}, settings = DEFAULT_SETTINGS
 
   let nextIvl;
   let nextEase = ease;
+  const streak = rating === RATING.HARD ? 0 : (state.streak ?? 0) + 1;
   if (rating === RATING.HARD) {
     nextIvl = hardIvl;
     nextEase = clampEase(ease - 0.15, s);
@@ -195,8 +229,10 @@ export function review(state, rating, now, ctx = {}, settings = DEFAULT_SETTINGS
     nextIvl = easyIvl;
     nextEase = clampEase(ease + 0.15, s);
   }
-  nextIvl = capForExam(Math.min(nextIvl, s.maxInterval), daysLeft, s);
-  return { ...base, ease: nextEase, interval: nextIvl, due: addStudyDays(now, nextIvl, s) };
+  nextIvl = Math.min(nextIvl, s.maxInterval);
+  const learned = rating !== RATING.HARD && isLearnedForExam({ streak, interval: nextIvl }, daysLeft, s);
+  if (!learned) nextIvl = capForExam(nextIvl, daysLeft, s);
+  return { ...base, ease: nextEase, interval: nextIvl, streak, due: addStudyDays(now, nextIvl, s) };
 }
 
 /** Preview the due time of each rating, for labels like "10 Min" / "3 T". */
