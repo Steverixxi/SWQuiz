@@ -1,0 +1,4949 @@
+{
+ "chapter": "ANG 2 – Leitungsbahnen der Rumpfwand",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2l-bild-arterien-ventral-1",
+   "type": "image",
+   "question": "Arterien des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.6,
+     "y": 12.8,
+     "answer": "A. carotis communis"
+    },
+    {
+     "n": 2,
+     "x": 61.1,
+     "y": 20.2,
+     "answer": "A. subclavia"
+    },
+    {
+     "n": 3,
+     "x": 74.8,
+     "y": 37.4,
+     "answer": "Aorta thoracica"
+    },
+    {
+     "n": 4,
+     "x": 78.0,
+     "y": 60.0,
+     "answer": "A. subcostalis"
+    },
+    {
+     "n": 5,
+     "x": 78.0,
+     "y": 74.7,
+     "answer": "A. iliolumbalis"
+    },
+    {
+     "n": 6,
+     "x": 11.2,
+     "y": 84.4,
+     "answer": "A. iliaca externa"
+    }
+   ],
+   "distractors": [
+    "A. thoracica interna sinistra",
+    "Truncus coeliacus",
+    "A. axillaris"
+   ],
+   "image": "images/arterien-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-arterien-ventral-2",
+   "type": "image",
+   "question": "Arterien des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.0,
+     "y": 14.5,
+     "answer": "A. axillaris"
+    },
+    {
+     "n": 2,
+     "x": 9.2,
+     "y": 22.0,
+     "answer": "A. thoracodorsalis"
+    },
+    {
+     "n": 3,
+     "x": 74.8,
+     "y": 42.0,
+     "answer": "Aorta abdominalis"
+    },
+    {
+     "n": 4,
+     "x": 11.2,
+     "y": 60.1,
+     "answer": "A. epigastrica superior"
+    },
+    {
+     "n": 5,
+     "x": 77.8,
+     "y": 77.9,
+     "answer": "A. iliaca interna"
+    },
+    {
+     "n": 6,
+     "x": 78.2,
+     "y": 88.9,
+     "answer": "A. circumflexa ilium superficialis"
+    }
+   ],
+   "distractors": [
+    "A. thoracica interna sinistra",
+    "Truncus coeliacus",
+    "A. thoracica superior"
+   ],
+   "image": "images/arterien-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-arterien-ventral-3",
+   "type": "image",
+   "question": "Arterien des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.3,
+     "y": 14.7,
+     "answer": "A. thoracica superior"
+    },
+    {
+     "n": 2,
+     "x": 74.7,
+     "y": 24.1,
+     "answer": "A. thoracica interna"
+    },
+    {
+     "n": 3,
+     "x": 11.1,
+     "y": 48.3,
+     "answer": "A. thoracica lateralis"
+    },
+    {
+     "n": 4,
+     "x": 11.1,
+     "y": 64.7,
+     "answer": "A. musculophrenica"
+    },
+    {
+     "n": 5,
+     "x": 11.2,
+     "y": 79.5,
+     "answer": "A. epigastrica inferior"
+    },
+    {
+     "n": 6,
+     "x": 11.2,
+     "y": 89.4,
+     "answer": "A. epigastrica superficialis"
+    }
+   ],
+   "distractors": [
+    "A. thoracica interna sinistra",
+    "Truncus coeliacus",
+    "A. vertebralis"
+   ],
+   "image": "images/arterien-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-arterien-ventral-4",
+   "type": "image",
+   "question": "Arterien des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.4,
+     "y": 17.3,
+     "answer": "A. vertebralis"
+    },
+    {
+     "n": 2,
+     "x": 74.4,
+     "y": 28.4,
+     "answer": "Arcus aortae"
+    },
+    {
+     "n": 3,
+     "x": 77.9,
+     "y": 49.5,
+     "answer": "Aa. intercostales posteriores VIII bis XI"
+    },
+    {
+     "n": 4,
+     "x": 78.0,
+     "y": 66.3,
+     "answer": "Aa. lumbales I bis IV"
+    },
+    {
+     "n": 5,
+     "x": 77.9,
+     "y": 81.1,
+     "answer": "A. sacralis lateralis"
+    },
+    {
+     "n": 6,
+     "x": 77.8,
+     "y": 94.0,
+     "answer": "A. femoralis"
+    }
+   ],
+   "distractors": [
+    "A. thoracica interna sinistra",
+    "Truncus coeliacus",
+    "A. thoracoacromialis"
+   ],
+   "image": "images/arterien-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-arterien-ventral-5",
+   "type": "image",
+   "question": "Arterien des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.8,
+     "y": 19.1,
+     "answer": "A. thoracoacromialis"
+    },
+    {
+     "n": 2,
+     "x": 74.3,
+     "y": 31.3,
+     "answer": "Aorta ascendens"
+    },
+    {
+     "n": 3,
+     "x": 11.2,
+     "y": 53.8,
+     "answer": "Rr. intercostales anteriores"
+    },
+    {
+     "n": 4,
+     "x": 11.2,
+     "y": 74.7,
+     "answer": "A. sacralis mediana"
+    },
+    {
+     "n": 5,
+     "x": 77.8,
+     "y": 84.3,
+     "answer": "A. circumflexa ilium profunda"
+    }
+   ],
+   "distractors": [
+    "A. thoracica interna sinistra",
+    "Truncus coeliacus",
+    "A. subclavia"
+   ],
+   "image": "images/arterien-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-arterien-lateral-1",
+   "type": "image",
+   "question": "Arterien des Rumpfs von lateral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.7,
+     "y": 5.2,
+     "answer": "A. vertebralis"
+    },
+    {
+     "n": 2,
+     "x": 19.4,
+     "y": 12.9,
+     "answer": "A. subclavia"
+    },
+    {
+     "n": 3,
+     "x": 81.9,
+     "y": 26.3,
+     "answer": "A. thoracica interna"
+    },
+    {
+     "n": 4,
+     "x": 16.6,
+     "y": 44.4,
+     "answer": "Aorta thoracica"
+    },
+    {
+     "n": 5,
+     "x": 19.6,
+     "y": 56.1,
+     "answer": "Aorta abdominalis"
+    },
+    {
+     "n": 6,
+     "x": 78.8,
+     "y": 79.4,
+     "answer": "A. epigastrica inferior"
+    }
+   ],
+   "distractors": [
+    "A. sacralis mediana",
+    "A. thoracica lateralis",
+    "Truncus costocervicalis"
+   ],
+   "image": "images/arterien-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-arterien-lateral-2",
+   "type": "image",
+   "question": "Arterien des Rumpfs von lateral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.6,
+     "y": 7.7,
+     "answer": "Truncus costocervicalis"
+    },
+    {
+     "n": 2,
+     "x": 71.2,
+     "y": 13.6,
+     "answer": "Truncus brachiocephalicus"
+    },
+    {
+     "n": 3,
+     "x": 82.1,
+     "y": 31.2,
+     "answer": "Aa. intercostales posteriores"
+    },
+    {
+     "n": 4,
+     "x": 82.3,
+     "y": 49.4,
+     "answer": "A. musculophrenica"
+    },
+    {
+     "n": 5,
+     "x": 19.6,
+     "y": 60.8,
+     "answer": "A. subcostalis"
+    },
+    {
+     "n": 6,
+     "x": 71.3,
+     "y": 84.5,
+     "answer": "A. iliaca externa"
+    }
+   ],
+   "distractors": [
+    "A. sacralis mediana",
+    "A. thoracica lateralis",
+    "A. carotis communis"
+   ],
+   "image": "images/arterien-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-arterien-lateral-3",
+   "type": "image",
+   "question": "Arterien des Rumpfs von lateral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.3,
+     "y": 8.2,
+     "answer": "A. carotis communis"
+    },
+    {
+     "n": 2,
+     "x": 74.6,
+     "y": 18.3,
+     "answer": "Arcus aortae"
+    },
+    {
+     "n": 3,
+     "x": 82.3,
+     "y": 37.7,
+     "answer": "Rr. intercostales anteriores"
+    },
+    {
+     "n": 4,
+     "x": 82.3,
+     "y": 54.8,
+     "answer": "A. epigastrica superior"
+    },
+    {
+     "n": 5,
+     "x": 82.1,
+     "y": 70.3,
+     "answer": "Aa. lumbales I bis IV"
+    },
+    {
+     "n": 6,
+     "x": 70.6,
+     "y": 93.7,
+     "answer": "A. femoralis"
+    }
+   ],
+   "distractors": [
+    "A. sacralis mediana",
+    "A. thoracica lateralis",
+    "A. subclavia"
+   ],
+   "image": "images/arterien-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-bild-venen-ventral-1",
+   "type": "image",
+   "question": "Venen des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.3,
+     "y": 5.1,
+     "answer": "V. jugularis interna"
+    },
+    {
+     "n": 2,
+     "x": 75.6,
+     "y": 14.9,
+     "answer": "V. brachiocephalica sinistra"
+    },
+    {
+     "n": 3,
+     "x": 18.8,
+     "y": 34.2,
+     "answer": "Vv. intercostales posteriores"
+    },
+    {
+     "n": 4,
+     "x": 75.6,
+     "y": 61.0,
+     "answer": "V. lumbalis ascendens"
+    },
+    {
+     "n": 5,
+     "x": 75.4,
+     "y": 79.0,
+     "answer": "V. iliaca externa"
+    },
+    {
+     "n": 6,
+     "x": 18.5,
+     "y": 90.3,
+     "answer": "V. femoralis"
+    }
+   ],
+   "distractors": [
+    "V. thoracoepigastrica",
+    "V. portae hepatis",
+    "V. intercostalis suprema"
+   ],
+   "image": "images/venen-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-bild-venen-ventral-2",
+   "type": "image",
+   "question": "Venen des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.3,
+     "y": 6.0,
+     "answer": "V. intercostalis suprema"
+    },
+    {
+     "n": 2,
+     "x": 75.9,
+     "y": 20.8,
+     "answer": "V. intercostalis superior dextra"
+    },
+    {
+     "n": 3,
+     "x": 75.4,
+     "y": 38.1,
+     "answer": "V. hemiazygos"
+    },
+    {
+     "n": 4,
+     "x": 75.7,
+     "y": 68.4,
+     "answer": "V. iliolumbalis"
+    },
+    {
+     "n": 5,
+     "x": 18.6,
+     "y": 79.1,
+     "answer": "Vv. sacrales laterales"
+    },
+    {
+     "n": 6,
+     "x": 75.9,
+     "y": 93.2,
+     "answer": "V. circumflexa ilium superficialis"
+    }
+   ],
+   "distractors": [
+    "V. thoracoepigastrica",
+    "V. portae hepatis",
+    "V. subclavia"
+   ],
+   "image": "images/venen-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-bild-venen-ventral-3",
+   "type": "image",
+   "question": "Venen des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 75.6,
+     "y": 11.2,
+     "answer": "V. subclavia"
+    },
+    {
+     "n": 2,
+     "x": 18.8,
+     "y": 22.7,
+     "answer": "V. cava superior"
+    },
+    {
+     "n": 3,
+     "x": 18.9,
+     "y": 49.9,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 4,
+     "x": 75.7,
+     "y": 71.8,
+     "answer": "V. iliaca communis"
+    },
+    {
+     "n": 5,
+     "x": 75.7,
+     "y": 83.4,
+     "answer": "V. circumflexa ilium profunda"
+    },
+    {
+     "n": 6,
+     "x": 18.6,
+     "y": 93.8,
+     "answer": "Vv. pudendae externae"
+    }
+   ],
+   "distractors": [
+    "V. thoracoepigastrica",
+    "V. portae hepatis",
+    "V. brachiocephalica dextra"
+   ],
+   "image": "images/venen-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-bild-venen-ventral-4",
+   "type": "image",
+   "question": "Venen des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.8,
+     "y": 11.3,
+     "answer": "V. subclavia"
+    },
+    {
+     "n": 2,
+     "x": 75.4,
+     "y": 26.5,
+     "answer": "V. hemiazygos accessoria"
+    },
+    {
+     "n": 3,
+     "x": 75.7,
+     "y": 55.3,
+     "answer": "V. subcostalis"
+    },
+    {
+     "n": 4,
+     "x": 18.5,
+     "y": 73.5,
+     "answer": "V. sacralis mediana"
+    },
+    {
+     "n": 5,
+     "x": 18.8,
+     "y": 85.1,
+     "answer": "V. epigastrica inferior"
+    }
+   ],
+   "distractors": [
+    "V. thoracoepigastrica",
+    "V. portae hepatis",
+    "V. brachiocephalica sinistra"
+   ],
+   "image": "images/venen-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-bild-venen-ventral-5",
+   "type": "image",
+   "question": "Venen des Rumpfs von ventral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.3,
+     "y": 14.9,
+     "answer": "V. brachiocephalica dextra"
+    },
+    {
+     "n": 2,
+     "x": 74.9,
+     "y": 32.4,
+     "answer": "V. azygos"
+    },
+    {
+     "n": 3,
+     "x": 18.6,
+     "y": 60.8,
+     "answer": "Vv. lumbales I bis IV"
+    },
+    {
+     "n": 4,
+     "x": 75.9,
+     "y": 75.4,
+     "answer": "V. iliaca interna"
+    },
+    {
+     "n": 5,
+     "x": 75.6,
+     "y": 89.6,
+     "answer": "V. epigastrica superficialis"
+    }
+   ],
+   "distractors": [
+    "V. thoracoepigastrica",
+    "V. portae hepatis",
+    "V. intercostalis superior dextra"
+   ],
+   "image": "images/venen-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-bild-venen-lateral-1",
+   "type": "image",
+   "question": "Venen des Rumpfs von lateral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.0,
+     "y": 5.3,
+     "answer": "V. jugularis interna"
+    },
+    {
+     "n": 2,
+     "x": 59.4,
+     "y": 18.0,
+     "answer": "V. azygos"
+    },
+    {
+     "n": 3,
+     "x": 59.7,
+     "y": 30.5,
+     "answer": "Vv. intercostales posteriores"
+    },
+    {
+     "n": 4,
+     "x": 59.6,
+     "y": 48.5,
+     "answer": "V. musculophrenica"
+    },
+    {
+     "n": 5,
+     "x": 59.1,
+     "y": 67.9,
+     "answer": "Vv. lumbales"
+    },
+    {
+     "n": 6,
+     "x": 49.7,
+     "y": 91.3,
+     "answer": "V. femoralis"
+    }
+   ],
+   "distractors": [
+    "V. hemiazygos",
+    "V. lumbalis ascendens",
+    "V. subclavia"
+   ],
+   "image": "images/venen-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-bild-venen-lateral-2",
+   "type": "image",
+   "question": "Venen des Rumpfs von lateral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 42.8,
+     "y": 10.4,
+     "answer": "V. subclavia"
+    },
+    {
+     "n": 2,
+     "x": 59.2,
+     "y": 20.8,
+     "answer": "V. cava superior"
+    },
+    {
+     "n": 3,
+     "x": 59.6,
+     "y": 37.3,
+     "answer": "Vv. intercostales anteriores"
+    },
+    {
+     "n": 4,
+     "x": 59.6,
+     "y": 55.0,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 5,
+     "x": 55.2,
+     "y": 77.2,
+     "answer": "V. epigastrica inferior"
+    }
+   ],
+   "distractors": [
+    "V. hemiazygos",
+    "V. lumbalis ascendens",
+    "V. brachiocephalica"
+   ],
+   "image": "images/venen-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-bild-venen-lateral-3",
+   "type": "image",
+   "question": "Venen des Rumpfs von lateral: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.1,
+     "y": 13.4,
+     "answer": "V. brachiocephalica"
+    },
+    {
+     "n": 2,
+     "x": 59.4,
+     "y": 26.0,
+     "answer": "V. thoracica interna"
+    },
+    {
+     "n": 3,
+     "x": 59.6,
+     "y": 43.7,
+     "answer": "V. epigastrica superior"
+    },
+    {
+     "n": 4,
+     "x": 59.7,
+     "y": 60.9,
+     "answer": "V. subcostalis"
+    },
+    {
+     "n": 5,
+     "x": 49.9,
+     "y": 82.3,
+     "answer": "V. iliaca externa"
+    }
+   ],
+   "distractors": [
+    "V. hemiazygos",
+    "V. lumbalis ascendens",
+    "V. azygos"
+   ],
+   "image": "images/venen-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-icr-lage",
+   "type": "single",
+   "question": "Zwischen welchen Muskeln liegt das Gefäßnervenbündel des Interkostalraums?",
+   "options": [
+    {
+     "text": "Zwischen M. intercostalis internus und M. intercostalis intimus",
+     "correct": true
+    },
+    {
+     "text": "Zwischen M. intercostalis externus und M. intercostalis internus"
+    },
+    {
+     "text": "Zwischen M. intercostalis intimus und Fascia endothoracica"
+    },
+    {
+     "text": "Zwischen M. intercostalis externus und M. serratus anterior"
+    }
+   ],
+   "image": "images/icr-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-icr-van",
+   "type": "order",
+   "question": "Ordne die Leitungsbahnen im Sulcus costae von kranial nach kaudal.",
+   "items": [
+    "V. intercostalis",
+    "A. intercostalis",
+    "N. intercostalis"
+   ],
+   "explanation": "Merkwort **VAN**: Vene, Arterie, Nerv. Der Nerv liegt am tiefsten und ist am wenigsten durch die Costa geschützt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-icr-sulcus",
+   "type": "single",
+   "question": "Wo verläuft das interkostale Gefäßnervenbündel?",
+   "options": [
+    {
+     "text": "Im Sulcus costae am Unterrand der kranialen Costa",
+     "correct": true
+    },
+    {
+     "text": "Am Oberrand der kaudalen Costa"
+    },
+    {
+     "text": "In der Mitte des Interkostalraums"
+    },
+    {
+     "text": "An der Außenfläche der Costa"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-icr-punktion",
+   "type": "single",
+   "question": "An welcher Stelle wird eine Interkostalpunktion durchgeführt?",
+   "options": [
+    {
+     "text": "Am Oberrand einer Costa",
+     "correct": true
+    },
+    {
+     "text": "Am Unterrand einer Costa"
+    },
+    {
+     "text": "Genau in der Mitte des Interkostalraums"
+    },
+    {
+     "text": "Durch den Rippenknorpel"
+    }
+   ],
+   "image": "images/icr-punktion.jpg",
+   "explanation": "Das Gefäßnervenbündel läuft im Sulcus costae am Unterrand der kranialen Costa. Am Oberrand der kaudalen Costa wird es geschont.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-icr-kollateralen",
+   "type": "single",
+   "question": "Welche Leitungsbahnen können am Oberrand der kaudalen Costa verlaufen?",
+   "options": [
+    {
+     "text": "Ein Bündel aus Kollateralen der Interkostalgefäße und des Nervs",
+     "correct": true
+    },
+    {
+     "text": "Der Hauptstamm des N. intercostalis"
+    },
+    {
+     "text": "Die V. azygos"
+    },
+    {
+     "text": "Der Ductus thoracicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-icr-herkunft",
+   "type": "matching",
+   "question": "Ordne den Leitungsbahnen des Interkostalraums ihre Verbindung zu.",
+   "pairs": [
+    {
+     "left": "V. intercostalis",
+     "right": "Abfluss in V. azygos/V. hemiazygos und in V. thoracica interna"
+    },
+    {
+     "left": "A. intercostalis",
+     "right": "Zufluss aus Aorta und aus A. thoracica interna"
+    },
+    {
+     "left": "N. intercostalis",
+     "right": "thorakaler R. ventralis eines N. spinalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-icr-lymphe",
+   "type": "single",
+   "question": "Welche Lymphgefäße verlaufen parallel zum interkostalen Gefäßnervenbündel?",
+   "options": [
+    {
+     "text": "Vasa lymphatica intercostalia",
+     "correct": true
+    },
+    {
+     "text": "Trunci intestinales"
+    },
+    {
+     "text": "Truncus subclavius"
+    },
+    {
+     "text": "Vasa lymphatica parasternalia"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-n-intercostalis-def",
+   "type": "single",
+   "question": "Was sind die Nn. intercostales?",
+   "options": [
+    {
+     "text": "Die thorakalen Rr. ventrales der Nn. spinales",
+     "correct": true
+    },
+    {
+     "text": "Die thorakalen Rr. dorsales der Nn. spinales"
+    },
+    {
+     "text": "Äste des Plexus brachialis"
+    },
+    {
+     "text": "Äste des Truncus sympathicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-bild-icr-block-1",
+   "type": "image",
+   "question": "Interkostalraum mit Punktionsnadel: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 42.1,
+     "y": 3.2,
+     "answer": "Cavitas pleuralis"
+    },
+    {
+     "n": 2,
+     "x": 51.4,
+     "y": 12.1,
+     "answer": "Pulmo"
+    },
+    {
+     "n": 3,
+     "x": 25.1,
+     "y": 22.3,
+     "answer": "Fascia endothoracica"
+    },
+    {
+     "n": 4,
+     "x": 46.0,
+     "y": 85.0,
+     "answer": "M. intercostalis internus"
+    },
+    {
+     "n": 5,
+     "x": 75.8,
+     "y": 92.5,
+     "answer": "Rr. collaterales"
+    }
+   ],
+   "distractors": [
+    "Fascia thoracolumbalis",
+    "Peritoneum parietale",
+    "Pleura visceralis"
+   ],
+   "image": "images/icr-block.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-bild-icr-block-2",
+   "type": "image",
+   "question": "Interkostalraum mit Punktionsnadel: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.3,
+     "y": 7.7,
+     "answer": "Pleura visceralis"
+    },
+    {
+     "n": 2,
+     "x": 67.0,
+     "y": 14.6,
+     "answer": "N., A. und V. intercostalis"
+    },
+    {
+     "n": 3,
+     "x": 10.9,
+     "y": 64.0,
+     "answer": "Subcutis"
+    },
+    {
+     "n": 4,
+     "x": 75.4,
+     "y": 85.1,
+     "answer": "M. intercostalis intimus"
+    },
+    {
+     "n": 5,
+     "x": 20.5,
+     "y": 92.8,
+     "answer": "M. intercostalis externus"
+    }
+   ],
+   "distractors": [
+    "Fascia thoracolumbalis",
+    "Peritoneum parietale",
+    "M. serratus anterior"
+   ],
+   "image": "images/icr-block.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-bild-icr-block-3",
+   "type": "image",
+   "question": "Interkostalraum mit Punktionsnadel: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.0,
+     "y": 8.8,
+     "answer": "M. serratus anterior"
+    },
+    {
+     "n": 2,
+     "x": 28.5,
+     "y": 17.1,
+     "answer": "Pleura parietalis"
+    },
+    {
+     "n": 3,
+     "x": 9.3,
+     "y": 71.3,
+     "answer": "Dermis"
+    },
+    {
+     "n": 4,
+     "x": 66.5,
+     "y": 89.1,
+     "answer": "Costa"
+    }
+   ],
+   "distractors": [
+    "Fascia thoracolumbalis",
+    "Peritoneum parietale",
+    "Pulmo"
+   ],
+   "image": "images/icr-block.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-bild-icr-schnitt-1",
+   "type": "image",
+   "question": "Schnitt durch die Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.7,
+     "y": 4.6,
+     "answer": "Costa"
+    },
+    {
+     "n": 2,
+     "x": 63.3,
+     "y": 18.8,
+     "answer": "Pleura parietalis, Pars costalis"
+    },
+    {
+     "n": 3,
+     "x": 63.6,
+     "y": 36.9,
+     "answer": "Sulcus costae"
+    },
+    {
+     "n": 4,
+     "x": 63.6,
+     "y": 55.7,
+     "answer": "M. intercostalis internus"
+    },
+    {
+     "n": 5,
+     "x": 63.3,
+     "y": 74.3,
+     "answer": "Fascia phrenicopleuralis"
+    },
+    {
+     "n": 6,
+     "x": 29.0,
+     "y": 93.7,
+     "answer": "Recessus costodiaphragmaticus"
+    }
+   ],
+   "distractors": [
+    "Peritoneum parietale",
+    "Recessus costomediastinalis",
+    "Pulmo"
+   ],
+   "image": "images/icr-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-bild-icr-schnitt-2",
+   "type": "image",
+   "question": "Schnitt durch die Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 39.0,
+     "y": 4.6,
+     "answer": "Pulmo"
+    },
+    {
+     "n": 2,
+     "x": 63.2,
+     "y": 25.8,
+     "answer": "Fascia endothoracica"
+    },
+    {
+     "n": 3,
+     "x": 63.5,
+     "y": 41.6,
+     "answer": "V., A. und N. intercostalis"
+    },
+    {
+     "n": 4,
+     "x": 63.5,
+     "y": 62.6,
+     "answer": "M. intercostalis intimus"
+    },
+    {
+     "n": 5,
+     "x": 63.6,
+     "y": 81.3,
+     "answer": "Pleura parietalis, Pars diaphragmatica"
+    }
+   ],
+   "distractors": [
+    "Peritoneum parietale",
+    "Recessus costomediastinalis",
+    "Pleura visceralis"
+   ],
+   "image": "images/icr-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-bild-icr-schnitt-3",
+   "type": "image",
+   "question": "Schnitt durch die Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 63.7,
+     "y": 11.6,
+     "answer": "Pleura visceralis"
+    },
+    {
+     "n": 2,
+     "x": 63.7,
+     "y": 32.5,
+     "answer": "Cavitas pleuralis"
+    },
+    {
+     "n": 3,
+     "x": 63.7,
+     "y": 48.8,
+     "answer": "M. intercostalis externus"
+    },
+    {
+     "n": 4,
+     "x": 63.6,
+     "y": 69.6,
+     "answer": "Diaphragma"
+    },
+    {
+     "n": 5,
+     "x": 49.6,
+     "y": 93.4,
+     "answer": "Hepar"
+    }
+   ],
+   "distractors": [
+    "Peritoneum parietale",
+    "Recessus costomediastinalis",
+    "Pleura parietalis, Pars costalis"
+   ],
+   "image": "images/icr-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
+  },
+  {
+   "id": "a2l-aip-anzahl",
+   "type": "single",
+   "question": "Wie viele Aa. intercostales posteriores gibt es, und wie heißt die 12. segmentale Arterie?",
+   "options": [
+    {
+     "text": "I bis XI, die XII. ist die A. subcostalis",
+     "correct": true
+    },
+    {
+     "text": "I bis XII, die XII. ist die A. lumbalis I"
+    },
+    {
+     "text": "I bis IX, danach folgen Aa. lumbales"
+    },
+    {
+     "text": "I bis VI, danach folgt die A. musculophrenica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-aip-herkunft",
+   "type": "matching",
+   "question": "Woher stammen die Aa. intercostales posteriores?",
+   "pairs": [
+    {
+     "left": "Aa. intercostales posteriores I und II",
+     "right": "A. intercostalis suprema"
+    },
+    {
+     "left": "Aa. intercostales posteriores III bis XI",
+     "right": "Aorta thoracica"
+    }
+   ],
+   "distractors": [
+    "A. thoracica interna",
+    "A. axillaris"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-suprema-kette",
+   "type": "order",
+   "question": "Ordne den Ursprungsweg der A. intercostalis suprema von zentral nach peripher.",
+   "items": [
+    "A. subclavia",
+    "Truncus costocervicalis",
+    "A. intercostalis suprema",
+    "Aa. intercostales posteriores I und II"
+   ],
+   "image": "images/a-subclavia-aeste.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-aip-rr-dorsales",
+   "type": "single",
+   "question": "Was versorgen die Rr. dorsales der Aa. intercostales posteriores?",
+   "options": [
+    {
+     "text": "Das Gebiet rund um die Columna vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Die Mamma"
+    },
+    {
+     "text": "Das Sternum"
+    },
+    {
+     "text": "Das Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-aip-anastomosen",
+   "type": "matching",
+   "question": "Mit welchen Ästen anastomosieren die Aa. intercostales posteriores ventral?",
+   "pairs": [
+    {
+     "left": "Interkostalräume I bis VI",
+     "right": "Rr. intercostales anteriores der A. thoracica interna"
+    },
+    {
+     "left": "Interkostalräume VII bis IX",
+     "right": "Rr. intercostales der A. musculophrenica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-ria-herkunft",
+   "type": "single",
+   "question": "Woher stammen die Rr. intercostales anteriores (I bis VI)?",
+   "options": [
+    {
+     "text": "Aus der A. thoracica interna",
+     "correct": true
+    },
+    {
+     "text": "Aus der Aorta thoracica"
+    },
+    {
+     "text": "Aus der A. thoracica lateralis"
+    },
+    {
+     "text": "Aus der A. intercostalis suprema"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-thoracica-interna-herkunft",
+   "type": "single",
+   "question": "Aus welcher Arterie entspringt die A. thoracica interna?",
+   "options": [
+    {
+     "text": "A. subclavia",
+     "correct": true
+    },
+    {
+     "text": "A. axillaris"
+    },
+    {
+     "text": "Aorta thoracica"
+    },
+    {
+     "text": "Truncus brachiocephalicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-ria-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Rr. intercostales anteriores?",
+   "options": [
+    {
+     "text": "Am Unterrand der Costa nach dorsal, wo sie mit den Aa. intercostales posteriores anastomosieren",
+     "correct": true
+    },
+    {
+     "text": "Am Oberrand der Costa nach ventral"
+    },
+    {
+     "text": "Senkrecht hinter dem Sternum nach kaudal"
+    },
+    {
+     "text": "Durch das Diaphragma in die Bauchwand"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-aa-intercostales-versorgung",
+   "type": "single",
+   "question": "Welches Gebiet versorgen die Aa. intercostales?",
+   "options": [
+    {
+     "text": "Die hintere, seitliche und vordere Thoraxwand",
+     "correct": true
+    },
+    {
+     "text": "Nur die hintere Thoraxwand"
+    },
+    {
+     "text": "Nur die Haut über dem Sternum"
+    },
+    {
+     "text": "Die hintere und seitliche Bauchwand"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-aa-lumbales",
+   "type": "matching",
+   "question": "Ordne für die **Aa. lumbales** zu.",
+   "pairs": [
+    {
+     "left": "Anzahl",
+     "right": "I bis IV"
+    },
+    {
+     "left": "Ursprung",
+     "right": "Aorta abdominalis"
+    },
+    {
+     "left": "Verlauf",
+     "right": "nach dorsolateral, dann zwischen M. transversus abdominis und M. obliquus internus abdominis"
+    },
+    {
+     "left": "Versorgungsgebiet",
+     "right": "hintere und seitliche Bauchwand"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-lumbales-schicht",
+   "type": "single",
+   "question": "Zwischen welchen Bauchmuskeln verlaufen die Aa. und Vv. lumbales?",
+   "options": [
+    {
+     "text": "Zwischen M. transversus abdominis und M. obliquus internus abdominis",
+     "correct": true
+    },
+    {
+     "text": "Zwischen M. obliquus externus und M. obliquus internus abdominis"
+    },
+    {
+     "text": "Zwischen M. transversus abdominis und Fascia transversalis"
+    },
+    {
+     "text": "Innerhalb der Vagina musculi recti abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-segmentale-arterien",
+   "type": "multiple",
+   "question": "Welche Arterien der Rumpfwand sind segmental angeordnet?",
+   "options": [
+    {
+     "text": "Aa. intercostales posteriores",
+     "correct": true
+    },
+    {
+     "text": "A. subcostalis",
+     "correct": true
+    },
+    {
+     "text": "Aa. lumbales",
+     "correct": true
+    },
+    {
+     "text": "A. epigastrica inferior"
+    },
+    {
+     "text": "A. thoracica lateralis"
+    },
+    {
+     "text": "A. thoracoacromialis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-bild-aip-verlauf-1",
+   "type": "image",
+   "question": "Verlauf der Interkostalarterien: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.9,
+     "y": 6.6,
+     "answer": "R. dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 76.4,
+     "y": 28.1,
+     "answer": "R. cutaneus lateralis"
+    },
+    {
+     "n": 3,
+     "x": 34.8,
+     "y": 44.5,
+     "answer": "Aorta thoracica"
+    },
+    {
+     "n": 4,
+     "x": 16.3,
+     "y": 53.5,
+     "answer": "Aa. intercostales posteriores"
+    },
+    {
+     "n": 5,
+     "x": 76.4,
+     "y": 55.0,
+     "answer": "Rr. mammarii laterales"
+    },
+    {
+     "n": 6,
+     "x": 18.4,
+     "y": 71.4,
+     "answer": "Rr. sternales"
+    }
+   ],
+   "distractors": [
+    "A. thoracica lateralis",
+    "A. musculophrenica",
+    "R. collateralis"
+   ],
+   "image": "images/aa-intercostales-verlauf.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-bild-aip-verlauf-2",
+   "type": "image",
+   "question": "Verlauf der Interkostalarterien: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.0,
+     "y": 15.8,
+     "answer": "Aa. intercostales posteriores"
+    },
+    {
+     "n": 2,
+     "x": 76.4,
+     "y": 38.5,
+     "answer": "R. collateralis"
+    },
+    {
+     "n": 3,
+     "x": 76.3,
+     "y": 65.7,
+     "answer": "Rr. intercostales anteriores"
+    },
+    {
+     "n": 4,
+     "x": 76.3,
+     "y": 78.3,
+     "answer": "Rr. mammarii mediales"
+    },
+    {
+     "n": 5,
+     "x": 18.4,
+     "y": 82.1,
+     "answer": "A. thoracica interna"
+    },
+    {
+     "n": 6,
+     "x": 37.7,
+     "y": 95.2,
+     "answer": "Rr. perforantes"
+    }
+   ],
+   "distractors": [
+    "A. thoracica lateralis",
+    "A. musculophrenica",
+    "R. cutaneus lateralis"
+   ],
+   "image": "images/aa-intercostales-verlauf.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-bild-aip-quer-1",
+   "type": "image",
+   "question": "Äste einer A. intercostalis posterior im Querschnitt: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.0,
+     "y": 13.7,
+     "answer": "R. cutaneus medialis"
+    },
+    {
+     "n": 2,
+     "x": 47.0,
+     "y": 14.3,
+     "answer": "Aa. intercostales posteriores"
+    },
+    {
+     "n": 3,
+     "x": 13.2,
+     "y": 60.0,
+     "answer": "R. spinalis"
+    },
+    {
+     "n": 4,
+     "x": 16.9,
+     "y": 70.7,
+     "answer": "A. radicularis anterior"
+    }
+   ],
+   "distractors": [
+    "R. collateralis",
+    "A. thoracica interna",
+    "A. radicularis posterior"
+   ],
+   "image": "images/aa-intercostales-quer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-bild-aip-quer-2",
+   "type": "image",
+   "question": "Äste einer A. intercostalis posterior im Querschnitt: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.6,
+     "y": 14.3,
+     "answer": "A. radicularis posterior"
+    },
+    {
+     "n": 2,
+     "x": 80.1,
+     "y": 42.6,
+     "answer": "R. cutaneus lateralis"
+    },
+    {
+     "n": 3,
+     "x": 71.8,
+     "y": 64.9,
+     "answer": "R. dorsalis"
+    },
+    {
+     "n": 4,
+     "x": 65.4,
+     "y": 83.9,
+     "answer": "Aorta thoracica"
+    }
+   ],
+   "distractors": [
+    "R. collateralis",
+    "A. thoracica interna",
+    "Aa. intercostales posteriores"
+   ],
+   "image": "images/aa-intercostales-quer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-bild-subclavia-1",
+   "type": "image",
+   "question": "Äste der A. subclavia zur oberen Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 37.2,
+     "y": 12.7,
+     "answer": "Truncus thyrocervicalis"
+    },
+    {
+     "n": 2,
+     "x": 75.9,
+     "y": 32.5,
+     "answer": "A. vertebralis"
+    },
+    {
+     "n": 3,
+     "x": 24.6,
+     "y": 50.4,
+     "answer": "A. subclavia"
+    },
+    {
+     "n": 4,
+     "x": 75.9,
+     "y": 69.3,
+     "answer": "A. intercostalis posterior I"
+    },
+    {
+     "n": 5,
+     "x": 75.8,
+     "y": 84.3,
+     "answer": "A. thoracica interna"
+    }
+   ],
+   "distractors": [
+    "A. axillaris",
+    "A. thoracica superior",
+    "A. cervicalis profunda"
+   ],
+   "image": "images/a-subclavia-aeste.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-bild-subclavia-2",
+   "type": "image",
+   "question": "Äste der A. subclavia zur oberen Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 75.6,
+     "y": 18.1,
+     "answer": "A. cervicalis profunda"
+    },
+    {
+     "n": 2,
+     "x": 24.6,
+     "y": 37.9,
+     "answer": "Truncus costocervicalis"
+    },
+    {
+     "n": 3,
+     "x": 75.9,
+     "y": 55.9,
+     "answer": "Truncus brachiocephalicus"
+    },
+    {
+     "n": 4,
+     "x": 24.7,
+     "y": 69.9,
+     "answer": "A. intercostalis posterior II"
+    }
+   ],
+   "distractors": [
+    "A. axillaris",
+    "A. thoracica superior",
+    "A. intercostalis suprema"
+   ],
+   "image": "images/a-subclavia-aeste.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-bild-subclavia-3",
+   "type": "image",
+   "question": "Äste der A. subclavia zur oberen Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.4,
+     "y": 25.3,
+     "answer": "A. intercostalis suprema"
+    },
+    {
+     "n": 2,
+     "x": 75.5,
+     "y": 41.4,
+     "answer": "A. carotis communis"
+    },
+    {
+     "n": 3,
+     "x": 24.8,
+     "y": 60.9,
+     "answer": "Costa I"
+    },
+    {
+     "n": 4,
+     "x": 24.7,
+     "y": 84.3,
+     "answer": "A. intercostalis anterior II"
+    }
+   ],
+   "distractors": [
+    "A. axillaris",
+    "A. thoracica superior",
+    "A. vertebralis"
+   ],
+   "image": "images/a-subclavia-aeste.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 101"
+  },
+  {
+   "id": "a2l-art-vordere-herkunft-1",
+   "type": "matching",
+   "question": "Vordere Rumpfwand: Ordne den Arterien ihr Ursprungsgefäß zu.",
+   "pairs": [
+    {
+     "left": "A. epigastrica superior",
+     "right": "A. thoracica interna"
+    },
+    {
+     "left": "A. epigastrica inferior",
+     "right": "A. iliaca externa"
+    },
+    {
+     "left": "A. epigastrica superficialis",
+     "right": "A. femoralis"
+    },
+    {
+     "left": "A. thoracoacromialis",
+     "right": "A. axillaris"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-art-vordere-herkunft-2",
+   "type": "matching",
+   "question": "Ordne den Arterien ihr Ursprungsgefäß zu.",
+   "pairs": [
+    {
+     "left": "A. circumflexa ilium profunda",
+     "right": "A. iliaca externa"
+    },
+    {
+     "left": "A. circumflexa ilium superficialis",
+     "right": "A. femoralis"
+    },
+    {
+     "left": "A. musculophrenica",
+     "right": "A. thoracica interna"
+    },
+    {
+     "left": "A. sacralis mediana",
+     "right": "Aorta abdominalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-thoracica-interna-aeste",
+   "type": "multiple",
+   "question": "Welche Äste gibt die A. thoracica interna zur Rumpfwand ab?",
+   "options": [
+    {
+     "text": "Rr. intercostales anteriores",
+     "correct": true
+    },
+    {
+     "text": "Rr. perforantes",
+     "correct": true
+    },
+    {
+     "text": "A. musculophrenica",
+     "correct": true
+    },
+    {
+     "text": "A. epigastrica superior",
+     "correct": true
+    },
+    {
+     "text": "A. epigastrica inferior",
+     "explain": "Sie stammt aus der A. iliaca externa."
+    },
+    {
+     "text": "A. thoracica lateralis",
+     "explain": "Sie stammt aus der A. axillaris."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-iliaca-externa-aeste",
+   "type": "multiple",
+   "question": "Welche Arterien der Rumpfwand entspringen aus der A. iliaca externa?",
+   "options": [
+    {
+     "text": "A. epigastrica inferior",
+     "correct": true
+    },
+    {
+     "text": "A. circumflexa ilium profunda",
+     "correct": true
+    },
+    {
+     "text": "A. epigastrica superficialis",
+     "explain": "Sie stammt aus der A. femoralis."
+    },
+    {
+     "text": "A. circumflexa ilium superficialis",
+     "explain": "Sie stammt aus der A. femoralis."
+    },
+    {
+     "text": "A. sacralis mediana"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-femoralis-aeste",
+   "type": "multiple",
+   "question": "Welche Arterien der Rumpfwand entspringen aus der A. femoralis?",
+   "options": [
+    {
+     "text": "A. epigastrica superficialis",
+     "correct": true
+    },
+    {
+     "text": "A. circumflexa ilium superficialis",
+     "correct": true
+    },
+    {
+     "text": "A. epigastrica inferior"
+    },
+    {
+     "text": "A. circumflexa ilium profunda"
+    },
+    {
+     "text": "A. epigastrica superior"
+    }
+   ],
+   "explanation": "Merkhilfe: Die oberflächlichen (superficiales) Äste kommen aus der A. femoralis, die tiefen (profunda, inferior) aus der A. iliaca externa.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-axillaris-aeste",
+   "type": "multiple",
+   "question": "Welche Arterien der seitlichen Rumpfwand entspringen aus der A. axillaris?",
+   "options": [
+    {
+     "text": "A. thoracica superior",
+     "correct": true
+    },
+    {
+     "text": "A. thoracoacromialis",
+     "correct": true
+    },
+    {
+     "text": "A. thoracica lateralis",
+     "correct": true
+    },
+    {
+     "text": "A. thoracica interna",
+     "explain": "Sie stammt aus der A. subclavia."
+    },
+    {
+     "text": "A. musculophrenica"
+    },
+    {
+     "text": "A. intercostalis suprema"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-art-hintere",
+   "type": "single",
+   "question": "Welche Arterie versorgt zusätzlich die hintere Rumpfwand?",
+   "options": [
+    {
+     "text": "A. sacralis mediana",
+     "correct": true
+    },
+    {
+     "text": "A. thoracica lateralis"
+    },
+    {
+     "text": "A. epigastrica inferior"
+    },
+    {
+     "text": "A. circumflexa ilium superficialis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-epigastrica-anastomose",
+   "type": "single",
+   "question": "Zwischen welchen Stromgebieten bilden A. epigastrica superior und A. epigastrica inferior in der Bauchwand eine Verbindung?",
+   "options": [
+    {
+     "text": "Zwischen A. subclavia (über A. thoracica interna) und A. iliaca externa",
+     "correct": true
+    },
+    {
+     "text": "Zwischen A. axillaris und A. femoralis"
+    },
+    {
+     "text": "Zwischen Aorta thoracica und Aorta abdominalis"
+    },
+    {
+     "text": "Zwischen A. carotis communis und A. subclavia"
+    }
+   ],
+   "explanation": "Die A. epigastrica superior setzt die A. thoracica interna fort und zieht in der Rektusscheide der A. epigastrica inferior entgegen.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 102"
+  },
+  {
+   "id": "a2l-vip-anzahl",
+   "type": "single",
+   "question": "Wie heißt die 12. segmentale Vene der Thoraxwand?",
+   "options": [
+    {
+     "text": "V. subcostalis",
+     "correct": true
+    },
+    {
+     "text": "V. lumbalis I"
+    },
+    {
+     "text": "V. intercostalis suprema"
+    },
+    {
+     "text": "V. lumbalis ascendens"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-vip-plexus",
+   "type": "single",
+   "question": "Woher nehmen die Vv. intercostales posteriores zusätzlich Blut auf?",
+   "options": [
+    {
+     "text": "Aus den Venenplexus rund um die Columna vertebralis und im Canalis vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Aus den Vv. hepaticae"
+    },
+    {
+     "text": "Aus der V. thoracoepigastrica"
+    },
+    {
+     "text": "Aus der V. portae hepatis"
+    }
+   ],
+   "image": "images/vv-intercostales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-vip-muendung",
+   "type": "matching",
+   "question": "Wohin münden die Vv. intercostales posteriores?",
+   "pairs": [
+    {
+     "left": "rechts, IV bis XII",
+     "right": "V. azygos"
+    },
+    {
+     "left": "links, IX bis XII",
+     "right": "V. hemiazygos"
+    },
+    {
+     "left": "links, IV bis VIII",
+     "right": "V. hemiazygos accessoria"
+    }
+   ],
+   "distractors": [
+    "V. cava inferior",
+    "V. thoracica interna"
+   ],
+   "explanation": "Das Azygos-Hemiazygos-System ist sehr variabel, die Angaben können individuell abweichen.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-v-intercostalis-superior",
+   "type": "single",
+   "question": "Welche Venen vereinigen sich zur V. intercostalis superior?",
+   "options": [
+    {
+     "text": "Vv. intercostales posteriores II und III",
+     "correct": true
+    },
+    {
+     "text": "Vv. intercostales posteriores I und II"
+    },
+    {
+     "text": "Vv. intercostales posteriores IV bis VIII"
+    },
+    {
+     "text": "Vv. intercostales anteriores I bis VI"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-v-intercostalis-superior-muendung",
+   "type": "matching",
+   "question": "Wohin mündet die V. intercostalis superior?",
+   "pairs": [
+    {
+     "left": "rechts",
+     "right": "V. azygos"
+    },
+    {
+     "left": "links",
+     "right": "V. brachiocephalica"
+    }
+   ],
+   "distractors": [
+    "V. hemiazygos",
+    "V. cava inferior"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-v-intercostalis-suprema",
+   "type": "single",
+   "question": "Wohin mündet die V. intercostalis posterior I (V. intercostalis suprema)?",
+   "options": [
+    {
+     "text": "V. brachiocephalica",
+     "correct": true
+    },
+    {
+     "text": "V. azygos"
+    },
+    {
+     "text": "V. hemiazygos accessoria"
+    },
+    {
+     "text": "V. thoracica interna"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-via-drainage",
+   "type": "single",
+   "question": "Wohin drainieren die Vv. intercostales anteriores (I bis VI)?",
+   "options": [
+    {
+     "text": "In die Vv. thoracicae internae",
+     "correct": true
+    },
+    {
+     "text": "In die V. azygos"
+    },
+    {
+     "text": "In die V. cava inferior"
+    },
+    {
+     "text": "In die V. axillaris"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-vv-lumbales",
+   "type": "matching",
+   "question": "Ordne für die **Vv. lumbales** zu.",
+   "pairs": [
+    {
+     "left": "Anzahl",
+     "right": "I bis IV"
+    },
+    {
+     "left": "Mündung",
+     "right": "V. cava inferior"
+    },
+    {
+     "left": "Längsverbindung",
+     "right": "V. lumbalis ascendens"
+    },
+    {
+     "left": "Verlauf",
+     "right": "nach dorsal zwischen M. transversus abdominis und M. obliquus internus abdominis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-lumbalis-ascendens",
+   "type": "single",
+   "question": "Wohin setzt sich die V. lumbalis ascendens nach kranial fort?",
+   "options": [
+    {
+     "text": "In die V. azygos (rechts) bzw. V. hemiazygos (links)",
+     "correct": true
+    },
+    {
+     "text": "In die V. cava superior"
+    },
+    {
+     "text": "In die V. thoracica interna"
+    },
+    {
+     "text": "In die V. brachiocephalica"
+    }
+   ],
+   "image": "images/vv-lumbales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-bild-vv-intercostales-1",
+   "type": "image",
+   "question": "Venen der Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.8,
+     "y": 10.4,
+     "answer": "Plexus venosus vertebralis externus anterior"
+    },
+    {
+     "n": 2,
+     "x": 79.8,
+     "y": 28.6,
+     "answer": "Vv. columnae vertebralis"
+    },
+    {
+     "n": 3,
+     "x": 79.3,
+     "y": 70.9,
+     "answer": "Sternum"
+    },
+    {
+     "n": 4,
+     "x": 43.0,
+     "y": 92.8,
+     "answer": "Vv. thoracicae internae"
+    }
+   ],
+   "distractors": [
+    "V. hemiazygos",
+    "V. cava superior",
+    "Vv. intercostales posteriores"
+   ],
+   "image": "images/vv-intercostales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-bild-vv-intercostales-2",
+   "type": "image",
+   "question": "Venen der Thoraxwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.0,
+     "y": 10.8,
+     "answer": "Vv. intercostales posteriores"
+    },
+    {
+     "n": 2,
+     "x": 78.8,
+     "y": 47.1,
+     "answer": "V. azygos"
+    },
+    {
+     "n": 3,
+     "x": 16.8,
+     "y": 92.8,
+     "answer": "Vv. intercostales anteriores"
+    }
+   ],
+   "distractors": [
+    "V. hemiazygos",
+    "V. cava superior",
+    "Vv. columnae vertebralis"
+   ],
+   "image": "images/vv-intercostales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-bild-vv-lumbales-1",
+   "type": "image",
+   "question": "Venen der Lendenregion: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.6,
+     "y": 14.4,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 2,
+     "x": 16.4,
+     "y": 48.3,
+     "answer": "Vv. lumbales I bis IV"
+    },
+    {
+     "n": 3,
+     "x": 76.1,
+     "y": 72.3,
+     "answer": "V. iliolumbalis"
+    },
+    {
+     "n": 4,
+     "x": 16.1,
+     "y": 88.2,
+     "answer": "V. sacralis mediana"
+    }
+   ],
+   "distractors": [
+    "V. azygos",
+    "V. iliaca externa",
+    "V. subcostalis"
+   ],
+   "image": "images/vv-lumbales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-bild-vv-lumbales-2",
+   "type": "image",
+   "question": "Venen der Lendenregion: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.1,
+     "y": 31.4,
+     "answer": "V. subcostalis"
+    },
+    {
+     "n": 2,
+     "x": 76.0,
+     "y": 49.0,
+     "answer": "V. lumbalis ascendens"
+    },
+    {
+     "n": 3,
+     "x": 76.3,
+     "y": 83.0,
+     "answer": "V. iliaca communis"
+    },
+    {
+     "n": 4,
+     "x": 76.0,
+     "y": 94.3,
+     "answer": "V. iliaca interna"
+    }
+   ],
+   "distractors": [
+    "V. azygos",
+    "V. iliaca externa",
+    "Vv. lumbales I bis IV"
+   ],
+   "image": "images/vv-lumbales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 103"
+  },
+  {
+   "id": "a2l-azygos-kavokaval",
+   "type": "single",
+   "question": "Was ist das Azygos-Hemiazygos-System funktionell?",
+   "options": [
+    {
+     "text": "Eine kavokavale Anastomose: physiologische Verbindung der Zuflussgebiete beider Vv. cavae",
+     "correct": true
+    },
+    {
+     "text": "Eine portokavale Anastomose"
+    },
+    {
+     "text": "Der Hauptabfluss der Bauchorgane"
+    },
+    {
+     "text": "Der Abfluss des Ductus thoracicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-azygos-drainage",
+   "type": "multiple",
+   "question": "Was drainiert das Azygos-Hemiazygos-System?",
+   "options": [
+    {
+     "text": "Thoraxwand und Rücken über die Vv. intercostales posteriores",
+     "correct": true
+    },
+    {
+     "text": "Viszerale Zuflüsse",
+     "correct": true
+    },
+    {
+     "text": "Die untere Extremität"
+    },
+    {
+     "text": "Die Leber über die Vv. hepaticae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-azygos-fortsetzung",
+   "type": "matching",
+   "question": "Welche Vene setzt sich kranial des Diaphragma in welche fort?",
+   "pairs": [
+    {
+     "left": "V. lumbalis ascendens dextra",
+     "right": "V. azygos"
+    },
+    {
+     "left": "V. lumbalis ascendens sinistra",
+     "right": "V. hemiazygos"
+    }
+   ],
+   "distractors": [
+    "V. hemiazygos accessoria",
+    "V. cava superior"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-azygos-verlauf",
+   "type": "single",
+   "question": "Wie verläuft die V. azygos?",
+   "options": [
+    {
+     "text": "Rechts paravertebral nach kranial",
+     "correct": true
+    },
+    {
+     "text": "Links paravertebral nach kranial"
+    },
+    {
+     "text": "Hinter dem Sternum nach kranial"
+    },
+    {
+     "text": "Im Canalis vertebralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-azygos-muendung",
+   "type": "single",
+   "question": "Wo mündet die V. azygos?",
+   "options": [
+    {
+     "text": "Sie zieht als Arcus venae azygos über den rechten Hauptbronchus und mündet von dorsal in die V. cava superior",
+     "correct": true
+    },
+    {
+     "text": "Sie zieht unter dem linken Hauptbronchus hindurch und mündet in die V. brachiocephalica sinistra"
+    },
+    {
+     "text": "Sie mündet direkt in das Atrium dextrum"
+    },
+    {
+     "text": "Sie mündet in die V. cava inferior kranial des Diaphragma"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-hemiazygos-kreuzung",
+   "type": "single",
+   "question": "Auf welcher Höhe kreuzt die V. hemiazygos die Columna vertebralis, um in die V. azygos zu münden?",
+   "options": [
+    {
+     "text": "Etwa Th 7/8 (variabel)",
+     "correct": true
+    },
+    {
+     "text": "Etwa Th 2/3"
+    },
+    {
+     "text": "Etwa Th 12/L 1"
+    },
+    {
+     "text": "Etwa C 7/Th 1"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-hemiazygos-accessoria",
+   "type": "single",
+   "question": "Wie verläuft die V. hemiazygos accessoria?",
+   "options": [
+    {
+     "text": "Hinter dem linken Hauptbronchus nach kaudal, sie mündet separat oder gemeinsam mit der V. hemiazygos in die V. azygos",
+     "correct": true
+    },
+    {
+     "text": "Rechts paravertebral nach kranial in die V. cava superior"
+    },
+    {
+     "text": "Von kaudal durch den Hiatus aorticus nach kranial"
+    },
+    {
+     "text": "Über den rechten Hauptbronchus in die V. cava superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-azygos-seiten",
+   "type": "matching",
+   "question": "Ordne die Venen der Körperseite zu, auf der sie paravertebral verlaufen.",
+   "pairs": [
+    {
+     "left": "V. azygos",
+     "right": "rechts"
+    },
+    {
+     "left": "V. hemiazygos",
+     "right": "links, kaudaler Abschnitt"
+    },
+    {
+     "left": "V. hemiazygos accessoria",
+     "right": "links, kranialer Abschnitt"
+    }
+   ],
+   "image": "images/azygos-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-azygos-umgehung",
+   "type": "single",
+   "question": "Die V. cava inferior ist verlegt. Über welchen Weg kann Blut aus der unteren Körperhälfte die V. cava superior erreichen?",
+   "options": [
+    {
+     "text": "Vv. lumbales, V. lumbalis ascendens, V. azygos bzw. V. hemiazygos",
+     "correct": true
+    },
+    {
+     "text": "V. portae hepatis, Vv. hepaticae"
+    },
+    {
+     "text": "V. thoracica interna, V. axillaris"
+    },
+    {
+     "text": "Ductus thoracicus, Angulus venosus sinister"
+    }
+   ],
+   "explanation": "Das ist die Bedeutung der kavokavalen Anastomose: Die V. lumbalis ascendens verbindet die Vv. lumbales in Längsrichtung und setzt sich in das Azygos-System fort.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-schema-1",
+   "type": "image",
+   "question": "Schema des Azygos-Hemiazygos-Systems: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.8,
+     "y": 3.8,
+     "answer": "V. jugularis interna dextra"
+    },
+    {
+     "n": 2,
+     "x": 23.4,
+     "y": 12.1,
+     "answer": "V. subclavia dextra"
+    },
+    {
+     "n": 3,
+     "x": 23.5,
+     "y": 27.8,
+     "answer": "V. azygos"
+    },
+    {
+     "n": 4,
+     "x": 76.5,
+     "y": 38.0,
+     "answer": "V. hemiazygos"
+    },
+    {
+     "n": 5,
+     "x": 23.4,
+     "y": 51.8,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 6,
+     "x": 23.4,
+     "y": 68.4,
+     "answer": "V. testicularis/ovarica dextra"
+    }
+   ],
+   "distractors": [
+    "V. portae hepatis",
+    "V. thoracica interna",
+    "V. thyroidea inferior"
+   ],
+   "image": "images/azygos-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-schema-2",
+   "type": "image",
+   "question": "Schema des Azygos-Hemiazygos-Systems: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.4,
+     "y": 5.2,
+     "answer": "V. thyroidea inferior"
+    },
+    {
+     "n": 2,
+     "x": 23.4,
+     "y": 18.2,
+     "answer": "V. brachiocephalica dextra"
+    },
+    {
+     "n": 3,
+     "x": 76.6,
+     "y": 28.2,
+     "answer": "V. hemiazygos accessoria"
+    },
+    {
+     "n": 4,
+     "x": 23.2,
+     "y": 43.4,
+     "answer": "Vv. hepaticae"
+    },
+    {
+     "n": 5,
+     "x": 23.8,
+     "y": 58.7,
+     "answer": "V. lumbalis ascendens dextra"
+    },
+    {
+     "n": 6,
+     "x": 76.5,
+     "y": 71.1,
+     "answer": "Vv. lumbales"
+    }
+   ],
+   "distractors": [
+    "V. portae hepatis",
+    "V. thoracica interna",
+    "V. brachiocephalica sinistra"
+   ],
+   "image": "images/azygos-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-schema-3",
+   "type": "image",
+   "question": "Schema des Azygos-Hemiazygos-Systems: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.5,
+     "y": 11.6,
+     "answer": "V. brachiocephalica sinistra"
+    },
+    {
+     "n": 2,
+     "x": 76.8,
+     "y": 21.0,
+     "answer": "V. cava superior"
+    },
+    {
+     "n": 3,
+     "x": 23.5,
+     "y": 34.1,
+     "answer": "Vv. intercostales posteriores"
+    },
+    {
+     "n": 4,
+     "x": 76.6,
+     "y": 44.8,
+     "answer": "Diaphragma"
+    },
+    {
+     "n": 5,
+     "x": 76.5,
+     "y": 60.7,
+     "answer": "V. lumbalis ascendens sinistra"
+    },
+    {
+     "n": 6,
+     "x": 24.0,
+     "y": 87.5,
+     "answer": "V. iliaca communis dextra"
+    }
+   ],
+   "distractors": [
+    "V. portae hepatis",
+    "V. thoracica interna",
+    "V. subclavia dextra"
+   ],
+   "image": "images/azygos-schema.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-situs-1",
+   "type": "image",
+   "question": "Hintere Thoraxwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.2,
+     "y": 2.8,
+     "answer": "V. jugularis interna sinistra"
+    },
+    {
+     "n": 2,
+     "x": 28.6,
+     "y": 11.4,
+     "answer": "V. jugularis externa dextra"
+    },
+    {
+     "n": 3,
+     "x": 22.2,
+     "y": 23.6,
+     "answer": "V. thoracica interna dextra"
+    },
+    {
+     "n": 4,
+     "x": 82.1,
+     "y": 31.9,
+     "answer": "V. cava superior"
+    },
+    {
+     "n": 5,
+     "x": 14.0,
+     "y": 54.7,
+     "answer": "Diaphragma, Centrum tendineum"
+    },
+    {
+     "n": 6,
+     "x": 86.6,
+     "y": 79.3,
+     "answer": "V. lumbalis ascendens sinistra"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "M. scalenus posterior",
+    "V. jugularis interna dextra"
+   ],
+   "image": "images/azygos-situs.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-situs-2",
+   "type": "image",
+   "question": "Hintere Thoraxwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 33.0,
+     "y": 2.9,
+     "answer": "V. jugularis interna dextra"
+    },
+    {
+     "n": 2,
+     "x": 74.1,
+     "y": 15.4,
+     "answer": "V. jugularis externa sinistra"
+    },
+    {
+     "n": 3,
+     "x": 78.2,
+     "y": 23.6,
+     "answer": "V. thoracica interna sinistra"
+    },
+    {
+     "n": 4,
+     "x": 14.2,
+     "y": 42.9,
+     "answer": "V. azygos"
+    },
+    {
+     "n": 5,
+     "x": 86.5,
+     "y": 57.4,
+     "answer": "Foramen venae cavae"
+    },
+    {
+     "n": 6,
+     "x": 14.2,
+     "y": 81.4,
+     "answer": "Hiatus aorticus"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "M. scalenus posterior",
+    "M. scalenus anterior"
+   ],
+   "image": "images/azygos-situs.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-situs-3",
+   "type": "image",
+   "question": "Hintere Thoraxwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.0,
+     "y": 6.8,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 2,
+     "x": 26.6,
+     "y": 15.6,
+     "answer": "V. subclavia dextra"
+    },
+    {
+     "n": 3,
+     "x": 20.4,
+     "y": 27.6,
+     "answer": "V. thyroidea inferior"
+    },
+    {
+     "n": 4,
+     "x": 86.6,
+     "y": 44.3,
+     "answer": "V. hemiazygos accessoria"
+    },
+    {
+     "n": 5,
+     "x": 14.0,
+     "y": 61.3,
+     "answer": "Diaphragma, Pars costalis"
+    },
+    {
+     "n": 6,
+     "x": 14.3,
+     "y": 89.4,
+     "answer": "V. cava inferior"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "M. scalenus posterior",
+    "V. intercostalis suprema dextra"
+   ],
+   "image": "images/azygos-situs.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-situs-4",
+   "type": "image",
+   "question": "Hintere Thoraxwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.9,
+     "y": 7.1,
+     "answer": "V. intercostalis suprema dextra"
+    },
+    {
+     "n": 2,
+     "x": 24.8,
+     "y": 19.5,
+     "answer": "Costa I"
+    },
+    {
+     "n": 3,
+     "x": 79.9,
+     "y": 27.8,
+     "answer": "V. brachiocephalica sinistra"
+    },
+    {
+     "n": 4,
+     "x": 14.0,
+     "y": 47.7,
+     "answer": "Vv. intercostales posteriores"
+    },
+    {
+     "n": 5,
+     "x": 86.8,
+     "y": 64.4,
+     "answer": "Hiatus oesophageus"
+    },
+    {
+     "n": 6,
+     "x": 86.2,
+     "y": 94.3,
+     "answer": "Vv. lumbales"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "M. scalenus posterior",
+    "M. scalenus medius"
+   ],
+   "image": "images/azygos-situs.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-bild-azygos-situs-5",
+   "type": "image",
+   "question": "Hintere Thoraxwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.1,
+     "y": 11.2,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 2,
+     "x": 75.9,
+     "y": 19.5,
+     "answer": "V. subclavia sinistra"
+    },
+    {
+     "n": 3,
+     "x": 18.1,
+     "y": 31.8,
+     "answer": "V. brachiocephalica dextra"
+    },
+    {
+     "n": 4,
+     "x": 86.7,
+     "y": 52.2,
+     "answer": "V. hemiazygos"
+    },
+    {
+     "n": 5,
+     "x": 14.1,
+     "y": 68.5,
+     "answer": "V. lumbalis ascendens dextra"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "M. scalenus posterior",
+    "V. jugularis externa dextra"
+   ],
+   "image": "images/azygos-situs.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 104"
+  },
+  {
+   "id": "a2l-epifasziale-venen",
+   "type": "multiple",
+   "question": "Welche Venen gehören zum oberflächlichen (epifaszialen) Venensystem der Rumpfwand?",
+   "options": [
+    {
+     "text": "V. epigastrica superficialis",
+     "correct": true
+    },
+    {
+     "text": "V. circumflexa ilium superficialis",
+     "correct": true
+    },
+    {
+     "text": "V. pudenda externa",
+     "correct": true
+    },
+    {
+     "text": "V. thoracoepigastrica",
+     "correct": true
+    },
+    {
+     "text": "Oberflächliche periumbilikale Venen",
+     "correct": true
+    },
+    {
+     "text": "V. epigastrica inferior"
+    },
+    {
+     "text": "V. thoracica interna"
+    },
+    {
+     "text": "V. lumbalis ascendens"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-epifaszial-bedeutung",
+   "type": "single",
+   "question": "Welche Bedeutung haben die venösen Anastomosen der Bauchwand?",
+   "options": [
+    {
+     "text": "Physiologisch spielen sie eine untergeordnete Rolle, klinisch sind sie als Kollateralwege relevant",
+     "correct": true
+    },
+    {
+     "text": "Sie sind der physiologische Hauptabfluss der Bauchwand"
+    },
+    {
+     "text": "Sie führen arterielles Blut zur Haut"
+    },
+    {
+     "text": "Sie haben weder physiologisch noch klinisch Bedeutung"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-anastomosen-typen",
+   "type": "matching",
+   "question": "Ordne die venösen Anastomosen zu.",
+   "pairs": [
+    {
+     "left": "kavokaval",
+     "right": "verbindet die Einzugsgebiete von V. cava superior und V. cava inferior, v. a. über die V. thoracoepigastrica"
+    },
+    {
+     "left": "portokaval",
+     "right": "verbindet das portale Venensystem mit systemischen Venen der Bauchwand, über die Vv. paraumbilicales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-kavokaval-vene",
+   "type": "single",
+   "question": "Welche oberflächliche Vene ist die wichtigste kavokavale Anastomose der Rumpfwand?",
+   "options": [
+    {
+     "text": "V. thoracoepigastrica",
+     "correct": true
+    },
+    {
+     "text": "V. pudenda externa"
+    },
+    {
+     "text": "Vv. paraumbilicales"
+    },
+    {
+     "text": "V. saphena magna"
+    }
+   ],
+   "image": "images/venen-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-portokaval-venen",
+   "type": "single",
+   "question": "Über welche Venen ist das portale Venensystem mit den Venen der Bauchwand verbunden?",
+   "options": [
+    {
+     "text": "Vv. paraumbilicales",
+     "correct": true
+    },
+    {
+     "text": "Vv. lumbales"
+    },
+    {
+     "text": "V. thoracoepigastrica"
+    },
+    {
+     "text": "Vv. intercostales anteriores"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-portokaval-ziel",
+   "type": "multiple",
+   "question": "Mit welchen systemischen Venen der Bauchwand stehen die Vv. paraumbilicales in Verbindung?",
+   "options": [
+    {
+     "text": "Vv. epigastricae inferiores",
+     "correct": true
+    },
+    {
+     "text": "Vv. epigastricae superficiales",
+     "correct": true
+    },
+    {
+     "text": "Vv. intercostales posteriores"
+    },
+    {
+     "text": "V. azygos"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-caput-medusae",
+   "type": "single",
+   "question": "Das Bild zeigt erweiterte, geschlängelte Venen um den Umbilicus. Wie heißt dieser Befund?",
+   "options": [
+    {
+     "text": "Caput medusae",
+     "correct": true
+    },
+    {
+     "text": "Hernia umbilicalis"
+    },
+    {
+     "text": "Rektusdiastase"
+    },
+    {
+     "text": "Lymphödem"
+    }
+   ],
+   "image": "images/caput-medusae.jpg",
+   "explanation": "Bei portaler Hypertension (z. B. infolge einer Leberzirrhose) fließt Blut aus dem System der V. portae hepatis über die epifaszialen Bauchvenen unter Umgehung der Leber in die Vv. cavae.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-caput-medusae-ursache",
+   "type": "single",
+   "question": "Welche Störung liegt einem Caput medusae zugrunde?",
+   "options": [
+    {
+     "text": "Portale Hypertension, z. B. infolge einer Leberzirrhose",
+     "correct": true
+    },
+    {
+     "text": "Verschluss der V. cava superior"
+    },
+    {
+     "text": "Verschluss des Ductus thoracicus"
+    },
+    {
+     "text": "Rechtsherzinsuffizienz mit Stauung der V. azygos"
+    }
+   ],
+   "image": "images/caput-medusae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-caput-medusae-weg",
+   "type": "order",
+   "question": "Ordne den Umgehungskreislauf bei portaler Hypertension.",
+   "items": [
+    "V. portae hepatis",
+    "Vv. paraumbilicales",
+    "Epifasziale Bauchvenen (Vv. epigastricae)",
+    "Vv. cavae"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-bild-venen-ofl-1",
+   "type": "image",
+   "question": "Oberflächliche Venen der vorderen Rumpfwand: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.7,
+     "y": 10.8,
+     "answer": "V. jugularis externa"
+    },
+    {
+     "n": 2,
+     "x": 16.0,
+     "y": 37.0,
+     "answer": "V. axillaris"
+    },
+    {
+     "n": 3,
+     "x": 76.2,
+     "y": 50.4,
+     "answer": "V. thoracoepigastrica"
+    },
+    {
+     "n": 4,
+     "x": 76.7,
+     "y": 72.4,
+     "answer": "V. epigastrica superficialis"
+    },
+    {
+     "n": 5,
+     "x": 76.7,
+     "y": 83.2,
+     "answer": "V. circumflexa ilium superficialis"
+    },
+    {
+     "n": 6,
+     "x": 18.2,
+     "y": 94.0,
+     "answer": "V. saphena magna"
+    }
+   ],
+   "distractors": [
+    "V. basilica",
+    "V. thoracica interna",
+    "V. cephalica"
+   ],
+   "image": "images/venen-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-bild-venen-ofl-2",
+   "type": "image",
+   "question": "Oberflächliche Venen der vorderen Rumpfwand: Benenne die markierten Gefäße.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.9,
+     "y": 24.1,
+     "answer": "V. cephalica"
+    },
+    {
+     "n": 2,
+     "x": 79.0,
+     "y": 38.2,
+     "answer": "Plexus venosus areolaris"
+    },
+    {
+     "n": 3,
+     "x": 76.5,
+     "y": 61.3,
+     "answer": "Vv. periumbilicales"
+    },
+    {
+     "n": 4,
+     "x": 18.2,
+     "y": 83.0,
+     "answer": "Vv. pudendae externae"
+    },
+    {
+     "n": 5,
+     "x": 76.5,
+     "y": 93.7,
+     "answer": "V. femoralis"
+    }
+   ],
+   "distractors": [
+    "V. basilica",
+    "V. thoracica interna",
+    "V. axillaris"
+   ],
+   "image": "images/venen-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 105"
+  },
+  {
+   "id": "a2l-venen-muendung-sup",
+   "type": "matching",
+   "question": "Einzugsgebiet der V. cava superior: Wohin münden die Venen?",
+   "pairs": [
+    {
+     "left": "V. intercostalis suprema",
+     "right": "V. brachiocephalica"
+    },
+    {
+     "left": "V. thoracica lateralis",
+     "right": "V. axillaris (wie die V. thoracoepigastrica)"
+    },
+    {
+     "left": "Vv. intercostales anteriores",
+     "right": "V. thoracica interna"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-venen-muendung-inf",
+   "type": "matching",
+   "question": "Einzugsgebiet der V. cava inferior: Wohin münden die Venen?",
+   "pairs": [
+    {
+     "left": "Vv. lumbales I bis IV",
+     "right": "V. cava inferior (direkt)"
+    },
+    {
+     "left": "V. epigastrica inferior",
+     "right": "V. iliaca externa (wie die V. circumflexa ilium profunda)"
+    },
+    {
+     "left": "V. epigastrica superficialis",
+     "right": "V. femoralis (wie die V. circumflexa ilium superficialis)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-einzug-azygos",
+   "type": "multiple",
+   "question": "Welche Venen gehören zum Einzugsgebiet der V. azygos?",
+   "options": [
+    {
+     "text": "Vv. intercostales posteriores",
+     "correct": true
+    },
+    {
+     "text": "V. lumbalis ascendens",
+     "correct": true
+    },
+    {
+     "text": "Vv. intercostales superiores",
+     "correct": true
+    },
+    {
+     "text": "Vv. intervertebrales",
+     "correct": true
+    },
+    {
+     "text": "V. hemiazygos und V. hemiazygos accessoria",
+     "correct": true
+    },
+    {
+     "text": "V. subcostalis",
+     "correct": true
+    },
+    {
+     "text": "Vv. intercostales anteriores",
+     "explain": "Sie fließen in die V. thoracica interna."
+    },
+    {
+     "text": "V. thoracoepigastrica",
+     "explain": "Sie fließt in die V. axillaris."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-einzug-cava-sup",
+   "type": "multiple",
+   "question": "Welche Venen der Rumpfwand gehören zum Einzugsgebiet der V. cava superior?",
+   "options": [
+    {
+     "text": "V. intercostalis suprema",
+     "correct": true
+    },
+    {
+     "text": "V. thoracica lateralis",
+     "correct": true
+    },
+    {
+     "text": "V. thoracoepigastrica",
+     "correct": true
+    },
+    {
+     "text": "Vv. intercostales anteriores",
+     "correct": true
+    },
+    {
+     "text": "Vv. lumbales I bis IV"
+    },
+    {
+     "text": "V. epigastrica inferior"
+    },
+    {
+     "text": "V. circumflexa ilium profunda"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-einzug-cava-inf",
+   "type": "multiple",
+   "question": "Welche Venen der Rumpfwand gehören zum Einzugsgebiet der V. cava inferior?",
+   "options": [
+    {
+     "text": "Vv. lumbales I bis IV",
+     "correct": true
+    },
+    {
+     "text": "V. epigastrica inferior",
+     "correct": true
+    },
+    {
+     "text": "V. circumflexa ilium profunda",
+     "correct": true
+    },
+    {
+     "text": "V. circumflexa ilium superficialis",
+     "correct": true
+    },
+    {
+     "text": "V. epigastrica superficialis",
+     "correct": true
+    },
+    {
+     "text": "V. thoracoepigastrica"
+    },
+    {
+     "text": "V. thoracica lateralis"
+    },
+    {
+     "text": "Vv. intercostales anteriores"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-thoracoepigastrica-verbindung",
+   "type": "single",
+   "question": "Die V. thoracoepigastrica mündet in die V. axillaris, die V. epigastrica superficialis in die V. femoralis. Was folgt aus ihrer Verbindung in der Bauchwand?",
+   "options": [
+    {
+     "text": "Sie bilden eine kavokavale Anastomose zwischen den Einzugsgebieten der V. cava superior und inferior",
+     "correct": true
+    },
+    {
+     "text": "Sie bilden eine portokavale Anastomose"
+    },
+    {
+     "text": "Sie führen Lymphe zum Angulus venosus"
+    },
+    {
+     "text": "Sie drainieren ausschließlich in die V. azygos"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 106"
+  },
+  {
+   "id": "a2l-innervation-haupt",
+   "type": "single",
+   "question": "Wodurch wird die Rumpfwand vor allem innerviert?",
+   "options": [
+    {
+     "text": "Durch thorakale Spinalnerven",
+     "correct": true
+    },
+    {
+     "text": "Durch den Plexus brachialis"
+    },
+    {
+     "text": "Durch Hirnnerven"
+    },
+    {
+     "text": "Durch den Plexus sacralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-rami-thorakal",
+   "type": "matching",
+   "question": "Wie heißen die Äste der thorakalen Spinalnerven?",
+   "pairs": [
+    {
+     "left": "Rr. ventrales Th 1 bis Th 11",
+     "right": "Nn. intercostales"
+    },
+    {
+     "left": "R. ventralis Th 12",
+     "right": "N. subcostalis"
+    },
+    {
+     "left": "Rr. dorsales",
+     "right": "Äste zum dorsalen, paravertebralen Bereich (autochthone Rückenmuskulatur, Haut des Rückens)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-plexus-brachialis-rumpf",
+   "type": "multiple",
+   "question": "Welche Muskelgruppen des Rumpfs werden von Ästen des Plexus brachialis innerviert?",
+   "options": [
+    {
+     "text": "Sekundäre Rückenmuskulatur (mit Ausnahmen)",
+     "correct": true
+    },
+    {
+     "text": "Sekundäre Brustmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Autochthone Rückenmuskulatur"
+    },
+    {
+     "text": "Seitliche Bauchmuskulatur"
+    },
+    {
+     "text": "Mm. intercostales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-plexus-brachialis-ausnahmen",
+   "type": "multiple",
+   "question": "Welche sekundären Rückenmuskeln werden **nicht** vom Plexus brachialis innerviert?",
+   "options": [
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "Mm. serrati posteriores",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "Mm. rhomboidei"
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "explanation": "Der M. trapezius wird vom N. accessorius (XI) versorgt, die Mm. serrati posteriores von Nn. intercostales.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-plexus-cervicalis-rumpf",
+   "type": "multiple",
+   "question": "Was innervieren Äste des Plexus cervicalis an Hals und Rumpf?",
+   "options": [
+    {
+     "text": "Manche Halsmuskeln",
+     "correct": true
+    },
+    {
+     "text": "Manche Hautbereiche des Halses",
+     "correct": true
+    },
+    {
+     "text": "Die seitliche Bauchmuskulatur"
+    },
+    {
+     "text": "Das Platysma",
+     "explain": "Es wird vom N. facialis (VII) innerviert."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-plexus-lumbalis-rumpf",
+   "type": "single",
+   "question": "Welche Nerven des Plexus lumbalis innervieren die seitliche Bauchmuskulatur?",
+   "options": [
+    {
+     "text": "N. iliohypogastricus und N. ilioinguinalis",
+     "correct": true
+    },
+    {
+     "text": "N. femoralis und N. obturatorius"
+    },
+    {
+     "text": "N. ischiadicus"
+    },
+    {
+     "text": "N. pudendus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-hirnnerven-rumpf",
+   "type": "matching",
+   "question": "Welche Muskeln werden von welchem Hirnnerv innerviert?",
+   "pairs": [
+    {
+     "left": "N. accessorius (XI)",
+     "right": "M. trapezius und M. sternocleidomastoideus"
+    },
+    {
+     "left": "N. facialis (VII)",
+     "right": "Platysma"
+    }
+   ],
+   "distractors": [
+    "M. levator scapulae",
+    "Mm. scaleni"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-innervation-quellen",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihre Innervationsquelle zu.",
+   "pairs": [
+    {
+     "left": "M. latissimus dorsi",
+     "right": "Plexus brachialis"
+    },
+    {
+     "left": "M. trapezius",
+     "right": "N. accessorius (XI)"
+    },
+    {
+     "left": "M. obliquus internus abdominis",
+     "right": "Nn. intercostales und Plexus lumbalis"
+    },
+    {
+     "left": "Mm. intercostales",
+     "right": "Nn. intercostales"
+    },
+    {
+     "left": "Platysma",
+     "right": "N. facialis (VII)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-bild-nerven-ventral-1",
+   "type": "image",
+   "question": "Nerven der Rumpfwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.8,
+     "y": 10.5,
+     "answer": "Plexus cervicalis"
+    },
+    {
+     "n": 2,
+     "x": 84.3,
+     "y": 47.0,
+     "answer": "Nn. intercostales"
+    },
+    {
+     "n": 3,
+     "x": 14.8,
+     "y": 69.9,
+     "answer": "N. iliohypogastricus"
+    },
+    {
+     "n": 4,
+     "x": 15.1,
+     "y": 80.8,
+     "answer": "N. obturatorius"
+    },
+    {
+     "n": 5,
+     "x": 84.8,
+     "y": 95.8,
+     "answer": "N. ischiadicus"
+    }
+   ],
+   "distractors": [
+    "N. pudendus",
+    "N. thoracicus longus",
+    "Plexus brachialis"
+   ],
+   "image": "images/nerven-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-bild-nerven-ventral-2",
+   "type": "image",
+   "question": "Nerven der Rumpfwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.6,
+     "y": 21.4,
+     "answer": "Plexus brachialis"
+    },
+    {
+     "n": 2,
+     "x": 14.9,
+     "y": 66.5,
+     "answer": "N. subcostalis"
+    },
+    {
+     "n": 3,
+     "x": 14.9,
+     "y": 73.1,
+     "answer": "N. ilioinguinalis"
+    },
+    {
+     "n": 4,
+     "x": 84.4,
+     "y": 81.5,
+     "answer": "Plexus sacralis"
+    }
+   ],
+   "distractors": [
+    "N. pudendus",
+    "N. thoracicus longus",
+    "Nn. intercostales"
+   ],
+   "image": "images/nerven-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-bild-nerven-ventral-3",
+   "type": "image",
+   "question": "Nerven der Rumpfwand von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 14.9,
+     "y": 46.4,
+     "answer": "Nn. intercostales"
+    },
+    {
+     "n": 2,
+     "x": 84.4,
+     "y": 68.3,
+     "answer": "Plexus lumbalis"
+    },
+    {
+     "n": 3,
+     "x": 14.8,
+     "y": 76.5,
+     "answer": "N. genitofemoralis"
+    },
+    {
+     "n": 4,
+     "x": 85.0,
+     "y": 92.2,
+     "answer": "N. femoralis"
+    }
+   ],
+   "distractors": [
+    "N. pudendus",
+    "N. thoracicus longus",
+    "N. subcostalis"
+   ],
+   "image": "images/nerven-rumpf-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-bild-nerven-lateral-1",
+   "type": "image",
+   "question": "Nerven der Rumpfwand von lateral: Benenne die markierten Nerven.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.1,
+     "y": 16.9,
+     "answer": "N. thoracicus longus"
+    },
+    {
+     "n": 2,
+     "x": 82.4,
+     "y": 30.4,
+     "answer": "Nn. intercostales, Rr. mammarii mediales"
+    },
+    {
+     "n": 3,
+     "x": 82.2,
+     "y": 54.0,
+     "answer": "Nn. intercostales, Rr. cutanei anteriores"
+    },
+    {
+     "n": 4,
+     "x": 15.0,
+     "y": 66.3,
+     "answer": "Nn. clunium superiores"
+    },
+    {
+     "n": 5,
+     "x": 14.8,
+     "y": 77.4,
+     "answer": "Nn. clunium medii"
+    }
+   ],
+   "distractors": [
+    "N. genitofemoralis",
+    "N. thoracodorsalis",
+    "Nn. intercostales, Rr. cutanei laterales"
+   ],
+   "image": "images/nerven-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-bild-nerven-lateral-2",
+   "type": "image",
+   "question": "Nerven der Rumpfwand von lateral: Benenne die markierten Nerven.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 14.6,
+     "y": 27.9,
+     "answer": "Nn. intercostales, Rr. cutanei laterales"
+    },
+    {
+     "n": 2,
+     "x": 82.2,
+     "y": 42.8,
+     "answer": "Nn. intercostales I bis XI"
+    },
+    {
+     "n": 3,
+     "x": 82.4,
+     "y": 64.3,
+     "answer": "N. subcostalis"
+    },
+    {
+     "n": 4,
+     "x": 82.0,
+     "y": 74.9,
+     "answer": "N. iliohypogastricus"
+    },
+    {
+     "n": 5,
+     "x": 78.3,
+     "y": 84.8,
+     "answer": "N. ilioinguinalis"
+    }
+   ],
+   "distractors": [
+    "N. genitofemoralis",
+    "N. thoracodorsalis",
+    "Nn. intercostales, Rr. mammarii mediales"
+   ],
+   "image": "images/nerven-rumpf-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 107"
+  },
+  {
+   "id": "a2l-exterozeption",
+   "type": "multiple",
+   "question": "Welche Qualitäten gehören zur Exterozeption der Haut?",
+   "options": [
+    {
+     "text": "Berührung",
+     "correct": true
+    },
+    {
+     "text": "Druck",
+     "correct": true
+    },
+    {
+     "text": "Temperatur",
+     "correct": true
+    },
+    {
+     "text": "Schmerz",
+     "correct": true
+    },
+    {
+     "text": "Stellung der Gelenke",
+     "explain": "Das ist Propriozeption."
+    },
+    {
+     "text": "Muskeldehnung",
+     "explain": "Das ist Propriozeption."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-propriozeption",
+   "type": "multiple",
+   "question": "Welche Informationen vermittelt die Propriozeption aus Muskeln, Sehnen und Gelenken?",
+   "options": [
+    {
+     "text": "Dehnung",
+     "correct": true
+    },
+    {
+     "text": "Spannung",
+     "correct": true
+    },
+    {
+     "text": "Stellung",
+     "correct": true
+    },
+    {
+     "text": "Bewegung",
+     "correct": true
+    },
+    {
+     "text": "Temperatur der Haut"
+    },
+    {
+     "text": "Berührung der Haut"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-segmente",
+   "type": "single",
+   "question": "Aus welchen Rückenmarkssegmenten wird die Rumpfwand somatosensibel und somatomotorisch vor allem versorgt?",
+   "options": [
+    {
+     "text": "Th 1 bis Th 12",
+     "correct": true
+    },
+    {
+     "text": "C 5 bis Th 1"
+    },
+    {
+     "text": "L 1 bis L 4"
+    },
+    {
+     "text": "C 1 bis C 4"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-sympathikus-rumpfwand",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die viszeroefferente (sympathische) Innervation der Rumpfwand?",
+   "options": [
+    {
+     "text": "Vasokonstriktion (Gefäßmuskulatur)",
+     "correct": true
+    },
+    {
+     "text": "Schweißsekretion (Schweißdrüsen der Haut)",
+     "correct": true
+    },
+    {
+     "text": "Pilomotorik (Mm. arrectores pilorum)",
+     "correct": true
+    },
+    {
+     "text": "Kontraktion der Skelettmuskulatur"
+    },
+    {
+     "text": "Vasodilatation durch parasympathische Fasern"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-parasympathikus-rumpfwand",
+   "type": "single",
+   "question": "Welche Rolle spielt der Parasympathikus für die Rumpfwand?",
+   "options": [
+    {
+     "text": "Es gibt keine relevante parasympathische Innervation",
+     "correct": true
+    },
+    {
+     "text": "Er steuert die Schweißsekretion"
+    },
+    {
+     "text": "Er verengt die Hautgefäße"
+    },
+    {
+     "text": "Er richtet die Haare auf"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-ramus-fasern",
+   "type": "multiple",
+   "question": "Welche Faserqualitäten führen sowohl der R. dorsalis als auch der R. ventralis eines thorakalen N. spinalis?",
+   "options": [
+    {
+     "text": "Somatomotorische Fasern",
+     "correct": true
+    },
+    {
+     "text": "Somatosensible Fasern",
+     "correct": true
+    },
+    {
+     "text": "Sympathische Fasern",
+     "correct": true
+    },
+    {
+     "text": "Parasympathische Fasern"
+    },
+    {
+     "text": "Spezielle viszerosensible Fasern"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-rami-ziel",
+   "type": "matching",
+   "question": "Wohin führen die beiden Hauptäste des N. spinalis ihre Fasern?",
+   "pairs": [
+    {
+     "left": "R. dorsalis",
+     "right": "in den dorsalen, paravertebralen Bereich"
+    },
+    {
+     "left": "R. ventralis (N. intercostalis)",
+     "right": "in die Interkostalräume und die Bauchwand"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-rami-communicantes",
+   "type": "matching",
+   "question": "Ordne die Rr. communicantes zu.",
+   "pairs": [
+    {
+     "left": "R. communicans albus",
+     "right": "führt präganglionäre sympathische Fasern vom N. spinalis zum Grenzstrangganglion"
+    },
+    {
+     "left": "R. communicans griseus",
+     "right": "führt postganglionäre sympathische Fasern vom Grenzstrangganglion zurück zum N. spinalis"
+    }
+   ],
+   "image": "images/spinalnerv-sympathicus.jpg",
+   "explanation": "Albus (weiß) ist markhaltig und präganglionär, griseus (grau) ist marklos und postganglionär.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-somatomotorik-rumpf",
+   "type": "single",
+   "question": "Wozu dient die somatomotorische Innervation der Skelettmuskulatur der Rumpfwand?",
+   "options": [
+    {
+     "text": "Kontraktion für Bewegung und für Stabilität",
+     "correct": true
+    },
+    {
+     "text": "Regulation der Hautdurchblutung"
+    },
+    {
+     "text": "Schweißsekretion"
+    },
+    {
+     "text": "Wahrnehmung der Muskelspannung"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-bild-spinalnerv-1",
+   "type": "image",
+   "question": "Spinalnerv und Sympathikus im Segment: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.3,
+     "y": 10.9,
+     "answer": "Radix posterior (sensoria)"
+    },
+    {
+     "n": 2,
+     "x": 86.6,
+     "y": 22.5,
+     "answer": "Cornu laterale"
+    },
+    {
+     "n": 3,
+     "x": 22.1,
+     "y": 50.1,
+     "answer": "N. spinalis"
+    },
+    {
+     "n": 4,
+     "x": 15.2,
+     "y": 71.3,
+     "answer": "R. communicans griseus"
+    },
+    {
+     "n": 5,
+     "x": 66.6,
+     "y": 90.6,
+     "answer": "N. splanchnicus"
+    }
+   ],
+   "distractors": [
+    "Ganglion coeliacum",
+    "Radix posterior (motoria)",
+    "Cornu posterius"
+   ],
+   "image": "images/spinalnerv-sympathicus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-bild-spinalnerv-2",
+   "type": "image",
+   "question": "Spinalnerv und Sympathikus im Segment: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.7,
+     "y": 14.7,
+     "answer": "Cornu posterius"
+    },
+    {
+     "n": 2,
+     "x": 85.3,
+     "y": 31.1,
+     "answer": "Cornu anterius"
+    },
+    {
+     "n": 3,
+     "x": 72.2,
+     "y": 61.0,
+     "answer": "R. meningeus"
+    },
+    {
+     "n": 4,
+     "x": 66.2,
+     "y": 78.6,
+     "answer": "Grenzstrangganglion"
+    },
+    {
+     "n": 5,
+     "x": 15.1,
+     "y": 92.6,
+     "answer": "R. ventralis"
+    }
+   ],
+   "distractors": [
+    "Ganglion coeliacum",
+    "Radix posterior (motoria)",
+    "Ganglion spinale"
+   ],
+   "image": "images/spinalnerv-sympathicus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-bild-spinalnerv-3",
+   "type": "image",
+   "question": "Spinalnerv und Sympathikus im Segment: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.3,
+     "y": 22.5,
+     "answer": "Ganglion spinale"
+    },
+    {
+     "n": 2,
+     "x": 66.9,
+     "y": 49.8,
+     "answer": "Radix anterior (motoria)"
+    },
+    {
+     "n": 3,
+     "x": 12.5,
+     "y": 63.4,
+     "answer": "R. dorsalis"
+    },
+    {
+     "n": 4,
+     "x": 15.3,
+     "y": 82.2,
+     "answer": "R. communicans albus"
+    }
+   ],
+   "distractors": [
+    "Ganglion coeliacum",
+    "Radix posterior (motoria)",
+    "Cornu laterale"
+   ],
+   "image": "images/spinalnerv-sympathicus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 108"
+  },
+  {
+   "id": "a2l-lymphgefaesse",
+   "type": "matching",
+   "question": "Ordne den Lymphgefäßen der Rumpfwand ihre Merkmale zu.",
+   "pairs": [
+    {
+     "left": "Oberflächliche Lymphgefäße",
+     "right": "drainieren Haut und Subcutis, verlaufen epifaszial überwiegend mit oberflächlichen Blutgefäßen"
+    },
+    {
+     "left": "Tiefe Lymphgefäße",
+     "right": "drainieren Muskulatur, Faszien und tiefe Strukturen, begleiten überwiegend die tiefen Blutgefäße"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 109"
+  },
+  {
+   "id": "a2l-vasa-lymphatica-icr",
+   "type": "single",
+   "question": "Wie sind die Vasa lymphatica intercostalia angeordnet?",
+   "options": [
+    {
+     "text": "Segmental entlang der Interkostalgefäße",
+     "correct": true
+    },
+    {
+     "text": "Longitudinal neben dem Sternum"
+    },
+    {
+     "text": "Zirkulär um den Umbilicus"
+    },
+    {
+     "text": "Epifaszial in der Subcutis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 109"
+  },
+  {
+   "id": "a2l-wasserscheide",
+   "type": "single",
+   "question": "Wo liegt die lymphatische Wasserscheide des oberflächlichen Systems der Rumpfwand?",
+   "options": [
+    {
+     "text": "Etwa auf Höhe des Umbilicus",
+     "correct": true
+    },
+    {
+     "text": "Auf Höhe der Mamillen"
+    },
+    {
+     "text": "Auf Höhe des Lig. inguinale"
+    },
+    {
+     "text": "Auf Höhe der Clavicula"
+    }
+   ],
+   "image": "images/lymph-wasserscheide.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-wasserscheide-abfluss",
+   "type": "matching",
+   "question": "Wohin fließt die Lymphe der Haut der Rumpfwand?",
+   "pairs": [
+    {
+     "left": "kranial der lymphatischen Wasserscheide",
+     "right": "Nll. axillares"
+    },
+    {
+     "left": "kaudal der lymphatischen Wasserscheide",
+     "right": "Nll. inguinales superficiales"
+    }
+   ],
+   "distractors": [
+    "Nll. parasternales",
+    "Nll. lumbales"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-lk-tief-thorax",
+   "type": "matching",
+   "question": "Tiefes System der Thoraxwand: Welche Lymphknoten liegen wo?",
+   "pairs": [
+    {
+     "left": "dorsal",
+     "right": "Nll. intercostales"
+    },
+    {
+     "left": "ventral",
+     "right": "Nll. parasternales"
+    }
+   ],
+   "distractors": [
+    "Nll. axillares",
+    "Nll. lumbales"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-lk-tief-bauch",
+   "type": "matching",
+   "question": "Tiefes System der Bauchwand: Welche Lymphknoten nehmen die Lymphe auf?",
+   "pairs": [
+    {
+     "left": "kranial",
+     "right": "Nll. parasternales"
+    },
+    {
+     "left": "kaudal",
+     "right": "Nll. iliaci externi"
+    },
+    {
+     "left": "dorsal",
+     "right": "Nll. lumbales"
+    }
+   ],
+   "distractors": [
+    "Nll. inguinales superficiales"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-hautmelanom-fall",
+   "type": "single",
+   "question": "Ein Hauttumor sitzt an der vorderen Bauchwand deutlich kaudal des Umbilicus. In welchen regionären Lymphknoten sind zuerst Metastasen zu erwarten?",
+   "options": [
+    {
+     "text": "Nll. inguinales superficiales",
+     "correct": true
+    },
+    {
+     "text": "Nll. axillares"
+    },
+    {
+     "text": "Nll. parasternales"
+    },
+    {
+     "text": "Nll. cervicales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-abfluss-inguinal",
+   "type": "order",
+   "question": "Ordne den Lymphabfluss von den Nll. inguinales superficiales bis ins venöse System.",
+   "items": [
+    "Nll. inguinales superficiales",
+    "Nll. inguinales profundi",
+    "Nll. iliaci externi",
+    "Nll. iliaci communes",
+    "Nll. lumbales",
+    "Truncus lumbalis",
+    "Cisterna chyli",
+    "Ductus thoracicus"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 111"
+  },
+  {
+   "id": "a2l-abfluss-axillaer",
+   "type": "matching",
+   "question": "Wohin fließt die Lymphe der Nll. axillares?",
+   "pairs": [
+    {
+     "left": "Nll. axillares sinistri",
+     "right": "Truncus subclavius sinister, dann Ductus thoracicus"
+    },
+    {
+     "left": "Nll. axillares dextri",
+     "right": "Truncus subclavius dexter, dann Ductus lymphaticus dexter"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 111"
+  },
+  {
+   "id": "a2l-abfluss-intercostales",
+   "type": "matching",
+   "question": "Wohin fließt die Lymphe der Nll. intercostales über die Trunci lymphatici intercostales?",
+   "pairs": [
+    {
+     "left": "linke kraniale Nll. intercostales",
+     "right": "Ductus thoracicus (direkt)"
+    },
+    {
+     "left": "rechte kraniale Nll. intercostales",
+     "right": "Ductus lymphaticus dexter"
+    },
+    {
+     "left": "kaudale Nll. intercostales",
+     "right": "Cisterna chyli, dann Ductus thoracicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 111"
+  },
+  {
+   "id": "a2l-abfluss-parasternal",
+   "type": "matching",
+   "question": "Wohin fließt die Lymphe der Nll. parasternales?",
+   "pairs": [
+    {
+     "left": "linke Nll. parasternales",
+     "right": "Truncus bronchomediastinalis sinister, dann Ductus thoracicus"
+    },
+    {
+     "left": "rechte Nll. parasternales",
+     "right": "Truncus bronchomediastinalis dexter, dann Ductus lymphaticus dexter"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 111"
+  },
+  {
+   "id": "a2l-abfluss-iliaci",
+   "type": "order",
+   "question": "Ordne den Lymphabfluss der tiefen kaudalen Bauchwand.",
+   "items": [
+    "Nll. iliaci externi",
+    "Nll. iliaci communes",
+    "Nll. lumbales",
+    "Truncus lumbalis",
+    "Cisterna chyli",
+    "Ductus thoracicus"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 111"
+  },
+  {
+   "id": "a2l-bild-lymphstaemme-1",
+   "type": "image",
+   "question": "Lymphstämme des Körpers: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.3,
+     "y": 5.4,
+     "answer": "V. jugularis interna"
+    },
+    {
+     "n": 2,
+     "x": 76.0,
+     "y": 12.5,
+     "answer": "Ductus thoracicus"
+    },
+    {
+     "n": 3,
+     "x": 16.2,
+     "y": 31.0,
+     "answer": "V. brachiocephalica"
+    },
+    {
+     "n": 4,
+     "x": 83.5,
+     "y": 46.8,
+     "answer": "Vasa lymphatica intercostalia"
+    },
+    {
+     "n": 5,
+     "x": 21.6,
+     "y": 64.8,
+     "answer": "Truncus lumbalis dexter"
+    }
+   ],
+   "distractors": [
+    "Truncus jugularis dexter",
+    "Truncus jugularis sinister",
+    "Ductus lymphaticus dexter"
+   ],
+   "image": "images/lymphstaemme.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 109"
+  },
+  {
+   "id": "a2l-bild-lymphstaemme-2",
+   "type": "image",
+   "question": "Lymphstämme des Körpers: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.1,
+     "y": 5.6,
+     "answer": "Truncus jugularis dexter"
+    },
+    {
+     "n": 2,
+     "x": 16.5,
+     "y": 18.7,
+     "answer": "Truncus subclavius dexter"
+    },
+    {
+     "n": 3,
+     "x": 78.8,
+     "y": 36.0,
+     "answer": "Truncus bronchomediastinalis sinister"
+    },
+    {
+     "n": 4,
+     "x": 29.1,
+     "y": 50.2,
+     "answer": "Ductus thoracicus"
+    },
+    {
+     "n": 5,
+     "x": 21.6,
+     "y": 70.5,
+     "answer": "Truncus lumbalis sinister"
+    }
+   ],
+   "distractors": [
+    "Truncus jugularis sinister",
+    "Ductus lymphaticus dexter",
+    "Truncus subclavius sinister"
+   ],
+   "image": "images/lymphstaemme.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 109"
+  },
+  {
+   "id": "a2l-bild-lymphstaemme-3",
+   "type": "image",
+   "question": "Lymphstämme des Körpers: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.4,
+     "y": 5.6,
+     "answer": "Truncus jugularis sinister"
+    },
+    {
+     "n": 2,
+     "x": 87.4,
+     "y": 23.2,
+     "answer": "Truncus subclavius sinister"
+    },
+    {
+     "n": 3,
+     "x": 25.3,
+     "y": 38.4,
+     "answer": "Truncus bronchomediastinalis dexter"
+    },
+    {
+     "n": 4,
+     "x": 28.7,
+     "y": 59.5,
+     "answer": "Cisterna chyli"
+    },
+    {
+     "n": 5,
+     "x": 83.0,
+     "y": 72.5,
+     "answer": "V. cava inferior"
+    }
+   ],
+   "distractors": [
+    "Ductus lymphaticus dexter",
+    "Ductus thoracicus",
+    "Truncus subclavius dexter"
+   ],
+   "image": "images/lymphstaemme.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 109"
+  },
+  {
+   "id": "a2l-bild-lymphstaemme-4",
+   "type": "image",
+   "question": "Lymphstämme des Körpers: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.4,
+     "y": 11.1,
+     "answer": "Ductus lymphaticus dexter"
+    },
+    {
+     "n": 2,
+     "x": 16.0,
+     "y": 26.6,
+     "answer": "V. subclavia"
+    },
+    {
+     "n": 3,
+     "x": 28.8,
+     "y": 45.1,
+     "answer": "V. cava superior"
+    },
+    {
+     "n": 4,
+     "x": 83.2,
+     "y": 64.7,
+     "answer": "Trunci intestinales"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "Truncus subclavius dexter",
+    "Truncus subclavius sinister"
+   ],
+   "image": "images/lymphstaemme.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 109"
+  },
+  {
+   "id": "a2l-bild-wasserscheide",
+   "type": "image",
+   "question": "Oberflächlicher Lymphabfluss: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.5,
+     "y": 32.6,
+     "answer": "Nll. cervicales"
+    },
+    {
+     "n": 2,
+     "x": 20.5,
+     "y": 42.1,
+     "answer": "Nll. axillares"
+    },
+    {
+     "n": 3,
+     "x": 72.8,
+     "y": 42.1,
+     "answer": "Nll. parasternales"
+    },
+    {
+     "n": 4,
+     "x": 23.4,
+     "y": 65.0,
+     "answer": "Lymphatische Wasserscheide"
+    },
+    {
+     "n": 5,
+     "x": 23.2,
+     "y": 88.8,
+     "answer": "Nll. inguinales superficiales"
+    }
+   ],
+   "distractors": [
+    "Nll. inguinales profundi",
+    "Nll. intercostales"
+   ],
+   "image": "images/lymph-wasserscheide.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-bild-lymph-iliakal-1",
+   "type": "image",
+   "question": "Lymphknoten des Beckens und der Leiste: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.9,
+     "y": 10.5,
+     "answer": "Truncus lumbalis"
+    },
+    {
+     "n": 2,
+     "x": 17.6,
+     "y": 33.4,
+     "answer": "Nll. lumbales"
+    },
+    {
+     "n": 3,
+     "x": 82.7,
+     "y": 49.6,
+     "answer": "Nll. iliaci interni"
+    },
+    {
+     "n": 4,
+     "x": 82.7,
+     "y": 63.5,
+     "answer": "Nll. inguinales profundi"
+    }
+   ],
+   "distractors": [
+    "Cisterna chyli",
+    "Nll. parasternales",
+    "V. cava inferior"
+   ],
+   "image": "images/lymph-iliakal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-bild-lymph-iliakal-2",
+   "type": "image",
+   "question": "Lymphknoten des Beckens und der Leiste: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.3,
+     "y": 10.5,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 2,
+     "x": 82.7,
+     "y": 34.2,
+     "answer": "Nll. iliaci communes"
+    },
+    {
+     "n": 3,
+     "x": 17.6,
+     "y": 53.8,
+     "answer": "Nll. iliaci externi"
+    },
+    {
+     "n": 4,
+     "x": 17.5,
+     "y": 92.5,
+     "answer": "Nll. inguinales superficiales"
+    }
+   ],
+   "distractors": [
+    "Cisterna chyli",
+    "Nll. parasternales",
+    "Nll. lumbales"
+   ],
+   "image": "images/lymph-iliakal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-bild-lymph-axillaer-1",
+   "type": "image",
+   "question": "Lymphknoten der Achsel und Brustwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.7,
+     "y": 10.2,
+     "answer": "Ductus lymphaticus dexter"
+    },
+    {
+     "n": 2,
+     "x": 80.6,
+     "y": 20.9,
+     "answer": "Nll. cervicales"
+    },
+    {
+     "n": 3,
+     "x": 10.4,
+     "y": 39.8,
+     "answer": "V. axillaris"
+    },
+    {
+     "n": 4,
+     "x": 80.9,
+     "y": 59.8,
+     "answer": "V. subclavia"
+    },
+    {
+     "n": 5,
+     "x": 25.0,
+     "y": 92.0,
+     "answer": "V. thoracica lateralis"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "V. cephalica",
+    "Truncus jugularis"
+   ],
+   "image": "images/lymph-axillaer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-bild-lymph-axillaer-2",
+   "type": "image",
+   "question": "Lymphknoten der Achsel und Brustwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.9,
+     "y": 10.3,
+     "answer": "Truncus jugularis"
+    },
+    {
+     "n": 2,
+     "x": 21.2,
+     "y": 29.2,
+     "answer": "Truncus subclavius"
+    },
+    {
+     "n": 3,
+     "x": 80.2,
+     "y": 40.0,
+     "answer": "Angulus venosus dexter"
+    },
+    {
+     "n": 4,
+     "x": 80.2,
+     "y": 70.1,
+     "answer": "Nll. parasternales"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "V. cephalica",
+    "Truncus bronchomediastinalis"
+   ],
+   "image": "images/lymph-axillaer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-bild-lymph-axillaer-3",
+   "type": "image",
+   "question": "Lymphknoten der Achsel und Brustwand: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 35.9,
+     "y": 18.4,
+     "answer": "Truncus bronchomediastinalis"
+    },
+    {
+     "n": 2,
+     "x": 80.4,
+     "y": 29.2,
+     "answer": "V. jugularis interna"
+    },
+    {
+     "n": 3,
+     "x": 80.2,
+     "y": 53.3,
+     "answer": "V. brachiocephalica"
+    },
+    {
+     "n": 4,
+     "x": 17.7,
+     "y": 84.3,
+     "answer": "Nll. axillares"
+    }
+   ],
+   "distractors": [
+    "Ductus thoracicus",
+    "V. cephalica",
+    "Nll. cervicales"
+   ],
+   "image": "images/lymph-axillaer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 110"
+  },
+  {
+   "id": "a2l-cisterna-chyli",
+   "type": "single",
+   "question": "Auf welcher Höhe liegt die Cisterna chyli?",
+   "options": [
+    {
+     "text": "Th 12 bis L 2",
+     "correct": true
+    },
+    {
+     "text": "Th 5 bis Th 7"
+    },
+    {
+     "text": "L 4 bis S 1"
+    },
+    {
+     "text": "C 7 bis Th 2"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-ductus-thoracicus-verlauf",
+   "type": "single",
+   "question": "Wie verläuft der Ductus thoracicus?",
+   "options": [
+    {
+     "text": "Von der Cisterna chyli retroperitoneal rechts der Aorta nach kranial, auf Höhe Th 5 kreuzt er nach links",
+     "correct": true
+    },
+    {
+     "text": "Von der Cisterna chyli links der Aorta nach kranial, auf Höhe Th 5 kreuzt er nach rechts"
+    },
+    {
+     "text": "Vom Angulus venosus dexter nach kaudal bis zur Cisterna chyli"
+    },
+    {
+     "text": "Vor dem Sternum nach kranial bis zur V. brachiocephalica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-ductus-thoracicus-gebiet",
+   "type": "single",
+   "question": "Aus welchen Körperteilen führt der Ductus thoracicus Lymphe?",
+   "options": [
+    {
+     "text": "Aus beiden unteren Körpervierteln und dem linken oberen Körperviertel",
+     "correct": true
+    },
+    {
+     "text": "Nur aus der linken Körperhälfte"
+    },
+    {
+     "text": "Aus dem rechten oberen Körperviertel"
+    },
+    {
+     "text": "Aus beiden oberen Körpervierteln"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-ductus-dexter-gebiet",
+   "type": "single",
+   "question": "Aus welchem Gebiet führt der Ductus lymphaticus dexter Lymphe?",
+   "options": [
+    {
+     "text": "Aus der rechten oberen Körperhälfte (rechtes oberes Körperviertel)",
+     "correct": true
+    },
+    {
+     "text": "Aus der gesamten rechten Körperhälfte"
+    },
+    {
+     "text": "Aus beiden unteren Extremitäten"
+    },
+    {
+     "text": "Aus dem Abdomen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-dt-zufluesse",
+   "type": "matching",
+   "question": "Ductus thoracicus: Ordne den Zuflüssen ihr Einzugsgebiet zu.",
+   "pairs": [
+    {
+     "left": "Truncus subclavius sinister",
+     "right": "linke oberflächliche obere Rumpfwand, linke obere Extremität"
+    },
+    {
+     "left": "Truncus jugularis sinister",
+     "right": "linke Kopf- und Halsseite"
+    },
+    {
+     "left": "Truncus bronchomediastinalis sinister",
+     "right": "linke Thoraxseite"
+    },
+    {
+     "left": "Trunci intestinales",
+     "right": "Abdomen"
+    },
+    {
+     "left": "Truncus lumbalis dexter und sinister",
+     "right": "untere Extremitäten, Becken, tiefe Bauchwand"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-dld-zufluesse",
+   "type": "multiple",
+   "question": "Welche Lymphstämme münden in den Ductus lymphaticus dexter?",
+   "options": [
+    {
+     "text": "Truncus subclavius dexter",
+     "correct": true
+    },
+    {
+     "text": "Truncus jugularis dexter",
+     "correct": true
+    },
+    {
+     "text": "Truncus bronchomediastinalis dexter",
+     "correct": true
+    },
+    {
+     "text": "Truncus lumbalis dexter",
+     "explain": "Er mündet über die Cisterna chyli in den Ductus thoracicus."
+    },
+    {
+     "text": "Trunci intestinales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-cisterna-zufluesse",
+   "type": "multiple",
+   "question": "Welche Lymphstämme vereinigen sich zur Cisterna chyli?",
+   "options": [
+    {
+     "text": "Truncus lumbalis dexter",
+     "correct": true
+    },
+    {
+     "text": "Truncus lumbalis sinister",
+     "correct": true
+    },
+    {
+     "text": "Trunci intestinales",
+     "correct": true
+    },
+    {
+     "text": "Truncus jugularis sinister"
+    },
+    {
+     "text": "Truncus subclavius sinister"
+    }
+   ],
+   "image": "images/lymphstaemme.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-angulus-venosus",
+   "type": "single",
+   "question": "Welche Venen vereinigen sich im Angulus venosus (Venenwinkel)?",
+   "options": [
+    {
+     "text": "V. jugularis interna und V. subclavia",
+     "correct": true
+    },
+    {
+     "text": "V. jugularis externa und V. axillaris"
+    },
+    {
+     "text": "V. brachiocephalica dextra und sinistra"
+    },
+    {
+     "text": "V. azygos und V. cava superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-angulus-muendung",
+   "type": "matching",
+   "question": "Welcher Lymphgang mündet in welchen Venenwinkel?",
+   "pairs": [
+    {
+     "left": "Angulus venosus sinister",
+     "right": "Ductus thoracicus"
+    },
+    {
+     "left": "Angulus venosus dexter",
+     "right": "Ductus lymphaticus dexter"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-trunci-variation",
+   "type": "single",
+   "question": "Welche Variation der Mündung der Lymphstämme nennt die Folie?",
+   "options": [
+    {
+     "text": "Die Trunci können auch getrennt, also direkt im Venenwinkel münden",
+     "correct": true
+    },
+    {
+     "text": "Der Ductus thoracicus kann in die V. cava inferior münden"
+    },
+    {
+     "text": "Die Cisterna chyli kann im Thorax liegen"
+    },
+    {
+     "text": "Der Ductus lymphaticus dexter kann die gesamte rechte Körperhälfte drainieren"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  },
+  {
+   "id": "a2l-lymphe-rechtes-bein",
+   "type": "single",
+   "question": "In welchen Venenwinkel gelangt die Lymphe des **rechten** Beins?",
+   "options": [
+    {
+     "text": "In den Angulus venosus sinister, über den Ductus thoracicus",
+     "correct": true
+    },
+    {
+     "text": "In den Angulus venosus dexter, über den Ductus lymphaticus dexter"
+    },
+    {
+     "text": "In die V. cava inferior, über die Cisterna chyli"
+    },
+    {
+     "text": "In die V. femoralis dextra"
+    }
+   ],
+   "explanation": "Der Ductus thoracicus sammelt die Lymphe beider unteren Körperviertel. Nur das rechte obere Körperviertel fließt über den Ductus lymphaticus dexter ab.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 112"
+  }
+ ]
+}
