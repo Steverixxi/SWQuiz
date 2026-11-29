@@ -1,0 +1,306 @@
+{
+  "chapter": "VL 24 – Zellteilung I: Zellzyklus und Mitose",
+  "source": "Folien „Zellzyklus/Mitose“ Roschger WS26 (Moodle)",
+  "questions": [
+    { "id": "zzf-proliferation", "type": "multiple", "question": "Wozu ist die Zellvermehrung (Proliferation) laut Vorlesung notwendig?",
+      "options": [
+        { "text": "Wachstum des Organismus", "correct": true },
+        { "text": "Ersatz natürlich abgestorbener Zellen (z. B. Haut)", "correct": true },
+        { "text": "Regeneration und Wundheilung", "correct": true },
+        { "text": "Reduktion des Chromosomensatzes", "explain": "Das ist die Aufgabe der Meiose, nicht der Proliferation." }
+      ] },
+    { "id": "zzf-indirekte-kernteilung", "type": "single", "question": "Die Mitose ist eine „indirekte Kernteilung“. Was bedeutet das?",
+      "options": [
+        { "text": "Ungeschlechtliche Teilung des Kerns, bei der das genetische Material gleichmäßig auf zwei Tochterkerne verteilt wird", "correct": true },
+        { "text": "Der Kern teilt sich ohne vorherige DNA-Replikation" },
+        { "text": "Die Teilung erfolgt über eine Zwischenstufe mit haploidem Satz" },
+        { "text": "Zwei Zellen verschmelzen zu einer" }
+      ] },
+    { "id": "zzf-teilungsraten", "type": "matching", "question": "Ordne die Teilungsrate dem Zelltyp zu.",
+      "pairs": [
+        { "left": "Leberzellen (normal)", "right": "ca. 2× im Jahr, sonst G~0~-Phase" },
+        { "left": "Leberzellen bei akutem Leberschaden", "right": "Teilung alle 1–2 Tage" },
+        { "left": "Nervenzellen", "right": "Nach Differenzierung G~0~, keine Teilung mehr" },
+        { "left": "Tumorzellen", "right": "Hohe Teilungsrate (≤ 24 Stunden)" }
+      ] },
+    { "id": "zzf-interphase", "type": "single", "question": "Aus welchen Phasen besteht die **Interphase**?",
+      "options": [
+        { "text": "G~1~ + S + G~2~", "correct": true },
+        { "text": "G~1~ + S + G~2~ + M" },
+        { "text": "Prophase bis Telophase" },
+        { "text": "Nur der S-Phase" }
+      ] },
+    { "id": "zzf-phasen", "type": "matching", "question": "Ordne die Zellzyklusphase ihrer Funktion zu.",
+      "pairs": [
+        { "left": "G~1~-Phase", "right": "Wachstumsphase" },
+        { "left": "S-Phase", "right": "Synthesephase (DNA-Replikation)" },
+        { "left": "G~2~-Phase", "right": "Reparatur- und Vorbereitungsphase" },
+        { "left": "M-Phase", "right": "Kern- und Zellteilung" },
+        { "left": "G~0~-Phase", "right": "Ruhephase" }
+      ] },
+    { "id": "zzf-g1", "type": "multiple", "question": "Was passiert in der **G~1~-Phase**?",
+      "options": [
+        { "text": "Wachstum der Zelle", "correct": true },
+        { "text": "RNA- und Proteinsynthese", "correct": true },
+        { "text": "Vorbereitung zur DNA-Replikation", "correct": true },
+        { "text": "Durch Entzug von Überlebensfaktoren Übergang in die G~0~-Phase", "correct": true },
+        { "text": "Verdopplung der DNA", "explain": "Die Replikation findet in der S-Phase statt." }
+      ] },
+    { "id": "zzf-g0", "type": "multiple", "question": "Welche Aussagen zur **G~0~-Phase** stimmen?",
+      "options": [
+        { "text": "Die Zelle scheidet aus dem aktiven Teilungszyklus aus", "correct": true },
+        { "text": "Terminal differenzierte Zellen (Nerven-, Muskelzellen) bleiben in G~0~", "correct": true },
+        { "text": "Kontaktinhibition kann Zellen in G~0~ bringen", "correct": true },
+        { "text": "Ein Wiedereintritt in G~1~ ist möglich (Nährstoffe, Verletzung, Antigen-Aktivierung bei Lymphozyten)", "correct": true },
+        { "text": "Aus G~0~ gibt es nie einen Weg zurück in den Zellzyklus", "explain": "Leberzellen bei Verletzung oder Lymphozyten nach Antigen-Aktivierung treten wieder ein." }
+      ] },
+    { "id": "zzf-sync-kultur", "type": "single", "question": "Wie können Zellen in Kultur **synchronisiert** werden?",
+      "options": [
+        { "text": "Mangel an Wachstumsfaktoren bringt alle Zellen in die G~0~-Phase", "correct": true },
+        { "text": "Durch Erhöhung der Temperatur" },
+        { "text": "Durch Zugabe von Antibiotika" },
+        { "text": "Durch UV-Bestrahlung" }
+      ],
+      "explanation": "Alternativ halten Chemikalien wie Desoxythymidin die Zellen in einer bestimmten Phase (S-Phase) fest." },
+    { "id": "zzf-desoxythymidin", "type": "single", "question": "In welcher Phase hält **Desoxythymidin** Zellen in Kultur fest (Synchronisierung)?",
+      "options": [
+        { "text": "S-Phase", "correct": true },
+        { "text": "G~0~-Phase" },
+        { "text": "Metaphase" },
+        { "text": "G~2~-Phase" }
+      ] },
+    { "id": "zzf-s-phase", "type": "multiple", "question": "Welche Aussagen zur **S-Phase** stimmen?",
+      "options": [
+        { "text": "Die DNA wird verdoppelt (repliziert)", "correct": true },
+        { "text": "Bei Säugetierzellen dauert sie ca. 7 Stunden", "correct": true },
+        { "text": "Am Ende bestehen die Chromosomen aus jeweils 2 identischen Chromatiden", "correct": true },
+        { "text": "Die Chromosomen werden auf die Tochterzellen verteilt", "explain": "Das passiert erst in der Mitose." }
+      ] },
+    { "id": "zzf-g2-phase", "type": "multiple", "question": "Was passiert in der **G~2~-Phase**?",
+      "options": [
+        { "text": "Vorbereitung der Mitose (bei menschlichen Zellen ca. 4 h)", "correct": true },
+        { "text": "RNA- und Proteinsynthese", "correct": true },
+        { "text": "Kontrolle des genetischen Materials und Reparatur von DNA-Schäden", "correct": true },
+        { "text": "Kondensation der Chromosomen", "correct": true },
+        { "text": "Dauert die Reparatur zu lange oder gibt es zu viele Fehler, wird die Apoptose eingeleitet", "correct": true },
+        { "text": "Trennung der Schwesterchromatiden", "explain": "Das passiert in der Anaphase der Mitose." }
+      ] },
+    { "id": "zzf-prophase", "type": "multiple", "question": "Was kennzeichnet die **Prophase** der Mitose?",
+      "options": [
+        { "text": "Kondensierung der Chromosomen (lichtmikroskopisch sichtbar)", "correct": true },
+        { "text": "Chromosomen bestehen aus 2 identischen Schwesterchromatiden, über das Centromer verbunden", "correct": true },
+        { "text": "Centrosomen wandern zu den Zellpolen", "correct": true },
+        { "text": "Entstehung des Spindelapparates", "correct": true },
+        { "text": "Kernmembran und Kernkörperchen zerfallen", "explain": "Das ist das Kennzeichen der Prometaphase." }
+      ] },
+    { "id": "zzf-prometaphase", "type": "multiple", "question": "Was passiert in der **Prometaphase**?",
+      "options": [
+        { "text": "Kernmembran und Kernkörperchen zerfallen", "correct": true },
+        { "text": "Ein bipolarer Spindelapparat hat sich gebildet", "correct": true },
+        { "text": "Chromosomen heften an den Spindelpolen", "correct": true },
+        { "text": "Chromosomen ordnen sich in der Äquatorialebene an", "explain": "Das passiert erst in der Metaphase." }
+      ] },
+    { "id": "zzf-mtoc", "type": "single", "question": "Was sind die **Mikrotubuli-organisierenden Zentren (MTOC)** der Mitosespindel?",
+      "options": [
+        { "text": "Die Centrosomen", "correct": true },
+        { "text": "Die Kinetochore" },
+        { "text": "Die Nucleoli" },
+        { "text": "Die Centromere" }
+      ],
+      "explanation": "Die Centrosomen sind die Ausgangspunkte für die Bildung der Mitosespindel." },
+    { "id": "zzf-spindel-mt", "type": "matching", "question": "Ordne die Mikrotubuli-Typen des Spindelapparats ihrer Beschreibung zu.",
+      "pairs": [
+        { "left": "Pol-Mikrotubuli", "right": "Reichen weit über die Äquatorialebene hinaus und überlappen einander (Pol zu Pol)" },
+        { "left": "Kinetochor-Mikrotubuli", "right": "Vom Centromer/Kinetochor zum Zellpol" },
+        { "left": "Astral-Mikrotubuli", "right": "Sternförmig um den Zellpol angeordnet" }
+      ],
+      "distractors": ["Verbinden die beiden Schwesterchromatiden miteinander"] },
+    { "id": "zzf-metaphase", "type": "multiple", "question": "Welche Aussagen zur **Metaphase** stimmen?",
+      "options": [
+        { "text": "Die DNA verdichtet sich, Chromosomen werden kürzer und dicker (X-Form)", "correct": true },
+        { "text": "Chromosomen sind in Form und Größe unterscheidbar (Karyogramm)", "correct": true },
+        { "text": "Chromosomen ordnen sich in der Äquatorialebene (Metaphasenplatte) an", "correct": true },
+        { "text": "Die Schwesterchromatiden werden getrennt", "explain": "Das passiert erst in der Anaphase." }
+      ] },
+    { "id": "zzf-karyogramm", "type": "single", "question": "In welcher Mitosephase wird das **Karyogramm** erstellt (Chromosomen in Form und Größe unterscheidbar)?",
+      "options": [
+        { "text": "Metaphase", "correct": true },
+        { "text": "Prophase" },
+        { "text": "Anaphase" },
+        { "text": "Interphase" }
+      ] },
+    { "id": "zzf-anaphase", "type": "multiple", "question": "Was passiert in der **Anaphase** der Mitose?",
+      "options": [
+        { "text": "Die Chromosomen trennen sich in Chromatiden", "correct": true },
+        { "text": "Die Chromatiden werden zu entgegengesetzten Spindelpolen gezogen", "correct": true },
+        { "text": "Dabei verkürzt sich die Halbspindel", "correct": true },
+        { "text": "Die Kernmembran wird neu gebildet", "explain": "Das passiert in der Telophase." }
+      ] },
+    { "id": "zzf-telophase", "type": "multiple", "question": "Was passiert in der **Telophase** (Beginn der Zytokinese)?",
+      "options": [
+        { "text": "Die Kernmembran wird neu gebildet, der Zellkern wird sichtbar", "correct": true },
+        { "text": "Der kontraktile Ring wird ausgebildet und zieht die Zellmembran nach innen", "correct": true },
+        { "text": "Die Chromatiden dekondensieren", "correct": true },
+        { "text": "Die Chromosomen ordnen sich in der Äquatorialebene an", "explain": "Das ist die Metaphase." }
+      ] },
+    { "id": "zzf-zytokinese", "type": "multiple", "question": "Was passiert bei der vollständigen **Zytokinese**?",
+      "options": [
+        { "text": "Verteilung der Zellorganellen", "correct": true },
+        { "text": "Durchschnürung des Zytoplasmas in 2 Tochterzellen", "correct": true },
+        { "text": "Bildung einer neuen Zellmembran", "correct": true },
+        { "text": "Trennung der homologen Chromosomen", "explain": "Homologe Chromosomen werden nur in der Meiose I getrennt." }
+      ] },
+    { "id": "zzf-if-phasen", "type": "image", "question": "Fluoreszenzmikroskopie (Mikrotubuli grün, DNA blau): Ordne den markierten Zellen das Mitosestadium zu.",
+      "image": "images/mitose-phasen-fluoreszenz.jpg",
+      "labels": [
+        { "n": 1, "x": 2, "y": 11, "answer": "Metaphase" },
+        { "n": 2, "x": 17, "y": 11, "answer": "Telophase" },
+        { "n": 3, "x": 43, "y": 11, "answer": "Prometaphase" },
+        { "n": 4, "x": 58, "y": 11, "answer": "Zytokinese" },
+        { "n": 5, "x": 84, "y": 11, "answer": "Anaphase" }
+      ],
+      "distractors": ["Prophase", "Interphase"],
+      "explanation": "1: kompakte Metaphasenplatte in der Spindel. 2: Telophase mit Mittelkörper zwischen den dekondensierenden Kernen. 3: bipolare Spindel bildet sich, Chromosomen noch nicht ausgerichtet. 4: zwei getrennte Tochterzellen. 5: Chromatiden wandern zu den Polen.",
+      "source": "Folien Roschger, Bilder: Rump A. et al., J Cell Sci 2011" },
+    { "id": "zzf-regulation-aussen", "type": "multiple", "question": "Welche **äußeren Faktoren** regulieren den Zellzyklus?",
+      "options": [
+        { "text": "Zellgröße", "correct": true },
+        { "text": "Nährstoffangebot", "correct": true },
+        { "text": "Wachstumsfaktoren", "correct": true },
+        { "text": "An- oder Abwesenheit von Nachbarzellen (zu dicht gewachsen → G~0~)", "correct": true },
+        { "text": "Crossing-over", "explain": "Crossing-over gehört zur Meiose, nicht zur Zellzyklusregulation." }
+      ] },
+    { "id": "zzf-kontrollpunkte", "type": "matching", "question": "Ordne die Kontrollpunkte des Zellzyklus zu.",
+      "pairs": [
+        { "left": "G~1~-Restriktionspunkt", "right": "Ende der G~1~-Phase: Ist die Zelle „reif“ für die S-Phase? (Wachstumsfaktoren, Nährstoffe, DNA-Schäden)" },
+        { "left": "G~2~-Restriktionspunkt", "right": "Ende der G~2~-Phase: Kontrolle der DNA-Replikation" },
+        { "left": "Spindel-Kontrollpunkt", "right": "In der Metaphase: sichert korrekte Verteilung der Chromosomen" }
+      ] },
+    { "id": "zzf-spindelkontrolle", "type": "single", "question": "Wann werden die Chromosomen am **Spindel-Kontrollpunkt** zur Trennung freigegeben?",
+      "options": [
+        { "text": "Erst bei Anheftung der Mikrotubuli am Kinetochor", "correct": true },
+        { "text": "Sobald die Kernmembran zerfallen ist" },
+        { "text": "Sobald die DNA repliziert wurde" },
+        { "text": "Nach Abschluss der Zytokinese" }
+      ] },
+    { "id": "zzf-cycline", "type": "multiple", "question": "Welche Aussagen zu den **Cyclinen** stimmen?",
+      "options": [
+        { "text": "Proteine, die die phasenspezifische Genexpression im Zellzyklus steuern", "correct": true },
+        { "text": "Die Cyclinfamilie besteht aus 4 Subtypen: A, B, D und E", "correct": true },
+        { "text": "Ihre Konzentrationen unterliegen phasenabhängigen Schwankungen", "correct": true },
+        { "text": "Sie bauen den Spindelapparat ab", "explain": "Cycline steuern über CDKs die Phasenübergänge, sie bauen keine Spindel ab." }
+      ] },
+    { "id": "zzf-cyclin-kurve", "type": "flashcard",
+      "front": "Wie verlaufen die Konzentrationen der 4 Cycline im Zellzyklus?",
+      "back": "**Cyclin D**: breiter Verlauf über fast den ganzen Zyklus. **Cyclin E**: Gipfel am Übergang G~1~/S. **Cyclin A**: steigt in der S-Phase, Gipfel um G~2~/M. **Cyclin B**: Gipfel in der Mitose.",
+      "image": "images/zellzyklus-cycline.jpg", "imageOnBack": true },
+    { "id": "zzf-cdk", "type": "multiple", "question": "Welche Aussagen zu den **Cyclin-abhängigen Kinasen (CDKs)** stimmen?",
+      "options": [
+        { "text": "Sie wirken an den Kontrollpunkten", "correct": true },
+        { "text": "Aktivierung durch Cycline und Proteinkinasen (Phosphorylierung)", "correct": true },
+        { "text": "Sie initiieren den Übergang in die nächste Phase", "correct": true },
+        { "text": "Bei DNA-Schäden werden sie durch CDK-Inhibitoren (CKIs) gehemmt", "correct": true },
+        { "text": "Sie replizieren die DNA", "explain": "Das machen DNA-Polymerasen in der S-Phase." }
+      ] },
+    { "id": "zzf-negative-regulatoren", "type": "matching", "question": "Ordne die negativen Regulatoren des Zellzyklus zu.",
+      "pairs": [
+        { "left": "p53 und p21", "right": "Arretierung des Zellzyklus bei DNA-Schäden (Reparatur/Apoptose)" },
+        { "left": "Retinoblastom-Protein (pRb)", "right": "Verhindert den G~1~-S-Übergang" },
+        { "left": "Tumorsuppressoren allgemein", "right": "Verhindern das Wachstum von Zellen mit fehlerhaftem Erbgut" }
+      ] },
+    { "id": "zzf-seneszenz", "type": "multiple", "question": "Welche Aussagen zur **Seneszenz** stimmen?",
+      "options": [
+        { "text": "Seneszente Zellen sind in der G~0~-Phase „arretiert“", "correct": true },
+        { "text": "Sie teilen sich nicht mehr, haben aber noch viele normale Funktionen", "correct": true },
+        { "text": "Sie sezernieren Entzündungsbotenstoffe, worauf das Immunsystem sie beseitigt", "correct": true },
+        { "text": "Im Alter erlahmt die Beseitigung: entzündliche Umgebung, assoziiert mit Arteriosklerose, Demenz und Arthritis", "correct": true },
+        { "text": "Seneszente Zellen teilen sich besonders schnell", "explain": "Seneszenz bedeutet gerade den Verlust der Teilungsfähigkeit." }
+      ] },
+    { "id": "zzf-seneszenz-marker", "type": "single", "question": "Welcher **Biomarker** ist für seneszente Zellen gängig?",
+      "options": [
+        { "text": "β-Galaktosidase (SA-β-Gal)", "correct": true },
+        { "text": "p53" },
+        { "text": "Cyclin B" },
+        { "text": "Hämoglobin" }
+      ] },
+    { "id": "zzf-seneszenz-arten", "type": "matching", "question": "Ordne die Seneszenz-Formen ihrer Ursache zu.",
+      "pairs": [
+        { "left": "Replikative Seneszenz", "right": "Telomerverkürzung (irreversibler Verlust der Teilungsfähigkeit)" },
+        { "left": "Zelluläre Seneszenz", "right": "Stressfaktoren, Onkogen-Aktivierung, ROS und andere DNA-schädigende Stimuli" }
+      ] },
+    { "id": "zzf-seneszenz-maus", "type": "single", "question": "Was zeigte die Entfernung seneszenter Zellen in transgenen **Mäusen** (Baker et al. 2016)?",
+      "options": [
+        { "text": "Die Mäuse lebten 17–35 % länger und waren körperlich und geistig fitter", "correct": true },
+        { "text": "Die Mäuse entwickelten mehr Tumoren" },
+        { "text": "Es gab keinen Effekt auf die Lebensdauer" },
+        { "text": "Die Mäuse wurden unfruchtbar" }
+      ],
+      "explanation": "Zusätzlich: weniger alterstypische Veränderungen an Nieren, Herz und Fettgewebe, seltener Grauer Star, langsameres Tumorwachstum." },
+    { "id": "zzf-seneszenz-tumor", "type": "multiple", "question": "Welche Aussagen zu **Seneszenz und Tumoren** stimmen?",
+      "options": [
+        { "text": "Chemo- oder Strahlentherapie kann therapieinduzierte Seneszenz in Krebszellen auslösen", "correct": true },
+        { "text": "Seneszente Tumorzellen proliferieren nicht mehr", "correct": true },
+        { "text": "Die Umprogrammierung von Krebszellen in Krebsstammzellen wird gefördert (Rezidiv, Progression)", "correct": true },
+        { "text": "Selten gibt es einen spontanen Wiedereintritt in den Zellzyklus mit besonders aggressivem Tumorwachstum", "correct": true },
+        { "text": "Senolytika (z. B. Dasatinib, Navitoclax) sollen seneszente Zellen beseitigen", "correct": true },
+        { "text": "Seneszente Krebszellen sind immer harmlos", "explain": "Gerade die Umprogrammierung und der Wiedereintritt machen sie gefährlich." }
+      ] },
+    { "id": "zzf-zytostatika-prinzip", "type": "multiple", "question": "Welche Aussagen zum Wirkprinzip der **Zytostatika** stimmen?",
+      "options": [
+        { "text": "Toxische, chemische Substanzen, die im Rahmen der Chemotherapie eingesetzt werden", "correct": true },
+        { "text": "Sie stören, verzögern oder verhindern den Zellzyklus", "correct": true },
+        { "text": "Sie greifen sich schnell teilende Zellen an (Tumorzellen haben eine höhere Teilungsrate)", "correct": true },
+        { "text": "Nebenwirkungen entstehen, weil auch gesunde, sich schnell teilende Zellen (z. B. Epithelzellen) getroffen werden", "correct": true },
+        { "text": "Sie wirken ausschließlich auf Tumorzellen", "explain": "Die Selektivität ist nur teilweise, daher die Nebenwirkungen." }
+      ] },
+    { "id": "zzf-zytostatika-klassen", "type": "matching", "question": "Ordne die Zytostatika-Klasse ihrem Wirkmechanismus zu.",
+      "pairs": [
+        { "left": "Alkylantien", "right": "Übertragen Alkylgruppen auf die DNA → Hemmung der Replikation" },
+        { "left": "Platinanaloga", "right": "Quervernetzung der DNA über kovalente Bindung des Platinatoms an zwei Nukleinbasen" },
+        { "left": "Interkalantien", "right": "Planare Ringe lagern sich zwischen Basenpaare, Polymerasen können nicht mehr binden" },
+        { "left": "Vincaalkaloide", "right": "Binden an Tubulin (Spindelgift) → behindern die Bildung der Mikrotubuli" },
+        { "left": "Taxane", "right": "Binden an β-Tubulin → hemmen den Abbau der Spindelfasern" },
+        { "left": "Topoisomerase-Hemmer", "right": "Nicht behebbare Einzel- und Doppelstrangbrüche" },
+        { "left": "Antimetabolite", "right": "Nukleotid-ähnliche Moleküle, Einbau in DNA/RNA → Hemmung der DNA-Synthese" }
+      ] },
+    { "id": "zzf-zytostatika-beispiele", "type": "matching", "question": "Ordne den Wirkstoff seiner Zytostatika-Klasse zu.",
+      "pairs": [
+        { "left": "Cyclophosphamid", "right": "Alkylantien" },
+        { "left": "Cisplatin", "right": "Platinanaloga" },
+        { "left": "Doxorubicin", "right": "Interkalantien" },
+        { "left": "Vincristin", "right": "Vincaalkaloide" },
+        { "left": "Paclitaxel", "right": "Taxane" },
+        { "left": "Etoposid", "right": "Topoisomerase-Hemmer" },
+        { "left": "5-Fluoruracil", "right": "Antimetabolite" }
+      ] },
+    { "id": "zzf-vinca-vs-taxane", "type": "single", "question": "Was ist der Unterschied zwischen **Vincaalkaloiden** und **Taxanen**?",
+      "options": [
+        { "text": "Vincaalkaloide verhindern den Aufbau der Mikrotubuli, Taxane hemmen deren Abbau (Depolymerisation)", "correct": true },
+        { "text": "Taxane verhindern den Aufbau, Vincaalkaloide den Abbau der Mikrotubuli" },
+        { "text": "Beide hemmen die DNA-Replikation direkt" },
+        { "text": "Vincaalkaloide wirken nur in der S-Phase" }
+      ],
+      "explanation": "Beide blockieren die Mitose über die Spindelfasern, aber an entgegengesetzten Enden der Mikrotubuli-Dynamik." },
+    { "id": "zzf-5fu", "type": "single", "question": "Warum ist **5-Fluoruracil** die wichtigste Substanz in der Radiochemotherapie?",
+      "options": [
+        { "text": "Antimetabolite erhöhen vermutlich die Empfindlichkeit der Zellen gegenüber Strahlung", "correct": true },
+        { "text": "Es schützt gesundes Gewebe vor Strahlung" },
+        { "text": "Es verstärkt die DNA-Reparatur" },
+        { "text": "Es wirkt nur in der Mitose" }
+      ] },
+    { "id": "zzf-topo-s", "type": "single", "question": "Auf welche Zellzyklusphase ist die Wirksamkeit der **Topoisomerase-Hemmer** beschränkt?",
+      "options": [
+        { "text": "S-Phase (DNA-Synthese)", "correct": true },
+        { "text": "G~0~-Phase" },
+        { "text": "Metaphase" },
+        { "text": "Telophase" }
+      ] },
+    { "id": "zzf-taxane-herkunft", "type": "single", "question": "Woraus wurden die **Taxane** ursprünglich gewonnen?",
+      "options": [
+        { "text": "Aus der Rinde der Pazifischen Eibe (in den 1960ern entdeckt, seit 1994 synthetisch)", "correct": true },
+        { "text": "Aus Schimmelpilzen" },
+        { "text": "Aus dem Immergrün (Vinca)" },
+        { "text": "Aus Platinverbindungen" }
+      ] }
+  ]
+}
