@@ -1,0 +1,1891 @@
+{
+ "chapter": "ANG 3 – Schultergürtel: Gelenke, Gleitlager und Muskulatur",
+ "source": "Skript ANG 3 – Obere Extremität",
+ "questions": [
+  {
+   "id": "a3g-cingulum-knochen",
+   "type": "single",
+   "question": "Welche Knochen bilden das **Cingulum membri superioris**?",
+   "options": [
+    {
+     "text": "Clavicula und Scapula",
+     "correct": true
+    },
+    {
+     "text": "Clavicula, Scapula und Humerus",
+     "explain": "Der Humerus gehört zum Brachium, also zur freien Extremität."
+    },
+    {
+     "text": "Scapula und Sternum",
+     "explain": "Das Sternum gehört zum Thorax, es ist nur Gelenkpartner der Clavicula."
+    },
+    {
+     "text": "Clavicula und Costa I"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 22"
+  },
+  {
+   "id": "a3g-gelenke-partner",
+   "type": "matching",
+   "question": "Ordne den Verbindungen von Schultergürtel und Schulter ihre Partner zu.",
+   "pairs": [
+    {
+     "left": "Art. sternoclavicularis",
+     "right": "Sternum und Clavicula"
+    },
+    {
+     "left": "Art. acromioclavicularis",
+     "right": "Clavicula und Scapula"
+    },
+    {
+     "left": "Thorakoskapuläres Gleitlager",
+     "right": "Thorax und Scapula"
+    },
+    {
+     "left": "Art. humeri",
+     "right": "Scapula und Humerus"
+    }
+   ],
+   "distractors": [
+    "Sternum und Scapula",
+    "Clavicula und Humerus"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 22"
+  },
+  {
+   "id": "a3g-einbau",
+   "type": "single",
+   "question": "Wie ist das Cingulum membri superioris mit dem Rumpfskelett verbunden?",
+   "options": [
+    {
+     "text": "Es ist nicht in das Rumpfskelett eingebaut, sondern liegt ihm ventral und dorsal auf",
+     "correct": true
+    },
+    {
+     "text": "Es ist wie das Cingulum membri inferioris fest in das Rumpfskelett eingebaut"
+    },
+    {
+     "text": "Es ist über eine Synostose mit der Columna vertebralis verbunden"
+    },
+    {
+     "text": "Es ist über die Scapula knöchern mit den Costae verbunden"
+    }
+   ],
+   "explanation": "Darum ist der Schultergürtel sehr beweglich. Die Scapula wird fast nur durch Muskeln am Thorax geführt (Muskelschlingen).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 23"
+  },
+  {
+   "id": "a3g-einziges-gelenk",
+   "type": "single",
+   "question": "Über welches echte Gelenk steht der Schultergürtel mit dem Rumpfskelett in Verbindung?",
+   "options": [
+    {
+     "text": "Art. sternoclavicularis",
+     "correct": true
+    },
+    {
+     "text": "Art. acromioclavicularis",
+     "explain": "Sie verbindet Clavicula und Scapula, also zwei Knochen des Schultergürtels."
+    },
+    {
+     "text": "Art. humeri",
+     "explain": "Sie verbindet Scapula und Humerus."
+    },
+    {
+     "text": "Thorakoskapuläres Gleitlager",
+     "explain": "Es ist nur eine gelenkähnliche Verschiebeeinrichtung, kein echtes Gelenk."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 22"
+  },
+  {
+   "id": "a3g-funktionelle-einheit",
+   "type": "multiple",
+   "question": "Welche Verbindungen bilden bei Bewegungen des Schultergürtels eine funktionelle Einheit?",
+   "options": [
+    {
+     "text": "Art. sternoclavicularis (SCG)",
+     "correct": true
+    },
+    {
+     "text": "Art. acromioclavicularis (ACG)",
+     "correct": true
+    },
+    {
+     "text": "Thorakoskapuläres Gleitlager (TSG)",
+     "correct": true
+    },
+    {
+     "text": "Art. cubiti"
+    },
+    {
+     "text": "Art. radioulnaris proximalis"
+    }
+   ],
+   "explanation": "Jede Verlagerung der Scapula auf dem Thorax (TSG) geht mit Bewegungen in SCG und ACG einher.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 23"
+  },
+  {
+   "id": "a3g-bewegungen",
+   "type": "multiple",
+   "question": "Welche Bewegungen des Schultergürtels werden unterschieden?",
+   "options": [
+    {
+     "text": "Elevation und Depression",
+     "correct": true
+    },
+    {
+     "text": "Protraktion und Retraktion",
+     "correct": true
+    },
+    {
+     "text": "Rotation (Schwenken des Angulus inferior der Scapula nach lateral)",
+     "correct": true
+    },
+    {
+     "text": "Pronation und Supination",
+     "explain": "Das sind Umwendbewegungen des Unterarms."
+    },
+    {
+     "text": "Innen- und Außenrotation",
+     "explain": "Das sind Bewegungen in der Art. humeri."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 23"
+  },
+  {
+   "id": "a3g-bild-bewegungen",
+   "type": "matching",
+   "question": "Welche Bewegung des Schultergürtels zeigt die jeweilige Teilabbildung?",
+   "pairs": [
+    {
+     "left": "a",
+     "right": "Elevation und Depression"
+    },
+    {
+     "left": "b",
+     "right": "Protraktion und Retraktion"
+    },
+    {
+     "left": "c",
+     "right": "Rotation (Schwenken des Angulus inferior nach lateral)"
+    }
+   ],
+   "distractors": [
+    "Anteversion und Retroversion",
+    "Abduktion und Adduktion"
+   ],
+   "image": "images/schulterguertel-bewegungen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 23"
+  },
+  {
+   "id": "a3g-bewegungen-definition",
+   "type": "matching",
+   "question": "Ordne den Bewegungen des Schultergürtels die Verlagerung der Scapula zu.",
+   "pairs": [
+    {
+     "left": "Elevation",
+     "right": "nach kranial (Heben)"
+    },
+    {
+     "left": "Depression",
+     "right": "nach kaudal (Senken)"
+    },
+    {
+     "left": "Protraktion",
+     "right": "nach ventrolateral"
+    },
+    {
+     "left": "Retraktion",
+     "right": "nach medial zur Columna vertebralis"
+    },
+    {
+     "left": "Rotation",
+     "right": "Schwenken des Angulus inferior nach lateral"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 23"
+  },
+  {
+   "id": "a3g-rotation-sinn",
+   "type": "single",
+   "question": "Wozu dient das Schwenken des Angulus inferior der Scapula nach lateral?",
+   "options": [
+    {
+     "text": "Die Cavitas glenoidalis wird nach kranial gerichtet, das ermöglicht die Elevation des Arms über die Horizontale",
+     "correct": true
+    },
+    {
+     "text": "Die Cavitas glenoidalis wird nach kaudal gerichtet, das ermöglicht die Adduktion"
+    },
+    {
+     "text": "Die Clavicula wird entlastet, damit sie nicht frakturiert"
+    },
+    {
+     "text": "Der Arm wird dadurch innenrotiert"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "a3g-skapularebene",
+   "type": "single",
+   "question": "Um etwa wie viel Grad ist die Skapularebene gegen die Frontalebene nach ventral geneigt?",
+   "options": [
+    {
+     "text": "30°",
+     "correct": true
+    },
+    {
+     "text": "60°",
+     "explain": "Etwa 60° beträgt der Winkel zwischen Clavicula und Scapula."
+    },
+    {
+     "text": "10°"
+    },
+    {
+     "text": "90°"
+    }
+   ],
+   "explanation": "Die Scapula liegt dem gewölbten Thorax schräg an. Die Cavitas glenoidalis zeigt deshalb nach lateral und ventral.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-winkel-clavicula-scapula",
+   "type": "single",
+   "question": "Welchen Winkel bilden Clavicula und Scapula in der Ansicht von kranial etwa?",
+   "options": [
+    {
+     "text": "60°",
+     "correct": true
+    },
+    {
+     "text": "30°",
+     "explain": "Um 30° ist die Skapularebene gegen die Frontalebene geneigt."
+    },
+    {
+     "text": "90°"
+    },
+    {
+     "text": "120°"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-kranial-1",
+   "type": "image",
+   "question": "Schultergürtel von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.6,
+     "y": 11.3,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 2,
+     "x": 9.2,
+     "y": 25.0,
+     "answer": "Incisura scapulae"
+    },
+    {
+     "n": 3,
+     "x": 92.3,
+     "y": 51.8,
+     "answer": "Atlas"
+    },
+    {
+     "n": 4,
+     "x": 17.8,
+     "y": 61.3,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 5,
+     "x": 58.2,
+     "y": 95.7,
+     "answer": "Art. sternoclavicularis"
+    }
+   ],
+   "distractors": [
+    "Art. humeri",
+    "Spina scapulae",
+    "Planum scapulare (Skapularebene)"
+   ],
+   "image": "images/schulterguertel-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-kranial-2",
+   "type": "image",
+   "question": "Schultergürtel von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.1,
+     "y": 14.3,
+     "answer": "Planum scapulare (Skapularebene)"
+    },
+    {
+     "n": 2,
+     "x": 9.2,
+     "y": 34.8,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 12.9,
+     "y": 53.2,
+     "answer": "Cavitas glenoidalis"
+    },
+    {
+     "n": 4,
+     "x": 92.2,
+     "y": 74.2,
+     "answer": "Manubrium sterni"
+    }
+   ],
+   "distractors": [
+    "Art. humeri",
+    "Spina scapulae",
+    "Fossa supraspinata"
+   ],
+   "image": "images/schulterguertel-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-kranial-3",
+   "type": "image",
+   "question": "Schultergürtel von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.5,
+     "y": 17.4,
+     "answer": "Fossa supraspinata"
+    },
+    {
+     "n": 2,
+     "x": 9.0,
+     "y": 42.9,
+     "answer": "Art. acromioclavicularis"
+    },
+    {
+     "n": 3,
+     "x": 58.6,
+     "y": 61.0,
+     "answer": "Costa I"
+    },
+    {
+     "n": 4,
+     "x": 31.0,
+     "y": 82.5,
+     "answer": "Clavicula"
+    }
+   ],
+   "distractors": [
+    "Art. humeri",
+    "Spina scapulae",
+    "Incisura scapulae"
+   ],
+   "image": "images/schulterguertel-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-tsg-definition",
+   "type": "single",
+   "question": "Was ist das **thorakoskapuläre Gleitlager** (TSG)?",
+   "options": [
+    {
+     "text": "Eine Verschiebeeinrichtung (gelenkähnliche Verbindung) aus myofaszialen Gleitflächen und lockerem Binde- und Fettgewebe",
+     "correct": true
+    },
+    {
+     "text": "Ein echtes Gelenk mit Capsula articularis und Gelenkknorpel"
+    },
+    {
+     "text": "Eine Syndesmose zwischen Scapula und Costae"
+    },
+    {
+     "text": "Eine Bursa zwischen Scapula und Clavicula"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-tsg-spalten",
+   "type": "matching",
+   "question": "Zwischen welchen Strukturen liegen die beiden Gleitspalten des TSG?",
+   "pairs": [
+    {
+     "left": "Dorsomedialer Gleitspalt",
+     "right": "Thorax (Costae und Mm. intercostales externi) und M. serratus anterior"
+    },
+    {
+     "left": "Anterolateraler Gleitspalt",
+     "right": "M. serratus anterior und M. subscapularis (und somit Scapula)"
+    }
+   ],
+   "distractors": [
+    "M. subscapularis und M. infraspinatus",
+    "M. serratus anterior und M. pectoralis minor"
+   ],
+   "image": "images/tsg-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-tsg-serratus",
+   "type": "single",
+   "question": "Welcher Muskel liegt zwischen den beiden Gleitspalten des TSG?",
+   "options": [
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis",
+     "explain": "Er liegt der Scapula direkt an und begrenzt den anterolateralen Gleitspalt von dorsal."
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. pectoralis minor"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-tsg-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das TSG?",
+   "options": [
+    {
+     "text": "Ermöglicht die gleitende Bewegung zwischen Scapula und Thorax",
+     "correct": true
+    },
+    {
+     "text": "Reduziert die Reibung und verbessert die Gleitfähigkeit zwischen Scapula und Thorax",
+     "correct": true
+    },
+    {
+     "text": "Wichtig für die Elevation des Arms (Abduktion über die Horizontale hinaus)",
+     "correct": true
+    },
+    {
+     "text": "Verbindet Scapula und Costae knöchern"
+    },
+    {
+     "text": "Begrenzt die Abduktion des Arms auf 90°"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-tsg-kein-gelenk",
+   "type": "single",
+   "question": "Warum ist das TSG kein echtes Gelenk?",
+   "options": [
+    {
+     "text": "Es fehlen knorpelüberzogene Gelenkflächen und eine Gelenkkapsel, die Scapula gleitet auf Muskeln und lockerem Bindegewebe",
+     "correct": true
+    },
+    {
+     "text": "Weil es nur einen Freiheitsgrad besitzt"
+    },
+    {
+     "text": "Weil es durch straffe Bänder unbeweglich gehalten wird"
+    },
+    {
+     "text": "Weil die Scapula direkt mit den Costae verwachsen ist"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-tsg-1",
+   "type": "image",
+   "question": "Thorakoskapuläres Gleitlager (Ansicht von kranial): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.0,
+     "y": 8.7,
+     "answer": "Scapula"
+    },
+    {
+     "n": 2,
+     "x": 88.0,
+     "y": 14.7,
+     "answer": "Thorakoskapuläres Gleitlager, dorsomedialer Gleitspalt"
+    },
+    {
+     "n": 3,
+     "x": 14.9,
+     "y": 33.4,
+     "answer": "Acromion"
+    },
+    {
+     "n": 4,
+     "x": 45.1,
+     "y": 70.7,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 5,
+     "x": 65.4,
+     "y": 92.2,
+     "answer": "Clavicula"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Sternum",
+    "M. subscapularis"
+   ],
+   "image": "images/tsg-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-tsg-2",
+   "type": "image",
+   "question": "Thorakoskapuläres Gleitlager (Ansicht von kranial): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.4,
+     "y": 12.0,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 2,
+     "x": 32.1,
+     "y": 17.4,
+     "answer": "Thorakoskapuläres Gleitlager, anterolateraler Gleitspalt"
+    },
+    {
+     "n": 3,
+     "x": 14.9,
+     "y": 51.3,
+     "answer": "Caput humeri"
+    },
+    {
+     "n": 4,
+     "x": 55.1,
+     "y": 81.7,
+     "answer": "M. serratus anterior"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Sternum",
+    "Thorakoskapuläres Gleitlager, dorsomedialer Gleitspalt"
+   ],
+   "image": "images/tsg-schema.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-querschnitt-1",
+   "type": "image",
+   "question": "Horizontalschnitt durch die rechte Schulter (Ansicht von kranial): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.7,
+     "y": 4.3,
+     "answer": "Scapula"
+    },
+    {
+     "n": 2,
+     "x": 86.8,
+     "y": 16.1,
+     "answer": "M. rhomboideus major"
+    },
+    {
+     "n": 3,
+     "x": 14.0,
+     "y": 51.9,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 4,
+     "x": 86.8,
+     "y": 80.5,
+     "answer": "M. pectoralis minor"
+    },
+    {
+     "n": 5,
+     "x": 39.2,
+     "y": 92.5,
+     "answer": "Sehne des M. biceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "M. supraspinatus",
+    "M. teres minor",
+    "M. infraspinatus"
+   ],
+   "image": "images/schulter-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-querschnitt-2",
+   "type": "image",
+   "question": "Horizontalschnitt durch die rechte Schulter (Ansicht von kranial): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.2,
+     "y": 5.9,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 2,
+     "x": 30.6,
+     "y": 18.1,
+     "answer": "Labrum glenoidale"
+    },
+    {
+     "n": 3,
+     "x": 86.8,
+     "y": 57.3,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 4,
+     "x": 20.4,
+     "y": 87.2,
+     "answer": "Bursa subdeltoidea"
+    },
+    {
+     "n": 5,
+     "x": 28.2,
+     "y": 92.8,
+     "answer": "Caput humeri"
+    }
+   ],
+   "distractors": [
+    "M. supraspinatus",
+    "M. teres minor",
+    "M. trapezius"
+   ],
+   "image": "images/schulter-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-querschnitt-3",
+   "type": "image",
+   "question": "Horizontalschnitt durch die rechte Schulter (Ansicht von kranial): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.7,
+     "y": 10.1,
+     "answer": "M. trapezius"
+    },
+    {
+     "n": 2,
+     "x": 86.9,
+     "y": 31.1,
+     "answer": "M. serratus anterior"
+    },
+    {
+     "n": 3,
+     "x": 86.8,
+     "y": 63.3,
+     "answer": "A. axillaris, Fasciculi des Plexus brachialis"
+    },
+    {
+     "n": 4,
+     "x": 86.8,
+     "y": 87.9,
+     "answer": "M. pectoralis major"
+    },
+    {
+     "n": 5,
+     "x": 61.8,
+     "y": 97.7,
+     "answer": "M. deltoideus"
+    }
+   ],
+   "distractors": [
+    "M. supraspinatus",
+    "M. teres minor",
+    "Cavitas glenoidalis"
+   ],
+   "image": "images/schulter-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-bild-querschnitt-4",
+   "type": "image",
+   "question": "Horizontalschnitt durch die rechte Schulter (Ansicht von kranial): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 39.8,
+     "y": 13.1,
+     "answer": "Cavitas glenoidalis"
+    },
+    {
+     "n": 2,
+     "x": 86.8,
+     "y": 45.4,
+     "answer": "Costae"
+    },
+    {
+     "n": 3,
+     "x": 86.9,
+     "y": 73.1,
+     "answer": "M. coracobrachialis"
+    },
+    {
+     "n": 4,
+     "x": 50.8,
+     "y": 92.4,
+     "answer": "Bursa subtendinea m. subscapularis"
+    }
+   ],
+   "distractors": [
+    "M. supraspinatus",
+    "M. teres minor",
+    "M. rhomboideus major"
+   ],
+   "image": "images/schulter-querschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 24"
+  },
+  {
+   "id": "a3g-muskelgruppen",
+   "type": "matching",
+   "question": "Ordne die Muskeln des Schultergürtels ihrer Gruppe zu.",
+   "pairs": [
+    {
+     "left": "Vom Kopf eingewanderte Muskeln",
+     "right": "M. trapezius, M. sternocleidomastoideus, M. omohyoideus"
+    },
+    {
+     "left": "Dorsale Rumpf-Schultergürtel-Muskeln",
+     "right": "M. rhomboideus major, M. rhomboideus minor, M. levator scapulae"
+    },
+    {
+     "left": "Ventrale Rumpf-Schultergürtel-Muskeln",
+     "right": "M. subclavius, M. pectoralis minor, M. serratus anterior"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-eingewandert",
+   "type": "multiple",
+   "question": "Welche Muskeln des Schultergürtels sind vom Kopf eingewandert?",
+   "options": [
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. omohyoideus",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae",
+     "explain": "Er gehört zu den dorsalen Rumpf-Schultergürtel-Muskeln."
+    },
+    {
+     "text": "M. subclavius"
+    },
+    {
+     "text": "M. serratus anterior"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-ventrale-gruppe",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zu den **ventralen** Rumpf-Schultergürtel-Muskeln?",
+   "options": [
+    {
+     "text": "M. subclavius",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major",
+     "explain": "Er zieht zum Humerus und gehört zur ventralen Gruppe der Schultermuskulatur."
+    },
+    {
+     "text": "M. rhomboideus minor"
+    },
+    {
+     "text": "M. omohyoideus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-dorsale-gruppe",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zu den **dorsalen** Rumpf-Schultergürtel-Muskeln?",
+   "options": [
+    {
+     "text": "M. rhomboideus major",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus minor",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius",
+     "explain": "Er zählt zu den vom Kopf eingewanderten Muskeln."
+    },
+    {
+     "text": "M. latissimus dorsi",
+     "explain": "Er zieht zum Humerus."
+    },
+    {
+     "text": "M. serratus anterior"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-serratus-nicht-dorsal",
+   "type": "single",
+   "question": "Der M. serratus anterior setzt am Margo medialis der Scapula an. Zu welcher Gruppe gehört er trotzdem?",
+   "options": [
+    {
+     "text": "Zu den ventralen Rumpf-Schultergürtel-Muskeln",
+     "correct": true
+    },
+    {
+     "text": "Zu den dorsalen Rumpf-Schultergürtel-Muskeln"
+    },
+    {
+     "text": "Zu den vom Kopf eingewanderten Muskeln"
+    },
+    {
+     "text": "Zur Rotatorenmanschette"
+    }
+   ],
+   "explanation": "Er entspringt ventrolateral an den Costae und zieht unter der Scapula hindurch nach dorsal. Auch seine Innervation (N. thoracicus longus) kommt aus dem Plexus brachialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schlingen-prinzip",
+   "type": "single",
+   "question": "Was versteht man unter den Muskelschlingen des Schultergürtels?",
+   "options": [
+    {
+     "text": "Paare von Muskeln mit entgegengesetzter Zugrichtung, die die Scapula zwischen sich führen und verlagern",
+     "correct": true
+    },
+    {
+     "text": "Sehnenschlingen, die die Clavicula am Sternum fixieren"
+    },
+    {
+     "text": "Bänder zwischen Scapula und Columna vertebralis"
+    },
+    {
+     "text": "Faszienzügel, die den Plexus brachialis schützen"
+    }
+   ],
+   "explanation": "Weil der Schultergürtel nicht in das Rumpfskelett eingebaut ist, wird die Scapula muskulär aufgehängt. Je zwei Antagonisten bilden eine Schlinge.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schlingen",
+   "type": "matching",
+   "question": "Ordne den Muskelschlingen des Schultergürtels ihre Muskeln zu.",
+   "pairs": [
+    {
+     "left": "Longitudinale Schlinge",
+     "right": "M. levator scapulae und Pars ascendens des M. trapezius"
+    },
+    {
+     "left": "Transversale Schlinge",
+     "right": "Pars transversa des M. trapezius und Pars superior und divergens des M. serratus anterior"
+    },
+    {
+     "left": "Obere schräge Schlinge",
+     "right": "Pars descendens des M. trapezius und M. pectoralis minor"
+    },
+    {
+     "left": "Untere schräge Schlinge",
+     "right": "Mm. rhomboidei und Pars inferior des M. serratus anterior"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schlinge-levator",
+   "type": "single",
+   "question": "Welcher Muskel bildet mit dem M. levator scapulae die **longitudinale** Schlinge?",
+   "options": [
+    {
+     "text": "M. trapezius, Pars ascendens",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars descendens",
+     "explain": "Sie bildet mit dem M. pectoralis minor die obere schräge Schlinge."
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. serratus anterior, Pars inferior"
+    }
+   ],
+   "explanation": "Der M. levator scapulae hebt die Scapula, die Pars ascendens senkt sie.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schlinge-pectoralis-minor",
+   "type": "single",
+   "question": "Welcher Muskel ist in der **oberen schrägen** Schlinge der Partner des M. pectoralis minor?",
+   "options": [
+    {
+     "text": "M. trapezius, Pars descendens",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    },
+    {
+     "text": "Mm. rhomboidei",
+     "explain": "Sie bilden mit der Pars inferior des M. serratus anterior die untere schräge Schlinge."
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schlinge-rhomboidei",
+   "type": "single",
+   "question": "Welcher Muskel ist in der **unteren schrägen** Schlinge der Gegenspieler der Mm. rhomboidei?",
+   "options": [
+    {
+     "text": "M. serratus anterior, Pars inferior",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior, Pars superior"
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. trapezius, Pars transversa"
+    }
+   ],
+   "explanation": "Die Mm. rhomboidei ziehen den Angulus inferior nach medial-kranial, die Pars inferior des M. serratus anterior schwenkt ihn nach lateral-ventral.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schlinge-transversa",
+   "type": "single",
+   "question": "Welche Muskelanteile ziehen in der **transversalen** Schlinge gegen die Pars transversa des M. trapezius?",
+   "options": [
+    {
+     "text": "Pars superior und Pars divergens des M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "Pars inferior des M. serratus anterior"
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "explanation": "Die Pars transversa zieht die Scapula nach medial (Retraktion), der M. serratus anterior nach ventrolateral (Protraktion).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schlingen-bewegung",
+   "type": "matching",
+   "question": "Welche Bewegung der Scapula steuert die jeweilige Schlinge vorwiegend?",
+   "pairs": [
+    {
+     "left": "Longitudinale Schlinge",
+     "right": "Heben und Senken"
+    },
+    {
+     "left": "Transversale Schlinge",
+     "right": "Verlagerung nach medial und nach ventrolateral"
+    },
+    {
+     "left": "Untere schräge Schlinge",
+     "right": "Schwenken des Angulus inferior nach medial und nach lateral"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-bild-schlingen-farben",
+   "type": "matching",
+   "question": "Welche Muskelschlinge stellt die jeweilige Pfeilfarbe dar?",
+   "pairs": [
+    {
+     "left": "Blau",
+     "right": "Longitudinale Schlinge"
+    },
+    {
+     "left": "Grün",
+     "right": "Transversale Schlinge"
+    },
+    {
+     "left": "Orange",
+     "right": "Obere schräge Schlinge"
+    },
+    {
+     "left": "Violett",
+     "right": "Untere schräge Schlinge"
+    }
+   ],
+   "image": "images/muskelschlingen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-bild-schlingen-1",
+   "type": "image",
+   "question": "Muskelschlingen des Schultergürtels: Welcher Muskel zieht in Richtung des markierten Pfeils?",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.0,
+     "y": 8.0,
+     "answer": "M. levator scapulae"
+    },
+    {
+     "n": 2,
+     "x": 70.9,
+     "y": 18.9,
+     "answer": "M. trapezius, Pars transversa"
+    },
+    {
+     "n": 3,
+     "x": 73.4,
+     "y": 42.3,
+     "answer": "Mm. rhomboidei"
+    },
+    {
+     "n": 4,
+     "x": 74.1,
+     "y": 66.6,
+     "answer": "M. trapezius, Pars ascendens"
+    }
+   ],
+   "distractors": [
+    "M. subclavius",
+    "M. latissimus dorsi",
+    "M. trapezius, Pars descendens"
+   ],
+   "image": "images/muskelschlingen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-bild-schlingen-2",
+   "type": "image",
+   "question": "Muskelschlingen des Schultergürtels: Welcher Muskel zieht in Richtung des markierten Pfeils?",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.8,
+     "y": 12.5,
+     "answer": "M. trapezius, Pars descendens"
+    },
+    {
+     "n": 2,
+     "x": 27.6,
+     "y": 28.7,
+     "answer": "M. pectoralis minor"
+    },
+    {
+     "n": 3,
+     "x": 25.3,
+     "y": 46.6,
+     "answer": "M. serratus anterior, Pars divergens und Pars superior"
+    },
+    {
+     "n": 4,
+     "x": 73.8,
+     "y": 86.8,
+     "answer": "M. serratus anterior, Pars convergens"
+    }
+   ],
+   "distractors": [
+    "M. subclavius",
+    "M. latissimus dorsi",
+    "M. trapezius, Pars transversa"
+   ],
+   "image": "images/muskelschlingen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 25"
+  },
+  {
+   "id": "a3g-schema-trapezius",
+   "type": "image",
+   "question": "M. trapezius: Ordne den Zahlen im Schema die Anteile zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "Pars descendens"
+    },
+    {
+     "n": 2,
+     "answer": "Pars transversa"
+    },
+    {
+     "n": 3,
+     "answer": "Pars ascendens"
+    }
+   ],
+   "distractors": [
+    "Pars clavicularis",
+    "Pars spinalis"
+   ],
+   "image": "images/schema-trapezius.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "a3g-trapezius-elevation-arm",
+   "type": "single",
+   "question": "Welche Anteile des M. trapezius drehen die Scapula gemeinsam so, dass der Arm eleviert werden kann?",
+   "options": [
+    {
+     "text": "Pars descendens und Pars ascendens",
+     "correct": true
+    },
+    {
+     "text": "Pars descendens und Pars transversa"
+    },
+    {
+     "text": "Pars transversa und Pars ascendens"
+    },
+    {
+     "text": "Nur die Pars transversa"
+    }
+   ],
+   "image": "images/schema-trapezius.jpg",
+   "explanation": "Die Pars descendens zieht das Acromion nach kranial, die Pars ascendens die Spina scapulae nach kaudal-medial. Beide zusammen bilden ein Kräftepaar, das die Cavitas glenoidalis nach kranial dreht.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "a3g-trapezius-parese",
+   "type": "single",
+   "question": "Der R. externus des N. accessorius fällt aus. Welche Folge ist am ehesten zu erwarten?",
+   "options": [
+    {
+     "text": "Die Schulter hängt herab und der Arm kann nur schwer über die Horizontale eleviert werden",
+     "correct": true
+    },
+    {
+     "text": "Der Arm kann nicht mehr innenrotiert werden"
+    },
+    {
+     "text": "Die Scapula steht mit dem Margo medialis flügelartig ab, weil der M. serratus anterior ausfällt",
+     "explain": "Den M. serratus anterior innerviert der N. thoracicus longus."
+    },
+    {
+     "text": "Der Start der Abduktion aus der Neutral-Null-Stellung ist unmöglich"
+    }
+   ],
+   "explanation": "Der M. trapezius fixiert die Scapula am Thorax, hebt den Schultergürtel (Pars descendens) und dreht die Scapula für die Elevation des Arms.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "a3g-trapezius-retraktion",
+   "type": "single",
+   "question": "Welcher Anteil des M. trapezius zieht die Scapula horizontal nach medial (Retraktion)?",
+   "options": [
+    {
+     "text": "Pars transversa",
+     "correct": true
+    },
+    {
+     "text": "Pars descendens"
+    },
+    {
+     "text": "Pars ascendens"
+    },
+    {
+     "text": "Keiner, das leisten nur die Mm. rhomboidei"
+    }
+   ],
+   "image": "images/schema-trapezius.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+  },
+  {
+   "id": "a3g-schema-rhomboidei",
+   "type": "image",
+   "question": "Dorsale Rumpf-Schultergürtel-Muskeln: Ordne den Zahlen im Schema die Muskeln zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. levator scapulae"
+    },
+    {
+     "n": 2,
+     "answer": "M. rhomboideus minor"
+    },
+    {
+     "n": 3,
+     "answer": "M. rhomboideus major"
+    }
+   ],
+   "distractors": [
+    "M. trapezius, Pars ascendens",
+    "M. serratus posterior superior"
+   ],
+   "image": "images/schema-rhomboidei.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "a3g-rhomboidei-rueckfuehrung",
+   "type": "single",
+   "question": "Welche Muskeln drehen den Angulus inferior der Scapula nach **medial** und führen so den elevierten Arm zurück?",
+   "options": [
+    {
+     "text": "Mm. rhomboidei und M. levator scapulae (außerdem M. pectoralis minor)",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior und M. trapezius, Pars descendens",
+     "explain": "Sie schwenken den Angulus inferior nach lateral (Elevation des Arms)."
+    },
+    {
+     "text": "M. trapezius, Pars ascendens",
+     "explain": "Sie dreht den Angulus inferior nach lateral."
+    },
+    {
+     "text": "M. subclavius und M. omohyoideus"
+    }
+   ],
+   "image": "images/schema-rhomboidei.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "a3g-dorsalis-scapulae-ausfall",
+   "type": "single",
+   "question": "Welche Bewegungen sind bei einem Ausfall des N. dorsalis scapulae geschwächt?",
+   "options": [
+    {
+     "text": "Retraktion und Elevation der Scapula sowie die Rückführung des elevierten Arms",
+     "correct": true
+    },
+    {
+     "text": "Abduktion und Außenrotation in der Art. humeri"
+    },
+    {
+     "text": "Protraktion der Scapula"
+    },
+    {
+     "text": "Depression der Scapula"
+    }
+   ],
+   "explanation": "Der N. dorsalis scapulae innerviert die Mm. rhomboidei und den M. levator scapulae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "a3g-rhomboid-minor-major-lage",
+   "type": "single",
+   "question": "Woran lassen sich M. rhomboideus minor und major am Ansatz unterscheiden?",
+   "options": [
+    {
+     "text": "Der M. rhomboideus minor setzt oberhalb bzw. auf Höhe der Spina scapulae am Margo medialis an, der M. rhomboideus major unterhalb",
+     "correct": true
+    },
+    {
+     "text": "Der M. rhomboideus minor setzt am Angulus inferior an, der M. rhomboideus major am Angulus superior"
+    },
+    {
+     "text": "Der M. rhomboideus minor setzt am Margo lateralis an, der M. rhomboideus major am Margo medialis"
+    },
+    {
+     "text": "Der M. rhomboideus minor setzt am Acromion an, der M. rhomboideus major an der Spina scapulae"
+    }
+   ],
+   "image": "images/schema-rhomboidei.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+  },
+  {
+   "id": "a3g-schema-pectoralis-minor",
+   "type": "image",
+   "question": "Ventrale Rumpf-Schultergürtel-Muskeln: Ordne den Zahlen im Schema die Muskeln zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. subclavius"
+    },
+    {
+     "n": 2,
+     "answer": "M. pectoralis minor"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis major",
+    "M. serratus anterior",
+    "M. coracobrachialis"
+   ],
+   "image": "images/schema-pectoralis-minor.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-pectoralis-minor-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der **M. pectoralis minor**?",
+   "options": [
+    {
+     "text": "Costae III bis V, an der Knorpel-Knochen-Grenze",
+     "correct": true
+    },
+    {
+     "text": "Costae I und II"
+    },
+    {
+     "text": "Sternum und Cartilagines costales II bis VI",
+     "explain": "Das ist die Pars sternocostalis des M. pectoralis major."
+    },
+    {
+     "text": "Costae IV bis IX",
+     "explain": "Das ist die Pars inferior des M. serratus anterior."
+    }
+   ],
+   "image": "images/schema-pectoralis-minor.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-pectoralis-minor-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. pectoralis minor an?",
+   "options": [
+    {
+     "text": "Proc. coracoideus scapulae",
+     "correct": true
+    },
+    {
+     "text": "Acromion"
+    },
+    {
+     "text": "Crista tuberculi majoris humeri",
+     "explain": "Dort setzt der M. pectoralis major an."
+    },
+    {
+     "text": "Angulus superior scapulae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-pectoralis-minor-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern des M. pectoralis minor?",
+   "options": [
+    {
+     "text": "Fächerförmig zusammen nach superior zum Proc. coracoideus",
+     "correct": true
+    },
+    {
+     "text": "Horizontal nach lateral zum Humerus"
+    },
+    {
+     "text": "Schräg nach kaudal-lateral zur Scapula"
+    },
+    {
+     "text": "Unter der Scapula hindurch zum Margo medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-pectoralis-minor-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. pectoralis minor?",
+   "options": [
+    {
+     "text": "Senken der Scapula (der Angulus inferior wandert nach dorsomedial)",
+     "correct": true
+    },
+    {
+     "text": "Rückführung des elevierten Arms",
+     "correct": true
+    },
+    {
+     "text": "Bei fixiertem Schultergürtel: Heben der Costae (Hilfsmuskel der Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Adduktion und Innenrotation des Humerus",
+     "explain": "Er setzt an der Scapula an und wirkt nicht direkt auf den Humerus."
+    },
+    {
+     "text": "Elevation der Scapula"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-pectoralis-minor-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. pectoralis minor innerviert?",
+   "options": [
+    {
+     "text": "Nn. pectorales medialis et lateralis",
+     "correct": true
+    },
+    {
+     "text": "N. thoracicus longus"
+    },
+    {
+     "text": "N. subclavius"
+    },
+    {
+     "text": "N. musculocutaneus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-pectoralis-minor-humerus",
+   "type": "single",
+   "question": "Warum kann der M. pectoralis minor den Humerus nicht direkt bewegen?",
+   "options": [
+    {
+     "text": "Er setzt am Proc. coracoideus der Scapula an und überspringt die Art. humeri nicht",
+     "correct": true
+    },
+    {
+     "text": "Er wird nur sensibel innerviert"
+    },
+    {
+     "text": "Er entspringt am Humerus und setzt an den Costae an"
+    },
+    {
+     "text": "Seine Sehne verläuft intraartikulär"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-atemhilfe-kutschersitz",
+   "type": "single",
+   "question": "Warum stützen Patienten mit Atemnot die Arme auf?",
+   "options": [
+    {
+     "text": "Bei fixiertem Schultergürtel können M. pectoralis minor und M. serratus anterior die Costae heben und die Inspiration unterstützen",
+     "correct": true
+    },
+    {
+     "text": "Weil dadurch das Diaphragma nach kranial gedrückt wird"
+    },
+    {
+     "text": "Weil der M. trapezius dann die Exspiration übernimmt"
+    },
+    {
+     "text": "Weil sich dadurch die Skalenuslücke erweitert"
+    }
+   ],
+   "explanation": "Punctum fixum und Punctum mobile werden vertauscht: Die Muskeln ziehen nun von der fixierten Scapula aus an den Costae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-schema-serratus",
+   "type": "image",
+   "question": "M. serratus anterior: Ordne den Zahlen im Schema die Anteile zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "Pars superior"
+    },
+    {
+     "n": 2,
+     "answer": "Pars intermedia (divergens)"
+    },
+    {
+     "n": 3,
+     "answer": "Pars inferior (convergens)"
+    }
+   ],
+   "distractors": [
+    "Pars descendens",
+    "Pars costalis"
+   ],
+   "image": "images/schema-serratus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-serratus-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des **M. serratus anterior** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars superior",
+     "right": "Zacken von Costae I und II"
+    },
+    {
+     "left": "Pars intermedia (divergens)",
+     "right": "Zacken von Costae II und III"
+    },
+    {
+     "left": "Pars inferior (convergens)",
+     "right": "Zacken von Costae IV bis IX"
+    }
+   ],
+   "distractors": [
+    "Zacken von Costae X bis XII"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-serratus-ansatz",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. serratus anterior ihren Ansatz an der Scapula zu.",
+   "pairs": [
+    {
+     "left": "Pars superior",
+     "right": "Angulus superior"
+    },
+    {
+     "left": "Pars intermedia (divergens)",
+     "right": "Margo medialis"
+    },
+    {
+     "left": "Pars inferior (convergens)",
+     "right": "Angulus inferior und Margo medialis"
+    }
+   ],
+   "distractors": [
+    "Margo lateralis",
+    "Spina scapulae"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-serratus-verlauf",
+   "type": "single",
+   "question": "Wie gelangt der M. serratus anterior von den Costae zu seinem Ansatz?",
+   "options": [
+    {
+     "text": "Er zieht nach posterolateral unter der Scapula hindurch zum Margo medialis und zu den Anguli",
+     "correct": true
+    },
+    {
+     "text": "Er zieht über die Scapula hinweg zur Spina scapulae"
+    },
+    {
+     "text": "Er zieht nach kranial zum Proc. coracoideus"
+    },
+    {
+     "text": "Er zieht nach lateral zur Crista tuberculi majoris humeri"
+    }
+   ],
+   "image": "images/schema-serratus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-serratus-namen",
+   "type": "single",
+   "question": "Was beschreiben die Namen Pars divergens und Pars convergens des M. serratus anterior?",
+   "options": [
+    {
+     "text": "Die Fasern der Pars intermedia laufen zum Margo medialis fächerförmig auseinander, die der Pars inferior zum Angulus inferior fächerförmig zusammen",
+     "correct": true
+    },
+    {
+     "text": "Die Pars divergens liegt lateral, die Pars convergens medial"
+    },
+    {
+     "text": "Die Pars divergens ist ein Inspirationsmuskel, die Pars convergens ein Exspirationsmuskel"
+    },
+    {
+     "text": "Die Pars divergens wird von einem anderen Nerv innerviert als die Pars convergens"
+    }
+   ],
+   "image": "images/schema-serratus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-serratus-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. serratus anterior?",
+   "options": [
+    {
+     "text": "Verschiebung der Scapula nach ventrolateral",
+     "correct": true
+    },
+    {
+     "text": "Pars inferior und Pars superior: Drehung der Scapula und Schwenken des Angulus inferior (Elevation des Arms)",
+     "correct": true
+    },
+    {
+     "text": "Bei fixiertem Schultergürtel: Heben der Costae (Hilfsmuskel der Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Retraktion der Scapula",
+     "explain": "Das leisten Pars transversa des M. trapezius und Mm. rhomboidei."
+    },
+    {
+     "text": "Innenrotation in der Art. humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-serratus-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. serratus anterior innerviert?",
+   "options": [
+    {
+     "text": "N. thoracicus longus",
+     "correct": true
+    },
+    {
+     "text": "N. thoracodorsalis",
+     "explain": "Er innerviert den M. latissimus dorsi."
+    },
+    {
+     "text": "Nn. pectorales medialis et lateralis"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-scapula-alata",
+   "type": "single",
+   "question": "Beim Abstützen an der Wand steht der Margo medialis der Scapula flügelartig vom Thorax ab (Scapula alata) und der Arm lässt sich kaum über die Horizontale elevieren. Welcher Nerv ist am ehesten geschädigt?",
+   "options": [
+    {
+     "text": "N. thoracicus longus",
+     "correct": true
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "N. suprascapularis"
+    },
+    {
+     "text": "N. axillaris",
+     "explain": "Sein Ausfall lähmt den M. deltoideus, die Scapula liegt aber dem Thorax an."
+    }
+   ],
+   "explanation": "Der M. serratus anterior hält die Scapula am Thorax und schwenkt den Angulus inferior für die Elevation nach lateral. Fällt er aus, ziehen die Mm. rhomboidei und der M. trapezius die Scapula nach medial und sie hebt sich vom Thorax ab.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-serratus-elevation-anteil",
+   "type": "single",
+   "question": "Welche Anteile des M. serratus anterior schwenken den Angulus inferior für die Elevation des Arms?",
+   "options": [
+    {
+     "text": "Pars inferior und Pars superior",
+     "correct": true
+    },
+    {
+     "text": "Nur die Pars intermedia"
+    },
+    {
+     "text": "Pars intermedia und Pars superior"
+    },
+    {
+     "text": "Keiner, das leistet allein der M. trapezius"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-elevation-scapuladreher",
+   "type": "multiple",
+   "question": "Welche Muskeln drehen die Scapula für die Elevation des Arms (Angulus inferior nach lateral)?",
+   "options": [
+    {
+     "text": "M. serratus anterior (Pars inferior und Pars superior)",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars descendens",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars ascendens",
+     "correct": true
+    },
+    {
+     "text": "Mm. rhomboidei",
+     "explain": "Sie drehen den Angulus inferior nach medial."
+    },
+    {
+     "text": "M. levator scapulae",
+     "explain": "Er dreht den Angulus inferior nach medial."
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Er führt den elevierten Arm zurück."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-rueckfuehrung",
+   "type": "multiple",
+   "question": "Welche Muskeln führen den elevierten Arm zurück, indem sie den Angulus inferior nach medial drehen?",
+   "options": [
+    {
+     "text": "Mm. rhomboidei",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior"
+    },
+    {
+     "text": "M. trapezius, Pars descendens"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-inspirationshilfe",
+   "type": "multiple",
+   "question": "Welche Schultergürtelmuskeln können bei fixiertem Schultergürtel die Costae heben?",
+   "options": [
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "Mm. rhomboidei"
+    },
+    {
+     "text": "M. levator scapulae"
+    },
+    {
+     "text": "M. trapezius"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-innervation-uebersicht",
+   "type": "matching",
+   "question": "Ordne den Muskeln des Schultergürtels ihren Nerv zu.",
+   "pairs": [
+    {
+     "left": "M. trapezius",
+     "right": "R. externus des N. accessorius (XI) und Äste des Plexus cervicalis"
+    },
+    {
+     "left": "Mm. rhomboidei und M. levator scapulae",
+     "right": "N. dorsalis scapulae"
+    },
+    {
+     "left": "M. serratus anterior",
+     "right": "N. thoracicus longus"
+    },
+    {
+     "left": "M. pectoralis minor",
+     "right": "Nn. pectorales medialis et lateralis"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. suprascapularis"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-ansatz-scapula-uebersicht",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihren Ansatz an der Scapula zu.",
+   "pairs": [
+    {
+     "left": "M. pectoralis minor",
+     "right": "Proc. coracoideus"
+    },
+    {
+     "left": "M. levator scapulae",
+     "right": "Angulus superior und Margo medialis"
+    },
+    {
+     "left": "M. serratus anterior, Pars inferior",
+     "right": "Angulus inferior und Margo medialis"
+    },
+    {
+     "left": "M. trapezius, Pars transversa",
+     "right": "Acromion und Spina scapulae"
+    }
+   ],
+   "distractors": [
+    "Margo lateralis",
+    "Tuberculum infraglenoidale"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  },
+  {
+   "id": "a3g-pars-supraclavicularis",
+   "type": "multiple",
+   "question": "Welche Nerven der Schultergürtelmuskeln stammen aus der Pars supraclavicularis des Plexus brachialis?",
+   "options": [
+    {
+     "text": "N. dorsalis scapulae",
+     "correct": true
+    },
+    {
+     "text": "N. thoracicus longus",
+     "correct": true
+    },
+    {
+     "text": "N. subclavius",
+     "correct": true
+    },
+    {
+     "text": "N. accessorius",
+     "explain": "Er ist ein Hirnnerv (XI)."
+    },
+    {
+     "text": "N. axillaris",
+     "explain": "Er ist ein Endast des Fasciculus posterior (Pars infraclavicularis)."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+  }
+ ]
+}

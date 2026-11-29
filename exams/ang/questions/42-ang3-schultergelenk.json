@@ -1,0 +1,4509 @@
+{
+ "chapter": "ANG 3 – Art. humeri: Gelenk, Bänder, Bursen, Bewegungen und Schultermuskulatur",
+ "source": "Skript ANG 3 – Obere Extremität",
+ "questions": [
+  {
+   "id": "a3s-gelenktyp",
+   "type": "single",
+   "question": "Welcher Gelenktyp ist die **Art. humeri**?",
+   "options": [
+    {
+     "text": "Kugelgelenk",
+     "correct": true
+    },
+    {
+     "text": "Eigelenk"
+    },
+    {
+     "text": "Scharniergelenk"
+    },
+    {
+     "text": "Sattelgelenk"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-gelenkflaechen",
+   "type": "single",
+   "question": "Welche Gelenkflächen artikulieren in der Art. humeri?",
+   "options": [
+    {
+     "text": "Caput humeri und Cavitas glenoidalis der Scapula",
+     "correct": true
+    },
+    {
+     "text": "Caput humeri und Acromion"
+    },
+    {
+     "text": "Tuberculum majus und Cavitas glenoidalis"
+    },
+    {
+     "text": "Caput humeri und Proc. coracoideus"
+    }
+   ],
+   "image": "images/art-humeri-schnitt-foto.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-labrum",
+   "type": "single",
+   "question": "Was ist das **Labrum glenoidale**?",
+   "options": [
+    {
+     "text": "Eine faserknorpelige Gelenklippe am Rand der Cavitas glenoidalis",
+     "correct": true
+    },
+    {
+     "text": "Eine hyaline Knorpelschicht auf dem Caput humeri"
+    },
+    {
+     "text": "Ein Band zwischen Acromion und Proc. coracoideus"
+    },
+    {
+     "text": "Eine Reservefalte der Gelenkkapsel"
+    }
+   ],
+   "explanation": "Es vergrößert die flache, relativ kleine Pfanne.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-kapsel",
+   "type": "multiple",
+   "question": "Welche Aussagen zur Capsula articularis der Art. humeri treffen zu?",
+   "options": [
+    {
+     "text": "Sie ist weit, schlaff und dünn",
+     "correct": true
+    },
+    {
+     "text": "Sie reicht vom Collum scapulae bis zum Collum anatomicum",
+     "correct": true
+    },
+    {
+     "text": "Sie bildet kaudal den Recessus axillaris",
+     "correct": true
+    },
+    {
+     "text": "Sie ist eng und straff und begrenzt die Beweglichkeit"
+    },
+    {
+     "text": "Sie setzt am Collum chirurgicum an"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-recessus-axillaris",
+   "type": "single",
+   "question": "Welche Bedeutung hat der **Recessus axillaris**?",
+   "options": [
+    {
+     "text": "Er ist eine Reservefalte der kaudalen Gelenkkapsel, die sich bei Abduktion entfaltet",
+     "correct": true
+    },
+    {
+     "text": "Er ist eine Bursa unter dem Acromion"
+    },
+    {
+     "text": "Er ist die Durchtrittsstelle der Bizepssehne"
+    },
+    {
+     "text": "Er ist eine Verstärkung der Kapsel durch das Lig. glenohumerale superius"
+    }
+   ],
+   "image": "images/art-humeri-kapsel.jpg",
+   "explanation": "Bei herabhängendem Arm liegt die Kapsel kaudal in Falten, bei abduziertem Arm wird sie gespannt.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-fornix",
+   "type": "multiple",
+   "question": "Welche Strukturen bilden den **Fornix humeri** (Schulterdach)?",
+   "options": [
+    {
+     "text": "Acromion",
+     "correct": true
+    },
+    {
+     "text": "Proc. coracoideus",
+     "correct": true
+    },
+    {
+     "text": "Lig. coracoacromiale",
+     "correct": true
+    },
+    {
+     "text": "Clavicula"
+    },
+    {
+     "text": "Lig. coracohumerale",
+     "explain": "Es verstärkt die Gelenkkapsel und zieht zu den Tubercula."
+    },
+    {
+     "text": "Spina scapulae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-fornix-band",
+   "type": "single",
+   "question": "Welches Band spannt sich zwischen Acromion und Proc. coracoideus aus und vervollständigt den Fornix humeri?",
+   "options": [
+    {
+     "text": "Lig. coracoacromiale",
+     "correct": true
+    },
+    {
+     "text": "Lig. coracoclaviculare",
+     "explain": "Es verbindet Proc. coracoideus und Clavicula."
+    },
+    {
+     "text": "Lig. acromioclaviculare",
+     "explain": "Es verstärkt die Art. acromioclavicularis."
+    },
+    {
+     "text": "Lig. coracohumerale"
+    }
+   ],
+   "explanation": "Das Lig. coracoacromiale verbindet zwei Fortsätze desselben Knochens.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-hauptbewegungen-s29",
+   "type": "multiple",
+   "question": "Welche Bewegungen sind in der Art. humeri möglich?",
+   "options": [
+    {
+     "text": "Flexion und Extension",
+     "correct": true
+    },
+    {
+     "text": "Abduktion und Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Innen- und Außenrotation",
+     "correct": true
+    },
+    {
+     "text": "Pronation und Supination"
+    },
+    {
+     "text": "Protraktion und Retraktion",
+     "explain": "Das sind Bewegungen des Schultergürtels."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-beweglichkeit-grund",
+   "type": "single",
+   "question": "Warum ist die Art. humeri so beweglich?",
+   "options": [
+    {
+     "text": "Flache, relativ kleine Pfanne und großer runder Kopf",
+     "correct": true
+    },
+    {
+     "text": "Tiefe Pfanne, die den Kopf weit umgreift"
+    },
+    {
+     "text": "Sehr straffe Kapsel mit kräftigen Bändern"
+    },
+    {
+     "text": "Zwei getrennte Gelenkkammern mit Discus articularis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-luxation",
+   "type": "single",
+   "question": "Welche Kehrseite hat die große Beweglichkeit der Art. humeri?",
+   "options": [
+    {
+     "text": "Sie ist das Gelenk mit der häufigsten Luxation",
+     "correct": true
+    },
+    {
+     "text": "Sie neigt besonders früh zur Synostose"
+    },
+    {
+     "text": "Sie kann nicht aktiv stabilisiert werden"
+    },
+    {
+     "text": "Sie besitzt keine Gelenkkapsel"
+    }
+   ],
+   "explanation": "Knochen und Bänder führen das Gelenk kaum. Stabilisiert wird es vor allem muskulär durch die Rotatorenmanschette.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-sicherung",
+   "type": "single",
+   "question": "Wodurch wird die Art. humeri überwiegend gesichert?",
+   "options": [
+    {
+     "text": "Durch Muskeln (Rotatorenmanschette)",
+     "correct": true
+    },
+    {
+     "text": "Durch die knöcherne Form der Gelenkflächen"
+    },
+    {
+     "text": "Durch besonders kräftige Bänder"
+    },
+    {
+     "text": "Durch einen Discus articularis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-bild-knochen-1",
+   "type": "image",
+   "question": "Art. humeri von ventral, knöcherne Gelenkpartner: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.3,
+     "y": 7.4,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 2,
+     "x": 59.3,
+     "y": 7.7,
+     "answer": "Tuberculum supraglenoidale"
+    },
+    {
+     "n": 3,
+     "x": 35.0,
+     "y": 18.6,
+     "answer": "Acromion"
+    },
+    {
+     "n": 4,
+     "x": 22.7,
+     "y": 36.6,
+     "answer": "Tuberculum minus"
+    },
+    {
+     "n": 5,
+     "x": 15.9,
+     "y": 62.1,
+     "answer": "Cavitas glenoidalis"
+    },
+    {
+     "n": 6,
+     "x": 70.0,
+     "y": 81.8,
+     "answer": "Tuberculum infraglenoidale"
+    }
+   ],
+   "distractors": [
+    "Collum chirurgicum",
+    "Spina scapulae",
+    "Incisura scapulae"
+   ],
+   "image": "images/art-humeri-knochen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-bild-knochen-2",
+   "type": "image",
+   "question": "Art. humeri von ventral, knöcherne Gelenkpartner: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 92.3,
+     "y": 7.6,
+     "answer": "Incisura scapulae"
+    },
+    {
+     "n": 2,
+     "x": 41.1,
+     "y": 10.7,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 30.6,
+     "y": 28.1,
+     "answer": "Caput humeri"
+    },
+    {
+     "n": 4,
+     "x": 17.6,
+     "y": 45.6,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 5,
+     "x": 17.8,
+     "y": 73.1,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 6,
+     "x": 75.9,
+     "y": 92.3,
+     "answer": "Margo lateralis"
+    }
+   ],
+   "distractors": [
+    "Collum chirurgicum",
+    "Spina scapulae",
+    "Tuberculum supraglenoidale"
+   ],
+   "image": "images/art-humeri-knochen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-bild-kapsel-1",
+   "type": "image",
+   "question": "Art. humeri von ventral, Kapsel und Bänder: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.9,
+     "y": 7.0,
+     "answer": "Lig. coracoclaviculare"
+    },
+    {
+     "n": 2,
+     "x": 81.2,
+     "y": 11.7,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 12.4,
+     "y": 22.2,
+     "answer": "Fornix humeri"
+    },
+    {
+     "n": 4,
+     "x": 16.5,
+     "y": 65.5,
+     "answer": "Vagina tendinis intertubercularis"
+    },
+    {
+     "n": 5,
+     "x": 71.5,
+     "y": 83.7,
+     "answer": "Collum scapulae"
+    },
+    {
+     "n": 6,
+     "x": 39.8,
+     "y": 93.3,
+     "answer": "Capsula articularis (vordere Gelenkkapsel)"
+    }
+   ],
+   "distractors": [
+    "Lig. transversum humeri",
+    "Lig. glenohumerale medium",
+    "Lig. acromioclaviculare"
+   ],
+   "image": "images/art-humeri-kapsel.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-bild-kapsel-2",
+   "type": "image",
+   "question": "Art. humeri von ventral, Kapsel und Bänder: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.6,
+     "y": 7.2,
+     "answer": "Lig. acromioclaviculare"
+    },
+    {
+     "n": 2,
+     "x": 31.3,
+     "y": 15.1,
+     "answer": "Lig. coracoacromiale"
+    },
+    {
+     "n": 3,
+     "x": 32.0,
+     "y": 28.2,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 4,
+     "x": 18.0,
+     "y": 81.4,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 5,
+     "x": 87.9,
+     "y": 92.8,
+     "answer": "Scapula, Facies costalis"
+    }
+   ],
+   "distractors": [
+    "Lig. transversum humeri",
+    "Lig. glenohumerale medium",
+    "Incisura scapulae"
+   ],
+   "image": "images/art-humeri-kapsel.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-bild-kapsel-3",
+   "type": "image",
+   "question": "Art. humeri von ventral, Kapsel und Bänder: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 90.7,
+     "y": 7.3,
+     "answer": "Incisura scapulae"
+    },
+    {
+     "n": 2,
+     "x": 30.6,
+     "y": 21.6,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 18.0,
+     "y": 34.9,
+     "answer": "Lig. coracohumerale"
+    },
+    {
+     "n": 4,
+     "x": 53.4,
+     "y": 83.6,
+     "answer": "Recessus axillaris"
+    },
+    {
+     "n": 5,
+     "x": 74.5,
+     "y": 93.0,
+     "answer": "Margo lateralis"
+    }
+   ],
+   "distractors": [
+    "Lig. transversum humeri",
+    "Lig. glenohumerale medium",
+    "Clavicula"
+   ],
+   "image": "images/art-humeri-kapsel.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 29"
+  },
+  {
+   "id": "a3s-kapselbaender",
+   "type": "multiple",
+   "question": "Welche Bänder verstärken die Gelenkkapsel der Art. humeri?",
+   "options": [
+    {
+     "text": "Lig. coracohumerale",
+     "correct": true
+    },
+    {
+     "text": "Lig. glenohumerale superius",
+     "correct": true
+    },
+    {
+     "text": "Lig. glenohumerale medium",
+     "correct": true
+    },
+    {
+     "text": "Lig. glenohumerale inferius",
+     "correct": true
+    },
+    {
+     "text": "Lig. coracoclaviculare"
+    },
+    {
+     "text": "Lig. transversum scapulae superius"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-baender-verlauf",
+   "type": "matching",
+   "question": "Ordne den kapselverstärkenden Bändern ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "Lig. coracohumerale",
+     "right": "Proc. coracoideus zu den Tubercula des Humerus"
+    },
+    {
+     "left": "Lig. glenohumerale superius",
+     "right": "Pfannenoberrand zum Tuberculum minus"
+    },
+    {
+     "left": "Lig. glenohumerale medium",
+     "right": "Pfannenrand zum Collum anatomicum"
+    },
+    {
+     "left": "Lig. glenohumerale inferius",
+     "right": "Pfannenunterrand zum Collum anatomicum"
+    }
+   ],
+   "distractors": [
+    "Acromion zum Tuberculum majus"
+   ],
+   "image": "images/glenohumerale-baender.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-coracohumerale",
+   "type": "single",
+   "question": "Welches kapselverstärkende Band entspringt **nicht** am Pfannenrand?",
+   "options": [
+    {
+     "text": "Lig. coracohumerale",
+     "correct": true
+    },
+    {
+     "text": "Lig. glenohumerale superius"
+    },
+    {
+     "text": "Lig. glenohumerale medium"
+    },
+    {
+     "text": "Lig. glenohumerale inferius"
+    }
+   ],
+   "explanation": "Es kommt vom Proc. coracoideus und zieht zu den Tubercula des Humerus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-glenohumerale-lage",
+   "type": "single",
+   "question": "Auf welcher Seite der Gelenkkapsel liegen die Ligg. glenohumeralia?",
+   "options": [
+    {
+     "text": "Ventral",
+     "correct": true
+    },
+    {
+     "text": "Dorsal"
+    },
+    {
+     "text": "Kranial unter dem Acromion"
+    },
+    {
+     "text": "Lateral unter dem M. deltoideus"
+    }
+   ],
+   "image": "images/glenohumerale-baender.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bizeps-ursprung",
+   "type": "single",
+   "question": "Wo entspringt die Sehne des Caput longum des M. biceps brachii?",
+   "options": [
+    {
+     "text": "Tuberculum supraglenoidale",
+     "correct": true
+    },
+    {
+     "text": "Tuberculum infraglenoidale",
+     "explain": "Dort entspringt das Caput longum des M. triceps brachii."
+    },
+    {
+     "text": "Proc. coracoideus",
+     "explain": "Dort entspringt das Caput breve."
+    },
+    {
+     "text": "Tuberculum minus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bizeps-lage",
+   "type": "single",
+   "question": "Wie verläuft die Sehne des Caput longum des M. biceps brachii durch die Art. humeri?",
+   "options": [
+    {
+     "text": "Intrakapsulär, aber extrasynovial",
+     "correct": true
+    },
+    {
+     "text": "Extrakapsulär"
+    },
+    {
+     "text": "Intrakapsulär und intrasynovial frei in der Gelenkflüssigkeit"
+    },
+    {
+     "text": "Durch den Recessus axillaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bizeps-verlauf",
+   "type": "order",
+   "question": "Ordne die Stationen der Sehne des Caput longum des M. biceps brachii von proximal nach distal.",
+   "items": [
+    "Tuberculum supraglenoidale",
+    "Verlauf durch das Gelenk über das Caput humeri",
+    "Sulcus intertubercularis, umscheidet von der Vagina tendinis intertubercularis",
+    "Muskelbauch am Brachium"
+   ],
+   "image": "images/lig-coracohumerale.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-vagina-tendinis",
+   "type": "single",
+   "question": "Wovon ist die lange Bizepssehne im Sulcus intertubercularis umscheidet?",
+   "options": [
+    {
+     "text": "Vagina tendinis intertubercularis",
+     "correct": true
+    },
+    {
+     "text": "Bursa subacromialis"
+    },
+    {
+     "text": "Lig. coracoacromiale"
+    },
+    {
+     "text": "Labrum glenoidale"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-lig-transversum",
+   "type": "single",
+   "question": "Welches Band fixiert die lange Bizepssehne im Sulcus intertubercularis?",
+   "options": [
+    {
+     "text": "Lig. transversum humeri",
+     "correct": true
+    },
+    {
+     "text": "Lig. transversum scapulae superius",
+     "explain": "Es überbrückt die Incisura scapulae."
+    },
+    {
+     "text": "Lig. coracohumerale"
+    },
+    {
+     "text": "Lig. glenohumerale inferius"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bizeps-funktion-schulter",
+   "type": "single",
+   "question": "Welche Funktion hat die lange Bizepssehne für die Art. humeri?",
+   "options": [
+    {
+     "text": "Sie stabilisiert das Schultergelenk",
+     "correct": true
+    },
+    {
+     "text": "Sie begrenzt die Innenrotation"
+    },
+    {
+     "text": "Sie bildet den Fornix humeri"
+    },
+    {
+     "text": "Sie spannt den Recessus axillaris"
+    }
+   ],
+   "explanation": "Sie zieht über das Caput humeri hinweg und hält es so in der Pfanne.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bild-glenohumeral-1",
+   "type": "image",
+   "question": "Art. humeri von ventral, kapselverstärkende Bänder: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.5,
+     "y": 6.5,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 85.6,
+     "y": 19.0,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 85.4,
+     "y": 28.2,
+     "answer": "Lig. coracohumerale"
+    },
+    {
+     "n": 4,
+     "x": 85.8,
+     "y": 49.4,
+     "answer": "Lig. glenohumerale medium"
+    },
+    {
+     "n": 5,
+     "x": 49.9,
+     "y": 66.7,
+     "answer": "Tuberculum minus"
+    }
+   ],
+   "distractors": [
+    "Lig. coracoacromiale",
+    "Lig. transversum humeri",
+    "Clavicula"
+   ],
+   "image": "images/glenohumerale-baender.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bild-glenohumeral-2",
+   "type": "image",
+   "question": "Art. humeri von ventral, kapselverstärkende Bänder: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 85.9,
+     "y": 9.0,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 2,
+     "x": 16.0,
+     "y": 20.0,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 3,
+     "x": 85.6,
+     "y": 37.1,
+     "answer": "Lig. glenohumerale superius"
+    },
+    {
+     "n": 4,
+     "x": 85.8,
+     "y": 61.7,
+     "answer": "Lig. glenohumerale inferius"
+    },
+    {
+     "n": 5,
+     "x": 45.5,
+     "y": 78.4,
+     "answer": "Sehne des M. biceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "Lig. coracoacromiale",
+    "Lig. transversum humeri",
+    "Proc. coracoideus"
+   ],
+   "image": "images/glenohumerale-baender.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bild-coracohumerale-1",
+   "type": "image",
+   "question": "Art. humeri von lateral-kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.3,
+     "y": 29.0,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 84.5,
+     "y": 64.2,
+     "answer": "Lig. coracohumerale"
+    },
+    {
+     "n": 3,
+     "x": 19.5,
+     "y": 78.4,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 4,
+     "x": 19.5,
+     "y": 90.1,
+     "answer": "Tuberculum minus"
+    }
+   ],
+   "distractors": [
+    "Lig. coracoacromiale",
+    "Cavitas glenoidalis",
+    "Tuberculum majus"
+   ],
+   "image": "images/lig-coracohumerale.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bild-coracohumerale-2",
+   "type": "image",
+   "question": "Art. humeri von lateral-kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 14.3,
+     "y": 43.4,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 2,
+     "x": 77.4,
+     "y": 77.5,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 58.4,
+     "y": 85.8,
+     "answer": "Sehne des M. biceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "Lig. coracoacromiale",
+    "Cavitas glenoidalis",
+    "Lig. coracohumerale"
+   ],
+   "image": "images/lig-coracohumerale.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bild-baender-bursen-1",
+   "type": "image",
+   "question": "Rechte Schulter von ventral, Bänder und Bursen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 40.8,
+     "y": 6.5,
+     "answer": "Lig. acromioclaviculare"
+    },
+    {
+     "n": 2,
+     "x": 73.6,
+     "y": 11.5,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 22.7,
+     "y": 22.4,
+     "answer": "Acromion"
+    },
+    {
+     "n": 4,
+     "x": 54.2,
+     "y": 80.8,
+     "answer": "Recessus axillaris"
+    },
+    {
+     "n": 5,
+     "x": 70.7,
+     "y": 89.4,
+     "answer": "Bursa subtendinea m. subscapularis"
+    }
+   ],
+   "distractors": [
+    "Bursa subacromialis",
+    "Lig. coracohumerale",
+    "Lig. coracoclaviculare"
+   ],
+   "image": "images/schulter-baender-bursen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bild-baender-bursen-2",
+   "type": "image",
+   "question": "Rechte Schulter von ventral, Bänder und Bursen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.5,
+     "y": 6.6,
+     "answer": "Lig. coracoclaviculare"
+    },
+    {
+     "n": 2,
+     "x": 31.6,
+     "y": 14.2,
+     "answer": "Lig. coracoacromiale"
+    },
+    {
+     "n": 3,
+     "x": 20.0,
+     "y": 29.9,
+     "answer": "Bursa subcoracoidea"
+    },
+    {
+     "n": 4,
+     "x": 12.2,
+     "y": 89.3,
+     "answer": "Sehne des M. biceps brachii, Caput longum"
+    },
+    {
+     "n": 5,
+     "x": 34.2,
+     "y": 92.5,
+     "answer": "Sulcus intertubercularis"
+    }
+   ],
+   "distractors": [
+    "Bursa subacromialis",
+    "Lig. coracohumerale",
+    "Lig. transversum scapulae superius"
+   ],
+   "image": "images/schulter-baender-bursen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-bild-baender-bursen-3",
+   "type": "image",
+   "question": "Rechte Schulter von ventral, Bänder und Bursen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.9,
+     "y": 6.6,
+     "answer": "Lig. transversum scapulae superius"
+    },
+    {
+     "n": 2,
+     "x": 50.8,
+     "y": 14.2,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 9.7,
+     "y": 68.5,
+     "answer": "Lig. transversum humeri"
+    },
+    {
+     "n": 4,
+     "x": 47.3,
+     "y": 89.4,
+     "answer": "Vagina tendinis intertubercularis"
+    }
+   ],
+   "distractors": [
+    "Bursa subacromialis",
+    "Lig. coracohumerale",
+    "Clavicula"
+   ],
+   "image": "images/schulter-baender-bursen.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 30"
+  },
+  {
+   "id": "a3s-nebengelenk",
+   "type": "single",
+   "question": "Was ist das **subakromiale „Nebengelenk“**?",
+   "options": [
+    {
+     "text": "Eine Schleimbeutelverschiebeeinrichtung im Spatium subacromiale aus Bursa subacromialis und Bursa subdeltoidea",
+     "correct": true
+    },
+    {
+     "text": "Die Art. acromioclavicularis"
+    },
+    {
+     "text": "Eine Synchondrose zwischen Acromion und Caput humeri"
+    },
+    {
+     "text": "Das thorakoskapuläre Gleitlager"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bursen-lage",
+   "type": "matching",
+   "question": "Ordne den Bursen des subakromialen Nebengelenks ihre Lage zu.",
+   "pairs": [
+    {
+     "left": "Bursa subacromialis",
+     "right": "zwischen M. supraspinatus und Fornix humeri sowie M. deltoideus"
+    },
+    {
+     "left": "Bursa subdeltoidea",
+     "right": "zwischen Gelenkkapsel und M. deltoideus"
+    }
+   ],
+   "distractors": [
+    "zwischen M. subscapularis und Scapula",
+    "zwischen Clavicula und Proc. coracoideus"
+   ],
+   "image": "images/schulter-frontalschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-nebengelenk-funktion",
+   "type": "single",
+   "question": "Welche Funktion hat das subakromiale Nebengelenk?",
+   "options": [
+    {
+     "text": "Es reduziert die Reibung, wenn Gelenkkapsel und Sehne des M. supraspinatus bei Bewegung gegen den Fornix humeri bewegt werden",
+     "correct": true
+    },
+    {
+     "text": "Es überträgt Druck vom Humerus auf die Clavicula"
+    },
+    {
+     "text": "Es produziert die Synovia der Art. humeri"
+    },
+    {
+     "text": "Es begrenzt die Abduktion auf 90°"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bursen-kommunizierend",
+   "type": "multiple",
+   "question": "Welche Bursen kommunizieren mit der Gelenkkapsel der Art. humeri?",
+   "options": [
+    {
+     "text": "Bursa subtendinea m. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "Bursa subcoracoidea",
+     "correct": true
+    },
+    {
+     "text": "Bursa subacromialis"
+    },
+    {
+     "text": "Bursa subdeltoidea"
+    },
+    {
+     "text": "Bursa subcutanea acromialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-supraspinatus-engpass",
+   "type": "single",
+   "question": "Welche Sehne gleitet im Spatium subacromiale unter dem Fornix humeri hindurch?",
+   "options": [
+    {
+     "text": "Sehne des M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. subscapularis"
+    },
+    {
+     "text": "Sehne des M. teres major"
+    },
+    {
+     "text": "Sehne des M. latissimus dorsi"
+    }
+   ],
+   "image": "images/schulter-frontalschnitt.jpg",
+   "explanation": "Der Raum zwischen Caput humeri und Fornix humeri ist eng. Die Bursa subacromialis schützt die Sehne vor Reibung.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-frontalschnitt-1",
+   "type": "image",
+   "question": "Frontalschnitt durch die rechte Schulter (Ansicht von ventral): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 88.0,
+     "y": 7.2,
+     "answer": "Cutis und Subcutis"
+    },
+    {
+     "n": 2,
+     "x": 87.8,
+     "y": 20.1,
+     "answer": "Bursa subacromialis"
+    },
+    {
+     "n": 3,
+     "x": 15.4,
+     "y": 40.4,
+     "answer": "Caput humeri"
+    },
+    {
+     "n": 4,
+     "x": 87.9,
+     "y": 48.9,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 5,
+     "x": 8.7,
+     "y": 65.4,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 6,
+     "x": 7.4,
+     "y": 87.5,
+     "answer": "Humerus"
+    }
+   ],
+   "distractors": [
+    "M. infraspinatus",
+    "Bursa subcoracoidea",
+    "M. trapezius"
+   ],
+   "image": "images/schulter-frontalschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-frontalschnitt-2",
+   "type": "image",
+   "question": "Frontalschnitt durch die rechte Schulter (Ansicht von ventral): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.9,
+     "y": 13.9,
+     "answer": "M. trapezius"
+    },
+    {
+     "n": 2,
+     "x": 87.9,
+     "y": 28.3,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 3,
+     "x": 87.8,
+     "y": 42.1,
+     "answer": "Scapula, Cavitas glenoidalis"
+    },
+    {
+     "n": 4,
+     "x": 87.9,
+     "y": 58.0,
+     "answer": "Labrum glenoidale"
+    },
+    {
+     "n": 5,
+     "x": 87.7,
+     "y": 67.7,
+     "answer": "M. teres major"
+    }
+   ],
+   "distractors": [
+    "M. infraspinatus",
+    "Bursa subcoracoidea",
+    "Acromion"
+   ],
+   "image": "images/schulter-frontalschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-frontalschnitt-3",
+   "type": "image",
+   "question": "Frontalschnitt durch die rechte Schulter (Ansicht von ventral): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 27.0,
+     "y": 18.2,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 19.6,
+     "y": 31.2,
+     "answer": "Sehne des M. supraspinatus"
+    },
+    {
+     "n": 3,
+     "x": 12.9,
+     "y": 47.9,
+     "answer": "Bursa subdeltoidea"
+    },
+    {
+     "n": 4,
+     "x": 88.0,
+     "y": 62.7,
+     "answer": "Recessus axillaris"
+    },
+    {
+     "n": 5,
+     "x": 87.9,
+     "y": 78.2,
+     "answer": "M. latissimus dorsi"
+    }
+   ],
+   "distractors": [
+    "M. infraspinatus",
+    "Bursa subcoracoidea",
+    "Bursa subacromialis"
+   ],
+   "image": "images/schulter-frontalschnitt.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-bursen-lateral-1",
+   "type": "image",
+   "question": "Rechte Schulter von lateral nach Entfernung des M. deltoideus: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.9,
+     "y": 4.2,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 79.2,
+     "y": 13.9,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 16.9,
+     "y": 24.1,
+     "answer": "Bursa subdeltoidea"
+    },
+    {
+     "n": 4,
+     "x": 79.3,
+     "y": 38.6,
+     "answer": "Vagina tendinis intertubercularis"
+    },
+    {
+     "n": 5,
+     "x": 79.2,
+     "y": 70.4,
+     "answer": "M. biceps brachii, Caput breve"
+    }
+   ],
+   "distractors": [
+    "M. supraspinatus",
+    "Tuberculum minus",
+    "Lig. coracoacromiale"
+   ],
+   "image": "images/schulter-bursen-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-bursen-lateral-2",
+   "type": "image",
+   "question": "Rechte Schulter von lateral nach Entfernung des M. deltoideus: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.1,
+     "y": 6.6,
+     "answer": "Lig. coracoacromiale"
+    },
+    {
+     "n": 2,
+     "x": 16.9,
+     "y": 17.6,
+     "answer": "Bursa subacromialis"
+    },
+    {
+     "n": 3,
+     "x": 79.3,
+     "y": 26.9,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 4,
+     "x": 16.7,
+     "y": 43.2,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 5,
+     "x": 79.3,
+     "y": 78.4,
+     "answer": "M. biceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "M. supraspinatus",
+    "Tuberculum minus",
+    "Bursa subcoracoidea"
+   ],
+   "image": "images/schulter-bursen-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-bursen-lateral-3",
+   "type": "image",
+   "question": "Rechte Schulter von lateral nach Entfernung des M. deltoideus: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.6,
+     "y": 7.5,
+     "answer": "Bursa subcoracoidea"
+    },
+    {
+     "n": 2,
+     "x": 79.0,
+     "y": 20.4,
+     "answer": "Bursa subtendinea m. subscapularis"
+    },
+    {
+     "n": 3,
+     "x": 79.0,
+     "y": 31.7,
+     "answer": "Lig. transversum humeri"
+    },
+    {
+     "n": 4,
+     "x": 17.1,
+     "y": 53.4,
+     "answer": "M. teres minor"
+    },
+    {
+     "n": 5,
+     "x": 31.0,
+     "y": 80.7,
+     "answer": "Humerus"
+    }
+   ],
+   "distractors": [
+    "M. supraspinatus",
+    "Tuberculum minus",
+    "Proc. coracoideus"
+   ],
+   "image": "images/schulter-bursen-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-bursen-ventral-1",
+   "type": "image",
+   "question": "Rechte Schulter von ventral, Bursen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.0,
+     "y": 6.6,
+     "answer": "Lig. acromioclaviculare"
+    },
+    {
+     "n": 2,
+     "x": 25.4,
+     "y": 10.6,
+     "answer": "Lig. coracoacromiale"
+    },
+    {
+     "n": 3,
+     "x": 86.5,
+     "y": 20.8,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 4,
+     "x": 86.2,
+     "y": 35.7,
+     "answer": "Costa I"
+    },
+    {
+     "n": 5,
+     "x": 7.9,
+     "y": 47.0,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 6,
+     "x": 28.0,
+     "y": 96.3,
+     "answer": "M. biceps brachii, Caput longum"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Lig. coracohumerale",
+    "Bursa subcutanea acromialis"
+   ],
+   "image": "images/schulter-bursen-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-bursen-ventral-2",
+   "type": "image",
+   "question": "Rechte Schulter von ventral, Bursen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.7,
+     "y": 8.6,
+     "answer": "Bursa subcutanea acromialis"
+    },
+    {
+     "n": 2,
+     "x": 21.3,
+     "y": 13.8,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 10.7,
+     "y": 25.6,
+     "answer": "Bursa subacromialis"
+    },
+    {
+     "n": 4,
+     "x": 86.1,
+     "y": 39.6,
+     "answer": "Bursa subcoracoidea"
+    },
+    {
+     "n": 5,
+     "x": 7.9,
+     "y": 54.0,
+     "answer": "Vagina tendinis intertubercularis"
+    },
+    {
+     "n": 6,
+     "x": 39.2,
+     "y": 96.3,
+     "answer": "M. biceps brachii, Caput breve"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Lig. coracohumerale",
+    "Fornix humeri"
+   ],
+   "image": "images/schulter-bursen-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-bursen-ventral-3",
+   "type": "image",
+   "question": "Rechte Schulter von ventral, Bursen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.0,
+     "y": 9.7,
+     "answer": "Fornix humeri"
+    },
+    {
+     "n": 2,
+     "x": 86.1,
+     "y": 14.3,
+     "answer": "Lig. coracoclaviculare"
+    },
+    {
+     "n": 3,
+     "x": 86.2,
+     "y": 29.9,
+     "answer": "Lig. transversum scapulae superius"
+    },
+    {
+     "n": 4,
+     "x": 8.7,
+     "y": 40.2,
+     "answer": "Art. humeri"
+    },
+    {
+     "n": 5,
+     "x": 86.2,
+     "y": 55.7,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 6,
+     "x": 55.9,
+     "y": 96.3,
+     "answer": "M. teres major"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Lig. coracohumerale",
+    "M. trapezius"
+   ],
+   "image": "images/schulter-bursen-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-bild-bursen-ventral-4",
+   "type": "image",
+   "question": "Rechte Schulter von ventral, Bursen: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.3,
+     "y": 9.8,
+     "answer": "M. trapezius"
+    },
+    {
+     "n": 2,
+     "x": 15.3,
+     "y": 17.5,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 8.9,
+     "y": 33.8,
+     "answer": "Bursa subdeltoidea"
+    },
+    {
+     "n": 4,
+     "x": 86.2,
+     "y": 45.7,
+     "answer": "Bursa subtendinea m. subscapularis"
+    },
+    {
+     "n": 5,
+     "x": 49.0,
+     "y": 96.2,
+     "answer": "M. coracobrachialis"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Lig. coracohumerale",
+    "Lig. coracoacromiale"
+   ],
+   "image": "images/schulter-bursen-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 31"
+  },
+  {
+   "id": "a3s-hauptrichtungen-zahl",
+   "type": "single",
+   "question": "Wie viele Hauptbewegungsrichtungen hat die Art. humeri als Kugelgelenk?",
+   "options": [
+    {
+     "text": "Sechs (Flexion/Extension, Abduktion/Adduktion, Innen-/Außenrotation)",
+     "correct": true
+    },
+    {
+     "text": "Zwei"
+    },
+    {
+     "text": "Vier"
+    },
+    {
+     "text": "Acht"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-zirkumduktion",
+   "type": "single",
+   "question": "Was ist die **Zirkumduktion**?",
+   "options": [
+    {
+     "text": "Eine kreisende Kombination der Hauptbewegungen",
+     "correct": true
+    },
+    {
+     "text": "Die Rotation um die Längsachse des Humerus"
+    },
+    {
+     "text": "Die Abduktion über 90°"
+    },
+    {
+     "text": "Die Drehung der Scapula um eine sagittale Achse"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-adduktion-gebeugt",
+   "type": "single",
+   "question": "Wann ist die Adduktion in der Art. humeri in größerem Ausmaß möglich als in Neutral-Null-Stellung?",
+   "options": [
+    {
+     "text": "Bei gebeugtem Schultergelenk",
+     "correct": true
+    },
+    {
+     "text": "Bei gestrecktem Schultergelenk"
+    },
+    {
+     "text": "Bei maximaler Außenrotation"
+    },
+    {
+     "text": "Bei eleviertem Schultergürtel"
+    }
+   ],
+   "explanation": "In Neutral-Null-Stellung stößt der Arm an den Rumpf. Wird er nach vorn geführt (Flexion), kann er vor dem Thorax weiter adduziert werden.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-automatische-aussenrotation",
+   "type": "single",
+   "question": "Was geschieht ab etwa 80° Abduktion automatisch?",
+   "options": [
+    {
+     "text": "Der Arm rotiert nach außen",
+     "correct": true
+    },
+    {
+     "text": "Der Arm rotiert nach innen"
+    },
+    {
+     "text": "Die Scapula wird retrahiert"
+    },
+    {
+     "text": "Die Clavicula wird gesenkt"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-aussenrotation-grund",
+   "type": "single",
+   "question": "Warum rotiert der Arm bei zunehmender Abduktion nach außen?",
+   "options": [
+    {
+     "text": "Damit das Tuberculum majus nicht gegen den Fornix humeri gepresst wird",
+     "correct": true
+    },
+    {
+     "text": "Damit der Recessus axillaris nicht reißt"
+    },
+    {
+     "text": "Damit der N. axillaris entlastet wird"
+    },
+    {
+     "text": "Damit die lange Bizepssehne aus dem Sulcus intertubercularis gleiten kann"
+    }
+   ],
+   "explanation": "Durch die Außenrotation dreht sich das Tuberculum majus nach dorsal unter dem Schulterdach weg.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-rhythmus",
+   "type": "single",
+   "question": "Was beschreibt der **humeroskapulare (skapulohumerale) Rhythmus**?",
+   "options": [
+    {
+     "text": "Die Abduktion erfolgt ab etwa 30° nicht nur in der Art. humeri, sondern auch durch Drehung der Scapula, im Verhältnis 2:1",
+     "correct": true
+    },
+    {
+     "text": "Die Abduktion erfolgt bis 90° nur in der Art. humeri, danach nur durch Drehung der Scapula"
+    },
+    {
+     "text": "Scapula und Humerus bewegen sich im Verhältnis 1:2"
+    },
+    {
+     "text": "Bei jeder Abduktion rotiert der Humerus im Verhältnis 2:1 nach innen"
+    }
+   ],
+   "image": "images/skapulohumeraler-rhythmus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-rhythmus-90",
+   "type": "single",
+   "question": "Der Arm ist um 90° abduziert. Wie verteilt sich die Bewegung nach dem humeroskapularen Rhythmus?",
+   "options": [
+    {
+     "text": "60° in der Art. humeri, 30° durch Drehung der Scapula",
+     "correct": true
+    },
+    {
+     "text": "30° in der Art. humeri, 60° durch Drehung der Scapula"
+    },
+    {
+     "text": "45° in der Art. humeri, 45° durch Drehung der Scapula"
+    },
+    {
+     "text": "90° in der Art. humeri, die Scapula bleibt stehen"
+    }
+   ],
+   "image": "images/skapulohumeraler-rhythmus.jpg",
+   "explanation": "Verhältnis 2:1: zwei Teile glenohumeral, ein Teil skapulothorakal.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-rhythmus-achse",
+   "type": "single",
+   "question": "Um welche Achse dreht sich die Scapula beim humeroskapularen Rhythmus?",
+   "options": [
+    {
+     "text": "Um eine sagittale Achse",
+     "correct": true
+    },
+    {
+     "text": "Um eine transversale Achse"
+    },
+    {
+     "text": "Um eine longitudinale Achse"
+    },
+    {
+     "text": "Um die Längsachse der Clavicula"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-elevation",
+   "type": "single",
+   "question": "Was bezeichnet der Begriff **Elevation** des Arms?",
+   "options": [
+    {
+     "text": "Die Abduktion über 90° hinaus",
+     "correct": true
+    },
+    {
+     "text": "Die Anteversion bis 90°"
+    },
+    {
+     "text": "Das Heben des Schultergürtels",
+     "explain": "Auch das heißt Elevation, gemeint ist hier aber der Arm."
+    },
+    {
+     "text": "Die Außenrotation bei abduziertem Arm"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-scapula-versteift",
+   "type": "single",
+   "question": "Die Scapula kann sich nicht auf dem Thorax drehen (z. B. Lähmung des M. serratus anterior). Was folgt für die Abduktion?",
+   "options": [
+    {
+     "text": "Die Elevation über die Horizontale ist stark eingeschränkt",
+     "correct": true
+    },
+    {
+     "text": "Die Abduktion ist von Beginn an unmöglich"
+    },
+    {
+     "text": "Die Abduktion ist nicht betroffen"
+    },
+    {
+     "text": "Nur die Adduktion ist eingeschränkt"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-bild-rom-bewegungen",
+   "type": "matching",
+   "question": "Bewegungsumfänge der Art. humeri: Welche Bewegung zeigt die jeweilige Teilabbildung?",
+   "pairs": [
+    {
+     "left": "a",
+     "right": "Anteversion und Retroversion"
+    },
+    {
+     "left": "b",
+     "right": "Bewegung des um 90° abduzierten Arms in der Horizontalebene nach ventral und dorsal"
+    },
+    {
+     "left": "c",
+     "right": "Abduktion und Adduktion"
+    }
+   ],
+   "distractors": [
+    "Protraktion und Retraktion der Scapula"
+   ],
+   "image": "images/schulter-rom.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-bild-rom-1",
+   "type": "image",
+   "question": "Bewegungsumfänge der Art. humeri aus der Neutral-Null-Stellung: Ordne den markierten Endstellungen die Winkel zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.5,
+     "y": 5.6,
+     "answer": "180°"
+    },
+    {
+     "n": 2,
+     "x": 35.0,
+     "y": 5.8,
+     "answer": "130 bis 160°"
+    },
+    {
+     "n": 3,
+     "x": 5.8,
+     "y": 46.6,
+     "answer": "40°"
+    },
+    {
+     "n": 4,
+     "x": 35.1,
+     "y": 71.2,
+     "answer": "60°"
+    },
+    {
+     "n": 5,
+     "x": 79.6,
+     "y": 95.7,
+     "answer": "70°"
+    }
+   ],
+   "distractors": [
+    "100°",
+    "120°",
+    "150 bis 170°"
+   ],
+   "image": "images/schulter-rom-winkel.jpg",
+   "explanation": "a: Anteversion 150 bis 170°, Retroversion 40°. b: horizontal nach ventral 130 bis 160°, nach dorsal 40 bis 50°. c: Abduktion 180°, Adduktion 20 bis 40°. d: Innenrotation 70°, Außenrotation 60° (Arm anliegend). f: bei 90° abduziertem Arm Außenrotation 90°, Innenrotation 70°.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-bild-rom-2",
+   "type": "image",
+   "question": "Bewegungsumfänge der Art. humeri aus der Neutral-Null-Stellung: Ordne den markierten Endstellungen die Winkel zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.1,
+     "y": 5.8,
+     "answer": "150 bis 170°"
+    },
+    {
+     "n": 2,
+     "x": 90.8,
+     "y": 44.4,
+     "answer": "20 bis 40°"
+    },
+    {
+     "n": 3,
+     "x": 61.2,
+     "y": 53.1,
+     "answer": "40 bis 50°"
+    },
+    {
+     "n": 4,
+     "x": 5.8,
+     "y": 75.1,
+     "answer": "70°"
+    }
+   ],
+   "distractors": [
+    "100°",
+    "120°",
+    "130 bis 160°"
+   ],
+   "image": "images/schulter-rom-winkel.jpg",
+   "explanation": "a: Anteversion 150 bis 170°, Retroversion 40°. b: horizontal nach ventral 130 bis 160°, nach dorsal 40 bis 50°. c: Abduktion 180°, Adduktion 20 bis 40°. d: Innenrotation 70°, Außenrotation 60° (Arm anliegend). f: bei 90° abduziertem Arm Außenrotation 90°, Innenrotation 70°.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-rom-werte",
+   "type": "matching",
+   "question": "Ordne den Bewegungen der Schulter ihren ungefähren Umfang zu.",
+   "pairs": [
+    {
+     "left": "Anteversion",
+     "right": "150 bis 170°"
+    },
+    {
+     "left": "Retroversion",
+     "right": "40°"
+    },
+    {
+     "left": "Abduktion (mit Elevation)",
+     "right": "180°"
+    },
+    {
+     "left": "Adduktion",
+     "right": "20 bis 40°"
+    },
+    {
+     "left": "Außenrotation bei anliegendem Arm",
+     "right": "60°"
+    },
+    {
+     "left": "Innenrotation bei anliegendem Arm",
+     "right": "70°"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 32"
+  },
+  {
+   "id": "a3s-muskelgruppen",
+   "type": "matching",
+   "question": "Ordne die Muskeln der Schultergelenkmuskulatur ihrer Gruppe zu.",
+   "pairs": [
+    {
+     "left": "Dorsale Muskelgruppe, Rotatorenmanschette",
+     "right": "M. supraspinatus, M. infraspinatus, M. teres minor, M. subscapularis"
+    },
+    {
+     "left": "Dorsale Muskelgruppe, übrige Muskeln",
+     "right": "M. deltoideus, M. latissimus dorsi, M. teres major"
+    },
+    {
+     "left": "Ventrale Muskelgruppe",
+     "right": "M. pectoralis major, M. coracobrachialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-rotatorenmanschette-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln bilden die **Rotatorenmanschette**?",
+   "options": [
+    {
+     "text": "M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. infraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. teres major",
+     "explain": "Er setzt an der Crista tuberculi minoris an und gehört nicht dazu."
+    },
+    {
+     "text": "M. deltoideus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-ventrale-gruppe",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zur **ventralen** Gruppe der Schultergelenkmuskulatur?",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis",
+     "explain": "Er liegt zwar ventral der Scapula, zählt aber zur dorsalen Gruppe."
+    },
+    {
+     "text": "M. deltoideus"
+    },
+    {
+     "text": "M. pectoralis minor",
+     "explain": "Er setzt an der Scapula an und ist ein Schultergürtelmuskel."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-subscapularis-gruppe",
+   "type": "single",
+   "question": "Zu welcher Gruppe gehört der M. subscapularis, obwohl er an der Vorderfläche der Scapula liegt?",
+   "options": [
+    {
+     "text": "Zur dorsalen Muskelgruppe",
+     "correct": true
+    },
+    {
+     "text": "Zur ventralen Muskelgruppe"
+    },
+    {
+     "text": "Zu den ventralen Rumpf-Schultergürtel-Muskeln"
+    },
+    {
+     "text": "Zu den vom Kopf eingewanderten Muskeln"
+    }
+   ],
+   "explanation": "Die Einteilung folgt der Entwicklung und Innervation: Der N. subscapularis kommt aus dem Fasciculus posterior.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-manschette-definition",
+   "type": "single",
+   "question": "Was ist die Rotatorenmanschette?",
+   "options": [
+    {
+     "text": "Eine derbe Sehnenkappe, die die Art. humeri umfasst",
+     "correct": true
+    },
+    {
+     "text": "Eine Verdickung des Labrum glenoidale"
+    },
+    {
+     "text": "Eine Faszie des M. deltoideus"
+    },
+    {
+     "text": "Ein Bandsystem zwischen Clavicula und Scapula"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-manschette-bestandteile",
+   "type": "multiple",
+   "question": "Welche Strukturen bilden die Sehnenkappe der Rotatorenmanschette?",
+   "options": [
+    {
+     "text": "Sehne des M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. infraspinatus",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "Lig. coracohumerale",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. teres major"
+    },
+    {
+     "text": "Lig. coracoacromiale"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-manschette-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die Rotatorenmanschette?",
+   "options": [
+    {
+     "text": "Stabilisierung des Schultergelenks",
+     "correct": true
+    },
+    {
+     "text": "Zentrierung des Caput humeri in der Cavitas glenoidalis",
+     "correct": true
+    },
+    {
+     "text": "Begrenzung der Abduktion auf 90°"
+    },
+    {
+     "text": "Fixierung der Scapula am Thorax"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-zentrierung-sinn",
+   "type": "single",
+   "question": "Warum muss das Caput humeri bei jeder Armbewegung aktiv in der Pfanne zentriert werden?",
+   "options": [
+    {
+     "text": "Weil die Pfanne flach und klein ist und kräftige Muskeln wie der M. deltoideus das Caput sonst nach kranial gegen den Fornix humeri ziehen würden",
+     "correct": true
+    },
+    {
+     "text": "Weil die Gelenkkapsel zu eng ist"
+    },
+    {
+     "text": "Weil das Labrum glenoidale das Caput aus der Pfanne drückt"
+    },
+    {
+     "text": "Weil die Clavicula das Caput nach kaudal drückt"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-intervall-definition",
+   "type": "single",
+   "question": "Was ist das **Rotatorenintervall**?",
+   "options": [
+    {
+     "text": "Eine dreieckige Muskellücke zwischen M. subscapularis und M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "Eine Lücke zwischen M. infraspinatus und M. teres minor"
+    },
+    {
+     "text": "Der Raum zwischen Acromion und Caput humeri"
+    },
+    {
+     "text": "Die Lücke zwischen M. teres minor und M. teres major"
+    }
+   ],
+   "image": "images/rotatorenmanschette-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-intervall-grenzen",
+   "type": "matching",
+   "question": "Wodurch wird das Rotatorenintervall begrenzt?",
+   "pairs": [
+    {
+     "left": "Medial",
+     "right": "Proc. coracoideus"
+    },
+    {
+     "left": "Lateral",
+     "right": "Sulcus intertubercularis"
+    }
+   ],
+   "distractors": [
+    "Acromion",
+    "Tuberculum infraglenoidale"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-intervall-verstaerkung",
+   "type": "multiple",
+   "question": "Welche Bänder verstärken das Rotatorenintervall?",
+   "options": [
+    {
+     "text": "Lig. coracohumerale",
+     "correct": true
+    },
+    {
+     "text": "Lig. glenohumerale superius",
+     "correct": true
+    },
+    {
+     "text": "Lig. glenohumerale inferius"
+    },
+    {
+     "text": "Lig. coracoacromiale"
+    },
+    {
+     "text": "Lig. transversum humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-intervall-sehne",
+   "type": "single",
+   "question": "Welche Sehne verläuft im Bereich des Rotatorenintervalls zum Sulcus intertubercularis?",
+   "options": [
+    {
+     "text": "Sehne des Caput longum des M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "Sehne des M. pectoralis minor"
+    },
+    {
+     "text": "Sehne des M. teres major"
+    },
+    {
+     "text": "Sehne des M. coracobrachialis"
+    }
+   ],
+   "image": "images/rotatorenmanschette-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-bild-manschette-kranial-1",
+   "type": "image",
+   "question": "Rotatorenmanschette der rechten Schulter von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.0,
+     "y": 8.5,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 2,
+     "x": 87.9,
+     "y": 48.7,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 3,
+     "x": 10.0,
+     "y": 64.0,
+     "answer": "Lig. coracoacromiale"
+    },
+    {
+     "n": 4,
+     "x": 10.3,
+     "y": 75.2,
+     "answer": "Ansatzsehne des M. supraspinatus"
+    },
+    {
+     "n": 5,
+     "x": 48.0,
+     "y": 92.3,
+     "answer": "Ansatzsehne des M. subscapularis am Tuberculum minus"
+    }
+   ],
+   "distractors": [
+    "M. teres minor",
+    "Lig. glenohumerale medium",
+    "Facies articularis clavicularis"
+   ],
+   "image": "images/rotatorenmanschette-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-bild-manschette-kranial-2",
+   "type": "image",
+   "question": "Rotatorenmanschette der rechten Schulter von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.6,
+     "y": 35.1,
+     "answer": "Facies articularis clavicularis"
+    },
+    {
+     "n": 2,
+     "x": 12.0,
+     "y": 54.0,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 68.8,
+     "y": 66.5,
+     "answer": "Rotatorenintervall"
+    },
+    {
+     "n": 4,
+     "x": 63.0,
+     "y": 80.9,
+     "answer": "Lig. coracohumerale"
+    },
+    {
+     "n": 5,
+     "x": 20.0,
+     "y": 94.1,
+     "answer": "Tuberculum majus"
+    }
+   ],
+   "distractors": [
+    "M. teres minor",
+    "Lig. glenohumerale medium",
+    "M. infraspinatus"
+   ],
+   "image": "images/rotatorenmanschette-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-bild-manschette-kranial-3",
+   "type": "image",
+   "question": "Rotatorenmanschette der rechten Schulter von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.6,
+     "y": 46.6,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 2,
+     "x": 79.9,
+     "y": 54.3,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 3,
+     "x": 66.7,
+     "y": 74.0,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 4,
+     "x": 58.7,
+     "y": 86.0,
+     "answer": "Lig. glenohumerale superius"
+    },
+    {
+     "n": 5,
+     "x": 34.0,
+     "y": 94.6,
+     "answer": "lange Bizepssehne im Sulcus intertubercularis"
+    }
+   ],
+   "distractors": [
+    "M. teres minor",
+    "Lig. glenohumerale medium",
+    "M. supraspinatus"
+   ],
+   "image": "images/rotatorenmanschette-kranial.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-bild-rotatoren-dorsal-1",
+   "type": "image",
+   "question": "Rotatorenmanschette von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 32.8,
+     "y": 5.0,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 2,
+     "x": 59.7,
+     "y": 8.5,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 13.6,
+     "y": 15.9,
+     "answer": "Angulus superior"
+    },
+    {
+     "n": 4,
+     "x": 2.9,
+     "y": 49.3,
+     "answer": "Margo medialis"
+    },
+    {
+     "n": 5,
+     "x": 89.9,
+     "y": 77.5,
+     "answer": "Corpus humeri"
+    },
+    {
+     "n": 6,
+     "x": 36.8,
+     "y": 90.2,
+     "answer": "Margo lateralis"
+    }
+   ],
+   "distractors": [
+    "M. teres major",
+    "M. subscapularis",
+    "Spina scapulae"
+   ],
+   "image": "images/rotatoren-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-bild-rotatoren-dorsal-2",
+   "type": "image",
+   "question": "Rotatorenmanschette von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.7,
+     "y": 8.5,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 2,
+     "x": 75.2,
+     "y": 8.5,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 85.7,
+     "y": 29.4,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 4,
+     "x": 60.5,
+     "y": 76.3,
+     "answer": "M. teres minor"
+    },
+    {
+     "n": 5,
+     "x": 48.4,
+     "y": 80.7,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 6,
+     "x": 33.5,
+     "y": 96.2,
+     "answer": "Angulus inferior"
+    }
+   ],
+   "distractors": [
+    "M. teres major",
+    "M. subscapularis",
+    "Proc. coracoideus"
+   ],
+   "image": "images/rotatoren-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-bild-rotatoren-ventral-1",
+   "type": "image",
+   "question": "Rotatorenmanschette von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.8,
+     "y": 10.9,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 66.3,
+     "y": 11.3,
+     "answer": "Margo superior"
+    },
+    {
+     "n": 3,
+     "x": 7.8,
+     "y": 26.9,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 4,
+     "x": 85.1,
+     "y": 51.4,
+     "answer": "Margo medialis"
+    },
+    {
+     "n": 5,
+     "x": 10.8,
+     "y": 62.9,
+     "answer": "Crista tuberculi minoris"
+    }
+   ],
+   "distractors": [
+    "M. infraspinatus",
+    "M. teres minor",
+    "Incisura scapulae"
+   ],
+   "image": "images/rotatoren-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-bild-rotatoren-ventral-2",
+   "type": "image",
+   "question": "Rotatorenmanschette von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.8,
+     "y": 11.3,
+     "answer": "Incisura scapulae"
+    },
+    {
+     "n": 2,
+     "x": 38.1,
+     "y": 11.4,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 7.8,
+     "y": 33.3,
+     "answer": "Tuberculum minus"
+    },
+    {
+     "n": 4,
+     "x": 10.7,
+     "y": 55.6,
+     "answer": "Crista tuberculi majoris"
+    },
+    {
+     "n": 5,
+     "x": 10.8,
+     "y": 84.0,
+     "answer": "Corpus humeri"
+    }
+   ],
+   "distractors": [
+    "M. infraspinatus",
+    "M. teres minor",
+    "Margo superior"
+   ],
+   "image": "images/rotatoren-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-bild-rotatoren-ventral-3",
+   "type": "image",
+   "question": "Rotatorenmanschette von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.6,
+     "y": 11.3,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 2,
+     "x": 77.3,
+     "y": 16.8,
+     "answer": "Angulus superior"
+    },
+    {
+     "n": 3,
+     "x": 7.6,
+     "y": 40.0,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 4,
+     "x": 84.9,
+     "y": 57.3,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 5,
+     "x": 77.0,
+     "y": 96.1,
+     "answer": "Angulus inferior"
+    }
+   ],
+   "distractors": [
+    "M. infraspinatus",
+    "M. teres minor",
+    "Proc. coracoideus"
+   ],
+   "image": "images/rotatoren-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 33"
+  },
+  {
+   "id": "a3s-bild-rotatoren-lateral-1",
+   "type": "image",
+   "question": "Rotatorenmanschette von lateral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.6,
+     "y": 5.0,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 79.4,
+     "y": 20.2,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 79.4,
+     "y": 35.9,
+     "answer": "M. subscapularis"
+    },
+    {
+     "n": 4,
+     "x": 14.5,
+     "y": 51.4,
+     "answer": "M. teres minor"
+    },
+    {
+     "n": 5,
+     "x": 20.1,
+     "y": 68.7,
+     "answer": "Margo lateralis"
+    }
+   ],
+   "distractors": [
+    "M. teres major",
+    "Tuberculum minus",
+    "M. supraspinatus"
+   ],
+   "image": "images/rotatoren-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-bild-rotatoren-lateral-2",
+   "type": "image",
+   "question": "Rotatorenmanschette von lateral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.5,
+     "y": 11.3,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 2,
+     "x": 79.4,
+     "y": 27.6,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 3,
+     "x": 14.3,
+     "y": 36.4,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 4,
+     "x": 75.1,
+     "y": 60.9,
+     "answer": "Corpus humeri"
+    },
+    {
+     "n": 5,
+     "x": 25.7,
+     "y": 86.7,
+     "answer": "Angulus inferior"
+    }
+   ],
+   "distractors": [
+    "M. teres major",
+    "Tuberculum minus",
+    "Proc. coracoideus"
+   ],
+   "image": "images/rotatoren-lateral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 34"
+  },
+  {
+   "id": "a3s-schema-rotatoren",
+   "type": "image",
+   "question": "Rotatorenmanschette von dorsal: Ordne den Zahlen im Schema die Muskeln zu.",
+   "labels": [
+    {
+     "n": 2,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 3,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 4,
+     "answer": "M. teres minor"
+    }
+   ],
+   "distractors": [
+    "M. teres major",
+    "M. subscapularis",
+    "M. deltoideus, Pars spinalis"
+   ],
+   "image": "images/schema-rotatoren-dorsal.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-schema-subscapularis",
+   "type": "single",
+   "question": "Welchen Muskel zeigt das Schema (Ansicht von ventral, Nummer 1)?",
+   "options": [
+    {
+     "text": "M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior"
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. coracobrachialis"
+    }
+   ],
+   "image": "images/schema-subscapularis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-rotatoren-ursprung",
+   "type": "matching",
+   "question": "Ordne den Muskeln der Rotatorenmanschette ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. supraspinatus",
+     "right": "Fossa supraspinata"
+    },
+    {
+     "left": "M. infraspinatus",
+     "right": "Fossa infraspinata"
+    },
+    {
+     "left": "M. teres minor",
+     "right": "Margo lateralis scapulae"
+    },
+    {
+     "left": "M. subscapularis",
+     "right": "Fossa subscapularis"
+    }
+   ],
+   "distractors": [
+    "Angulus inferior scapulae",
+    "Proc. coracoideus"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-ansatz-tuberculum-majus",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen am **Tuberculum majus** an?",
+   "options": [
+    {
+     "text": "M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. infraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis",
+     "explain": "Er setzt am Tuberculum minus an."
+    },
+    {
+     "text": "M. teres major",
+     "explain": "Er setzt an der Crista tuberculi minoris an."
+    },
+    {
+     "text": "M. pectoralis major",
+     "explain": "Er setzt an der Crista tuberculi majoris an."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-subscapularis-ansatz",
+   "type": "single",
+   "question": "Wo setzt der **M. subscapularis** an?",
+   "options": [
+    {
+     "text": "Tuberculum minus",
+     "correct": true
+    },
+    {
+     "text": "Tuberculum majus"
+    },
+    {
+     "text": "Crista tuberculi minoris"
+    },
+    {
+     "text": "Proc. coracoideus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-rotatoren-funktion",
+   "type": "matching",
+   "question": "Ordne den Muskeln der Rotatorenmanschette ihre Funktion in der Art. humeri zu.",
+   "pairs": [
+    {
+     "left": "M. supraspinatus",
+     "right": "Abduktion (Start)"
+    },
+    {
+     "left": "M. infraspinatus",
+     "right": "Außenrotation"
+    },
+    {
+     "left": "M. teres minor",
+     "right": "Außenrotation, schwache Adduktion"
+    },
+    {
+     "left": "M. subscapularis",
+     "right": "Innenrotation"
+    }
+   ],
+   "distractors": [
+    "Anteversion",
+    "Retroversion"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-rotatoren-innervation",
+   "type": "matching",
+   "question": "Ordne den Muskeln der Rotatorenmanschette ihren Nerv zu.",
+   "pairs": [
+    {
+     "left": "M. supraspinatus und M. infraspinatus",
+     "right": "N. suprascapularis"
+    },
+    {
+     "left": "M. teres minor",
+     "right": "N. axillaris"
+    },
+    {
+     "left": "M. subscapularis",
+     "right": "N. subscapularis"
+    }
+   ],
+   "distractors": [
+    "N. thoracodorsalis",
+    "N. dorsalis scapulae"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-rotatoren-verlauf",
+   "type": "matching",
+   "question": "Ordne den Muskeln der Rotatorenmanschette ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "M. supraspinatus",
+     "right": "nach lateral unter dem Acromion hindurch"
+    },
+    {
+     "left": "M. infraspinatus",
+     "right": "nach lateral von dorsal um das Caput humeri"
+    },
+    {
+     "left": "M. teres minor",
+     "right": "nach lateral und kranial"
+    },
+    {
+     "left": "M. subscapularis",
+     "right": "nach lateral fächerförmig zusammen unter dem Proc. coracoideus hindurch"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-supraspinatus-start",
+   "type": "single",
+   "question": "Welcher Muskel leitet die Abduktion in der Art. humeri ein?",
+   "options": [
+    {
+     "text": "M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars spinalis"
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. teres minor"
+    }
+   ],
+   "explanation": "Bei herabhängendem Arm hat der M. deltoideus einen ungünstigen Hebel. Der M. supraspinatus startet die Bewegung und zentriert dabei das Caput humeri.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-einziger-innenrotator",
+   "type": "single",
+   "question": "Welcher Muskel der Rotatorenmanschette ist ein Innenrotator?",
+   "options": [
+    {
+     "text": "M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. teres minor"
+    },
+    {
+     "text": "M. supraspinatus"
+    }
+   ],
+   "explanation": "Er zieht als einziger Muskel der Manschette von ventral an das Tuberculum minus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-aussenrotatoren-manschette",
+   "type": "multiple",
+   "question": "Welche Muskeln der Rotatorenmanschette sind Außenrotatoren?",
+   "options": [
+    {
+     "text": "M. infraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. supraspinatus"
+    }
+   ],
+   "explanation": "Beide ziehen dorsal um das Caput humeri herum zum Tuberculum majus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-suprascapularis-ausfall",
+   "type": "single",
+   "question": "Der N. suprascapularis ist in der Incisura scapulae eingeengt. Welche Ausfälle sind zu erwarten?",
+   "options": [
+    {
+     "text": "Schwäche beim Start der Abduktion und bei der Außenrotation",
+     "correct": true
+    },
+    {
+     "text": "Schwäche der Innenrotation"
+    },
+    {
+     "text": "Ausfall der Abduktion bis zur Horizontalen bei erhaltenem Start",
+     "explain": "Das spricht für eine Lähmung des M. deltoideus (N. axillaris)."
+    },
+    {
+     "text": "Scapula alata"
+    }
+   ],
+   "explanation": "Er innerviert M. supraspinatus und M. infraspinatus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-teres-minor-nerv",
+   "type": "single",
+   "question": "Welcher Muskel der Rotatorenmanschette wird vom **N. axillaris** innerviert?",
+   "options": [
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. supraspinatus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-rotation-logik",
+   "type": "single",
+   "question": "Warum bewirkt der M. subscapularis eine Innenrotation, der M. infraspinatus aber eine Außenrotation?",
+   "options": [
+    {
+     "text": "Der M. subscapularis zieht von ventral an das Tuberculum minus, der M. infraspinatus von dorsal an das Tuberculum majus",
+     "correct": true
+    },
+    {
+     "text": "Der M. subscapularis setzt distal der Rotationsachse an, der M. infraspinatus proximal"
+    },
+    {
+     "text": "Der M. subscapularis ist zweigelenkig, der M. infraspinatus eingelenkig"
+    },
+    {
+     "text": "Der M. subscapularis wird von einem Hirnnerv innerviert"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+  },
+  {
+   "id": "a3s-schema-latissimus",
+   "type": "image",
+   "question": "Ordne den Zahlen in den Schemata die Muskeln zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. latissimus dorsi"
+    },
+    {
+     "n": 2,
+     "answer": "M. teres major"
+    }
+   ],
+   "distractors": [
+    "M. teres minor",
+    "M. serratus posterior inferior",
+    "M. trapezius, Pars ascendens"
+   ],
+   "image": "images/schema-latissimus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-teres-major-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der **M. teres major**?",
+   "options": [
+    {
+     "text": "Angulus inferior scapulae",
+     "correct": true
+    },
+    {
+     "text": "Margo lateralis scapulae",
+     "explain": "Dort entspringt der M. teres minor."
+    },
+    {
+     "text": "Fossa infraspinata"
+    },
+    {
+     "text": "Angulus superior scapulae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-teres-major-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. teres major an?",
+   "options": [
+    {
+     "text": "Crista tuberculi minoris, medial vom M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "Crista tuberculi majoris"
+    },
+    {
+     "text": "Tuberculum majus"
+    },
+    {
+     "text": "Tuberositas deltoidea"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-teres-major-verlauf",
+   "type": "single",
+   "question": "Wie verläuft der M. teres major?",
+   "options": [
+    {
+     "text": "Am Oberrand des M. latissimus dorsi und mit ihm nach kranial und lateral",
+     "correct": true
+    },
+    {
+     "text": "Unter dem Acromion nach lateral"
+    },
+    {
+     "text": "Von dorsal um das Caput humeri zum Tuberculum majus"
+    },
+    {
+     "text": "Unter dem Proc. coracoideus nach lateral"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-teres-major-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. teres major in der Art. humeri?",
+   "options": [
+    {
+     "text": "Retroversion",
+     "correct": true
+    },
+    {
+     "text": "Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Außenrotation",
+     "explain": "Das ist die Funktion des M. teres minor."
+    },
+    {
+     "text": "Abduktion"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-teres-major-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. teres major innerviert?",
+   "options": [
+    {
+     "text": "N. thoracodorsalis oder N. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris",
+     "explain": "Er innerviert den M. teres minor."
+    },
+    {
+     "text": "N. suprascapularis"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-teres-vergleich",
+   "type": "matching",
+   "question": "Vergleiche M. teres minor und M. teres major.",
+   "pairs": [
+    {
+     "left": "M. teres minor, Ansatz",
+     "right": "Tuberculum majus"
+    },
+    {
+     "left": "M. teres major, Ansatz",
+     "right": "Crista tuberculi minoris"
+    },
+    {
+     "left": "M. teres minor, Rotation",
+     "right": "Außenrotation"
+    },
+    {
+     "left": "M. teres major, Rotation",
+     "right": "Innenrotation"
+    },
+    {
+     "left": "M. teres minor, Nerv",
+     "right": "N. axillaris"
+    },
+    {
+     "left": "M. teres major, Nerv",
+     "right": "N. thoracodorsalis oder N. subscapularis"
+    }
+   ],
+   "explanation": "Der M. teres minor zieht dorsal am Humerus vorbei, der M. teres major zur Vorderseite. Deshalb rotieren sie entgegengesetzt.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-latissimus-teres-gemeinsam",
+   "type": "single",
+   "question": "Was haben M. latissimus dorsi und M. teres major gemeinsam?",
+   "options": [
+    {
+     "text": "Ansatz an der Crista tuberculi minoris sowie Adduktion, Retroversion und Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Ursprung an der Fossa infraspinata"
+    },
+    {
+     "text": "Innervation durch den N. axillaris"
+    },
+    {
+     "text": "Ansatz am Tuberculum majus und Außenrotation"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-schuerzengriff",
+   "type": "single",
+   "question": "Welche Muskeln sind für den „Schürzengriff“ (Hand auf den Rücken: Retroversion, Adduktion, Innenrotation) besonders wichtig?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi und M. teres major",
+     "correct": true
+    },
+    {
+     "text": "M. supraspinatus und M. deltoideus, Pars acromialis"
+    },
+    {
+     "text": "M. infraspinatus und M. teres minor"
+    },
+    {
+     "text": "M. pectoralis major und M. coracobrachialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+  },
+  {
+   "id": "a3s-bild-latissimus-teres-1",
+   "type": "image",
+   "question": "M. latissimus dorsi und M. teres major von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.3,
+     "y": 23.8,
+     "answer": "Scapula"
+    },
+    {
+     "n": 2,
+     "x": 86.9,
+     "y": 27.6,
+     "answer": "Humerus"
+    },
+    {
+     "n": 3,
+     "x": 87.1,
+     "y": 42.3,
+     "answer": "M. latissimus dorsi, Pars vertebralis"
+    },
+    {
+     "n": 4,
+     "x": 22.9,
+     "y": 68.8,
+     "answer": "Ursprungsaponeurose des M. latissimus dorsi"
+    },
+    {
+     "n": 5,
+     "x": 75.8,
+     "y": 79.7,
+     "answer": "Os ilium"
+    },
+    {
+     "n": 6,
+     "x": 76.0,
+     "y": 88.8,
+     "answer": "Os sacrum"
+    }
+   ],
+   "distractors": [
+    "M. teres minor",
+    "M. latissimus dorsi, Pars costalis",
+    "Margo lateralis"
+   ],
+   "image": "images/latissimus-teres.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 36"
+  },
+  {
+   "id": "a3s-bild-latissimus-teres-2",
+   "type": "image",
+   "question": "M. latissimus dorsi und M. teres major von dorsal: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.0,
+     "y": 23.8,
+     "answer": "Margo lateralis"
+    },
+    {
+     "n": 2,
+     "x": 10.0,
+     "y": 27.4,
+     "answer": "M. teres major"
+    },
+    {
+     "n": 3,
+     "x": 86.8,
+     "y": 31.2,
+     "answer": "M. latissimus dorsi, Pars scapularis"
+    },
+    {
+     "n": 4,
+     "x": 86.9,
+     "y": 36.6,
+     "answer": "Proc. spinosus, Th VII"
+    },
+    {
+     "n": 5,
+     "x": 76.0,
+     "y": 65.1,
+     "answer": "M. latissimus dorsi, Pars iliaca"
+    },
+    {
+     "n": 6,
+     "x": 75.9,
+     "y": 70.6,
+     "answer": "Crista iliaca"
+    }
+   ],
+   "distractors": [
+    "M. teres minor",
+    "M. latissimus dorsi, Pars costalis",
+    "Humerus"
+   ],
+   "image": "images/latissimus-teres.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 36"
+  },
+  {
+   "id": "a3s-schema-pectoralis-major",
+   "type": "image",
+   "question": "Ventrale Gruppe der Schultergelenkmuskulatur: Ordne den Zahlen im Schema die Muskeln zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. pectoralis major"
+    },
+    {
+     "n": 2,
+     "answer": "M. coracobrachialis"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "M. biceps brachii, Caput breve",
+    "M. subclavius"
+   ],
+   "image": "images/schema-pectoralis-major.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-pectoralis-major-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des **M. pectoralis major** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars clavicularis",
+     "right": "mediale Hälfte der Clavicula"
+    },
+    {
+     "left": "Pars sternocostalis",
+     "right": "Sternum und Cartilagines costales II bis VI"
+    },
+    {
+     "left": "Pars abdominalis",
+     "right": "Lamina anterior der Vagina musculi recti abdominis"
+    }
+   ],
+   "distractors": [
+    "Costae III bis V"
+   ],
+   "image": "images/schema-pectoralis-major.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-pectoralis-major-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. pectoralis major an?",
+   "options": [
+    {
+     "text": "Crista tuberculi majoris humeri",
+     "correct": true
+    },
+    {
+     "text": "Crista tuberculi minoris humeri",
+     "explain": "Dort setzen M. latissimus dorsi und M. teres major an."
+    },
+    {
+     "text": "Proc. coracoideus",
+     "explain": "Dort setzt der M. pectoralis minor an."
+    },
+    {
+     "text": "Tuberositas deltoidea"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-pectoralis-major-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern des M. pectoralis major?",
+   "options": [
+    {
+     "text": "Fächerförmig nach lateral zusammen zur vorderen Achselfalte",
+     "correct": true
+    },
+    {
+     "text": "Fächerförmig nach lateral zusammen zur hinteren Achselfalte",
+     "explain": "Das gilt für den M. latissimus dorsi."
+    },
+    {
+     "text": "Parallel nach kranial zur Clavicula"
+    },
+    {
+     "text": "Unter der Scapula hindurch zum Margo medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-pectoralis-major-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. pectoralis major?",
+   "options": [
+    {
+     "text": "Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Anteversion (Pars clavicularis und Pars sternocostalis)",
+     "correct": true
+    },
+    {
+     "text": "Bei fixiertem Schultergürtel: Heben der Costae (Hilfsmuskel der Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Außenrotation"
+    },
+    {
+     "text": "Retroversion aus der Neutral-Null-Stellung"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-pectoralis-major-anteversion",
+   "type": "single",
+   "question": "Welche Anteile des M. pectoralis major bewirken die Anteversion?",
+   "options": [
+    {
+     "text": "Pars clavicularis und Pars sternocostalis",
+     "correct": true
+    },
+    {
+     "text": "Pars abdominalis allein"
+    },
+    {
+     "text": "Pars sternocostalis und Pars abdominalis"
+    },
+    {
+     "text": "Alle Anteile gleichermaßen"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-pectoralis-major-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. pectoralis major innerviert?",
+   "options": [
+    {
+     "text": "Nn. pectorales medialis et lateralis",
+     "correct": true
+    },
+    {
+     "text": "N. thoracicus longus"
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-achselfalten",
+   "type": "matching",
+   "question": "Welcher Muskel bildet die Grundlage der jeweiligen Achselfalte?",
+   "pairs": [
+    {
+     "left": "Vordere Achselfalte",
+     "right": "M. pectoralis major"
+    },
+    {
+     "left": "Hintere Achselfalte",
+     "right": "M. latissimus dorsi"
+    }
+   ],
+   "distractors": [
+    "M. deltoideus",
+    "M. serratus anterior"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-pectoralis-latissimus-vergleich",
+   "type": "single",
+   "question": "M. pectoralis major und M. latissimus dorsi liegen auf entgegengesetzten Seiten des Rumpfes. Welche Funktionen haben sie trotzdem gemeinsam?",
+   "options": [
+    {
+     "text": "Adduktion und Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Anteversion und Außenrotation"
+    },
+    {
+     "text": "Abduktion und Innenrotation"
+    },
+    {
+     "text": "Retroversion und Außenrotation"
+    }
+   ],
+   "explanation": "Beide setzen an der Vorderseite des Humerus an (Cristae tuberculi majoris und minoris). Gegensätzlich wirken sie bei Anteversion (M. pectoralis major) und Retroversion (M. latissimus dorsi).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-coracobrachialis-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der **M. coracobrachialis**?",
+   "options": [
+    {
+     "text": "Proc. coracoideus",
+     "correct": true
+    },
+    {
+     "text": "Tuberculum supraglenoidale"
+    },
+    {
+     "text": "Acromion"
+    },
+    {
+     "text": "Tuberculum infraglenoidale"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-coracobrachialis-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. coracobrachialis an?",
+   "options": [
+    {
+     "text": "Medial an der Mitte des Humerus",
+     "correct": true
+    },
+    {
+     "text": "Tuberositas radii"
+    },
+    {
+     "text": "Crista tuberculi majoris"
+    },
+    {
+     "text": "Tuberositas deltoidea",
+     "explain": "Sie liegt lateral am Humerus und dient dem M. deltoideus."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-coracobrachialis-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. coracobrachialis?",
+   "options": [
+    {
+     "text": "Adduktion in der Art. humeri",
+     "correct": true
+    },
+    {
+     "text": "Anteversion in der Art. humeri",
+     "correct": true
+    },
+    {
+     "text": "Fixierung des Caput humeri in der Cavitas glenoidalis",
+     "correct": true
+    },
+    {
+     "text": "Flexion in der Art. cubiti",
+     "explain": "Er endet am Humerus und überspringt die Art. cubiti nicht."
+    },
+    {
+     "text": "Innenrotation"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-coracobrachialis-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. coracobrachialis innerviert?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "Nn. pectorales medialis et lateralis"
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. medianus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-proc-coracoideus-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln sind am **Proc. coracoideus** befestigt?",
+   "options": [
+    {
+     "text": "M. pectoralis minor (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. biceps brachii, Caput breve (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. biceps brachii, Caput longum",
+     "explain": "Es entspringt am Tuberculum supraglenoidale."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+  },
+  {
+   "id": "a3s-bild-pectoralis-1",
+   "type": "image",
+   "question": "M. pectoralis major und M. coracobrachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.4,
+     "y": 5.3,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 2,
+     "x": 13.1,
+     "y": 15.1,
+     "answer": "Proc. coracoideus"
+    },
+    {
+     "n": 3,
+     "x": 13.1,
+     "y": 29.0,
+     "answer": "Sulcus intertubercularis"
+    },
+    {
+     "n": 4,
+     "x": 96.4,
+     "y": 43.0,
+     "answer": "Sternum"
+    },
+    {
+     "n": 5,
+     "x": 15.1,
+     "y": 70.1,
+     "answer": "Humerus"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Crista tuberculi minoris",
+    "Acromion"
+   ],
+   "image": "images/pectoralis-coracobrachialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 36"
+  },
+  {
+   "id": "a3s-bild-pectoralis-2",
+   "type": "image",
+   "question": "M. pectoralis major und M. coracobrachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 26.9,
+     "y": 5.4,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 13.2,
+     "y": 20.5,
+     "answer": "Tuberculum majus"
+    },
+    {
+     "n": 3,
+     "x": 96.4,
+     "y": 31.5,
+     "answer": "M. pectoralis major, Pars sternocostalis"
+    },
+    {
+     "n": 4,
+     "x": 13.2,
+     "y": 43.5,
+     "answer": "M. coracobrachialis"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Crista tuberculi minoris",
+    "M. pectoralis major, Pars clavicularis"
+   ],
+   "image": "images/pectoralis-coracobrachialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 36"
+  },
+  {
+   "id": "a3s-bild-pectoralis-3",
+   "type": "image",
+   "question": "M. pectoralis major und M. coracobrachialis von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.2,
+     "y": 5.4,
+     "answer": "M. pectoralis major, Pars clavicularis"
+    },
+    {
+     "n": 2,
+     "x": 13.4,
+     "y": 24.7,
+     "answer": "Tuberculum minus"
+    },
+    {
+     "n": 3,
+     "x": 13.2,
+     "y": 35.7,
+     "answer": "Crista tuberculi majoris"
+    },
+    {
+     "n": 4,
+     "x": 15.1,
+     "y": 62.3,
+     "answer": "M. pectoralis major, Pars abdominalis"
+    }
+   ],
+   "distractors": [
+    "M. pectoralis minor",
+    "Crista tuberculi minoris",
+    "Proc. coracoideus"
+   ],
+   "image": "images/pectoralis-coracobrachialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 36"
+  },
+  {
+   "id": "a3s-schema-deltoideus",
+   "type": "image",
+   "question": "M. deltoideus: Ordne den Zahlen im Schema die Anteile zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "Pars clavicularis"
+    },
+    {
+     "n": 2,
+     "answer": "Pars acromialis"
+    },
+    {
+     "n": 3,
+     "answer": "Pars spinalis"
+    }
+   ],
+   "distractors": [
+    "Pars descendens",
+    "Pars sternocostalis"
+   ],
+   "image": "images/schema-deltoideus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des **M. deltoideus** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars clavicularis",
+     "right": "akromiales Drittel der Clavicula"
+    },
+    {
+     "left": "Pars acromialis",
+     "right": "Acromion"
+    },
+    {
+     "left": "Pars spinalis",
+     "right": "Spina scapulae"
+    }
+   ],
+   "distractors": [
+    "mediale Hälfte der Clavicula",
+    "Proc. coracoideus"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. deltoideus an?",
+   "options": [
+    {
+     "text": "Tuberositas deltoidea humeri",
+     "correct": true
+    },
+    {
+     "text": "Tuberculum majus"
+    },
+    {
+     "text": "Crista tuberculi majoris"
+    },
+    {
+     "text": "Epicondylus lateralis humeri"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-hauptfunktion",
+   "type": "single",
+   "question": "Was ist die wichtigste Funktion des M. deltoideus in der Art. humeri?",
+   "options": [
+    {
+     "text": "Abduktion",
+     "correct": true
+    },
+    {
+     "text": "Adduktion"
+    },
+    {
+     "text": "Innenrotation"
+    },
+    {
+     "text": "Retroversion"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-funktion",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. deltoideus ihre Funktionen zu.",
+   "pairs": [
+    {
+     "left": "Pars clavicularis",
+     "right": "Adduktion/Abduktion, Anteversion, Innenrotation"
+    },
+    {
+     "left": "Pars acromialis",
+     "right": "Abduktion (bis zur Horizontalen)"
+    },
+    {
+     "left": "Pars spinalis",
+     "right": "Adduktion/Abduktion, Außenrotation, Retroversion"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-add-abd",
+   "type": "single",
+   "question": "Warum können Pars clavicularis und Pars spinalis des M. deltoideus sowohl adduzieren als auch abduzieren?",
+   "options": [
+    {
+     "text": "Ihre Fasern liegen je nach Armstellung unterhalb oder oberhalb der Abduktions-/Adduktionsachse",
+     "correct": true
+    },
+    {
+     "text": "Sie werden von zwei verschiedenen Nerven innerviert"
+    },
+    {
+     "text": "Sie setzen an zwei verschiedenen Stellen des Humerus an"
+    },
+    {
+     "text": "Sie sind zweigelenkig"
+    }
+   ],
+   "image": "images/deltoideus-quer.jpg",
+   "explanation": "Bei herabhängendem Arm verlaufen diese Fasern medial der sagittalen Achse und adduzieren. Mit zunehmender Abduktion gelangen sie über die Achse und unterstützen dann die Abduktion.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. deltoideus innerviert?",
+   "options": [
+    {
+     "text": "N. axillaris",
+     "correct": true
+    },
+    {
+     "text": "N. suprascapularis"
+    },
+    {
+     "text": "N. radialis"
+    },
+    {
+     "text": "N. musculocutaneus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-axillaris-ausfall",
+   "type": "single",
+   "question": "Nach einer Schulterluxation ist der N. axillaris geschädigt. Welcher motorische Ausfall steht im Vordergrund?",
+   "options": [
+    {
+     "text": "Die Abduktion ist stark geschwächt (M. deltoideus)",
+     "correct": true
+    },
+    {
+     "text": "Die Innenrotation fällt aus (M. subscapularis)"
+    },
+    {
+     "text": "Der Start der Abduktion fällt aus, darüber hinaus gelingt sie normal"
+    },
+    {
+     "text": "Die Scapula steht flügelartig ab"
+    }
+   ],
+   "explanation": "Der N. axillaris innerviert den M. deltoideus und den M. teres minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-axillaris-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln innerviert der N. axillaris?",
+   "options": [
+    {
+     "text": "M. deltoideus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. supraspinatus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-trapezius",
+   "type": "single",
+   "question": "Was fällt beim Vergleich der Ursprünge des M. deltoideus mit den Ansätzen des M. trapezius auf?",
+   "options": [
+    {
+     "text": "Beide liegen an lateralem Drittel der Clavicula, Acromion und Spina scapulae einander gegenüber",
+     "correct": true
+    },
+    {
+     "text": "Beide liegen am Margo medialis scapulae"
+    },
+    {
+     "text": "Der M. deltoideus entspringt dort, wo der M. latissimus dorsi ansetzt"
+    },
+    {
+     "text": "Sie haben keine gemeinsamen Knochenpunkte"
+    }
+   ],
+   "explanation": "Der M. trapezius hält und dreht die Scapula von kranial-medial, der M. deltoideus setzt die Zugrichtung an denselben Knochenpunkten zum Humerus fort.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-deltoideus-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die drei Anteile des M. deltoideus zu ihrem Ansatz?",
+   "options": [
+    {
+     "text": "Sie umschließen das Schultergelenk auf dem Weg nach lateral und distal",
+     "correct": true
+    },
+    {
+     "text": "Sie ziehen unter dem Acromion hindurch zum Tuberculum majus"
+    },
+    {
+     "text": "Sie ziehen nach medial zum Sternum"
+    },
+    {
+     "text": "Sie ziehen unter der Scapula hindurch zum Margo medialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-bild-deltoideus-1",
+   "type": "image",
+   "question": "M. deltoideus (links von lateral, rechts von ventral): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.6,
+     "y": 3.2,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 33.1,
+     "y": 13.3,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 42.4,
+     "y": 26.9,
+     "answer": "M. deltoideus, Pars clavicularis"
+    },
+    {
+     "n": 4,
+     "x": 8.8,
+     "y": 39.1,
+     "answer": "M. deltoideus, Pars spinalis"
+    },
+    {
+     "n": 5,
+     "x": 8.9,
+     "y": 51.1,
+     "answer": "Scapula"
+    },
+    {
+     "n": 6,
+     "x": 28.8,
+     "y": 92.8,
+     "answer": "Tuberositas deltoidea"
+    }
+   ],
+   "distractors": [
+    "M. trapezius, Pars descendens",
+    "Tuberculum majus",
+    "M. deltoideus, Pars acromialis"
+   ],
+   "image": "images/deltoideus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-bild-deltoideus-2",
+   "type": "image",
+   "question": "M. deltoideus (links von lateral, rechts von ventral): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.1,
+     "y": 4.7,
+     "answer": "Acromion"
+    },
+    {
+     "n": 2,
+     "x": 58.9,
+     "y": 15.0,
+     "answer": "M. deltoideus, Pars acromialis"
+    },
+    {
+     "n": 3,
+     "x": 57.2,
+     "y": 71.3,
+     "answer": "Tuberositas deltoidea"
+    },
+    {
+     "n": 4,
+     "x": 23.2,
+     "y": 93.2,
+     "answer": "Corpus humeri"
+    }
+   ],
+   "distractors": [
+    "M. trapezius, Pars descendens",
+    "Tuberculum majus",
+    "Clavicula"
+   ],
+   "image": "images/deltoideus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-bild-deltoideus-3",
+   "type": "image",
+   "question": "M. deltoideus (links von lateral, rechts von ventral): Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.1,
+     "y": 6.5,
+     "answer": "M. deltoideus, Pars clavicularis"
+    },
+    {
+     "n": 2,
+     "x": 13.8,
+     "y": 16.2,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 3,
+     "x": 8.8,
+     "y": 30.5,
+     "answer": "M. deltoideus, Pars acromialis"
+    },
+    {
+     "n": 4,
+     "x": 57.3,
+     "y": 78.6,
+     "answer": "Corpus humeri"
+    }
+   ],
+   "distractors": [
+    "M. trapezius, Pars descendens",
+    "Tuberculum majus",
+    "M. deltoideus, Pars spinalis"
+   ],
+   "image": "images/deltoideus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-bild-deltoideus-quer-1",
+   "type": "image",
+   "question": "Horizontalschnitt durch die rechte Schulter von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 56.6,
+     "y": 11.5,
+     "answer": "M. deltoideus, Pars spinalis"
+    },
+    {
+     "n": 2,
+     "x": 88.2,
+     "y": 46.2,
+     "answer": "Scapula"
+    },
+    {
+     "n": 3,
+     "x": 80.7,
+     "y": 64.5,
+     "answer": "Cavitas glenoidalis"
+    },
+    {
+     "n": 4,
+     "x": 56.6,
+     "y": 90.3,
+     "answer": "M. deltoideus, Pars clavicularis"
+    }
+   ],
+   "distractors": [
+    "Acromion",
+    "M. subscapularis",
+    "M. deltoideus, Pars acromialis"
+   ],
+   "image": "images/deltoideus-quer.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-bild-deltoideus-quer-2",
+   "type": "image",
+   "question": "Horizontalschnitt durch die rechte Schulter von kranial: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.0,
+     "y": 46.2,
+     "answer": "M. deltoideus, Pars acromialis"
+    },
+    {
+     "n": 2,
+     "x": 10.2,
+     "y": 60.9,
+     "answer": "Caput humeri"
+    },
+    {
+     "n": 3,
+     "x": 19.3,
+     "y": 83.3,
+     "answer": "Abduktions-/Adduktionsachse"
+    }
+   ],
+   "distractors": [
+    "Acromion",
+    "M. subscapularis",
+    "Scapula"
+   ],
+   "image": "images/deltoideus-quer.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-innervation-uebersicht",
+   "type": "matching",
+   "question": "Ordne den Muskeln der Schulter ihren Nerv zu.",
+   "pairs": [
+    {
+     "left": "M. supraspinatus und M. infraspinatus",
+     "right": "N. suprascapularis"
+    },
+    {
+     "left": "M. deltoideus und M. teres minor",
+     "right": "N. axillaris"
+    },
+    {
+     "left": "M. subscapularis",
+     "right": "N. subscapularis"
+    },
+    {
+     "left": "M. latissimus dorsi",
+     "right": "N. thoracodorsalis"
+    },
+    {
+     "left": "M. pectoralis major",
+     "right": "Nn. pectorales medialis et lateralis"
+    },
+    {
+     "left": "M. coracobrachialis",
+     "right": "N. musculocutaneus"
+    }
+   ],
+   "distractors": [
+    "N. thoracicus longus",
+    "N. dorsalis scapulae"
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-ansaetze-humerus",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihren Ansatz am Humerus zu.",
+   "pairs": [
+    {
+     "left": "M. supraspinatus, M. infraspinatus, M. teres minor",
+     "right": "Tuberculum majus"
+    },
+    {
+     "left": "M. subscapularis",
+     "right": "Tuberculum minus"
+    },
+    {
+     "left": "M. pectoralis major",
+     "right": "Crista tuberculi majoris"
+    },
+    {
+     "left": "M. latissimus dorsi und M. teres major",
+     "right": "Crista tuberculi minoris"
+    },
+    {
+     "left": "M. deltoideus",
+     "right": "Tuberositas deltoidea"
+    },
+    {
+     "left": "M. coracobrachialis",
+     "right": "medial an der Mitte des Humerus"
+    }
+   ],
+   "image": "images/rotatoren-ventral.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-innenrotatoren",
+   "type": "multiple",
+   "question": "Welche Muskeln sind **Innenrotatoren** in der Art. humeri?",
+   "options": [
+    {
+     "text": "M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. teres major",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars clavicularis",
+     "correct": true
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. teres minor"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-aussenrotatoren",
+   "type": "multiple",
+   "question": "Welche Muskeln sind **Außenrotatoren** in der Art. humeri?",
+   "options": [
+    {
+     "text": "M. infraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars spinalis",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    }
+   ],
+   "explanation": "Die Innenrotatoren sind deutlich in der Überzahl und kräftiger.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-abduktoren",
+   "type": "multiple",
+   "question": "Welche Muskeln abduzieren in der Art. humeri?",
+   "options": [
+    {
+     "text": "M. supraspinatus (Start)",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor",
+     "explain": "Er adduziert schwach."
+    },
+    {
+     "text": "M. coracobrachialis"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-adduktoren",
+   "type": "multiple",
+   "question": "Welche Muskeln adduzieren in der Art. humeri?",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. teres major",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor (schwach)",
+     "correct": true
+    },
+    {
+     "text": "M. supraspinatus"
+    },
+    {
+     "text": "M. deltoideus, Pars acromialis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-anteversion",
+   "type": "multiple",
+   "question": "Welche Muskeln bewirken die **Anteversion** in der Art. humeri?",
+   "options": [
+    {
+     "text": "M. pectoralis major (Pars clavicularis und Pars sternocostalis)",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars clavicularis",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. deltoideus, Pars spinalis"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-retroversion",
+   "type": "multiple",
+   "question": "Welche Muskeln bewirken die **Retroversion** in der Art. humeri?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. teres major",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus, Pars spinalis",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major, Pars clavicularis"
+    },
+    {
+     "text": "M. coracobrachialis"
+    },
+    {
+     "text": "M. supraspinatus"
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-abduktion-phasen",
+   "type": "order",
+   "question": "Der Arm wird aus der Neutral-Null-Stellung seitlich bis über den Kopf gehoben. Ordne die Muskeln nach der Phase, in der sie vorwiegend gebraucht werden.",
+   "items": [
+    "M. supraspinatus: Start der Abduktion",
+    "M. deltoideus, Pars acromialis: Abduktion bis zur Horizontalen",
+    "M. serratus anterior und M. trapezius: Drehung der Scapula für die Elevation über die Horizontale"
+   ],
+   "explanation": "Die Scapula dreht sich nach dem humeroskapularen Rhythmus schon ab etwa 30° mit. Über 90° ist die Bewegung ohne sie nicht mehr möglich.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  },
+  {
+   "id": "a3s-fasciculus-posterior-muskeln",
+   "type": "multiple",
+   "question": "Welche Schultermuskeln werden von Ästen des Fasciculus posterior innerviert?",
+   "options": [
+    {
+     "text": "M. deltoideus (N. axillaris)",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor (N. axillaris)",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis (N. subscapularis)",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi (N. thoracodorsalis)",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. coracobrachialis",
+     "explain": "N. musculocutaneus aus dem Fasciculus lateralis."
+    }
+   ],
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+  }
+ ]
+}
