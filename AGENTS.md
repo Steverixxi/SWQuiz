@@ -160,6 +160,13 @@ Ease-Faktor (SM-2). Zusätzlich gilt pro Thema:
 - Kein Intervall springt über den Prüfungstag. Jedes Intervall ist höchstens 60 %
   der verbleibenden Tage, so werden die Wiederholungen vor der Prüfung dichter
   und die letzte liegt am Tag davor.
+- Ausnahme „gelernt“: Eine Karte darf den Endspurt überspringen und bekommt ihr
+  normales Anki-Intervall (kommt dann erst nach der Prüfung), wenn sie
+  mindestens 3-mal in Folge mit Gut/Einfach beantwortet wurde (Schlecht oder
+  Nochmal setzt das zurück), das normale Intervall mindestens 21 Tage ist und
+  die erwartete Erinnerung am Prüfungstag mindestens 95 % beträgt (Intervall
+  etwa 2,1-mal so lang wie die Tage bis zur Prüfung). Schwache Karten kommen
+  weiter bis zum Tag vor der Prüfung.
 - Neue Karten werden so verteilt, dass alle spätestens 3 Tage vor der Prüfung
   einmal gesehen wurden (mindestens 10, höchstens 200 pro Tag und Thema).
 - Nach dem Prüfungstag läuft das Thema wie normales Anki weiter.
