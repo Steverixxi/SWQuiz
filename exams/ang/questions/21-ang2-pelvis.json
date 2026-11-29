@@ -1940,6 +1940,112 @@
    ],
    "image": "images/pelvis-dorsokaudal.jpg",
    "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-3d-1",
+   "type": "image",
+   "question": "Pelvis und LWS von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70,
+     "y": 6,
+     "ax": 52,
+     "ay": 12.3,
+     "answer": "Discus intervertebralis"
+    },
+    {
+     "n": 2,
+     "x": 76,
+     "y": 30,
+     "ax": 63,
+     "ay": 30.5,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 3,
+     "x": 3.5,
+     "y": 52,
+     "ax": 6,
+     "ay": 59.5,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 4,
+     "x": 66,
+     "y": 58,
+     "ax": 50,
+     "ay": 62.5,
+     "answer": "Promontorium"
+    },
+    {
+     "n": 5,
+     "x": 30,
+     "y": 93,
+     "ax": 42.5,
+     "ay": 94.5,
+     "answer": "Symphysis pubica"
+    }
+   ],
+   "distractors": [
+    "Proc. spinosus",
+    "Spina iliaca posterior superior",
+    "Tuber ischiadicum"
+   ],
+   "image": "images/pelvis-3d.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-img-pelvis-3d-2",
+   "type": "image",
+   "question": "Pelvis und LWS von ventral: Benenne die markierten Strukturen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30,
+     "y": 20,
+     "ax": 47,
+     "ay": 18.5,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 12,
+     "y": 38,
+     "ax": 21,
+     "ay": 44.5,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 3,
+     "x": 20,
+     "y": 62,
+     "answer": "Fossa iliaca"
+    },
+    {
+     "n": 4,
+     "x": 30,
+     "y": 74,
+     "ax": 36,
+     "ay": 67,
+     "answer": "Art. sacroiliaca"
+    },
+    {
+     "n": 5,
+     "x": 68,
+     "y": 80,
+     "ax": 58.5,
+     "ay": 76.5,
+     "answer": "Foramina sacralia anteriora"
+    }
+   ],
+   "distractors": [
+    "Foramen obturatum",
+    "Linea arcuata",
+    "Arcus vertebrae"
+   ],
+   "image": "images/pelvis-3d.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
   }
  ]
 }
