@@ -1,0 +1,209 @@
+{
+  "chapter": "VL 22 – Epigenetik (Vertiefung)",
+  "source": "Folien „Epigenetik I + II“ Pröll 2026 (Moodle)",
+  "questions": [
+    { "id": "epf-definitionen", "type": "matching", "question": "Ordne die Definitionen der Epigenetik ihren Urhebern zu.",
+      "pairs": [
+        { "left": "Conrad Hal Waddington (1942)", "right": "Zweig der Biologie, der die kausalen Wechselwirkungen zwischen Genen und ihren Produkten untersucht, die den Phänotyp hervorbringen" },
+        { "left": "Arthur Riggs (1996)", "right": "Studium vererbbarer Veränderungen (mitotisch und meiotisch) der Genfunktion, die nicht durch DNA-Sequenzänderungen erklärbar sind" },
+        { "left": "Adrian P. Bird", "right": "Strukturelle Anpassung chromosomaler Regionen, um veränderte Aktivierungszustände zu kodieren – ohne Einschränkung auf generationsübergreifende Weitergabe" }
+      ] },
+    { "id": "epf-lamarck", "type": "single", "question": "Welcher historische Vorläufer-Gedanke der Epigenetik stammt von **Jean-Baptiste de Lamarck**?",
+      "options": [
+        { "text": "Gewohnheiten verursachen somatische Modifikationen, die an die nächste Generation vererbt werden", "correct": true },
+        { "text": "Merkmale werden diskret von den Eltern vererbt" },
+        { "text": "Arten entstehen durch natürliche Selektion" },
+        { "text": "Die DNA ist Träger der Erbinformation" }
+      ],
+      "explanation": "Ein weiterer früher Vertreter dieser Richtung war Paul Kammerer (1880–1926)." },
+    { "id": "epf-folgen-mechanismen", "type": "matching", "question": "Ordne die funktionelle Folge der Epigenetik ihrem Mechanismus bzw. ihrer Beschreibung zu.",
+      "pairs": [
+        { "left": "X-Chromosom-Inaktivierung bei Frauen", "right": "Lange interferierende nicht-codierende RNA (lincRNA)" },
+        { "left": "Imprinting", "right": "Elterliche Prägung von Allelen (228 Gene beim Menschen, 270 bei der Maus)" },
+        { "left": "Silencing", "right": "Stilllegung fremder, parasitischer oder viraler DNA (inkl. Transposons)" }
+      ] },
+    { "id": "epf-studien", "type": "matching", "question": "Ordne die populären Beispiele der Epigenetik zu.",
+      "pairs": [
+        { "left": "Överkalix-Studie (Schweden, 2002)", "right": "Ernährungslage der Großväter in der Vorpubertät korreliert mit der Überlebensrate der Enkel" },
+        { "left": "Dutch Hunger Study", "right": "Niederländische Hungersnot im Winter 1944/45, pränatale Exposition" },
+        { "left": "Agouti-Mäuse", "right": "Fütterung der Mutter mit B12 und Cholin macht die Nachkommen dünn und braun statt gelb und dick" }
+      ] },
+    { "id": "epf-overkalix", "type": "single", "question": "Was zeigte die **Överkalix-Studie** zur Ernährungslage des paternalen Großvaters?",
+      "options": [
+        { "text": "Eine gute Ernährungslage hatte einen negativen, eine schlechte einen positiven Einfluss auf die Überlebensrate der Nachkommen", "correct": true },
+        { "text": "Eine gute Ernährungslage verlängerte das Leben der Enkel" },
+        { "text": "Die Ernährung hatte keinen messbaren Effekt" },
+        { "text": "Nur die mütterliche Linie zeigte Effekte" }
+      ],
+      "explanation": "99 Kinder (geboren 1905) wurden zurückverfolgt; die Geburtsdaten der Vorfahren wurden mit der Erntestatistik korreliert, entscheidend war die „slow growth period“ (Vorpubertät)." },
+    { "id": "epf-5mc-hotspot", "type": "single", "question": "Warum ist die DNA-Methylierung ein **Hotspot für Mutationen**?",
+      "options": [
+        { "text": "Spontane Desaminierung von 5-Methylcytosin erzeugt Thymin – aus CG wird TG", "correct": true },
+        { "text": "Methylgruppen brechen den DNA-Strang" },
+        { "text": "Methylierte DNA kann nicht repliziert werden" },
+        { "text": "Methylierung verhindert jede Reparatur" }
+      ],
+      "explanation": "Unmethyliertes Cytosin desaminiert zu Uracil, das als Fremdbase erkannt wird. 5-Methylcytosin desaminiert dagegen zu Thymin, einer normalen DNA-Base." },
+    { "id": "epf-cpg", "type": "multiple", "question": "Welche Aussagen zu **CpG-Inseln** stimmen?",
+      "options": [
+        { "text": "CpG-Inseln sind etwa 200–500 bp lang", "correct": true },
+        { "text": "Sie sind oft dauerhaft nicht methyliert", "correct": true },
+        { "text": "Das CpG-Dinukleotid kommt im Genom seltener vor als erwartet (CG-Suppression)", "correct": true },
+        { "text": "Beobachtet werden 0,5–1 % statt der erwarteten 6 %", "correct": true },
+        { "text": "CpG-Inseln sind immer vollständig methyliert", "explain": "Gerade das Gegenteil: CpG-Inseln bleiben oft unmethyliert." }
+      ] },
+    { "id": "epf-methyltransferasen", "type": "matching", "question": "Ordne die Enzyme der DNA-Methylierung zu.",
+      "pairs": [
+        { "left": "DNMT1", "right": "Erhaltungsmethylierung: bindet an die Replikationsgabel und methyliert die neue DNA während der Synthese („maintenance“)" },
+        { "left": "DNMT3A, DNMT3B", "right": "De-novo-Methylierung: arbeiten unabhängig von der DNA-Synthese" },
+        { "left": "Demethyltransferasen (DDMTs)", "right": "Entfernen Methylierungen über 5-Hydroxymethyl-, 5-Formyl- und 5-Carboxy-Cytosin" }
+      ] },
+    { "id": "epf-transkription", "type": "matching", "question": "DNA-Methylierung und Transkription: Ordne zu, was die Transkription erlaubt bzw. verhindert.",
+      "pairs": [
+        { "left": "Transkription erlaubt", "right": "Unmethylierte DNA: Transkriptionsfaktoren und RNA-Polymerase II können binden, CTCF/BORIS binden" },
+        { "left": "Transkription verhindert", "right": "Methylierte DNA: MBD-Proteine binden und rekrutieren HDAC- und SIN3A/NURD-Komplexe" }
+      ] },
+    { "id": "epf-rett", "type": "multiple", "question": "Welche Aussagen zum **Rett-Syndrom** stimmen?",
+      "options": [
+        { "text": "Bei ca. 80 % der Betroffenen liegt eine Mutation im MeCP2-Gen vor (MBD-Proteingruppe)", "correct": true },
+        { "text": "Das Gen liegt im q28-Bereich des X-Chromosoms", "correct": true },
+        { "text": "Es betrifft hauptsächlich Mädchen, Häufigkeit ca. 1 : 10.000–20.000 Neugeborene", "correct": true },
+        { "text": "Erste Anzeichen (Bewegungs-Koordinationsstörungen, Sprachentwicklung, geistige Behinderung) treten meist erst im zweiten Lebensjahr auf", "correct": true },
+        { "text": "MeCP2 wird besonders stark in Neuronen exprimiert, weniger in Gliazellen", "correct": true },
+        { "text": "Es wird durch ein Bakterium verursacht", "explain": "Es ist eine genetische Erkrankung, 1966 vom österreichischen Kinderarzt Andreas Rett beschrieben." }
+      ] },
+    { "id": "epf-imprinting-def", "type": "single", "question": "Was bedeutet **genomische Prägung** (genomic imprinting)?",
+      "options": [
+        { "text": "Eine Genkopie wird strikt elternabhängig epigenetisch stillgelegt – für einige Gene immer die väterliche, für andere immer die mütterliche", "correct": true },
+        { "text": "Beide Allele eines Gens werden abgeschaltet" },
+        { "text": "Die DNA-Sequenz des elterlichen Allels wird verändert" },
+        { "text": "Zufällige Inaktivierung eines der beiden Allele" }
+      ],
+      "explanation": "Bis heute wurden ca. 80–100 geprägte Gene identifiziert; sie liegen in wenigen Gen-Clustern im Genom." },
+    { "id": "epf-imprinting-keimbahn", "type": "single", "question": "Worin unterscheidet sich das **Imprinting** von der X-Chromosom-Inaktivierung?",
+      "options": [
+        { "text": "Die genomische Prägung ist bereits in der Keimbahn bestimmt, die X-Inaktivierung entsteht erst im Verlauf der Differenzierung des Embryos", "correct": true },
+        { "text": "Das Imprinting betrifft nur Frauen" },
+        { "text": "Die X-Inaktivierung verändert die DNA-Sequenz" },
+        { "text": "Es gibt keinen Unterschied" }
+      ] },
+    { "id": "epf-igf2-h19", "type": "matching", "question": "Ordne die Komponenten der **IGF2/H19-Regulation** zu.",
+      "pairs": [
+        { "left": "IGF2", "right": "Nur vom väterlichen Chromosom transkribiert; insulinähnlicher Wachstumsfaktor" },
+        { "left": "H19", "right": "Nur vom mütterlichen Chromosom transkribiert; lange nicht-codierende RNA" },
+        { "left": "CTCF", "right": "Bindet nur an die unmethylierte (mütterliche) ICR und blockiert so die Enhancer-IGF2-Interaktion" },
+        { "left": "ICR1", "right": "Prägungskontrollregion stromaufwärts von H19; auf dem väterlichen Chromosom methyliert" }
+      ],
+      "explanation": "Väterlich: ICR methyliert → CTCF kann nicht binden → Enhancer aktivieren IGF2. Mütterlich: CTCF bindet → Enhancer erreichen nur den H19-Promotor." },
+    { "id": "epf-praegungssyndrome", "type": "matching", "question": "Ordne die Erkrankungen des Prägungsclusters auf Chromosom **11p15.5** zu.",
+      "pairs": [
+        { "left": "Beckwith-Wiedemann-Syndrom (BWS)", "right": "Riesenwuchs" },
+        { "left": "Silver-Russell-Syndrom (SRS)", "right": "Kleinwuchs" }
+      ],
+      "explanation": "Veränderte Methylierung der ICR1 moduliert IGF2, die der ICR2 die Expression von CDKN1C und KCNQ1." },
+    { "id": "epf-verpackung", "type": "order", "question": "Bringe die Verpackungshierarchie des Chromatins vom kleinsten zum größten Durchmesser in die richtige Reihenfolge.",
+      "items": ["DNA-Doppelhelix (2 nm)", "Nukleosomen („11-nm-Faser“)", "30-nm-Chromatinfaser", "Chromatinschleifen (300 nm)", "Kondensierte Faser (700 nm)", "Metaphase-Chromosom (1400 nm)"] },
+    { "id": "epf-nukleosom", "type": "single", "question": "Wie ist ein **Nukleosom** aufgebaut?",
+      "options": [
+        { "text": "Ca. 150 bp DNA, 1,7-fach um einen Kern aus einem (H3-H4)~2~-Tetramer und zwei H2A-H2B-Dimeren gewickelt", "correct": true },
+        { "text": "DNA um ein Oktamer aus acht H1-Histonen" },
+        { "text": "RNA um einen Proteinkern aus Lamin" },
+        { "text": "Reine Proteinstruktur ohne DNA" }
+      ] },
+    { "id": "epf-territorien", "type": "single", "question": "Was sind **Chromosomenterritorien**?",
+      "options": [
+        { "text": "Jedes Chromosom besetzt sein eigenes, abgegrenztes Territorium innerhalb des Zellkerns", "correct": true },
+        { "text": "Bereiche, in denen sich alle Chromosomen frei mischen" },
+        { "text": "Regionen auf einem Chromosom mit vielen Genen" },
+        { "text": "Die Anordnung der Chromosomen in der Metaphasenplatte" }
+      ] },
+    { "id": "epf-philadelphia", "type": "multiple", "question": "Welche Aussagen zum **Philadelphia-Chromosom** stimmen?",
+      "options": [
+        { "text": "Es ist das kleinere Produkt einer Translokation zwischen den Chromosomen 9 und 22", "correct": true },
+        { "text": "Die Bruchstelle auf Chromosom 9 liegt im ABL-Gen", "correct": true },
+        { "text": "Das entstehende anormale Protein löst eine chronische myeloische Leukämie (CML) aus", "correct": true },
+        { "text": "Die relativ große Häufigkeit deutet darauf hin, dass die Chromosomen 9 und 22 benachbarte Territorien im Zellkern besetzen", "correct": true },
+        { "text": "Es entsteht durch eine Punktmutation", "explain": "Es entsteht durch falsche Reparatur von Strangbrüchen (Translokation), nicht durch eine Punktmutation." }
+      ] },
+    { "id": "epf-histoncode-zahlen", "type": "single", "question": "Wie viele verschiedene **Histon-Modifikationsvarianten** kennt man zurzeit, und wie viele reichen zur funktionellen Kartierung des Genoms?",
+      "options": [
+        { "text": "Ca. 140 Varianten; die Kartierung von 7–8 Modifikationen reicht für die funktionelle Einteilung", "correct": true },
+        { "text": "Genau 4 Varianten, alle werden benötigt" },
+        { "text": "Über 10.000 Varianten, 100 werden kartiert" },
+        { "text": "Nur 2: Acetylierung und Methylierung" }
+      ],
+      "explanation": "Funktionell unterscheidet man Chromatin öffnende und Chromatin verschließende Modifikationen." },
+    { "id": "epf-histon-enzyme", "type": "matching", "question": "Ordne die histonmodifizierenden Enzyme zu.",
+      "pairs": [
+        { "left": "HAT", "right": "Histon-Acetyltransferase (acetyliert Lysin)" },
+        { "left": "HDAC", "right": "Histon-Deacetylase (entfernt Acetylgruppen)" },
+        { "left": "HKMT", "right": "Histon-Lysin-Methyltransferase" },
+        { "left": "PRMT", "right": "Protein-Arginin-Methyltransferase" },
+        { "left": "Kinase", "right": "Phosphoryliert Serin und Threonin" },
+        { "left": "PPTase", "right": "Protein-Phosphatase (entfernt Phosphatgruppen)" }
+      ],
+      "explanation": "Kovalente Histonmodifikationen werden durch Enzyme gesetzt und durch antagonisierende Aktivitäten wieder entfernt." },
+    { "id": "epf-acetylierung", "type": "multiple", "question": "Welche Aussagen zur **Histon-Acetylierung** stimmen?",
+      "options": [
+        { "text": "Sie findet ausschließlich an Lysinen statt", "correct": true },
+        { "text": "Sie wirkt aktivierend und findet sich häufig um die Transkriptionsstartstelle exprimierter Gene", "correct": true },
+        { "text": "Sie lockert die Chromatinstruktur auf, die DNA wird leichter zugänglich", "correct": true },
+        { "text": "Sie wirkt immer reprimierend", "explain": "Acetylierung wirkt aktivierend; repressiv ist z. B. H3K27me." }
+      ] },
+    { "id": "epf-h3k", "type": "matching", "question": "Ordne die Histon-Methylierungen ihrer Wirkung zu.",
+      "pairs": [
+        { "left": "H3K4me", "right": "Aktivierend, am Transkriptionsstart" },
+        { "left": "H3K27me", "right": "Repressiv: Heterochromatin, inaktives X-Chromosom, inaktive Gene" }
+      ] },
+    { "id": "epf-histon-dynamik", "type": "multiple", "question": "Welche Aussagen zum **Histoncode** stimmen?",
+      "options": [
+        { "text": "Histonmodifikationen werden von spezifischen Proteinen erkannt und gebunden", "correct": true },
+        { "text": "Diese Proteine rekrutieren weitere Aktivatoren oder Repressoren", "correct": true },
+        { "text": "Histonmodifikationen sind dynamisch und können schnell wieder gelöscht werden", "correct": true },
+        { "text": "Histonmodifikationen sind irreversibel", "explain": "Sie sind dynamisch – antagonisierende Enzyme (z. B. HDACs) entfernen sie wieder." }
+      ] },
+    { "id": "epf-ncrna", "type": "multiple", "question": "Welche Aussagen zu **nicht-codierender RNA** in der Epigenetik stimmen?",
+      "options": [
+        { "text": "Nicht-codierende RNA stellt den Großteil der zellulären RNA dar", "correct": true },
+        { "text": "Sie kann die Proteinsynthese verhindern", "correct": true },
+        { "text": "Sie kann durch Rekrutierung Chromatin-modifizierender Komplexe die Chromatinstruktur verändern und zur Genregulation beitragen", "correct": true },
+        { "text": "Sie wird immer in Protein übersetzt", "explain": "Nicht-codierende RNA wird gerade nicht translatiert." }
+      ] },
+    { "id": "epf-rddm", "type": "matching", "question": "RNA-vermittelte DNA-Methylierung: Ordne die Komponenten dem Organismus zu.",
+      "pairs": [
+        { "left": "Pflanzen (RdDM)", "right": "Dicer-ähnliches Enzym DCL3, Ago-Komplex, Methyltransferasen DRM und Met1" },
+        { "left": "Säugetiere (Keimbahn)", "right": "MILI spaltet dsRNA, MIWI-Komplex rekrutiert DNMT3A/DNMT3B/DNMT3L" }
+      ],
+      "explanation": "Beide Wege beginnen mit doppelsträngiger RNA aus gegenläufigen Transkripten repetitiver Elemente (Retrotransposons) und enden in lokaler De-novo-Methylierung." },
+    { "id": "epf-medikamente", "type": "matching", "question": "Ordne die epigenetischen Wirkstoffe („Differenzierungstherapeutika“) zu.",
+      "pairs": [
+        { "left": "5-aza-2′-Deoxycytidin (Decitabine) und Azacitidin (Vidaza)", "right": "Verhindern die DNA-Methylierung; zugelassen bei AML und MDS" },
+        { "left": "Valproat", "right": "HDAC-Inhibitor" }
+      ] },
+    { "id": "epf-biomedizin", "type": "multiple", "question": "Wo hat die Epigenetik Einzug in die **angewandte Biomedizin** gehalten?",
+      "options": [
+        { "text": "Entwicklung natürlicher und Herstellung künstlicher Stammzellen", "correct": true },
+        { "text": "Personenbezogene Biomarker, z. B. für differentielle Krebsdiagnostik und Früherkennung", "correct": true },
+        { "text": "Entwicklung neuartiger epigenetischer Wirkstoffe", "correct": true },
+        { "text": "Direkte Korrektur von Punktmutationen", "explain": "Das wäre Gentherapie/Genom-Editierung, keine Epigenetik." }
+      ] },
+    { "id": "epf-take-home", "type": "multiple", "question": "Welche Take-home-Messages der Epigenetik-Vorlesung stimmen?",
+      "options": [
+        { "text": "Unbestritten ist, dass epigenetische Veränderungen (Epiallele) an Tochterzellen weitergegeben werden", "correct": true },
+        { "text": "Bei der Krebsentstehung wird ein Krebsgen oft nicht mutiert, sondern nur epigenetisch stillgelegt", "correct": true },
+        { "text": "Umweltbedingungen (Ernährung, Stress, Infektionen) können epigenetische Veränderungen auslösen", "correct": true },
+        { "text": "Bei Erwachsenen mit posttraumatischer Belastungsstörung (PTSD) zeigen mehrere Stressgene ein verändertes DNA-Methylierungsmuster", "correct": true },
+        { "text": "Die meiotische Vererbung an Nachkommen ist beim Menschen nicht nachgewiesen", "correct": true },
+        { "text": "Erworbene epigenetische Muster werden beim Menschen sicher über viele Generationen vererbt", "explain": "Gerade das ist nicht nachgewiesen – in Keimbahn und frühem Embryo wird weitgehend umprogrammiert." }
+      ] },
+    { "id": "epf-vererbung-frage", "type": "flashcard",
+      "front": "„Kann erworbene Information vererbt werden?“ – Wie lautet die differenzierte Antwort der Vorlesung?",
+      "back": "**Ja, aber nicht nur** – und mit Einschränkungen: Epiallele werden mitotisch stabil an **Tochterzellen** weitergegeben, und Umwelt kann epigenetische Muster verändern. Eine Vererbung erworbener Modifikationen **über Generationen** ist beim Menschen aber nur stark eingeschränkt möglich (Reprogrammierung in Keimzellen und frühem Embryo); die meiotische Vererbung ist nicht nachgewiesen." },
+    { "id": "epf-cpg-flash", "type": "flashcard",
+      "front": "Was ist eine CpG-Insel und was bedeutet CG-Suppression?",
+      "back": "**CpG-Insel**: 200–500 bp lange Region mit hoher CpG-Dichte, oft dauerhaft **unmethyliert** (typisch an Promotoren). **CG-Suppression**: Genomweit kommt das CpG-Dinukleotid nur mit 0,5–1 % statt der erwarteten 6 % vor, weil methyliertes CpG durch Desaminierung von 5mC zu TpG mutiert (Mutations-Hotspot)." },
+    { "id": "epf-mbd-flash", "type": "flashcard",
+      "front": "Was ist eine MBD und welches Krankheitsbeispiel gehört dazu?",
+      "back": "**MBD** = Protein mit Methyl-CpG-bindender Domäne: bindet methylierte DNA und rekrutiert Repressorkomplexe (HDAC, SIN3A/NURD). Beispiel: Mutationen im **MeCP2**-Gen (MBD-Familie, Xq28) verursachen das **Rett-Syndrom**." }
+  ]
+}
