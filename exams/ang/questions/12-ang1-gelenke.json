@@ -1,0 +1,1413 @@
+{
+ "chapter": "ANG 1 – Gelenke und Gelenkmechanik",
+ "source": "Skript ANG 1 – Allgemeine Anatomie",
+ "questions": [
+  {
+   "id": "a1j-anzahl",
+   "type": "single",
+   "question": "Wie viele „Gelenke“ hat das Skelett und wie viele davon sind echte Gelenke?",
+   "options": [
+    {
+     "text": "360 Gelenke, davon 140 echte",
+     "correct": true
+    },
+    {
+     "text": "140 Gelenke, davon 60 echte"
+    },
+    {
+     "text": "206 Gelenke, davon 100 echte"
+    },
+    {
+     "text": "656 Gelenke, davon 360 echte"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenke des Skeletts“"
+  },
+  {
+   "id": "a1j-trivia",
+   "type": "matching",
+   "question": "Ordne die Trivia zu den Gelenken zu.",
+   "pairs": [
+    {
+     "left": "Größtes, komplexestes und am häufigsten verletztes Gelenk",
+     "right": "Art. genus"
+    },
+    {
+     "left": "Kleinstes Gelenk",
+     "right": "Art. incudostapedialis"
+    },
+    {
+     "left": "Am meisten benutztes Gelenk",
+     "right": "Art. temporomandibularis"
+    }
+   ],
+   "distractors": [
+    "Art. humeri",
+    "Art. coxae"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenke des Skeletts“"
+  },
+  {
+   "id": "a1j-knacken",
+   "type": "single",
+   "question": "Wodurch entsteht das Knacken in den Fingergelenken?",
+   "options": [
+    {
+     "text": "Durch ein Vakuum, bei dem gelöstes CO~2~ in den gasförmigen Zustand übergeht",
+     "correct": true
+    },
+    {
+     "text": "Durch Reiben der Knorpelflächen aneinander"
+    },
+    {
+     "text": "Durch das Überspringen von Sehnen über Sesambeine"
+    },
+    {
+     "text": "Durch kleine Risse in der Gelenkkapsel"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenke des Skeletts“"
+  },
+  {
+   "id": "a1j-syn-di",
+   "type": "matching",
+   "question": "Ordne die beiden Grundformen der Knochenverbindungen zu.",
+   "pairs": [
+    {
+     "left": "Synarthrose",
+     "right": "Kontinuierliche Verbindung über ein Füllgewebe, Zusammenhalt bei geringer Beweglichkeit"
+    },
+    {
+     "left": "Diarthrose",
+     "right": "Diskontinuierliche Verbindung mit Gelenkspalt und definiertem Bewegungsumfang"
+    }
+   ],
+   "explanation": "Synarthrosen = unechte Gelenke. Diarthrosen = echte Gelenke = Articulationes synoviales.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochenverbindungen“"
+  },
+  {
+   "id": "a1j-syn-arten",
+   "type": "matching",
+   "question": "Ordne die Synarthrosen ihrem Füllgewebe zu.",
+   "pairs": [
+    {
+     "left": "Junctura fibrosa",
+     "right": "Bindegewebe"
+    },
+    {
+     "left": "Junctura cartilaginea",
+     "right": "Knorpel"
+    },
+    {
+     "left": "Junctura ossea",
+     "right": "Knochen"
+    }
+   ],
+   "distractors": [
+    "Synovia"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochenverbindungen“"
+  },
+  {
+   "id": "a1j-syn-wachstum",
+   "type": "single",
+   "question": "Warum sind Synarthrosen entwicklungsgeschichtlich wichtig?",
+   "options": [
+    {
+     "text": "Sie sind Wachstumszonen",
+     "correct": true
+    },
+    {
+     "text": "Sie bilden Synovia"
+    },
+    {
+     "text": "Sie ermöglichen die größten Bewegungsausschläge"
+    },
+    {
+     "text": "Sie enthalten das rote Knochenmark"
+    }
+   ],
+   "explanation": "Beispiele: Wachstumsfugen (Synchondrosen) und Suturen des Schädels.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochenverbindungen“"
+  },
+  {
+   "id": "a1j-di-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen haben Diarthrosen?",
+   "options": [
+    {
+     "text": "Bewegung",
+     "correct": true
+    },
+    {
+     "text": "Stabilität",
+     "correct": true
+    },
+    {
+     "text": "Stoßdämpfung",
+     "correct": true
+    },
+    {
+     "text": "Blutbildung"
+    },
+    {
+     "text": "Längenwachstum"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Knochenverbindungen“"
+  },
+  {
+   "id": "a1j-fibrosa",
+   "type": "matching",
+   "question": "Ordne die Formen der Junctura fibrosa zu.",
+   "pairs": [
+    {
+     "left": "Syndesmose",
+     "right": "Bandhaft, z. B. Membrana interossea antebrachii, Syndesmosis tibiofibularis"
+    },
+    {
+     "left": "Sutur",
+     "right": "Naht zwischen Schädelknochen"
+    },
+    {
+     "left": "Schindylesis",
+     "right": "Nutennaht: Knochenkamm in spaltförmiger Vertiefung, z. B. Vomer / Os sphenoidale"
+    },
+    {
+     "left": "Gomphosis",
+     "right": "Einzapfung: Zahnwurzeln im alveolären Knochen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Synarthrosen: Junctura fibrosa“"
+  },
+  {
+   "id": "a1j-suturen",
+   "type": "matching",
+   "question": "Ordne die Suturformen ihren Beispielen zu.",
+   "pairs": [
+    {
+     "left": "Sutura serrata",
+     "right": "Zackennaht, z. B. Kranznaht"
+    },
+    {
+     "left": "Sutura squamosa",
+     "right": "Schuppennaht am Os temporale"
+    },
+    {
+     "left": "Sutura plana",
+     "right": "Glattnaht, z. B. mittlere Gaumennaht"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Synarthrosen: Junctura fibrosa“"
+  },
+  {
+   "id": "a1j-cartilaginea",
+   "type": "matching",
+   "question": "Ordne die Formen der Junctura cartilaginea zu.",
+   "pairs": [
+    {
+     "left": "Synchondrose",
+     "right": "Hyaliner Knorpel, z. B. Wachstumsfugen, Synchondrosis sternocostalis, Synchondrosis sphenooccipitalis"
+    },
+    {
+     "left": "Symphyse",
+     "right": "Faserknorpel, z. B. Symphysis pubica, Symphysis intervertebralis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Synarthrosen: Junctura cartilaginea“"
+  },
+  {
+   "id": "a1j-synostose",
+   "type": "single",
+   "question": "Was ist eine **Synostose**?",
+   "options": [
+    {
+     "text": "Eine Knochenverbindung, deren Füllgewebe nachträglich verknöchert ist",
+     "correct": true
+    },
+    {
+     "text": "Eine Verbindung über Faserknorpel"
+    },
+    {
+     "text": "Ein echtes Gelenk mit sehr straffen Bändern",
+     "explain": "Das ist eine Amphiarthrose."
+    },
+    {
+     "text": "Eine Verbindung über straffes Bindegewebe"
+    }
+   ],
+   "explanation": "Beispiele: verknöcherte Wachstums- bzw. Epiphysenfugen, Os sacrum.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Synarthrosen: Junctura ossea“"
+  },
+  {
+   "id": "a1j-syn-beispiele",
+   "type": "matching",
+   "question": "Ordne die Beispiele dem Typ der Synarthrose zu.",
+   "pairs": [
+    {
+     "left": "Membrana interossea antebrachii",
+     "right": "Syndesmose"
+    },
+    {
+     "left": "Zahnwurzel im Alveolarknochen",
+     "right": "Gomphosis"
+    },
+    {
+     "left": "Wachstumsfuge",
+     "right": "Synchondrose"
+    },
+    {
+     "left": "Symphysis pubica",
+     "right": "Symphyse"
+    },
+    {
+     "left": "Os sacrum",
+     "right": "Synostose"
+    },
+    {
+     "left": "Vomer / Os sphenoidale",
+     "right": "Schindylesis"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Synarthrosen“"
+  },
+  {
+   "id": "a1j-di-bauteile",
+   "type": "multiple",
+   "question": "Welche Bauelemente gehören zu jeder Diarthrose (Articulatio synovialis)?",
+   "options": [
+    {
+     "text": "Caput articulare und Fossa articularis mit hyalinem Gelenkknorpel",
+     "correct": true
+    },
+    {
+     "text": "Cavum articulare mit Synovia",
+     "correct": true
+    },
+    {
+     "text": "Capsula articularis",
+     "correct": true
+    },
+    {
+     "text": "Discus articularis",
+     "explain": "Hilfsstruktur, nicht in jedem Gelenk."
+    },
+    {
+     "text": "Faserknorpel als Füllgewebe zwischen den Knochen",
+     "explain": "Das wäre eine Symphyse."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen – Articulationes synoviales“"
+  },
+  {
+   "id": "a1j-hilfsstrukturen",
+   "type": "multiple",
+   "question": "Welche Hilfsstrukturen können an Diarthrosen vorkommen?",
+   "options": [
+    {
+     "text": "Ligamenta",
+     "correct": true
+    },
+    {
+     "text": "Disci und Menisci",
+     "correct": true
+    },
+    {
+     "text": "Labra articularia",
+     "correct": true
+    },
+    {
+     "text": "Bursae synoviales",
+     "correct": true
+    },
+    {
+     "text": "Sharpey-Fasern"
+    },
+    {
+     "text": "Epiphysenfugen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen – Articulationes synoviales“"
+  },
+  {
+   "id": "a1j-kapsel",
+   "type": "matching",
+   "question": "Ordne die Schichten der Gelenkkapsel zu.",
+   "pairs": [
+    {
+     "left": "Membrana fibrosa",
+     "right": "Derbes, kollagenes Bindegewebe (außen)"
+    },
+    {
+     "left": "Membrana synovialis",
+     "right": "Lockeres Bindegewebe auf der Innenseite"
+    },
+    {
+     "left": "Subsynoviales Bindegewebe",
+     "right": "Mechanische Verbindung zur Membrana fibrosa, führt Leitungsbahnen, viele Mechano- und Schmerzrezeptoren"
+    },
+    {
+     "left": "Synoviale Intima",
+     "right": "Zellreiche Schicht mit Synovialozyten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Gelenkkapsel & Gelenkschmiere“"
+  },
+  {
+   "id": "a1j-synovialozyten",
+   "type": "multiple",
+   "question": "Welche Aufgaben haben die **Synovialozyten** der synovialen Intima?",
+   "options": [
+    {
+     "text": "Bildung der Synovia",
+     "correct": true
+    },
+    {
+     "text": "Phagozytose",
+     "correct": true
+    },
+    {
+     "text": "Bildung des Gelenkknorpels"
+    },
+    {
+     "text": "Bildung der Membrana fibrosa"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Gelenkkapsel & Gelenkschmiere“"
+  },
+  {
+   "id": "a1j-synovia",
+   "type": "multiple",
+   "question": "Welche Aussagen zur **Synovia** treffen zu?",
+   "options": [
+    {
+     "text": "Hochvisköse, klare, leicht gelbliche Flüssigkeit",
+     "correct": true
+    },
+    {
+     "text": "Schmiert das Gelenk",
+     "correct": true
+    },
+    {
+     "text": "Ernährt den Gelenkknorpel",
+     "correct": true
+    },
+    {
+     "text": "Dämpft Stöße",
+     "correct": true
+    },
+    {
+     "text": "Wird vom Gelenkknorpel gebildet"
+    },
+    {
+     "text": "Ist dünnflüssig wie Wasser"
+    }
+   ],
+   "explanation": "Der Name (syn = mit, ovum = Ei) kommt daher, dass sie in Konsistenz und Aussehen Eiklar ähnelt. Da der Gelenkknorpel gefäßlos ist, wird er über die Synovia ernährt.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Gelenkkapsel & Gelenkschmiere“"
+  },
+  {
+   "id": "a1j-kapselschmerz",
+   "type": "single",
+   "question": "Warum sind Gelenkergüsse und Kapselverletzungen schmerzhaft, obwohl der Gelenkknorpel selbst nicht schmerzt?",
+   "options": [
+    {
+     "text": "Das subsynoviale Bindegewebe der Kapsel enthält viele Mechano- und Schmerzrezeptoren",
+     "correct": true
+    },
+    {
+     "text": "Die Synovia enthält freie Nervenendigungen"
+    },
+    {
+     "text": "Der hyaline Knorpel ist dicht innerviert"
+    },
+    {
+     "text": "Die Membrana fibrosa enthält Synovialozyten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Gelenkkapsel & Gelenkschmiere“"
+  },
+  {
+   "id": "a1j-zwischenscheiben",
+   "type": "matching",
+   "question": "Ordne die Hilfsstrukturen ihren Merkmalen und Beispielen zu.",
+   "pairs": [
+    {
+     "left": "Discus articularis",
+     "right": "Füllt die Gelenkhöhle aus und trennt sie in zwei Kammern, z. B. Kiefergelenk"
+    },
+    {
+     "left": "Meniscus articularis",
+     "right": "Sichel- bzw. keilförmig am Gelenkrand, z. B. Art. genus"
+    },
+    {
+     "left": "Labrum articulare",
+     "right": "Vergrößert die Gelenkpfanne, z. B. Art. humeri, Art. coxae"
+    }
+   ],
+   "explanation": "Alle drei bestehen aus Faserknorpel und (straffem) Bindegewebe. Disci sind oft mit der Gelenkkapsel verbunden.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Zwischenscheiben & Pfannenlippen“"
+  },
+  {
+   "id": "a1j-bursa-def",
+   "type": "single",
+   "question": "Was ist eine **Bursa synovialis**?",
+   "options": [
+    {
+     "text": "Ein druckelastischer, mit Synovia gefüllter Beutel, der ähnlich wie eine Gelenkkapsel aufgebaut ist",
+     "correct": true
+    },
+    {
+     "text": "Eine Reservefalte der Gelenkkapsel"
+    },
+    {
+     "text": "Eine Sehnenscheide"
+    },
+    {
+     "text": "Ein in eine Sehne eingelagerter Knochen"
+    }
+   ],
+   "explanation": "Bursae ermöglichen das Gleiten von Sehnen und Muskeln über Knochen und mindern die Reibung.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Bursae synoviales (Schleimbeutel)“"
+  },
+  {
+   "id": "a1j-bursa-typen",
+   "type": "matching",
+   "question": "Ordne die Beispiele zu.",
+   "pairs": [
+    {
+     "left": "Bursa subacromialis",
+     "right": "Kommuniziert mit der Gelenkhöhle"
+    },
+    {
+     "left": "Bursa prepatellaris",
+     "right": "Selbständig, nicht kommunizierend"
+    }
+   ],
+   "distractors": [
+    "Liegt intraartikulär im Gelenkspalt"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Bursae synoviales (Schleimbeutel)“"
+  },
+  {
+   "id": "a1j-bursitis-olecrani",
+   "type": "single",
+   "question": "Was ist die **Bursitis olecrani** („Studentenellenbogen“)?",
+   "options": [
+    {
+     "text": "Eine Schleimbeutelentzündung durch mechanische Dauerbelastung beim häufigen Aufstützen der Ellenbogen",
+     "correct": true
+    },
+    {
+     "text": "Eine Entzündung der Sehnenscheiden am Handgelenk"
+    },
+    {
+     "text": "Eine Subluxation des Radiusköpfchens"
+    },
+    {
+     "text": "Eine Arthrose der Art. humeroulnaris"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Bursae synoviales (Schleimbeutel)“"
+  },
+  {
+   "id": "a1j-lig-def",
+   "type": "single",
+   "question": "Wie ist ein **Ligamentum** aufgebaut?",
+   "options": [
+    {
+     "text": "Platte oder strangförmige, feste Verdichtung meist parallel laufender kollagener Bindegewebsfasern",
+     "correct": true
+    },
+    {
+     "text": "Elastischer Knorpel mit Perichondrium"
+    },
+    {
+     "text": "Lockeres Bindegewebe mit Synovialozyten"
+    },
+    {
+     "text": "Quergestreifte Muskelfasern mit Sehnenanteilen"
+    }
+   ],
+   "explanation": "Ligamente verbinden bewegliche Skelettteile miteinander.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Ligamente“"
+  },
+  {
+   "id": "a1j-lig-lage",
+   "type": "matching",
+   "question": "Ordne die Bänder der Art. genus ihrer Lage zur Gelenkkapsel zu.",
+   "pairs": [
+    {
+     "left": "Kreuzbänder",
+     "right": "Intrakapsulär, mit Membrana synovialis bedeckt"
+    },
+    {
+     "left": "Inneres Seitenband",
+     "right": "Intrakapsulär, in der Membrana fibrosa"
+    },
+    {
+     "left": "Äußeres Seitenband",
+     "right": "Extrakapsulär, außerhalb der Gelenkkapsel"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Ligamente“"
+  },
+  {
+   "id": "a1j-lig-funktion",
+   "type": "matching",
+   "question": "Ordne die Bandfunktionen ihren Beispielen zu.",
+   "pairs": [
+    {
+     "left": "Verstärkung der Gelenkkapsel",
+     "right": "Ligg. pubofemorale und iliofemorale"
+    },
+    {
+     "left": "Führung und Sicherung des Gelenks",
+     "right": "Lig. anulare radii"
+    },
+    {
+     "left": "Hemmung der Gelenkbewegung",
+     "right": "Lig. coracoacromiale"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Ligamente“"
+  },
+  {
+   "id": "a1j-einteilung",
+   "type": "multiple",
+   "question": "Nach welchen Kriterien werden Diarthrosen eingeteilt?",
+   "options": [
+    {
+     "text": "Anzahl der artikulierenden Skelettelemente",
+     "correct": true
+    },
+    {
+     "text": "Gelenkform",
+     "correct": true
+    },
+    {
+     "text": "Gelenkachsen",
+     "correct": true
+    },
+    {
+     "text": "Freiheitsgrade",
+     "correct": true
+    },
+    {
+     "text": "Bewegungsmöglichkeiten",
+     "correct": true
+    },
+    {
+     "text": "Art des Füllgewebes",
+     "explain": "Danach werden Synarthrosen eingeteilt."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Einteilung“"
+  },
+  {
+   "id": "a1j-simplex",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Articulatio simplex",
+     "right": "Zwei artikulierende Skelettelemente"
+    },
+    {
+     "left": "Articulatio composita",
+     "right": "Mehr als zwei artikulierende Skelettelemente"
+    }
+   ],
+   "explanation": "Beispiel für eine Art. composita: Art. cubiti aus Humerus, Radius und Ulna.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Einteilung“"
+  },
+  {
+   "id": "a1j-gelenkkoerper",
+   "type": "matching",
+   "question": "Ordne die Formen der Gelenkkörper zu.",
+   "pairs": [
+    {
+     "left": "Caput articulare",
+     "right": "Konvex, kugel- oder eiförmig"
+    },
+    {
+     "left": "Trochlea articularis",
+     "right": "Konvex, walzenförmig"
+    },
+    {
+     "left": "Condylus articularis",
+     "right": "Konvex, bikonvex gekrümmt"
+    },
+    {
+     "left": "Fossa articularis",
+     "right": "Konkav, tiefe Pfanne"
+    },
+    {
+     "left": "Fovea oder Cavitas articularis",
+     "right": "Konkav, flache Pfanne"
+    },
+    {
+     "left": "Incisura articularis",
+     "right": "Konkav, rinnenförmig"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Formen von Gelenkkörpern“"
+  },
+  {
+   "id": "a1j-plana",
+   "type": "single",
+   "question": "Was ist die Besonderheit der **Articulatio plana**?",
+   "options": [
+    {
+     "text": "Plane Gelenkflächen mit Translations- und Drehbewegungen, 2 Translationsfreiheitsgrade",
+     "correct": true
+    },
+    {
+     "text": "Sie hat eine einzige Rotationsachse für Flexion und Extension"
+    },
+    {
+     "text": "Sie erlaubt gar keine Bewegung"
+    },
+    {
+     "text": "Die Pfanne reicht über den Äquator des Gelenkkopfs"
+    }
+   ],
+   "explanation": "Beispiel: Artt. zygapophysiales (Wirbelbogengelenke).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“"
+  },
+  {
+   "id": "a1j-einachsig",
+   "type": "matching",
+   "question": "Ordne die einachsigen Gelenke ihrer Beschreibung zu.",
+   "pairs": [
+    {
+     "left": "Ginglymus",
+     "right": "Scharniergelenk: konkaver und konvexer Gelenkkörper, Flexion und Extension"
+    },
+    {
+     "left": "Articulatio conoidea",
+     "right": "Zapfengelenk: beweglicher Gelenkkörper dreht sich in konkaver Gelenkpfanne"
+    },
+    {
+     "left": "Articulatio trochoidea",
+     "right": "Radgelenk: konkave Gelenkpfanne dreht sich um konvexen Gelenkkörper"
+    }
+   ],
+   "explanation": "Ginglymus, Zapfen- und Radgelenk fasst das Skript als Articulatio cylindrica (Walzengelenk) zusammen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“"
+  },
+  {
+   "id": "a1j-einachsig-bsp",
+   "type": "matching",
+   "question": "Ordne den einachsigen Gelenktypen ihre Beispiele zu.",
+   "pairs": [
+    {
+     "left": "Ginglymus",
+     "right": "Art. humeroulnaris"
+    },
+    {
+     "left": "Articulatio conoidea",
+     "right": "Art. radioulnaris proximalis"
+    },
+    {
+     "left": "Articulatio trochoidea",
+     "right": "Art. atlantoaxialis mediana, Art. radioulnaris distalis"
+    },
+    {
+     "left": "Articulatio plana",
+     "right": "Artt. zygapophysiales"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“"
+  },
+  {
+   "id": "a1j-zapfen-rad",
+   "type": "single",
+   "question": "Worin unterscheiden sich Zapfengelenk und Radgelenk?",
+   "options": [
+    {
+     "text": "Beim Zapfengelenk dreht sich der konvexe Körper in der Pfanne, beim Radgelenk dreht sich die Pfanne um den konvexen Körper",
+     "correct": true
+    },
+    {
+     "text": "Das Zapfengelenk hat zwei Achsen, das Radgelenk eine"
+    },
+    {
+     "text": "Das Radgelenk erlaubt Flexion, das Zapfengelenk Rotation"
+    },
+    {
+     "text": "Das Zapfengelenk ist eine Synarthrose"
+    }
+   ],
+   "explanation": "Proximal dreht sich das Caput radii im Ring aus Incisura radialis ulnae und Lig. anulare radii (Zapfen). Distal schwenkt der Radius mit seiner Pfanne um das Caput ulnae (Rad).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“"
+  },
+  {
+   "id": "a1j-zweiachsig",
+   "type": "matching",
+   "question": "Ordne die zweiachsigen Gelenke ihren Bewegungen zu.",
+   "pairs": [
+    {
+     "left": "Articulatio ellipsoidea",
+     "right": "Eiförmiger konvexer Gelenkkörper: Flexion/Extension und Abduktion/Adduktion, z. B. Art. radiocarpalis"
+    },
+    {
+     "left": "Articulatio sellaris",
+     "right": "Zwei sattelförmige Gelenkkörper: Flexion/Extension und Abduktion/Adduktion, z. B. Art. carpometacarpalis pollicis"
+    },
+    {
+     "left": "Articulatio bicondylaris",
+     "right": "Gelenkkörper mit zwei Kondylen: Flexion/Extension und Innen-/Außenrotation, z. B. Art. genus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“"
+  },
+  {
+   "id": "a1j-bicondylaris",
+   "type": "single",
+   "question": "Welche Bewegung ist im Kondylengelenk (Art. bicondylaris) im Unterschied zu Ei- und Sattelgelenk **nicht** als Hauptbewegung möglich?",
+   "options": [
+    {
+     "text": "Abduktion und Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Flexion und Extension"
+    },
+    {
+     "text": "Innen- und Außenrotation"
+    },
+    {
+     "text": "Keine, es ist dreiachsig"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“"
+  },
+  {
+   "id": "a1j-dreiachsig",
+   "type": "matching",
+   "question": "Ordne die dreiachsigen Gelenke zu.",
+   "pairs": [
+    {
+     "left": "Articulatio spheroidea",
+     "right": "Kugelgelenk, z. B. Art. humeri"
+    },
+    {
+     "left": "Enarthrosis spheroidea",
+     "right": "Nussgelenk: Pfanne reicht über den Äquator des Gelenkkopfs hinaus, z. B. Art. coxae"
+    }
+   ],
+   "explanation": "Beide haben 3 Achsen: Flexion/Extension, Abduktion/Adduktion, Innen-/Außenrotation, dazu Zirkumduktion. Beim Nussgelenk ist das Bewegungsausmaß eingeschränkt, dafür ist es stabiler.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: dreiachsige Gelenke“"
+  },
+  {
+   "id": "a1j-amphiarthrose",
+   "type": "single",
+   "question": "Was kennzeichnet eine **Amphiarthrose**?",
+   "options": [
+    {
+     "text": "Merkmale eines echten Gelenks, aber kaum Bewegung, weil Gelenkform und/oder straffe Bänder die Beweglichkeit stark einschränken",
+     "correct": true
+    },
+    {
+     "text": "Eine Synarthrose mit Faserknorpel"
+    },
+    {
+     "text": "Ein Gelenk ohne Gelenkkapsel"
+    },
+    {
+     "text": "Ein Gelenk mit sechs Freiheitsgraden"
+    }
+   ],
+   "explanation": "Beispiel: Art. sacroiliaca.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: Sonderfall – Amphiarthrosen“"
+  },
+  {
+   "id": "a1j-gelenktyp-beispiele",
+   "type": "matching",
+   "question": "Ordne den Gelenken ihren Gelenktyp zu.",
+   "pairs": [
+    {
+     "left": "Art. humeri",
+     "right": "Articulatio spheroidea"
+    },
+    {
+     "left": "Art. coxae",
+     "right": "Enarthrosis spheroidea"
+    },
+    {
+     "left": "Art. genus",
+     "right": "Articulatio bicondylaris"
+    },
+    {
+     "left": "Art. radiocarpalis",
+     "right": "Articulatio ellipsoidea"
+    },
+    {
+     "left": "Art. carpometacarpalis pollicis",
+     "right": "Articulatio sellaris"
+    },
+    {
+     "left": "Art. sacroiliaca",
+     "right": "Amphiarthrose"
+    },
+    {
+     "left": "Art. humeroulnaris",
+     "right": "Ginglymus"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen“"
+  },
+  {
+   "id": "a1j-kinematik",
+   "type": "matching",
+   "question": "Ordne die Begriffe der Gelenkkinematik zu.",
+   "pairs": [
+    {
+     "left": "Osteokinematik",
+     "right": "Bewegung der Knochen im Raum: Rotation und Translation"
+    },
+    {
+     "left": "Arthrokinematik",
+     "right": "Bewegung der Gelenkflächen gegeneinander: Rollen, Gleiten, Rollgleiten"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Kinematik“"
+  },
+  {
+   "id": "a1j-mechanik-gebiete",
+   "type": "matching",
+   "question": "Ordne die Teilgebiete der Mechanik zu.",
+   "pairs": [
+    {
+     "left": "Kinematik",
+     "right": "Beschreibt Bewegung über Zeit, Ort, Geschwindigkeit und Beschleunigung, ohne Kräfte"
+    },
+    {
+     "left": "Dynamik",
+     "right": "Bezieht zusätzlich Kraft und Masse ein"
+    },
+    {
+     "left": "Statik",
+     "right": "Teil der Dynamik: Kräfte im Gleichgewicht, keine Bewegung"
+    },
+    {
+     "left": "Kinetik",
+     "right": "Teil der Dynamik: Kräfte bewirken Bewegung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Dynamik“"
+  },
+  {
+   "id": "a1j-freiheitsgrade-max",
+   "type": "single",
+   "question": "Wie viele Freiheitsgrade der Beweglichkeit sind theoretisch maximal möglich?",
+   "options": [
+    {
+     "text": "6: drei für Rotation und drei für Translation",
+     "correct": true
+    },
+    {
+     "text": "3: nur Rotation"
+    },
+    {
+     "text": "2: Rollen und Gleiten"
+    },
+    {
+     "text": "12: sechs Bewegungen in je zwei Richtungen"
+    }
+   ],
+   "explanation": "Praktisch findet Translation meist nur in einer Ebene statt (1 oder 2 Translationsfreiheitsgrade).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Osteokinematik“"
+  },
+  {
+   "id": "a1j-rotation-osteo",
+   "type": "single",
+   "question": "Was versteht die Osteokinematik unter einer **Rotationsbewegung**?",
+   "options": [
+    {
+     "text": "Ein Gelenkkörper bewegt sich um eine Bewegungsachse",
+     "correct": true
+    },
+    {
+     "text": "Ein Gelenkkörper verschiebt sich geradlinig in x-, y- oder z-Richtung",
+     "explain": "Das ist Translation."
+    },
+    {
+     "text": "Nur die Drehung um die Längsachse (Innen-/Außenrotation)"
+    },
+    {
+     "text": "Das Abrollen einer Gelenkfläche auf der anderen"
+    }
+   ],
+   "explanation": "Auch Flexion/Extension und Abduktion/Adduktion sind in diesem Sinn Rotationsbewegungen, nämlich um die Transversal- bzw. Sagittalachse.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Osteokinematik“"
+  },
+  {
+   "id": "a1j-arthro",
+   "type": "matching",
+   "question": "Ordne die arthrokinematischen Bewegungen zu.",
+   "pairs": [
+    {
+     "left": "Gleiten",
+     "right": "Ein Punkt einer Gelenkfläche berührt nacheinander verschiedene Punkte der anderen; Bewegungsachse fix, Rotation ohne Weggewinn"
+    },
+    {
+     "left": "Rollen",
+     "right": "Die Bewegungsachse wandert mit; Gelenkkörper rollt auf gleich langem anderen ab, Rotation mit Weggewinn"
+    },
+    {
+     "left": "Drehgleiten (Rollgleiten)",
+     "right": "Kombination aus Gleiten und Rollen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Arthrokinematik“"
+  },
+  {
+   "id": "a1j-arthro-bsp",
+   "type": "matching",
+   "question": "Welches Beispiel nennt das Skript für welche Bewegungsform?",
+   "pairs": [
+    {
+     "left": "Gleiten",
+     "right": "Abduktion in der Art. humeri"
+    },
+    {
+     "left": "Rollen",
+     "right": "Flexion und Extension in der Art. genus"
+    }
+   ],
+   "distractors": [
+    "Rotation in der Art. atlantoaxialis mediana"
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Arthrokinematik“"
+  },
+  {
+   "id": "a1j-rollanteil",
+   "type": "multiple",
+   "question": "Wovon hängt beim Drehgleiten der Anteil des Rollens ab?",
+   "options": [
+    {
+     "text": "Form der Gelenkflächen",
+     "correct": true
+    },
+    {
+     "text": "Anpressdruck",
+     "correct": true
+    },
+    {
+     "text": "Schmierung",
+     "correct": true
+    },
+    {
+     "text": "Dicke der Membrana fibrosa"
+    },
+    {
+     "text": "Länge des Knochens"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Arthrokinematik“"
+  },
+  {
+   "id": "a1j-hebelarme",
+   "type": "matching",
+   "question": "Ordne die Begriffe des Hebelgesetzes zu.",
+   "pairs": [
+    {
+     "left": "Lastarm",
+     "right": "Abstand von der Gelenkachse zur Last"
+    },
+    {
+     "left": "Kraftarm",
+     "right": "Abstand von der Gelenkachse zum Muskel bzw. seiner Sehne"
+    },
+    {
+     "left": "Drehmoment",
+     "right": "Kraft mal Hebelarm"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Hebelgesetz“"
+  },
+  {
+   "id": "a1j-statik",
+   "type": "single",
+   "question": "Wann herrscht an einem Gelenk **Statik** (Gleichgewicht, keine Bewegung)?",
+   "options": [
+    {
+     "text": "Wenn das Muskelmoment gleich dem Lastmoment ist (M~M~ = M~L~)",
+     "correct": true
+    },
+    {
+     "text": "Wenn die Muskelkraft gleich der Last ist (F~M~ = F~L~)"
+    },
+    {
+     "text": "Wenn der Kraftarm gleich dem Lastarm ist"
+    },
+    {
+     "text": "Wenn das Muskelmoment größer als das Lastmoment ist",
+     "explain": "Dann kommt es zur Bewegung (Kinetik)."
+    }
+   ],
+   "explanation": "Entscheidend sind die Drehmomente (Kraft · Hebelarm), nicht die Kräfte allein. Da der Kraftarm der Muskeln meist viel kürzer ist als der Lastarm, muss die Muskelkraft ein Vielfaches der Last betragen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Hebelgesetz“"
+  },
+  {
+   "id": "a1j-hebelarten",
+   "type": "matching",
+   "question": "Ordne die Hebelarten zu.",
+   "pairs": [
+    {
+     "left": "Zweiseitiger Hebel",
+     "right": "Angriffspunkte von Kraft und Last liegen auf unterschiedlichen Seiten des Drehpunkts"
+    },
+    {
+     "left": "Einseitiger Geschwindigkeitshebel",
+     "right": "Beide Angriffspunkte auf einer Seite, Kraftarm kürzer als Lastarm"
+    },
+    {
+     "left": "Einseitiger Lasthebel",
+     "right": "Beide Angriffspunkte auf einer Seite, Lastarm kürzer als Kraftarm"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Hebelgesetz“"
+  },
+  {
+   "id": "a1j-geschwindigkeitshebel",
+   "type": "single",
+   "question": "Der M. biceps brachii setzt nahe der Art. cubiti an, die Last liegt in der Hand. Was folgt daraus?",
+   "options": [
+    {
+     "text": "Geschwindigkeitshebel: Der Muskel braucht viel Kraft, bewegt die Hand dafür über einen großen Weg schnell",
+     "correct": true
+    },
+    {
+     "text": "Lasthebel: Der Muskel braucht wenig Kraft, die Hand bewegt sich langsam"
+    },
+    {
+     "text": "Zweiseitiger Hebel: Kraft und Last liegen auf verschiedenen Seiten der Achse"
+    },
+    {
+     "text": "Statik: Es ist keine Bewegung möglich"
+    }
+   ],
+   "explanation": "Kraftarm kürzer als Lastarm = einseitiger Geschwindigkeitshebel.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Hebelgesetz“"
+  },
+  {
+   "id": "a1j-ketten",
+   "type": "matching",
+   "question": "Ordne die kinematischen Ketten zu.",
+   "pairs": [
+    {
+     "left": "Offene kinematische Kette",
+     "right": "Letztes Glied frei beweglich, keine mechanische Kopplung der Kettenglieder, z. B. baumelnde Füße, freie Hände"
+    },
+    {
+     "left": "Geschlossene kinematische Kette",
+     "right": "Zwei Fixpunkte, mechanische Kopplung der Kettenglieder mit „Zwangsbewegungen“, z. B. Kniebeuge, Gehen"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Kinematische Ketten“"
+  },
+  {
+   "id": "a1j-verkehrsraum",
+   "type": "single",
+   "question": "Was ist der **Verkehrsraum** eines Gelenks?",
+   "options": [
+    {
+     "text": "Sein Bewegungsspielraum, abhängig von der Gelenkform",
+     "correct": true
+    },
+    {
+     "text": "Der Gelenkspalt zwischen den Knorpelflächen"
+    },
+    {
+     "text": "Der Raum, den die Synovia einnimmt"
+    },
+    {
+     "text": "Die Fläche, über die der Gelenkdruck verteilt wird"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Verkehrsraum & Gelenkhemmung“"
+  },
+  {
+   "id": "a1j-hemmung",
+   "type": "multiple",
+   "question": "Welche Formen der **Gelenkhemmung** begrenzen den Verkehrsraum?",
+   "options": [
+    {
+     "text": "Knochenhemmung",
+     "correct": true
+    },
+    {
+     "text": "Bandhemmung",
+     "correct": true
+    },
+    {
+     "text": "Muskelhemmung",
+     "correct": true
+    },
+    {
+     "text": "Weichteilhemmung",
+     "correct": true
+    },
+    {
+     "text": "Knorpelhemmung"
+    },
+    {
+     "text": "Synovialhemmung"
+    }
+   ],
+   "explanation": "Beispiele: Das Olecranon stoppt die Extension im Ellbogen (Knochen), Bänder stoppen die Überstreckung der Hüfte, die Weichteile von Ober- und Unterarm stoppen die Ellbogenflexion.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Verkehrsraum & Gelenkhemmung“"
+  },
+  {
+   "id": "a1j-resultierende",
+   "type": "single",
+   "question": "Wie ergibt sich die **Gelenkresultierende R**?",
+   "options": [
+    {
+     "text": "Aus der Addition von (Teil-)Körpergewicht und Muskelkraft in einem Kräfteparallelogramm; sie geht durch das Drehzentrum des Gelenks",
+     "correct": true
+    },
+    {
+     "text": "Sie entspricht allein dem Körpergewicht"
+    },
+    {
+     "text": "Sie entspricht der Differenz aus Muskelkraft und Körpergewicht"
+    },
+    {
+     "text": "Sie ist das Produkt aus Kraftarm und Lastarm"
+    }
+   ],
+   "explanation": "Die Gelenkresultierende ist die resultierende Druckkraft im Gelenk. Weil die Muskelkräfte dazukommen, ist sie meist deutlich größer als das Körpergewicht.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Gelenkdruck & mechanische Beanspruchung“"
+  },
+  {
+   "id": "a1j-gelenkdruck",
+   "type": "multiple",
+   "question": "Wovon hängt die mechanische Beanspruchung des Knorpels durch den Gelenkdruck ab?",
+   "options": [
+    {
+     "text": "Von der Größe der Fläche, die die Kräfte aufnimmt",
+     "correct": true
+    },
+    {
+     "text": "Von der Deckungsgleichheit (Kongruenz) der artikulierenden Flächen",
+     "correct": true
+    },
+    {
+     "text": "Von der Farbe der Synovia"
+    },
+    {
+     "text": "Von der Länge der Sehnen"
+    }
+   ],
+   "explanation": "Druck = Kraft pro Fläche. Je kleiner oder inkongruenter die tragende Fläche, desto höher die Druckspitzen, z. B. nach Entfernung eines Meniskus.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Gelenkmechanik: Gelenkdruck & mechanische Beanspruchung“"
+  },
+  {
+   "id": "a1j-arthrose-def",
+   "type": "single",
+   "question": "Was ist eine **Arthrose**?",
+   "options": [
+    {
+     "text": "Eine degenerative Gelenkerkrankung mit Veränderungen von Knorpel- und Knochenstruktur",
+     "correct": true
+    },
+    {
+     "text": "Eine akute bakterielle Gelenkentzündung"
+    },
+    {
+     "text": "Ein Kontaktverlust der Gelenkflächen",
+     "explain": "Das ist eine Luxation."
+    },
+    {
+     "text": "Eine Entzündung der Sehnenscheiden",
+     "explain": "Das ist eine Tendovaginitis."
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Arthrose“"
+  },
+  {
+   "id": "a1j-arthrose-ursache",
+   "type": "single",
+   "question": "Welches Grundproblem führt zur Arthrose?",
+   "options": [
+    {
+     "text": "Ein Missverhältnis von Belastung und Belastbarkeit des Gelenkknorpels",
+     "correct": true
+    },
+    {
+     "text": "Ein Überschuss an Synovia"
+    },
+    {
+     "text": "Eine zu starke Durchblutung des Knorpels"
+    },
+    {
+     "text": "Eine Verknöcherung der Gelenkkapsel"
+    }
+   ],
+   "explanation": "Auslöser: Über- und Fehlbelastungen, Fehlstellungen, Übergewicht, Bewegungsmangel, Traumata (Sport).",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Arthrose“"
+  },
+  {
+   "id": "a1j-bradytroph",
+   "type": "single",
+   "question": "Warum regeneriert Gelenkknorpel so schlecht?",
+   "options": [
+    {
+     "text": "Er ist gefäßlos (bradytroph)",
+     "correct": true
+    },
+    {
+     "text": "Er enthält keine Zellen"
+    },
+    {
+     "text": "Er besteht aus Knochen"
+    },
+    {
+     "text": "Er wird nicht von Synovia erreicht"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Arthrose“"
+  },
+  {
+   "id": "a1j-arthrose-symptome",
+   "type": "multiple",
+   "question": "Welche Symptome und Folgen hat die Arthrose im Verlauf?",
+   "options": [
+    {
+     "text": "Anfangs symptomlos",
+     "correct": true
+    },
+    {
+     "text": "Später entzündliche Reaktionen und Schmerz",
+     "correct": true
+    },
+    {
+     "text": "Gelenkinstabilität und eingeschränkte Belastbarkeit",
+     "correct": true
+    },
+    {
+     "text": "Muskelverkürzung und Einsteifung",
+     "correct": true
+    },
+    {
+     "text": "Im Verlauf kann auch der subchondrale Knochen betroffen sein",
+     "correct": true
+    },
+    {
+     "text": "Vollständige Regeneration des Knorpels nach Schonung"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Arthrose“"
+  },
+  {
+   "id": "a1j-arthrose-therapie",
+   "type": "matching",
+   "question": "Ordne die im Skript genannten Therapien zu.",
+   "pairs": [
+    {
+     "left": "Arthrodese",
+     "right": "Operative Versteifung des Gelenks"
+    },
+    {
+     "left": "Endoprothese",
+     "right": "Künstlicher Gelenkersatz"
+    },
+    {
+     "left": "Reposition",
+     "right": "Einrenken nach einer Luxation"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Arthrose; Luxation“"
+  },
+  {
+   "id": "a1j-luxation-def",
+   "type": "single",
+   "question": "Was ist eine **Luxation**?",
+   "options": [
+    {
+     "text": "Der Kontaktverlust der Gelenkflächen („Ausrenken“)",
+     "correct": true
+    },
+    {
+     "text": "Ein Riss des Gelenkknorpels"
+    },
+    {
+     "text": "Eine degenerative Knorpelerkrankung"
+    },
+    {
+     "text": "Eine Entzündung der Bursa"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Luxation“"
+  },
+  {
+   "id": "a1j-luxation-mechanismus",
+   "type": "matching",
+   "question": "Ordne die Mechanismen der Luxation zu.",
+   "pairs": [
+    {
+     "left": "Direkte Krafteinwirkung",
+     "right": "Kraft wirkt auf das Gelenk selbst, mit Bänder- und Gelenkkapselriss"
+    },
+    {
+     "left": "Indirekte Krafteinwirkung",
+     "right": "Der Gelenkkopf wird über den Hebelarm des Knochens aus der Pfanne herausgehebelt"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Luxation“"
+  },
+  {
+   "id": "a1j-schulterluxation",
+   "type": "multiple",
+   "question": "Welche Aussagen zur Schultergelenksluxation treffen zu?",
+   "options": [
+    {
+     "text": "Die Art. humeri ist das beweglichste Gelenk mit geringer Stabilisierung",
+     "correct": true
+    },
+    {
+     "text": "Sie tritt bei Abduktion und Außenrotation auf",
+     "correct": true
+    },
+    {
+     "text": "Folgen sind Bewegungseinschränkung und Schmerzen",
+     "correct": true
+    },
+    {
+     "text": "Therapie ist die Reposition",
+     "correct": true
+    },
+    {
+     "text": "Sie tritt typischerweise bei Adduktion und Innenrotation auf"
+    }
+   ],
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Luxation“"
+  },
+  {
+   "id": "a1j-beweglich-stabil",
+   "type": "single",
+   "question": "Welcher Zusammenhang zwischen Beweglichkeit und Stabilität zeigt sich am Vergleich von Art. humeri und Art. coxae?",
+   "options": [
+    {
+     "text": "Je größer die Beweglichkeit (flache Pfanne), desto geringer die knöcherne Stabilität und desto häufiger die Luxation",
+     "correct": true
+    },
+    {
+     "text": "Je tiefer die Pfanne, desto größer der Bewegungsumfang"
+    },
+    {
+     "text": "Kugelgelenke luxieren grundsätzlich nicht"
+    },
+    {
+     "text": "Stabilität hängt nur von der Kapseldicke ab"
+    }
+   ],
+   "explanation": "Die Art. humeri (Kugelgelenk, flache Cavitas glenoidalis) ist sehr beweglich, aber wenig gesichert. Die Art. coxae (Nussgelenk) ist stabil, aber weniger beweglich.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Luxation; Diarthrosen: dreiachsige Gelenke“"
+  }
+ ]
+}
