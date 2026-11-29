@@ -4002,37 +4002,6 @@
    "source": "Skript ANG 3 – Obere Extremität"
   },
   {
-   "id": "msk-ort-coracoideus",
-   "type": "multiple",
-   "question": "Welche Muskeln sind am **Proc. coracoideus** befestigt?",
-   "options": [
-    {
-     "text": "M. pectoralis minor (Ansatz)",
-     "correct": true
-    },
-    {
-     "text": "M. coracobrachialis (Ursprung)",
-     "correct": true
-    },
-    {
-     "text": "M. biceps brachii, Caput breve (Ursprung)",
-     "correct": true
-    },
-    {
-     "text": "M. biceps brachii, Caput longum",
-     "explain": "Tuberculum supraglenoidale."
-    },
-    {
-     "text": "M. subscapularis",
-     "explain": "Er zieht unter dem Proc. coracoideus zum Tuberculum minus."
-    },
-    {
-     "text": "M. deltoideus, Pars clavicularis"
-    }
-   ],
-   "source": "Skript ANG 3 – Obere Extremität"
-  },
-  {
    "id": "msk-humerus-proximal",
    "type": "matching",
    "question": "Ordne den Ansatzstellen am proximalen Humerus ihre Muskeln zu.",

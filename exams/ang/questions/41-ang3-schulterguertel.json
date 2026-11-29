@@ -1421,33 +1421,6 @@
    "source": "Skript ANG 3 – Obere Extremität, Folie 28"
   },
   {
-   "id": "a3g-pectoralis-minor-funktion",
-   "type": "multiple",
-   "question": "Welche Funktionen hat der M. pectoralis minor?",
-   "options": [
-    {
-     "text": "Senken der Scapula (der Angulus inferior wandert nach dorsomedial)",
-     "correct": true
-    },
-    {
-     "text": "Rückführung des elevierten Arms",
-     "correct": true
-    },
-    {
-     "text": "Bei fixiertem Schultergürtel: Heben der Costae (Hilfsmuskel der Inspiration)",
-     "correct": true
-    },
-    {
-     "text": "Adduktion und Innenrotation des Humerus",
-     "explain": "Er setzt an der Scapula an und wirkt nicht direkt auf den Humerus."
-    },
-    {
-     "text": "Elevation der Scapula"
-    }
-   ],
-   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
-  },
-  {
    "id": "a3g-pectoralis-minor-innervation",
    "type": "single",
    "question": "Wodurch wird der M. pectoralis minor innerviert?",
@@ -1625,55 +1598,6 @@
     }
    ],
    "image": "images/schema-serratus.jpg",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
-  },
-  {
-   "id": "a3g-serratus-funktion",
-   "type": "multiple",
-   "question": "Welche Funktionen hat der M. serratus anterior?",
-   "options": [
-    {
-     "text": "Verschiebung der Scapula nach ventrolateral",
-     "correct": true
-    },
-    {
-     "text": "Pars inferior und Pars superior: Drehung der Scapula und Schwenken des Angulus inferior (Elevation des Arms)",
-     "correct": true
-    },
-    {
-     "text": "Bei fixiertem Schultergürtel: Heben der Costae (Hilfsmuskel der Inspiration)",
-     "correct": true
-    },
-    {
-     "text": "Retraktion der Scapula",
-     "explain": "Das leisten Pars transversa des M. trapezius und Mm. rhomboidei."
-    },
-    {
-     "text": "Innenrotation in der Art. humeri"
-    }
-   ],
-   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
-  },
-  {
-   "id": "a3g-serratus-innervation",
-   "type": "single",
-   "question": "Wodurch wird der M. serratus anterior innerviert?",
-   "options": [
-    {
-     "text": "N. thoracicus longus",
-     "correct": true
-    },
-    {
-     "text": "N. thoracodorsalis",
-     "explain": "Er innerviert den M. latissimus dorsi."
-    },
-    {
-     "text": "Nn. pectorales medialis et lateralis"
-    },
-    {
-     "text": "N. dorsalis scapulae"
-    }
-   ],
    "source": "Skript ANG 3 – Obere Extremität, Folie 28"
   },
   {

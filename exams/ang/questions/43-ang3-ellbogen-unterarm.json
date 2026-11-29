@@ -1,5 +1,5 @@
 {
- "chapter": "ANG 3 – Art. cubiti und Knochenverbindungen des Unterarms",
+ "chapter": "ANG 3 – Art. cubiti und Knochenverbindungen des Antebrachium",
  "source": "Skript ANG 3 – Obere Extremität",
  "questions": [
   {
@@ -1398,7 +1398,7 @@
   {
    "id": "a3e-drehung-prinzip",
    "type": "single",
-   "question": "Was geschieht bei den Umwendbewegungen des Unterarms?",
+   "question": "Was geschieht bei den Umwendbewegungen des Antebrachium?",
    "options": [
     {
      "text": "Das distale Radiusende bewegt sich um das distale Ende der Ulna",
@@ -1411,28 +1411,28 @@
      "text": "Radius und Ulna drehen sich gemeinsam um den Humerus"
     },
     {
-     "text": "Die Hand dreht sich in der Art. radiocarpalis um den Unterarm"
+     "text": "Die Hand dreht sich in der Art. radiocarpalis um das Antebrachium"
     }
    ],
-   "explanation": "Dadurch wird die Handfläche von ventral nach dorsal und umgekehrt verlagert. Die Ulna bleibt über die Art. humeroulnaris fest am Humerus geführt.",
+   "explanation": "Dadurch wird die Palma manus von ventral nach dorsal und umgekehrt verlagert. Die Ulna bleibt über die Art. humeroulnaris fest am Humerus geführt.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 52"
   },
   {
    "id": "a3e-stellungen",
    "type": "matching",
-   "question": "Ordne den Stellungen des Unterarms die Lage von Radius und Handfläche zu.",
+   "question": "Ordne den Stellungen des Antebrachium die Lage von Radius und Palma manus zu.",
    "pairs": [
     {
      "left": "Semipronationsstellung",
-     "right": "Handfläche schaut nach medial, Radius liegt ventral der Ulna"
+     "right": "Palma manus schaut nach medial, Radius liegt ventral der Ulna"
     },
     {
      "left": "Pronationsstellung",
-     "right": "Handfläche schaut nach dorsal, Radius überkreuzt ventral die Ulna"
+     "right": "Palma manus schaut nach dorsal, Radius überkreuzt ventral die Ulna"
     },
     {
      "left": "Supinationsstellung",
-     "right": "Handfläche schaut nach ventral, Radius liegt lateral der Ulna"
+     "right": "Palma manus schaut nach ventral, Radius liegt lateral der Ulna"
     }
    ],
    "source": "Skript ANG 3 – Obere Extremität, Folie 52"
@@ -1440,7 +1440,7 @@
   {
    "id": "a3e-neutral-null",
    "type": "single",
-   "question": "Welche Stellung des Unterarms ist die Neutral-Null-Stellung (0°)?",
+   "question": "Welche Stellung des Antebrachium ist die Neutral-Null-Stellung (0°)?",
    "options": [
     {
      "text": "Semipronationsstellung",
@@ -1462,7 +1462,7 @@
   {
    "id": "a3e-normalposition",
    "type": "single",
-   "question": "In welcher Stellung befindet sich der Unterarm in der anatomischen Normalposition?",
+   "question": "In welcher Stellung befindet sich das Antebrachium in der anatomischen Normalposition?",
    "options": [
     {
      "text": "Supinationsstellung",
@@ -1500,7 +1500,7 @@
   {
    "id": "a3e-merkspruch",
    "type": "matching",
-   "question": "In welcher Stellung des Unterarms führt man die Tätigkeit aus?",
+   "question": "In welcher Stellung des Antebrachium führt man die Tätigkeit aus?",
    "pairs": [
     {
      "left": "Brot schneiden",
@@ -1519,7 +1519,7 @@
   {
    "id": "a3e-bild-drehung",
    "type": "matching",
-   "question": "Welche Stellung des Unterarms zeigt die jeweilige Teilabbildung?",
+   "question": "Welche Stellung des Antebrachium zeigt die jeweilige Teilabbildung?",
    "pairs": [
     {
      "left": "a",
@@ -1561,7 +1561,7 @@
   {
    "id": "a3e-funktionelle-einheit",
    "type": "multiple",
-   "question": "Welche Verbindungen ermöglichen als funktionelle Einheit die Umwendbewegungen des Unterarms?",
+   "question": "Welche Verbindungen ermöglichen als funktionelle Einheit die Umwendbewegungen des Antebrachium?",
    "options": [
     {
      "text": "Syndesmosis radioulnaris",
@@ -1587,7 +1587,7 @@
   {
    "id": "a3e-bild-drehung-strukturen",
    "type": "image",
-   "question": "Unterarm in Supinationsstellung: Benenne die markierten Strukturen.",
+   "question": "Antebrachium in Supinationsstellung: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -1687,11 +1687,11 @@
    "question": "Welche Funktionen hat die Membrana interossea antebrachii?",
    "options": [
     {
-     "text": "Sie verbindet und stabilisiert die Unterarmknochen",
+     "text": "Sie verbindet und stabilisiert die Ossa antebrachii",
      "correct": true
     },
     {
-     "text": "Sie dient als Ursprungsfläche von Unterarmmuskeln",
+     "text": "Sie dient als Ursprungsfläche von Muskeln des Antebrachium",
      "correct": true
     },
     {
@@ -1701,7 +1701,7 @@
      "text": "Sie umschließt als Ring das Caput radii"
     }
    ],
-   "explanation": "Zusammen mit der Fascia antebrachii grenzt sie außerdem die Muskellogen des Unterarms ab.",
+   "explanation": "Zusammen mit der Fascia antebrachii grenzt sie außerdem die Muskellogen des Antebrachium ab.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 53"
   },
   {
@@ -1738,7 +1738,7 @@
      "text": "Sie verlaufen parallel"
     },
     {
-     "text": "Sie verlaufen senkrecht zur Längsachse des Unterarms"
+     "text": "Sie verlaufen senkrecht zur Längsachse des Antebrachium"
     },
     {
      "text": "Sie bilden einen Ring um den Radius"
@@ -1756,7 +1756,7 @@
      "correct": true
     },
     {
-     "text": "Sie verhindert die Parallelverschiebung der Unterarmknochen",
+     "text": "Sie verhindert die Parallelverschiebung der Ossa antebrachii",
      "correct": true
     },
     {
@@ -1846,7 +1846,7 @@
     }
    ],
    "image": "images/unterarm-proniert.jpg",
-   "explanation": "Die Achse läuft schräg durch den Unterarm: proximal durch das Radiusköpfchen, distal durch das Ulnaende. Deshalb dreht sich proximal das Radiusköpfchen auf der Stelle, distal schwenkt der Radius um die Ulna.",
+   "explanation": "Die Achse läuft schräg durch das Antebrachium: proximal durch das Radiusköpfchen, distal durch das Ulnaende. Deshalb dreht sich proximal das Radiusköpfchen auf der Stelle, distal schwenkt der Radius um die Ulna.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 55"
   },
   {
@@ -1897,7 +1897,7 @@
    "question": "Welche Aufgabe hat der trianguläre fibrokartilaginäre Komplex?",
    "options": [
     {
-     "text": "Stabilisierung und Sicherung der Unterarmknochen am distalen Ende",
+     "text": "Stabilisierung und Sicherung der Ossa antebrachii am distalen Ende",
      "correct": true
     },
     {
@@ -2035,7 +2035,7 @@
   {
    "id": "a3e-bild-supiniert-1",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Supination von ventral: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2079,7 +2079,7 @@
   {
    "id": "a3e-bild-supiniert-2",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Supination von ventral: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2123,7 +2123,7 @@
   {
    "id": "a3e-bild-supiniert-3",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Supination von ventral: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2167,7 +2167,7 @@
   {
    "id": "a3e-bild-supiniert-4",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Supination von ventral: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Supination von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2211,7 +2211,7 @@
   {
    "id": "a3e-bild-proniert-1",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Pronation: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2255,7 +2255,7 @@
   {
    "id": "a3e-bild-proniert-2",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Pronation: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2299,7 +2299,7 @@
   {
    "id": "a3e-bild-proniert-3",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Pronation: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2343,7 +2343,7 @@
   {
    "id": "a3e-bild-proniert-4",
    "type": "image",
-   "question": "Knochen und Bandverbindungen des rechten Unterarms in Pronation: Benenne die markierten Strukturen.",
+   "question": "Knochen und Bandverbindungen des rechten Antebrachium in Pronation: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,

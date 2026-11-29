@@ -43,7 +43,7 @@
     },
     {
      "text": "M. brachioradialis",
-     "explain": "Er ist ein radialer Unterarmmuskel, unterstützt aber die Flexion in der Art. cubiti."
+     "explain": "Er ist ein radialer Muskel des Antebrachium, unterstützt aber die Flexion in der Art. cubiti."
     }
    ],
    "source": "Skript ANG 3 – Obere Extremität, Folie 45"
@@ -88,12 +88,12 @@
      "correct": true
     },
     {
-     "text": "Bei Bewegungen in der Art. cubiti wird sie von Unterarmmuskeln unterstützt, vor allem vom M. brachioradialis",
+     "text": "Bei Bewegungen in der Art. cubiti wird sie von Muskeln des Antebrachium unterstützt, vor allem vom M. brachioradialis",
      "correct": true
     },
     {
      "text": "Sie wirkt ausschließlich in der Art. cubiti",
-     "explain": "Die an der Scapula entspringenden Köpfe (M. biceps brachii, Caput longum des M. triceps brachii) überspannen auch die Art. humeri."
+     "explain": "Die an der Scapula entspringenden Capita (M. biceps brachii, Caput longum des M. triceps brachii) überspannen auch die Art. humeri."
     },
     {
      "text": "Sie wird von den Muskeln der Rotatorenmanschette in der Art. cubiti unterstützt"
@@ -107,7 +107,7 @@
    "question": "Welche Aussagen zur **Fascia brachii** treffen zu?",
    "options": [
     {
-     "text": "Sie ist eine derbe Körperfaszie, die die Oberarmmuskulatur umgibt",
+     "text": "Sie ist eine derbe Körperfaszie, die die Muskulatur des Brachium umgibt",
      "correct": true
     },
     {
@@ -304,7 +304,7 @@
   {
    "id": "a3m-biceps-urspruenge",
    "type": "matching",
-   "question": "Ordne den Köpfen des **M. biceps brachii** ihren Ursprung zu.",
+   "question": "Ordne den Capita des **M. biceps brachii** ihren Ursprung zu.",
    "pairs": [
     {
      "left": "Caput longum",
@@ -367,7 +367,7 @@
      "text": "Das Septum zwischen Flexoren- und Extensorenloge"
     },
     {
-     "text": "Die gemeinsame Ursprungssehne der Unterarmflexoren am Epicondylus medialis"
+     "text": "Die gemeinsame Ursprungssehne der Flexoren des Antebrachium am Epicondylus medialis"
     }
    ],
    "image": "images/unterarm-ventral.jpg",
@@ -437,7 +437,7 @@
   {
    "id": "a3m-biceps-koepfe-humeri",
    "type": "matching",
-   "question": "Die beiden Köpfe des M. biceps brachii wirken in der Frontalebene der Art. humeri gegensinnig. Ordne zu.",
+   "question": "Die beiden Capita des M. biceps brachii wirken in der Frontalebene der Art. humeri gegensinnig. Ordne zu.",
    "pairs": [
     {
      "left": "Caput longum",
@@ -490,7 +490,7 @@
      "text": "Nur über die Art. cubiti"
     },
     {
-     "text": "Nur über die Art. humeri und die Art. cubiti, nicht auf die Unterarmdrehung"
+     "text": "Nur über die Art. humeri und die Art. cubiti, nicht auf die Drehung des Antebrachium"
     },
     {
      "text": "Über die Art. cubiti und die Art. radiocarpalis"
@@ -538,7 +538,7 @@
      "explain": "Das gilt für den M. brachialis."
     },
     {
-     "text": "In maximaler Pronation bei gestrecktem Ellenbogen"
+     "text": "In maximaler Pronation bei extendierter Art. cubiti"
     }
    ],
    "image": "images/biceps-supination.jpg",
@@ -551,21 +551,21 @@
    "question": "Wann ist die Supinationswirkung des M. biceps brachii am stärksten?",
    "options": [
     {
-     "text": "Bei gebeugtem Ellenbogen",
+     "text": "Bei flektierter Art. cubiti",
      "correct": true
     },
     {
-     "text": "Bei gestrecktem Ellenbogen"
+     "text": "Bei extendierter Art. cubiti"
     },
     {
      "text": "Bei retrovertiertem Arm"
     },
     {
-     "text": "Sie ist unabhängig von der Ellenbogenstellung"
+     "text": "Sie ist unabhängig von der Stellung der Art. cubiti"
     }
    ],
    "image": "images/biceps-supination.jpg",
-   "explanation": "Bei gebeugtem Ellenbogen zieht die Sehne etwa im rechten Winkel zur Pro-/Supinationsachse und kann den Radius am besten zurückdrehen. Deshalb werden Schrauben mit gebeugtem Ellenbogen festgezogen.",
+   "explanation": "Bei flektierter Art. cubiti zieht die Sehne etwa im rechten Winkel zur Pro-/Supinationsachse und kann den Radius am besten zurückdrehen. Deshalb werden Schrauben mit flektierter Art. cubiti festgezogen.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 47"
   },
   {
@@ -594,7 +594,7 @@
   {
    "id": "a3m-biceps-bild-teile",
    "type": "matching",
-   "question": "Die Abbildung zeigt die Wirkung des M. biceps brachii auf die Unterarmdrehung. Ordne die Teilbilder zu.",
+   "question": "Die Abbildung zeigt die Wirkung des M. biceps brachii auf die Drehung des Antebrachium. Ordne die Teilbilder zu.",
    "pairs": [
     {
      "left": "b",
@@ -896,7 +896,7 @@
     },
     {
      "left": "M. brachialis",
-     "right": "Ansatz an der Ulna, flektiert nur, unabhängig von der Unterarmstellung"
+     "right": "Ansatz an der Ulna, flektiert nur, unabhängig von der Stellung des Antebrachium"
     }
    ],
    "distractors": [
@@ -1001,7 +1001,7 @@
   {
    "id": "a3m-coracobrachialis-cubiti",
    "type": "single",
-   "question": "Der M. coracobrachialis liegt am Brachium und wird deshalb manchmal als Oberarmmuskel bezeichnet. Welche Wirkung hat er auf die Art. cubiti?",
+   "question": "Der M. coracobrachialis liegt am Brachium und wird deshalb manchmal zu den Muskeln des Brachium gezählt. Welche Wirkung hat er auf die Art. cubiti?",
    "options": [
     {
      "text": "Keine, er setzt medial an der Mitte des Humerus an und überspannt die Art. cubiti nicht",
@@ -1104,7 +1104,7 @@
   {
    "id": "a3m-triceps-urspruenge",
    "type": "matching",
-   "question": "Ordne den Köpfen des **M. triceps brachii** ihren Ursprung zu.",
+   "question": "Ordne den Capita des **M. triceps brachii** ihren Ursprung zu.",
    "pairs": [
     {
      "left": "Caput longum",
@@ -1129,7 +1129,7 @@
   {
    "id": "a3m-triceps-longum",
    "type": "single",
-   "question": "Welcher Kopf des M. triceps brachii entspringt an der Scapula und ist deshalb zweigelenkig?",
+   "question": "Welches Caput des M. triceps brachii entspringt an der Scapula und ist deshalb zweigelenkig?",
    "options": [
     {
      "text": "Caput longum",
@@ -1142,7 +1142,7 @@
      "text": "Caput mediale"
     },
     {
-     "text": "Alle drei Köpfe"
+     "text": "Alle drei Capita"
     }
    ],
    "explanation": "Nur das Caput longum (Tuberculum infraglenoidale) überspannt neben der Art. cubiti auch die Art. humeri.",
@@ -1202,7 +1202,7 @@
      "correct": true
     },
     {
-     "text": "Fixierung des Ellenbogengelenks bei Feinbewegungen der Hand",
+     "text": "Fixierung der Art. cubiti bei Feinbewegungen der Hand",
      "correct": true
     },
     {
@@ -1238,7 +1238,7 @@
      "text": "Caput mediale: Anteversion"
     },
     {
-     "text": "Alle drei Köpfe: Retroversion"
+     "text": "Alle drei Capita: Retroversion"
     }
    ],
    "source": "Skript ANG 3 – Obere Extremität, Folie 48"
@@ -1268,10 +1268,10 @@
   {
    "id": "a3m-triceps-feinbewegung",
    "type": "single",
-   "question": "Warum ist der M. triceps brachii auch beim Schreiben aktiv, obwohl der Ellenbogen dabei nicht gestreckt wird?",
+   "question": "Warum ist der M. triceps brachii auch beim Schreiben aktiv, obwohl die Art. cubiti dabei nicht extendiert wird?",
    "options": [
     {
-     "text": "Er fixiert das Ellenbogengelenk bei Feinbewegungen der Hand",
+     "text": "Er fixiert die Art. cubiti bei Feinbewegungen der Hand",
      "correct": true
     },
     {
@@ -1289,7 +1289,7 @@
   {
    "id": "a3m-supra-infra",
    "type": "matching",
-   "question": "Zwei Höcker an der Cavitas glenoidalis dienen langen Köpfen als Ursprung. Ordne zu.",
+   "question": "Zwei Höcker an der Cavitas glenoidalis dienen den Capita longa zweier Muskeln als Ursprung. Ordne zu.",
    "pairs": [
     {
      "left": "Tuberculum supraglenoidale",
@@ -1980,7 +1980,7 @@
   {
    "id": "a3m-ua-einteilung",
    "type": "single",
-   "question": "Wie gliedert das Skript die Unterarmmuskulatur?",
+   "question": "Wie gliedert das Skript die Muskulatur des Antebrachium?",
    "options": [
     {
      "text": "In dorsale Muskeln (Extensoren), ventrale Muskeln (Flexoren) und radiale Muskeln",
@@ -2112,7 +2112,7 @@
      "text": "Er flektiert nicht, er streckt"
     }
    ],
-   "explanation": "Die Semipronationsstellung ist die Mittelstellung zwischen Pronation und Supination, bei gebeugtem Ellenbogen zeigt der Daumen dann nach oben.",
+   "explanation": "Die Semipronationsstellung ist die Mittelstellung zwischen Pronation und Supination, bei flektierter Art. cubiti zeigt der Daumen dann nach oben.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 50"
   },
   {
@@ -2207,7 +2207,7 @@
    "question": "Welche Gelenke überspannt der M. brachioradialis?",
    "options": [
     {
-     "text": "Die Art. cubiti und die Radioulnargelenke, aber nicht das Handgelenk",
+     "text": "Die Art. cubiti und die Radioulnargelenke, aber nicht die Art. radiocarpalis",
      "correct": true
     },
     {
@@ -2220,7 +2220,7 @@
      "text": "Nur die Art. radioulnaris distalis"
     }
    ],
-   "explanation": "Ursprung am distalen Humerus, Ansatz am Proc. styloideus radii, also noch proximal des Handgelenks.",
+   "explanation": "Ursprung am distalen Humerus, Ansatz am Proc. styloideus radii, also noch proximal der Art. radiocarpalis.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 50"
   },
   {
@@ -2238,7 +2238,7 @@
   {
    "id": "a3m-bild-unterarm-ventral-1",
    "type": "image",
-   "question": "Rechter Unterarm von ventral: Benenne die markierten Strukturen.",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2282,7 +2282,7 @@
   {
    "id": "a3m-bild-unterarm-ventral-2",
    "type": "image",
-   "question": "Rechter Unterarm von ventral: Benenne die markierten Strukturen.",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2326,7 +2326,7 @@
   {
    "id": "a3m-bild-unterarm-ventral-3",
    "type": "image",
-   "question": "Rechter Unterarm von ventral: Benenne die markierten Strukturen.",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2370,7 +2370,7 @@
   {
    "id": "a3m-bild-unterarm-ventral-4",
    "type": "image",
-   "question": "Rechter Unterarm von ventral: Benenne die markierten Strukturen.",
+   "question": "Rechtes Antebrachium von ventral: Benenne die markierten Strukturen.",
    "labels": [
     {
      "n": 1,
@@ -2625,7 +2625,7 @@
   {
    "id": "a3m-pro-sup-zuordnung",
    "type": "matching",
-   "question": "Ordne die Muskeln ihrer Wirkung auf die Unterarmdrehung zu.",
+   "question": "Ordne die Muskeln ihrer Wirkung auf die Drehung des Antebrachium zu.",
    "pairs": [
     {
      "left": "M. pronator quadratus",
@@ -2649,7 +2649,7 @@
   {
    "id": "a3m-bild-pro-sup",
    "type": "image",
-   "question": "Pronatoren und Supinatoren am rechten Unterarm in Pronation und Supination: Benenne die markierten Muskeln.",
+   "question": "Pronatoren und Supinatoren am rechten Antebrachium in Pronation und Supination: Benenne die markierten Muskeln.",
    "labels": [
     {
      "n": 1,
@@ -2890,10 +2890,10 @@
      "text": "Extension, weil der M. anconeus ausfällt"
     },
     {
-     "text": "Keine, die Unterarmdrehung ist unabhängig vom N. musculocutaneus"
+     "text": "Keine, die Drehung des Antebrachium ist unabhängig vom N. musculocutaneus"
     }
    ],
-   "explanation": "Der M. supinator bleibt erhalten, der M. biceps brachii als kräftiger Supinator bei gebeugtem Ellenbogen fehlt aber.",
+   "explanation": "Der M. supinator bleibt erhalten, der M. biceps brachii als kräftiger Supinator bei flektierter Art. cubiti fehlt aber.",
    "source": "Skript ANG 3 – Obere Extremität, Folien 46 und 57"
   },
   {
@@ -2946,20 +2946,20 @@
    "question": "Mit welcher Armhaltung lässt sich eine Schraube mit der rechten Hand am kräftigsten festdrehen (Supination), und welcher Muskel leistet dabei die Hauptarbeit?",
    "options": [
     {
-     "text": "Mit gebeugtem Ellenbogen, M. biceps brachii",
+     "text": "Mit flektierter Art. cubiti, M. biceps brachii",
      "correct": true
     },
     {
-     "text": "Mit gestrecktem Ellenbogen, M. biceps brachii"
+     "text": "Mit extendierter Art. cubiti, M. biceps brachii"
     },
     {
-     "text": "Mit gebeugtem Ellenbogen, M. brachialis"
+     "text": "Mit flektierter Art. cubiti, M. brachialis"
     },
     {
-     "text": "Mit gestrecktem Ellenbogen, M. pronator teres"
+     "text": "Mit extendierter Art. cubiti, M. pronator teres"
     }
    ],
-   "explanation": "Die Supinationswirkung des M. biceps brachii ist bei gebeugtem Ellenbogen am stärksten.",
+   "explanation": "Die Supinationswirkung des M. biceps brachii ist bei flektierter Art. cubiti am stärksten.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 47"
   },
   {
@@ -2978,7 +2978,7 @@
      "text": "Der Griff spielt keine Rolle"
     },
     {
-     "text": "Im Obergriff mit gestrecktem Ellenbogen"
+     "text": "Im Obergriff mit extendierter Art. cubiti"
     }
    ],
    "explanation": "Die Flexionswirkung des M. biceps brachii ist in Supination stärker als in Pronation. Der M. brachialis beugt dagegen in jeder Stellung gleich.",

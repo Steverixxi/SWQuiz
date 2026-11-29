@@ -913,27 +913,6 @@
    "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
   },
   {
-   "id": "a2l-n-intercostalis-def",
-   "type": "single",
-   "question": "Was sind die Nn. intercostales?",
-   "options": [
-    {
-     "text": "Die thorakalen Rr. ventrales der Nn. spinales",
-     "correct": true
-    },
-    {
-     "text": "Die thorakalen Rr. dorsales der Nn. spinales"
-    },
-    {
-     "text": "Äste des Plexus brachialis"
-    },
-    {
-     "text": "Äste des Truncus sympathicus"
-    }
-   ],
-   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 100"
-  },
-  {
    "id": "a2l-bild-icr-block-1",
    "type": "image",
    "question": "Interkostalraum mit Punktionsnadel: Benenne die markierten Strukturen.",

@@ -63,7 +63,7 @@
      "text": "Zwischen M. scalenus anterior und M. scalenus medius"
     }
    ],
-   "explanation": "Durch diese Öffnung treten die Leitungsbahnen vom Hals und Rumpf in die Achselhöhle ein (zervikoaxilläre Straße).",
+   "explanation": "Durch diese Öffnung treten die Leitungsbahnen vom Hals und Rumpf in die Fossa axillaris ein (zervikoaxilläre Straße).",
    "source": "Skript ANG 3 – Obere Extremität, Folie 59"
   },
   {
@@ -224,7 +224,7 @@
   {
    "id": "a3t-plicae",
    "type": "matching",
-   "question": "Ordne die Achselfalten ihrem Muskel zu.",
+   "question": "Ordne die Plicae axillares ihrem Muskel zu.",
    "pairs": [
     {
      "left": "Plica axillaris anterior",
@@ -277,10 +277,10 @@
      "text": "Weil der M. deltoideus die laterale Wand vollständig bildet"
     },
     {
-     "text": "Weil die Clavicula die Achselhöhle lateral verschließt"
+     "text": "Weil die Clavicula die Fossa axillaris lateral verschließt"
     },
     {
-     "text": "Weil der Thorax lateral in die Achselhöhle vorragt"
+     "text": "Weil der Thorax lateral in die Fossa axillaris vorragt"
     }
    ],
    "image": "images/axilla-querschnitt.jpg",
@@ -662,7 +662,7 @@
     }
    ],
    "image": "images/axilla-querschnitt.jpg",
-   "explanation": "Von dort gibt es Äste nach allen Seiten ab und verlässt die Achselhöhle als axillobrachiale Straße.",
+   "explanation": "Von dort gibt es Äste nach allen Seiten ab und verlässt die Fossa axillaris als axillobrachiale Straße.",
    "source": "Skript ANG 3 – Obere Extremität, Folie 60"
   },
   {
@@ -722,7 +722,7 @@
     },
     {
      "text": "N. radialis",
-     "explain": "Er verlässt die Achselhöhle nach dorsal durch den Trizepsschlitz."
+     "explain": "Er verlässt die Fossa axillaris nach dorsal durch den Trizepsschlitz."
     },
     {
      "text": "N. axillaris",
@@ -1043,7 +1043,7 @@
   {
    "id": "a3t-luecken-grenzen",
    "type": "matching",
-   "question": "Ordne die Durchtrittsstellen der Achselhöhle ihren Grenzen zu.",
+   "question": "Ordne die Durchtrittsstellen der Fossa axillaris ihren Grenzen zu.",
    "pairs": [
     {
      "left": "Trizepsschlitz",
@@ -1064,7 +1064,7 @@
   {
    "id": "a3t-luecken-inhalt",
    "type": "matching",
-   "question": "Ordne die Durchtrittsstellen der Achselhöhle ihrem Inhalt zu.",
+   "question": "Ordne die Durchtrittsstellen der Fossa axillaris ihrem Inhalt zu.",
    "pairs": [
     {
      "left": "Trizepsschlitz",
@@ -1631,10 +1631,10 @@
    "type": "order",
    "question": "Ordne die Stationen des N. ulnaris von proximal nach distal.",
    "items": [
-    "Von der Achselhöhle im Sulcus bicipitalis medialis nach distal",
-    "Im mittleren Oberarmdrittel durch das Septum intermusculare brachii mediale nach dorsal",
+    "Von der Fossa axillaris im Sulcus bicipitalis medialis nach distal",
+    "Im mittleren Drittel des Brachium durch das Septum intermusculare brachii mediale nach dorsal",
     "Unter dem Epicondylus medialis im Sulcus nervi ulnaris",
-    "Zwischen den beiden Köpfen des M. flexor carpi ulnaris nach ventral"
+    "Zwischen den beiden Capita des M. flexor carpi ulnaris nach ventral"
    ],
    "source": "Skript ANG 3 – Obere Extremität, Folie 64"
   },
@@ -1644,14 +1644,14 @@
    "question": "Wo durchstößt der N. ulnaris das Septum intermusculare brachii mediale, und in welche Richtung?",
    "options": [
     {
-     "text": "Im mittleren Oberarmdrittel nach dorsal",
+     "text": "Im mittleren Drittel des Brachium nach dorsal",
      "correct": true
     },
     {
-     "text": "Im proximalen Oberarmdrittel nach ventral"
+     "text": "Im proximalen Drittel des Brachium nach ventral"
     },
     {
-     "text": "Im distalen Oberarmdrittel nach lateral"
+     "text": "Im distalen Drittel des Brachium nach lateral"
     },
     {
      "text": "Er durchstößt das Septum intermusculare brachii laterale nach ventral",
@@ -1716,11 +1716,11 @@
    "question": "Zwischen welchen Strukturen gelangt der N. ulnaris vom Sulcus nervi ulnaris wieder nach ventral?",
    "options": [
     {
-     "text": "Zwischen den beiden Köpfen des M. flexor carpi ulnaris",
+     "text": "Zwischen den beiden Capita des M. flexor carpi ulnaris",
      "correct": true
     },
     {
-     "text": "Zwischen den beiden Köpfen des M. pronator teres"
+     "text": "Zwischen den beiden Capita des M. pronator teres"
     },
     {
      "text": "Zwischen M. brachioradialis und M. brachialis"
@@ -1736,9 +1736,9 @@
    "type": "order",
    "question": "Ordne die Stationen der V. basilica von distal nach proximal.",
    "items": [
-    "Vom Unterarm kommend",
-    "Epifaszial am distalen Oberarm nach proximal",
-    "Durchtritt durch den Hiatus basilicus etwa in der Mitte des Oberarms",
+    "Vom Antebrachium kommend",
+    "Epifaszial am distalen Brachium nach proximal",
+    "Durchtritt durch den Hiatus basilicus etwa in der Mitte des Brachium",
     "Weiter nach proximal zur V. axillaris"
    ],
    "source": "Skript ANG 3 – Obere Extremität, Folie 64"
@@ -1749,7 +1749,7 @@
    "question": "Was ist der **Hiatus basilicus**?",
    "options": [
     {
-     "text": "Die Durchtrittsstelle der V. basilica durch die Fascia brachii etwa in der Mitte des Oberarms",
+     "text": "Die Durchtrittsstelle der V. basilica durch die Fascia brachii etwa in der Mitte des Brachium",
      "correct": true
     },
     {
@@ -1759,7 +1759,7 @@
      "text": "Die Durchtrittsstelle der V. cephalica durch die Fascia clavipectoralis"
     },
     {
-     "text": "Die Lücke zwischen den Köpfen des M. flexor carpi ulnaris"
+     "text": "Die Lücke zwischen den Capita des M. flexor carpi ulnaris"
     }
    ],
    "explanation": "Distal davon liegt die V. basilica epifaszial (auf der Faszie), proximal davon subfaszial im Sulcus bicipitalis medialis.",
@@ -1772,7 +1772,7 @@
    "pairs": [
     {
      "left": "V. basilica",
-     "right": "tritt etwa in der Mitte des Oberarms durch den Hiatus basilicus in die Tiefe"
+     "right": "tritt etwa in der Mitte des Brachium durch den Hiatus basilicus in die Tiefe"
     },
     {
      "left": "V. cephalica",
@@ -2143,7 +2143,7 @@
    "question": "Was ist der **Sulcus bicipitalis lateralis**?",
    "options": [
     {
-     "text": "Eine Weichteilrinne am lateralen Oberarm",
+     "text": "Eine Weichteilrinne am lateralen Brachium",
      "correct": true
     },
     {
@@ -2259,7 +2259,7 @@
    "type": "order",
    "question": "Ordne die Stationen des N. radialis von proximal nach distal.",
    "items": [
-    "Durch den Trizepsschlitz aus der Achselhöhle",
+    "Durch den Trizepsschlitz aus der Fossa axillaris",
     "Im Sulcus nervi radialis um das Corpus humeri (Radialiskanal)",
     "Durchbricht das Septum intermusculare brachii laterale nach ventral",
     "In der Rinne zwischen M. brachioradialis und M. brachialis",
@@ -2444,7 +2444,7 @@
      "text": "Das Lymphknotenpaket der Fossa axillaris"
     }
    ],
-   "explanation": "Über die Anastomosen erreicht das Blut die Ellenbogenregion auf mehreren Wegen (Kollateralkreislauf).",
+   "explanation": "Über die Anastomosen erreicht das Blut die Regio cubitalis auf mehreren Wegen (Kollateralkreislauf).",
    "source": "Skript ANG 3 – Obere Extremität, Folie 65"
   },
   {
@@ -2478,7 +2478,7 @@
    "type": "order",
    "question": "Ordne die Stationen der V. cephalica von distal nach proximal.",
    "items": [
-    "Vom Unterarm kommend",
+    "Vom Antebrachium kommend",
     "Sulcus deltoideopectoralis",
     "Trigonum clavipectorale",
     "Durchbricht die Fascia clavipectoralis",

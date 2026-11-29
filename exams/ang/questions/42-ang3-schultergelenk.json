@@ -3371,29 +3371,6 @@
    "source": "Skript ANG 3 – Obere Extremität, Folie 38"
   },
   {
-   "id": "a3s-pectoralis-major-ansatz",
-   "type": "single",
-   "question": "Wo setzt der M. pectoralis major an?",
-   "options": [
-    {
-     "text": "Crista tuberculi majoris humeri",
-     "correct": true
-    },
-    {
-     "text": "Crista tuberculi minoris humeri",
-     "explain": "Dort setzen M. latissimus dorsi und M. teres major an."
-    },
-    {
-     "text": "Proc. coracoideus",
-     "explain": "Dort setzt der M. pectoralis minor an."
-    },
-    {
-     "text": "Tuberositas deltoidea"
-    }
-   ],
-   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
-  },
-  {
    "id": "a3s-pectoralis-major-verlauf",
    "type": "single",
    "question": "Wie verlaufen die Fasern des M. pectoralis major?",
