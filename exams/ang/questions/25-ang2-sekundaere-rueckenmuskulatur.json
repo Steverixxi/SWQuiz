@@ -1,0 +1,1402 @@
+{
+ "chapter": "ANG 2 – Sekundäre Rückenmuskulatur",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2k-gruppen",
+   "type": "matching",
+   "question": "Ordne die sekundären Rückenmuskeln ihrer Gruppe zu.",
+   "pairs": [
+    {
+     "left": "Spinokostale Muskeln",
+     "right": "M. serratus posterior superior, M. serratus posterior inferior"
+    },
+    {
+     "left": "Spinoskapuläre Muskeln",
+     "right": "M. rhomboideus major, M. rhomboideus minor, M. levator scapulae, M. trapezius"
+    },
+    {
+     "left": "Spinohumerale Muskeln",
+     "right": "M. latissimus dorsi"
+    }
+   ],
+   "explanation": "Die Namen nennen Ursprung und Ziel: von der Wirbelsäule (spino-) zu den Costae, zur Scapula bzw. zum Humerus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 57"
+  },
+  {
+   "id": "a2k-schichten",
+   "type": "matching",
+   "question": "Ordne die sekundären Rückenmuskeln ihrer Schicht zu.",
+   "pairs": [
+    {
+     "left": "Tiefe Schicht",
+     "right": "M. serratus posterior superior und inferior"
+    },
+    {
+     "left": "Mittlere Schicht",
+     "right": "M. rhomboideus major und minor, M. levator scapulae"
+    },
+    {
+     "left": "Oberflächliche Schicht",
+     "right": "M. trapezius, M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 57"
+  },
+  {
+   "id": "a2k-innervation-allgemein",
+   "type": "single",
+   "question": "Wodurch wird die sekundäre Rückenmuskulatur innerviert?",
+   "options": [
+    {
+     "text": "Von Rr. ventrales der Spinalnerven",
+     "correct": true
+    },
+    {
+     "text": "Von Rr. dorsales der Spinalnerven"
+    },
+    {
+     "text": "Ausschließlich von Hirnnerven"
+    },
+    {
+     "text": "Von Rr. meningei"
+    }
+   ],
+   "explanation": "Das unterscheidet sie von der autochthonen Rückenmuskulatur (Rr. dorsales). Der M. trapezius erhält zusätzlich den N. accessorius (XI).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 57"
+  },
+  {
+   "id": "a2k-spinohumeral",
+   "type": "single",
+   "question": "Welcher sekundäre Rückenmuskel ist spinohumeral, zieht also von der Wirbelsäule zum Humerus?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius"
+    },
+    {
+     "text": "M. levator scapulae"
+    },
+    {
+     "text": "M. serratus posterior inferior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 57"
+  },
+  {
+   "id": "a2k-spinoskapulaer",
+   "type": "multiple",
+   "question": "Welche Muskeln sind spinoskapulär?",
+   "options": [
+    {
+     "text": "M. rhomboideus major",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus minor",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. serratus posterior superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 57"
+  },
+  {
+   "id": "a2k-serrati-ursprung",
+   "type": "matching",
+   "question": "Ordne den Mm. serrati posteriores ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. serratus posterior superior",
+     "right": "Procc. spinosi von C 6/7 und Th 1/2"
+    },
+    {
+     "left": "M. serratus posterior inferior",
+     "right": "Procc. spinosi von Th 11/12 und L 1/2, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-serrati-ansatz",
+   "type": "matching",
+   "question": "Ordne den Mm. serrati posteriores ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. serratus posterior superior",
+     "right": "Costae 2 bis 5 auf Höhe des Angulus costae"
+    },
+    {
+     "left": "M. serratus posterior inferior",
+     "right": "Unterrand der Costae 9 bis 12"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-serrati-verlauf",
+   "type": "matching",
+   "question": "Ordne den Faserverlauf zu.",
+   "pairs": [
+    {
+     "left": "M. serratus posterior superior",
+     "right": "schräg nach kaudal-lateral"
+    },
+    {
+     "left": "M. serratus posterior inferior",
+     "right": "schräg nach kranial-lateral"
+    }
+   ],
+   "image": "images/serratus-posterior.jpg",
+   "explanation": "Der obere Muskel kommt von oben an die Costae und hebt sie, der untere kommt von unten und senkt sie.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-serrati-innervation",
+   "type": "matching",
+   "question": "Ordne die Innervation zu.",
+   "pairs": [
+    {
+     "left": "M. serratus posterior superior",
+     "right": "Nn. intercostales Th 1 bis Th 4"
+    },
+    {
+     "left": "M. serratus posterior inferior",
+     "right": "Nn. intercostales Th 9 bis Th 12"
+    }
+   ],
+   "distractors": [
+    "Rr. dorsales nn. spinalium"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-serratus-sup-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. serratus posterior superior?",
+   "options": [
+    {
+     "text": "Hebung der Costae",
+     "correct": true
+    },
+    {
+     "text": "Unterstützung der Inspiration",
+     "correct": true
+    },
+    {
+     "text": "Senkung der Costae"
+    },
+    {
+     "text": "Unterstützung der Exspiration"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-serratus-inf-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. serratus posterior inferior?",
+   "options": [
+    {
+     "text": "Unterstützung der Exspiration durch Rippensenkung",
+     "correct": true
+    },
+    {
+     "text": "Unterstützung der Inspiration durch Fixierung der unteren Costae",
+     "correct": true
+    },
+    {
+     "text": "Hebung der oberen Costae"
+    },
+    {
+     "text": "Retraktion der Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-serratus-inf-inspiration",
+   "type": "single",
+   "question": "Wie kann der M. serratus posterior inferior die **Inspiration** unterstützen, obwohl er die Costae senkt?",
+   "options": [
+    {
+     "text": "Er fixiert die unteren Costae, so entsteht ein stabiles Punctum fixum für das Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Er hebt die oberen Costae über die Fascia thoracolumbalis"
+    },
+    {
+     "text": "Er erweitert die Interkostalräume der oberen Costae"
+    },
+    {
+     "text": "Er zieht das Sternum nach kranial"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-serratus-sup-form",
+   "type": "single",
+   "question": "Wie ist der M. serratus posterior superior gebaut?",
+   "options": [
+    {
+     "text": "Als dünne Muskel-Sehnenplatte",
+     "correct": true
+    },
+    {
+     "text": "Als kräftiger spindelförmiger Muskel"
+    },
+    {
+     "text": "Als zweiköpfiger Muskel"
+    },
+    {
+     "text": "Als ringförmiger Muskel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-img-serrati",
+   "type": "image",
+   "question": "Benenne die Strukturen (tiefe Schicht der sekundären Rückenmuskulatur, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.4,
+     "y": 23.6,
+     "answer": "M. serratus posterior superior"
+    },
+    {
+     "n": 2,
+     "x": 14.1,
+     "y": 42.9,
+     "answer": "Fascia thoracolumbalis"
+    },
+    {
+     "n": 3,
+     "x": 61.1,
+     "y": 67.1,
+     "answer": "M. serratus posterior inferior"
+    }
+   ],
+   "distractors": [
+    "M. latissimus dorsi",
+    "M. rhomboideus major"
+   ],
+   "image": "images/serratus-posterior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 58"
+  },
+  {
+   "id": "a2k-rhomboidei-ursprung",
+   "type": "matching",
+   "question": "Ordne den Mm. rhomboidei ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. rhomboideus major",
+     "right": "Procc. spinosi von Th 1 bis Th 4"
+    },
+    {
+     "left": "M. rhomboideus minor",
+     "right": "Procc. spinosi von C 6/7"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi von C 1 bis C 4"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-rhomboidei-ansatz",
+   "type": "matching",
+   "question": "Ordne den Mm. rhomboidei ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. rhomboideus major",
+     "right": "Margo medialis scapulae unterhalb der Spina scapulae"
+    },
+    {
+     "left": "M. rhomboideus minor",
+     "right": "Margo medialis scapulae oberhalb bzw. auf Höhe der Spina scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-rhomboidei-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen haben die Mm. rhomboidei?",
+   "options": [
+    {
+     "text": "Fixierung der Scapula",
+     "correct": true
+    },
+    {
+     "text": "Ziehen der Scapula nach kranial-medial (Retraktion)",
+     "correct": true
+    },
+    {
+     "text": "Drehen der Scapula (Angulus inferior nach medial)",
+     "correct": true
+    },
+    {
+     "text": "Drehen der Scapula (Angulus inferior nach lateral)"
+    },
+    {
+     "text": "Senken der Scapula"
+    }
+   ],
+   "explanation": "Mit der Drehung des Angulus inferior nach medial wird der elevierte Arm zurückgeführt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-rhomboidei-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern der Mm. rhomboidei?",
+   "options": [
+    {
+     "text": "Schräg nach kaudal-lateral",
+     "correct": true
+    },
+    {
+     "text": "Schräg nach kranial-lateral"
+    },
+    {
+     "text": "Horizontal nach lateral"
+    },
+    {
+     "text": "Senkrecht nach kaudal"
+    }
+   ],
+   "image": "images/rhomboidei-levator.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-levator-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der **M. levator scapulae**?",
+   "options": [
+    {
+     "text": "An den Procc. transversi von C 1 bis C 4",
+     "correct": true
+    },
+    {
+     "text": "An den Procc. spinosi von C 1 bis C 4"
+    },
+    {
+     "text": "An den Procc. spinosi von Th 1 bis Th 4"
+    },
+    {
+     "text": "An der Linea nuchalis superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-levator-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. levator scapulae an?",
+   "options": [
+    {
+     "text": "Am Angulus superior und am Margo medialis der Scapula",
+     "correct": true
+    },
+    {
+     "text": "Am Angulus inferior der Scapula"
+    },
+    {
+     "text": "Am Acromion"
+    },
+    {
+     "text": "An der Spina scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-levator-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. levator scapulae?",
+   "options": [
+    {
+     "text": "Hebt die Scapula nach kranial-medial (Elevation des Schultergürtels)",
+     "correct": true
+    },
+    {
+     "text": "Dreht die Scapula (Angulus inferior nach medial)",
+     "correct": true
+    },
+    {
+     "text": "Neigung des Halses zur ipsilateralen Seite",
+     "correct": true
+    },
+    {
+     "text": "Senkt die Scapula"
+    },
+    {
+     "text": "Dreht die Cavitas glenoidalis nach kranial"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-dorsalis-scapulae",
+   "type": "single",
+   "question": "Welcher Nerv innerviert die Mm. rhomboidei und den M. levator scapulae?",
+   "options": [
+    {
+     "text": "N. dorsalis scapulae",
+     "correct": true
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "N. accessorius"
+    },
+    {
+     "text": "N. suprascapularis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-levator-hals",
+   "type": "single",
+   "question": "Wann neigt der M. levator scapulae den Hals zur ipsilateralen Seite?",
+   "options": [
+    {
+     "text": "Wenn die Scapula fixiert ist (Punctum fixum an der Scapula)",
+     "correct": true
+    },
+    {
+     "text": "Wenn die HWS fixiert ist"
+    },
+    {
+     "text": "Nur bei beidseitiger Kontraktion"
+    },
+    {
+     "text": "Nie, er wirkt nur auf die Scapula"
+    }
+   ],
+   "explanation": "Ist die HWS fixiert, hebt er die Scapula, ist die Scapula fixiert, bewegt er die HWS.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-drehung-medial",
+   "type": "single",
+   "question": "Welche Muskeln drehen die Scapula so, dass der Angulus inferior nach **medial** wandert (Rückführung des elevierten Arms)?",
+   "options": [
+    {
+     "text": "Mm. rhomboidei und M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    },
+    {
+     "text": "M. latissimus dorsi allein"
+    },
+    {
+     "text": "Mm. serrati posteriores"
+    }
+   ],
+   "explanation": "Gegenspieler: Die Pars ascendens des M. trapezius dreht den Angulus inferior nach lateral.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-img-rhomboidei-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (mittlere Schicht der sekundären Rückenmuskulatur, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.5,
+     "y": 9.4,
+     "answer": "Atlas (C I)"
+    },
+    {
+     "n": 2,
+     "x": 49.9,
+     "y": 21.5,
+     "answer": "M. levator scapulae"
+    },
+    {
+     "n": 3,
+     "x": 64.9,
+     "y": 35.6,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 4,
+     "x": 20.1,
+     "y": 45.1,
+     "answer": "Procc. spinosi Th I–IV"
+    },
+    {
+     "n": 5,
+     "x": 19.8,
+     "y": 59.7,
+     "answer": "M. rhomboideus major"
+    }
+   ],
+   "distractors": [
+    "Procc. transversi C I–IV",
+    "Axis (C II)",
+    "M. rhomboideus minor"
+   ],
+   "image": "images/rhomboidei-levator.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-img-rhomboidei-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (mittlere Schicht der sekundären Rückenmuskulatur, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.3,
+     "y": 13.8,
+     "answer": "Procc. transversi C I–IV"
+    },
+    {
+     "n": 2,
+     "x": 49.7,
+     "y": 27.8,
+     "answer": "M. rhomboideus minor"
+    },
+    {
+     "n": 3,
+     "x": 53.9,
+     "y": 35.8,
+     "answer": "Angulus superior"
+    },
+    {
+     "n": 4,
+     "x": 83.2,
+     "y": 46.2,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 5,
+     "x": 83.1,
+     "y": 64.6,
+     "answer": "Scapula, Facies posterior"
+    }
+   ],
+   "distractors": [
+    "Axis (C II)",
+    "M. levator scapulae",
+    "Proc. spinosus C VII (Vertebra prominens)"
+   ],
+   "image": "images/rhomboidei-levator.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-img-rhomboidei-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (mittlere Schicht der sekundären Rückenmuskulatur, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.6,
+     "y": 14.2,
+     "answer": "Axis (C II)"
+    },
+    {
+     "n": 2,
+     "x": 19.8,
+     "y": 34.3,
+     "answer": "Proc. spinosus C VII (Vertebra prominens)"
+    },
+    {
+     "n": 3,
+     "x": 83.2,
+     "y": 41.5,
+     "answer": "Acromion"
+    },
+    {
+     "n": 4,
+     "x": 82.9,
+     "y": 58.9,
+     "answer": "Margo medialis"
+    },
+    {
+     "n": 5,
+     "x": 83.9,
+     "y": 79.0,
+     "answer": "Angulus inferior"
+    }
+   ],
+   "distractors": [
+    "M. levator scapulae",
+    "M. rhomboideus minor",
+    "Clavicula"
+   ],
+   "image": "images/rhomboidei-levator.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 59"
+  },
+  {
+   "id": "a2k-trapezius-teile",
+   "type": "multiple",
+   "question": "Welche Anteile hat der **M. trapezius**?",
+   "options": [
+    {
+     "text": "Pars descendens",
+     "correct": true
+    },
+    {
+     "text": "Pars transversa",
+     "correct": true
+    },
+    {
+     "text": "Pars ascendens",
+     "correct": true
+    },
+    {
+     "text": "Pars clavicularis"
+    },
+    {
+     "text": "Pars scapularis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. trapezius ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "Pars descendens",
+     "right": "Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae Procc. spinosi der HW"
+    },
+    {
+     "left": "Pars transversa",
+     "right": "Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5"
+    },
+    {
+     "left": "Pars ascendens",
+     "right": "Procc. spinosi von Th 5 bis Th 12"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-ansatz",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. trapezius ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "Pars descendens",
+     "right": "laterales Drittel der Clavicula"
+    },
+    {
+     "left": "Pars transversa",
+     "right": "Acromion und Spina scapulae"
+    },
+    {
+     "left": "Pars ascendens",
+     "right": "Spina scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-verlauf",
+   "type": "matching",
+   "question": "Ordne den Faserverlauf zu.",
+   "pairs": [
+    {
+     "left": "Pars descendens",
+     "right": "schräg nach lateral-kaudal"
+    },
+    {
+     "left": "Pars transversa",
+     "right": "horizontal nach lateral"
+    },
+    {
+     "left": "Pars ascendens",
+     "right": "schräg nach lateral-kranial"
+    }
+   ],
+   "image": "images/trapezius.jpg",
+   "explanation": "Die Namen beschreiben die Faserrichtung vom Ursprung zum Ansatz: absteigend, quer, aufsteigend.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-funktion",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. trapezius ihre Wirkung auf die Scapula zu.",
+   "pairs": [
+    {
+     "left": "Pars descendens",
+     "right": "hebt die Scapula nach kranial-lateral (Elevation), dreht die Cavitas glenoidalis nach kranial"
+    },
+    {
+     "left": "Pars transversa",
+     "right": "verlagert die Scapula nach medial (Retraktion)"
+    },
+    {
+     "left": "Pars ascendens",
+     "right": "senkt die Scapula nach kaudal-medial (Depression), dreht den Angulus inferior nach lateral"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-kopf",
+   "type": "multiple",
+   "question": "Welche Kopfbewegungen bewirkt die Pars descendens des M. trapezius?",
+   "options": [
+    {
+     "text": "Extension des Kopfes (beidseitig)",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion (ipsilateral)",
+     "correct": true
+    },
+    {
+     "text": "Rotation (kontralateral)",
+     "correct": true
+    },
+    {
+     "text": "Rotation (ipsilateral)"
+    },
+    {
+     "text": "Flexion des Kopfes"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-gesamt",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. trapezius als Ganzes?",
+   "options": [
+    {
+     "text": "Fixierung der Scapula am Thorax",
+     "correct": true
+    },
+    {
+     "text": "Elevation des Arms (Partes descendens und ascendens)",
+     "correct": true
+    },
+    {
+     "text": "Innenrotation im Schultergelenk"
+    },
+    {
+     "text": "Senkung der Costae"
+    }
+   ],
+   "explanation": "Partes descendens und ascendens drehen die Scapula gemeinsam so, dass die Cavitas glenoidalis nach kranial zeigt. Erst das ermöglicht die Elevation des Arms über die Horizontale.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. trapezius innerviert?",
+   "options": [
+    {
+     "text": "R. externus des N. accessorius (XI) und Äste des Plexus cervicalis",
+     "correct": true
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "Rr. dorsales nn. spinalium"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-clavicula",
+   "type": "single",
+   "question": "Welcher Anteil des M. trapezius setzt an der Clavicula an?",
+   "options": [
+    {
+     "text": "Pars descendens (laterales Drittel der Clavicula)",
+     "correct": true
+    },
+    {
+     "text": "Pars transversa"
+    },
+    {
+     "text": "Pars ascendens"
+    },
+    {
+     "text": "Keiner"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-trapezius-depression",
+   "type": "single",
+   "question": "Welcher Anteil des M. trapezius senkt den Schultergürtel (Depression)?",
+   "options": [
+    {
+     "text": "Pars ascendens",
+     "correct": true
+    },
+    {
+     "text": "Pars descendens"
+    },
+    {
+     "text": "Pars transversa"
+    },
+    {
+     "text": "Alle drei gleichermaßen"
+    }
+   ],
+   "explanation": "Ihre Fasern steigen von Th 5 bis Th 12 zur Spina scapulae auf und ziehen die Scapula deshalb nach kaudal-medial.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-xi-muskeln",
+   "type": "single",
+   "question": "Welche beiden Muskeln werden vom R. externus des N. accessorius (XI) und Ästen des Plexus cervicalis innerviert?",
+   "options": [
+    {
+     "text": "M. trapezius und M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius und M. latissimus dorsi"
+    },
+    {
+     "text": "M. sternocleidomastoideus und Platysma"
+    },
+    {
+     "text": "M. levator scapulae und Mm. rhomboidei"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-img-trapezius-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. trapezius, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.3,
+     "y": 5.7,
+     "answer": "Protuberantia occipitalis externa"
+    },
+    {
+     "n": 2,
+     "x": 25.4,
+     "y": 14.5,
+     "answer": "Lig. nuchae"
+    },
+    {
+     "n": 3,
+     "x": 25.4,
+     "y": 20.9,
+     "answer": "Proc. spinosus C VII (Vertebra prominens)"
+    },
+    {
+     "n": 4,
+     "x": 12.6,
+     "y": 28.3,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 5,
+     "x": 76.0,
+     "y": 69.0,
+     "answer": "M. trapezius, Pars ascendens"
+    }
+   ],
+   "distractors": [
+    "Linea nuchalis superior",
+    "M. trapezius, Pars descendens",
+    "M. trapezius, Pars transversa"
+   ],
+   "image": "images/trapezius.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-img-trapezius-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. trapezius, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.4,
+     "y": 6.2,
+     "answer": "Linea nuchalis superior"
+    },
+    {
+     "n": 2,
+     "x": 62.1,
+     "y": 15.0,
+     "answer": "M. trapezius, Pars descendens"
+    },
+    {
+     "n": 3,
+     "x": 65.1,
+     "y": 26.0,
+     "answer": "M. trapezius, Pars transversa"
+    },
+    {
+     "n": 4,
+     "x": 80.4,
+     "y": 30.7,
+     "answer": "Acromion"
+    },
+    {
+     "n": 5,
+     "x": 62.2,
+     "y": 92.9,
+     "answer": "Proc. spinosus Th XII"
+    }
+   ],
+   "distractors": [
+    "Lig. nuchae",
+    "Proc. spinosus C VII (Vertebra prominens)",
+    "Spina scapulae"
+   ],
+   "image": "images/trapezius.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-latissimus-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des **M. latissimus dorsi** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Pars vertebralis",
+     "right": "Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Facies dorsalis ossis sacri"
+    },
+    {
+     "left": "Pars iliaca",
+     "right": "hinteres Drittel der Crista iliaca"
+    },
+    {
+     "left": "Pars costalis",
+     "right": "Costae 9 bis 12"
+    },
+    {
+     "left": "Pars scapularis",
+     "right": "Angulus inferior scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-latissimus-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. latissimus dorsi an?",
+   "options": [
+    {
+     "text": "An der Crista tuberculi minoris humeri",
+     "correct": true
+    },
+    {
+     "text": "An der Crista tuberculi majoris humeri"
+    },
+    {
+     "text": "Am Tuberculum majus humeri"
+    },
+    {
+     "text": "Am Olecranon"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-latissimus-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Fasern des M. latissimus dorsi?",
+   "options": [
+    {
+     "text": "Fächerförmig zusammen nach lateral, zur hinteren Achselfalte und zur Vorderseite des Humerus",
+     "correct": true
+    },
+    {
+     "text": "Parallel zur Wirbelsäule nach kranial zum Os occipitale"
+    },
+    {
+     "text": "Horizontal zum Margo medialis scapulae"
+    },
+    {
+     "text": "Nach ventral zum Sternum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-latissimus-schulter",
+   "type": "multiple",
+   "question": "Welche Bewegungen bewirkt der M. latissimus dorsi im Schultergelenk?",
+   "options": [
+    {
+     "text": "Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Retroversion (Extension)",
+     "correct": true
+    },
+    {
+     "text": "Außenrotation"
+    },
+    {
+     "text": "Abduktion"
+    },
+    {
+     "text": "Anteversion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-latissimus-atmung",
+   "type": "matching",
+   "question": "Bei fixiertem Arm wirkt der M. latissimus dorsi auf die Costae. Ordne zu.",
+   "pairs": [
+    {
+     "left": "Oberer Teil",
+     "right": "Rippenhebung, Unterstützung bei der Inspiration"
+    },
+    {
+     "left": "Unterer Teil",
+     "right": "Rippensenkung, Unterstützung bei der Exspiration"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-hustenmuskel",
+   "type": "single",
+   "question": "Warum heißt der M. latissimus dorsi auch „Hustenmuskel“?",
+   "options": [
+    {
+     "text": "Sein unterer Teil senkt bei fixiertem Arm die Costae und unterstützt so die forcierte Exspiration",
+     "correct": true
+    },
+    {
+     "text": "Er wird vom N. phrenicus innerviert"
+    },
+    {
+     "text": "Er hebt beim Husten das Diaphragma"
+    },
+    {
+     "text": "Er verschließt beim Husten die Glottis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-latissimus-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. latissimus dorsi innerviert?",
+   "options": [
+    {
+     "text": "N. thoracodorsalis",
+     "correct": true
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "N. thoracicus longus"
+    },
+    {
+     "text": "N. accessorius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-latissimus-achselfalte",
+   "type": "single",
+   "question": "Welcher Muskel bildet die Grundlage der hinteren Achselfalte?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. trapezius"
+    },
+    {
+     "text": "M. serratus posterior superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-latissimus-innenrotation",
+   "type": "single",
+   "question": "Der M. latissimus dorsi kommt vom Rücken und ist trotzdem ein Innenrotator. Warum?",
+   "options": [
+    {
+     "text": "Er zieht um den Humerus herum zu dessen Vorderseite (Crista tuberculi minoris)",
+     "correct": true
+    },
+    {
+     "text": "Er setzt an der Rückseite des Humerus an"
+    },
+    {
+     "text": "Er setzt an der Scapula an und dreht diese"
+    },
+    {
+     "text": "Er wird von einem Hirnnerv innerviert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-img-latissimus-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. latissimus dorsi, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.6,
+     "y": 23.5,
+     "answer": "Scapula"
+    },
+    {
+     "n": 2,
+     "x": 84.0,
+     "y": 27.3,
+     "answer": "Humerus"
+    },
+    {
+     "n": 3,
+     "x": 84.1,
+     "y": 36.3,
+     "answer": "Proc. spinosus Th VII"
+    },
+    {
+     "n": 4,
+     "x": 84.2,
+     "y": 41.9,
+     "answer": "M. latissimus dorsi, Pars vertebralis"
+    },
+    {
+     "n": 5,
+     "x": 24.4,
+     "y": 68.3,
+     "answer": "Ursprungsaponeurose des M. latissimus dorsi"
+    },
+    {
+     "n": 6,
+     "x": 73.8,
+     "y": 70.1,
+     "answer": "Crista iliaca"
+    }
+   ],
+   "distractors": [
+    "Margo lateralis",
+    "M. teres major",
+    "M. latissimus dorsi, Pars scapularis"
+   ],
+   "image": "images/latissimus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-img-latissimus-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. latissimus dorsi, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.1,
+     "y": 23.5,
+     "answer": "Margo lateralis"
+    },
+    {
+     "n": 2,
+     "x": 13.0,
+     "y": 27.1,
+     "answer": "M. teres major"
+    },
+    {
+     "n": 3,
+     "x": 84.0,
+     "y": 30.9,
+     "answer": "M. latissimus dorsi, Pars scapularis"
+    },
+    {
+     "n": 4,
+     "x": 73.9,
+     "y": 64.6,
+     "answer": "M. latissimus dorsi, Pars iliaca"
+    },
+    {
+     "n": 5,
+     "x": 73.9,
+     "y": 79.1,
+     "answer": "Os ilium"
+    },
+    {
+     "n": 6,
+     "x": 73.9,
+     "y": 88.2,
+     "answer": "Os sacrum"
+    }
+   ],
+   "distractors": [
+    "Humerus",
+    "Proc. spinosus Th VII",
+    "M. latissimus dorsi, Pars vertebralis"
+   ],
+   "image": "images/latissimus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-nerven-zuordnung",
+   "type": "matching",
+   "question": "Ordne den sekundären Rückenmuskeln ihren Nerv zu.",
+   "pairs": [
+    {
+     "left": "M. trapezius",
+     "right": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "left": "Mm. rhomboidei und M. levator scapulae",
+     "right": "N. dorsalis scapulae"
+    },
+    {
+     "left": "M. latissimus dorsi",
+     "right": "N. thoracodorsalis"
+    },
+    {
+     "left": "Mm. serrati posteriores",
+     "right": "Nn. intercostales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  },
+  {
+   "id": "a2k-scapula-ansaetze",
+   "type": "matching",
+   "question": "Ordne den Muskeln ihren Ansatz an der Scapula zu.",
+   "pairs": [
+    {
+     "left": "M. levator scapulae",
+     "right": "Angulus superior und Margo medialis"
+    },
+    {
+     "left": "M. rhomboideus major",
+     "right": "Margo medialis unterhalb der Spina scapulae"
+    },
+    {
+     "left": "M. trapezius, Pars ascendens",
+     "right": "Spina scapulae"
+    },
+    {
+     "left": "M. trapezius, Pars transversa",
+     "right": "Acromion und Spina scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-elevation-schulterguertel",
+   "type": "multiple",
+   "question": "Welche Muskeln heben die Scapula (Elevation des Schultergürtels)?",
+   "options": [
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars descendens",
+     "correct": true
+    },
+    {
+     "text": "Mm. rhomboidei (nach kranial-medial)",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-retraktion",
+   "type": "multiple",
+   "question": "Welche Muskeln ziehen die Scapula nach medial (Retraktion)?",
+   "options": [
+    {
+     "text": "M. trapezius, Pars transversa",
+     "correct": true
+    },
+    {
+     "text": "Mm. rhomboidei",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae allein nach lateral"
+    },
+    {
+     "text": "M. serratus posterior inferior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 60"
+  },
+  {
+   "id": "a2k-atemhilfe-ruecken",
+   "type": "multiple",
+   "question": "Welche sekundären Rückenmuskeln können die **Inspiration** unterstützen?",
+   "options": [
+    {
+     "text": "M. serratus posterior superior (Hebung der Costae)",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior (Fixierung der unteren Costae)",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi, oberer Teil (bei fixiertem Arm)",
+     "correct": true
+    },
+    {
+     "text": "Mm. rhomboidei"
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 61"
+  }
+ ]
+}

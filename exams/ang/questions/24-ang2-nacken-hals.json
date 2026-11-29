@@ -1,0 +1,2517 @@
+{
+ "chapter": "ANG 2 – Nacken- und Halsmuskulatur",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2n-subocc-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zu den **Mm. suboccipitales** (kurze Nackenmuskeln)?",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis anterior",
+     "explain": "Er gehört zur prävertebralen Halsmuskulatur."
+    },
+    {
+     "text": "M. rectus capitis lateralis",
+     "explain": "Er gehört zur prävertebralen Halsmuskulatur."
+    },
+    {
+     "text": "M. splenius capitis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-ursprung",
+   "type": "matching",
+   "question": "Ordne den Mm. suboccipitales ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. rectus capitis posterior major",
+     "right": "Proc. spinosus des Axis (zieht zum Os occipitale)"
+    },
+    {
+     "left": "M. rectus capitis posterior minor",
+     "right": "Tuberculum posterius des Atlas"
+    },
+    {
+     "left": "M. obliquus capitis superior",
+     "right": "Proc. transversus des Atlas"
+    },
+    {
+     "left": "M. obliquus capitis inferior",
+     "right": "Proc. spinosus des Axis (zieht zum Atlas)"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-ansatz",
+   "type": "matching",
+   "question": "Ordne den Mm. suboccipitales ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. rectus capitis posterior major",
+     "right": "mittleres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "left": "M. rectus capitis posterior minor",
+     "right": "inneres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "left": "M. obliquus capitis superior",
+     "right": "oberhalb des mittleren Drittels der Linea nuchalis inferior"
+    },
+    {
+     "left": "M. obliquus capitis inferior",
+     "right": "Proc. transversus des Atlas"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-axis",
+   "type": "multiple",
+   "question": "Welche Mm. suboccipitales entspringen am **Proc. spinosus des Axis**?",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor",
+     "explain": "Er entspringt am Tuberculum posterius des Atlas."
+    },
+    {
+     "text": "M. obliquus capitis superior",
+     "explain": "Er entspringt am Proc. transversus des Atlas."
+    }
+   ],
+   "image": "images/schema-suboccipitales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-kein-schaedel",
+   "type": "single",
+   "question": "Welcher der Mm. suboccipitales setzt **nicht** am Os occipitale an?",
+   "options": [
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    }
+   ],
+   "explanation": "Er zieht vom Proc. spinosus des Axis schräg nach kranial-anterolateral zum Proc. transversus des Atlas und überspannt damit nur die Art. atlantoaxialis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-atlas-transversus",
+   "type": "multiple",
+   "question": "Welche Mm. suboccipitales sind am **Proc. transversus des Atlas** befestigt?",
+   "options": [
+    {
+     "text": "M. obliquus capitis superior (Ursprung)",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior (Ansatz)",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-verlauf",
+   "type": "matching",
+   "question": "Ordne den Verlauf zu.",
+   "pairs": [
+    {
+     "left": "M. rectus capitis posterior major",
+     "right": "aufgefächert nach kranial-posterior"
+    },
+    {
+     "left": "M. obliquus capitis inferior",
+     "right": "schräg nach kranial-anterolateral"
+    }
+   ],
+   "distractors": [
+    "horizontal nach medial"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen haben die Mm. suboccipitales?",
+   "options": [
+    {
+     "text": "Feinsteuerung der Bewegung im Kopf-/Halsbereich",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension (beidseitig)",
+     "correct": true
+    },
+    {
+     "text": "Drehen des Kopfes zur ipsilateralen Seite (einseitig)",
+     "correct": true
+    },
+    {
+     "text": "Propriozeption",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion des Kopfes"
+    },
+    {
+     "text": "Drehen des Kopfes zur kontralateralen Seite"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-innervation",
+   "type": "single",
+   "question": "Wodurch werden die Mm. suboccipitales innerviert?",
+   "options": [
+    {
+     "text": "R. dorsalis n. spinalis C 1 (N. suboccipitalis)",
+     "correct": true
+    },
+    {
+     "text": "R. ventralis n. spinalis C 1"
+    },
+    {
+     "text": "N. occipitalis major (C 2)"
+    },
+    {
+     "text": "N. accessorius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-lage",
+   "type": "multiple",
+   "question": "Unter welchen Muskeln liegen die Mm. suboccipitales in der Tiefe?",
+   "options": [
+    {
+     "text": "M. semispinalis capitis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "M. longus capitis"
+    },
+    {
+     "text": "Mm. scaleni"
+    }
+   ],
+   "image": "images/subocc-schichten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-minor-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der M. rectus capitis posterior minor?",
+   "options": [
+    {
+     "text": "Am Tuberculum posterius des Atlas",
+     "correct": true
+    },
+    {
+     "text": "Am Proc. spinosus des Axis"
+    },
+    {
+     "text": "Am Proc. transversus des Atlas"
+    },
+    {
+     "text": "Am Proc. spinosus von C 7"
+    }
+   ],
+   "explanation": "Der Atlas hat keinen Proc. spinosus, an seiner Stelle liegt das Tuberculum posterius.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-subocc-rotation-verstaendnis",
+   "type": "single",
+   "question": "Welcher der Mm. suboccipitales wirkt ausschließlich auf die Art. atlantoaxialis und ist deshalb vor allem ein Dreher?",
+   "options": [
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. rectus capitis posterior major",
+     "explain": "Er zieht vom Axis zum Os occipitale und überspannt beide Kopfgelenke."
+    }
+   ],
+   "explanation": "Ursprung am Axis, Ansatz am Atlas: Er überspannt nur das untere Kopfgelenk, in dem vor allem rotiert wird.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-img-schema-subocc",
+   "type": "image",
+   "question": "Welche Mm. suboccipitales zeigen die Nummern im Schema (Ansicht von dorsal)?",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. rectus capitis posterior major"
+    },
+    {
+     "n": 2,
+     "answer": "M. rectus capitis posterior minor"
+    },
+    {
+     "n": 3,
+     "answer": "M. obliquus capitis superior"
+    },
+    {
+     "n": 4,
+     "answer": "M. obliquus capitis inferior"
+    }
+   ],
+   "distractors": [
+    "M. rectus capitis lateralis",
+    "M. semispinalis capitis"
+   ],
+   "image": "images/schema-suboccipitales.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-tief-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der tiefen Nackenregion (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.4,
+     "y": 4.5,
+     "answer": "M. trapezius"
+    },
+    {
+     "n": 2,
+     "x": 48.6,
+     "y": 12.2,
+     "answer": "Protuberantia occipitalis externa"
+    },
+    {
+     "n": 3,
+     "x": 80.0,
+     "y": 34.8,
+     "answer": "M. obliquus capitis superior"
+    },
+    {
+     "n": 4,
+     "x": 14.1,
+     "y": 47.6,
+     "answer": "M. longissimus capitis"
+    },
+    {
+     "n": 5,
+     "x": 26.4,
+     "y": 63.0,
+     "answer": "M. rectus capitis posterior major"
+    },
+    {
+     "n": 6,
+     "x": 28.7,
+     "y": 79.2,
+     "answer": "Mm. intertransversarii cervicis"
+    }
+   ],
+   "distractors": [
+    "Linea nuchalis superior",
+    "M. rectus capitis posterior minor",
+    "Linea nuchalis inferior"
+   ],
+   "image": "images/subocc-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-tief-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der tiefen Nackenregion (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.1,
+     "y": 4.5,
+     "answer": "Linea nuchalis superior"
+    },
+    {
+     "n": 2,
+     "x": 13.9,
+     "y": 22.8,
+     "answer": "M. semispinalis capitis"
+    },
+    {
+     "n": 3,
+     "x": 14.3,
+     "y": 36.2,
+     "answer": "M. splenius capitis"
+    },
+    {
+     "n": 4,
+     "x": 67.9,
+     "y": 53.2,
+     "answer": "Membrana atlantooccipitalis posterior"
+    },
+    {
+     "n": 5,
+     "x": 26.6,
+     "y": 67.7,
+     "answer": "M. obliquus capitis inferior"
+    },
+    {
+     "n": 6,
+     "x": 65.7,
+     "y": 92.6,
+     "answer": "Proc. transversus C VII"
+    }
+   ],
+   "distractors": [
+    "M. rectus capitis posterior minor",
+    "Linea nuchalis inferior",
+    "Protuberantia occipitalis externa"
+   ],
+   "image": "images/subocc-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-tief-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der tiefen Nackenregion (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.0,
+     "y": 11.9,
+     "answer": "M. rectus capitis posterior minor"
+    },
+    {
+     "n": 2,
+     "x": 80.3,
+     "y": 27.5,
+     "answer": "M. rectus capitis posterior major"
+    },
+    {
+     "n": 3,
+     "x": 14.3,
+     "y": 40.5,
+     "answer": "M. obliquus capitis superior"
+    },
+    {
+     "n": 4,
+     "x": 26.6,
+     "y": 57.3,
+     "answer": "Atlas, Proc. transversus"
+    },
+    {
+     "n": 5,
+     "x": 65.8,
+     "y": 67.8,
+     "answer": "Axis, Proc. spinosus"
+    },
+    {
+     "n": 6,
+     "x": 28.8,
+     "y": 94.7,
+     "answer": "Vertebra prominens (C VII)"
+    }
+   ],
+   "distractors": [
+    "Linea nuchalis inferior",
+    "Protuberantia occipitalis externa",
+    "M. semispinalis capitis"
+   ],
+   "image": "images/subocc-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-tief-4",
+   "type": "image",
+   "question": "Benenne die Strukturen der tiefen Nackenregion (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.5,
+     "y": 11.9,
+     "answer": "Linea nuchalis inferior"
+    },
+    {
+     "n": 2,
+     "x": 13.9,
+     "y": 29.8,
+     "answer": "M. sternocleidomastoideus"
+    },
+    {
+     "n": 3,
+     "x": 78.4,
+     "y": 42.0,
+     "answer": "Proc. mastoideus"
+    },
+    {
+     "n": 4,
+     "x": 67.8,
+     "y": 61.2,
+     "answer": "Arcus posterior atlantis"
+    },
+    {
+     "n": 5,
+     "x": 65.7,
+     "y": 76.6,
+     "answer": "Mm. interspinales cervicis"
+    }
+   ],
+   "distractors": [
+    "Protuberantia occipitalis externa",
+    "M. semispinalis capitis",
+    "M. rectus capitis posterior major"
+   ],
+   "image": "images/subocc-tief.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-lateral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Mm. suboccipitales (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.5,
+     "y": 11.9,
+     "answer": "Atlas, Proc. transversus"
+    },
+    {
+     "n": 2,
+     "x": 69.4,
+     "y": 11.9,
+     "answer": "Protuberantia occipitalis externa"
+    },
+    {
+     "n": 3,
+     "x": 77.1,
+     "y": 49.1,
+     "answer": "M. obliquus capitis superior"
+    },
+    {
+     "n": 4,
+     "x": 12.8,
+     "y": 57.2,
+     "answer": "Atlas (C I)"
+    },
+    {
+     "n": 5,
+     "x": 72.3,
+     "y": 61.6,
+     "answer": "M. rectus capitis posterior minor"
+    },
+    {
+     "n": 6,
+     "x": 67.4,
+     "y": 73.6,
+     "answer": "M. rectus capitis posterior major"
+    }
+   ],
+   "distractors": [
+    "Proc. mastoideus",
+    "Mandibula",
+    "Axis (C II)"
+   ],
+   "image": "images/subocc-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-lateral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Mm. suboccipitales (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.7,
+     "y": 11.9,
+     "answer": "Proc. mastoideus"
+    },
+    {
+     "n": 2,
+     "x": 12.7,
+     "y": 48.2,
+     "answer": "Mandibula"
+    },
+    {
+     "n": 3,
+     "x": 12.8,
+     "y": 66.8,
+     "answer": "Axis (C II)"
+    },
+    {
+     "n": 4,
+     "x": 27.3,
+     "y": 85.9,
+     "answer": "M. obliquus capitis inferior"
+    },
+    {
+     "n": 5,
+     "x": 62.2,
+     "y": 86.2,
+     "answer": "Axis, Proc. spinosus"
+    }
+   ],
+   "distractors": [
+    "Protuberantia occipitalis externa",
+    "M. obliquus capitis superior",
+    "Atlas (C I)"
+   ],
+   "image": "images/subocc-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-schichten-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Nackenregion (Ansicht von dorsal, rechts sind die oberflächlichen Schichten entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.1,
+     "y": 14.6,
+     "answer": "Os parietale"
+    },
+    {
+     "n": 2,
+     "x": 81.6,
+     "y": 39.4,
+     "answer": "M. sternocleidomastoideus"
+    },
+    {
+     "n": 3,
+     "x": 11.8,
+     "y": 46.8,
+     "answer": "M. semispinalis capitis"
+    },
+    {
+     "n": 4,
+     "x": 15.6,
+     "y": 56.9,
+     "answer": "M. rectus capitis posterior minor"
+    },
+    {
+     "n": 5,
+     "x": 17.1,
+     "y": 67.5,
+     "answer": "M. splenius capitis"
+    }
+   ],
+   "distractors": [
+    "Os occipitale",
+    "Protuberantia occipitalis externa",
+    "Linea nuchalis superior"
+   ],
+   "image": "images/subocc-schichten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-schichten-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Nackenregion (Ansicht von dorsal, rechts sind die oberflächlichen Schichten entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.4,
+     "y": 29.0,
+     "answer": "Os occipitale"
+    },
+    {
+     "n": 2,
+     "x": 9.6,
+     "y": 39.5,
+     "answer": "Linea nuchalis superior"
+    },
+    {
+     "n": 3,
+     "x": 79.9,
+     "y": 49.7,
+     "answer": "M. obliquus capitis superior"
+    },
+    {
+     "n": 4,
+     "x": 75.4,
+     "y": 60.0,
+     "answer": "M. obliquus capitis inferior"
+    },
+    {
+     "n": 5,
+     "x": 73.6,
+     "y": 69.6,
+     "answer": "M. semispinalis capitis"
+    },
+    {
+     "n": 6,
+     "x": 73.6,
+     "y": 75.0,
+     "answer": "M. splenius capitis"
+    }
+   ],
+   "distractors": [
+    "Protuberantia occipitalis externa",
+    "M. sternocleidomastoideus",
+    "Proc. mastoideus"
+   ],
+   "image": "images/subocc-schichten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-schichten-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der Nackenregion (Ansicht von dorsal, rechts sind die oberflächlichen Schichten entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.5,
+     "y": 29.5,
+     "answer": "Protuberantia occipitalis externa"
+    },
+    {
+     "n": 2,
+     "x": 81.2,
+     "y": 44.4,
+     "answer": "M. splenius capitis"
+    },
+    {
+     "n": 3,
+     "x": 12.7,
+     "y": 52.1,
+     "answer": "M. sternocleidomastoideus"
+    },
+    {
+     "n": 4,
+     "x": 17.1,
+     "y": 64.1,
+     "answer": "M. rectus capitis posterior major"
+    },
+    {
+     "n": 5,
+     "x": 17.3,
+     "y": 71.7,
+     "answer": "Axis, Proc. spinosus"
+    },
+    {
+     "n": 6,
+     "x": 73.7,
+     "y": 79.6,
+     "answer": "M. splenius cervicis"
+    }
+   ],
+   "distractors": [
+    "M. semispinalis capitis",
+    "Linea nuchalis superior",
+    "Proc. mastoideus"
+   ],
+   "image": "images/subocc-schichten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-img-subocc-schichten-4",
+   "type": "image",
+   "question": "Benenne die Strukturen der Nackenregion (Ansicht von dorsal, rechts sind die oberflächlichen Schichten entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.3,
+     "y": 34.5,
+     "answer": "M. semispinalis capitis"
+    },
+    {
+     "n": 2,
+     "x": 80.8,
+     "y": 46.5,
+     "answer": "Proc. mastoideus"
+    },
+    {
+     "n": 3,
+     "x": 77.3,
+     "y": 55.4,
+     "answer": "Atlas, Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 73.4,
+     "y": 64.9,
+     "answer": "M. longissimus capitis"
+    },
+    {
+     "n": 5,
+     "x": 17.1,
+     "y": 74.9,
+     "answer": "M. semispinalis cervicis"
+    },
+    {
+     "n": 6,
+     "x": 15.4,
+     "y": 80.1,
+     "answer": "M. trapezius"
+    }
+   ],
+   "distractors": [
+    "M. sternocleidomastoideus",
+    "Linea nuchalis superior",
+    "M. splenius capitis"
+   ],
+   "image": "images/subocc-schichten.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 51"
+  },
+  {
+   "id": "a2n-trigonum-grenzen",
+   "type": "matching",
+   "question": "Ordne die Begrenzungen des **Trigonum suboccipitale** zu.",
+   "pairs": [
+    {
+     "left": "Kranial",
+     "right": "M. rectus capitis posterior major"
+    },
+    {
+     "left": "Kaudal",
+     "right": "M. obliquus capitis inferior"
+    },
+    {
+     "left": "Lateral",
+     "right": "M. obliquus capitis superior"
+    },
+    {
+     "left": "Boden",
+     "right": "Membrana atlantooccipitalis posterior und Arcus posterior atlantis"
+    }
+   ],
+   "distractors": [
+    "M. rectus capitis posterior minor"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-trigonum-inhalt",
+   "type": "multiple",
+   "question": "Was liegt im Trigonum suboccipitale?",
+   "options": [
+    {
+     "text": "A. vertebralis",
+     "correct": true
+    },
+    {
+     "text": "V. vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Plexus venosus suboccipitalis",
+     "correct": true
+    },
+    {
+     "text": "N. suboccipitalis (C 1)",
+     "correct": true
+    },
+    {
+     "text": "N. occipitalis major",
+     "explain": "Er zieht von inferior über das Trigonum hinweg nach kranial."
+    },
+    {
+     "text": "A. carotis interna"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-trigonum-lage",
+   "type": "single",
+   "question": "Wo liegt das Trigonum suboccipitale?",
+   "options": [
+    {
+     "text": "Paarig in der Tiefe des Nackens unter M. trapezius, M. splenius capitis und M. semispinalis capitis",
+     "correct": true
+    },
+    {
+     "text": "Unpaar in der Medianebene unter dem Lig. nuchae"
+    },
+    {
+     "text": "Ventral der HWS hinter dem Pharynx"
+    },
+    {
+     "text": "Lateral am Hals unter dem M. sternocleidomastoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-nerven-c1-c2",
+   "type": "matching",
+   "question": "Ordne die Nerven der Nackenregion ihrem Segment zu.",
+   "pairs": [
+    {
+     "left": "N. suboccipitalis",
+     "right": "C 1"
+    },
+    {
+     "left": "N. occipitalis major",
+     "right": "C 2"
+    }
+   ],
+   "distractors": [
+    "C 3",
+    "C 4"
+   ],
+   "explanation": "Der N. suboccipitalis (R. dorsalis von C 1) liegt im Trigonum und innerviert die Mm. suboccipitales. Der N. occipitalis major zieht von inferior über das Trigonum nach kranial.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-n-occipitalis-major",
+   "type": "single",
+   "question": "Wie verhält sich der N. occipitalis major zum Trigonum suboccipitale?",
+   "options": [
+    {
+     "text": "Er zieht von inferior über das Trigonum nach kranial",
+     "correct": true
+    },
+    {
+     "text": "Er liegt im Trigonum auf dem Arcus posterior atlantis"
+    },
+    {
+     "text": "Er tritt durch das Foramen transversarium des Atlas"
+    },
+    {
+     "text": "Er verläuft ventral der Massa lateralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-trigonum-boden-arterie",
+   "type": "single",
+   "question": "Warum ist das Trigonum suboccipitale klinisch-topographisch wichtig?",
+   "options": [
+    {
+     "text": "In seiner Tiefe verläuft die A. vertebralis auf dem Arcus posterior atlantis, bevor sie durch die Membrana atlantooccipitalis posterior tritt",
+     "correct": true
+    },
+    {
+     "text": "Hier tritt der N. accessorius aus dem Schädel"
+    },
+    {
+     "text": "Hier liegt der Plexus brachialis"
+    },
+    {
+     "text": "Hier teilt sich die A. carotis communis"
+    }
+   ],
+   "image": "images/trigonum-suboccipitale.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-img-trigonum-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Trigonum suboccipitale (rechte Seite, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.9,
+     "y": 14.5,
+     "answer": "M. obliquus capitis superior"
+    },
+    {
+     "n": 2,
+     "x": 88.3,
+     "y": 31.3,
+     "answer": "A. vertebralis"
+    },
+    {
+     "n": 3,
+     "x": 22.1,
+     "y": 45.1,
+     "answer": "N. occipitalis tertius"
+    },
+    {
+     "n": 4,
+     "x": 21.6,
+     "y": 61.5,
+     "answer": "Axis, Proc. spinosus"
+    },
+    {
+     "n": 5,
+     "x": 73.5,
+     "y": 77.7,
+     "answer": "M. longissimus capitis"
+    }
+   ],
+   "distractors": [
+    "A. occipitalis",
+    "N. occipitalis major",
+    "M. rectus capitis posterior minor"
+   ],
+   "image": "images/trigonum-suboccipitale.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-img-trigonum-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Trigonum suboccipitale (rechte Seite, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 88.8,
+     "y": 17.2,
+     "answer": "A. occipitalis"
+    },
+    {
+     "n": 2,
+     "x": 22.0,
+     "y": 34.9,
+     "answer": "M. rectus capitis posterior major"
+    },
+    {
+     "n": 3,
+     "x": 22.1,
+     "y": 51.7,
+     "answer": "M. obliquus capitis inferior"
+    },
+    {
+     "n": 4,
+     "x": 73.1,
+     "y": 68.4,
+     "answer": "M. sternocleidomastoideus"
+    },
+    {
+     "n": 5,
+     "x": 39.3,
+     "y": 91.6,
+     "answer": "M. semispinalis cervicis"
+    }
+   ],
+   "distractors": [
+    "N. occipitalis major",
+    "M. rectus capitis posterior minor",
+    "A. vertebralis"
+   ],
+   "image": "images/trigonum-suboccipitale.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-img-trigonum-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Trigonum suboccipitale (rechte Seite, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 88.6,
+     "y": 24.6,
+     "answer": "N. occipitalis major"
+    },
+    {
+     "n": 2,
+     "x": 85.8,
+     "y": 37.8,
+     "answer": "N. suboccipitalis"
+    },
+    {
+     "n": 3,
+     "x": 73.4,
+     "y": 55.2,
+     "answer": "N. occipitalis minor"
+    },
+    {
+     "n": 4,
+     "x": 22.0,
+     "y": 69.4,
+     "answer": "A. cervicalis profunda"
+    },
+    {
+     "n": 5,
+     "x": 56.8,
+     "y": 91.6,
+     "answer": "M. semispinalis capitis"
+    }
+   ],
+   "distractors": [
+    "M. rectus capitis posterior minor",
+    "A. vertebralis",
+    "M. rectus capitis posterior major"
+   ],
+   "image": "images/trigonum-suboccipitale.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-img-trigonum-4",
+   "type": "image",
+   "question": "Benenne die Strukturen des Trigonum suboccipitale (rechte Seite, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.0,
+     "y": 24.8,
+     "answer": "M. rectus capitis posterior minor"
+    },
+    {
+     "n": 2,
+     "x": 85.4,
+     "y": 44.4,
+     "answer": "Atlas, Proc. transversus"
+    },
+    {
+     "n": 3,
+     "x": 73.1,
+     "y": 61.4,
+     "answer": "N. auricularis magnus"
+    },
+    {
+     "n": 4,
+     "x": 22.0,
+     "y": 76.8,
+     "answer": "M. splenius capitis"
+    }
+   ],
+   "distractors": [
+    "A. vertebralis",
+    "M. rectus capitis posterior major",
+    "N. suboccipitalis"
+   ],
+   "image": "images/trigonum-suboccipitale.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 52"
+  },
+  {
+   "id": "a2n-scaleni-ursprung",
+   "type": "matching",
+   "question": "Ordne den Mm. scaleni ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. scalenus anterior",
+     "right": "Tubercula anteriora von C 3 bis C 6"
+    },
+    {
+     "left": "M. scalenus medius",
+     "right": "Tubercula posteriora von C 3 bis C 7"
+    },
+    {
+     "left": "M. scalenus posterior",
+     "right": "Tubercula posteriora von C 5 bis C 7"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-scaleni-ansatz",
+   "type": "matching",
+   "question": "Ordne den Mm. scaleni ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. scalenus anterior",
+     "right": "Tuberculum m. scaleni anterioris der Costa I"
+    },
+    {
+     "left": "M. scalenus medius",
+     "right": "Costa I, dorsal des Sulcus arteriae subclaviae"
+    },
+    {
+     "left": "M. scalenus posterior",
+     "right": "Costa II, Außenfläche"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-scalenus-anterior-tubercula",
+   "type": "single",
+   "question": "Welcher M. scalenus entspringt als einziger an den **Tubercula anteriora** der Halswirbel?",
+   "options": [
+    {
+     "text": "M. scalenus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "M. scalenus posterior"
+    },
+    {
+     "text": "Alle drei"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-scalenus-costa2",
+   "type": "single",
+   "question": "Welcher M. scalenus setzt an der Costa II an?",
+   "options": [
+    {
+     "text": "M. scalenus posterior",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus anterior"
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "Keiner"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-scaleni-fixum-rippen",
+   "type": "multiple",
+   "question": "Welche Funktionen haben die Mm. scaleni bei **Punctum fixum an den Costae**?",
+   "options": [
+    {
+     "text": "Ventralflexion des Halses (beidseitig, v. a. M. scalenus anterior)",
+     "correct": true
+    },
+    {
+     "text": "Ipsilaterale Lateralflexion der HWS (einseitig)",
+     "correct": true
+    },
+    {
+     "text": "Heben der oberen Costae"
+    },
+    {
+     "text": "Dorsalextension der HWS"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-scaleni-mobile-rippen",
+   "type": "single",
+   "question": "Welche Funktion haben die Mm. scaleni bei **Punctum mobile an den Costae** (HWS fixiert)?",
+   "options": [
+    {
+     "text": "Heben der oberen Costae (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Senken der oberen Costae (Exspiration)"
+    },
+    {
+     "text": "Ventralflexion des Halses"
+    },
+    {
+     "text": "Rotation des Kopfes"
+    }
+   ],
+   "explanation": "Je nachdem, welches Ende fixiert ist, bewegen die Mm. scaleni die HWS oder den Thorax.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-scaleni-innervation",
+   "type": "single",
+   "question": "Wodurch werden die Mm. scaleni innerviert?",
+   "options": [
+    {
+     "text": "Rr. ventrales nn. spinalium (C 3 bis C 8)",
+     "correct": true
+    },
+    {
+     "text": "Rr. dorsales nn. spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "N. accessorius"
+    },
+    {
+     "text": "N. phrenicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-sulcus-a-subclaviae",
+   "type": "single",
+   "question": "Zwischen den Ansätzen welcher Muskeln liegt auf der Costa I der Sulcus arteriae subclaviae?",
+   "options": [
+    {
+     "text": "Ventral M. scalenus anterior (Tuberculum m. scaleni anterioris), dorsal M. scalenus medius",
+     "correct": true
+    },
+    {
+     "text": "Ventral M. scalenus medius, dorsal M. scalenus posterior"
+    },
+    {
+     "text": "Ventral M. subclavius, dorsal M. scalenus anterior"
+    },
+    {
+     "text": "Medial M. longus colli, lateral M. scalenus anterior"
+    }
+   ],
+   "image": "images/costa-prima.jpg",
+   "explanation": "Zwischen M. scalenus anterior und M. scalenus medius liegt die Skalenuslücke.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-sulcus-v-subclaviae",
+   "type": "single",
+   "question": "Wo liegt auf der Costa I der Sulcus venae subclaviae im Verhältnis zum Tuberculum m. scaleni anterioris?",
+   "options": [
+    {
+     "text": "Ventral davon",
+     "correct": true
+    },
+    {
+     "text": "Dorsal davon"
+    },
+    {
+     "text": "Auf der Unterseite der Costa I"
+    },
+    {
+     "text": "Am Collum costae"
+    }
+   ],
+   "image": "images/costa-prima.jpg",
+   "explanation": "Reihenfolge von ventral nach dorsal: Sulcus venae subclaviae, Tuberculum m. scaleni anterioris, Sulcus arteriae subclaviae.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-costa1-reihenfolge",
+   "type": "order",
+   "question": "Ordne die Strukturen auf der Oberseite der Costa I von ventral nach dorsal.",
+   "items": [
+    "Sulcus venae subclaviae",
+    "Tuberculum m. scaleni anterioris",
+    "Sulcus arteriae subclaviae",
+    "Ansatz des M. scalenus medius"
+   ],
+   "image": "images/costa-prima.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-img-schema-scaleni",
+   "type": "image",
+   "question": "Welche Mm. scaleni zeigen die Nummern im Schema (Ansicht von lateral)?",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 2,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 3,
+     "answer": "M. scalenus posterior"
+    }
+   ],
+   "distractors": [
+    "M. longus colli",
+    "M. levator scapulae"
+   ],
+   "image": "images/schema-scaleni.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-img-scaleni-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der tiefen Halsmuskulatur (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.9,
+     "y": 6.3,
+     "answer": "M. rectus capitis anterior"
+    },
+    {
+     "n": 2,
+     "x": 24.4,
+     "y": 26.2,
+     "answer": "M. longus capitis"
+    },
+    {
+     "n": 3,
+     "x": 77.3,
+     "y": 54.4,
+     "answer": "M. longus colli, Pars obliqua inferior"
+    },
+    {
+     "n": 4,
+     "x": 78.4,
+     "y": 64.3,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 5,
+     "x": 9.6,
+     "y": 74.8,
+     "answer": "Skalenuslücke"
+    },
+    {
+     "n": 6,
+     "x": 87.5,
+     "y": 82.0,
+     "answer": "Costa II"
+    }
+   ],
+   "distractors": [
+    "M. rectus capitis lateralis",
+    "Atlas",
+    "M. longus colli, Pars obliqua superior"
+   ],
+   "image": "images/scaleni.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-img-scaleni-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der tiefen Halsmuskulatur (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.1,
+     "y": 16.9,
+     "answer": "M. rectus capitis lateralis"
+    },
+    {
+     "n": 2,
+     "x": 77.4,
+     "y": 40.5,
+     "answer": "M. longus colli, Pars obliqua superior"
+    },
+    {
+     "n": 3,
+     "x": 9.8,
+     "y": 59.2,
+     "answer": "M. scalenus medius"
+    },
+    {
+     "n": 4,
+     "x": 9.8,
+     "y": 69.6,
+     "answer": "M. scalenus posterior"
+    },
+    {
+     "n": 5,
+     "x": 87.5,
+     "y": 76.9,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 6,
+     "x": 69.6,
+     "y": 92.5,
+     "answer": "Costa I"
+    }
+   ],
+   "distractors": [
+    "Atlas",
+    "M. longus capitis",
+    "M. longus colli, Pars recta"
+   ],
+   "image": "images/scaleni.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-img-scaleni-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der tiefen Halsmuskulatur (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.9,
+     "y": 21.6,
+     "answer": "Atlas"
+    },
+    {
+     "n": 2,
+     "x": 70.9,
+     "y": 47.6,
+     "answer": "M. longus colli, Pars recta"
+    },
+    {
+     "n": 3,
+     "x": 9.8,
+     "y": 64.3,
+     "answer": "M. scalenus anterior"
+    },
+    {
+     "n": 4,
+     "x": 78.2,
+     "y": 69.6,
+     "answer": "M. scalenus posterior"
+    },
+    {
+     "n": 5,
+     "x": 6.2,
+     "y": 78.9,
+     "answer": "Sulcus arteriae subclaviae"
+    },
+    {
+     "n": 6,
+     "x": 20.2,
+     "y": 92.8,
+     "answer": "Tuberculum m. scaleni anterioris"
+    }
+   ],
+   "distractors": [
+    "M. longus capitis",
+    "M. longus colli, Pars obliqua superior",
+    "M. longus colli, Pars obliqua inferior"
+   ],
+   "image": "images/scaleni.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-img-costa-prima-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der Costa I (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.0,
+     "y": 14.0,
+     "answer": "Tuberculum costae"
+    },
+    {
+     "n": 2,
+     "x": 82.7,
+     "y": 33.5,
+     "answer": "Caput costae"
+    },
+    {
+     "n": 3,
+     "x": 55.9,
+     "y": 61.8,
+     "answer": "Tuberculum m. scaleni anterioris"
+    },
+    {
+     "n": 4,
+     "x": 11.9,
+     "y": 95.2,
+     "answer": "Corpus costae"
+    }
+   ],
+   "distractors": [
+    "Collum costae",
+    "Sulcus arteriae subclaviae",
+    "Sulcus venae subclaviae"
+   ],
+   "image": "images/costa-prima.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-img-costa-prima-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der Costa I (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.2,
+     "y": 14.0,
+     "answer": "Collum costae"
+    },
+    {
+     "n": 2,
+     "x": 51.7,
+     "y": 50.5,
+     "answer": "Sulcus arteriae subclaviae"
+    },
+    {
+     "n": 3,
+     "x": 60.6,
+     "y": 76.9,
+     "answer": "Sulcus venae subclaviae"
+    }
+   ],
+   "distractors": [
+    "Caput costae",
+    "Tuberculum m. scaleni anterioris",
+    "Corpus costae"
+   ],
+   "image": "images/costa-prima.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 53"
+  },
+  {
+   "id": "a2n-praevert-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zur **prävertebralen Halsmuskulatur**?",
+   "options": [
+    {
+     "text": "M. longus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. longus colli",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis anterior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus anterior",
+     "explain": "Er gehört zu den seitlichen (tiefen) Halsmuskeln."
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-praevert-ursprung",
+   "type": "matching",
+   "question": "Ordne den prävertebralen Muskeln ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. longus capitis",
+     "right": "Tubercula anteriora der Procc. transversi von C 3 bis C 6"
+    },
+    {
+     "left": "M. longus colli",
+     "right": "Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW"
+    },
+    {
+     "left": "M. rectus capitis anterior",
+     "right": "Massa lateralis des Atlas"
+    },
+    {
+     "left": "M. rectus capitis lateralis",
+     "right": "Proc. transversus des Atlas"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-pars-basilaris",
+   "type": "multiple",
+   "question": "Welche Muskeln setzen laut Folie an der **Pars basilaris ossis occipitalis** an?",
+   "options": [
+    {
+     "text": "M. longus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis anterior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis",
+     "correct": true
+    },
+    {
+     "text": "M. longus colli",
+     "explain": "Er endet an den Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-longus-colli-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. longus colli an?",
+   "options": [
+    {
+     "text": "An den Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6",
+     "correct": true
+    },
+    {
+     "text": "An der Pars basilaris ossis occipitalis"
+    },
+    {
+     "text": "Am Tuberculum m. scaleni anterioris"
+    },
+    {
+     "text": "Am Proc. mastoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-praevert-funktion",
+   "type": "matching",
+   "question": "Ordne die Hauptfunktion zu.",
+   "pairs": [
+    {
+     "left": "M. longus capitis",
+     "right": "Ventralflexion des Kopfes"
+    },
+    {
+     "left": "M. longus colli",
+     "right": "Ventralflexion der HWS"
+    },
+    {
+     "left": "M. rectus capitis anterior",
+     "right": "Ventralflexion im oberen Kopfgelenk (beidseitig)"
+    },
+    {
+     "left": "M. rectus capitis lateralis",
+     "right": "Lateralflexion im oberen Kopfgelenk (einseitig)"
+    }
+   ],
+   "explanation": "M. longus capitis und M. longus colli können zusätzlich zur Seite neigen und drehen. Die beiden Mm. recti wirken nur auf das obere Kopfgelenk.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-praevert-innervation",
+   "type": "matching",
+   "question": "Ordne die Innervation zu.",
+   "pairs": [
+    {
+     "left": "M. longus capitis und M. longus colli",
+     "right": "Äste aus dem Plexus cervicalis"
+    },
+    {
+     "left": "M. rectus capitis anterior und M. rectus capitis lateralis",
+     "right": "R. ventralis C 1"
+    }
+   ],
+   "distractors": [
+    "R. dorsalis C 1 (N. suboccipitalis)"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-c1-aeste",
+   "type": "matching",
+   "question": "Der Spinalnerv C 1 versorgt kurze Muskeln an den Kopfgelenken. Ordne zu.",
+   "pairs": [
+    {
+     "left": "R. dorsalis C 1 (N. suboccipitalis)",
+     "right": "Mm. suboccipitales (dorsal der Kopfgelenke)"
+    },
+    {
+     "left": "R. ventralis C 1",
+     "right": "M. rectus capitis anterior und M. rectus capitis lateralis (ventral bzw. lateral der Kopfgelenke)"
+    }
+   ],
+   "explanation": "Dorsal gelegene (autochthone) Muskeln erhalten Rr. dorsales, ventral gelegene Rr. ventrales.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-praevert-bedeutung",
+   "type": "single",
+   "question": "Welche Bedeutung haben die prävertebralen Halsmuskeln laut Folie?",
+   "options": [
+    {
+     "text": "Sie bewirken keine großen Bewegungen und dienen eher der Stabilisierung und Feinsteuerung",
+     "correct": true
+    },
+    {
+     "text": "Sie sind die kräftigsten Strecker der HWS"
+    },
+    {
+     "text": "Sie sind die wichtigsten Atemhilfsmuskeln"
+    },
+    {
+     "text": "Sie bewegen vor allem den Schultergürtel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-longus-colli-anteile",
+   "type": "single",
+   "question": "Welche Anteile des M. longus colli zeigt die Abbildung?",
+   "options": [
+    {
+     "text": "Pars recta, Pars obliqua superior und Pars obliqua inferior",
+     "correct": true
+    },
+    {
+     "text": "Pars descendens, Pars transversa und Pars ascendens"
+    },
+    {
+     "text": "Caput sternale und Caput claviculare"
+    },
+    {
+     "text": "Pars medialis und Pars lateralis"
+    }
+   ],
+   "image": "images/praevertebral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-rectus-lateralis-ursprung",
+   "type": "single",
+   "question": "Welcher prävertebrale Muskel entspringt am Proc. transversus des Atlas?",
+   "options": [
+    {
+     "text": "M. rectus capitis lateralis",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis anterior",
+     "explain": "Er entspringt an der Massa lateralis des Atlas."
+    },
+    {
+     "text": "M. longus capitis"
+    },
+    {
+     "text": "M. longus colli"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-img-schema-praevert",
+   "type": "image",
+   "question": "Welche prävertebralen Muskeln zeigen die Nummern im Schema (Ansicht von ventral)?",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. longus capitis"
+    },
+    {
+     "n": 2,
+     "answer": "M. longus colli"
+    },
+    {
+     "n": 3,
+     "answer": "M. rectus capitis anterior"
+    },
+    {
+     "n": 4,
+     "answer": "M. rectus capitis lateralis"
+    }
+   ],
+   "distractors": [
+    "M. scalenus anterior",
+    "M. obliquus capitis superior"
+   ],
+   "image": "images/schema-praevertebral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-img-praevert-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der prävertebralen Halsmuskulatur (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 42.8,
+     "y": 8.6,
+     "answer": "Os occipitale, Pars basilaris"
+    },
+    {
+     "n": 2,
+     "x": 70.2,
+     "y": 21.0,
+     "answer": "M. rectus capitis lateralis"
+    },
+    {
+     "n": 3,
+     "x": 23.5,
+     "y": 37.5,
+     "answer": "Axis"
+    },
+    {
+     "n": 4,
+     "x": 72.0,
+     "y": 51.4,
+     "answer": "M. longus colli, Pars recta"
+    },
+    {
+     "n": 5,
+     "x": 76.0,
+     "y": 72.3,
+     "answer": "Costa I"
+    }
+   ],
+   "distractors": [
+    "M. rectus capitis anterior",
+    "Proc. mastoideus",
+    "Atlas, Proc. transversus"
+   ],
+   "image": "images/praevertebral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-img-praevert-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der prävertebralen Halsmuskulatur (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.8,
+     "y": 8.6,
+     "answer": "M. rectus capitis anterior"
+    },
+    {
+     "n": 2,
+     "x": 70.0,
+     "y": 27.2,
+     "answer": "Atlas, Proc. transversus"
+    },
+    {
+     "n": 3,
+     "x": 63.6,
+     "y": 38.1,
+     "answer": "M. longus colli, Pars obliqua superior"
+    },
+    {
+     "n": 4,
+     "x": 63.6,
+     "y": 61.1,
+     "answer": "M. longus colli, Pars obliqua inferior"
+    },
+    {
+     "n": 5,
+     "x": 56.8,
+     "y": 94.6,
+     "answer": "Vertebra thoracica III"
+    }
+   ],
+   "distractors": [
+    "Proc. mastoideus",
+    "M. rectus capitis lateralis",
+    "M. longus capitis"
+   ],
+   "image": "images/praevertebral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-img-praevert-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der prävertebralen Halsmuskulatur (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.8,
+     "y": 20.6,
+     "answer": "Proc. mastoideus"
+    },
+    {
+     "n": 2,
+     "x": 23.9,
+     "y": 31.3,
+     "answer": "M. longus capitis"
+    },
+    {
+     "n": 3,
+     "x": 23.9,
+     "y": 50.6,
+     "answer": "Tuberculum anterius"
+    },
+    {
+     "n": 4,
+     "x": 23.8,
+     "y": 63.3,
+     "answer": "Vertebra cervicalis VII"
+    }
+   ],
+   "distractors": [
+    "M. rectus capitis lateralis",
+    "Atlas, Proc. transversus",
+    "Axis"
+   ],
+   "image": "images/praevertebral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 54"
+  },
+  {
+   "id": "a2n-platysma-ua",
+   "type": "matching",
+   "question": "Ordne Ursprung und Ansatz des **Platysma** zu.",
+   "pairs": [
+    {
+     "left": "Ursprung",
+     "right": "Basis mandibulae, Fascia parotidea"
+    },
+    {
+     "left": "Ansatz",
+     "right": "Haut unterhalb der Clavicula, Fascia pectoralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-platysma-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das Platysma?",
+   "options": [
+    {
+     "text": "Spannung der Haut",
+     "correct": true
+    },
+    {
+     "text": "Herabziehen von Unterkiefer, Mundwinkel und Unterlippe",
+     "correct": true
+    },
+    {
+     "text": "Rotation des Kopfes"
+    },
+    {
+     "text": "Heben der Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-platysma-innervation",
+   "type": "single",
+   "question": "Wodurch wird das Platysma innerviert?",
+   "options": [
+    {
+     "text": "N. facialis (VII)",
+     "correct": true
+    },
+    {
+     "text": "N. accessorius (XI)"
+    },
+    {
+     "text": "Plexus cervicalis"
+    },
+    {
+     "text": "N. trigeminus (V)"
+    }
+   ],
+   "explanation": "Das Platysma ist ein Hautmuskel und wird wie die mimische Muskulatur vom N. facialis versorgt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-platysma-besonderheit",
+   "type": "single",
+   "question": "Welche Besonderheit hat das Platysma?",
+   "options": [
+    {
+     "text": "Es ist sehr variabel und hat keine eigene Faszie",
+     "correct": true
+    },
+    {
+     "text": "Es hat zwei Köpfe und setzt am Proc. mastoideus an"
+    },
+    {
+     "text": "Es ist von der Fascia thoracolumbalis umhüllt"
+    },
+    {
+     "text": "Es entspringt an den Procc. spinosi der HWS"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-scm-ursprung",
+   "type": "matching",
+   "question": "Ordne den beiden Köpfen des **M. sternocleidomastoideus** ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Caput sternale",
+     "right": "Ventralfläche des Manubrium sterni"
+    },
+    {
+     "left": "Caput claviculare",
+     "right": "mediales Drittel der Clavicula"
+    }
+   ],
+   "distractors": [
+    "laterales Drittel der Clavicula"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-scm-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. sternocleidomastoideus an?",
+   "options": [
+    {
+     "text": "Am Proc. mastoideus und an der lateralen Linea nuchalis superior",
+     "correct": true
+    },
+    {
+     "text": "An der Basis mandibulae"
+    },
+    {
+     "text": "Am Os hyoideum"
+    },
+    {
+     "text": "An der Linea nuchalis inferior"
+    }
+   ],
+   "explanation": "Der Name nennt alle Befestigungen: Sternum, Clavicula, Proc. mastoideus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-scm-einseitig",
+   "type": "multiple",
+   "question": "Was bewirkt die **einseitige** Kontraktion des M. sternocleidomastoideus?",
+   "options": [
+    {
+     "text": "Lateralflexion zur ipsilateralen Seite",
+     "correct": true
+    },
+    {
+     "text": "Rotation zur kontralateralen Seite",
+     "correct": true
+    },
+    {
+     "text": "Rotation zur ipsilateralen Seite"
+    },
+    {
+     "text": "Lateralflexion zur kontralateralen Seite"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-scm-rechts",
+   "type": "single",
+   "question": "Der **rechte** M. sternocleidomastoideus kontrahiert allein. Wie bewegt sich der Kopf?",
+   "options": [
+    {
+     "text": "Er neigt sich nach rechts, das Gesicht dreht sich nach links",
+     "correct": true
+    },
+    {
+     "text": "Er neigt sich nach rechts, das Gesicht dreht sich nach rechts"
+    },
+    {
+     "text": "Er neigt sich nach links, das Gesicht dreht sich nach rechts"
+    },
+    {
+     "text": "Er neigt sich nach links, das Gesicht dreht sich nach links"
+    }
+   ],
+   "explanation": "Lateralflexion ipsilateral, Rotation kontralateral.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-scm-beidseitig",
+   "type": "single",
+   "question": "Was bewirkt die **beidseitige** Kontraktion des M. sternocleidomastoideus?",
+   "options": [
+    {
+     "text": "Extension im oberen Kopfgelenk und Flexion in der HWS",
+     "correct": true
+    },
+    {
+     "text": "Flexion im oberen Kopfgelenk und Extension in der HWS"
+    },
+    {
+     "text": "Reine Rotation des Kopfes"
+    },
+    {
+     "text": "Senkung des Sternum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-scm-atmung",
+   "type": "single",
+   "question": "Welche Rolle hat der M. sternocleidomastoideus bei der Atmung?",
+   "options": [
+    {
+     "text": "Atemhilfsmuskel für die Inspiration",
+     "correct": true
+    },
+    {
+     "text": "Atemhilfsmuskel für die Exspiration"
+    },
+    {
+     "text": "Hauptmuskel der Ruheatmung"
+    },
+    {
+     "text": "Keine"
+    }
+   ],
+   "explanation": "Bei fixiertem Kopf hebt er Sternum und Clavicula.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-scm-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. sternocleidomastoideus innerviert?",
+   "options": [
+    {
+     "text": "R. externus des N. accessorius (XI) und Äste des Plexus cervicalis",
+     "correct": true
+    },
+    {
+     "text": "N. facialis (VII)"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "Rr. dorsales nn. spinalium"
+    }
+   ],
+   "explanation": "Dieselbe Innervation hat der M. trapezius.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-img-scm-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Halsmuskulatur (Ansichten von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.9,
+     "y": 23.2,
+     "answer": "M. depressor anguli oris"
+    },
+    {
+     "n": 2,
+     "x": 51.7,
+     "y": 36.0,
+     "answer": "Platysma"
+    },
+    {
+     "n": 3,
+     "x": 12.6,
+     "y": 54.6,
+     "answer": "M. sternocleidomastoideus"
+    },
+    {
+     "n": 4,
+     "x": 44.3,
+     "y": 71.5,
+     "answer": "M. omohyoideus"
+    },
+    {
+     "n": 5,
+     "x": 44.3,
+     "y": 80.6,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 6,
+     "x": 44.1,
+     "y": 89.6,
+     "answer": "Sternum"
+    }
+   ],
+   "distractors": [
+    "M. trapezius",
+    "Os hyoideum",
+    "Acromion"
+   ],
+   "image": "images/scm-platysma.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-img-scm-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Halsmuskulatur (Ansichten von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.7,
+     "y": 27.5,
+     "answer": "M. sternocleidomastoideus"
+    },
+    {
+     "n": 2,
+     "x": 89.6,
+     "y": 42.7,
+     "answer": "M. trapezius"
+    },
+    {
+     "n": 3,
+     "x": 44.4,
+     "y": 65.4,
+     "answer": "Os hyoideum"
+    },
+    {
+     "n": 4,
+     "x": 10.9,
+     "y": 72.2,
+     "answer": "Acromion"
+    },
+    {
+     "n": 5,
+     "x": 44.4,
+     "y": 76.6,
+     "answer": "Caput claviculare"
+    },
+    {
+     "n": 6,
+     "x": 44.3,
+     "y": 84.5,
+     "answer": "Caput sternale"
+    }
+   ],
+   "distractors": [
+    "Platysma",
+    "M. omohyoideus",
+    "Clavicula"
+   ],
+   "image": "images/scm-platysma.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  },
+  {
+   "id": "a2n-gelenke-bewegung",
+   "type": "matching",
+   "question": "In welchen Gelenken finden welche Kopfbewegungen vor allem statt?",
+   "pairs": [
+    {
+     "left": "Art. atlantooccipitalis",
+     "right": "v. a. Flexion und Extension"
+    },
+    {
+     "left": "Art. atlantoaxialis",
+     "right": "v. a. Rotation"
+    },
+    {
+     "left": "Gelenke der übrigen HWS",
+     "right": "Flexion, Extension, Lateralflexion und Rotation"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-dorsalextension-kopf",
+   "type": "multiple",
+   "question": "Welche Muskeln sind laut Folie an der **Dorsalextension** von Kopf und Hals beteiligt?",
+   "options": [
+    {
+     "text": "Autochthone Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "M. longus colli"
+    },
+    {
+     "text": "M. scalenus anterior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-ventralflexion-kopf",
+   "type": "multiple",
+   "question": "Welche Muskeln sind laut Folie an der **Ventralflexion** von Kopf und Hals beteiligt?",
+   "options": [
+    {
+     "text": "M. longus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. longus colli",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis anterior",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. trapezius"
+    },
+    {
+     "text": "M. splenius capitis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-rotation-kopf",
+   "type": "multiple",
+   "question": "Welche Muskeln sind laut Folie an der **Rotation** von Kopf und Hals beteiligt?",
+   "options": [
+    {
+     "text": "Autochthone Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. longus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. longus colli",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis"
+    },
+    {
+     "text": "M. scalenus posterior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-lateralflexion-kopf",
+   "type": "multiple",
+   "question": "Welche Muskeln sind laut Folie an der **Lateralflexion** von Kopf und Hals beteiligt?",
+   "options": [
+    {
+     "text": "Autochthone Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis",
+     "correct": true
+    },
+    {
+     "text": "Mm. scaleni (anterior, medius, posterior)",
+     "correct": true
+    },
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior"
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-subocc-bewegung",
+   "type": "matching",
+   "question": "Welche Mm. suboccipitales ordnet die Folie welcher Kopfbewegung zu?",
+   "pairs": [
+    {
+     "left": "Dorsalextension",
+     "right": "M. rectus capitis posterior major et minor, M. obliquus capitis superior"
+    },
+    {
+     "left": "Rotation",
+     "right": "M. rectus capitis posterior major, M. obliquus capitis inferior"
+    },
+    {
+     "left": "Lateralflexion",
+     "right": "M. obliquus capitis superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-bewegung-zusammenwirken",
+   "type": "single",
+   "question": "Wie entstehen die Bewegungen des Kopfes?",
+   "options": [
+    {
+     "text": "Durch das koordinierte Zusammenwirken mehrerer Muskeln und Gelenke",
+     "correct": true
+    },
+    {
+     "text": "Durch jeweils einen einzelnen Muskel pro Bewegungsrichtung"
+    },
+    {
+     "text": "Ausschließlich in der Art. atlantoaxialis"
+    },
+    {
+     "text": "Ausschließlich durch die Mm. suboccipitales"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 56"
+  },
+  {
+   "id": "a2n-scm-dorsal-ventral",
+   "type": "single",
+   "question": "Der M. sternocleidomastoideus wird bei der Dorsalextension genannt, obwohl er ventral am Hals liegt. Wie passt das zusammen?",
+   "options": [
+    {
+     "text": "Sein Ansatz am Proc. mastoideus liegt hinter der Achse des oberen Kopfgelenks, deshalb streckt er dort und beugt zugleich die HWS",
+     "correct": true
+    },
+    {
+     "text": "Er wird von Rr. dorsales innerviert"
+    },
+    {
+     "text": "Er entspringt an den Procc. spinosi"
+    },
+    {
+     "text": "Er wirkt nur auf die BWS"
+    }
+   ],
+   "explanation": "Beidseitige Kontraktion: Extension im oberen Kopfgelenk und Flexion in der HWS.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 55"
+  }
+ ]
+}

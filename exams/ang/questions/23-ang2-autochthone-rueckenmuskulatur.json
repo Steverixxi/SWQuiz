@@ -1,0 +1,3100 @@
+{
+ "chapter": "ANG 2 – Rumpfmuskulatur: Übersicht und autochthone Rückenmuskulatur",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2r-ursprung-ansatz-regel",
+   "type": "matching",
+   "question": "Wo liegen Ursprung und Ansatz der Rumpfmuskeln? Ordne zu.",
+   "pairs": [
+    {
+     "left": "Rücken- und Kopfbewegungsmuskeln: Ursprung",
+     "right": "kaudal"
+    },
+    {
+     "left": "Ventrale Rumpfmuskeln: Ursprung",
+     "right": "kranial"
+    }
+   ],
+   "distractors": [
+    "lateral",
+    "medial"
+   ],
+   "explanation": "Bei den Rücken- und Kopfbewegungsmuskeln liegt der Ursprung kaudal und der Ansatz kranial, bei den ventralen Rumpfmuskeln ist es umgekehrt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 37"
+  },
+  {
+   "id": "a2r-ansatz-ruecken",
+   "type": "single",
+   "question": "Ein autochthoner Rückenmuskel zieht vom Os sacrum zum Proc. mastoideus. Welches Ende ist nach der Regel für Rumpfmuskeln der **Ansatz**?",
+   "options": [
+    {
+     "text": "Das kraniale Ende am Proc. mastoideus",
+     "correct": true
+    },
+    {
+     "text": "Das kaudale Ende am Os sacrum"
+    },
+    {
+     "text": "Beide Enden gelten als Ursprung"
+    },
+    {
+     "text": "Das hängt allein von der Innervation ab"
+    }
+   ],
+   "explanation": "Bei Rücken- und Kopfbewegungsmuskeln liegt der Ursprung kaudal, der Ansatz kranial.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 37"
+  },
+  {
+   "id": "a2r-gliederung-rumpf",
+   "type": "matching",
+   "question": "Ordne die Untergruppen der Rumpfmuskulatur zu.",
+   "pairs": [
+    {
+     "left": "Brustmuskulatur",
+     "right": "primäre und sekundäre Brustmuskeln"
+    },
+    {
+     "left": "Bauchmuskulatur",
+     "right": "seitliche (schräge), vordere (gerade) und tiefe Bauchmuskeln"
+    },
+    {
+     "left": "Rückenmuskulatur",
+     "right": "primäre (autochthone) und sekundäre Rückenmuskeln"
+    },
+    {
+     "left": "Nacken- und Halsmuskulatur",
+     "right": "kurze Nackenmuskeln, prävertebrale, seitliche und oberflächliche Halsmuskeln"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 37"
+  },
+  {
+   "id": "a2r-rumpfmuskel-gruppen",
+   "type": "multiple",
+   "question": "Welche Gruppen zählt die Folie zur Rumpfmuskulatur?",
+   "options": [
+    {
+     "text": "Brustmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Diaphragma",
+     "correct": true
+    },
+    {
+     "text": "Bauchmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Nacken- und Halsmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Mimische Muskulatur"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 37"
+  },
+  {
+   "id": "a2r-autochthon-sekundaer",
+   "type": "matching",
+   "question": "Ordne die Merkmale zu.",
+   "pairs": [
+    {
+     "left": "Autochthone (primäre, tiefe) Rückenmuskulatur",
+     "right": "ortsständig auf dem Achsenskelett, von Rr. dorsales nn. spinalium innerviert"
+    },
+    {
+     "left": "Sekundäre (oberflächliche) Rückenmuskulatur",
+     "right": "sekundär eingewandert, von Rr. ventrales nn. spinalium innerviert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-trennung-faszie",
+   "type": "single",
+   "question": "Welche Struktur trennt die autochthone von der sekundären Rückenmuskulatur?",
+   "options": [
+    {
+     "text": "Fascia thoracolumbalis",
+     "correct": true
+    },
+    {
+     "text": "Fascia transversalis"
+    },
+    {
+     "text": "Lig. supraspinale"
+    },
+    {
+     "text": "Fascia lata"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-innervation-schluss",
+   "type": "single",
+   "question": "Ein Muskel liegt am Rücken, wird aber von einem R. ventralis innerviert. Was folgt daraus?",
+   "options": [
+    {
+     "text": "Er gehört zur sekundär eingewanderten (oberflächlichen) Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Er gehört zum medialen Trakt der autochthonen Rückenmuskulatur"
+    },
+    {
+     "text": "Er gehört zum M. erector spinae"
+    },
+    {
+     "text": "Er muss ein mimischer Muskel sein"
+    }
+   ],
+   "explanation": "Die Innervation verrät die Herkunft: Autochthone Rückenmuskeln werden von Rr. dorsales versorgt, eingewanderte Muskeln nehmen ihre Rr. ventrales mit.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-autochthon-begriff",
+   "type": "single",
+   "question": "Was bedeutet „autochthon“ bei der Rückenmuskulatur?",
+   "options": [
+    {
+     "text": "„Ortsständig“, „alteingesessen“ auf dem Achsenskelett",
+     "correct": true
+    },
+    {
+     "text": "Von der Extremität eingewandert"
+    },
+    {
+     "text": "Vom N. accessorius innerviert"
+    },
+    {
+     "text": "Oberflächlich unter der Haut gelegen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-img-oberflaeche-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Rückenregion (Ansicht von dorsal, rechts ist der M. trapezius entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.9,
+     "y": 7.4,
+     "answer": "M. sternocleidomastoideus"
+    },
+    {
+     "n": 2,
+     "x": 69.4,
+     "y": 23.7,
+     "answer": "Clavicula"
+    },
+    {
+     "n": 3,
+     "x": 82.4,
+     "y": 38.0,
+     "answer": "M. infraspinatus"
+    },
+    {
+     "n": 4,
+     "x": 16.2,
+     "y": 51.7,
+     "answer": "M. triceps brachii"
+    },
+    {
+     "n": 5,
+     "x": 13.8,
+     "y": 69.4,
+     "answer": "Olecranon"
+    },
+    {
+     "n": 6,
+     "x": 19.3,
+     "y": 92.7,
+     "answer": "M. gluteus medius"
+    }
+   ],
+   "distractors": [
+    "Fascia nuchae",
+    "M. trapezius, Pars descendens",
+    "M. rhomboideus minor"
+   ],
+   "image": "images/ruecken-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-img-oberflaeche-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Rückenregion (Ansicht von dorsal, rechts ist der M. trapezius entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.1,
+     "y": 11.7,
+     "answer": "Fascia nuchae"
+    },
+    {
+     "n": 2,
+     "x": 82.4,
+     "y": 28.0,
+     "answer": "Acromion"
+    },
+    {
+     "n": 3,
+     "x": 82.5,
+     "y": 40.9,
+     "answer": "Margo medialis"
+    },
+    {
+     "n": 4,
+     "x": 82.6,
+     "y": 51.8,
+     "answer": "M. latissimus dorsi"
+    },
+    {
+     "n": 5,
+     "x": 85.5,
+     "y": 73.4,
+     "answer": "M. obliquus internus abdominis"
+    }
+   ],
+   "distractors": [
+    "M. trapezius, Pars descendens",
+    "M. rhomboideus minor",
+    "M. levator scapulae"
+   ],
+   "image": "images/ruecken-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-img-oberflaeche-3",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Rückenregion (Ansicht von dorsal, rechts ist der M. trapezius entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.4,
+     "y": 17.8,
+     "answer": "M. trapezius, Pars descendens"
+    },
+    {
+     "n": 2,
+     "x": 16.0,
+     "y": 30.4,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 3,
+     "x": 16.0,
+     "y": 42.9,
+     "answer": "M. teres major"
+    },
+    {
+     "n": 4,
+     "x": 16.1,
+     "y": 56.9,
+     "answer": "M. latissimus dorsi"
+    },
+    {
+     "n": 5,
+     "x": 13.8,
+     "y": 73.5,
+     "answer": "Ursprungsaponeurose des M. latissimus dorsi"
+    }
+   ],
+   "distractors": [
+    "M. rhomboideus minor",
+    "M. levator scapulae",
+    "M. trapezius, Pars transversa"
+   ],
+   "image": "images/ruecken-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-img-oberflaeche-4",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Rückenregion (Ansicht von dorsal, rechts ist der M. trapezius entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.1,
+     "y": 17.9,
+     "answer": "M. rhomboideus minor"
+    },
+    {
+     "n": 2,
+     "x": 82.5,
+     "y": 30.9,
+     "answer": "M. supraspinatus"
+    },
+    {
+     "n": 3,
+     "x": 82.5,
+     "y": 43.8,
+     "answer": "M. teres major"
+    },
+    {
+     "n": 4,
+     "x": 82.6,
+     "y": 59.5,
+     "answer": "M. serratus posterior inferior"
+    },
+    {
+     "n": 5,
+     "x": 13.8,
+     "y": 83.8,
+     "answer": "Trigonum lumbale inferius"
+    }
+   ],
+   "distractors": [
+    "M. levator scapulae",
+    "M. trapezius, Pars transversa",
+    "Clavicula"
+   ],
+   "image": "images/ruecken-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-img-oberflaeche-5",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Rückenregion (Ansicht von dorsal, rechts ist der M. trapezius entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.0,
+     "y": 22.2,
+     "answer": "M. levator scapulae"
+    },
+    {
+     "n": 2,
+     "x": 82.4,
+     "y": 33.7,
+     "answer": "M. rhomboideus major"
+    },
+    {
+     "n": 3,
+     "x": 16.0,
+     "y": 46.6,
+     "answer": "M. trapezius, Pars ascendens"
+    },
+    {
+     "n": 4,
+     "x": 16.2,
+     "y": 62.1,
+     "answer": "Fascia thoracolumbalis, Lamina superficialis"
+    },
+    {
+     "n": 5,
+     "x": 13.6,
+     "y": 89.1,
+     "answer": "Crista iliaca"
+    }
+   ],
+   "distractors": [
+    "M. trapezius, Pars transversa",
+    "Clavicula",
+    "Acromion"
+   ],
+   "image": "images/ruecken-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-img-oberflaeche-6",
+   "type": "image",
+   "question": "Benenne die Strukturen der oberflächlichen Rückenregion (Ansicht von dorsal, rechts ist der M. trapezius entfernt).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.9,
+     "y": 22.5,
+     "answer": "M. trapezius, Pars transversa"
+    },
+    {
+     "n": 2,
+     "x": 16.1,
+     "y": 35.5,
+     "answer": "M. deltoideus"
+    },
+    {
+     "n": 3,
+     "x": 82.6,
+     "y": 47.5,
+     "answer": "M. serratus anterior"
+    },
+    {
+     "n": 4,
+     "x": 85.5,
+     "y": 66.6,
+     "answer": "M. obliquus externus abdominis"
+    },
+    {
+     "n": 5,
+     "x": 72.5,
+     "y": 92.5,
+     "answer": "M. gluteus maximus"
+    }
+   ],
+   "distractors": [
+    "Clavicula",
+    "Acromion",
+    "Spina scapulae"
+   ],
+   "image": "images/ruecken-oberflaechlich.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 38"
+  },
+  {
+   "id": "a2r-ftl-def",
+   "type": "single",
+   "question": "Was ist die **Fascia thoracolumbalis**?",
+   "options": [
+    {
+     "text": "Die Bindegewebshülle der autochthonen Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Die Faszie der seitlichen Bauchmuskeln"
+    },
+    {
+     "text": "Die Hülle des M. psoas major"
+    },
+    {
+     "text": "Ein Band zwischen den Procc. spinosi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-ftl-kanal",
+   "type": "single",
+   "question": "Womit bildet die Fascia thoracolumbalis einen osteofibrösen Kanal?",
+   "options": [
+    {
+     "text": "Mit Wirbeln und Rippen",
+     "correct": true
+    },
+    {
+     "text": "Mit Sternum und Clavicula"
+    },
+    {
+     "text": "Mit Os coxae und Os femoris"
+    },
+    {
+     "text": "Mit Scapula und Humerus"
+    }
+   ],
+   "explanation": "In diesem Kanal aus Knochen und Faszie liegt die autochthone Rückenmuskulatur.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-ftl-blaetter-verlauf",
+   "type": "matching",
+   "question": "Ordne den beiden Blättern der Fascia thoracolumbalis ihren Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Lamina superficialis (Lamina posterior)",
+     "right": "Os sacrum, Becken und Procc. spinosi der LWS und BWS"
+    },
+    {
+     "left": "Lamina profunda (Lamina anterior)",
+     "right": "Costa XII, Procc. costales der LWS und Crista iliaca"
+    }
+   ],
+   "explanation": "Beide Blätter ziehen von dort nach lateral.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-ftl-blaetter-grenze",
+   "type": "matching",
+   "question": "Welches Blatt der Fascia thoracolumbalis grenzt die autochthonen Rückenmuskeln wovon ab?",
+   "pairs": [
+    {
+     "left": "Lamina superficialis",
+     "right": "von den sekundären Rückenmuskeln"
+    },
+    {
+     "left": "Lamina profunda",
+     "right": "vom M. quadratus lumborum"
+    }
+   ],
+   "image": "images/fascia-thoracolumbalis-quer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-ftl-bedeckt",
+   "type": "matching",
+   "question": "Welche Seite der autochthonen Rückenmuskeln bedecken die Blätter der Fascia thoracolumbalis?",
+   "pairs": [
+    {
+     "left": "Lamina superficialis",
+     "right": "bedeckt die autochthonen Rückenmuskeln dorsal"
+    },
+    {
+     "left": "Lamina profunda",
+     "right": "bedeckt die lumbale autochthone Rückenmuskulatur ventral"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-aponeurosis-lumbodorsalis",
+   "type": "multiple",
+   "question": "Die Lamina superficialis ist kaudal durch Sehnen verstärkt (**Aponeurosis lumbodorsalis**). Welche Muskeln tragen dazu bei?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius"
+    },
+    {
+     "text": "M. quadratus lumborum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-ftl-lateral",
+   "type": "single",
+   "question": "Was geschieht mit den beiden Blättern der Fascia thoracolumbalis lateral?",
+   "options": [
+    {
+     "text": "Sie verschmelzen und gehen in die Aponeurose der seitlichen Bauchmuskeln über",
+     "correct": true
+    },
+    {
+     "text": "Sie enden frei an der Costa XII"
+    },
+    {
+     "text": "Sie gehen in das Lig. inguinale über"
+    },
+    {
+     "text": "Sie setzen am Trochanter major an"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-fascia-nuchae",
+   "type": "single",
+   "question": "Was ist die **Fascia nuchae**?",
+   "options": [
+    {
+     "text": "Die etwas dünnere, kraniale Fortsetzung der Fascia thoracolumbalis",
+     "correct": true
+    },
+    {
+     "text": "Die Faszie des M. sternocleidomastoideus"
+    },
+    {
+     "text": "Das tiefe Blatt der Fascia thoracolumbalis in der Lendenregion"
+    },
+    {
+     "text": "Die Ursprungsaponeurose des M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-ftl-anzahl",
+   "type": "single",
+   "question": "Wie viele Blätter hat die Fascia thoracolumbalis?",
+   "options": [
+    {
+     "text": "Zwei: Lamina superficialis und Lamina profunda",
+     "correct": true
+    },
+    {
+     "text": "Eines"
+    },
+    {
+     "text": "Drei: Lamina anterior, media und posterior"
+    },
+    {
+     "text": "Vier"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-img-ftl-quer-1",
+   "type": "image",
+   "question": "Benenne die Strukturen im Querschnitt auf Höhe des 3. Lendenwirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 37.5,
+     "y": 12.0,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 2,
+     "x": 13.0,
+     "y": 41.9,
+     "answer": "Vertebra lumbalis III"
+    },
+    {
+     "n": 3,
+     "x": 13.0,
+     "y": 61.9,
+     "answer": "Arcus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 12.8,
+     "y": 74.1,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 5,
+     "x": 70.4,
+     "y": 86.4,
+     "answer": "Fascia thoracolumbalis, Lamina profunda"
+    }
+   ],
+   "distractors": [
+    "Aorta abdominalis",
+    "Ren",
+    "M. latissimus dorsi"
+   ],
+   "image": "images/fascia-thoracolumbalis-quer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-img-ftl-quer-2",
+   "type": "image",
+   "question": "Benenne die Strukturen im Querschnitt auf Höhe des 3. Lendenwirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.1,
+     "y": 12.1,
+     "answer": "Aorta abdominalis"
+    },
+    {
+     "n": 2,
+     "x": 85.3,
+     "y": 48.4,
+     "answer": "M. latissimus dorsi"
+    },
+    {
+     "n": 3,
+     "x": 83.5,
+     "y": 67.1,
+     "answer": "M. serratus posterior inferior"
+    },
+    {
+     "n": 4,
+     "x": 80.4,
+     "y": 76.2,
+     "answer": "M. quadratus lumborum"
+    },
+    {
+     "n": 5,
+     "x": 76.6,
+     "y": 91.7,
+     "answer": "Fascia thoracolumbalis, Lamina superficialis"
+    }
+   ],
+   "distractors": [
+    "Ren",
+    "Vertebra lumbalis III",
+    "M. psoas major"
+   ],
+   "image": "images/fascia-thoracolumbalis-quer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-img-ftl-quer-3",
+   "type": "image",
+   "question": "Benenne die Strukturen im Querschnitt auf Höhe des 3. Lendenwirbels (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.8,
+     "y": 12.1,
+     "answer": "Ren"
+    },
+    {
+     "n": 2,
+     "x": 12.7,
+     "y": 51.3,
+     "answer": "M. psoas major"
+    },
+    {
+     "n": 3,
+     "x": 12.9,
+     "y": 67.8,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 4,
+     "x": 12.8,
+     "y": 80.6,
+     "answer": "M. erector spinae"
+    }
+   ],
+   "distractors": [
+    "Vertebra lumbalis III",
+    "M. latissimus dorsi",
+    "Arcus vertebrae"
+   ],
+   "image": "images/fascia-thoracolumbalis-quer.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 39"
+  },
+  {
+   "id": "a2r-autochthon-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat die autochthone Rückenmuskulatur?",
+   "options": [
+    {
+     "text": "Aufrechterhaltung des Körpergleichgewichts",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung der Wirbelsäule durch Zuggurtung",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Propriozeption",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion der Wirbelsäule",
+     "explain": "Dafür sind ventral gelegene Muskeln zuständig."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 40"
+  },
+  {
+   "id": "a2r-propriozeption",
+   "type": "single",
+   "question": "Was bedeutet Propriozeption und wo ist sie bei der autochthonen Rückenmuskulatur besonders wichtig?",
+   "options": [
+    {
+     "text": "Ortung der Körperposition im dreidimensionalen Raum, v. a. im Hals-/Nackenbereich",
+     "correct": true
+    },
+    {
+     "text": "Schmerzwahrnehmung, v. a. in der Lendenregion"
+    },
+    {
+     "text": "Temperaturwahrnehmung, v. a. am Thorax"
+    },
+    {
+     "text": "Kraftentwicklung, v. a. am Becken"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 40"
+  },
+  {
+   "id": "a2r-autochthon-gliederung",
+   "type": "multiple",
+   "question": "Wie wird die autochthone Rückenmuskulatur gegliedert?",
+   "options": [
+    {
+     "text": "Lateraler Trakt",
+     "correct": true
+    },
+    {
+     "text": "Medialer Trakt",
+     "correct": true
+    },
+    {
+     "text": "Mm. suboccipitales",
+     "correct": true
+    },
+    {
+     "text": "Spinokostale Muskeln",
+     "explain": "Die Mm. serrati posteriores gehören zur sekundären Rückenmuskulatur."
+    },
+    {
+     "text": "Spinohumerale Muskeln"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 40"
+  },
+  {
+   "id": "a2r-trakt-merkmale",
+   "type": "matching",
+   "question": "Ordne die Merkmale dem Trakt zu.",
+   "pairs": [
+    {
+     "left": "Lateraler Trakt",
+     "right": "vom Becken bis zum Hinterhaupt, hauptsächlich lange Muskeln, kaudal am kräftigsten"
+    },
+    {
+     "left": "Medialer Trakt",
+     "right": "in der Tiefe zwischen Procc. transversi und Procc. spinosi, kurze und lange Muskeln"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 40"
+  },
+  {
+   "id": "a2r-trakt-lage",
+   "type": "single",
+   "question": "Welcher Trakt der autochthonen Rückenmuskulatur liegt oberflächlicher?",
+   "options": [
+    {
+     "text": "Der laterale Trakt, er bedeckt den medialen Trakt",
+     "correct": true
+    },
+    {
+     "text": "Der mediale Trakt, er bedeckt den lateralen Trakt"
+    },
+    {
+     "text": "Beide liegen nebeneinander in derselben Schicht"
+    },
+    {
+     "text": "Die Mm. suboccipitales bedecken beide"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 40"
+  },
+  {
+   "id": "a2r-lateral-kraeftig",
+   "type": "single",
+   "question": "Wo ist der laterale Trakt am kräftigsten?",
+   "options": [
+    {
+     "text": "Kaudal",
+     "correct": true
+    },
+    {
+     "text": "Kranial am Hinterhaupt"
+    },
+    {
+     "text": "In der mittleren BWS"
+    },
+    {
+     "text": "Überall gleich"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 40"
+  },
+  {
+   "id": "a2r-erector-begriff",
+   "type": "single",
+   "question": "Was bezeichnet **M. erector spinae** in der engeren Definition?",
+   "options": [
+    {
+     "text": "Die langen, longitudinal und parallel entlang der Wirbelsäule verlaufenden Anteile, die wesentlich für Extension und Stabilisierung verantwortlich sind",
+     "correct": true
+    },
+    {
+     "text": "Nur die Mm. suboccipitales"
+    },
+    {
+     "text": "Die sekundäre Rückenmuskulatur"
+    },
+    {
+     "text": "Nur die kurzen Muskeln des medialen Trakts"
+    }
+   ],
+   "explanation": "Manchmal wird der Begriff auch für die Gesamtheit der autochthonen Rückenmuskeln verwendet.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-erector-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln nennt die Folie als Anteile des M. erector spinae?",
+   "options": [
+    {
+     "text": "M. iliocostalis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus",
+     "correct": true
+    },
+    {
+     "text": "M. spinalis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-erector-verlauf",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. erector spinae ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "M. iliocostalis",
+     "right": "zwischen Crista iliaca, Costae und Procc. transversi"
+    },
+    {
+     "left": "M. longissimus",
+     "right": "zwischen Os sacrum, Procc. spinosi, Procc. transversi, Costae und Proc. mastoideus"
+    },
+    {
+     "left": "M. spinalis",
+     "right": "zwischen Procc. spinosi, überspringt dabei Wirbel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-erector-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. erector spinae?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Verspannen und Stabilisieren der Wirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion"
+    },
+    {
+     "text": "Hebung der Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-erector-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. erector spinae innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "N. accessorius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-erector-medial-lateral",
+   "type": "order",
+   "question": "Ordne die drei Anteile des M. erector spinae von medial nach lateral.",
+   "items": [
+    "M. spinalis",
+    "M. longissimus",
+    "M. iliocostalis"
+   ],
+   "image": "images/erector-spinae.jpg",
+   "explanation": "Der M. spinalis liegt direkt an den Procc. spinosi, der M. iliocostalis am weitesten lateral an den Costae.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-img-erector",
+   "type": "image",
+   "question": "Benenne die drei Anteile des M. erector spinae (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 4,
+     "y": 24.1,
+     "answer": "M. spinalis"
+    },
+    {
+     "n": 2,
+     "x": 4,
+     "y": 47.5,
+     "answer": "M. longissimus"
+    },
+    {
+     "n": 3,
+     "x": 4,
+     "y": 55.3,
+     "answer": "M. iliocostalis"
+    }
+   ],
+   "distractors": [
+    "M. splenius",
+    "M. multifidus"
+   ],
+   "image": "images/erector-spinae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-systeme-muskeln",
+   "type": "matching",
+   "question": "Ordne die Muskeln ihrem System zu.",
+   "pairs": [
+    {
+     "left": "Spinales System",
+     "right": "Mm. interspinales, M. spinalis"
+    },
+    {
+     "left": "Transversospinales System",
+     "right": "Mm. rotatores, Mm. multifidi, M. semispinalis"
+    },
+    {
+     "left": "Sakrospinales System",
+     "right": "M. longissimus, M. iliocostalis"
+    },
+    {
+     "left": "Spinotransversales System",
+     "right": "M. splenius"
+    },
+    {
+     "left": "Intertransversales System",
+     "right": "Mm. intertransversarii"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-systeme-verlauf",
+   "type": "matching",
+   "question": "Ordne jedem System sein Verlaufsprinzip zu.",
+   "pairs": [
+    {
+     "left": "Spinales System",
+     "right": "zwischen Procc. spinosi"
+    },
+    {
+     "left": "Transversospinales System",
+     "right": "von Procc. transversi zu höher gelegenen Procc. spinosi"
+    },
+    {
+     "left": "Sakrospinales System",
+     "right": "vom Os sacrum über Wirbelfortsätze und Costae zum Proc. mastoideus"
+    },
+    {
+     "left": "Spinotransversales System",
+     "right": "von Procc. spinosi zu höher gelegenen Procc. transversi bzw. zum Proc. mastoideus"
+    },
+    {
+     "left": "Intertransversales System",
+     "right": "zwischen Procc. transversi"
+    },
+    {
+     "left": "Mm. levatores costarum",
+     "right": "von Procc. transversi zu darunter liegenden Costae"
+    }
+   ],
+   "explanation": "Die Namen beschreiben den Weg: „transversospinal“ heißt vom Proc. transversus zum Proc. spinosus, „spinotransversal“ umgekehrt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 42"
+  },
+  {
+   "id": "a2r-medialer-trakt-systeme",
+   "type": "multiple",
+   "question": "Welche Systeme gehören zum **medialen Trakt**?",
+   "options": [
+    {
+     "text": "Spinales System",
+     "correct": true
+    },
+    {
+     "text": "Transversospinales System",
+     "correct": true
+    },
+    {
+     "text": "Sakrospinales System"
+    },
+    {
+     "text": "Spinotransversales System"
+    },
+    {
+     "text": "Intertransversales System"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-lateraler-trakt-systeme",
+   "type": "multiple",
+   "question": "Welche Systeme bzw. Muskeln gehören zum **lateralen Trakt**?",
+   "options": [
+    {
+     "text": "Sakrospinales System",
+     "correct": true
+    },
+    {
+     "text": "Spinotransversales System",
+     "correct": true
+    },
+    {
+     "text": "Intertransversales System",
+     "correct": true
+    },
+    {
+     "text": "Mm. levatores costarum",
+     "correct": true
+    },
+    {
+     "text": "Spinales System"
+    },
+    {
+     "text": "Transversospinales System"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-medialer-trakt-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zum medialen Trakt?",
+   "options": [
+    {
+     "text": "Mm. interspinales",
+     "correct": true
+    },
+    {
+     "text": "M. spinalis",
+     "correct": true
+    },
+    {
+     "text": "Mm. rotatores",
+     "correct": true
+    },
+    {
+     "text": "Mm. multifidi",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius"
+    },
+    {
+     "text": "M. longissimus"
+    },
+    {
+     "text": "M. iliocostalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-lateraler-trakt-muskeln",
+   "type": "multiple",
+   "question": "Welche Muskeln gehören zum lateralen Trakt?",
+   "options": [
+    {
+     "text": "M. longissimus",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius",
+     "correct": true
+    },
+    {
+     "text": "Mm. intertransversarii",
+     "correct": true
+    },
+    {
+     "text": "Mm. levatores costarum",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis"
+    },
+    {
+     "text": "Mm. multifidi"
+    },
+    {
+     "text": "M. spinalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-system-splenius",
+   "type": "single",
+   "question": "Zu welchem System gehört der M. splenius?",
+   "options": [
+    {
+     "text": "Spinotransversales System (lateraler Trakt)",
+     "correct": true
+    },
+    {
+     "text": "Transversospinales System (medialer Trakt)"
+    },
+    {
+     "text": "Sakrospinales System (lateraler Trakt)"
+    },
+    {
+     "text": "Spinales System (medialer Trakt)"
+    }
+   ],
+   "explanation": "Er zieht von Procc. spinosi nach kranial-lateral zu Procc. transversi bzw. zum Proc. mastoideus.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 42"
+  },
+  {
+   "id": "a2r-system-semispinalis",
+   "type": "single",
+   "question": "Zu welchem System gehört der M. semispinalis?",
+   "options": [
+    {
+     "text": "Transversospinales System (medialer Trakt)",
+     "correct": true
+    },
+    {
+     "text": "Spinotransversales System (lateraler Trakt)"
+    },
+    {
+     "text": "Spinales System (medialer Trakt)"
+    },
+    {
+     "text": "Intertransversales System (lateraler Trakt)"
+    }
+   ],
+   "explanation": "Er zieht von Procc. transversi zu höher gelegenen Procc. spinosi bzw. zum Os occipitale.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 42"
+  },
+  {
+   "id": "a2r-system-spinalis",
+   "type": "single",
+   "question": "Der M. spinalis gehört nach der Folie zum M. erector spinae. Zu welchem Trakt und System zählt er?",
+   "options": [
+    {
+     "text": "Medialer Trakt, spinales System",
+     "correct": true
+    },
+    {
+     "text": "Lateraler Trakt, sakrospinales System"
+    },
+    {
+     "text": "Lateraler Trakt, spinotransversales System"
+    },
+    {
+     "text": "Medialer Trakt, transversospinales System"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-verlauf-logik",
+   "type": "single",
+   "question": "Ein Muskel entspringt am Proc. transversus eines Brustwirbels und setzt am Proc. spinosus eines höher gelegenen Wirbels an. Zu welchem System gehört er?",
+   "options": [
+    {
+     "text": "Transversospinales System",
+     "correct": true
+    },
+    {
+     "text": "Spinotransversales System"
+    },
+    {
+     "text": "Spinales System"
+    },
+    {
+     "text": "Intertransversales System"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 42"
+  },
+  {
+   "id": "a2r-ventrale-innervation",
+   "type": "multiple",
+   "question": "Die Folien markieren einige Muskeln des lateralen Trakts mit einem Stern, weil sie (auch) von **Rr. ventrales** innerviert werden. Welche sind das?",
+   "options": [
+    {
+     "text": "Mm. intertransversarii laterales lumborum",
+     "correct": true
+    },
+    {
+     "text": "Mm. intertransversarii anteriores cervicis",
+     "correct": true
+    },
+    {
+     "text": "Mm. levatores costarum",
+     "correct": true
+    },
+    {
+     "text": "Mm. intertransversarii mediales lumborum",
+     "explain": "Sie werden von Rr. dorsales innerviert."
+    },
+    {
+     "text": "M. splenius"
+    },
+    {
+     "text": "M. iliocostalis"
+    }
+   ],
+   "explanation": "Mm. levatores costarum: Rr. dorsales et Rr. ventrales. Alle übrigen autochthonen Rückenmuskeln: Rr. dorsales nervorum spinalium.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 49"
+  },
+  {
+   "id": "a2r-interspinales-verlauf",
+   "type": "matching",
+   "question": "Ordne den Verlauf zu.",
+   "pairs": [
+    {
+     "left": "Mm. interspinales cervicis",
+     "right": "zwischen Procc. spinosi der HWS"
+    },
+    {
+     "left": "Mm. interspinales lumborum",
+     "right": "zwischen Procc. spinosi der LWS"
+    },
+    {
+     "left": "M. spinalis thoracis",
+     "right": "zwischen Procc. spinosi von L 3 bis Th 2"
+    },
+    {
+     "left": "M. spinalis cervicis",
+     "right": "zwischen Procc. spinosi von Th 2 bis C 2"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-interspinales-funktion",
+   "type": "single",
+   "question": "Welche Funktion haben die Mm. interspinales?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Rotation"
+    },
+    {
+     "text": "Lateralflexion und Rotation"
+    },
+    {
+     "text": "Ventralflexion"
+    }
+   ],
+   "explanation": "Sie verbinden benachbarte Procc. spinosi nahe der Medianebene und haben deshalb keinen Hebel für Seitneigung oder Drehung.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-spinalis-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. spinalis?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Rotation"
+    },
+    {
+     "text": "Ventralflexion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-spinalis-unterschied",
+   "type": "single",
+   "question": "Worin unterscheidet sich der M. spinalis im Verlauf von den Mm. interspinales?",
+   "options": [
+    {
+     "text": "Er überspringt Wirbel, während die Mm. interspinales benachbarte Procc. spinosi verbinden",
+     "correct": true
+    },
+    {
+     "text": "Er entspringt an Procc. transversi"
+    },
+    {
+     "text": "Er setzt an den Costae an"
+    },
+    {
+     "text": "Er zieht zum Proc. mastoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-spinal-innervation",
+   "type": "single",
+   "question": "Wodurch werden Mm. interspinales und M. spinalis innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium"
+    },
+    {
+     "text": "Nn. intercostales"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-interspinales-regionen",
+   "type": "single",
+   "question": "In welchen Abschnitten der Wirbelsäule nennt die Folie Mm. interspinales?",
+   "options": [
+    {
+     "text": "HWS und LWS",
+     "correct": true
+    },
+    {
+     "text": "Nur BWS"
+    },
+    {
+     "text": "BWS und Os sacrum"
+    },
+    {
+     "text": "Nur LWS"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-img-schema-spinal",
+   "type": "image",
+   "question": "Welche Muskeln des spinalen Systems zeigen die Nummern im Schema (Ansicht von dorsal)?",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "Mm. interspinales cervicis"
+    },
+    {
+     "n": 2,
+     "answer": "Mm. interspinales lumborum"
+    },
+    {
+     "n": 3,
+     "answer": "M. spinalis thoracis"
+    },
+    {
+     "n": 4,
+     "answer": "M. spinalis cervicis"
+    }
+   ],
+   "distractors": [
+    "Mm. rotatores breves",
+    "M. multifidus"
+   ],
+   "image": "images/schema-spinal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-img-spinal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (spinales System, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.9,
+     "y": 7.2,
+     "answer": "Atlas"
+    },
+    {
+     "n": 2,
+     "x": 66.1,
+     "y": 12.7,
+     "answer": "Mm. interspinales cervicis"
+    },
+    {
+     "n": 3,
+     "x": 28.4,
+     "y": 21.1,
+     "answer": "Proc. spinosus C VII (Vertebra prominens)"
+    },
+    {
+     "n": 4,
+     "x": 66.3,
+     "y": 67.5,
+     "answer": "Mm. interspinales lumborum"
+    }
+   ],
+   "distractors": [
+    "Axis",
+    "M. spinalis cervicis",
+    "M. spinalis thoracis"
+   ],
+   "image": "images/spinales-system.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-img-spinal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (spinales System, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.9,
+     "y": 9.7,
+     "answer": "Axis"
+    },
+    {
+     "n": 2,
+     "x": 69.6,
+     "y": 20.5,
+     "answer": "M. spinalis cervicis"
+    },
+    {
+     "n": 3,
+     "x": 86.5,
+     "y": 40.1,
+     "answer": "M. spinalis thoracis"
+    },
+    {
+     "n": 4,
+     "x": 78.0,
+     "y": 82.7,
+     "answer": "Os sacrum"
+    }
+   ],
+   "distractors": [
+    "Mm. interspinales cervicis",
+    "Proc. spinosus C VII (Vertebra prominens)",
+    "Mm. interspinales lumborum"
+   ],
+   "image": "images/spinales-system.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 43"
+  },
+  {
+   "id": "a2r-rotatores-ursprung",
+   "type": "single",
+   "question": "Wo entspringen die Mm. rotatores breves et longi thoracis?",
+   "options": [
+    {
+     "text": "Am Proc. transversus in der BWS",
+     "correct": true
+    },
+    {
+     "text": "Am Proc. spinosus in der BWS"
+    },
+    {
+     "text": "Am Angulus costae"
+    },
+    {
+     "text": "Am Os sacrum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-rotatores-ansatz",
+   "type": "matching",
+   "question": "Wo setzen die Mm. rotatores an?",
+   "pairs": [
+    {
+     "left": "M. rotator brevis",
+     "right": "Proc. spinosus des nächsten kranialen Wirbels"
+    },
+    {
+     "left": "M. rotator longus",
+     "right": "Proc. spinosus des übernächsten kranialen Wirbels"
+    }
+   ],
+   "distractors": [
+    "Proc. transversus des nächsten kranialen Wirbels"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-rotatores-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen haben die Mm. rotatores?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung der Bewegungssegmente",
+     "correct": true
+    },
+    {
+     "text": "Hebung der Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-multifidus-ursprung",
+   "type": "single",
+   "question": "Wo entspringt der M. multifidus?",
+   "options": [
+    {
+     "text": "An Procc. transversi (vom Os sacrum bis C 2)",
+     "correct": true
+    },
+    {
+     "text": "An Procc. spinosi (vom Os sacrum bis C 2)"
+    },
+    {
+     "text": "An der Crista iliaca und den unteren Costae"
+    },
+    {
+     "text": "An der Linea nuchalis inferior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-multifidus-ansatz",
+   "type": "single",
+   "question": "Wo setzt der M. multifidus an?",
+   "options": [
+    {
+     "text": "Am Proc. spinosus des 3. bis 5. nächsthöheren Wirbels",
+     "correct": true
+    },
+    {
+     "text": "Am Proc. spinosus des nächsten kranialen Wirbels"
+    },
+    {
+     "text": "Am Proc. transversus des 3. bis 5. nächsthöheren Wirbels"
+    },
+    {
+     "text": "Am Proc. mastoideus"
+    }
+   ],
+   "explanation": "Er überspringt dabei 2 bis 4 Wirbel.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-multifidus-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. multifidus?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Verspannen und Stabilisieren der Wirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-multifidus-abschnitte",
+   "type": "single",
+   "question": "In welchen Abschnitten kommt der M. multifidus vor?",
+   "options": [
+    {
+     "text": "Lumbal, thorakal und zervikal (lumborum, thoracis et cervicis)",
+     "correct": true
+    },
+    {
+     "text": "Nur thorakal"
+    },
+    {
+     "text": "Nur lumbal"
+    },
+    {
+     "text": "Nur zervikal"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-transversospinal-laenge",
+   "type": "order",
+   "question": "Ordne die Muskeln des transversospinalen Systems nach der Zahl der übersprungenen Wirbel (von wenigen zu vielen).",
+   "items": [
+    "Mm. rotatores breves",
+    "Mm. rotatores longi",
+    "M. multifidus",
+    "M. semispinalis"
+   ],
+   "explanation": "Rotatores breves ziehen zum nächsten, longi zum übernächsten Wirbel, der M. multifidus überspringt 2 bis 4 und der M. semispinalis mehr als 5 Wirbel. Je kürzer die Fasern, desto tiefer liegen sie.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-transversospinal-ueberspringen",
+   "type": "matching",
+   "question": "Wie viele Wirbel überspringen die Muskeln?",
+   "pairs": [
+    {
+     "left": "M. rotator brevis",
+     "right": "keinen, er zieht zum nächsten kranialen Wirbel"
+    },
+    {
+     "left": "M. rotator longus",
+     "right": "einen, er zieht zum übernächsten kranialen Wirbel"
+    },
+    {
+     "left": "M. multifidus",
+     "right": "2 bis 4 Wirbel"
+    },
+    {
+     "left": "M. semispinalis",
+     "right": "mehr als 5 Wirbel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-img-schema-rot-mult",
+   "type": "image",
+   "question": "Welche Muskeln zeigen die Nummern im Schema (Ansicht von dorsal)?",
+   "labels": [
+    {
+     "n": 5,
+     "answer": "Mm. rotatores breves"
+    },
+    {
+     "n": 6,
+     "answer": "Mm. rotatores longi"
+    },
+    {
+     "n": 7,
+     "answer": "M. multifidus"
+    }
+   ],
+   "distractors": [
+    "M. semispinalis thoracis",
+    "Mm. interspinales lumborum"
+   ],
+   "image": "images/schema-rotatores-multifidus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 44"
+  },
+  {
+   "id": "a2r-semispinalis-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. semispinalis ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. semispinalis thoracis",
+     "right": "Procc. transversi der unteren BW"
+    },
+    {
+     "left": "M. semispinalis cervicis",
+     "right": "Procc. transversi der oberen BW"
+    },
+    {
+     "left": "M. semispinalis capitis",
+     "right": "Procc. transversi der unteren HW und oberen BW"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-semispinalis-ansatz",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. semispinalis ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. semispinalis thoracis",
+     "right": "Procc. spinosi der unteren HW und oberen BW"
+    },
+    {
+     "left": "M. semispinalis cervicis",
+     "right": "Procc. spinosi der HW"
+    },
+    {
+     "left": "M. semispinalis capitis",
+     "right": "Os occipitale zwischen Linea nuchalis superior und inferior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-semispinalis-capitis-ansatz",
+   "type": "single",
+   "question": "Wo genau setzt der M. semispinalis capitis an?",
+   "options": [
+    {
+     "text": "Am Os occipitale zwischen Linea nuchalis superior und Linea nuchalis inferior",
+     "correct": true
+    },
+    {
+     "text": "Am Proc. mastoideus"
+    },
+    {
+     "text": "An der lateralen Linea nuchalis superior"
+    },
+    {
+     "text": "Am Tuberculum posterius atlantis"
+    }
+   ],
+   "image": "images/transversospinal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-semispinalis-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. semispinalis?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Verspannen und Stabilisieren der Wirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Hebung der Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-semispinalis-ueberspringen",
+   "type": "single",
+   "question": "Wie viele Wirbel überspringen die Fasern des M. semispinalis?",
+   "options": [
+    {
+     "text": "Mehr als 5",
+     "correct": true
+    },
+    {
+     "text": "Keinen"
+    },
+    {
+     "text": "Einen"
+    },
+    {
+     "text": "2 bis 4"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-semispinalis-name",
+   "type": "single",
+   "question": "Der Name „semispinalis“ passt zum Verlauf des Muskels. Welcher Anteil der Wirbel dient als Ansatz, welcher als Ursprung?",
+   "options": [
+    {
+     "text": "Ursprung an Procc. transversi, Ansatz an Procc. spinosi (bzw. am Os occipitale)",
+     "correct": true
+    },
+    {
+     "text": "Ursprung an Procc. spinosi, Ansatz an Procc. transversi"
+    },
+    {
+     "text": "Ursprung und Ansatz an Procc. spinosi"
+    },
+    {
+     "text": "Ursprung und Ansatz an Procc. transversi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-img-schema-semispinalis",
+   "type": "image",
+   "question": "Welche Anteile des M. semispinalis zeigen die Nummern im Schema (Ansicht von dorsal)?",
+   "labels": [
+    {
+     "n": 8,
+     "answer": "M. semispinalis thoracis"
+    },
+    {
+     "n": 9,
+     "answer": "M. semispinalis cervicis"
+    },
+    {
+     "n": 10,
+     "answer": "M. semispinalis capitis"
+    }
+   ],
+   "distractors": [
+    "M. spinalis cervicis",
+    "M. splenius capitis"
+   ],
+   "image": "images/schema-semispinalis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-img-transversospinal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (transversospinales System, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 56.8,
+     "y": 4.7,
+     "answer": "Linea nuchalis superior"
+    },
+    {
+     "n": 2,
+     "x": 78.1,
+     "y": 21.6,
+     "answer": "M. semispinalis cervicis"
+    },
+    {
+     "n": 3,
+     "x": 26.6,
+     "y": 35.6,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 23.3,
+     "y": 52.4,
+     "answer": "Mm. rotatores breves"
+    },
+    {
+     "n": 5,
+     "x": 29.8,
+     "y": 85.7,
+     "answer": "Os sacrum"
+    }
+   ],
+   "distractors": [
+    "Linea nuchalis inferior",
+    "M. semispinalis capitis",
+    "Proc. spinosus C VII (Vertebra prominens)"
+   ],
+   "image": "images/transversospinal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-img-transversospinal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (transversospinales System, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.3,
+     "y": 11.8,
+     "answer": "Linea nuchalis inferior"
+    },
+    {
+     "n": 2,
+     "x": 41.3,
+     "y": 25.7,
+     "answer": "Proc. spinosus C VII (Vertebra prominens)"
+    },
+    {
+     "n": 3,
+     "x": 23.5,
+     "y": 41.4,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 4,
+     "x": 44.3,
+     "y": 67.9,
+     "answer": "Procc. costales"
+    }
+   ],
+   "distractors": [
+    "M. semispinalis capitis",
+    "M. semispinalis cervicis",
+    "M. semispinalis thoracis"
+   ],
+   "image": "images/transversospinal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-img-transversospinal-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (transversospinales System, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.1,
+     "y": 14.2,
+     "answer": "M. semispinalis capitis"
+    },
+    {
+     "n": 2,
+     "x": 32.7,
+     "y": 30.8,
+     "answer": "M. semispinalis thoracis"
+    },
+    {
+     "n": 3,
+     "x": 23.3,
+     "y": 45.0,
+     "answer": "Mm. rotatores longi"
+    },
+    {
+     "n": 4,
+     "x": 78.1,
+     "y": 69.3,
+     "answer": "M. multifidus"
+    }
+   ],
+   "distractors": [
+    "M. semispinalis cervicis",
+    "Proc. spinosus C VII (Vertebra prominens)",
+    "Proc. transversus"
+   ],
+   "image": "images/transversospinal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 45"
+  },
+  {
+   "id": "a2r-longissimus-thoracis-ursprung",
+   "type": "multiple",
+   "question": "Wo entspringt der **M. longissimus thoracis**?",
+   "options": [
+    {
+     "text": "Os sacrum",
+     "correct": true
+    },
+    {
+     "text": "Crista iliaca",
+     "correct": true
+    },
+    {
+     "text": "Procc. spinosi der LWS",
+     "correct": true
+    },
+    {
+     "text": "Procc. transversi der unteren BWS",
+     "correct": true
+    },
+    {
+     "text": "Fascia thoracolumbalis (Aponeurosis lumbodorsalis)",
+     "correct": true
+    },
+    {
+     "text": "Proc. mastoideus"
+    },
+    {
+     "text": "Angulus inferior scapulae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 46"
+  },
+  {
+   "id": "a2r-longissimus-thoracis-ansatz",
+   "type": "multiple",
+   "question": "Wo setzt der **M. longissimus thoracis** an?",
+   "options": [
+    {
+     "text": "Costae",
+     "correct": true
+    },
+    {
+     "text": "Procc. costales der LWS",
+     "correct": true
+    },
+    {
+     "text": "Procc. transversi der BWS",
+     "correct": true
+    },
+    {
+     "text": "Procc. spinosi der BWS"
+    },
+    {
+     "text": "Proc. mastoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 46"
+  },
+  {
+   "id": "a2r-longissimus-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. longissimus ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. longissimus thoracis",
+     "right": "Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis"
+    },
+    {
+     "left": "M. longissimus cervicis",
+     "right": "Procc. transversi der oberen BW"
+    },
+    {
+     "left": "M. longissimus capitis",
+     "right": "Procc. transversi der oberen BW sowie Procc. transversi und articulares der unteren HW"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 46"
+  },
+  {
+   "id": "a2r-longissimus-ansatz",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. longissimus ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. longissimus thoracis",
+     "right": "Costae, Procc. costales der LWS, Procc. transversi der BWS"
+    },
+    {
+     "left": "M. longissimus cervicis",
+     "right": "Procc. transversi von C 2 bis C 5"
+    },
+    {
+     "left": "M. longissimus capitis",
+     "right": "Proc. mastoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 46"
+  },
+  {
+   "id": "a2r-longissimus-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. longissimus?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Verspannen der Wirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion"
+    },
+    {
+     "text": "Adduktion des Arms"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 46"
+  },
+  {
+   "id": "a2r-img-schema-longissimus",
+   "type": "image",
+   "question": "Welche Anteile des M. longissimus zeigen die Nummern im Schema (Ansicht von dorsal-lateral)?",
+   "labels": [
+    {
+     "n": 4,
+     "answer": "M. longissimus thoracis"
+    },
+    {
+     "n": 5,
+     "answer": "M. longissimus cervicis"
+    },
+    {
+     "n": 6,
+     "answer": "M. longissimus capitis"
+    }
+   ],
+   "distractors": [
+    "M. iliocostalis cervicis",
+    "M. splenius capitis"
+   ],
+   "image": "images/schema-longissimus.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 46"
+  },
+  {
+   "id": "a2r-iliocostalis-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. iliocostalis ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. iliocostalis lumborum",
+     "right": "Os sacrum, Crista iliaca, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)"
+    },
+    {
+     "left": "M. iliocostalis thoracis",
+     "right": "untere Costae"
+    },
+    {
+     "left": "M. iliocostalis cervicis",
+     "right": "Costae 3 bis 7"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-iliocostalis-ansatz",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. iliocostalis ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. iliocostalis lumborum",
+     "right": "untere Costae, Procc. costales der oberen LWS"
+    },
+    {
+     "left": "M. iliocostalis thoracis",
+     "right": "obere Costae"
+    },
+    {
+     "left": "M. iliocostalis cervicis",
+     "right": "Procc. transversi von C 4 bis C 6"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-iliocostalis-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. iliocostalis?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Verspannen der Wirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Rotation zur Gegenseite"
+    },
+    {
+     "text": "Hebung der Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-iliocostalis-name",
+   "type": "single",
+   "question": "Was verrät der Name **M. iliocostalis** über den Muskel?",
+   "options": [
+    {
+     "text": "Er zieht vom Os ilium (Crista iliaca) zu den Costae",
+     "correct": true
+    },
+    {
+     "text": "Er zieht vom Os ilium zum Os coccygis"
+    },
+    {
+     "text": "Er verbindet die Costae mit der Clavicula"
+    },
+    {
+     "text": "Er liegt zwischen den Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-iliocostalis-staffel",
+   "type": "single",
+   "question": "Wie baut sich der M. iliocostalis von kaudal nach kranial auf?",
+   "options": [
+    {
+     "text": "Staffelartig: Jeder Anteil entspringt dort, wo der vorige ansetzt (Becken → untere Costae → obere Costae → HWS)",
+     "correct": true
+    },
+    {
+     "text": "Als einheitlicher Muskelbauch vom Os sacrum zum Proc. mastoideus"
+    },
+    {
+     "text": "Als segmentale Muskeln zwischen benachbarten Costae"
+    },
+    {
+     "text": "Als Muskel, der nur an Procc. spinosi ansetzt"
+    }
+   ],
+   "explanation": "M. iliocostalis lumborum: Becken → untere Costae. M. iliocostalis thoracis: untere → obere Costae. M. iliocostalis cervicis: Costae 3 bis 7 → Procc. transversi C 4 bis C 6.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-img-schema-iliocostalis",
+   "type": "image",
+   "question": "Welche Anteile des M. iliocostalis zeigen die Nummern im Schema (Ansicht von dorsal-lateral)?",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "M. iliocostalis lumborum"
+    },
+    {
+     "n": 2,
+     "answer": "M. iliocostalis thoracis"
+    },
+    {
+     "n": 3,
+     "answer": "M. iliocostalis cervicis"
+    }
+   ],
+   "distractors": [
+    "M. longissimus thoracis",
+    "Mm. levatores costarum longi"
+   ],
+   "image": "images/schema-iliocostalis.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-img-sakrospinal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (sakrospinales System, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.2,
+     "y": 5.8,
+     "answer": "Proc. mastoideus"
+    },
+    {
+     "n": 2,
+     "x": 59.9,
+     "y": 20.1,
+     "answer": "M. iliocostalis cervicis"
+    },
+    {
+     "n": 3,
+     "x": 74.9,
+     "y": 43.0,
+     "answer": "M. iliocostalis thoracis"
+    },
+    {
+     "n": 4,
+     "x": 65.9,
+     "y": 62.2,
+     "answer": "M. iliocostalis lumborum"
+    },
+    {
+     "n": 5,
+     "x": 66.1,
+     "y": 67.9,
+     "answer": "Crista iliaca"
+    }
+   ],
+   "distractors": [
+    "M. longissimus capitis",
+    "M. longissimus cervicis",
+    "M. longissimus thoracis"
+   ],
+   "image": "images/sakrospinal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-img-sakrospinal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (sakrospinales System, Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.7,
+     "y": 10.5,
+     "answer": "M. longissimus capitis"
+    },
+    {
+     "n": 2,
+     "x": 66.1,
+     "y": 25.8,
+     "answer": "M. longissimus cervicis"
+    },
+    {
+     "n": 3,
+     "x": 74.7,
+     "y": 48.8,
+     "answer": "M. longissimus thoracis"
+    },
+    {
+     "n": 4,
+     "x": 19.1,
+     "y": 64.8,
+     "answer": "Procc. costales L I–V"
+    },
+    {
+     "n": 5,
+     "x": 66.1,
+     "y": 81.4,
+     "answer": "Os sacrum"
+    }
+   ],
+   "distractors": [
+    "M. iliocostalis cervicis",
+    "M. iliocostalis thoracis",
+    "M. iliocostalis lumborum"
+   ],
+   "image": "images/sakrospinal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-sakrospinal-innervation",
+   "type": "single",
+   "question": "Wodurch werden M. longissimus und M. iliocostalis innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium"
+    },
+    {
+     "text": "Nn. intercostales"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-splenius-ursprung",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. splenius ihren **Ursprung** zu.",
+   "pairs": [
+    {
+     "left": "M. splenius cervicis",
+     "right": "Procc. spinosi von Th 3 bis Th 6"
+    },
+    {
+     "left": "M. splenius capitis",
+     "right": "Procc. spinosi der unteren HW und oberen BW"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-splenius-ansatz",
+   "type": "matching",
+   "question": "Ordne den Anteilen des M. splenius ihren **Ansatz** zu.",
+   "pairs": [
+    {
+     "left": "M. splenius cervicis",
+     "right": "Procc. transversi von Atlas und Axis"
+    },
+    {
+     "left": "M. splenius capitis",
+     "right": "Proc. mastoideus und laterale Linea nuchalis superior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-splenius-verlauf",
+   "type": "single",
+   "question": "Wie verlaufen die Mm. splenii?",
+   "options": [
+    {
+     "text": "Von der Wirbelsäule V-förmig als breite Muskelplatten nach kraniolateral",
+     "correct": true
+    },
+    {
+     "text": "Von den Procc. transversi nach kraniomedial"
+    },
+    {
+     "text": "Senkrecht zwischen benachbarten Procc. spinosi"
+    },
+    {
+     "text": "Horizontal von der Wirbelsäule zur Scapula"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-splenius-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der M. splenius?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion"
+    },
+    {
+     "text": "Hebung der Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-splenius-innervation",
+   "type": "single",
+   "question": "Wodurch wird der M. splenius innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "N. accessorius"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "N. suboccipitalis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-img-schema-splenius",
+   "type": "image",
+   "question": "Welche Anteile des M. splenius zeigen die Nummern im Schema?",
+   "labels": [
+    {
+     "n": 7,
+     "answer": "M. splenius cervicis"
+    },
+    {
+     "n": 8,
+     "answer": "M. splenius capitis"
+    }
+   ],
+   "distractors": [
+    "M. semispinalis capitis",
+    "M. longissimus capitis"
+   ],
+   "image": "images/schema-splenius.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-intertransversarii-verlauf",
+   "type": "matching",
+   "question": "Zwischen welchen Strukturen verlaufen die Mm. intertransversarii?",
+   "pairs": [
+    {
+     "left": "Mm. intertransversarii mediales lumborum",
+     "right": "zwischen Procc. mamillares der LWS"
+    },
+    {
+     "left": "Mm. intertransversarii laterales lumborum",
+     "right": "zwischen Procc. costales der LWS"
+    },
+    {
+     "left": "Mm. intertransversarii posteriores cervicis",
+     "right": "zwischen Tubercula posteriora der HWS"
+    },
+    {
+     "left": "Mm. intertransversarii anteriores cervicis",
+     "right": "zwischen Tubercula anteriora der HWS"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 49"
+  },
+  {
+   "id": "a2r-intertransversarii-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen haben die Mm. intertransversarii?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Stabilisierung",
+     "correct": true
+    },
+    {
+     "text": "Rotation"
+    },
+    {
+     "text": "Hebung der Costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 49"
+  },
+  {
+   "id": "a2r-intertransversarii-innervation",
+   "type": "matching",
+   "question": "Ordne die Innervation zu.",
+   "pairs": [
+    {
+     "left": "Mm. intertransversarii mediales lumborum et posteriores cervicis",
+     "right": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "left": "Mm. intertransversarii laterales lumborum et anteriores cervicis",
+     "right": "Rr. ventrales nervorum spinalium"
+    }
+   ],
+   "explanation": "Die lateralen lumbalen und die anterioren zervikalen Muskeln liegen an den Rippenrudimenten (Proc. costalis, Tuberculum anterius) und werden wie ventrale Muskulatur von Rr. ventrales versorgt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 49"
+  },
+  {
+   "id": "a2r-img-schema-intertransv",
+   "type": "image",
+   "question": "Welche Muskeln zeigen die Nummern im Schema (Ansicht von dorsal-lateral)?",
+   "labels": [
+    {
+     "n": 9,
+     "answer": "Mm. intertransversarii mediales lumborum"
+    },
+    {
+     "n": 10,
+     "answer": "Mm. intertransversarii laterales lumborum"
+    },
+    {
+     "n": 11,
+     "answer": "Mm. intertransversarii posteriores et anteriores cervicis"
+    },
+    {
+     "n": 12,
+     "answer": "Mm. levatores costarum breves"
+    },
+    {
+     "n": 13,
+     "answer": "Mm. levatores costarum longi"
+    }
+   ],
+   "distractors": [
+    "Mm. rotatores breves",
+    "Mm. interspinales lumborum"
+   ],
+   "image": "images/schema-intertransversarii-levatores.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-levatores-ursprung",
+   "type": "single",
+   "question": "Wo entspringen die Mm. levatores costarum?",
+   "options": [
+    {
+     "text": "An den Procc. transversi von C 7 und der oberen 10 bis 11 BW",
+     "correct": true
+    },
+    {
+     "text": "An den Procc. spinosi von C 7 und der oberen BW"
+    },
+    {
+     "text": "An der Crista iliaca"
+    },
+    {
+     "text": "Am Angulus costae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-levatores-ansatz",
+   "type": "matching",
+   "question": "Wo setzen die Mm. levatores costarum an?",
+   "pairs": [
+    {
+     "left": "Mm. levatores costarum breves",
+     "right": "Angulus costae der nächsttieferen Costa"
+    },
+    {
+     "left": "Mm. levatores costarum longi",
+     "right": "Angulus costae der übernächsten Costa"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-levatores-funktion",
+   "type": "multiple",
+   "question": "Welche Funktionen nennt die Folie für die Mm. levatores costarum?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Lateralflexion",
+     "correct": true
+    },
+    {
+     "text": "Rotation",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-levatores-innervation",
+   "type": "single",
+   "question": "Wodurch werden die Mm. levatores costarum innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales et Rr. ventrales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "Nur Rr. dorsales nervorum spinalium"
+    },
+    {
+     "text": "N. thoracicus longus"
+    },
+    {
+     "text": "N. phrenicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-img-splenius-levatores-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. splenius, Mm. intertransversarii, Mm. levatores costarum; Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.6,
+     "y": 5.3,
+     "answer": "Linea nuchalis superior"
+    },
+    {
+     "n": 2,
+     "x": 77.1,
+     "y": 17.8,
+     "answer": "M. splenius capitis"
+    },
+    {
+     "n": 3,
+     "x": 77.3,
+     "y": 26.1,
+     "answer": "M. splenius cervicis"
+    },
+    {
+     "n": 4,
+     "x": 24.0,
+     "y": 52.5,
+     "answer": "Mm. levatores costarum longi"
+    },
+    {
+     "n": 5,
+     "x": 77.3,
+     "y": 69.3,
+     "answer": "Mm. intertransversarii laterales lumborum"
+    }
+   ],
+   "distractors": [
+    "Proc. mastoideus",
+    "Mm. intertransversarii posteriores cervicis",
+    "Tuberculum posterius"
+   ],
+   "image": "images/splenius-levatores.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-img-splenius-levatores-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. splenius, Mm. intertransversarii, Mm. levatores costarum; Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.2,
+     "y": 11.7,
+     "answer": "Proc. mastoideus"
+    },
+    {
+     "n": 2,
+     "x": 41.8,
+     "y": 22.1,
+     "answer": "Tuberculum posterius"
+    },
+    {
+     "n": 3,
+     "x": 26.6,
+     "y": 35.9,
+     "answer": "Costa V"
+    },
+    {
+     "n": 4,
+     "x": 77.3,
+     "y": 66.0,
+     "answer": "Proc. mammillaris"
+    },
+    {
+     "n": 5,
+     "x": 44.8,
+     "y": 70.7,
+     "answer": "Mm. intertransversarii mediales lumborum"
+    }
+   ],
+   "distractors": [
+    "Mm. intertransversarii posteriores cervicis",
+    "M. splenius capitis",
+    "Proc. spinosus C VII (Vertebra prominens)"
+   ],
+   "image": "images/splenius-levatores.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-img-splenius-levatores-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (M. splenius, Mm. intertransversarii, Mm. levatores costarum; Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.6,
+     "y": 17.8,
+     "answer": "Mm. intertransversarii posteriores cervicis"
+    },
+    {
+     "n": 2,
+     "x": 41.8,
+     "y": 26.1,
+     "answer": "Proc. spinosus C VII (Vertebra prominens)"
+    },
+    {
+     "n": 3,
+     "x": 24.2,
+     "y": 45.2,
+     "answer": "Mm. levatores costarum breves"
+    },
+    {
+     "n": 4,
+     "x": 44.8,
+     "y": 66.7,
+     "answer": "Proc. costalis"
+    }
+   ],
+   "distractors": [
+    "M. splenius capitis",
+    "Tuberculum posterius",
+    "M. splenius cervicis"
+   ],
+   "image": "images/splenius-levatores.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 50"
+  },
+  {
+   "id": "a2r-rotation-muskeln",
+   "type": "multiple",
+   "question": "Für welche autochthonen Rückenmuskeln nennen die Folien **Rotation** als Funktion?",
+   "options": [
+    {
+     "text": "Mm. rotatores",
+     "correct": true
+    },
+    {
+     "text": "M. multifidus",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius",
+     "correct": true
+    },
+    {
+     "text": "Mm. levatores costarum",
+     "correct": true
+    },
+    {
+     "text": "Mm. interspinales"
+    },
+    {
+     "text": "M. spinalis"
+    },
+    {
+     "text": "M. iliocostalis"
+    }
+   ],
+   "explanation": "Rotation setzt einen schrägen Faserverlauf voraus (transversospinal oder spinotransversal). Die längs verlaufenden Muskeln (M. spinalis, M. longissimus, M. iliocostalis) strecken und neigen zur Seite.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-mastoideus-ansatz",
+   "type": "multiple",
+   "question": "Welche autochthonen Rückenmuskeln setzen am **Proc. mastoideus** an?",
+   "options": [
+    {
+     "text": "M. longissimus capitis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis",
+     "correct": true
+    },
+    {
+     "text": "M. semispinalis capitis",
+     "explain": "Er setzt am Os occipitale zwischen Linea nuchalis superior und inferior an."
+    },
+    {
+     "text": "M. spinalis cervicis"
+    },
+    {
+     "text": "M. iliocostalis cervicis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-kopfansaetze",
+   "type": "matching",
+   "question": "Ordne den Kopfanteilen ihren Ansatz zu.",
+   "pairs": [
+    {
+     "left": "M. semispinalis capitis",
+     "right": "Os occipitale zwischen Linea nuchalis superior und inferior"
+    },
+    {
+     "left": "M. splenius capitis",
+     "right": "Proc. mastoideus und laterale Linea nuchalis superior"
+    },
+    {
+     "left": "M. longissimus capitis",
+     "right": "Proc. mastoideus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-hws-ansaetze",
+   "type": "matching",
+   "question": "Ordne den zervikalen Anteilen ihren Ansatz zu.",
+   "pairs": [
+    {
+     "left": "M. splenius cervicis",
+     "right": "Procc. transversi von Atlas und Axis"
+    },
+    {
+     "left": "M. longissimus cervicis",
+     "right": "Procc. transversi von C 2 bis C 5"
+    },
+    {
+     "left": "M. iliocostalis cervicis",
+     "right": "Procc. transversi von C 4 bis C 6"
+    },
+    {
+     "left": "M. semispinalis cervicis",
+     "right": "Procc. spinosi der HW"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 48"
+  },
+  {
+   "id": "a2r-ursprung-becken",
+   "type": "multiple",
+   "question": "Welche autochthonen Rückenmuskeln entspringen an Os sacrum und Crista iliaca?",
+   "options": [
+    {
+     "text": "M. longissimus thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. iliocostalis lumborum",
+     "correct": true
+    },
+    {
+     "text": "M. splenius cervicis"
+    },
+    {
+     "text": "M. semispinalis thoracis"
+    },
+    {
+     "text": "M. spinalis thoracis"
+    }
+   ],
+   "explanation": "Der M. multifidus entspringt ebenfalls bereits am Os sacrum.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 47"
+  },
+  {
+   "id": "a2r-gemeinsame-innervation",
+   "type": "single",
+   "question": "Welche Innervation ist allen typischen autochthonen Rückenmuskeln gemeinsam?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium"
+    },
+    {
+     "text": "Nn. intercostales"
+    },
+    {
+     "text": "Plexus brachialis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  },
+  {
+   "id": "a2r-schraeg-vs-laengs",
+   "type": "single",
+   "question": "Warum können M. spinalis, M. longissimus und M. iliocostalis laut Folien strecken und zur Seite neigen, aber nicht drehen?",
+   "options": [
+    {
+     "text": "Ihre Fasern verlaufen longitudinal parallel zur Wirbelsäule und nicht schräg zwischen Procc. transversi und Procc. spinosi",
+     "correct": true
+    },
+    {
+     "text": "Sie werden von Rr. ventrales innerviert"
+    },
+    {
+     "text": "Sie setzen nur an den Costae an"
+    },
+    {
+     "text": "Sie liegen ventral der Wirbelsäule"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 41"
+  }
+ ]
+}
