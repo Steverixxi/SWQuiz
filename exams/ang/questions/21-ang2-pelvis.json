@@ -1,0 +1,1945 @@
+{
+ "chapter": "ANG 2 – Pelvis: Knochen, Gelenke, Bänder",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2p-funktionen",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das Pelvis?",
+   "options": [
+    {
+     "text": "Lastübertragung vom Rumpf auf die untere Extremität",
+     "correct": true
+    },
+    {
+     "text": "Ursprungs- und Ansatzgebiet für Bauch-, Rücken-, Beckenboden- und Extremitätenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Kontrolle von Körperhaltung und Bewegung",
+     "correct": true
+    },
+    {
+     "text": "Dämpfung axialer Stöße durch Disci"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-elemente",
+   "type": "multiple",
+   "question": "Aus welchen Knochen besteht das knöcherne Pelvis?",
+   "options": [
+    {
+     "text": "Os sacrum",
+     "correct": true
+    },
+    {
+     "text": "Ossa coxae",
+     "correct": true
+    },
+    {
+     "text": "Vertebra lumbalis V"
+    },
+    {
+     "text": "Os femoris"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-coxae-teile",
+   "type": "multiple",
+   "question": "Aus welchen drei Knochen ist das Os coxae entstanden?",
+   "options": [
+    {
+     "text": "Os ilium",
+     "correct": true
+    },
+    {
+     "text": "Os ischii",
+     "correct": true
+    },
+    {
+     "text": "Os pubis",
+     "correct": true
+    },
+    {
+     "text": "Os sacrum"
+    },
+    {
+     "text": "Os coccygis"
+    }
+   ],
+   "explanation": "Os ilium (Darmbein), Os ischii (Sitzbein), Os pubis (Schambein).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-coxae-verbindung",
+   "type": "single",
+   "question": "Wie sind Os ilium, Os ischii und Os pubis miteinander verbunden?",
+   "options": [
+    {
+     "text": "Zuerst über hyalinen Knorpel (Synchondrosen), beim Erwachsenen knöchern (Synostosen)",
+     "correct": true
+    },
+    {
+     "text": "Zeitlebens über Synchondrosen"
+    },
+    {
+     "text": "Über straffe Bänder (Syndesmosen)"
+    },
+    {
+     "text": "Über echte Gelenke mit Gelenkspalt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-yfuge",
+   "type": "single",
+   "question": "Die Aufnahme zeigt ein kindliches Os coxae. Was sind die dunklen Linien im Acetabulum?",
+   "options": [
+    {
+     "text": "Die noch knorpelige Verbindung (Synchondrose) zwischen Os ilium, Os ischii und Os pubis",
+     "correct": true
+    },
+    {
+     "text": "Frakturlinien"
+    },
+    {
+     "text": "Gefäßkanäle"
+    },
+    {
+     "text": "Der Gelenkspalt der Art. sacroiliaca"
+    }
+   ],
+   "image": "images/coxae-yfuge.jpg",
+   "explanation": "Die drei Knochen treffen sich im Acetabulum und verknöchern dort erst nach der Pubertät (Synostose).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-acetabulum",
+   "type": "single",
+   "question": "Welche Knochen sind am Acetabulum beteiligt?",
+   "options": [
+    {
+     "text": "Os ilium, Os ischii und Os pubis",
+     "correct": true
+    },
+    {
+     "text": "Nur Os ilium und Os ischii"
+    },
+    {
+     "text": "Nur Os ischii und Os pubis"
+    },
+    {
+     "text": "Os ilium und Os sacrum"
+    }
+   ],
+   "image": "images/coxae-anteile.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-anteile-1",
+   "type": "image",
+   "question": "Benenne die Anteile des Os coxae (Ansicht von lateral, Knochen farbig).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.5,
+     "y": 12.6,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 2,
+     "x": 16.4,
+     "y": 38.3,
+     "answer": "Corpus ossis ilii"
+    },
+    {
+     "n": 3,
+     "x": 83.4,
+     "y": 48.1,
+     "answer": "Corpus ossis pubis"
+    },
+    {
+     "n": 4,
+     "x": 28.0,
+     "y": 59.4,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 5,
+     "x": 28.3,
+     "y": 70.0,
+     "answer": "Corpus ossis ischii"
+    },
+    {
+     "n": 6,
+     "x": 47.2,
+     "y": 88.0,
+     "answer": "Tuber ischiadicum"
+    }
+   ],
+   "distractors": [
+    "Ala ossis ilii",
+    "Acetabulum",
+    "R. superior ossis pubis"
+   ],
+   "image": "images/coxae-anteile.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-anteile-2",
+   "type": "image",
+   "question": "Benenne die Anteile des Os coxae (Ansicht von lateral, Knochen farbig).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 83.1,
+     "y": 23.1,
+     "answer": "Ala ossis ilii"
+    },
+    {
+     "n": 2,
+     "x": 83.4,
+     "y": 41.7,
+     "answer": "Acetabulum"
+    },
+    {
+     "n": 3,
+     "x": 83.1,
+     "y": 57.5,
+     "answer": "R. superior ossis pubis"
+    },
+    {
+     "n": 4,
+     "x": 83.0,
+     "y": 67.4,
+     "answer": "R. inferior ossis pubis"
+    },
+    {
+     "n": 5,
+     "x": 28.0,
+     "y": 80.6,
+     "answer": "R. ossis ischii"
+    },
+    {
+     "n": 6,
+     "x": 65.5,
+     "y": 88.1,
+     "answer": "Foramen obturatum"
+    }
+   ],
+   "distractors": [
+    "Corpus ossis ilii",
+    "Corpus ossis pubis",
+    "Spina ischiadica"
+   ],
+   "image": "images/coxae-anteile.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-medial-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os coxae (Ansicht von medial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.5,
+     "y": 16.5,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 2,
+     "x": 12.0,
+     "y": 33.7,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 3,
+     "x": 11.7,
+     "y": 54.0,
+     "answer": "Linea arcuata"
+    },
+    {
+     "n": 4,
+     "x": 80.3,
+     "y": 66.2,
+     "answer": "Corpus ossis ischii"
+    },
+    {
+     "n": 5,
+     "x": 77.7,
+     "y": 80.7,
+     "answer": "Tuber ischiadicum"
+    }
+   ],
+   "distractors": [
+    "Tuberositas iliaca",
+    "Fossa iliaca",
+    "Spina iliaca posterior superior"
+   ],
+   "image": "images/coxae-medial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-medial-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os coxae (Ansicht von medial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.8,
+     "y": 16.5,
+     "answer": "Tuberositas iliaca"
+    },
+    {
+     "n": 2,
+     "x": 89.6,
+     "y": 35.6,
+     "answer": "Facies auricularis ossis ilii"
+    },
+    {
+     "n": 3,
+     "x": 12.0,
+     "y": 58.3,
+     "answer": "R. superior ossis pubis"
+    },
+    {
+     "n": 4,
+     "x": 12.0,
+     "y": 71.3,
+     "answer": "Tuberculum pubicum"
+    },
+    {
+     "n": 5,
+     "x": 18.4,
+     "y": 86.6,
+     "answer": "Facies symphysialis"
+    }
+   ],
+   "distractors": [
+    "Fossa iliaca",
+    "Spina iliaca posterior superior",
+    "Spina iliaca anterior superior"
+   ],
+   "image": "images/coxae-medial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-medial-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os coxae (Ansicht von medial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.0,
+     "y": 26.0,
+     "answer": "Fossa iliaca"
+    },
+    {
+     "n": 2,
+     "x": 12.0,
+     "y": 49.9,
+     "answer": "Spina iliaca anterior inferior"
+    },
+    {
+     "n": 3,
+     "x": 80.3,
+     "y": 59.4,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 4,
+     "x": 80.3,
+     "y": 73.1,
+     "answer": "Foramen obturatum"
+    },
+    {
+     "n": 5,
+     "x": 33.6,
+     "y": 92.9,
+     "answer": "R. inferior ossis pubis"
+    }
+   ],
+   "distractors": [
+    "Spina iliaca posterior superior",
+    "Spina iliaca anterior superior",
+    "Facies auricularis ossis ilii"
+   ],
+   "image": "images/coxae-medial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-medial-4",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os coxae (Ansicht von medial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.6,
+     "y": 26.0,
+     "answer": "Spina iliaca posterior superior"
+    },
+    {
+     "n": 2,
+     "x": 80.1,
+     "y": 51.2,
+     "answer": "Corpus ossis ilii"
+    },
+    {
+     "n": 3,
+     "x": 12.0,
+     "y": 64.4,
+     "answer": "Pecten ossis pubis"
+    },
+    {
+     "n": 4,
+     "x": 11.8,
+     "y": 77.2,
+     "answer": "Corpus ossis pubis"
+    }
+   ],
+   "distractors": [
+    "Spina iliaca anterior superior",
+    "Facies auricularis ossis ilii",
+    "Spina iliaca anterior inferior"
+   ],
+   "image": "images/coxae-medial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-ventral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os coxae (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.7,
+     "y": 13.8,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 2,
+     "x": 69.7,
+     "y": 29.1,
+     "answer": "Facies auricularis ossis ilii"
+    },
+    {
+     "n": 3,
+     "x": 25.6,
+     "y": 48.8,
+     "answer": "Spina iliaca anterior inferior"
+    },
+    {
+     "n": 4,
+     "x": 70.0,
+     "y": 63.1,
+     "answer": "Pecten ossis pubis"
+    },
+    {
+     "n": 5,
+     "x": 81.8,
+     "y": 85.2,
+     "answer": "Foramen obturatum"
+    }
+   ],
+   "distractors": [
+    "Fossa iliaca",
+    "Tuberositas iliaca",
+    "Spina iliaca anterior superior"
+   ],
+   "image": "images/coxae-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-ventral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os coxae (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 9.4,
+     "y": 18.9,
+     "answer": "Fossa iliaca"
+    },
+    {
+     "n": 2,
+     "x": 10.7,
+     "y": 29.7,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 3,
+     "x": 70.0,
+     "y": 56.0,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 4,
+     "x": 35.8,
+     "y": 65.6,
+     "answer": "Acetabulum"
+    },
+    {
+     "n": 5,
+     "x": 62.4,
+     "y": 90.8,
+     "answer": "Tuber ischiadicum"
+    }
+   ],
+   "distractors": [
+    "Tuberositas iliaca",
+    "Facies auricularis ossis ilii",
+    "Linea arcuata"
+   ],
+   "image": "images/coxae-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-coxae-ventral-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Os coxae (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.0,
+     "y": 19.6,
+     "answer": "Tuberositas iliaca"
+    },
+    {
+     "n": 2,
+     "x": 69.9,
+     "y": 42.8,
+     "answer": "Linea arcuata"
+    },
+    {
+     "n": 3,
+     "x": 30.7,
+     "y": 59.0,
+     "answer": "Limbus acetabuli"
+    },
+    {
+     "n": 4,
+     "x": 81.7,
+     "y": 73.4,
+     "answer": "Facies symphysialis"
+    }
+   ],
+   "distractors": [
+    "Facies auricularis ossis ilii",
+    "Spina iliaca anterior superior",
+    "Spina iliaca anterior inferior"
+   ],
+   "image": "images/coxae-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-pelvis-sup-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.0,
+     "y": 9.7,
+     "answer": "Labium internum"
+    },
+    {
+     "n": 2,
+     "x": 84.1,
+     "y": 35.8,
+     "answer": "Fossa iliaca"
+    },
+    {
+     "n": 3,
+     "x": 13.3,
+     "y": 58.1,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 4,
+     "x": 76.8,
+     "y": 75.7,
+     "answer": "Spina iliaca anterior inferior"
+    },
+    {
+     "n": 5,
+     "x": 69.2,
+     "y": 89.2,
+     "answer": "Eminentia iliopubica"
+    }
+   ],
+   "distractors": [
+    "Crista sacralis mediana",
+    "Proc. articularis superior",
+    "Linea intermedia"
+   ],
+   "image": "images/pelvis-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-pelvis-sup-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.8,
+     "y": 13.8,
+     "answer": "Crista sacralis mediana"
+    },
+    {
+     "n": 2,
+     "x": 12.2,
+     "y": 15.4,
+     "answer": "Linea intermedia"
+    },
+    {
+     "n": 3,
+     "x": 81.7,
+     "y": 21.7,
+     "answer": "Pars lateralis"
+    },
+    {
+     "n": 4,
+     "x": 84.4,
+     "y": 43.3,
+     "answer": "Basis ossis sacri"
+    },
+    {
+     "n": 5,
+     "x": 84.4,
+     "y": 60.1,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 6,
+     "x": 23.1,
+     "y": 77.1,
+     "answer": "Linea arcuata"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Labium externum",
+    "Fossa iliaca"
+   ],
+   "image": "images/pelvis-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-img-pelvis-sup-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.8,
+     "y": 14.0,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 12.0,
+     "y": 22.8,
+     "answer": "Labium externum"
+    },
+    {
+     "n": 3,
+     "x": 13.2,
+     "y": 45.6,
+     "answer": "Art. sacroiliaca"
+    },
+    {
+     "n": 4,
+     "x": 49.6,
+     "y": 62.2,
+     "answer": "Os coccygis"
+    },
+    {
+     "n": 5,
+     "x": 56.8,
+     "y": 89.2,
+     "answer": "Pecten ossis pubis"
+    },
+    {
+     "n": 6,
+     "x": 47.3,
+     "y": 93.6,
+     "answer": "Symphysis pubica"
+    }
+   ],
+   "distractors": [
+    "Linea intermedia",
+    "Pars lateralis",
+    "Fossa iliaca"
+   ],
+   "image": "images/pelvis-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-labia",
+   "type": "matching",
+   "question": "Die Crista iliaca hat drei Leisten. Ordne sie von innen nach außen (1 bis 3).",
+   "pairs": [
+    {
+     "left": "1 (innen)",
+     "right": "Labium internum"
+    },
+    {
+     "left": "2 (Mitte)",
+     "right": "Linea intermedia"
+    },
+    {
+     "left": "3 (außen)",
+     "right": "Labium externum"
+    }
+   ],
+   "explanation": "Hier entspringen die drei seitlichen Bauchmuskeln.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 19"
+  },
+  {
+   "id": "a2p-isg-typ",
+   "type": "single",
+   "question": "Welcher Gelenktyp ist die **Art. sacroiliaca**?",
+   "options": [
+    {
+     "text": "Amphiarthrose",
+     "correct": true
+    },
+    {
+     "text": "Kugelgelenk"
+    },
+    {
+     "text": "Symphyse"
+    },
+    {
+     "text": "Synostose"
+    }
+   ],
+   "explanation": "Sie verbindet die Facies auricularis ossis ilii mit der Facies auricularis ossis sacri.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-isg-knorpel",
+   "type": "single",
+   "question": "Welche Besonderheit hat der Knorpelüberzug der Art. sacroiliaca?",
+   "options": [
+    {
+     "text": "Die Facies auricularis ossis ilii ist mit faserknorpelartigem statt hyalinem Knorpel überzogen",
+     "correct": true
+    },
+    {
+     "text": "Beide Gelenkflächen tragen elastischen Knorpel"
+    },
+    {
+     "text": "Die Facies auricularis ossis sacri ist knorpelfrei"
+    },
+    {
+     "text": "Beide Flächen sind nur von Periost bedeckt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-nutation",
+   "type": "matching",
+   "question": "Ordne die Bewegungen der Art. sacroiliaca zu.",
+   "pairs": [
+    {
+     "left": "Nutation (Flexion)",
+     "right": "Promontorium bewegt sich nach ventral-kaudal"
+    },
+    {
+     "left": "Kontranutation (Extension)",
+     "right": "Promontorium bewegt sich nach dorsal-kranial"
+    }
+   ],
+   "image": "images/isg-nutation.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-baender-verlauf",
+   "type": "matching",
+   "question": "Ordne den Bändern ihren Verlauf zu.",
+   "pairs": [
+    {
+     "left": "Ligg. sacroiliaca anteriora",
+     "right": "Os sacrum – Os ilium (ventral)"
+    },
+    {
+     "left": "Ligg. sacroiliaca posteriora et interossea",
+     "right": "Tuberositas iliaca – Os sacrum"
+    },
+    {
+     "left": "Lig. iliolumbale",
+     "right": "Proc. costalis von L 4/5 – Crista iliaca"
+    },
+    {
+     "left": "Lig. sacrotuberale",
+     "right": "Os sacrum – Tuber ischiadicum"
+    },
+    {
+     "left": "Lig. sacrospinale",
+     "right": "Os sacrum – Spina ischiadica"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-nutation-hemmung",
+   "type": "multiple",
+   "question": "Welche Bänder begrenzen die **Nutation**?",
+   "options": [
+    {
+     "text": "Lig. sacrotuberale",
+     "correct": true
+    },
+    {
+     "text": "Lig. sacrospinale",
+     "correct": true
+    },
+    {
+     "text": "Ligg. sacroiliaca posteriora",
+     "explain": "Ihre posterioren Anteile begrenzen die Kontranutation."
+    },
+    {
+     "text": "Lig. iliolumbale"
+    }
+   ],
+   "explanation": "Bei der Nutation kippt das Promontorium nach ventral-kaudal, die Spitze des Os sacrum nach dorsal-kranial. Die beiden Bänder halten das untere Ende des Os sacrum fest.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-kontranutation-hemmung",
+   "type": "single",
+   "question": "Welche Bandanteile begrenzen die **Kontranutation**?",
+   "options": [
+    {
+     "text": "Posteriore Anteile der Ligg. sacroiliaca posteriora",
+     "correct": true
+    },
+    {
+     "text": "Lig. sacrotuberale"
+    },
+    {
+     "text": "Lig. sacrospinale"
+    },
+    {
+     "text": "Lig. inguinale"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-iliolumbale-fkt",
+   "type": "single",
+   "question": "Welche Funktion hat das Lig. iliolumbale?",
+   "options": [
+    {
+     "text": "Es stabilisiert die Art. sacroiliaca und den lumbosakralen Übergang",
+     "correct": true
+    },
+    {
+     "text": "Es begrenzt die Nutation"
+    },
+    {
+     "text": "Es bildet den Boden des Canalis inguinalis"
+    },
+    {
+     "text": "Es verschließt das Foramen obturatum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-foramina-ischiadica",
+   "type": "matching",
+   "question": "Lig. sacrospinale und Lig. sacrotuberale ergänzen die Incisurae ischiadicae zu Öffnungen. Ordne zu.",
+   "pairs": [
+    {
+     "left": "Foramen ischiadicum majus",
+     "right": "Kranial des Lig. sacrospinale"
+    },
+    {
+     "left": "Foramen ischiadicum minus",
+     "right": "Zwischen Lig. sacrospinale und Lig. sacrotuberale"
+    }
+   ],
+   "image": "images/pelvis-baender-dorsal.jpg",
+   "source": "Skript ANG 2, Folie 20 (Abbildung)"
+  },
+  {
+   "id": "a2p-img-baender-ventral-1",
+   "type": "image",
+   "question": "Benenne die Bänder und Knochenpunkte des Pelvis (Ansicht von ventral-kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.0,
+     "y": 10.3,
+     "answer": "Lig. longitudinale anterius"
+    },
+    {
+     "n": 2,
+     "x": 82.9,
+     "y": 41.4,
+     "answer": "Ligg. sacroiliaca anteriora"
+    },
+    {
+     "n": 3,
+     "x": 79.2,
+     "y": 59.6,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 4,
+     "x": 73.8,
+     "y": 72.6,
+     "answer": "Lig. sacrospinale"
+    },
+    {
+     "n": 5,
+     "x": 23.8,
+     "y": 88.5,
+     "answer": "Symphysis pubica"
+    }
+   ],
+   "distractors": [
+    "Promontorium",
+    "Lig. iliolumbale",
+    "Os sacrum"
+   ],
+   "image": "images/pelvis-baender-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-ventral-2",
+   "type": "image",
+   "question": "Benenne die Bänder und Knochenpunkte des Pelvis (Ansicht von ventral-kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.3,
+     "y": 10.5,
+     "answer": "Promontorium"
+    },
+    {
+     "n": 2,
+     "x": 9.5,
+     "y": 51.2,
+     "answer": "Os sacrum"
+    },
+    {
+     "n": 3,
+     "x": 14.8,
+     "y": 64.4,
+     "answer": "Lig. sacrotuberale"
+    },
+    {
+     "n": 4,
+     "x": 72.4,
+     "y": 77.8,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 5,
+     "x": 68.5,
+     "y": 89.7,
+     "answer": "Tuberculum pubicum"
+    }
+   ],
+   "distractors": [
+    "Lig. iliolumbale",
+    "Ligg. sacroiliaca anteriora",
+    "Spina iliaca anterior superior"
+   ],
+   "image": "images/pelvis-baender-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-ventral-3",
+   "type": "image",
+   "question": "Benenne die Bänder und Knochenpunkte des Pelvis (Ansicht von ventral-kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.0,
+     "y": 10.7,
+     "answer": "Lig. iliolumbale"
+    },
+    {
+     "n": 2,
+     "x": 83.0,
+     "y": 51.2,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 3,
+     "x": 16.6,
+     "y": 69.9,
+     "answer": "Spina iliaca anterior inferior"
+    },
+    {
+     "n": 4,
+     "x": 20.2,
+     "y": 78.0,
+     "answer": "Lig. sacrococcygeum anterius"
+    },
+    {
+     "n": 5,
+     "x": 23.8,
+     "y": 95.4,
+     "answer": "Membrana obturatoria"
+    }
+   ],
+   "distractors": [
+    "Ligg. sacroiliaca anteriora",
+    "Os sacrum",
+    "Lig. inguinale"
+   ],
+   "image": "images/pelvis-baender-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-dorsal-1",
+   "type": "image",
+   "question": "Benenne die Bänder und Öffnungen des Pelvis (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.7,
+     "y": 7.1,
+     "answer": "Proc. spinosus L IV"
+    },
+    {
+     "n": 2,
+     "x": 62.0,
+     "y": 11.2,
+     "answer": "Lig. iliolumbale"
+    },
+    {
+     "n": 3,
+     "x": 13.5,
+     "y": 50.7,
+     "answer": "Ligg. sacroiliaca interossea"
+    },
+    {
+     "n": 4,
+     "x": 15.5,
+     "y": 67.9,
+     "answer": "Foramen ischiadicum majus"
+    },
+    {
+     "n": 5,
+     "x": 70.4,
+     "y": 82.8,
+     "answer": "Os coccygis"
+    },
+    {
+     "n": 6,
+     "x": 23.0,
+     "y": 89.5,
+     "answer": "Membrana obturatoria"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca",
+    "Facies glutea ossis ilii",
+    "Ligg. sacroiliaca posteriora"
+   ],
+   "image": "images/pelvis-baender-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-dorsal-2",
+   "type": "image",
+   "question": "Benenne die Bänder und Öffnungen des Pelvis (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.8,
+     "y": 11.0,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 2,
+     "x": 85.5,
+     "y": 32.0,
+     "answer": "Facies glutea ossis ilii"
+    },
+    {
+     "n": 3,
+     "x": 77.9,
+     "y": 63.8,
+     "answer": "Ligg. sacroiliaca posteriora"
+    },
+    {
+     "n": 4,
+     "x": 20.9,
+     "y": 81.8,
+     "answer": "Foramen ischiadicum minus"
+    },
+    {
+     "n": 5,
+     "x": 70.1,
+     "y": 88.9,
+     "answer": "Lig. sacrotuberale"
+    }
+   ],
+   "distractors": [
+    "Lig. iliolumbale",
+    "Ligg. sacroiliaca interossea",
+    "Foramen ischiadicum majus"
+   ],
+   "image": "images/pelvis-baender-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-dorsal-3",
+   "type": "image",
+   "question": "Benenne die Bänder und Öffnungen des Pelvis (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.3,
+     "y": 94.9,
+     "answer": "Tuber ischiadicum"
+    }
+   ],
+   "distractors": [
+    "Lig. iliolumbale",
+    "Facies glutea ossis ilii",
+    "Ligg. sacroiliaca interossea"
+   ],
+   "image": "images/pelvis-baender-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-lateral-1",
+   "type": "image",
+   "question": "Benenne die Bänder des Pelvis und der Art. coxae (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.2,
+     "y": 15.8,
+     "answer": "Vertebra lumbalis IV"
+    },
+    {
+     "n": 2,
+     "x": 81.0,
+     "y": 32.6,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 3,
+     "x": 85.9,
+     "y": 53.9,
+     "answer": "Lig. inguinale"
+    },
+    {
+     "n": 4,
+     "x": 85.8,
+     "y": 70.0,
+     "answer": "Tuberculum pubicum"
+    },
+    {
+     "n": 5,
+     "x": 25.9,
+     "y": 80.8,
+     "answer": "Lig. sacrotuberale"
+    },
+    {
+     "n": 6,
+     "x": 80.8,
+     "y": 94.7,
+     "answer": "Os femoris"
+    }
+   ],
+   "distractors": [
+    "Vertebra lumbalis V",
+    "Spina iliaca posterior superior",
+    "Spina iliaca anterior superior"
+   ],
+   "image": "images/pelvis-baender-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-lateral-2",
+   "type": "image",
+   "question": "Benenne die Bänder des Pelvis und der Art. coxae (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.8,
+     "y": 25.0,
+     "answer": "Vertebra lumbalis V"
+    },
+    {
+     "n": 2,
+     "x": 85.9,
+     "y": 42.8,
+     "answer": "Spina iliaca anterior superior"
+    },
+    {
+     "n": 3,
+     "x": 85.8,
+     "y": 62.9,
+     "answer": "Lig. pubofemorale"
+    },
+    {
+     "n": 4,
+     "x": 26.2,
+     "y": 72.2,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 5,
+     "x": 80.8,
+     "y": 86.5,
+     "answer": "Trochanter major"
+    }
+   ],
+   "distractors": [
+    "Spina iliaca posterior superior",
+    "Crista iliaca",
+    "Ligg. sacroiliaca posteriora"
+   ],
+   "image": "images/pelvis-baender-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-img-baender-lateral-3",
+   "type": "image",
+   "question": "Benenne die Bänder des Pelvis und der Art. coxae (Ansicht von lateral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.0,
+     "y": 29.8,
+     "answer": "Spina iliaca posterior superior"
+    },
+    {
+     "n": 2,
+     "x": 21.1,
+     "y": 44.1,
+     "answer": "Ligg. sacroiliaca posteriora"
+    },
+    {
+     "n": 3,
+     "x": 21.0,
+     "y": 64.0,
+     "answer": "Lig. sacrospinale"
+    },
+    {
+     "n": 4,
+     "x": 81.3,
+     "y": 77.5,
+     "answer": "Lig. iliofemorale"
+    },
+    {
+     "n": 5,
+     "x": 43.1,
+     "y": 91.8,
+     "answer": "Lig. ischiofemorale"
+    }
+   ],
+   "distractors": [
+    "Crista iliaca",
+    "Spina iliaca anterior superior",
+    "Lig. inguinale"
+   ],
+   "image": "images/pelvis-baender-lateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 20"
+  },
+  {
+   "id": "a2p-symphyse",
+   "type": "multiple",
+   "question": "Was kennzeichnet die **Symphysis pubica**?",
+   "options": [
+    {
+     "text": "Discus interpubicus aus Faserknorpel",
+     "correct": true
+    },
+    {
+     "text": "Gelenkflächen mit hyalinem Knorpel",
+     "correct": true
+    },
+    {
+     "text": "Lig. pubicum superius et inferius",
+     "correct": true
+    },
+    {
+     "text": "Gelenkhöhle mit Synovia wie bei einer Diarthrose"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 21"
+  },
+  {
+   "id": "a2p-lig-inguinale-verlauf",
+   "type": "single",
+   "question": "Zwischen welchen Punkten spannt sich das **Lig. inguinale** aus?",
+   "options": [
+    {
+     "text": "Spina iliaca anterior superior – Tuberculum pubicum",
+     "correct": true
+    },
+    {
+     "text": "Spina iliaca anterior inferior – Symphysis pubica"
+    },
+    {
+     "text": "Spina iliaca posterior superior – Tuber ischiadicum"
+    },
+    {
+     "text": "Crista iliaca – Pecten ossis pubis"
+    }
+   ],
+   "image": "images/lig-inguinale-3d.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 21"
+  },
+  {
+   "id": "a2p-lig-inguinale-fkt",
+   "type": "multiple",
+   "question": "Welche Funktionen hat das Lig. inguinale?",
+   "options": [
+    {
+     "text": "Verspannung und Stabilisierung der Bauchwand",
+     "correct": true
+    },
+    {
+     "text": "Bildung des Bodens des Canalis inguinalis",
+     "correct": true
+    },
+    {
+     "text": "Ventrale Begrenzung weiterer Durchtrittsstellen (Lacuna musculorum, Lacuna vasorum)",
+     "correct": true
+    },
+    {
+     "text": "Begrenzung der Nutation"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 21"
+  },
+  {
+   "id": "a2p-lig-inguinale-nachbarn",
+   "type": "matching",
+   "question": "Was schließt kranial bzw. kaudal an das Lig. inguinale an?",
+   "pairs": [
+    {
+     "left": "Kranial",
+     "right": "Ursprung von Teilen des M. obliquus internus abdominis und des M. transversus abdominis"
+    },
+    {
+     "left": "Kaudal",
+     "right": "Übergang in die Fascia lata"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 21"
+  },
+  {
+   "id": "a2p-linea-terminalis",
+   "type": "order",
+   "question": "Ordne den Verlauf der **Linea terminalis** von ventral nach dorsal.",
+   "items": [
+    "Oberrand der Symphysis pubica",
+    "Crista pubica",
+    "Tuberculum pubicum",
+    "Pecten ossis pubis",
+    "Linea arcuata",
+    "Alae ossis sacri",
+    "Promontorium"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-major-minor",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Pelvis major",
+     "right": "Kranial der Linea terminalis, lateral durch die Fossa iliaca begrenzt, trägt Bauchorgane"
+    },
+    {
+     "left": "Pelvis minor",
+     "right": "Kaudal der Linea terminalis, enthält Harnblase, Rectum und innere Geschlechtsorgane"
+    }
+   ],
+   "explanation": "Pelvis major (großes Becken) gehört zur Cavitas abdominalis, Pelvis minor (kleines Becken) umschließt die Cavitas pelvis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-apertura-sup",
+   "type": "single",
+   "question": "Was ist die **Apertura pelvis superior**?",
+   "options": [
+    {
+     "text": "Die Beckeneingangsebene entlang der Linea terminalis",
+     "correct": true
+    },
+    {
+     "text": "Die Öffnung zwischen den Cristae iliacae"
+    },
+    {
+     "text": "Die Beckenausgangsebene"
+    },
+    {
+     "text": "Das Foramen obturatum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-apertura-inf",
+   "type": "multiple",
+   "question": "Wodurch wird die **Apertura pelvis inferior** begrenzt?",
+   "options": [
+    {
+     "text": "Apex des Os coccygis",
+     "correct": true
+    },
+    {
+     "text": "Ligg. sacrotuberalia",
+     "correct": true
+    },
+    {
+     "text": "Tubera ischiadica",
+     "correct": true
+    },
+    {
+     "text": "Arcus pubicus und Unterrand der Symphysis pubica",
+     "correct": true
+    },
+    {
+     "text": "Linea arcuata"
+    },
+    {
+     "text": "Promontorium"
+    }
+   ],
+   "explanation": "Sie ist weitgehend durch die Beckenbodenmuskulatur verschlossen.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-beckenkanal",
+   "type": "single",
+   "question": "Was ist der Beckenkanal?",
+   "options": [
+    {
+     "text": "Der geburtshilflich relevante, gekrümmte knöcherne Raum zwischen Beckeneingang und Beckenausgang",
+     "correct": true
+    },
+    {
+     "text": "Der Canalis sacralis"
+    },
+    {
+     "text": "Der Canalis inguinalis"
+    },
+    {
+     "text": "Der Canalis obturatorius"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-img-conjugatae-1",
+   "type": "image",
+   "question": "Benenne die Strukturen und Maße des Pelvis im Medianschnitt.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.7,
+     "y": 16.8,
+     "answer": "Promontorium"
+    },
+    {
+     "n": 2,
+     "x": 20.1,
+     "y": 40.9,
+     "answer": "Conjugata vera"
+    },
+    {
+     "n": 3,
+     "x": 20.0,
+     "y": 50.1,
+     "answer": "Beckeneingangsebene"
+    },
+    {
+     "n": 4,
+     "x": 19.8,
+     "y": 65.7,
+     "answer": "Tuberculum pubicum"
+    },
+    {
+     "n": 5,
+     "x": 20.0,
+     "y": 78.8,
+     "answer": "Facies symphysialis"
+    }
+   ],
+   "distractors": [
+    "Conjugata diagonalis",
+    "Linea terminalis",
+    "Os coccygis"
+   ],
+   "image": "images/pelvis-conjugatae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-img-conjugatae-2",
+   "type": "image",
+   "question": "Benenne die Strukturen und Maße des Pelvis im Medianschnitt.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.0,
+     "y": 26.8,
+     "answer": "Conjugata diagonalis"
+    },
+    {
+     "n": 2,
+     "x": 73.5,
+     "y": 49.5,
+     "answer": "Linea terminalis"
+    },
+    {
+     "n": 3,
+     "x": 73.6,
+     "y": 59.0,
+     "answer": "Os coccygis"
+    },
+    {
+     "n": 4,
+     "x": 73.8,
+     "y": 67.8,
+     "answer": "Conjugata recta (Beckenausgangsebene)"
+    }
+   ],
+   "distractors": [
+    "Conjugata vera",
+    "Beckeneingangsebene",
+    "Tuberculum pubicum"
+   ],
+   "image": "images/pelvis-conjugatae.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 22"
+  },
+  {
+   "id": "a2p-trigonum-raute",
+   "type": "matching",
+   "question": "Ordne die Eckpunkte zu.",
+   "pairs": [
+    {
+     "left": "Trigonum sacrale (typisch beim Mann)",
+     "right": "Beide Spinae iliacae posteriores superiores und Beginn der Rima ani"
+    },
+    {
+     "left": "Michaelis-Raute (typisch bei der Frau)",
+     "right": "Proc. spinosus von L 4, beide Spinae iliacae posteriores superiores und Beginn der Rima ani"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-raute-vs-trigonum",
+   "type": "single",
+   "question": "Welcher Eckpunkt kommt bei der Michaelis-Raute gegenüber dem Trigonum sacrale hinzu?",
+   "options": [
+    {
+     "text": "Proc. spinosus von L 4",
+     "correct": true
+    },
+    {
+     "text": "Apex ossis coccygis"
+    },
+    {
+     "text": "Tuber ischiadicum"
+    },
+    {
+     "text": "Spina iliaca anterior superior"
+    }
+   ],
+   "image": "images/michaelis-raute.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-trigonum",
+   "type": "image",
+   "question": "Benenne die Strukturen der Oberflächenanatomie (dorsale Beckenregion des Mannes).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 79.7,
+     "y": 34.8,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 2,
+     "x": 27.0,
+     "y": 37.1,
+     "answer": "M. erector spinae"
+    },
+    {
+     "n": 3,
+     "x": 80.0,
+     "y": 46.4,
+     "answer": "Trigonum sacrale"
+    },
+    {
+     "n": 4,
+     "x": 26.7,
+     "y": 54.0,
+     "answer": "Spina iliaca posterior superior"
+    },
+    {
+     "n": 5,
+     "x": 79.6,
+     "y": 60.6,
+     "answer": "Crena analis"
+    }
+   ],
+   "distractors": [
+    "Michaelis-Raute",
+    "Spina iliaca posterior inferior"
+   ],
+   "image": "images/trigonum-sacrale.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-raute",
+   "type": "image",
+   "question": "Benenne die Strukturen der Oberflächenanatomie (dorsale Beckenregion der Frau).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.1,
+     "y": 28.5,
+     "answer": "Proc. spinosus L IV"
+    },
+    {
+     "n": 2,
+     "x": 21.3,
+     "y": 38.4,
+     "answer": "Spina iliaca posterior superior"
+    },
+    {
+     "n": 3,
+     "x": 77.1,
+     "y": 38.5,
+     "answer": "Michaelis-Raute"
+    },
+    {
+     "n": 4,
+     "x": 77.1,
+     "y": 58.4,
+     "answer": "Crena analis"
+    }
+   ],
+   "distractors": [
+    "Trigonum sacrale",
+    "Proc. spinosus Th XII"
+   ],
+   "image": "images/michaelis-raute.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-dorsal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 27.6,
+     "y": 12.6,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 2,
+     "x": 90.7,
+     "y": 37.5,
+     "answer": "Os ilium"
+    },
+    {
+     "n": 3,
+     "x": 18.6,
+     "y": 53.6,
+     "answer": "Spina iliaca posterior inferior"
+    },
+    {
+     "n": 4,
+     "x": 82.8,
+     "y": 67.6,
+     "answer": "Limbus acetabuli"
+    },
+    {
+     "n": 5,
+     "x": 30.4,
+     "y": 88.2,
+     "answer": "Foramen obturatum"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Canalis sacralis",
+    "Spina iliaca posterior superior"
+   ],
+   "image": "images/pelvis-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-dorsal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.2,
+     "y": 16.2,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 18.7,
+     "y": 42.5,
+     "answer": "Spina iliaca posterior superior"
+    },
+    {
+     "n": 3,
+     "x": 85.6,
+     "y": 59.0,
+     "answer": "Hiatus sacralis"
+    },
+    {
+     "n": 4,
+     "x": 25.4,
+     "y": 75.4,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 5,
+     "x": 74.9,
+     "y": 89.2,
+     "answer": "Tuber ischiadicum"
+    }
+   ],
+   "distractors": [
+    "Canalis sacralis",
+    "Os ilium",
+    "Crista sacralis mediana"
+   ],
+   "image": "images/pelvis-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-dorsal-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von dorsal).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.0,
+     "y": 26.3,
+     "answer": "Canalis sacralis"
+    },
+    {
+     "n": 2,
+     "x": 88.2,
+     "y": 46.0,
+     "answer": "Crista sacralis mediana"
+    },
+    {
+     "n": 3,
+     "x": 22.5,
+     "y": 65.3,
+     "answer": "Foramina sacralia posteriora"
+    },
+    {
+     "n": 4,
+     "x": 80.2,
+     "y": 79.2,
+     "answer": "Os pubis"
+    }
+   ],
+   "distractors": [
+    "Os ilium",
+    "Spina iliaca posterior superior",
+    "Spina iliaca posterior inferior"
+   ],
+   "image": "images/pelvis-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-dorsokaudal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von dorsal mit Facies glutea).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.3,
+     "y": 10.9,
+     "answer": "Crista iliaca"
+    },
+    {
+     "n": 2,
+     "x": 50.8,
+     "y": 20.3,
+     "answer": "Canalis sacralis"
+    },
+    {
+     "n": 3,
+     "x": 80.7,
+     "y": 44.3,
+     "answer": "Crista sacralis mediana"
+    },
+    {
+     "n": 4,
+     "x": 78.1,
+     "y": 64.4,
+     "answer": "Foramen obturatum"
+    },
+    {
+     "n": 5,
+     "x": 73.1,
+     "y": 83.5,
+     "answer": "Tuber ischiadicum"
+    }
+   ],
+   "distractors": [
+    "Facies glutea",
+    "Linea glutea posterior",
+    "Tuberositas iliaca"
+   ],
+   "image": "images/pelvis-dorsokaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-dorsokaudal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von dorsal mit Facies glutea).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.8,
+     "y": 11.3,
+     "answer": "Facies glutea"
+    },
+    {
+     "n": 2,
+     "x": 13.8,
+     "y": 30.6,
+     "answer": "Linea glutea anterior"
+    },
+    {
+     "n": 3,
+     "x": 21.2,
+     "y": 49.8,
+     "answer": "Spina iliaca posterior inferior"
+    },
+    {
+     "n": 4,
+     "x": 23.7,
+     "y": 69.4,
+     "answer": "Spina ischiadica"
+    },
+    {
+     "n": 5,
+     "x": 58.0,
+     "y": 91.8,
+     "answer": "Hiatus sacralis"
+    }
+   ],
+   "distractors": [
+    "Linea glutea posterior",
+    "Tuberositas iliaca",
+    "Canalis sacralis"
+   ],
+   "image": "images/pelvis-dorsokaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-dorsokaudal-3",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von dorsal mit Facies glutea).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.4,
+     "y": 11.7,
+     "answer": "Linea glutea posterior"
+    },
+    {
+     "n": 2,
+     "x": 85.7,
+     "y": 35.7,
+     "answer": "Ala ossis ilii"
+    },
+    {
+     "n": 3,
+     "x": 80.5,
+     "y": 54.2,
+     "answer": "Incisura ischiadica major"
+    },
+    {
+     "n": 4,
+     "x": 78.2,
+     "y": 73.9,
+     "answer": "Incisura ischiadica minor"
+    },
+    {
+     "n": 5,
+     "x": 42.1,
+     "y": 92.0,
+     "answer": "R. inferior ossis pubis"
+    }
+   ],
+   "distractors": [
+    "Tuberositas iliaca",
+    "Canalis sacralis",
+    "Linea glutea anterior"
+   ],
+   "image": "images/pelvis-dorsokaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  },
+  {
+   "id": "a2p-img-pelvis-dorsokaudal-4",
+   "type": "image",
+   "question": "Benenne die Strukturen des Pelvis (Ansicht von dorsal mit Facies glutea).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.2,
+     "y": 11.7,
+     "answer": "Tuberositas iliaca"
+    },
+    {
+     "n": 2,
+     "x": 18.4,
+     "y": 40.4,
+     "answer": "Spina iliaca posterior superior"
+    },
+    {
+     "n": 3,
+     "x": 20.8,
+     "y": 59.9,
+     "answer": "R. superior ossis pubis"
+    },
+    {
+     "n": 4,
+     "x": 23.5,
+     "y": 76.6,
+     "answer": "Os pubis"
+    }
+   ],
+   "distractors": [
+    "Canalis sacralis",
+    "Linea glutea anterior",
+    "Ala ossis ilii"
+   ],
+   "image": "images/pelvis-dorsokaudal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 23"
+  }
+ ]
+}

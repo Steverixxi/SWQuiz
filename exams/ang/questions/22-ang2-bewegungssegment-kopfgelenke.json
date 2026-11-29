@@ -1,0 +1,3076 @@
+{
+ "chapter": "ANG 2 – Bewegungssegment, Bänder, Kopfgelenke, Canalis vertebralis",
+ "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs",
+ "questions": [
+  {
+   "id": "a2s-segment-def",
+   "type": "single",
+   "question": "Was ist ein **Bewegungssegment**?",
+   "options": [
+    {
+     "text": "Die kleinste funktionelle Bewegungseinheit der Columna vertebralis: zwei benachbarte Wirbel mit ihren Gelenken, Bändern und Muskeln",
+     "correct": true
+    },
+    {
+     "text": "Ein Abschnitt der Columna vertebralis mit gleicher Krümmung"
+    },
+    {
+     "text": "Ein einzelner Wirbel mit seinem Discus"
+    },
+    {
+     "text": "Der Bereich, den ein Spinalnerv innerviert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 24"
+  },
+  {
+   "id": "a2s-segment-gelenke",
+   "type": "single",
+   "question": "Über welche Gelenke sind die zwei Wirbel eines Bewegungssegments verbunden?",
+   "options": [
+    {
+     "text": "Eine Synarthrose (Symphysis intervertebralis) und zwei Diarthrosen (Artt. zygapophysiales)",
+     "correct": true
+    },
+    {
+     "text": "Drei Diarthrosen"
+    },
+    {
+     "text": "Zwei Synarthrosen und eine Diarthrose"
+    },
+    {
+     "text": "Eine Synostose und zwei Syndesmosen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 24"
+  },
+  {
+   "id": "a2s-segment-addition",
+   "type": "single",
+   "question": "Wie kommen die großen Bewegungen des Rumpfes zustande, obwohl ein einzelnes Bewegungssegment nur wenig beweglich ist?",
+   "options": [
+    {
+     "text": "Durch Addition der kleinen Bewegungen in der Serie der Bewegungssegmente",
+     "correct": true
+    },
+    {
+     "text": "Durch die Art. sacroiliaca"
+    },
+    {
+     "text": "Allein durch die Kopfgelenke"
+    },
+    {
+     "text": "Durch Verformung der Wirbelkörper"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 24"
+  },
+  {
+   "id": "a2s-bewegungen",
+   "type": "matching",
+   "question": "Ordne die Bewegungen der Columna vertebralis zu.",
+   "pairs": [
+    {
+     "left": "Ventralflexion",
+     "right": "Inklination"
+    },
+    {
+     "left": "Dorsalextension",
+     "right": "Reklination"
+    },
+    {
+     "left": "Lateralflexion",
+     "right": "Seitneigung"
+    },
+    {
+     "left": "Rotation",
+     "right": "Drehung um die Längsachse"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 24"
+  },
+  {
+   "id": "a2s-discus-fkt",
+   "type": "multiple",
+   "question": "Welche Funktionen haben die Disci intervertebrales?",
+   "options": [
+    {
+     "text": "Gleichmäßige Druckverteilung",
+     "correct": true
+    },
+    {
+     "text": "Bewegungsbegrenzung",
+     "correct": true
+    },
+    {
+     "text": "Dämpfung axialer Stöße",
+     "correct": true
+    },
+    {
+     "text": "Bildung von Synovia"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-discus-bau",
+   "type": "matching",
+   "question": "Ordne die Anteile des Discus intervertebralis zu.",
+   "pairs": [
+    {
+     "left": "Anulus fibrosus",
+     "right": "Faserknorpel aus 7–15 konzentrischen Lamellen"
+    },
+    {
+     "left": "Nucleus pulposus",
+     "right": "Gallertiges, zellarmes, leicht verformbares Gewebe mit hohem Wasserbindungsvermögen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-anulus-verankerung",
+   "type": "single",
+   "question": "Womit ist der Anulus fibrosus verbunden?",
+   "options": [
+    {
+     "text": "Mit dem hyalinen Knorpel der Deck- und Bodenplatte und mit der Epiphysis anularis",
+     "correct": true
+    },
+    {
+     "text": "Mit dem Lig. flavum"
+    },
+    {
+     "text": "Nur mit dem Nucleus pulposus"
+    },
+    {
+     "text": "Mit den Procc. articulares"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-anulus-fasern",
+   "type": "single",
+   "question": "Warum überkreuzen sich die Fasersysteme benachbarter Lamellen des Anulus fibrosus?",
+   "options": [
+    {
+     "text": "So wird der Druck des Nucleus pulposus in Zugspannung umgewandelt und bei Rotation ist immer ein Teil der Fasern gespannt",
+     "correct": true
+    },
+    {
+     "text": "Damit Blutgefäße durch die Lamellen ziehen können"
+    },
+    {
+     "text": "Damit der Discus bei Belastung höher wird"
+    },
+    {
+     "text": "Weil der Anulus aus elastischem Knorpel besteht"
+    }
+   ],
+   "image": "images/discus-segment.jpg",
+   "source": "Skript ANG 2, Folie 25 (Abbildung), ergänzt nach Schünke et al., Prometheus LernAtlas"
+  },
+  {
+   "id": "a2s-img-discus-segment-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Bewegungssegments (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.8,
+     "y": 13.6,
+     "answer": "Epiphysis anularis"
+    },
+    {
+     "n": 2,
+     "x": 82.9,
+     "y": 31.5,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 3,
+     "x": 77.7,
+     "y": 59.1,
+     "answer": "Anulus fibrosus (überkreuzende Fasersysteme)"
+    },
+    {
+     "n": 4,
+     "x": 48.7,
+     "y": 94.9,
+     "answer": "Proc. spinosus"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Corpora vertebrae",
+    "Proc. articularis inferior"
+   ],
+   "image": "images/discus-segment.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-segment-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Bewegungssegments (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.0,
+     "y": 14.0,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 19.9,
+     "y": 51.0,
+     "answer": "Corpora vertebrae"
+    },
+    {
+     "n": 3,
+     "x": 19.8,
+     "y": 84.7,
+     "answer": "Proc. articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Proc. costalis",
+    "Anulus fibrosus (überkreuzende Fasersysteme)",
+    "Proc. spinosus"
+   ],
+   "image": "images/discus-segment.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-superior-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Lendenwirbel mit Discus intervertebralis, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.7,
+     "y": 16.0,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 70.4,
+     "y": 30.1,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 22.8,
+     "y": 55.7,
+     "answer": "Incisura vertebralis superior"
+    },
+    {
+     "n": 4,
+     "x": 70.4,
+     "y": 82.2,
+     "answer": "Nucleus pulposus"
+    }
+   ],
+   "distractors": [
+    "Foramen vertebrale",
+    "Proc. costalis",
+    "Anulus fibrosus"
+   ],
+   "image": "images/discus-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-superior-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Lendenwirbel mit Discus intervertebralis, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.9,
+     "y": 29.9,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 2,
+     "x": 77.9,
+     "y": 47.4,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 3,
+     "x": 70.3,
+     "y": 67.5,
+     "answer": "Anulus fibrosus"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Incisura vertebralis superior",
+    "Nucleus pulposus"
+   ],
+   "image": "images/discus-superior.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-deckplatte-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Lendenwirbel nach Entfernung des Discus, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.1,
+     "y": 14.4,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 70.7,
+     "y": 29.4,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 23.3,
+     "y": 54.6,
+     "answer": "Arcus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 23.3,
+     "y": 78.1,
+     "answer": "Epiphysis anularis"
+    }
+   ],
+   "distractors": [
+    "Foramen vertebrale",
+    "Proc. costalis",
+    "Incisura vertebralis superior"
+   ],
+   "image": "images/discus-deckplatte.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-deckplatte-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Lendenwirbel nach Entfernung des Discus, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.0,
+     "y": 17.7,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 2,
+     "x": 77.9,
+     "y": 45.4,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 3,
+     "x": 70.7,
+     "y": 59.3,
+     "answer": "Incisura vertebralis superior"
+    },
+    {
+     "n": 4,
+     "x": 71.0,
+     "y": 78.1,
+     "answer": "Hyalinknorpelige Deckplatte des Corpus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Arcus vertebrae",
+    "Epiphysis anularis"
+   ],
+   "image": "images/discus-deckplatte.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-aufbau",
+   "type": "image",
+   "question": "Benenne die Anteile des Discus intervertebralis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.4,
+     "y": 17.9,
+     "answer": "Innenzone des Anulus fibrosus"
+    },
+    {
+     "n": 2,
+     "x": 18.6,
+     "y": 24.1,
+     "answer": "Außenzone des Anulus fibrosus"
+    },
+    {
+     "n": 3,
+     "x": 87.4,
+     "y": 48.1,
+     "answer": "Nucleus pulposus"
+    },
+    {
+     "n": 4,
+     "x": 15.1,
+     "y": 72.3,
+     "answer": "Anulus fibrosus"
+    }
+   ],
+   "distractors": [
+    "Epiphysis anularis",
+    "Hyalinknorpelige Deckplatte"
+   ],
+   "image": "images/discus-aufbau.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-sagittal-1",
+   "type": "image",
+   "question": "Benenne die Strukturen des Bewegungssegments im Sagittalschnitt.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.3,
+     "y": 12.3,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 69.7,
+     "y": 18.5,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 81.6,
+     "y": 49.5,
+     "answer": "Anulus fibrosus"
+    },
+    {
+     "n": 4,
+     "x": 65.0,
+     "y": 88.3,
+     "answer": "Proc. articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Arcus vertebrae",
+    "Proc. spinosus",
+    "Nucleus pulposus"
+   ],
+   "image": "images/discus-sagittal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-sagittal-2",
+   "type": "image",
+   "question": "Benenne die Strukturen des Bewegungssegments im Sagittalschnitt.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.9,
+     "y": 12.3,
+     "answer": "Arcus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 81.6,
+     "y": 36.8,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 3,
+     "x": 25.7,
+     "y": 83.1,
+     "answer": "Nucleus pulposus"
+    }
+   ],
+   "distractors": [
+    "Proc. articularis superior",
+    "Anulus fibrosus",
+    "Proc. articularis inferior"
+   ],
+   "image": "images/discus-sagittal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-img-discus-histo",
+   "type": "image",
+   "question": "Benenne die Strukturen am Übergang von Discus und Corpus vertebrae.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.3,
+     "y": 21.0,
+     "answer": "Anulus fibrosus"
+    },
+    {
+     "n": 2,
+     "x": 68.6,
+     "y": 21.4,
+     "answer": "Nucleus pulposus"
+    },
+    {
+     "n": 3,
+     "x": 26.5,
+     "y": 76.0,
+     "answer": "Blutgefäße"
+    },
+    {
+     "n": 4,
+     "x": 46.9,
+     "y": 89.0,
+     "answer": "Spongiosa des Corpus vertebrae"
+    },
+    {
+     "n": 5,
+     "x": 73.7,
+     "y": 89.0,
+     "answer": "Hyalinknorpelige Deckplatte"
+    }
+   ],
+   "distractors": [
+    "Epiphysis anularis"
+   ],
+   "image": "images/discus-histo.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 25"
+  },
+  {
+   "id": "a2s-zyg-typ",
+   "type": "single",
+   "question": "Was sind die **Artt. zygapophysiales**?",
+   "options": [
+    {
+     "text": "Paarige Diarthrosen zwischen den Procc. articulares übereinanderliegender Wirbel",
+     "correct": true
+    },
+    {
+     "text": "Unpaare Symphysen zwischen den Wirbelkörpern"
+    },
+    {
+     "text": "Hemiarthrosen der HWS"
+    },
+    {
+     "text": "Syndesmosen zwischen den Procc. spinosi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 26"
+  },
+  {
+   "id": "a2s-zyg-kapsel",
+   "type": "multiple",
+   "question": "Was gilt für die Gelenkkapsel der Artt. zygapophysiales?",
+   "options": [
+    {
+     "text": "Häufig mit dem Lig. flavum verwachsen",
+     "correct": true
+    },
+    {
+     "text": "In der HWS eher weit und schlaff",
+     "correct": true
+    },
+    {
+     "text": "In BWS und LWS enger",
+     "correct": true
+    },
+    {
+     "text": "Meniskoide Synovialfalten gleichen inkongruente Gelenkflächen aus",
+     "correct": true
+    },
+    {
+     "text": "Sie fehlt in der LWS"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 26"
+  },
+  {
+   "id": "a2s-zyg-stellung",
+   "type": "matching",
+   "question": "Ordne dem Abschnitt Stellung und Folge der Gelenkflächen zu.",
+   "pairs": [
+    {
+     "left": "HWS",
+     "right": "45° nach hinten geneigt: großes Bewegungsausmaß um alle drei Achsen"
+    },
+    {
+     "left": "BWS",
+     "right": "Fast in der Frontalebene, etwas nach lateral geneigt: Rotation gut, Flexion und Extension eingeschränkt"
+    },
+    {
+     "left": "LWS",
+     "right": "Fast in der Sagittalebene: Flexion und Extension gut, nur geringe Rotation"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 26"
+  },
+  {
+   "id": "a2s-zyg-bild",
+   "type": "matching",
+   "question": "Die Schemata zeigen die Neigung der Gelenkflächen. Ordne a, b und c den Abschnitten zu.",
+   "pairs": [
+    {
+     "left": "a",
+     "right": "Vertebra cervicalis"
+    },
+    {
+     "left": "b",
+     "right": "Vertebra thoracica"
+    },
+    {
+     "left": "c",
+     "right": "Vertebra lumbalis"
+    }
+   ],
+   "image": "images/zyg-neigung.jpg",
+   "explanation": "a: 45° nach hinten geneigt. b: fast frontal (80° zur Horizontalen, 20° nach lateral). c: fast sagittal (90° zur Horizontalen, 45° zur Frontalebene).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 26"
+  },
+  {
+   "id": "a2s-beweglichster",
+   "type": "single",
+   "question": "Welcher Abschnitt der Columna vertebralis ist der beweglichste?",
+   "options": [
+    {
+     "text": "HWS",
+     "correct": true
+    },
+    {
+     "text": "BWS"
+    },
+    {
+     "text": "LWS"
+    },
+    {
+     "text": "Os sacrum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 26"
+  },
+  {
+   "id": "a2s-lws-rotation",
+   "type": "single",
+   "question": "Warum ist in der LWS kaum Rotation möglich?",
+   "options": [
+    {
+     "text": "Die fast sagittal stehenden Gelenkflächen der Artt. zygapophysiales stoßen bei Drehung sofort aneinander",
+     "correct": true
+    },
+    {
+     "text": "Die Costae verhindern die Drehung"
+    },
+    {
+     "text": "Die Procc. spinosi überlappen dachziegelartig"
+    },
+    {
+     "text": "Die Disci der LWS sind verknöchert"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 26"
+  },
+  {
+   "id": "a2s-img-zyg",
+   "type": "image",
+   "question": "Benenne die Strukturen im Schnitt durch die Artt. zygapophysiales.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.5,
+     "y": 16.8,
+     "answer": "Proc. articularis inferior"
+    },
+    {
+     "n": 2,
+     "x": 18.1,
+     "y": 25.2,
+     "answer": "Gelenkspalt"
+    },
+    {
+     "n": 3,
+     "x": 77.6,
+     "y": 34.2,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 4,
+     "x": 76.9,
+     "y": 51.2,
+     "answer": "Lig. flavum"
+    },
+    {
+     "n": 5,
+     "x": 18.4,
+     "y": 65.4,
+     "answer": "Meniskoide Synovialfalten der Gelenkkapsel"
+    },
+    {
+     "n": 6,
+     "x": 77.5,
+     "y": 70.7,
+     "answer": "Nn. spinales"
+    }
+   ],
+   "image": "images/zyg-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 26"
+  },
+  {
+   "id": "a2s-baender-fkt",
+   "type": "multiple",
+   "question": "Welche Funktionen hat der Bandapparat der Columna vertebralis?",
+   "options": [
+    {
+     "text": "Stabilisierung",
+     "correct": true
+    },
+    {
+     "text": "Unterstützung der Rückenmuskulatur",
+     "correct": true
+    },
+    {
+     "text": "Bewegungsbegrenzung",
+     "correct": true
+    },
+    {
+     "text": "Verschließen des Canalis vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Ernährung der Disci"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 27"
+  },
+  {
+   "id": "a2s-baender-gruppen",
+   "type": "matching",
+   "question": "Ordne die Bänder ihrer Gruppe zu.",
+   "pairs": [
+    {
+     "left": "Wirbelkörperbänder",
+     "right": "Lig. longitudinale anterius, Lig. longitudinale posterius"
+    },
+    {
+     "left": "Wirbelbogenbänder",
+     "right": "Lig. supraspinale, Ligg. interspinalia, Ligg. intertransversaria, Ligg. flava"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 27"
+  },
+  {
+   "id": "a2s-lla",
+   "type": "single",
+   "question": "Welche Bewegung begrenzt das **Lig. longitudinale anterius**?",
+   "options": [
+    {
+     "text": "Dorsalextension",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion"
+    },
+    {
+     "text": "Lateralflexion"
+    },
+    {
+     "text": "Rotation"
+    }
+   ],
+   "explanation": "Es liegt ventral der Wirbelkörper und wird bei der Streckung gespannt. Es ist das einzige Band, das die Dorsalextension hemmt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 27"
+  },
+  {
+   "id": "a2s-ventralflexion-hemmung",
+   "type": "multiple",
+   "question": "Welche Bänder begrenzen die **Ventralflexion**?",
+   "options": [
+    {
+     "text": "Lig. longitudinale posterius",
+     "correct": true
+    },
+    {
+     "text": "Lig. supraspinale",
+     "correct": true
+    },
+    {
+     "text": "Ligg. interspinalia",
+     "correct": true
+    },
+    {
+     "text": "Ligg. flava",
+     "correct": true
+    },
+    {
+     "text": "Lig. longitudinale anterius"
+    },
+    {
+     "text": "Ligg. intertransversaria"
+    }
+   ],
+   "explanation": "Alle Bänder, die dorsal der Flexionsachse liegen, werden bei der Beugung gespannt.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 27"
+  },
+  {
+   "id": "a2s-intertransversaria",
+   "type": "single",
+   "question": "Welche Bewegung begrenzen die **Ligg. intertransversaria**?",
+   "options": [
+    {
+     "text": "Lateralflexion (und Rotation)",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension"
+    },
+    {
+     "text": "Ventralflexion"
+    },
+    {
+     "text": "Keine, sie sind rein elastisch"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 27"
+  },
+  {
+   "id": "a2s-flava",
+   "type": "multiple",
+   "question": "Was leisten die **Ligg. flava**?",
+   "options": [
+    {
+     "text": "Begrenzen die Ventralflexion",
+     "correct": true
+    },
+    {
+     "text": "Verschließen den Wirbelkanal nach posterior",
+     "correct": true
+    },
+    {
+     "text": "Unterstützen die elastische Wiederaufrichtung",
+     "correct": true
+    },
+    {
+     "text": "Begrenzen die Dorsalextension"
+    }
+   ],
+   "explanation": "Sie spannen sich zwischen den Laminae benachbarter Wirbelbögen aus und bestehen überwiegend aus elastischen Fasern (gelbe Farbe).",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 27"
+  },
+  {
+   "id": "a2s-band-lage",
+   "type": "matching",
+   "question": "Ordne den Bändern ihre Lage zu.",
+   "pairs": [
+    {
+     "left": "Lig. longitudinale anterius",
+     "right": "Ventral auf den Corpora vertebrae"
+    },
+    {
+     "left": "Lig. longitudinale posterius",
+     "right": "Dorsal auf den Corpora, an der Vorderwand des Canalis vertebralis"
+    },
+    {
+     "left": "Ligg. flava",
+     "right": "Zwischen den Laminae arcus vertebrae"
+    },
+    {
+     "left": "Ligg. interspinalia",
+     "right": "Zwischen den Procc. spinosi"
+    },
+    {
+     "left": "Lig. supraspinale",
+     "right": "Über den Spitzen der Procc. spinosi"
+    },
+    {
+     "left": "Ligg. intertransversaria",
+     "right": "Zwischen den Procc. transversi"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 27"
+  },
+  {
+   "id": "a2s-unco-def",
+   "type": "single",
+   "question": "Was sind die **Artt. uncovertebrales**?",
+   "options": [
+    {
+     "text": "Hemiarthrosen der HWS (C 3 – C 7) zwischen Proc. uncinatus und dem kranial gelegenen Corpus vertebrae",
+     "correct": true
+    },
+    {
+     "text": "Diarthrosen zwischen Atlas und Axis"
+    },
+    {
+     "text": "Gelenke zwischen Costa und Corpus vertebrae"
+    },
+    {
+     "text": "Synostosen der Sakralwirbel"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-unco-eigenschaften",
+   "type": "multiple",
+   "question": "Was trifft auf die Procc. uncinati und die Unkovertebralgelenke zu?",
+   "options": [
+    {
+     "text": "Die Procc. uncinati bilden sich im Laufe der Kindheit",
+     "correct": true
+    },
+    {
+     "text": "Sie umschließen den Discus lateral",
+     "correct": true
+    },
+    {
+     "text": "Es entsteht eine laterale horizontale Spaltbildung mit kapselartiger Begrenzung",
+     "correct": true
+    },
+    {
+     "text": "Sie begrenzen Lateralflexion und Rotation",
+     "correct": true
+    },
+    {
+     "text": "Sie kommen an allen Wirbeln von C 1 bis L 5 vor"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-unco-topo",
+   "type": "matching",
+   "question": "Welche Leitungsbahnen liegen in enger Nachbarschaft der Unkovertebralgelenke?",
+   "pairs": [
+    {
+     "left": "Foramen intervertebrale bzw. Sulcus n. spinalis",
+     "right": "N. spinalis und seine Wurzeln"
+    },
+    {
+     "left": "Foramen transversarium",
+     "right": "A. vertebralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-ventral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen der HWS (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.2,
+     "y": 6.7,
+     "answer": "Atlas"
+    },
+    {
+     "n": 2,
+     "x": 17.0,
+     "y": 22.2,
+     "answer": "Art. atlantoaxialis lateralis"
+    },
+    {
+     "n": 3,
+     "x": 18.1,
+     "y": 38.2,
+     "answer": "Procc. uncinati"
+    },
+    {
+     "n": 4,
+     "x": 82.6,
+     "y": 58.5,
+     "answer": "Discus intervertebralis"
+    },
+    {
+     "n": 5,
+     "x": 5.7,
+     "y": 64.5,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 6,
+     "x": 83.5,
+     "y": 72.7,
+     "answer": "Sulcus n. spinalis"
+    }
+   ],
+   "distractors": [
+    "Dens axis",
+    "Axis",
+    "Corpus vertebrae"
+   ],
+   "image": "images/unco-hws-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-ventral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen der HWS (Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.5,
+     "y": 6.8,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 2,
+     "x": 83.2,
+     "y": 22.5,
+     "answer": "Axis"
+    },
+    {
+     "n": 3,
+     "x": 83.1,
+     "y": 48.5,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 4,
+     "x": 11.6,
+     "y": 59.4,
+     "answer": "Tuberculum posterius"
+    },
+    {
+     "n": 5,
+     "x": 21.0,
+     "y": 66.2,
+     "answer": "Tuberculum anterius"
+    },
+    {
+     "n": 6,
+     "x": 78.1,
+     "y": 93.3,
+     "answer": "Facies articularis inferior"
+    }
+   ],
+   "distractors": [
+    "Art. atlantoaxialis lateralis",
+    "Procc. uncinati",
+    "Discus intervertebralis"
+   ],
+   "image": "images/unco-hws-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-schnitt-1",
+   "type": "image",
+   "question": "Benenne die Strukturen im Frontalschnitt durch die HWS.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.8,
+     "y": 14.4,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 14.1,
+     "y": 36.8,
+     "answer": "Nucleus pulposus"
+    },
+    {
+     "n": 3,
+     "x": 13.9,
+     "y": 46.6,
+     "answer": "Sulcus n. spinalis"
+    },
+    {
+     "n": 4,
+     "x": 14.1,
+     "y": 57.8,
+     "answer": "Anulus fibrosus"
+    },
+    {
+     "n": 5,
+     "x": 81.9,
+     "y": 78.1,
+     "answer": "Außenzone des Anulus fibrosus"
+    }
+   ],
+   "distractors": [
+    "Unkovertebralgelenk (Spaltbildung)",
+    "Tuberculum anterius",
+    "Proc. uncinatus"
+   ],
+   "image": "images/unco-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-schnitt-2",
+   "type": "image",
+   "question": "Benenne die Strukturen im Frontalschnitt durch die HWS.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.7,
+     "y": 14.4,
+     "answer": "Unkovertebralgelenk (Spaltbildung)"
+    },
+    {
+     "n": 2,
+     "x": 82.1,
+     "y": 37.3,
+     "answer": "Tuberculum anterius"
+    },
+    {
+     "n": 3,
+     "x": 81.8,
+     "y": 49.5,
+     "answer": "Proc. uncinatus"
+    },
+    {
+     "n": 4,
+     "x": 81.9,
+     "y": 62.4,
+     "answer": "Tuberculum posterius"
+    }
+   ],
+   "distractors": [
+    "Nucleus pulposus",
+    "Sulcus n. spinalis",
+    "Anulus fibrosus"
+   ],
+   "image": "images/unco-schnitt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-nerv-kranial-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Halswirbel mit Medulla spinalis und Leitungsbahnen, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 56.0,
+     "y": 13.9,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 23.0,
+     "y": 31.4,
+     "answer": "Medulla spinalis"
+    },
+    {
+     "n": 3,
+     "x": 18.5,
+     "y": 44.0,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 4,
+     "x": 19.4,
+     "y": 70.5,
+     "answer": "R. ventralis"
+    },
+    {
+     "n": 5,
+     "x": 81.9,
+     "y": 79.9,
+     "answer": "Proc. transversus"
+    }
+   ],
+   "distractors": [
+    "Arcus vertebrae",
+    "Foramen vertebrale",
+    "Radix dorsalis"
+   ],
+   "image": "images/unco-nerv-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-nerv-kranial-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Halswirbel mit Medulla spinalis und Leitungsbahnen, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.4,
+     "y": 21.1,
+     "answer": "Arcus vertebrae"
+    },
+    {
+     "n": 2,
+     "x": 75.5,
+     "y": 32.5,
+     "answer": "Radix dorsalis"
+    },
+    {
+     "n": 3,
+     "x": 90.3,
+     "y": 54.8,
+     "answer": "N. spinalis"
+    },
+    {
+     "n": 4,
+     "x": 52.6,
+     "y": 79.4,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 5,
+     "x": 68.2,
+     "y": 90.3,
+     "answer": "Proc. uncinatus"
+    }
+   ],
+   "distractors": [
+    "Foramen vertebrale",
+    "Medulla spinalis",
+    "Radix ventralis"
+   ],
+   "image": "images/unco-nerv-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-nerv-kranial-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (Halswirbel mit Medulla spinalis und Leitungsbahnen, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.3,
+     "y": 21.1,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 2,
+     "x": 90.1,
+     "y": 41.6,
+     "answer": "Radix ventralis"
+    },
+    {
+     "n": 3,
+     "x": 18.3,
+     "y": 57.6,
+     "answer": "Ganglion spinale"
+    },
+    {
+     "n": 4,
+     "x": 27.0,
+     "y": 79.8,
+     "answer": "A. vertebralis"
+    },
+    {
+     "n": 5,
+     "x": 37.4,
+     "y": 90.5,
+     "answer": "Foramen transversarium"
+    }
+   ],
+   "distractors": [
+    "Medulla spinalis",
+    "Radix dorsalis",
+    "Facies articularis superior"
+   ],
+   "image": "images/unco-nerv-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-nerv-ventral-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (HWS mit A. vertebralis und Nn. spinales, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 40.8,
+     "y": 10.9,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 2,
+     "x": 78.2,
+     "y": 27.0,
+     "answer": "Atlas"
+    },
+    {
+     "n": 3,
+     "x": 73.9,
+     "y": 40.8,
+     "answer": "A. vertebralis"
+    },
+    {
+     "n": 4,
+     "x": 17.7,
+     "y": 66.9,
+     "answer": "N. spinalis C 5"
+    },
+    {
+     "n": 5,
+     "x": 46.6,
+     "y": 93.3,
+     "answer": "Corpus vertebrae C VII"
+    }
+   ],
+   "distractors": [
+    "Art. atlantoaxialis lateralis",
+    "A. vertebralis im Foramen transversarium",
+    "N. spinalis C 1"
+   ],
+   "image": "images/unco-nerv-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-nerv-ventral-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (HWS mit A. vertebralis und Nn. spinales, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.8,
+     "y": 14.9,
+     "answer": "Art. atlantoaxialis lateralis"
+    },
+    {
+     "n": 2,
+     "x": 15.5,
+     "y": 27.4,
+     "answer": "N. spinalis C 1"
+    },
+    {
+     "n": 3,
+     "x": 73.7,
+     "y": 50.2,
+     "answer": "Proc. uncinatus"
+    },
+    {
+     "n": 4,
+     "x": 73.5,
+     "y": 77.5,
+     "answer": "N. spinalis im Sulcus n. spinalis"
+    }
+   ],
+   "distractors": [
+    "A. vertebralis im Foramen transversarium",
+    "Atlas",
+    "Axis"
+   ],
+   "image": "images/unco-nerv-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-img-unco-nerv-ventral-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (HWS mit A. vertebralis und Nn. spinales, Ansicht von ventral).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.9,
+     "y": 18.3,
+     "answer": "A. vertebralis im Foramen transversarium"
+    },
+    {
+     "n": 2,
+     "x": 77.6,
+     "y": 34.0,
+     "answer": "Axis"
+    },
+    {
+     "n": 3,
+     "x": 73.7,
+     "y": 64.6,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 17.5,
+     "y": 84.0,
+     "answer": "N. spinalis C 7"
+    }
+   ],
+   "distractors": [
+    "Atlas",
+    "N. spinalis C 1",
+    "A. vertebralis"
+   ],
+   "image": "images/unco-nerv-ventral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 28"
+  },
+  {
+   "id": "a2s-unkarthrose",
+   "type": "single",
+   "question": "Was ist eine **Unkarthrose**?",
+   "options": [
+    {
+     "text": "Degenerative Veränderung der Unkovertebralgelenke",
+     "correct": true
+    },
+    {
+     "text": "Entzündung der Artt. zygapophysiales"
+    },
+    {
+     "text": "Angeborenes Fehlen der Procc. uncinati"
+    },
+    {
+     "text": "Verknöcherung des Lig. nuchae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 29"
+  },
+  {
+   "id": "a2s-degeneration",
+   "type": "matching",
+   "question": "Ordne die degenerativen Veränderungen zu.",
+   "pairs": [
+    {
+     "left": "Osteochondrosis intervertebralis",
+     "right": "Disci intervertebrales und angrenzende Boden- und Deckplatten"
+    },
+    {
+     "left": "Spondylarthrose",
+     "right": "Artt. zygapophysiales"
+    },
+    {
+     "left": "Unkarthrose",
+     "right": "Unkovertebralgelenke"
+    },
+    {
+     "left": "Osteophyten",
+     "right": "Knochenneubildungen"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 29"
+  },
+  {
+   "id": "a2s-unkarthrose-folgen",
+   "type": "multiple",
+   "question": "Welche Folgen kann eine Unkarthrose haben?",
+   "options": [
+    {
+     "text": "Nackenschmerzen und Bewegungseinschränkung",
+     "correct": true
+    },
+    {
+     "text": "Reizung oder Kompression von Spinalnervenwurzeln durch Einengung der Foramina intervertebralia",
+     "correct": true
+    },
+    {
+     "text": "Eventuell Kompression der A. vertebralis durch Einengung der Foramina transversaria",
+     "correct": true
+    },
+    {
+     "text": "Kompression der Cauda equina"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 29"
+  },
+  {
+   "id": "a2s-kopfgelenke",
+   "type": "matching",
+   "question": "Ordne zu.",
+   "pairs": [
+    {
+     "left": "Art. atlantooccipitalis",
+     "right": "Oberes Kopfgelenk: Condylus occipitalis – Facies articularis superior atlantis"
+    },
+    {
+     "left": "Art. atlantoaxialis",
+     "right": "Unteres Kopfgelenk: ein medianes und zwei laterale Teilgelenke"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-aoc-typ",
+   "type": "single",
+   "question": "Welcher Gelenktyp ist die **Art. atlantooccipitalis**?",
+   "options": [
+    {
+     "text": "Ellipsoidgelenk mit 2 Freiheitsgraden",
+     "correct": true
+    },
+    {
+     "text": "Zapfengelenk mit 1 Freiheitsgrad"
+    },
+    {
+     "text": "Kugelgelenk mit 3 Freiheitsgraden"
+    },
+    {
+     "text": "Amphiarthrose"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-aoc-bewegung",
+   "type": "matching",
+   "question": "Welche Bewegungen sind in der Art. atlantooccipitalis möglich?",
+   "pairs": [
+    {
+     "left": "Nickbewegung um die transversale Achse (Flexion und Extension)",
+     "right": "Etwa 20–35° gesamt"
+    },
+    {
+     "left": "Seitneigung",
+     "right": "Etwa 10–15° gesamt"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-aax-typ",
+   "type": "single",
+   "question": "Welcher Gelenktyp ist die Art. atlantoaxialis mediana, und welche Hauptbewegung erlaubt sie?",
+   "options": [
+    {
+     "text": "Zapfengelenk (Radgelenk): Rotation um die Längsachse des Dens axis, etwa 70–90° gesamt",
+     "correct": true
+    },
+    {
+     "text": "Ellipsoidgelenk: Nickbewegung 20–35°"
+    },
+    {
+     "text": "Scharniergelenk: Seitneigung 10–15°"
+    },
+    {
+     "text": "Sattelgelenk: Rotation 30°"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-aax-kammern",
+   "type": "matching",
+   "question": "Die Art. atlantoaxialis mediana hat zwei Kammern. Ordne die artikulierenden Flächen zu.",
+   "pairs": [
+    {
+     "left": "Vordere Kammer",
+     "right": "Facies articularis anterior des Dens axis – Fovea dentis am Arcus anterior atlantis"
+    },
+    {
+     "left": "Hintere Kammer",
+     "right": "Facies articularis posterior des Dens axis – Lig. transversum atlantis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-aax-lateralis",
+   "type": "single",
+   "question": "Welche Flächen artikulieren in der Art. atlantoaxialis lateralis?",
+   "options": [
+    {
+     "text": "Facies articularis inferior atlantis – Facies articularis superior axis",
+     "correct": true
+    },
+    {
+     "text": "Condylus occipitalis – Facies articularis superior atlantis"
+    },
+    {
+     "text": "Dens axis – Fovea dentis"
+    },
+    {
+     "text": "Proc. uncinatus – Corpus axis"
+    }
+   ],
+   "explanation": "Sie entspricht den Wirbelbogengelenken. Zwischen Atlas und Axis gibt es keinen Discus intervertebralis.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-kein-discus",
+   "type": "single",
+   "question": "Zwischen welchen Wirbeln gibt es **keinen** Discus intervertebralis?",
+   "options": [
+    {
+     "text": "Zwischen Atlas und Axis (und zwischen Os occipitale und Atlas)",
+     "correct": true
+    },
+    {
+     "text": "Zwischen C 2 und C 3"
+    },
+    {
+     "text": "Zwischen C 7 und Th 1"
+    },
+    {
+     "text": "Zwischen L 5 und Os sacrum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-aoc-baender",
+   "type": "multiple",
+   "question": "Welche Bänder stabilisieren die Art. atlantooccipitalis?",
+   "options": [
+    {
+     "text": "Membrana atlantooccipitalis anterior",
+     "correct": true
+    },
+    {
+     "text": "Membrana atlantooccipitalis posterior",
+     "correct": true
+    },
+    {
+     "text": "Lig. atlantooccipitale laterale",
+     "correct": true
+    },
+    {
+     "text": "Lig. transversum atlantis",
+     "explain": "Es gehört zum unteren Kopfgelenk."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-aax-baender",
+   "type": "multiple",
+   "question": "Welche Bänder stabilisieren die Art. atlantoaxialis?",
+   "options": [
+    {
+     "text": "Lig. cruciforme atlantis",
+     "correct": true
+    },
+    {
+     "text": "Ligg. alaria",
+     "correct": true
+    },
+    {
+     "text": "Membrana tectoria",
+     "correct": true
+    },
+    {
+     "text": "Lig. atlantooccipitale laterale"
+    },
+    {
+     "text": "Lig. iliolumbale"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 31"
+  },
+  {
+   "id": "a2s-fortsetzungen",
+   "type": "matching",
+   "question": "Welche Bänder der Columna vertebralis setzen sich in welche Strukturen der Kopfgelenkregion fort?",
+   "pairs": [
+    {
+     "left": "Lig. supraspinale",
+     "right": "Lig. nuchae"
+    },
+    {
+     "left": "Lig. longitudinale anterius",
+     "right": "Membrana atlantooccipitalis anterior"
+    },
+    {
+     "left": "Ligg. flava",
+     "right": "Membrana atlantooccipitalis posterior"
+    },
+    {
+     "left": "Lig. longitudinale posterius",
+     "right": "Membrana tectoria"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 30"
+  },
+  {
+   "id": "a2s-lig-nuchae",
+   "type": "single",
+   "question": "Wo ist das **Lig. nuchae** befestigt?",
+   "options": [
+    {
+     "text": "Protuberantia occipitalis externa und Crista occipitalis externa – Procc. spinosi der HWS bis C 7",
+     "correct": true
+    },
+    {
+     "text": "Arcus posterior atlantis – Hinterrand des Foramen magnum"
+    },
+    {
+     "text": "Dens axis – Vorderrand des Foramen magnum"
+    },
+    {
+     "text": "Procc. transversi der HWS"
+    }
+   ],
+   "explanation": "Es begrenzt die Ventralflexion.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 30"
+  },
+  {
+   "id": "a2s-membranae",
+   "type": "matching",
+   "question": "Ordne die Membranen zu.",
+   "pairs": [
+    {
+     "left": "Membrana atlantooccipitalis anterior",
+     "right": "Arcus anterior atlantis – Vorderrand des Foramen magnum, hemmt die Überstreckung des Kopfes"
+    },
+    {
+     "left": "Membrana atlantooccipitalis posterior",
+     "right": "Arcus posterior atlantis – Hinterrand des Foramen magnum, hemmt die Ventralflexion"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 30"
+  },
+  {
+   "id": "a2s-kopfbaender",
+   "type": "matching",
+   "question": "Ordne den Bändern Verlauf bzw. Lage zu.",
+   "pairs": [
+    {
+     "left": "Lig. atlantooccipitale laterale",
+     "right": "Proc. transversus atlantis – Proc. jugularis ossis occipitalis"
+    },
+    {
+     "left": "Lig. transversum atlantis",
+     "right": "Zwischen den Massae laterales, dorsal des Dens axis"
+    },
+    {
+     "left": "Fasciculi longitudinales",
+     "right": "Axis – Vorderrand des Foramen magnum"
+    },
+    {
+     "left": "Ligg. alaria",
+     "right": "Dens axis – Kondylen und Foramen magnum"
+    },
+    {
+     "left": "Lig. apicis dentis",
+     "right": "Spitze des Dens axis – Vorderrand des Foramen magnum"
+    },
+    {
+     "left": "Membrana tectoria",
+     "right": "Axis – Clivus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-cruciforme",
+   "type": "single",
+   "question": "Woraus besteht das **Lig. cruciforme atlantis**?",
+   "options": [
+    {
+     "text": "Lig. transversum atlantis und Fasciculi longitudinales",
+     "correct": true
+    },
+    {
+     "text": "Ligg. alaria und Lig. apicis dentis"
+    },
+    {
+     "text": "Membrana tectoria und Lig. nuchae"
+    },
+    {
+     "text": "Membrana atlantooccipitalis anterior et posterior"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-transversum-fkt",
+   "type": "single",
+   "question": "Welche Besonderheit hat das Lig. transversum atlantis?",
+   "options": [
+    {
+     "text": "Es trägt eine knorpelige Gelenkfläche für die Art. atlantoaxialis mediana und hält den Dens axis am Arcus anterior",
+     "correct": true
+    },
+    {
+     "text": "Es verbindet den Atlas mit dem Os occipitale"
+    },
+    {
+     "text": "Es begrenzt die Rotation des Kopfes"
+    },
+    {
+     "text": "Es ist die Fortsetzung des Lig. longitudinale anterius"
+    }
+   ],
+   "explanation": "Reißt es, kann der Dens axis nach dorsal gegen die Medulla spinalis bzw. Medulla oblongata gedrückt werden.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-alaria-fkt",
+   "type": "single",
+   "question": "Welche Funktion haben die **Ligg. alaria**?",
+   "options": [
+    {
+     "text": "Sie begrenzen die Rotation in der Art. atlantoaxialis und hemmen die Ventralflexion",
+     "correct": true
+    },
+    {
+     "text": "Sie begrenzen die Dorsalextension"
+    },
+    {
+     "text": "Sie verschließen den Canalis vertebralis nach dorsal"
+    },
+    {
+     "text": "Sie stabilisieren die Art. sacroiliaca"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-schichten-dens",
+   "type": "order",
+   "question": "Ordne die Bandschichten dorsal des Dens axis von ventral (dens-nah) nach dorsal.",
+   "items": [
+    "Lig. apicis dentis und Ligg. alaria",
+    "Lig. cruciforme atlantis",
+    "Membrana tectoria"
+   ],
+   "explanation": "Erst dorsal der Membrana tectoria folgen Dura mater und Medulla spinalis.",
+   "source": "Skript ANG 2, Folie 32 (Abbildungen)"
+  },
+  {
+   "id": "a2s-img-kopfgel-median-1",
+   "type": "image",
+   "question": "Benenne die Bänder und Strukturen der Kopfgelenke (obere HWS, Ansicht von dorsokranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.0,
+     "y": 12.7,
+     "answer": "Lig. apicis dentis"
+    },
+    {
+     "n": 2,
+     "x": 23.9,
+     "y": 22.9,
+     "answer": "Ligg. alaria"
+    },
+    {
+     "n": 3,
+     "x": 86.9,
+     "y": 32.9,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 4,
+     "x": 79.7,
+     "y": 49.5,
+     "answer": "Tuberculum anterius atlantis"
+    },
+    {
+     "n": 5,
+     "x": 23.6,
+     "y": 69.3,
+     "answer": "Proc. transversus"
+    }
+   ],
+   "distractors": [
+    "Membrana tectoria",
+    "Membrana atlantooccipitalis posterior",
+    "Fasciculi longitudinales"
+   ],
+   "image": "images/kopfgel-median.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-median-2",
+   "type": "image",
+   "question": "Benenne die Bänder und Strukturen der Kopfgelenke (obere HWS, Ansicht von dorsokranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.2,
+     "y": 13.2,
+     "answer": "Membrana tectoria"
+    },
+    {
+     "n": 2,
+     "x": 80.3,
+     "y": 22.9,
+     "answer": "Fasciculi longitudinales"
+    },
+    {
+     "n": 3,
+     "x": 19.2,
+     "y": 39.9,
+     "answer": "Arcus anterior atlantis"
+    },
+    {
+     "n": 4,
+     "x": 23.5,
+     "y": 59.4,
+     "answer": "Art. atlantoaxialis lateralis"
+    },
+    {
+     "n": 5,
+     "x": 40.2,
+     "y": 89.1,
+     "answer": "Foramen transversarium"
+    }
+   ],
+   "distractors": [
+    "Membrana atlantooccipitalis posterior",
+    "Ligg. alaria",
+    "Facies articularis superior"
+   ],
+   "image": "images/kopfgel-median.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-median-3",
+   "type": "image",
+   "question": "Benenne die Bänder und Strukturen der Kopfgelenke (obere HWS, Ansicht von dorsokranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.6,
+     "y": 16.6,
+     "answer": "Membrana atlantooccipitalis posterior"
+    },
+    {
+     "n": 2,
+     "x": 23.7,
+     "y": 29.9,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 86.6,
+     "y": 39.9,
+     "answer": "Art. atlantoaxialis mediana"
+    },
+    {
+     "n": 4,
+     "x": 80.1,
+     "y": 59.7,
+     "answer": "Corpus axis"
+    }
+   ],
+   "distractors": [
+    "Ligg. alaria",
+    "Fasciculi longitudinales",
+    "Dens axis"
+   ],
+   "image": "images/kopfgel-median.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-kranial-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Atlas und Axis mit Bändern, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.7,
+     "y": 14.9,
+     "answer": "Ligg. alaria"
+    },
+    {
+     "n": 2,
+     "x": 70.5,
+     "y": 21.4,
+     "answer": "Lig. apicis dentis"
+    },
+    {
+     "n": 3,
+     "x": 10.7,
+     "y": 41.1,
+     "answer": "Proc. transversus"
+    },
+    {
+     "n": 4,
+     "x": 18.2,
+     "y": 59.0,
+     "answer": "Massa lateralis atlantis"
+    },
+    {
+     "n": 5,
+     "x": 65.6,
+     "y": 74.6,
+     "answer": "Arcus posterior atlantis"
+    }
+   ],
+   "distractors": [
+    "Tuberculum anterius",
+    "Art. atlantoaxialis mediana",
+    "Facies articularis superior"
+   ],
+   "image": "images/kopfgel-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-kranial-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Atlas und Axis mit Bändern, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.7,
+     "y": 15.1,
+     "answer": "Tuberculum anterius"
+    },
+    {
+     "n": 2,
+     "x": 23.2,
+     "y": 26.3,
+     "answer": "Facies articularis superior"
+    },
+    {
+     "n": 3,
+     "x": 13.9,
+     "y": 49.7,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 4,
+     "x": 74.4,
+     "y": 64.6,
+     "answer": "Foramen vertebrale"
+    },
+    {
+     "n": 5,
+     "x": 34.5,
+     "y": 78.7,
+     "answer": "Tuberculum posterius atlantis"
+    }
+   ],
+   "distractors": [
+    "Art. atlantoaxialis mediana",
+    "Lig. apicis dentis",
+    "Lig. transversum atlantis"
+   ],
+   "image": "images/kopfgel-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-kranial-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (Atlas und Axis mit Bändern, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 39.3,
+     "y": 17.9,
+     "answer": "Art. atlantoaxialis mediana"
+    },
+    {
+     "n": 2,
+     "x": 76.4,
+     "y": 29.5,
+     "answer": "Lig. transversum atlantis"
+    },
+    {
+     "n": 3,
+     "x": 80.5,
+     "y": 57.2,
+     "answer": "Dens axis"
+    },
+    {
+     "n": 4,
+     "x": 24.7,
+     "y": 68.3,
+     "answer": "Fasciculi longitudinales"
+    },
+    {
+     "n": 5,
+     "x": 60.9,
+     "y": 86.8,
+     "answer": "Proc. spinosus axis"
+    }
+   ],
+   "distractors": [
+    "Lig. apicis dentis",
+    "Facies articularis superior",
+    "Proc. transversus"
+   ],
+   "image": "images/kopfgel-kranial.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-dorsal1-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Kopfgelenke von dorsal, Canalis vertebralis eröffnet).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 63.4,
+     "y": 11.2,
+     "answer": "Crista occipitalis externa"
+    },
+    {
+     "n": 2,
+     "x": 17.5,
+     "y": 20.5,
+     "answer": "Os temporale"
+    },
+    {
+     "n": 3,
+     "x": 75.0,
+     "y": 20.5,
+     "answer": "Art. atlantooccipitalis"
+    },
+    {
+     "n": 4,
+     "x": 73.0,
+     "y": 60.2,
+     "answer": "Arcus posterior atlantis"
+    },
+    {
+     "n": 5,
+     "x": 26.4,
+     "y": 68.7,
+     "answer": "Membrana atlantooccipitalis posterior"
+    },
+    {
+     "n": 6,
+     "x": 69.5,
+     "y": 82.6,
+     "answer": "Lig. longitudinale posterius"
+    }
+   ],
+   "distractors": [
+    "Lig. atlantooccipitale laterale",
+    "Protuberantia occipitalis externa",
+    "Proc. mastoideus"
+   ],
+   "image": "images/kopfgel-dorsal-1.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-dorsal1-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Kopfgelenke von dorsal, Canalis vertebralis eröffnet).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 35.7,
+     "y": 11.5,
+     "answer": "Lig. atlantooccipitale laterale"
+    },
+    {
+     "n": 2,
+     "x": 49.2,
+     "y": 20.5,
+     "answer": "Protuberantia occipitalis externa"
+    },
+    {
+     "n": 3,
+     "x": 16.8,
+     "y": 60.2,
+     "answer": "Proc. mastoideus"
+    },
+    {
+     "n": 4,
+     "x": 69.6,
+     "y": 68.5,
+     "answer": "Membrana tectoria"
+    },
+    {
+     "n": 5,
+     "x": 69.3,
+     "y": 77.1,
+     "answer": "Arcus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Os temporale",
+    "Art. atlantooccipitalis",
+    "Arcus posterior atlantis"
+   ],
+   "image": "images/kopfgel-dorsal-1.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-dorsal2-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (Kopfgelenke von dorsal nach Entfernung der Membrana tectoria).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.6,
+     "y": 16.2,
+     "answer": "Ligg. alaria"
+    },
+    {
+     "n": 2,
+     "x": 74.7,
+     "y": 53.8,
+     "answer": "Fasciculi longitudinales"
+    },
+    {
+     "n": 3,
+     "x": 67.0,
+     "y": 62.5,
+     "answer": "Lig. transversum atlantis"
+    },
+    {
+     "n": 4,
+     "x": 24.4,
+     "y": 72.8,
+     "answer": "Art. atlantoaxialis lateralis"
+    },
+    {
+     "n": 5,
+     "x": 64.6,
+     "y": 86.4,
+     "answer": "Proc. transversus"
+    }
+   ],
+   "distractors": [
+    "Membrana tectoria",
+    "Lig. atlantooccipitale laterale",
+    "Foramen transversarium"
+   ],
+   "image": "images/kopfgel-dorsal-2.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-dorsal2-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (Kopfgelenke von dorsal nach Entfernung der Membrana tectoria).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 56.6,
+     "y": 16.2,
+     "answer": "Membrana tectoria"
+    },
+    {
+     "n": 2,
+     "x": 22.3,
+     "y": 56.3,
+     "answer": "Foramen transversarium"
+    },
+    {
+     "n": 3,
+     "x": 21.9,
+     "y": 64.6,
+     "answer": "Arcus posterior atlantis"
+    },
+    {
+     "n": 4,
+     "x": 67.4,
+     "y": 81.3,
+     "answer": "Corpus vertebrae"
+    },
+    {
+     "n": 5,
+     "x": 45.1,
+     "y": 91.8,
+     "answer": "Lig. longitudinale posterius"
+    }
+   ],
+   "distractors": [
+    "Lig. atlantooccipitale laterale",
+    "Fasciculi longitudinales",
+    "Lig. cruciforme atlantis"
+   ],
+   "image": "images/kopfgel-dorsal-2.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-img-kopfgel-dorsal2-3",
+   "type": "image",
+   "question": "Benenne die Strukturen (Kopfgelenke von dorsal nach Entfernung der Membrana tectoria).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.9,
+     "y": 16.4,
+     "answer": "Lig. atlantooccipitale laterale"
+    },
+    {
+     "n": 2,
+     "x": 83.4,
+     "y": 59.9,
+     "answer": "Lig. cruciforme atlantis"
+    },
+    {
+     "n": 3,
+     "x": 64.4,
+     "y": 70.6,
+     "answer": "Discus intervertebralis"
+    },
+    {
+     "n": 4,
+     "x": 25.0,
+     "y": 81.8,
+     "answer": "Arcus vertebrae"
+    }
+   ],
+   "distractors": [
+    "Fasciculi longitudinales",
+    "Foramen transversarium",
+    "Lig. transversum atlantis"
+   ],
+   "image": "images/kopfgel-dorsal-2.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 32"
+  },
+  {
+   "id": "a2s-dornfortsaetze",
+   "type": "matching",
+   "question": "Welcher Proc. spinosus liegt auf welcher Höhe?",
+   "pairs": [
+    {
+     "left": "Proc. spinosus Th III",
+     "right": "Verbindungslinie der Spinae scapulae"
+    },
+    {
+     "left": "Proc. spinosus Th VII",
+     "right": "Verbindungslinie der Anguli inferiores scapulae"
+    },
+    {
+     "left": "Proc. spinosus Th XII",
+     "right": "Etwas unterhalb der 12. Costa"
+    },
+    {
+     "left": "Proc. spinosus L IV",
+     "right": "Verbindungslinie der höchsten Punkte der Cristae iliacae"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 33"
+  },
+  {
+   "id": "a2s-img-dornfortsaetze",
+   "type": "image",
+   "question": "Benenne die tastbaren Procc. spinosi.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.1,
+     "y": 10.8,
+     "answer": "Proc. spinosus C VII"
+    },
+    {
+     "n": 2,
+     "x": 64.6,
+     "y": 30.7,
+     "answer": "Proc. spinosus Th III"
+    },
+    {
+     "n": 3,
+     "x": 64.4,
+     "y": 46.8,
+     "answer": "Proc. spinosus Th VII"
+    },
+    {
+     "n": 4,
+     "x": 29.9,
+     "y": 85.9,
+     "answer": "Proc. spinosus Th XII"
+    }
+   ],
+   "image": "images/ruecken-dornfortsaetze.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 33"
+  },
+  {
+   "id": "a2s-img-linien",
+   "type": "image",
+   "question": "Benenne die Orientierungslinien und Strukturen am Dorsum.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.2,
+     "y": 15.4,
+     "answer": "Linea paravertebralis"
+    },
+    {
+     "n": 2,
+     "x": 61.2,
+     "y": 23.5,
+     "answer": "Linea mediana posterior"
+    },
+    {
+     "n": 3,
+     "x": 17.5,
+     "y": 27.6,
+     "answer": "Linea scapularis"
+    },
+    {
+     "n": 4,
+     "x": 75.4,
+     "y": 37.1,
+     "answer": "Spina scapulae"
+    },
+    {
+     "n": 5,
+     "x": 75.3,
+     "y": 51.0,
+     "answer": "Scapula"
+    },
+    {
+     "n": 6,
+     "x": 75.4,
+     "y": 61.5,
+     "answer": "Angulus inferior scapulae"
+    }
+   ],
+   "image": "images/ruecken-linien.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 33"
+  },
+  {
+   "id": "a2s-canalis-inhalt",
+   "type": "multiple",
+   "question": "Was liegt im Canalis vertebralis?",
+   "options": [
+    {
+     "text": "Medulla spinalis",
+     "correct": true
+    },
+    {
+     "text": "Radices nn. spinalium",
+     "correct": true
+    },
+    {
+     "text": "Gefäße und Fettgewebe",
+     "correct": true
+    },
+    {
+     "text": "Liquor cerebrospinalis",
+     "correct": true
+    },
+    {
+     "text": "Rückenmarkshäute",
+     "correct": true
+    },
+    {
+     "text": "Truncus sympathicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-haeute-raeume",
+   "type": "order",
+   "question": "Ordne Häute und Räume im Canalis vertebralis von innen (Medulla spinalis) nach außen.",
+   "items": [
+    "Pia mater",
+    "Spatium subarachnoidale",
+    "Arachnoidea mater",
+    "Dura mater",
+    "Spatium epidurale",
+    "Periost"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-enden",
+   "type": "matching",
+   "question": "Auf welcher Höhe endet welche Struktur?",
+   "pairs": [
+    {
+     "left": "Medulla spinalis (Conus medullaris)",
+     "right": "L 1/L 2"
+    },
+    {
+     "left": "Duralsack und Spatium subarachnoidale",
+     "right": "Etwa S 2"
+    },
+    {
+     "left": "Filum terminale",
+     "right": "Co 1"
+    },
+    {
+     "left": "Spatium epidurale",
+     "right": "Hiatus sacralis"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-cauda",
+   "type": "single",
+   "question": "Was ist die **Cauda equina**?",
+   "options": [
+    {
+     "text": "Die unterhalb des Conus medullaris im Duralsack nach kaudal ziehenden Wurzeln der unteren Spinalnerven",
+     "correct": true
+    },
+    {
+     "text": "Die Fortsetzung der Pia mater bis Co 1"
+    },
+    {
+     "text": "Die Gesamtheit der Sakralnerven außerhalb des Canalis sacralis"
+    },
+    {
+     "text": "Ein Venengeflecht im Epiduralraum"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-nspinalis-weg",
+   "type": "order",
+   "question": "Ordne die Abschnitte von der Medulla spinalis bis in die Peripherie.",
+   "items": [
+    "Radix ventralis und Radix dorsalis (im Canalis vertebralis)",
+    "Ganglion spinale (im Foramen intervertebrale)",
+    "Truncus n. spinalis",
+    "R. dorsalis und R. ventralis"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-ganglion-lage",
+   "type": "single",
+   "question": "Wo liegt das Ganglion spinale?",
+   "options": [
+    {
+     "text": "Im Foramen intervertebrale",
+     "correct": true
+    },
+    {
+     "text": "Im Cornu posterius"
+    },
+    {
+     "text": "Im Spatium subarachnoidale auf Höhe des Conus medullaris"
+    },
+    {
+     "text": "Im Truncus sympathicus"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-canalis-hw",
+   "type": "single",
+   "question": "Welche Aussage zu diesem Querschnitt durch die HWS trifft zu?",
+   "options": [
+    {
+     "text": "Im Canalis vertebralis liegt die Medulla spinalis, im Foramen transversarium die A. vertebralis",
+     "correct": true
+    },
+    {
+     "text": "Im Canalis vertebralis liegt nur die Cauda equina"
+    },
+    {
+     "text": "Der Canalis vertebralis ist hier leer"
+    },
+    {
+     "text": "Die A. vertebralis verläuft im Canalis vertebralis"
+    }
+   ],
+   "image": "images/canalis-hw.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-canalis-lw",
+   "type": "single",
+   "question": "Dieser Querschnitt liegt in der unteren LWS. Was liegt hier im Duralsack?",
+   "options": [
+    {
+     "text": "Cauda equina",
+     "correct": true
+    },
+    {
+     "text": "Medulla spinalis mit Cornu anterius und posterius"
+    },
+    {
+     "text": "Conus medullaris"
+    },
+    {
+     "text": "Nur Fettgewebe"
+    }
+   ],
+   "image": "images/canalis-lw.jpg",
+   "explanation": "Die Medulla spinalis endet bereits auf Höhe L 1/L 2. Darunter enthält der Duralsack nur noch Wurzeln und Liquor.",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-img-spinalnerv-1",
+   "type": "image",
+   "question": "Benenne die Anteile und Äste des N. spinalis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 33.6,
+     "y": 19.1,
+     "answer": "Fila radicularia radicis posterioris"
+    },
+    {
+     "n": 2,
+     "x": 70.5,
+     "y": 30.7,
+     "answer": "N. spinalis"
+    },
+    {
+     "n": 3,
+     "x": 74.8,
+     "y": 53.5,
+     "answer": "R. anterior"
+    },
+    {
+     "n": 4,
+     "x": 37.3,
+     "y": 65.4,
+     "answer": "Radix anterior"
+    },
+    {
+     "n": 5,
+     "x": 47.3,
+     "y": 76.8,
+     "answer": "R. meningeus"
+    },
+    {
+     "n": 6,
+     "x": 74.8,
+     "y": 86.8,
+     "answer": "Ganglion trunci sympathici"
+    }
+   ],
+   "distractors": [
+    "Radix posterior mit Ganglion spinale",
+    "R. posterior",
+    "R. communicans albus"
+   ],
+   "image": "images/spinalnerv.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-img-spinalnerv-2",
+   "type": "image",
+   "question": "Benenne die Anteile und Äste des N. spinalis.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.1,
+     "y": 19.7,
+     "answer": "Radix posterior mit Ganglion spinale"
+    },
+    {
+     "n": 2,
+     "x": 74.8,
+     "y": 44.8,
+     "answer": "R. posterior"
+    },
+    {
+     "n": 3,
+     "x": 78.0,
+     "y": 63.9,
+     "answer": "R. communicans albus"
+    },
+    {
+     "n": 4,
+     "x": 77.9,
+     "y": 74.1,
+     "answer": "R. communicans griseus"
+    },
+    {
+     "n": 5,
+     "x": 20.4,
+     "y": 77.0,
+     "answer": "Fila radicularia radicis anterioris"
+    },
+    {
+     "n": 6,
+     "x": 50.1,
+     "y": 88.4,
+     "answer": "Nn. splanchnici"
+    }
+   ],
+   "distractors": [
+    "N. spinalis",
+    "R. anterior",
+    "Radix anterior"
+   ],
+   "image": "images/spinalnerv.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 34"
+  },
+  {
+   "id": "a2s-prolaps-def",
+   "type": "single",
+   "question": "Was ist ein **Diskusprolaps**?",
+   "options": [
+    {
+     "text": "Verlagerung von Bandscheibengewebe über die normale Begrenzung des Zwischenwirbelraums hinaus, meist nach Schädigung des Anulus fibrosus",
+     "correct": true
+    },
+    {
+     "text": "Einbruch der Deckplatte in den Wirbelkörper"
+    },
+    {
+     "text": "Verknöcherung des Nucleus pulposus"
+    },
+    {
+     "text": "Verschmelzung zweier Wirbelkörper"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-prolaps-haeufigkeit",
+   "type": "order",
+   "question": "Ordne die Abschnitte nach der Häufigkeit eines Diskusprolaps (häufigster zuerst).",
+   "items": [
+    "LWS",
+    "HWS",
+    "BWS"
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-prolaps-richtung",
+   "type": "matching",
+   "question": "Welche Struktur ist bei welchem Prolaps besonders gefährdet?",
+   "pairs": [
+    {
+     "left": "Mediolateraler (posterolateraler) Prolaps",
+     "right": "Spinalnervenwurzel"
+    },
+    {
+     "left": "Zentraler Prolaps in der HWS",
+     "right": "Medulla spinalis"
+    },
+    {
+     "left": "Ausgeprägter zentraler lumbaler Prolaps",
+     "right": "Cauda equina"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-prolaps-symptome",
+   "type": "multiple",
+   "question": "Welche Symptome kann ein Diskusprolaps verursachen?",
+   "options": [
+    {
+     "text": "Lokale und radikuläre Schmerzen",
+     "correct": true
+    },
+    {
+     "text": "Sensibilitätsstörungen (z. B. Taubheitsgefühl)",
+     "correct": true
+    },
+    {
+     "text": "Motorische Ausfälle (Paresen)",
+     "correct": true
+    },
+    {
+     "text": "Skoliose als häufigste Folge"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-prolaps-warum-dorsal",
+   "type": "single",
+   "question": "Warum treten Bandscheibenvorfälle meist nach mediolateral aus und nicht genau median?",
+   "options": [
+    {
+     "text": "Das Lig. longitudinale posterius verstärkt den Anulus fibrosus in der Mitte, seitlich davon ist er schwächer",
+     "correct": true
+    },
+    {
+     "text": "Weil der Nucleus pulposus seitlich im Discus liegt"
+    },
+    {
+     "text": "Weil das Lig. longitudinale anterius median fehlt"
+    },
+    {
+     "text": "Weil die Ligg. flava den medianen Weg versperren"
+    }
+   ],
+   "image": "images/prolaps-mediolateral.jpg",
+   "source": "Skript ANG 2, Folie 35, ergänzt nach Schünke et al., Prometheus LernAtlas"
+  },
+  {
+   "id": "a2s-prolaps-mrt",
+   "type": "single",
+   "question": "Die MRT-Aufnahmen zeigen die LWS im Sagittalschnitt. Welcher Befund ist mit dem Pfeil markiert?",
+   "options": [
+    {
+     "text": "Diskusprolaps, der in den Canalis vertebralis vorragt",
+     "correct": true
+    },
+    {
+     "text": "Fraktur eines Proc. spinosus"
+    },
+    {
+     "text": "Normaler Conus medullaris"
+    },
+    {
+     "text": "Verknöcherung des Lig. flavum"
+    }
+   ],
+   "image": "images/prolaps-mrt.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-img-prolaps-ml-1",
+   "type": "image",
+   "question": "Benenne die Strukturen (mediolateraler Diskusprolaps, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.9,
+     "y": 9.3,
+     "answer": "Proc. spinosus"
+    },
+    {
+     "n": 2,
+     "x": 60.9,
+     "y": 23.7,
+     "answer": "Cauda equina"
+    },
+    {
+     "n": 3,
+     "x": 79.8,
+     "y": 30.0,
+     "answer": "Spondylophyt"
+    },
+    {
+     "n": 4,
+     "x": 79.4,
+     "y": 62.4,
+     "answer": "Nucleus pulposus"
+    },
+    {
+     "n": 5,
+     "x": 31,
+     "y": 90,
+     "answer": "Duratasche mit Radix posterior, Radix anterior und Ganglion spinale"
+    }
+   ],
+   "distractors": [
+    "Medianer Prolaps",
+    "Epidurales Fettgewebe",
+    "Proc. costalis"
+   ],
+   "image": "images/prolaps-mediolateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-img-prolaps-ml-2",
+   "type": "image",
+   "question": "Benenne die Strukturen (mediolateraler Diskusprolaps, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 26.1,
+     "y": 14.1,
+     "answer": "Epidurales Fettgewebe"
+    },
+    {
+     "n": 2,
+     "x": 12.9,
+     "y": 28.7,
+     "answer": "Proc. costalis"
+    },
+    {
+     "n": 3,
+     "x": 79.8,
+     "y": 46.4,
+     "answer": "Mediolateraler Prolaps"
+    },
+    {
+     "n": 4,
+     "x": 79.6,
+     "y": 74.6,
+     "answer": "Anulus fibrosus"
+    }
+   ],
+   "distractors": [
+    "Medianer Prolaps",
+    "Cauda equina",
+    "Spondylophyt"
+   ],
+   "image": "images/prolaps-mediolateral.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-img-prolaps-median",
+   "type": "image",
+   "question": "Benenne die Strukturen (medianer Diskusprolaps, Ansicht von kranial).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.4,
+     "y": 17.9,
+     "answer": "Proc. articularis superior"
+    },
+    {
+     "n": 2,
+     "x": 60.7,
+     "y": 18.1,
+     "answer": "Dura mater spinalis"
+    },
+    {
+     "n": 3,
+     "x": 73.9,
+     "y": 42.9,
+     "answer": "Foramen intervertebrale"
+    },
+    {
+     "n": 4,
+     "x": 75.0,
+     "y": 61.2,
+     "answer": "Medianer Prolaps"
+    },
+    {
+     "n": 5,
+     "x": 75.0,
+     "y": 75.1,
+     "answer": "Anulus fibrosus"
+    },
+    {
+     "n": 6,
+     "x": 42.0,
+     "y": 86.6,
+     "answer": "Nucleus pulposus"
+    }
+   ],
+   "distractors": [
+    "Mediolateraler Prolaps",
+    "Cauda equina"
+   ],
+   "image": "images/prolaps-median.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-img-prolaps-dorsal",
+   "type": "image",
+   "question": "Benenne die Strukturen (Diskusprolaps, Ansicht von dorsal bei eröffnetem Canalis vertebralis).",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.0,
+     "y": 9.1,
+     "answer": "Durasack"
+    },
+    {
+     "n": 2,
+     "x": 69.2,
+     "y": 18.0,
+     "answer": "Duratasche mit Ganglion spinale"
+    },
+    {
+     "n": 3,
+     "x": 68.4,
+     "y": 31.8,
+     "answer": "Komprimierte Nervenwurzeln"
+    },
+    {
+     "n": 4,
+     "x": 68.8,
+     "y": 45.7,
+     "answer": "Mediolateraler Prolaps"
+    },
+    {
+     "n": 5,
+     "x": 66.8,
+     "y": 66.2,
+     "answer": "Discus intervertebralis"
+    },
+    {
+     "n": 6,
+     "x": 69.0,
+     "y": 80.0,
+     "answer": "Arcus vertebrae (Pediculus durchtrennt)"
+    }
+   ],
+   "distractors": [
+    "Cauda equina"
+   ],
+   "image": "images/prolaps-dorsal.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 35"
+  },
+  {
+   "id": "a2s-punktionen",
+   "type": "matching",
+   "question": "Ordne die Verfahren zu.",
+   "pairs": [
+    {
+     "left": "Lumbalpunktion",
+     "right": "Punktion des Duralsacks in der LWS zur Entnahme von Liquor aus dem Subarachnoidalraum"
+    },
+    {
+     "left": "Epiduralanästhesie",
+     "right": "Lokalanästhetikum über Katheter in den Epiduralraum: Schmerz ausgeschaltet, Beweglichkeit teilweise erhalten"
+    },
+    {
+     "left": "Lumbalanästhesie (Spinalanästhesie)",
+     "right": "Lokalanästhetikum in den Liquor: Schmerzfreiheit und zusätzlich Hemmung der Motorik"
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 36"
+  },
+  {
+   "id": "a2s-katzenbuckel",
+   "type": "multiple",
+   "question": "Warum wird für die Lumbalpunktion der „Katzenbuckel“ eingenommen?",
+   "options": [
+    {
+     "text": "Die Procc. spinosi der LWS weichen weit auseinander",
+     "correct": true
+    },
+    {
+     "text": "Die Medulla spinalis wird nach kranial gezogen",
+     "correct": true
+    },
+    {
+     "text": "Die dorsalen Venen des Plexus venosus vertebralis werden komprimiert",
+     "correct": true
+    },
+    {
+     "text": "Der Duralsack wird nach kaudal bis S 5 verlängert"
+    }
+   ],
+   "image": "images/katzenbuckel.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 36"
+  },
+  {
+   "id": "a2s-lp-hoehe",
+   "type": "single",
+   "question": "Warum kann in der unteren LWS punktiert werden, ohne die Medulla spinalis zu verletzen?",
+   "options": [
+    {
+     "text": "Sie endet schon auf Höhe L 1/L 2, darunter liegt nur die Cauda equina im Liquor, deren Fasern der Nadel ausweichen",
+     "correct": true
+    },
+    {
+     "text": "Weil die Medulla spinalis dort von Knochen umgeben ist"
+    },
+    {
+     "text": "Weil der Duralsack schon bei L 1 endet"
+    },
+    {
+     "text": "Weil dort kein Liquor vorhanden ist"
+    }
+   ],
+   "image": "images/punktion.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 36"
+  },
+  {
+   "id": "a2s-lp-indikation",
+   "type": "multiple",
+   "question": "Wozu dient die Lumbalpunktion diagnostisch?",
+   "options": [
+    {
+     "text": "Diagnose neurologischer Erkrankungen wie Meningitis",
+     "correct": true
+    },
+    {
+     "text": "Nachweis einer Subarachnoidalblutung",
+     "correct": true
+    },
+    {
+     "text": "Nachweis von Tumorzellen",
+     "correct": true
+    },
+    {
+     "text": "Linderung von Wehenschmerzen",
+     "explain": "Dafür dient die Epiduralanästhesie."
+    }
+   ],
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 36"
+  },
+  {
+   "id": "a2s-img-punktion",
+   "type": "image",
+   "question": "Benenne die markierten Strukturen im Sagittalschnitt durch LWS und Os sacrum.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.5,
+     "y": 8.4,
+     "answer": "Conus medullaris"
+    },
+    {
+     "n": 2,
+     "x": 24.0,
+     "y": 23.2,
+     "answer": "Cauda equina"
+    },
+    {
+     "n": 3,
+     "x": 73.5,
+     "y": 71.6,
+     "answer": "Hiatus sacralis"
+    }
+   ],
+   "distractors": [
+    "Filum terminale",
+    "Promontorium"
+   ],
+   "image": "images/punktion.jpg",
+   "source": "Skript ANG 2 – Bewegungsapparat des Rumpfs, Folie 36"
+  }
+ ]
+}
