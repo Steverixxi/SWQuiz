@@ -69,6 +69,7 @@ h1, h2, h3 { margin: 0; font-weight: 650; letter-spacing: -0.012em; }
 .brand-mark { width: 22px; height: 22px; border-radius: 6px; background: var(--text); color: var(--bg); display: grid; place-items: center; font-size: 11px; }
 .nav { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 1px; }
 .nav-section { font-size: 12px; font-weight: 600; color: var(--text-3); padding: 18px 10px 6px; }
+.nav-group { font-size: 12px; color: var(--text-3); padding: 10px 10px 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .nav-item { display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-radius: var(--radius-sm); font-size: 14px; color: var(--text-2); min-width: 0; }
 .nav-item:hover { background: var(--line); color: var(--text); }
 .nav-item.active { background: var(--surface); color: var(--text); font-weight: 600; box-shadow: 0 0 0 1px var(--line); }
