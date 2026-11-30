@@ -1,0 +1,3921 @@
+{
+ "chapter": "Muskeln im Bild – erkennen, Verlauf, Innervation, Funktion",
+ "source": "Skripte ANG 2 und ANG 3, Abbildungen aus Wikimedia Commons",
+ "questions": [
+  {
+   "id": "mb-semispinalis-capitis-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. semispinalis capitis",
+     "correct": true
+    },
+    {
+     "text": "M. longissimus thoracis"
+    },
+    {
+     "text": "M. semispinalis cervicis"
+    },
+    {
+     "text": "M. longissimus cervicis"
+    }
+   ],
+   "image": "images/ext-semispinalis-capitis.jpg",
+   "explanation": "M. semispinalis capitis. Ursprung: Procc. transversi der unteren HW und oberen BW; Ansatz: Os occipitale zwischen Linea nuchalis superior und inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 45. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-semispinalis-capitis-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. transversi der unteren HW und oberen BW; Ansatz: Os occipitale zwischen Linea nuchalis superior und inferior",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis; Ansatz: Costae, Procc. costales der LWS, Procc. transversi der BWS"
+    },
+    {
+     "text": "Ursprung: Procc. transversi der oberen BW; Ansatz: Procc. spinosi der HW"
+    },
+    {
+     "text": "Ursprung: Procc. transversi der oberen BW; Ansatz: Procc. transversi von C 2 bis C 5"
+    }
+   ],
+   "image": "images/ext-semispinalis-capitis.jpg",
+   "explanation": "Dargestellt ist der M. semispinalis capitis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 45. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-semispinalis-capitis-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-semispinalis-capitis.jpg",
+   "explanation": "Dargestellt ist der M. semispinalis capitis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 45. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-semispinalis-capitis-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente"
+    },
+    {
+     "text": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption"
+    },
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "image": "images/ext-semispinalis-capitis.jpg",
+   "explanation": "Dargestellt ist der M. semispinalis capitis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 45. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-splenius-cervicis-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. splenius cervicis",
+     "correct": true
+    },
+    {
+     "text": "M. splenius capitis"
+    },
+    {
+     "text": "M. iliocostalis cervicis"
+    },
+    {
+     "text": "Mm. levatores costarum breves et longi"
+    }
+   ],
+   "image": "images/ext-splenius-cervicis.jpg",
+   "explanation": "M. splenius cervicis. Ursprung: Procc. spinosi von Th 3 bis Th 6; Ansatz: Procc. transversi von Atlas und Axis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-splenius-cervicis-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. spinosi von Th 3 bis Th 6; Ansatz: Procc. transversi von Atlas und Axis",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Procc. spinosi der unteren HW und oberen BW; Ansatz: Proc. mastoideus und laterale Linea nuchalis superior"
+    },
+    {
+     "text": "Ursprung: Costae III bis VII; Ansatz: Procc. transversi von C 4 bis C 6"
+    },
+    {
+     "text": "Ursprung: Procc. transversi von C 7 und der oberen 10 bis 11 BW; Ansatz: Angulus costae der nächsttieferen (breves) bzw. übernächsten (longi) Costa"
+    }
+   ],
+   "image": "images/ext-splenius-cervicis.jpg",
+   "explanation": "Dargestellt ist der M. splenius cervicis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-splenius-cervicis-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-splenius-cervicis.jpg",
+   "explanation": "Dargestellt ist der M. splenius cervicis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-splenius-cervicis-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Dorsalextension, Lateralflexion und Rotation",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    },
+    {
+     "text": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente"
+    },
+    {
+     "text": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption"
+    }
+   ],
+   "image": "images/ext-splenius-cervicis.jpg",
+   "explanation": "Dargestellt ist der M. splenius cervicis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-major-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior major",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. obliquus capitis inferior"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-major.jpg",
+   "explanation": "M. rectus capitis posterior major. Ursprung: Proc. spinosus des Axis; Ansatz: mittleres Drittel der Linea nuchalis inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-major-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: mittleres Drittel der Linea nuchalis inferior",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Tuberculum posterius des Atlas; Ansatz: inneres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "text": "Ursprung: Proc. transversus des Atlas; Ansatz: oberhalb des mittleren Drittels der Linea nuchalis inferior"
+    },
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: Proc. transversus des Atlas"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-major.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis posterior major.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-major-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+     "correct": true
+    },
+    {
+     "text": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-major.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis posterior major.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-major-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente"
+    },
+    {
+     "text": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    },
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-major.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis posterior major.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-minor-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. rectus capitis posterior minor",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    },
+    {
+     "text": "M. obliquus capitis inferior"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-minor.jpg",
+   "explanation": "M. rectus capitis posterior minor. Ursprung: Tuberculum posterius des Atlas; Ansatz: inneres Drittel der Linea nuchalis inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-minor-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Tuberculum posterius des Atlas; Ansatz: inneres Drittel der Linea nuchalis inferior",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Proc. transversus des Atlas; Ansatz: oberhalb des mittleren Drittels der Linea nuchalis inferior"
+    },
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: mittleres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: Proc. transversus des Atlas"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-minor.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis posterior minor.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-minor-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+     "correct": true
+    },
+    {
+     "text": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-minor.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis posterior minor.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-posterior-minor-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente"
+    },
+    {
+     "text": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    },
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-posterior-minor.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis posterior minor.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-superior-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. obliquus capitis superior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis inferior"
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-superior.jpg",
+   "explanation": "M. obliquus capitis superior. Ursprung: Proc. transversus des Atlas; Ansatz: oberhalb des mittleren Drittels der Linea nuchalis inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-superior-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Proc. transversus des Atlas; Ansatz: oberhalb des mittleren Drittels der Linea nuchalis inferior",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: Proc. transversus des Atlas"
+    },
+    {
+     "text": "Ursprung: Tuberculum posterius des Atlas; Ansatz: inneres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: mittleres Drittel der Linea nuchalis inferior"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-superior.jpg",
+   "explanation": "Dargestellt ist der M. obliquus capitis superior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-superior-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+     "correct": true
+    },
+    {
+     "text": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-superior.jpg",
+   "explanation": "Dargestellt ist der M. obliquus capitis superior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-superior-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente"
+    },
+    {
+     "text": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    },
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-superior.jpg",
+   "explanation": "Dargestellt ist der M. obliquus capitis superior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-inferior-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. obliquus capitis inferior",
+     "correct": true
+    },
+    {
+     "text": "M. obliquus capitis superior"
+    },
+    {
+     "text": "M. rectus capitis posterior minor"
+    },
+    {
+     "text": "M. rectus capitis posterior major"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-inferior.jpg",
+   "explanation": "M. obliquus capitis inferior. Ursprung: Proc. spinosus des Axis; Ansatz: Proc. transversus des Atlas.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-inferior-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: Proc. transversus des Atlas",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Proc. transversus des Atlas; Ansatz: oberhalb des mittleren Drittels der Linea nuchalis inferior"
+    },
+    {
+     "text": "Ursprung: Tuberculum posterius des Atlas; Ansatz: inneres Drittel der Linea nuchalis inferior"
+    },
+    {
+     "text": "Ursprung: Proc. spinosus des Axis; Ansatz: mittleres Drittel der Linea nuchalis inferior"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-inferior.jpg",
+   "explanation": "Dargestellt ist der M. obliquus capitis inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-inferior-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)",
+     "correct": true
+    },
+    {
+     "text": "Rr. dorsales nervorum spinalium"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-inferior.jpg",
+   "explanation": "Dargestellt ist der M. obliquus capitis inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-obliquus-capitis-inferior-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente"
+    },
+    {
+     "text": "Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule"
+    },
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)"
+    }
+   ],
+   "image": "images/ext-obliquus-capitis-inferior.jpg",
+   "explanation": "Dargestellt ist der M. obliquus capitis inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-anterior-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. scalenus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "M. scalenus posterior"
+    },
+    {
+     "text": "M. longus capitis"
+    }
+   ],
+   "image": "images/ext-scalenus-anterior.jpg",
+   "explanation": "M. scalenus anterior. Ursprung: Tubercula anteriora von C 3 bis C 6; Ansatz: Tuberculum m. scaleni anterioris der Costa I.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-anterior-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Tubercula anteriora von C 3 bis C 6; Ansatz: Tuberculum m. scaleni anterioris der Costa I",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Tubercula posteriora von C 3 bis C 7; Ansatz: Costa I, dorsal des Sulcus arteriae subclaviae"
+    },
+    {
+     "text": "Ursprung: Tubercula posteriora von C 5 bis C 7; Ansatz: Costa II, Außenfläche"
+    },
+    {
+     "text": "Ursprung: Tubercula anteriora der Procc. transversi von C 3 bis C 6; Ansatz: Pars basilaris ossis occipitalis"
+    }
+   ],
+   "image": "images/ext-scalenus-anterior.jpg",
+   "explanation": "Dargestellt ist der M. scalenus anterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-anterior-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)",
+     "correct": true
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    },
+    {
+     "text": "R. ventralis C 1"
+    },
+    {
+     "text": "N. facialis (VII)"
+    }
+   ],
+   "image": "images/ext-scalenus-anterior.jpg",
+   "explanation": "Dargestellt ist der M. scalenus anterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-anterior-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion des Kopfes, Lateralflexion und Rotation"
+    },
+    {
+     "text": "Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk"
+    },
+    {
+     "text": "Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe"
+    }
+   ],
+   "image": "images/ext-scalenus-anterior.jpg",
+   "explanation": "Dargestellt ist der M. scalenus anterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-medius-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. scalenus medius",
+     "correct": true
+    },
+    {
+     "text": "M. scalenus posterior"
+    },
+    {
+     "text": "M. scalenus anterior"
+    },
+    {
+     "text": "M. longus capitis"
+    }
+   ],
+   "image": "images/ext-scalenus-medius.jpg",
+   "explanation": "M. scalenus medius. Ursprung: Tubercula posteriora von C 3 bis C 7; Ansatz: Costa I, dorsal des Sulcus arteriae subclaviae.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-medius-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Tubercula posteriora von C 3 bis C 7; Ansatz: Costa I, dorsal des Sulcus arteriae subclaviae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Tubercula posteriora von C 5 bis C 7; Ansatz: Costa II, Außenfläche"
+    },
+    {
+     "text": "Ursprung: Tubercula anteriora von C 3 bis C 6; Ansatz: Tuberculum m. scaleni anterioris der Costa I"
+    },
+    {
+     "text": "Ursprung: Tubercula anteriora der Procc. transversi von C 3 bis C 6; Ansatz: Pars basilaris ossis occipitalis"
+    }
+   ],
+   "image": "images/ext-scalenus-medius.jpg",
+   "explanation": "Dargestellt ist der M. scalenus medius.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-medius-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)",
+     "correct": true
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    },
+    {
+     "text": "R. ventralis C 1"
+    },
+    {
+     "text": "N. facialis (VII)"
+    }
+   ],
+   "image": "images/ext-scalenus-medius.jpg",
+   "explanation": "Dargestellt ist der M. scalenus medius.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-medius-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion des Kopfes, Lateralflexion und Rotation"
+    },
+    {
+     "text": "Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk"
+    },
+    {
+     "text": "Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe"
+    }
+   ],
+   "image": "images/ext-scalenus-medius.jpg",
+   "explanation": "Dargestellt ist der M. scalenus medius.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-posterior-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. scalenus posterior",
+     "correct": true
+    },
+    {
+     "text": "M. longus capitis"
+    },
+    {
+     "text": "M. scalenus medius"
+    },
+    {
+     "text": "M. longus colli"
+    }
+   ],
+   "image": "images/ext-scalenus-posterior.jpg",
+   "explanation": "M. scalenus posterior. Ursprung: Tubercula posteriora von C 5 bis C 7; Ansatz: Costa II, Außenfläche.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-posterior-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Tubercula posteriora von C 5 bis C 7; Ansatz: Costa II, Außenfläche",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Tubercula anteriora der Procc. transversi von C 3 bis C 6; Ansatz: Pars basilaris ossis occipitalis"
+    },
+    {
+     "text": "Ursprung: Tubercula posteriora von C 3 bis C 7; Ansatz: Costa I, dorsal des Sulcus arteriae subclaviae"
+    },
+    {
+     "text": "Ursprung: Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW; Ansatz: Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6"
+    }
+   ],
+   "image": "images/ext-scalenus-posterior.jpg",
+   "explanation": "Dargestellt ist der M. scalenus posterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-posterior-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)",
+     "correct": true
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    },
+    {
+     "text": "R. ventralis C 1"
+    },
+    {
+     "text": "N. facialis (VII)"
+    }
+   ],
+   "image": "images/ext-scalenus-posterior.jpg",
+   "explanation": "Dargestellt ist der M. scalenus posterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-scalenus-posterior-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion des Kopfes, Lateralflexion und Rotation"
+    },
+    {
+     "text": "Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk"
+    },
+    {
+     "text": "Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe"
+    }
+   ],
+   "image": "images/ext-scalenus-posterior.jpg",
+   "explanation": "Dargestellt ist der M. scalenus posterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-anterior-wer",
+   "type": "single",
+   "question": "Ansicht von lateral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. rectus capitis anterior",
+     "correct": true
+    },
+    {
+     "text": "M. rectus capitis lateralis"
+    },
+    {
+     "text": "M. longus colli"
+    },
+    {
+     "text": "Platysma"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-anterior.jpg",
+   "explanation": "M. rectus capitis anterior. Ursprung: Massa lateralis des Atlas; Ansatz: Pars basilaris ossis occipitalis. Der Schädel ist durchscheinend dargestellt, der Muskel liegt ventral der Wirbelsäule.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-anterior-verlauf",
+   "type": "single",
+   "question": "Ansicht von lateral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Massa lateralis des Atlas; Ansatz: Pars basilaris ossis occipitalis",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Proc. transversus des Atlas; Ansatz: Pars basilaris ossis occipitalis"
+    },
+    {
+     "text": "Ursprung: Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW; Ansatz: Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6"
+    },
+    {
+     "text": "Ursprung: Basis mandibulae, Fascia parotidea; Ansatz: Haut unterhalb der Clavicula, Fascia pectoralis"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-anterior.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis anterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-anterior-nerv",
+   "type": "single",
+   "question": "Ansicht von lateral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. ventralis C 1",
+     "correct": true
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    },
+    {
+     "text": "N. facialis (VII)"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-anterior.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis anterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-anterior-funktion",
+   "type": "single",
+   "question": "Ansicht von lateral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk",
+     "correct": true
+    },
+    {
+     "text": "Ventralflexion der HWS, Lateralflexion und Rotation"
+    },
+    {
+     "text": "Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe"
+    },
+    {
+     "text": "einseitig Lateralflexion ipsilateral und Rotation kontralateral, beidseitig Extension im oberen Kopfgelenk und Flexion der HWS, Atemhilfsmuskel (Inspiration)"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-anterior.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis anterior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-lateralis-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. rectus capitis lateralis",
+     "correct": true
+    },
+    {
+     "text": "Platysma"
+    },
+    {
+     "text": "M. rectus capitis anterior"
+    },
+    {
+     "text": "M. sternocleidomastoideus"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-lateralis.jpg",
+   "explanation": "M. rectus capitis lateralis. Ursprung: Proc. transversus des Atlas; Ansatz: Pars basilaris ossis occipitalis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-lateralis-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Proc. transversus des Atlas; Ansatz: Pars basilaris ossis occipitalis",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Basis mandibulae, Fascia parotidea; Ansatz: Haut unterhalb der Clavicula, Fascia pectoralis"
+    },
+    {
+     "text": "Ursprung: Massa lateralis des Atlas; Ansatz: Pars basilaris ossis occipitalis"
+    },
+    {
+     "text": "Ursprung: Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula; Ansatz: Proc. mastoideus, laterale Linea nuchalis superior"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-lateralis.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis lateralis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-lateralis-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. ventralis C 1",
+     "correct": true
+    },
+    {
+     "text": "N. facialis (VII)"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-lateralis.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis lateralis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rectus-capitis-lateralis-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Lateralflexion (einseitig) und Ventralflexion (beidseitig) im oberen Kopfgelenk",
+     "correct": true
+    },
+    {
+     "text": "Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe"
+    },
+    {
+     "text": "einseitig Lateralflexion ipsilateral und Rotation kontralateral, beidseitig Extension im oberen Kopfgelenk und Flexion der HWS, Atemhilfsmuskel (Inspiration)"
+    },
+    {
+     "text": "Ventralflexion der HWS, Lateralflexion und Rotation"
+    }
+   ],
+   "image": "images/ext-rectus-capitis-lateralis.jpg",
+   "explanation": "Dargestellt ist der M. rectus capitis lateralis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-sternocleidomastoideus-wer",
+   "type": "single",
+   "question": "Ansicht von lateral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. sternocleidomastoideus",
+     "correct": true
+    },
+    {
+     "text": "Platysma"
+    },
+    {
+     "text": "M. rectus capitis lateralis"
+    },
+    {
+     "text": "M. rectus capitis anterior"
+    }
+   ],
+   "image": "images/ext-sternocleidomastoideus.jpg",
+   "explanation": "M. sternocleidomastoideus. Ursprung: Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula; Ansatz: Proc. mastoideus, laterale Linea nuchalis superior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 55. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-sternocleidomastoideus-verlauf",
+   "type": "single",
+   "question": "Ansicht von lateral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula; Ansatz: Proc. mastoideus, laterale Linea nuchalis superior",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Basis mandibulae, Fascia parotidea; Ansatz: Haut unterhalb der Clavicula, Fascia pectoralis"
+    },
+    {
+     "text": "Ursprung: Proc. transversus des Atlas; Ansatz: Pars basilaris ossis occipitalis"
+    },
+    {
+     "text": "Ursprung: Massa lateralis des Atlas; Ansatz: Pars basilaris ossis occipitalis"
+    }
+   ],
+   "image": "images/ext-sternocleidomastoideus.jpg",
+   "explanation": "Dargestellt ist der M. sternocleidomastoideus.",
+   "source": "Skript ANG 2 – Rumpf, Folie 55. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-sternocleidomastoideus-nerv",
+   "type": "single",
+   "question": "Ansicht von lateral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis",
+     "correct": true
+    },
+    {
+     "text": "N. facialis (VII)"
+    },
+    {
+     "text": "R. ventralis C 1"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    }
+   ],
+   "image": "images/ext-sternocleidomastoideus.jpg",
+   "explanation": "Dargestellt ist der M. sternocleidomastoideus.",
+   "source": "Skript ANG 2 – Rumpf, Folie 55. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-sternocleidomastoideus-funktion",
+   "type": "single",
+   "question": "Ansicht von lateral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "einseitig Lateralflexion ipsilateral und Rotation kontralateral, beidseitig Extension im oberen Kopfgelenk und Flexion der HWS, Atemhilfsmuskel (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe"
+    },
+    {
+     "text": "Lateralflexion (einseitig) und Ventralflexion (beidseitig) im oberen Kopfgelenk"
+    },
+    {
+     "text": "Ventralflexion der HWS, Lateralflexion und Rotation"
+    }
+   ],
+   "image": "images/ext-sternocleidomastoideus.jpg",
+   "explanation": "Dargestellt ist der M. sternocleidomastoideus.",
+   "source": "Skript ANG 2 – Rumpf, Folie 55. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-superior-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. serratus posterior superior",
+     "correct": true
+    },
+    {
+     "text": "M. serratus posterior inferior"
+    },
+    {
+     "text": "M. rhomboideus major"
+    },
+    {
+     "text": "M. rhomboideus minor"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-superior.jpg",
+   "explanation": "M. serratus posterior superior. Ursprung: Procc. spinosi von C 6, C 7, Th 1 und Th 2; Ansatz: Costae II bis V auf Höhe des Angulus costae. Die Scapulae sind durchscheinend dargestellt.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-superior-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. spinosi von C 6, C 7, Th 1 und Th 2; Ansatz: Costae II bis V auf Höhe des Angulus costae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis; Ansatz: Unterrand der Costae IX bis XII"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 1 bis Th 4; Ansatz: Margo medialis unterhalb der Spina scapulae"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von C 6 und C 7; Ansatz: Margo medialis oberhalb bzw. auf Höhe der Spina scapulae"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-superior.jpg",
+   "explanation": "Dargestellt ist der M. serratus posterior superior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-superior-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Nn. intercostales Th 1 bis Th 4",
+     "correct": true
+    },
+    {
+     "text": "Nn. intercostales Th 9 bis Th 12"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-superior.jpg",
+   "explanation": "Dargestellt ist der M. serratus posterior superior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-superior-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Hebung der Costae, Unterstützung der Inspiration",
+     "correct": true
+    },
+    {
+     "text": "Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)"
+    },
+    {
+     "text": "Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)"
+    },
+    {
+     "text": "hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-superior.jpg",
+   "explanation": "Dargestellt ist der M. serratus posterior superior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-inferior-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. serratus posterior inferior",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus major"
+    },
+    {
+     "text": "M. serratus posterior superior"
+    },
+    {
+     "text": "M. rhomboideus minor"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-inferior.jpg",
+   "explanation": "M. serratus posterior inferior. Ursprung: Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis; Ansatz: Unterrand der Costae IX bis XII.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-inferior-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis; Ansatz: Unterrand der Costae IX bis XII",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 1 bis Th 4; Ansatz: Margo medialis unterhalb der Spina scapulae"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von C 6, C 7, Th 1 und Th 2; Ansatz: Costae II bis V auf Höhe des Angulus costae"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von C 6 und C 7; Ansatz: Margo medialis oberhalb bzw. auf Höhe der Spina scapulae"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-inferior.jpg",
+   "explanation": "Dargestellt ist der M. serratus posterior inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-inferior-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Nn. intercostales Th 9 bis Th 12",
+     "correct": true
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "Nn. intercostales Th 1 bis Th 4"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-inferior.jpg",
+   "explanation": "Dargestellt ist der M. serratus posterior inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-posterior-inferior-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)"
+    },
+    {
+     "text": "Hebung der Costae, Unterstützung der Inspiration"
+    },
+    {
+     "text": "hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite"
+    }
+   ],
+   "image": "images/ext-serratus-posterior-inferior.jpg",
+   "explanation": "Dargestellt ist der M. serratus posterior inferior.",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-major-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. rhomboideus major",
+     "correct": true
+    },
+    {
+     "text": "M. rhomboideus minor"
+    },
+    {
+     "text": "M. serratus posterior inferior"
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "image": "images/ext-rhomboideus-major.jpg",
+   "explanation": "M. rhomboideus major. Ursprung: Procc. spinosi von Th 1 bis Th 4; Ansatz: Margo medialis unterhalb der Spina scapulae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-major-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. spinosi von Th 1 bis Th 4; Ansatz: Margo medialis unterhalb der Spina scapulae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von C 6 und C 7; Ansatz: Margo medialis oberhalb bzw. auf Höhe der Spina scapulae"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis; Ansatz: Unterrand der Costae IX bis XII"
+    },
+    {
+     "text": "Ursprung: Procc. transversi von C 1 bis C 4; Ansatz: Angulus superior und Margo medialis der Scapula"
+    }
+   ],
+   "image": "images/ext-rhomboideus-major.jpg",
+   "explanation": "Dargestellt ist der M. rhomboideus major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-major-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. dorsalis scapulae",
+     "correct": true
+    },
+    {
+     "text": "Nn. intercostales Th 9 bis Th 12"
+    },
+    {
+     "text": "Nn. intercostales Th 1 bis Th 4"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-rhomboideus-major.jpg",
+   "explanation": "Dargestellt ist der M. rhomboideus major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-major-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
+     "correct": true
+    },
+    {
+     "text": "Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)"
+    },
+    {
+     "text": "hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite"
+    },
+    {
+     "text": "Hebung der Costae, Unterstützung der Inspiration"
+    }
+   ],
+   "image": "images/ext-rhomboideus-major.jpg",
+   "explanation": "Dargestellt ist der M. rhomboideus major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-minor-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. rhomboideus minor",
+     "correct": true
+    },
+    {
+     "text": "M. levator scapulae"
+    },
+    {
+     "text": "M. rhomboideus major"
+    },
+    {
+     "text": "M. trapezius, Pars descendens"
+    }
+   ],
+   "image": "images/ext-rhomboideus-minor.jpg",
+   "explanation": "M. rhomboideus minor. Ursprung: Procc. spinosi von C 6 und C 7; Ansatz: Margo medialis oberhalb bzw. auf Höhe der Spina scapulae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-minor-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. spinosi von C 6 und C 7; Ansatz: Margo medialis oberhalb bzw. auf Höhe der Spina scapulae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Procc. transversi von C 1 bis C 4; Ansatz: Angulus superior und Margo medialis der Scapula"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 1 bis Th 4; Ansatz: Margo medialis unterhalb der Spina scapulae"
+    },
+    {
+     "text": "Ursprung: Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW; Ansatz: laterales Drittel der Clavicula"
+    }
+   ],
+   "image": "images/ext-rhomboideus-minor.jpg",
+   "explanation": "Dargestellt ist der M. rhomboideus minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-minor-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. dorsalis scapulae",
+     "correct": true
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "text": "Nn. intercostales Th 9 bis Th 12"
+    },
+    {
+     "text": "Nn. intercostales Th 1 bis Th 4"
+    }
+   ],
+   "image": "images/ext-rhomboideus-minor.jpg",
+   "explanation": "Dargestellt ist der M. rhomboideus minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rhomboideus-minor-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
+     "correct": true
+    },
+    {
+     "text": "hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite"
+    },
+    {
+     "text": "hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen"
+    },
+    {
+     "text": "Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)"
+    }
+   ],
+   "image": "images/ext-rhomboideus-minor.jpg",
+   "explanation": "Dargestellt ist der M. rhomboideus minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-levator-scapulae-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. levator scapulae",
+     "correct": true
+    },
+    {
+     "text": "M. trapezius, Pars descendens"
+    },
+    {
+     "text": "M. rhomboideus minor"
+    },
+    {
+     "text": "M. trapezius, Pars transversa"
+    }
+   ],
+   "image": "images/ext-levator-scapulae.jpg",
+   "explanation": "M. levator scapulae. Ursprung: Procc. transversi von C 1 bis C 4; Ansatz: Angulus superior und Margo medialis der Scapula.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-levator-scapulae-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. transversi von C 1 bis C 4; Ansatz: Angulus superior und Margo medialis der Scapula",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW; Ansatz: laterales Drittel der Clavicula"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von C 6 und C 7; Ansatz: Margo medialis oberhalb bzw. auf Höhe der Spina scapulae"
+    },
+    {
+     "text": "Ursprung: Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5; Ansatz: Acromion, Spina scapulae"
+    }
+   ],
+   "image": "images/ext-levator-scapulae.jpg",
+   "explanation": "Dargestellt ist der M. levator scapulae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-levator-scapulae-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. dorsalis scapulae",
+     "correct": true
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "text": "Nn. intercostales Th 9 bis Th 12"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    }
+   ],
+   "image": "images/ext-levator-scapulae.jpg",
+   "explanation": "Dargestellt ist der M. levator scapulae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-levator-scapulae-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite",
+     "correct": true
+    },
+    {
+     "text": "hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen"
+    },
+    {
+     "text": "Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)"
+    },
+    {
+     "text": "verlagert die Scapula nach medial (Retraktion)"
+    }
+   ],
+   "image": "images/ext-levator-scapulae.jpg",
+   "explanation": "Dargestellt ist der M. levator scapulae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-latissimus-dorsi-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. latissimus dorsi",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    },
+    {
+     "text": "M. serratus anterior"
+    }
+   ],
+   "image": "images/ext-latissimus-dorsi.jpg",
+   "explanation": "M. latissimus dorsi. Ursprung: Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae; Ansatz: Crista tuberculi minoris humeri.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-latissimus-dorsi-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae; Ansatz: Crista tuberculi minoris humeri",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Costae III bis V, Knorpel-Knochen-Grenze; Ansatz: Proc. coracoideus"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 5 bis Th 12; Ansatz: Spina scapulae"
+    },
+    {
+     "text": "Ursprung: Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX); Ansatz: Angulus superior, Margo medialis und Angulus inferior der Scapula"
+    }
+   ],
+   "image": "images/ext-latissimus-dorsi.jpg",
+   "explanation": "Dargestellt ist der M. latissimus dorsi.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-latissimus-dorsi-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. thoracodorsalis",
+     "correct": true
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    },
+    {
+     "text": "N. thoracicus longus"
+    }
+   ],
+   "image": "images/ext-latissimus-dorsi.jpg",
+   "explanation": "Dargestellt ist der M. latissimus dorsi.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-latissimus-dorsi-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Art. humeri: Adduktion, Retroversion, Innenrotation. Bei fixiertem Arm Rippenhebung (oberer Teil) oder Rippensenkung (unterer Teil, „Hustenmuskel“)",
+     "correct": true
+    },
+    {
+     "text": "Senken der Scapula, Rückführung des elevierten Arms, bei fixiertem Schultergürtel Heben der Costae (Inspiration)"
+    },
+    {
+     "text": "senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)"
+    },
+    {
+     "text": "Verschiebung der Scapula nach ventrolateral, Drehung der Scapula für die Elevation des Arms (Partes inferior und superior), bei fixiertem Schultergürtel Heben der Costae"
+    }
+   ],
+   "image": "images/ext-latissimus-dorsi.jpg",
+   "explanation": "Dargestellt ist der M. latissimus dorsi.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pectoralis-minor-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. pectoralis minor",
+     "correct": true
+    },
+    {
+     "text": "M. serratus anterior"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    }
+   ],
+   "image": "images/ext-pectoralis-minor.jpg",
+   "explanation": "M. pectoralis minor. Ursprung: Costae III bis V, Knorpel-Knochen-Grenze; Ansatz: Proc. coracoideus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pectoralis-minor-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Costae III bis V, Knorpel-Knochen-Grenze; Ansatz: Proc. coracoideus",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX); Ansatz: Angulus superior, Margo medialis und Angulus inferior der Scapula"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae; Ansatz: Crista tuberculi minoris humeri"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 5 bis Th 12; Ansatz: Spina scapulae"
+    }
+   ],
+   "image": "images/ext-pectoralis-minor.jpg",
+   "explanation": "Dargestellt ist der M. pectoralis minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pectoralis-minor-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Nn. pectorales medialis und lateralis",
+     "correct": true
+    },
+    {
+     "text": "N. thoracicus longus"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-pectoralis-minor.jpg",
+   "explanation": "Dargestellt ist der M. pectoralis minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pectoralis-minor-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Senken der Scapula, Rückführung des elevierten Arms, bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Verschiebung der Scapula nach ventrolateral, Drehung der Scapula für die Elevation des Arms (Partes inferior und superior), bei fixiertem Schultergürtel Heben der Costae"
+    },
+    {
+     "text": "Art. humeri: Adduktion, Retroversion, Innenrotation. Bei fixiertem Arm Rippenhebung (oberer Teil) oder Rippensenkung (unterer Teil, „Hustenmuskel“)"
+    },
+    {
+     "text": "senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)"
+    }
+   ],
+   "image": "images/ext-pectoralis-minor.jpg",
+   "explanation": "Dargestellt ist der M. pectoralis minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-anterior-wer",
+   "type": "single",
+   "question": "Ansicht von lateral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. serratus anterior",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis minor"
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. trapezius, Pars ascendens"
+    }
+   ],
+   "image": "images/ext-serratus-anterior.jpg",
+   "explanation": "M. serratus anterior. Ursprung: Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX); Ansatz: Angulus superior, Margo medialis und Angulus inferior der Scapula.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-anterior-verlauf",
+   "type": "single",
+   "question": "Ansicht von lateral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX); Ansatz: Angulus superior, Margo medialis und Angulus inferior der Scapula",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Costae III bis V, Knorpel-Knochen-Grenze; Ansatz: Proc. coracoideus"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae; Ansatz: Crista tuberculi minoris humeri"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 5 bis Th 12; Ansatz: Spina scapulae"
+    }
+   ],
+   "image": "images/ext-serratus-anterior.jpg",
+   "explanation": "Dargestellt ist der M. serratus anterior.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-anterior-nerv",
+   "type": "single",
+   "question": "Ansicht von lateral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. thoracicus longus",
+     "correct": true
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-serratus-anterior.jpg",
+   "explanation": "Dargestellt ist der M. serratus anterior.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-serratus-anterior-funktion",
+   "type": "single",
+   "question": "Ansicht von lateral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Verschiebung der Scapula nach ventrolateral, Drehung der Scapula für die Elevation des Arms (Partes inferior und superior), bei fixiertem Schultergürtel Heben der Costae",
+     "correct": true
+    },
+    {
+     "text": "Senken der Scapula, Rückführung des elevierten Arms, bei fixiertem Schultergürtel Heben der Costae (Inspiration)"
+    },
+    {
+     "text": "Art. humeri: Adduktion, Retroversion, Innenrotation. Bei fixiertem Arm Rippenhebung (oberer Teil) oder Rippensenkung (unterer Teil, „Hustenmuskel“)"
+    },
+    {
+     "text": "senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)"
+    }
+   ],
+   "image": "images/ext-serratus-anterior.jpg",
+   "explanation": "Dargestellt ist der M. serratus anterior.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-externi-wer",
+   "type": "single",
+   "question": "Ansicht von lateral: Welche Muskeln sind hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "Mm. intercostales externi",
+     "correct": true
+    },
+    {
+     "text": "Mm. intercostales interni"
+    },
+    {
+     "text": "M. transversus thoracis"
+    },
+    {
+     "text": "Diaphragma"
+    }
+   ],
+   "image": "images/ext-intercostales-externi.jpg",
+   "explanation": "Mm. intercostales externi. Ursprung: Unterrand einer Costa; Ansatz: Oberrand der nächsten tiefer liegenden Costa. Die Fasern ziehen von kraniodorsal nach kaudoventral.",
+   "source": "Skript ANG 2 – Rumpf, Folie 73. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-externi-verlauf",
+   "type": "single",
+   "question": "Ansicht von lateral: Von wo nach wo ziehen die rot hervorgehobenen Muskeln?",
+   "options": [
+    {
+     "text": "Ursprung: Unterrand einer Costa; Ansatz: Oberrand der nächsten tiefer liegenden Costa",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Oberrand einer Costa; Ansatz: Unterrand der nächsten höher gelegenen Costa"
+    },
+    {
+     "text": "Ursprung: Innenseite des Sternum (Corpus sterni und Proc. xiphoideus); Ansatz: Innenseite der Cartilagines costales II bis VI"
+    },
+    {
+     "text": "Ursprung: Pars sternalis: Rückseite des Proc. xiphoideus, Vagina musculi recti abdominis. Pars costalis: Innenseite des Arcus costalis und Costae XI bis XII. Pars lumbalis: L 1 bis L 3 und Ligg. arcuata; Ansatz: Centrum tendineum"
+    }
+   ],
+   "image": "images/ext-intercostales-externi.jpg",
+   "explanation": "Dargestellt sind die Mm. intercostales externi.",
+   "source": "Skript ANG 2 – Rumpf, Folie 73. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-externi-nerv",
+   "type": "single",
+   "question": "Ansicht von lateral: Wodurch werden die rot hervorgehobenen Muskeln innerviert?",
+   "options": [
+    {
+     "text": "Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. phrenicus"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-intercostales-externi.jpg",
+   "explanation": "Dargestellt sind die Mm. intercostales externi.",
+   "source": "Skript ANG 2 – Rumpf, Folie 73. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-externi-funktion",
+   "type": "single",
+   "question": "Ansicht von lateral: Welche Funktion haben die rot hervorgehobenen Muskeln?",
+   "options": [
+    {
+     "text": "Heben der Costae (Inspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
+     "correct": true
+    },
+    {
+     "text": "Senken der Costae (Exspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand"
+    },
+    {
+     "text": "Inspiration (wichtigster Atemmuskel), Widerlager für die Bauchmuskeln bei der Bauchpresse"
+    },
+    {
+     "text": "Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)"
+    }
+   ],
+   "image": "images/ext-intercostales-externi.jpg",
+   "explanation": "Dargestellt sind die Mm. intercostales externi.",
+   "source": "Skript ANG 2 – Rumpf, Folie 73. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-interni-wer",
+   "type": "single",
+   "question": "Ansicht von lateral: Welche Muskeln sind hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "Mm. intercostales interni",
+     "correct": true
+    },
+    {
+     "text": "M. transversus thoracis"
+    },
+    {
+     "text": "Mm. intercostales externi"
+    },
+    {
+     "text": "Diaphragma"
+    }
+   ],
+   "image": "images/ext-intercostales-interni.jpg",
+   "explanation": "Mm. intercostales interni. Ursprung: Oberrand einer Costa; Ansatz: Unterrand der nächsten höher gelegenen Costa. Die Fasern ziehen von kaudodorsal nach kranioventral.",
+   "source": "Skript ANG 2 – Rumpf, Folie 74. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-interni-verlauf",
+   "type": "single",
+   "question": "Ansicht von lateral: Von wo nach wo ziehen die rot hervorgehobenen Muskeln?",
+   "options": [
+    {
+     "text": "Ursprung: Oberrand einer Costa; Ansatz: Unterrand der nächsten höher gelegenen Costa",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Innenseite des Sternum (Corpus sterni und Proc. xiphoideus); Ansatz: Innenseite der Cartilagines costales II bis VI"
+    },
+    {
+     "text": "Ursprung: Unterrand einer Costa; Ansatz: Oberrand der nächsten tiefer liegenden Costa"
+    },
+    {
+     "text": "Ursprung: Pars sternalis: Rückseite des Proc. xiphoideus, Vagina musculi recti abdominis. Pars costalis: Innenseite des Arcus costalis und Costae XI bis XII. Pars lumbalis: L 1 bis L 3 und Ligg. arcuata; Ansatz: Centrum tendineum"
+    }
+   ],
+   "image": "images/ext-intercostales-interni.jpg",
+   "explanation": "Dargestellt sind die Mm. intercostales interni.",
+   "source": "Skript ANG 2 – Rumpf, Folie 74. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-interni-nerv",
+   "type": "single",
+   "question": "Ansicht von lateral: Wodurch werden die rot hervorgehobenen Muskeln innerviert?",
+   "options": [
+    {
+     "text": "Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. phrenicus"
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-intercostales-interni.jpg",
+   "explanation": "Dargestellt sind die Mm. intercostales interni.",
+   "source": "Skript ANG 2 – Rumpf, Folie 74. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-interni-funktion",
+   "type": "single",
+   "question": "Ansicht von lateral: Welche Funktion haben die rot hervorgehobenen Muskeln?",
+   "options": [
+    {
+     "text": "Senken der Costae (Exspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
+     "correct": true
+    },
+    {
+     "text": "Heben der Costae (Inspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand"
+    },
+    {
+     "text": "Inspiration (wichtigster Atemmuskel), Widerlager für die Bauchmuskeln bei der Bauchpresse"
+    },
+    {
+     "text": "Hebung der Costae, Unterstützung der Inspiration"
+    }
+   ],
+   "image": "images/ext-intercostales-interni.jpg",
+   "explanation": "Dargestellt sind die Mm. intercostales interni.",
+   "source": "Skript ANG 2 – Rumpf, Folie 74. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-psoas-major-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. psoas major",
+     "correct": true
+    },
+    {
+     "text": "M. quadratus lumborum"
+    },
+    {
+     "text": "M. pyramidalis"
+    },
+    {
+     "text": "M. rectus abdominis"
+    }
+   ],
+   "image": "images/ext-psoas-major.jpg",
+   "explanation": "M. psoas major. Ursprung: Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4; Ansatz: Trochanter minor des Femur.",
+   "source": "Skript ANG 2 – Rumpf, Folie 88. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-psoas-major-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4; Ansatz: Trochanter minor des Femur",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Labium internum der Crista iliaca; Ansatz: Costa XII, Procc. costales von L 1 bis L 4"
+    },
+    {
+     "text": "Ursprung: Symphysis pubica; Ansatz: Linea alba"
+    },
+    {
+     "text": "Ursprung: Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea; Ansatz: Symphysis pubica, Tuberculum pubicum"
+    }
+   ],
+   "image": "images/ext-psoas-major.jpg",
+   "explanation": "Dargestellt ist der M. psoas major.",
+   "source": "Skript ANG 2 – Rumpf, Folie 88. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-psoas-major-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. femoralis, Plexus lumbalis (direkte Äste)",
+     "correct": true
+    },
+    {
+     "text": "kaudale Nn. intercostales (N. subcostalis), Plexus lumbalis (direkte Äste)"
+    },
+    {
+     "text": "kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis, N. genitofemoralis)"
+    },
+    {
+     "text": "N. phrenicus"
+    }
+   ],
+   "image": "images/ext-psoas-major.jpg",
+   "explanation": "Dargestellt ist der M. psoas major.",
+   "source": "Skript ANG 2 – Rumpf, Folie 88. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-psoas-major-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Flexion und Rotation in der Art. coxae, Seitneigung und Beugung der LWS",
+     "correct": true
+    },
+    {
+     "text": "Seitneigung des Rumpfes (einseitig), Extension und Stabilisierung der LWS"
+    },
+    {
+     "text": "spannt die Linea alba"
+    },
+    {
+     "text": "Beugung des Rumpfes"
+    }
+   ],
+   "image": "images/ext-psoas-major.jpg",
+   "explanation": "Dargestellt ist der M. psoas major.",
+   "source": "Skript ANG 2 – Rumpf, Folie 88. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-supraspinatus-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. supraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. teres minor"
+    },
+    {
+     "text": "M. subscapularis"
+    }
+   ],
+   "image": "images/ext-supraspinatus.jpg",
+   "explanation": "M. supraspinatus. Ursprung: Fossa supraspinata; Ansatz: Tuberculum majus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-supraspinatus-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Fossa supraspinata; Ansatz: Tuberculum majus",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Fossa infraspinata; Ansatz: Tuberculum majus"
+    },
+    {
+     "text": "Ursprung: Margo lateralis der Scapula; Ansatz: Tuberculum majus"
+    },
+    {
+     "text": "Ursprung: Fossa subscapularis; Ansatz: Tuberculum minus"
+    }
+   ],
+   "image": "images/ext-supraspinatus.jpg",
+   "explanation": "Dargestellt ist der M. supraspinatus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-supraspinatus-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. suprascapularis",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. subscapularis"
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    }
+   ],
+   "image": "images/ext-supraspinatus.jpg",
+   "explanation": "Dargestellt ist der M. supraspinatus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-supraspinatus-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Abduktion (Start)",
+     "correct": true
+    },
+    {
+     "text": "Außenrotation"
+    },
+    {
+     "text": "Innenrotation"
+    },
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    }
+   ],
+   "image": "images/ext-supraspinatus.jpg",
+   "explanation": "Dargestellt ist der M. supraspinatus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-infraspinatus-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. infraspinatus",
+     "correct": true
+    },
+    {
+     "text": "M. teres minor"
+    },
+    {
+     "text": "M. supraspinatus"
+    },
+    {
+     "text": "M. subscapularis"
+    }
+   ],
+   "image": "images/ext-infraspinatus.jpg",
+   "explanation": "M. infraspinatus. Ursprung: Fossa infraspinata; Ansatz: Tuberculum majus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-infraspinatus-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Fossa infraspinata; Ansatz: Tuberculum majus",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Margo lateralis der Scapula; Ansatz: Tuberculum majus"
+    },
+    {
+     "text": "Ursprung: Fossa supraspinata; Ansatz: Tuberculum majus"
+    },
+    {
+     "text": "Ursprung: Fossa subscapularis; Ansatz: Tuberculum minus"
+    }
+   ],
+   "image": "images/ext-infraspinatus.jpg",
+   "explanation": "Dargestellt ist der M. infraspinatus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-infraspinatus-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. suprascapularis",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "N. subscapularis"
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    }
+   ],
+   "image": "images/ext-infraspinatus.jpg",
+   "explanation": "Dargestellt ist der M. infraspinatus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-infraspinatus-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Außenrotation",
+     "correct": true
+    },
+    {
+     "text": "Abduktion (Start)"
+    },
+    {
+     "text": "Innenrotation"
+    },
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    }
+   ],
+   "image": "images/ext-infraspinatus.jpg",
+   "explanation": "Dargestellt ist der M. infraspinatus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-minor-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. teres minor",
+     "correct": true
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. infraspinatus"
+    },
+    {
+     "text": "M. teres major"
+    }
+   ],
+   "image": "images/ext-teres-minor.jpg",
+   "explanation": "M. teres minor. Ursprung: Margo lateralis der Scapula; Ansatz: Tuberculum majus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-minor-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Margo lateralis der Scapula; Ansatz: Tuberculum majus",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Fossa subscapularis; Ansatz: Tuberculum minus"
+    },
+    {
+     "text": "Ursprung: Fossa infraspinata; Ansatz: Tuberculum majus"
+    },
+    {
+     "text": "Ursprung: Angulus inferior scapulae; Ansatz: Crista tuberculi minoris (medial vom M. latissimus dorsi)"
+    }
+   ],
+   "image": "images/ext-teres-minor.jpg",
+   "explanation": "Dargestellt ist der M. teres minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-minor-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. axillaris",
+     "correct": true
+    },
+    {
+     "text": "N. subscapularis"
+    },
+    {
+     "text": "N. suprascapularis"
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    }
+   ],
+   "image": "images/ext-teres-minor.jpg",
+   "explanation": "Dargestellt ist der M. teres minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-minor-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Außenrotation, schwache Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Innenrotation"
+    },
+    {
+     "text": "Abduktion (Start)"
+    },
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    }
+   ],
+   "image": "images/ext-teres-minor.jpg",
+   "explanation": "Dargestellt ist der M. teres minor.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-subscapularis-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. teres minor"
+    },
+    {
+     "text": "M. pectoralis major"
+    }
+   ],
+   "image": "images/ext-subscapularis.jpg",
+   "explanation": "M. subscapularis. Ursprung: Fossa subscapularis; Ansatz: Tuberculum minus. Die Costae sind durchscheinend dargestellt, der Muskel liegt zwischen Thoraxwand und Scapula.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-subscapularis-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Fossa subscapularis; Ansatz: Tuberculum minus",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Angulus inferior scapulae; Ansatz: Crista tuberculi minoris (medial vom M. latissimus dorsi)"
+    },
+    {
+     "text": "Ursprung: Margo lateralis der Scapula; Ansatz: Tuberculum majus"
+    },
+    {
+     "text": "Ursprung: Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis; Ansatz: Crista tuberculi majoris humeri"
+    }
+   ],
+   "image": "images/ext-subscapularis.jpg",
+   "explanation": "Dargestellt ist der M. subscapularis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-subscapularis-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "text": "N. suprascapularis"
+    }
+   ],
+   "image": "images/ext-subscapularis.jpg",
+   "explanation": "Dargestellt ist der M. subscapularis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-subscapularis-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Außenrotation, schwache Adduktion"
+    },
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    },
+    {
+     "text": "Abduktion (Start)"
+    }
+   ],
+   "image": "images/ext-subscapularis.jpg",
+   "explanation": "Dargestellt ist der M. subscapularis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-major-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. teres major",
+     "correct": true
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. subscapularis"
+    },
+    {
+     "text": "M. coracobrachialis"
+    }
+   ],
+   "image": "images/ext-teres-major.jpg",
+   "explanation": "M. teres major. Ursprung: Angulus inferior scapulae; Ansatz: Crista tuberculi minoris (medial vom M. latissimus dorsi).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-major-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Angulus inferior scapulae; Ansatz: Crista tuberculi minoris (medial vom M. latissimus dorsi)",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis; Ansatz: Crista tuberculi majoris humeri"
+    },
+    {
+     "text": "Ursprung: Fossa subscapularis; Ansatz: Tuberculum minus"
+    },
+    {
+     "text": "Ursprung: Proc. coracoideus; Ansatz: medial an der Mitte des Humerus"
+    }
+   ],
+   "image": "images/ext-teres-major.jpg",
+   "explanation": "Dargestellt ist der M. teres major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-major-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. thoracodorsalis oder N. subscapularis",
+     "correct": true
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "image": "images/ext-teres-major.jpg",
+   "explanation": "Dargestellt ist der M. teres major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-teres-major-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Retroversion, Adduktion, Innenrotation",
+     "correct": true
+    },
+    {
+     "text": "Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)"
+    },
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    },
+    {
+     "text": "Außenrotation, schwache Adduktion"
+    }
+   ],
+   "image": "images/ext-teres-major.jpg",
+   "explanation": "Dargestellt ist der M. teres major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-deltoideus-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. deltoideus",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis"
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. teres major"
+    }
+   ],
+   "image": "images/ext-deltoideus.jpg",
+   "explanation": "M. deltoideus. Ursprung: Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae; Ansatz: Tuberositas deltoidea.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-deltoideus-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae; Ansatz: Tuberositas deltoidea",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Proc. coracoideus; Ansatz: medial an der Mitte des Humerus"
+    },
+    {
+     "text": "Ursprung: Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis; Ansatz: Crista tuberculi majoris humeri"
+    },
+    {
+     "text": "Ursprung: Angulus inferior scapulae; Ansatz: Crista tuberculi minoris (medial vom M. latissimus dorsi)"
+    }
+   ],
+   "image": "images/ext-deltoideus.jpg",
+   "explanation": "Dargestellt ist der M. deltoideus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-deltoideus-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. axillaris",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "text": "N. thoracodorsalis oder N. subscapularis"
+    }
+   ],
+   "image": "images/ext-deltoideus.jpg",
+   "explanation": "Dargestellt ist der M. deltoideus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-deltoideus-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Abduktion (Pars acromialis bis zur Horizontalen). Pars clavicularis: Anteversion, Innenrotation. Pars spinalis: Retroversion, Außenrotation",
+     "correct": true
+    },
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    },
+    {
+     "text": "Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)"
+    },
+    {
+     "text": "Retroversion, Adduktion, Innenrotation"
+    }
+   ],
+   "image": "images/ext-deltoideus.jpg",
+   "explanation": "Dargestellt ist der M. deltoideus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-coracobrachialis-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. coracobrachialis",
+     "correct": true
+    },
+    {
+     "text": "M. deltoideus"
+    },
+    {
+     "text": "M. pectoralis major"
+    },
+    {
+     "text": "M. teres major"
+    }
+   ],
+   "image": "images/ext-coracobrachialis.jpg",
+   "explanation": "M. coracobrachialis. Ursprung: Proc. coracoideus; Ansatz: medial an der Mitte des Humerus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-coracobrachialis-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Proc. coracoideus; Ansatz: medial an der Mitte des Humerus",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae; Ansatz: Tuberositas deltoidea"
+    },
+    {
+     "text": "Ursprung: Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis; Ansatz: Crista tuberculi majoris humeri"
+    },
+    {
+     "text": "Ursprung: Angulus inferior scapulae; Ansatz: Crista tuberculi minoris (medial vom M. latissimus dorsi)"
+    }
+   ],
+   "image": "images/ext-coracobrachialis.jpg",
+   "explanation": "Dargestellt ist der M. coracobrachialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-coracobrachialis-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. axillaris"
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    },
+    {
+     "text": "N. thoracodorsalis oder N. subscapularis"
+    }
+   ],
+   "image": "images/ext-coracobrachialis.jpg",
+   "explanation": "Dargestellt ist der M. coracobrachialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-coracobrachialis-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis",
+     "correct": true
+    },
+    {
+     "text": "Abduktion (Pars acromialis bis zur Horizontalen). Pars clavicularis: Anteversion, Innenrotation. Pars spinalis: Retroversion, Außenrotation"
+    },
+    {
+     "text": "Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)"
+    },
+    {
+     "text": "Retroversion, Adduktion, Innenrotation"
+    }
+   ],
+   "image": "images/ext-coracobrachialis.jpg",
+   "explanation": "Dargestellt ist der M. coracobrachialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-biceps-brachii-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. biceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. anconeus"
+    }
+   ],
+   "image": "images/ext-biceps-brachii.jpg",
+   "explanation": "M. biceps brachii. Ursprung: Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus; Ansatz: Tuberositas radii und über die Aponeurosis bicipitalis an der Fascia antebrachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-biceps-brachii-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus; Ansatz: Tuberositas radii und über die Aponeurosis bicipitalis an der Fascia antebrachii",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale; Ansatz: Tuberositas ulnae"
+    },
+    {
+     "text": "Ursprung: Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri; Ansatz: Olecranon ulnae"
+    },
+    {
+     "text": "Ursprung: Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti; Ansatz: Olecranon ulnae (lateral), proximales Viertel der Ulna"
+    }
+   ],
+   "image": "images/ext-biceps-brachii.jpg",
+   "explanation": "Dargestellt ist der M. biceps brachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-biceps-brachii-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. radialis"
+    },
+    {
+     "text": "N. suprascapularis"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "image": "images/ext-biceps-brachii.jpg",
+   "explanation": "Dargestellt ist der M. biceps brachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-biceps-brachii-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Art. cubiti: Flexion, Supination. Art. humeri: Anteversion, schwache Abduktion (Caput longum), schwache Adduktion (Caput breve)",
+     "correct": true
+    },
+    {
+     "text": "Flexion in der Art. cubiti, unabhängig von der Pro-/Supinationsstellung"
+    },
+    {
+     "text": "Extension in der Art. cubiti, Caput longum: Retroversion und schwache Adduktion in der Art. humeri"
+    },
+    {
+     "text": "Extension in der Art. cubiti, Pronation (Führung der proximalen Ulna), Spannung der Gelenkkapsel"
+    }
+   ],
+   "image": "images/ext-biceps-brachii.jpg",
+   "explanation": "Dargestellt ist der M. biceps brachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-brachialis-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. brachialis",
+     "correct": true
+    },
+    {
+     "text": "M. triceps brachii"
+    },
+    {
+     "text": "M. biceps brachii"
+    },
+    {
+     "text": "M. anconeus"
+    }
+   ],
+   "image": "images/ext-brachialis.jpg",
+   "explanation": "M. brachialis. Ursprung: Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale; Ansatz: Tuberositas ulnae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-brachialis-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale; Ansatz: Tuberositas ulnae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri; Ansatz: Olecranon ulnae"
+    },
+    {
+     "text": "Ursprung: Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus; Ansatz: Tuberositas radii und über die Aponeurosis bicipitalis an der Fascia antebrachii"
+    },
+    {
+     "text": "Ursprung: Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti; Ansatz: Olecranon ulnae (lateral), proximales Viertel der Ulna"
+    }
+   ],
+   "image": "images/ext-brachialis.jpg",
+   "explanation": "Dargestellt ist der M. brachialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-brachialis-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. musculocutaneus",
+     "correct": true
+    },
+    {
+     "text": "N. radialis"
+    },
+    {
+     "text": "N. suprascapularis"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "image": "images/ext-brachialis.jpg",
+   "explanation": "Dargestellt ist der M. brachialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-brachialis-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Flexion in der Art. cubiti, unabhängig von der Pro-/Supinationsstellung",
+     "correct": true
+    },
+    {
+     "text": "Extension in der Art. cubiti, Caput longum: Retroversion und schwache Adduktion in der Art. humeri"
+    },
+    {
+     "text": "Art. cubiti: Flexion, Supination. Art. humeri: Anteversion, schwache Abduktion (Caput longum), schwache Adduktion (Caput breve)"
+    },
+    {
+     "text": "Extension in der Art. cubiti, Pronation (Führung der proximalen Ulna), Spannung der Gelenkkapsel"
+    }
+   ],
+   "image": "images/ext-brachialis.jpg",
+   "explanation": "Dargestellt ist der M. brachialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-triceps-brachii-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier farbig hervorgehoben (gelb, rot, grün)?",
+   "options": [
+    {
+     "text": "M. triceps brachii",
+     "correct": true
+    },
+    {
+     "text": "M. anconeus"
+    },
+    {
+     "text": "M. brachialis"
+    },
+    {
+     "text": "M. brachioradialis"
+    }
+   ],
+   "image": "images/ext-triceps-brachii.jpg",
+   "explanation": "M. triceps brachii. Ursprung: Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri; Ansatz: Olecranon ulnae.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-triceps-brachii-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo zieht der farbig hervorgehobene (gelb, rot, grün) Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri; Ansatz: Olecranon ulnae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti; Ansatz: Olecranon ulnae (lateral), proximales Viertel der Ulna"
+    },
+    {
+     "text": "Ursprung: Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale; Ansatz: Tuberositas ulnae"
+    },
+    {
+     "text": "Ursprung: Margo lateralis des distalen Humerus, Septum intermusculare brachii laterale; Ansatz: Proc. styloideus radii"
+    }
+   ],
+   "image": "images/ext-triceps-brachii.jpg",
+   "explanation": "Dargestellt ist der M. triceps brachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-triceps-brachii-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der farbig hervorgehobene (gelb, rot, grün) Muskel innerviert?",
+   "options": [
+    {
+     "text": "N. radialis",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. suprascapularis"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "image": "images/ext-triceps-brachii.jpg",
+   "explanation": "Dargestellt ist der M. triceps brachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-triceps-brachii-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion hat der farbig hervorgehobene (gelb, rot, grün) Muskel?",
+   "options": [
+    {
+     "text": "Extension in der Art. cubiti, Caput longum: Retroversion und schwache Adduktion in der Art. humeri",
+     "correct": true
+    },
+    {
+     "text": "Extension in der Art. cubiti, Pronation (Führung der proximalen Ulna), Spannung der Gelenkkapsel"
+    },
+    {
+     "text": "Flexion in der Art. cubiti, unabhängig von der Pro-/Supinationsstellung"
+    },
+    {
+     "text": "Flexion in der Art. cubiti (in Semipronationsstellung), Pronation aus Supination und Supination aus Pronation, jeweils bis zur Semipronation"
+    }
+   ],
+   "image": "images/ext-triceps-brachii.jpg",
+   "explanation": "Dargestellt ist der M. triceps brachii.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pectoralis-major-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. pectoralis major",
+     "correct": true
+    },
+    {
+     "text": "M. coracobrachialis"
+    },
+    {
+     "text": "M. teres major"
+    },
+    {
+     "text": "M. deltoideus"
+    }
+   ],
+   "image": "images/ext-pectoralis-major.jpg",
+   "explanation": "M. pectoralis major. Ursprung: Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis; Ansatz: Crista tuberculi majoris humeri.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-pectoralis-major-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis; Ansatz: Crista tuberculi majoris humeri",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Proc. coracoideus; Ansatz: medial an der Mitte des Humerus"
+    },
+    {
+     "text": "Ursprung: Angulus inferior scapulae; Ansatz: Crista tuberculi minoris (medial vom M. latissimus dorsi)"
+    },
+    {
+     "text": "Ursprung: Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae; Ansatz: Tuberositas deltoidea"
+    }
+   ],
+   "image": "images/ext-pectoralis-major.jpg",
+   "explanation": "Dargestellt ist der M. pectoralis major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-pectoralis-major-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "Nn. pectorales medialis und lateralis",
+     "correct": true
+    },
+    {
+     "text": "N. musculocutaneus"
+    },
+    {
+     "text": "N. thoracodorsalis oder N. subscapularis"
+    },
+    {
+     "text": "N. axillaris"
+    }
+   ],
+   "image": "images/ext-pectoralis-major.jpg",
+   "explanation": "Dargestellt ist der M. pectoralis major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-pectoralis-major-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
+     "correct": true
+    },
+    {
+     "text": "Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis"
+    },
+    {
+     "text": "Retroversion, Adduktion, Innenrotation"
+    },
+    {
+     "text": "Abduktion (Pars acromialis bis zur Horizontalen). Pars clavicularis: Anteversion, Innenrotation. Pars spinalis: Retroversion, Außenrotation"
+    }
+   ],
+   "image": "images/ext-pectoralis-major.jpg",
+   "explanation": "Dargestellt ist der M. pectoralis major.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-rectus-abdominis-wer",
+   "type": "single",
+   "question": "Ansicht von ventral: Welcher Muskel ist hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "M. rectus abdominis",
+     "correct": true
+    },
+    {
+     "text": "M. pyramidalis"
+    },
+    {
+     "text": "M. transversus abdominis"
+    },
+    {
+     "text": "M. quadratus lumborum"
+    }
+   ],
+   "image": "images/ext-rectus-abdominis.jpg",
+   "explanation": "M. rectus abdominis. Ursprung: Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea; Ansatz: Symphysis pubica, Tuberculum pubicum.",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-rectus-abdominis-verlauf",
+   "type": "single",
+   "question": "Ansicht von ventral: Von wo nach wo zieht der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Ursprung: Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea; Ansatz: Symphysis pubica, Tuberculum pubicum",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Symphysis pubica; Ansatz: Linea alba"
+    },
+    {
+     "text": "Ursprung: Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale; Ansatz: über das hintere Blatt der Vagina musculi recti abdominis (kaudal der Linea arcuata über das vordere Blatt) an der Linea alba"
+    },
+    {
+     "text": "Ursprung: Labium internum der Crista iliaca; Ansatz: Costa XII, Procc. costales von L 1 bis L 4"
+    }
+   ],
+   "image": "images/ext-rectus-abdominis.jpg",
+   "explanation": "Dargestellt ist der M. rectus abdominis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-rectus-abdominis-nerv",
+   "type": "single",
+   "question": "Ansicht von ventral: Wodurch wird der rot hervorgehobene Muskel innerviert?",
+   "options": [
+    {
+     "text": "kaudale Nn. intercostales",
+     "correct": true
+    },
+    {
+     "text": "N. femoralis, Plexus lumbalis (direkte Äste)"
+    },
+    {
+     "text": "N. phrenicus"
+    },
+    {
+     "text": "N. suprascapularis"
+    }
+   ],
+   "image": "images/ext-rectus-abdominis.jpg",
+   "explanation": "Dargestellt ist der M. rectus abdominis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-rectus-abdominis-funktion",
+   "type": "single",
+   "question": "Ansicht von ventral: Welche Funktion hat der rot hervorgehobene Muskel?",
+   "options": [
+    {
+     "text": "Beugung des Rumpfes",
+     "correct": true
+    },
+    {
+     "text": "spannt die Linea alba"
+    },
+    {
+     "text": "Seitneigung des Rumpfes (einseitig), Extension und Stabilisierung der LWS"
+    },
+    {
+     "text": "Flexion und Rotation in der Art. coxae, Seitneigung und Beugung der LWS"
+    }
+   ],
+   "image": "images/ext-rectus-abdominis.jpg",
+   "explanation": "Dargestellt ist der M. rectus abdominis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "mb-trapezius-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Muskel ist hier in drei Farben (orange, rot, violett) dargestellt?",
+   "options": [
+    {
+     "text": "M. trapezius",
+     "correct": true
+    },
+    {
+     "text": "M. latissimus dorsi"
+    },
+    {
+     "text": "M. rhomboideus major"
+    },
+    {
+     "text": "M. levator scapulae"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Die drei Farben entsprechen der Pars descendens (orange), der Pars transversa (rot) und der Pars ascendens (violett).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-teile",
+   "type": "matching",
+   "question": "M. trapezius von dorsal: Ordne den Farben die Teile zu.",
+   "pairs": [
+    {
+     "left": "orange",
+     "right": "Pars descendens"
+    },
+    {
+     "left": "rot",
+     "right": "Pars transversa"
+    },
+    {
+     "left": "violett",
+     "right": "Pars ascendens"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Die Pars descendens kommt von kranial (Os occipitale, Lig. nuchae), die Pars transversa von den oberen BW, die Pars ascendens von den unteren BW.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-descendens-verlauf",
+   "type": "single",
+   "question": "M. trapezius von dorsal: Von wo nach wo zieht der **orange** dargestellte Teil?",
+   "options": [
+    {
+     "text": "Ursprung: Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW; Ansatz: laterales Drittel der Clavicula",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5; Ansatz: Acromion, Spina scapulae"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 5 bis Th 12; Ansatz: Spina scapulae"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Orange ist die Pars descendens.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-descendens-funktion",
+   "type": "single",
+   "question": "M. trapezius von dorsal: Was bewirkt der **orange** dargestellte Teil?",
+   "options": [
+    {
+     "text": "hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen",
+     "correct": true
+    },
+    {
+     "text": "verlagert die Scapula nach medial (Retraktion)"
+    },
+    {
+     "text": "senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Orange ist die Pars descendens.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-transversa-verlauf",
+   "type": "single",
+   "question": "M. trapezius von dorsal: Von wo nach wo zieht der **rot** dargestellte Teil?",
+   "options": [
+    {
+     "text": "Ursprung: Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5; Ansatz: Acromion, Spina scapulae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW; Ansatz: laterales Drittel der Clavicula"
+    },
+    {
+     "text": "Ursprung: Procc. spinosi von Th 5 bis Th 12; Ansatz: Spina scapulae"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Rot ist die Pars transversa.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-transversa-funktion",
+   "type": "single",
+   "question": "M. trapezius von dorsal: Was bewirkt der **rot** dargestellte Teil?",
+   "options": [
+    {
+     "text": "verlagert die Scapula nach medial (Retraktion)",
+     "correct": true
+    },
+    {
+     "text": "hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen"
+    },
+    {
+     "text": "senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Rot ist die Pars transversa.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-ascendens-verlauf",
+   "type": "single",
+   "question": "M. trapezius von dorsal: Von wo nach wo zieht der **violett** dargestellte Teil?",
+   "options": [
+    {
+     "text": "Ursprung: Procc. spinosi von Th 5 bis Th 12; Ansatz: Spina scapulae",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW; Ansatz: laterales Drittel der Clavicula"
+    },
+    {
+     "text": "Ursprung: Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5; Ansatz: Acromion, Spina scapulae"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Violett ist die Pars ascendens.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-ascendens-funktion",
+   "type": "single",
+   "question": "M. trapezius von dorsal: Was bewirkt der **violett** dargestellte Teil?",
+   "options": [
+    {
+     "text": "senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)",
+     "correct": true
+    },
+    {
+     "text": "hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen"
+    },
+    {
+     "text": "verlagert die Scapula nach medial (Retraktion)"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Violett ist die Pars ascendens.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-trapezius-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch wird der in drei Farben dargestellte Muskel innerviert?",
+   "options": [
+    {
+     "text": "R. externus des N. accessorius (XI), Äste des Plexus cervicalis",
+     "correct": true
+    },
+    {
+     "text": "N. dorsalis scapulae"
+    },
+    {
+     "text": "N. thoracodorsalis"
+    },
+    {
+     "text": "Nn. pectorales medialis und lateralis"
+    }
+   ],
+   "image": "images/ext-trapezius.jpg",
+   "explanation": "Dargestellt ist der M. trapezius.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-triceps-koepfe",
+   "type": "matching",
+   "question": "M. triceps brachii von dorsal: Ordne den Farben die Capita zu.",
+   "pairs": [
+    {
+     "left": "rot",
+     "right": "Caput longum"
+    },
+    {
+     "left": "gelb",
+     "right": "Caput laterale"
+    },
+    {
+     "left": "grün",
+     "right": "Caput mediale"
+    }
+   ],
+   "image": "images/ext-triceps-brachii.jpg",
+   "explanation": "Das Caput longum (rot) kommt als einziges von der Scapula (Tuberculum infraglenoidale). Das Caput laterale (gelb) liegt lateral und oberflächlich, das Caput mediale (grün) liegt in der Tiefe und ist nur wenig zu sehen.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-triceps-rot-ursprung",
+   "type": "single",
+   "question": "M. triceps brachii von dorsal: Wo entspringt das **rot** dargestellte Caput?",
+   "options": [
+    {
+     "text": "Tuberculum infraglenoidale",
+     "correct": true
+    },
+    {
+     "text": "oberes Drittel der Facies posterior und Margo lateralis humeri"
+    },
+    {
+     "text": "mittleres Drittel der Facies posterior und Margo medialis humeri"
+    },
+    {
+     "text": "Tuberculum supraglenoidale",
+     "explain": "Dort entspringt das Caput longum des M. biceps brachii."
+    }
+   ],
+   "image": "images/ext-triceps-brachii.jpg",
+   "explanation": "Rot ist das Caput longum. Weil es an der Scapula entspringt, wirkt es auch auf die Art. humeri (Retroversion, schwache Adduktion).",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-biceps-koepfe",
+   "type": "matching",
+   "question": "M. biceps brachii von ventral: Ordne den Farben die Capita zu.",
+   "pairs": [
+    {
+     "left": "rot",
+     "right": "Caput longum"
+    },
+    {
+     "left": "grün",
+     "right": "Caput breve"
+    }
+   ],
+   "image": "images/ext-biceps-brachii-koepfe.jpg",
+   "explanation": "Das Caput longum (rot) liegt lateral und zieht mit seiner langen Sehne über das Caput humeri zum Tuberculum supraglenoidale. Das Caput breve (grün) liegt medial und kommt vom Proc. coracoideus.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-biceps-gruen-ursprung",
+   "type": "single",
+   "question": "M. biceps brachii von ventral: Wo entspringt das **grün** dargestellte Caput?",
+   "options": [
+    {
+     "text": "Proc. coracoideus",
+     "correct": true
+    },
+    {
+     "text": "Tuberculum supraglenoidale",
+     "explain": "Dort entspringt das rot dargestellte Caput longum."
+    },
+    {
+     "text": "Tuberculum infraglenoidale",
+     "explain": "Dort entspringt das Caput longum des M. triceps brachii."
+    },
+    {
+     "text": "Acromion"
+    }
+   ],
+   "image": "images/ext-biceps-brachii-koepfe.jpg",
+   "explanation": "Grün ist das Caput breve. Es kommt vom medial gelegenen Proc. coracoideus und adduziert deshalb schwach in der Art. humeri.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-biceps-rot-wirkung",
+   "type": "single",
+   "question": "M. biceps brachii von ventral: Welche zusätzliche Wirkung in der Art. humeri hat das **rot** dargestellte Caput?",
+   "options": [
+    {
+     "text": "schwache Abduktion",
+     "correct": true
+    },
+    {
+     "text": "schwache Adduktion",
+     "explain": "Das bewirkt das grün dargestellte Caput breve."
+    },
+    {
+     "text": "Retroversion"
+    },
+    {
+     "text": "Außenrotation"
+    }
+   ],
+   "image": "images/ext-biceps-brachii-koepfe.jpg",
+   "explanation": "Rot ist das Caput longum. Es zieht lateral über das Caput humeri, deshalb abduziert es schwach.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-ventral-externi",
+   "type": "single",
+   "question": "Ansicht von ventral: Die rot dargestellten Mm. intercostales fehlen neben dem Sternum. Welche Schicht ist das?",
+   "options": [
+    {
+     "text": "Mm. intercostales externi",
+     "correct": true
+    },
+    {
+     "text": "Mm. intercostales interni",
+     "explain": "Sie reichen ventral bis an das Sternum."
+    },
+    {
+     "text": "M. transversus thoracis",
+     "explain": "Er liegt auf der Innenseite der vorderen Thoraxwand."
+    }
+   ],
+   "image": "images/ext-intercostales-externi-ventral.jpg",
+   "explanation": "Die Mm. intercostales externi reichen vom Tuberculum costae bis zur Cartilago costalis. Zwischen den Rippenknorpeln setzt sie die Membrana intercostalis externa fort.",
+   "source": "Skript ANG 2 – Rumpf, Folien 73 und 74. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-intercostales-ventral-interni",
+   "type": "single",
+   "question": "Ansicht von ventral: Die rot dargestellten Mm. intercostales reichen bis an das Sternum. Welche Schicht ist das?",
+   "options": [
+    {
+     "text": "Mm. intercostales interni",
+     "correct": true
+    },
+    {
+     "text": "Mm. intercostales externi",
+     "explain": "Sie enden ventral an der Cartilago costalis."
+    },
+    {
+     "text": "Mm. levatores costarum",
+     "explain": "Sie liegen dorsal neben der Wirbelsäule."
+    }
+   ],
+   "image": "images/ext-intercostales-interni-ventral.jpg",
+   "explanation": "Die Mm. intercostales interni reichen vom Sternum bis zum Angulus costae. Ihre Fasern ziehen von kaudodorsal nach kranioventral und senken die Costae (Exspiration).",
+   "source": "Skript ANG 2 – Rumpf, Folie 74. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-deltoideus-dorsal-pars",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welcher Teil des rot hervorgehobenen Muskels ist von hier aus vor allem zu sehen, und was bewirkt er?",
+   "options": [
+    {
+     "text": "Pars spinalis: Retroversion und Außenrotation",
+     "correct": true
+    },
+    {
+     "text": "Pars clavicularis: Anteversion und Innenrotation",
+     "explain": "Sie liegt ventral und entspringt an der Clavicula."
+    },
+    {
+     "text": "Pars spinalis: Anteversion und Innenrotation"
+    },
+    {
+     "text": "Pars acromialis: Adduktion"
+    }
+   ],
+   "image": "images/ext-deltoideus-dorsal.jpg",
+   "explanation": "Dargestellt ist der M. deltoideus. Von dorsal sieht man die Pars spinalis (Ursprung an der Spina scapulae) und lateral die Pars acromialis.",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-kn-scapula-dorsal-1",
+   "type": "image",
+   "question": "Scapula von dorsal: Ordne den markierten Feldern die Muskeln zu. Rot umrandet sind die Ursprungs- und Ansatzfelder.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.8,
+     "y": 12.9,
+     "answer": "M. deltoideus (Ursprung)"
+    },
+    {
+     "n": 2,
+     "x": 23.0,
+     "y": 15.4,
+     "answer": "M. trapezius (Ansatz)"
+    },
+    {
+     "n": 3,
+     "x": 65.1,
+     "y": 23.4,
+     "answer": "M. supraspinatus (Ursprung)"
+    },
+    {
+     "n": 4,
+     "x": 62.0,
+     "y": 60.8,
+     "answer": "M. infraspinatus (Ursprung)"
+    },
+    {
+     "n": 5,
+     "x": 25.7,
+     "y": 7.3,
+     "answer": "Caput breve m. bicipitis brachii und M. coracobrachialis (Ursprung)"
+    }
+   ],
+   "distractors": [
+    "M. subscapularis (Ursprung)",
+    "M. pectoralis minor (Ansatz)",
+    "M. teres major (Ursprung)"
+   ],
+   "image": "images/ext-scapula-dorsal.jpg",
+   "explanation": "Am Acromion und an der Spina scapulae liegen Ansatz des M. trapezius und Ursprung des M. deltoideus direkt nebeneinander. Die beiden Fossae gehören dem M. supraspinatus und dem M. infraspinatus.",
+   "source": "Muskel-Steckbriefe nach Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "mb-kn-scapula-dorsal-2",
+   "type": "image",
+   "question": "Scapula von dorsal: Ordne den markierten Feldern am Margo lateralis, am Angulus inferior und am Margo medialis die Muskeln zu. Rot umrandet sind die Ursprungs- und Ansatzfelder.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.2,
+     "y": 58.5,
+     "answer": "M. teres minor (Ursprung)"
+    },
+    {
+     "n": 2,
+     "x": 40.1,
+     "y": 77.8,
+     "answer": "M. teres major (Ursprung)"
+    },
+    {
+     "n": 3,
+     "x": 42.4,
+     "y": 93.3,
+     "ax": 52.6,
+     "ay": 89.6,
+     "answer": "M. latissimus dorsi (Ursprung)"
+    },
+    {
+     "n": 4,
+     "x": 90.5,
+     "y": 19.3,
+     "ax": 79.6,
+     "ay": 21.8,
+     "answer": "M. levator scapulae (Ansatz)"
+    },
+    {
+     "n": 5,
+     "x": 91.7,
+     "y": 33.9,
+     "ax": 82.0,
+     "ay": 33.7,
+     "answer": "M. rhomboideus minor (Ansatz)"
+    },
+    {
+     "n": 6,
+     "x": 90.8,
+     "y": 56.1,
+     "ax": 80.2,
+     "ay": 56.1,
+     "answer": "M. rhomboideus major (Ansatz)"
+    }
+   ],
+   "distractors": [
+    "M. serratus anterior (Ansatz)",
+    "M. infraspinatus (Ursprung)",
+    "M. trapezius (Ansatz)"
+   ],
+   "image": "images/ext-scapula-dorsal.jpg",
+   "explanation": "Am Margo medialis setzen von kranial nach kaudal an: M. levator scapulae (Angulus superior), M. rhomboideus minor (auf Höhe der Spina scapulae), M. rhomboideus major (unterhalb der Spina scapulae).",
+   "source": "Muskel-Steckbriefe nach Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "mb-kn-scapula-ventral",
+   "type": "image",
+   "question": "Scapula von ventral (Facies costalis): Ordne den markierten Feldern die Muskeln zu. Rot umrandet sind die Ursprungs- und Ansatzfelder.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.3,
+     "y": 66.7,
+     "answer": "M. subscapularis (Ursprung)"
+    },
+    {
+     "n": 2,
+     "x": 32.3,
+     "y": 93.9,
+     "answer": "M. serratus anterior (Ansatz)"
+    },
+    {
+     "n": 3,
+     "x": 84.0,
+     "y": 44.7,
+     "ax": 66.6,
+     "ay": 42.4,
+     "answer": "Caput longum m. tricipitis brachii (Ursprung)"
+    },
+    {
+     "n": 4,
+     "x": 79.1,
+     "y": 11.8,
+     "ax": 66.0,
+     "ay": 17.7,
+     "answer": "M. pectoralis minor (Ansatz)"
+    },
+    {
+     "n": 5,
+     "x": 90.4,
+     "y": 20.0,
+     "ax": 76.6,
+     "ay": 18.2,
+     "answer": "Caput breve m. bicipitis brachii und M. coracobrachialis (Ursprung)"
+    }
+   ],
+   "distractors": [
+    "M. rhomboideus major (Ansatz)",
+    "M. teres minor (Ursprung)",
+    "Caput longum m. bicipitis brachii (Ursprung)"
+   ],
+   "image": "images/ext-scapula-ventral.jpg",
+   "explanation": "Der M. subscapularis füllt die Fossa subscapularis. Der M. serratus anterior setzt am Angulus superior, am Margo medialis und am Angulus inferior an. Am Proc. coracoideus hängen M. pectoralis minor, Caput breve m. bicipitis brachii und M. coracobrachialis.",
+   "source": "Muskel-Steckbriefe nach Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "mb-kn-humerus-proximal",
+   "type": "image",
+   "question": "Humerus von ventral, proximale Hälfte: Ordne den markierten Feldern die Muskeln zu. Rot umrandet sind die Ursprungs- und Ansatzfelder.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.6,
+     "y": 5.0,
+     "ax": 72.6,
+     "ay": 9.3,
+     "answer": "M. supraspinatus (Ansatz)"
+    },
+    {
+     "n": 2,
+     "x": 43.0,
+     "y": 15.5,
+     "answer": "M. subscapularis (Ansatz)"
+    },
+    {
+     "n": 3,
+     "x": 8.1,
+     "y": 31.5,
+     "ax": 50.4,
+     "ay": 31.5,
+     "answer": "M. latissimus dorsi (Ansatz)"
+    },
+    {
+     "n": 4,
+     "x": 8.1,
+     "y": 50.4,
+     "ax": 38.9,
+     "ay": 50.4,
+     "answer": "M. teres major (Ansatz)"
+    },
+    {
+     "n": 5,
+     "x": 91.9,
+     "y": 55.2,
+     "ax": 57.8,
+     "ay": 55.2,
+     "answer": "M. pectoralis major (Ansatz)"
+    },
+    {
+     "n": 6,
+     "x": 91.9,
+     "y": 84.0,
+     "ax": 63.7,
+     "ay": 84.0,
+     "answer": "M. deltoideus (Ansatz)"
+    },
+    {
+     "n": 7,
+     "x": 8.1,
+     "y": 88.0,
+     "ax": 37.0,
+     "ay": 88.0,
+     "answer": "M. coracobrachialis (Ansatz)"
+    }
+   ],
+   "distractors": [
+    "M. infraspinatus (Ansatz)",
+    "M. teres minor (Ansatz)",
+    "M. brachialis (Ursprung)"
+   ],
+   "image": "images/ext-humerus-proximal.jpg",
+   "explanation": "An der Crista tuberculi minoris setzen M. teres major (medial) und M. latissimus dorsi an, an der Crista tuberculi majoris der M. pectoralis major. M. infraspinatus und M. teres minor setzen dorsal am Tuberculum majus an und sind von ventral nicht zu sehen.",
+   "source": "Muskel-Steckbriefe nach Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "mb-kn-humerus-distal",
+   "type": "image",
+   "question": "Humerus von ventral, distale Hälfte: Ordne den markierten Feldern die Muskeln zu. Rot umrandet sind die Ursprungs- und Ansatzfelder.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 91.9,
+     "y": 15.5,
+     "ax": 63.7,
+     "ay": 15.5,
+     "answer": "M. deltoideus (Ansatz)"
+    },
+    {
+     "n": 2,
+     "x": 8.1,
+     "y": 18.0,
+     "ax": 37.0,
+     "ay": 18.0,
+     "answer": "M. coracobrachialis (Ansatz)"
+    },
+    {
+     "n": 3,
+     "x": 47.4,
+     "y": 58.4,
+     "answer": "M. brachialis (Ursprung)"
+    },
+    {
+     "n": 4,
+     "x": 91.9,
+     "y": 67.0,
+     "ax": 66.7,
+     "ay": 67.0,
+     "answer": "M. brachioradialis (Ursprung)"
+    }
+   ],
+   "distractors": [
+    "M. triceps brachii, Caput mediale (Ursprung)",
+    "M. pectoralis major (Ansatz)",
+    "M. anconeus (Ursprung)"
+   ],
+   "image": "images/ext-humerus-distal.jpg",
+   "explanation": "Der M. brachialis entspringt breit an der Facies anterior humeri, distal der Tuberositas deltoidea. Der M. brachioradialis kommt vom Margo lateralis des distalen Humerus.",
+   "source": "Muskel-Steckbriefe nach Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "mb-kn-clavicula",
+   "type": "image",
+   "question": "Clavicula von kranial: Ordne den markierten Feldern und Enden zu. Rot umrandet sind die Ursprungs- und Ansatzfelder.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.8,
+     "y": 19.6,
+     "ax": 26.2,
+     "ay": 43.0,
+     "answer": "M. sternocleidomastoideus (Ursprung)"
+    },
+    {
+     "n": 2,
+     "x": 19.0,
+     "y": 58.4,
+     "answer": "M. pectoralis major (Ursprung)"
+    },
+    {
+     "n": 3,
+     "x": 69.8,
+     "y": 23.8,
+     "answer": "M. trapezius (Ansatz)"
+    },
+    {
+     "n": 4,
+     "x": 72.2,
+     "y": 50.0,
+     "answer": "M. deltoideus (Ursprung)"
+    },
+    {
+     "n": 5,
+     "x": 9.8,
+     "y": 80.4,
+     "ax": 3.8,
+     "ay": 57.0,
+     "answer": "Extremitas sternalis"
+    },
+    {
+     "n": 6,
+     "x": 92.9,
+     "y": 16.8,
+     "ax": 89.8,
+     "ay": 42.1,
+     "answer": "Extremitas acromialis"
+    }
+   ],
+   "distractors": [
+    "M. subscapularis (Ursprung)",
+    "M. pectoralis minor (Ansatz)",
+    "M. latissimus dorsi (Ursprung)"
+   ],
+   "image": "images/ext-clavicula-cranial.jpg",
+   "explanation": "Medial entspringen M. sternocleidomastoideus (Caput claviculare) und M. pectoralis major (Pars clavicularis). Lateral setzt die Pars descendens des M. trapezius an, und die Pars clavicularis des M. deltoideus entspringt dort.",
+   "source": "Muskel-Steckbriefe nach Skript ANG 2 – Rumpf und Skript ANG 3 – Obere Extremität. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  }
+ ]
+}

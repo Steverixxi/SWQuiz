@@ -1,0 +1,1009 @@
+{
+ "chapter": "ANG 1 – Allgemeine Anatomie im Bild",
+ "source": "Skript ANG 1 – Allgemeine Anatomie, Abbildungen aus Wikimedia Commons",
+ "questions": [
+  {
+   "id": "a1b-spinalnerv-1",
+   "type": "image",
+   "question": "Querschnitt durch die Medulla spinalis mit einem Spinalnerv: Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.6,
+     "y": 28.8,
+     "ax": 63.2,
+     "ay": 17.3,
+     "answer": "Radix posterior"
+    },
+    {
+     "n": 2,
+     "x": 45.1,
+     "y": 13.9,
+     "ax": 47.9,
+     "ay": 22.7,
+     "answer": "Spinalganglion"
+    },
+    {
+     "n": 3,
+     "x": 52.5,
+     "y": 87.1,
+     "ax": 56.8,
+     "ay": 74.5,
+     "answer": "Radix anterior"
+    },
+    {
+     "n": 4,
+     "x": 31.0,
+     "y": 25.0,
+     "answer": "N. spinalis"
+    },
+    {
+     "n": 5,
+     "x": 81.4,
+     "y": 60.6,
+     "answer": "Substantia grisea"
+    },
+    {
+     "n": 6,
+     "x": 69.9,
+     "y": 37.9,
+     "answer": "Substantia alba"
+    }
+   ],
+   "distractors": [
+    "R. meningeus",
+    "Cornu laterale",
+    "Truncus sympathicus"
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Die Radix posterior erkennst du an der Auftreibung durch das Spinalganglion. Radix anterior und Radix posterior vereinigen sich zum N. spinalis. Die Substantia grisea liegt innen, die Substantia alba außen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "a1b-spinalnerv-2",
+   "type": "image",
+   "question": "Spinalnerv: Ordne die markierten Äste zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 9.7,
+     "y": 31.1,
+     "ax": 15.1,
+     "ay": 37.1,
+     "answer": "R. posterior"
+    },
+    {
+     "n": 2,
+     "x": 7.6,
+     "y": 64.4,
+     "ax": 13.6,
+     "ay": 60.3,
+     "answer": "R. anterior"
+    },
+    {
+     "n": 3,
+     "x": 21.4,
+     "y": 83.6,
+     "answer": "R. communicans albus"
+    },
+    {
+     "n": 4,
+     "x": 38.1,
+     "y": 74.2,
+     "answer": "R. communicans griseus"
+    }
+   ],
+   "distractors": [
+    "R. meningeus",
+    "Radix anterior",
+    "Rr. interganglionares"
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Der R. posterior zieht nach dorsal, der kräftigere R. anterior nach ventrolateral. Die beiden kurzen Verbindungsäste sind die Rr. communicantes zum Truncus sympathicus: Der R. communicans albus zweigt weiter distal ab, der R. communicans griseus mündet proximal davon wieder ein.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "a1b-sn-blau-richtung",
+   "type": "single",
+   "question": "In der Abbildung sind zwei Fasertypen farbig eingezeichnet. In welche Richtung leiten die **blauen** Fasern?",
+   "options": [
+    {
+     "text": "Afferent, also zum ZNS hin: Sie treten über die Radix posterior in das Cornu posterius ein",
+     "correct": true
+    },
+    {
+     "text": "Efferent, also vom ZNS weg: Sie verlassen die Medulla spinalis über die Radix posterior",
+     "explain": "Über die Radix posterior treten Afferenzen ein, keine Efferenzen aus."
+    },
+    {
+     "text": "Efferent: Sie verlassen die Medulla spinalis über die Radix anterior",
+     "explain": "Das gilt für die roten Fasern."
+    },
+    {
+     "text": "Afferent: Sie treten über die Radix anterior ein"
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Die blauen Fasern laufen durch das Spinalganglion, dort liegen ihre Somata (blaue Punkte). Das ist das Kennzeichen der afferenten (sensiblen) Neurone.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-sn-blau-soma",
+   "type": "single",
+   "question": "Wo liegen die Somata der **blau** dargestellten Neurone?",
+   "options": [
+    {
+     "text": "Im Spinalganglion",
+     "correct": true
+    },
+    {
+     "text": "Im Cornu posterius",
+     "explain": "Dort enden die afferenten Fasern, ihre Somata liegen aber außerhalb des ZNS."
+    },
+    {
+     "text": "Im Cornu anterius",
+     "explain": "Dort liegen die Motoneurone (rote Fasern)."
+    },
+    {
+     "text": "Im paravertebralen Ganglion des Truncus sympathicus"
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Im Spinalganglion liegen die Somata pseudounipolarer sensibler Neurone. In der Abbildung sind sie als blaue Punkte in der Auftreibung der Radix posterior zu sehen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-sn-rot-soma",
+   "type": "single",
+   "question": "Wo liegen die Somata der **rot** dargestellten Neurone?",
+   "options": [
+    {
+     "text": "Im Cornu anterius der Substantia grisea",
+     "correct": true
+    },
+    {
+     "text": "Im Spinalganglion",
+     "explain": "Dort liegen die Somata der afferenten (blauen) Neurone."
+    },
+    {
+     "text": "Im Cornu posterius",
+     "explain": "Dort enden afferente Fasern."
+    },
+    {
+     "text": "In der Substantia alba",
+     "explain": "Die Substantia alba enthält Faserbahnen, keine Somata."
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Die roten Fasern sind Efferenzen: Sie entspringen aus Motoneuronen im Cornu anterius und verlassen die Medulla spinalis über die Radix anterior.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-sn-gemischt",
+   "type": "single",
+   "question": "Ab welcher Stelle laufen blaue (afferente) und rote (efferente) Fasern gemeinsam in einem Nerv?",
+   "options": [
+    {
+     "text": "Ab der Vereinigung von Radix anterior und Radix posterior zum N. spinalis",
+     "correct": true
+    },
+    {
+     "text": "Schon in der Radix posterior",
+     "explain": "Die Radix posterior führt Afferenzen."
+    },
+    {
+     "text": "Schon in der Radix anterior",
+     "explain": "Die Radix anterior führt Efferenzen."
+    },
+    {
+     "text": "Erst im R. anterior, der R. posterior ist rein sensibel",
+     "explain": "Beide Rami sind gemischt."
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Die Radices sind nach Leitungsrichtung getrennt. Der N. spinalis und alle seine Äste sind gemischt, deshalb ziehen in der Abbildung in den R. posterior und in den R. anterior jeweils eine blaue und eine rote Faser. Der N. spinalis bildet sich beim Durchtritt durch das Foramen intervertebrale.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-sn-laesion-posterior",
+   "type": "single",
+   "question": "Bei einer Verletzung wird nur die **Radix posterior** eines Segments durchtrennt (in der Abbildung die Strecke mit den blauen Fasern). Was ist die Folge?",
+   "options": [
+    {
+     "text": "Ausfall der Sensibilität im zugehörigen Segment, die Efferenzen zur Muskulatur bleiben erhalten",
+     "correct": true
+    },
+    {
+     "text": "Schlaffe Lähmung der Muskeln des Segments bei erhaltener Sensibilität",
+     "explain": "Das wäre die Folge einer Läsion der Radix anterior."
+    },
+    {
+     "text": "Ausfall von Sensibilität und Motorik des Segments",
+     "explain": "Das wäre bei einer Läsion des N. spinalis (gemischt) zu erwarten."
+    },
+    {
+     "text": "Keine Ausfälle, weil die Fasern über die Radix anterior umgeleitet werden"
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Über die Radix posterior treten nur Afferenzen ein. Die Efferenzen aus dem Cornu anterius laufen getrennt davon über die Radix anterior.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-sn-laesion-anterior",
+   "type": "single",
+   "question": "Bei einer Verletzung wird nur die **Radix anterior** eines Segments durchtrennt (in der Abbildung die Strecke mit den roten Fasern). Was ist die Folge?",
+   "options": [
+    {
+     "text": "Ausfall der Efferenzen: Lähmung der vom Segment versorgten Muskulatur bei erhaltener Sensibilität",
+     "correct": true
+    },
+    {
+     "text": "Ausfall der Sensibilität bei erhaltener Motorik",
+     "explain": "Das wäre die Folge einer Läsion der Radix posterior."
+    },
+    {
+     "text": "Ausfall von Sensibilität und Motorik",
+     "explain": "Das wäre bei einer Läsion des gemischten N. spinalis zu erwarten."
+    },
+    {
+     "text": "Untergang der Somata im Spinalganglion",
+     "explain": "Die Neurone des Spinalganglions schicken ihre Fasern über die Radix posterior."
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Über die Radix anterior treten die Efferenzen aus dem Cornu anterius aus. Die Afferenzen laufen über Spinalganglion und Radix posterior und bleiben unberührt.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-sn-rr-communicantes",
+   "type": "single",
+   "question": "Vom Spinalnerv gehen in der Abbildung zwei kurze Äste nach unten ab. Wohin führen diese Rr. communicantes?",
+   "options": [
+    {
+     "text": "Zum paravertebralen Ganglion des Truncus sympathicus",
+     "correct": true
+    },
+    {
+     "text": "Zu den Rückenmarkshäuten im Wirbelkanal",
+     "explain": "Das ist das Gebiet des R. meningeus."
+    },
+    {
+     "text": "Zur autochthonen Rückenmuskulatur",
+     "explain": "Sie wird vom R. posterior versorgt."
+    },
+    {
+     "text": "Zurück in das Cornu posterius"
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Die Rr. communicantes verbinden den Spinalnerv mit dem autonomen Nervensystem. Über den R. communicans albus erreichen präganglionäre, myelinisierte Fasern das Ganglion, über den R. communicans griseus kehren postganglionäre, unmyelinisierte Fasern zum Spinalnerv zurück.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „VNS – Sympathikus“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-sn-ramus-versorgung",
+   "type": "single",
+   "question": "Der Spinalnerv teilt sich links in der Abbildung in einen oberen (dorsalen) und einen unteren (ventralen) Ast. Welche Zuordnung der Versorgungsgebiete stimmt?",
+   "options": [
+    {
+     "text": "R. posterior: dorsaler Rumpf. R. anterior: Extremitäten und ventrolateraler Rumpf",
+     "correct": true
+    },
+    {
+     "text": "R. posterior: Extremitäten. R. anterior: dorsaler Rumpf"
+    },
+    {
+     "text": "R. posterior: nur Haut. R. anterior: nur Muskulatur",
+     "explain": "Beide Rami sind gemischt."
+    },
+    {
+     "text": "R. posterior: Rückenmarkshäute. R. anterior: Truncus sympathicus",
+     "explain": "Das sind R. meningeus und Rr. communicantes."
+    }
+   ],
+   "image": "images/ext-a1-spinalnerv.jpg",
+   "explanation": "Nur die Rr. anteriores bilden Plexus und versorgen die Extremitäten. Die Rr. posteriores bleiben segmental und versorgen den dorsalen Rumpf.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: PNS – Verbindung zum ZNS“. Abbildung: Mysid nach Tristanb, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-ebenen",
+   "type": "image",
+   "question": "Ordne die drei farbigen Ebenen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 29.5,
+     "y": 6.4,
+     "answer": "Planum sagittale"
+    },
+    {
+     "n": 2,
+     "x": 19.4,
+     "y": 17.9,
+     "answer": "Planum frontale"
+    },
+    {
+     "n": 3,
+     "x": 13.8,
+     "y": 30.1,
+     "answer": "Planum transversale"
+    }
+   ],
+   "distractors": [
+    "Axis longitudinalis",
+    "Axis sagittalis",
+    "Axis transversalis"
+   ],
+   "image": "images/ext-a1-ebenen.jpg",
+   "explanation": "Planum sagittale (Sagittalebene, rot): teilt in rechts und links. Die hier gezeigte Sagittalebene liegt genau in der Körpermitte und ist damit die Medianebene. Planum frontale (Frontalebene, blau): teilt in vorne und hinten. Planum transversale (Transversalebene, grün): teilt in oben und unten.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Achsen und Ebenen“. Abbildung: Yassine Mrabet, CC BY 3.0 (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "a1b-ebenen-median",
+   "type": "single",
+   "question": "Die rote Ebene verläuft genau durch die Körpermitte. Wie heißt diese besondere Sagittalebene?",
+   "options": [
+    {
+     "text": "Medianebene",
+     "correct": true
+    },
+    {
+     "text": "Frontalebene",
+     "explain": "Das ist die blaue Ebene."
+    },
+    {
+     "text": "Transversalebene",
+     "explain": "Das ist die grüne Ebene."
+    },
+    {
+     "text": "Paramedianebene",
+     "explain": "Die rote Ebene liegt genau in der Mitte, nicht daneben."
+    }
+   ],
+   "image": "images/ext-a1-ebenen.jpg",
+   "explanation": "Es gibt beliebig viele Sagittalebenen, aber nur eine Medianebene. Sie teilt den Körper in zwei spiegelbildliche Hälften.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Achsen und Ebenen“. Abbildung: Yassine Mrabet, CC BY 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-ebenen-flexion",
+   "type": "single",
+   "question": "In welcher der farbigen Ebenen bewegt sich der Oberschenkel bei **Flexion und Extension** in der Art. coxae?",
+   "options": [
+    {
+     "text": "In der roten Ebene (Planum sagittale), um die Axis transversalis",
+     "correct": true
+    },
+    {
+     "text": "In der blauen Ebene (Planum frontale), um die Axis sagittalis",
+     "explain": "Das gilt für Abduktion und Adduktion."
+    },
+    {
+     "text": "In der grünen Ebene (Planum transversale), um die Axis longitudinalis",
+     "explain": "Das gilt für die Rotation."
+    },
+    {
+     "text": "In der roten Ebene (Planum sagittale), um die Axis sagittalis",
+     "explain": "Eine Bewegung findet nie um die Achse statt, die in ihrer Ebene liegt."
+    }
+   ],
+   "image": "images/ext-a1-ebenen.jpg",
+   "explanation": "Die Bewegung findet immer in der Ebene statt, die senkrecht auf der Bewegungsachse steht.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“. Abbildung: Yassine Mrabet, CC BY 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-ebenen-abduktion",
+   "type": "single",
+   "question": "In welcher der farbigen Ebenen findet die **Abduktion** des Beins statt?",
+   "options": [
+    {
+     "text": "In der blauen Ebene (Planum frontale), um die Axis sagittalis",
+     "correct": true
+    },
+    {
+     "text": "In der roten Ebene (Planum sagittale), um die Axis transversalis",
+     "explain": "Das gilt für Flexion und Extension."
+    },
+    {
+     "text": "In der grünen Ebene (Planum transversale), um die Axis longitudinalis",
+     "explain": "Das gilt für die Rotation."
+    },
+    {
+     "text": "In der blauen Ebene (Planum frontale), um die Axis longitudinalis"
+    }
+   ],
+   "image": "images/ext-a1-ebenen.jpg",
+   "explanation": "Abduktion und Adduktion sind Bewegungen von der Medianebene weg und zu ihr hin, sie laufen in der Frontalebene ab.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“. Abbildung: Yassine Mrabet, CC BY 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-ebenen-rotation",
+   "type": "single",
+   "question": "In welcher der farbigen Ebenen finden **Lateral- und Medialrotation** statt?",
+   "options": [
+    {
+     "text": "In der grünen Ebene (Planum transversale), um die Axis longitudinalis",
+     "correct": true
+    },
+    {
+     "text": "In der roten Ebene (Planum sagittale), um die Axis transversalis"
+    },
+    {
+     "text": "In der blauen Ebene (Planum frontale), um die Axis sagittalis"
+    },
+    {
+     "text": "In der grünen Ebene (Planum transversale), um die Axis sagittalis"
+    }
+   ],
+   "image": "images/ext-a1-ebenen.jpg",
+   "explanation": "Bei der Rotation dreht sich das Skelettelement um seine Längsachse, jeder Punkt beschreibt dabei einen Bogen in einer Transversalebene.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Bewegungsachsen und -richtungen: Beispiel Hüftgelenk“. Abbildung: Yassine Mrabet, CC BY 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-ebenen-achse-blau",
+   "type": "single",
+   "question": "Welche Körperachse steht senkrecht auf der **blauen** Ebene?",
+   "options": [
+    {
+     "text": "Die Sagittalachse (von ventral nach dorsal)",
+     "correct": true
+    },
+    {
+     "text": "Die Transversalachse (von links nach rechts)",
+     "explain": "Sie liegt in der blauen Ebene und steht senkrecht auf der roten."
+    },
+    {
+     "text": "Die Longitudinalachse (von kranial nach kaudal)",
+     "explain": "Sie liegt in der blauen Ebene und steht senkrecht auf der grünen."
+    },
+    {
+     "text": "Keine, alle drei Achsen liegen in der Frontalebene"
+    }
+   ],
+   "image": "images/ext-a1-ebenen.jpg",
+   "explanation": "Jede Achse steht auf genau einer Ebene senkrecht: Sagittalachse auf der Frontalebene, Transversalachse auf der Sagittalebene, Longitudinalachse auf der Transversalebene.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Anatomische Achsen und Ebenen“. Abbildung: Yassine Mrabet, CC BY 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-ebenen-ct",
+   "type": "single",
+   "question": "Welcher der farbigen Ebenen entspricht ein axiales CT-Schnittbild des Truncus?",
+   "options": [
+    {
+     "text": "Der grünen Ebene (Planum transversale)",
+     "correct": true
+    },
+    {
+     "text": "Der roten Ebene (Planum sagittale)"
+    },
+    {
+     "text": "Der blauen Ebene (Planum frontale)"
+    },
+    {
+     "text": "Keiner, axiale Schnitte liegen schräg zu allen drei Ebenen"
+    }
+   ],
+   "image": "images/ext-a1-ebenen.jpg",
+   "explanation": "Transversalebene und Axialebene bezeichnen dasselbe. Betrachtet werden axiale Schnitte von kaudal, deshalb liegt die linke Körperseite im Bild rechts.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Schnittbilder“. Abbildung: Yassine Mrabet, CC BY 3.0 (Wikimedia Commons), Beschriftung entfernt"
+  },
+  {
+   "id": "a1b-neuron",
+   "type": "image",
+   "question": "Ordne die markierten Abschnitte des Neurons zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.9,
+     "y": 12.8,
+     "ax": 19.3,
+     "ay": 18.0,
+     "answer": "Dendrit"
+    },
+    {
+     "n": 2,
+     "x": 45.0,
+     "y": 39.5,
+     "answer": "Perikaryon (Soma)"
+    },
+    {
+     "n": 3,
+     "x": 53.3,
+     "y": 36.4,
+     "ax": 56.0,
+     "ay": 46.3,
+     "answer": "Axonhügel"
+    },
+    {
+     "n": 4,
+     "x": 64.2,
+     "y": 37.2,
+     "ax": 63.5,
+     "ay": 43.5,
+     "answer": "Myelinscheide"
+    },
+    {
+     "n": 5,
+     "x": 74.6,
+     "y": 38.3,
+     "ax": 71.6,
+     "ay": 45.5,
+     "answer": "Ranvier-Schnürring"
+    },
+    {
+     "n": 6,
+     "x": 66.7,
+     "y": 73.2,
+     "ax": 69.0,
+     "ay": 81.7,
+     "answer": "Axon"
+    },
+    {
+     "n": 7,
+     "x": 86.2,
+     "y": 10.5,
+     "ax": 88.8,
+     "ay": 17.2,
+     "answer": "Axonterminale"
+    },
+    {
+     "n": 8,
+     "x": 41.7,
+     "y": 18.9,
+     "ax": 48.6,
+     "ay": 23.2,
+     "answer": "Synapse"
+    }
+   ],
+   "distractors": [
+    "Nucleus",
+    "Motorische Endplatte",
+    "Gliazelle des ZNS"
+   ],
+   "image": "images/ext-a1-neuron.jpg",
+   "explanation": "Dendriten leiten zum Soma hin. Am Axonhügel entsteht das Aktionspotenzial, das Axon leitet es zur Zielzelle. Die Myelinscheide ist an den Ranvier-Schnürringen unterbrochen. An den Axonterminalen liegen die synaptischen Kontakte, die vergrößerte Synapse oben zeigt den synaptischen Spalt.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Nervensystem: Zellen“. Abbildung: LadyofHats, gemeinfrei (Wikimedia Commons), neu nummeriert"
+  },
+  {
+   "id": "a1b-gelenk-aufbau",
+   "type": "image",
+   "question": "Schnitt durch eine Diarthrose (Articulatio synovialis): Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.9,
+     "y": 11.4,
+     "answer": "Musculus"
+    },
+    {
+     "n": 2,
+     "x": 9.2,
+     "y": 28.0,
+     "answer": "Cavum articulare"
+    },
+    {
+     "n": 3,
+     "x": 5.8,
+     "y": 49.6,
+     "answer": "Bursa synovialis"
+    },
+    {
+     "n": 4,
+     "x": 16.0,
+     "y": 65.4,
+     "answer": "Capsula articularis"
+    },
+    {
+     "n": 5,
+     "x": 8.5,
+     "y": 89.6,
+     "answer": "Tendo"
+    },
+    {
+     "n": 6,
+     "x": 88.5,
+     "y": 10.2,
+     "answer": "Epiphysis"
+    },
+    {
+     "n": 7,
+     "x": 92.9,
+     "y": 41.3,
+     "answer": "Cartilago articularis"
+    },
+    {
+     "n": 8,
+     "x": 88.5,
+     "y": 73.2,
+     "answer": "Ligamentum"
+    }
+   ],
+   "distractors": [
+    "Discus articularis",
+    "Meniscus articularis",
+    "Periost"
+   ],
+   "image": "images/ext-a1-gelenk-aufbau.jpg",
+   "explanation": "Zu jeder Diarthrose gehören Gelenkkörper mit hyalinem Gelenkknorpel (Cartilago articularis), das Cavum articulare mit Synovia und die Capsula articularis. Bursa synovialis (Schleimbeutel), Ligamentum (Band), Tendo (Sehne) und Musculus liegen außerhalb des Gelenkspalts.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen – Articulationes synoviales“. Abbildung: Madhero88, CC BY-SA 3.0 (Wikimedia Commons), Beschriftung entfernt und neu nummeriert"
+  },
+  {
+   "id": "a1b-gelenktypen",
+   "type": "image",
+   "question": "Ordne den nummerierten Zeichnungen den Gelenktyp zu.",
+   "labels": [
+    {
+     "n": 1,
+     "answer": "Articulatio spheroidea"
+    },
+    {
+     "n": 2,
+     "answer": "Articulatio ellipsoidea"
+    },
+    {
+     "n": 3,
+     "answer": "Articulatio sellaris"
+    },
+    {
+     "n": 4,
+     "answer": "Ginglymus"
+    },
+    {
+     "n": 5,
+     "answer": "Articulatio trochoidea bzw. conoidea"
+    }
+   ],
+   "distractors": [
+    "Articulatio bicondylaris",
+    "Articulatio plana"
+   ],
+   "image": "images/ext-a1-gelenktypen.jpg",
+   "explanation": "1 Kugelgelenk, 2 Eigelenk, 3 Sattelgelenk, 4 Scharniergelenk, 5 Rad- bzw. Zapfengelenk. Die Zeichnung 5 zeigt das Prinzip beider Drehgelenke: Beim Zapfengelenk (Articulatio conoidea) dreht sich der Gelenkkörper in der Pfanne, beim Radgelenk (Articulatio trochoidea) die Pfanne um den Gelenkkörper.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige, zweiachsige und dreiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-kugel-achsen",
+   "type": "single",
+   "question": "Wie viele Bewegungsachsen hat der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "3",
+     "correct": true
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "keine (nur Gleiten)"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-1.jpg",
+   "explanation": "Abgebildet ist ein Kugelgelenk (Articulatio spheroidea). Ein kugelförmiger Gelenkkopf in einer Pfanne erlaubt Bewegungen um alle drei Achsen, dazu die Zirkumduktion.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: dreiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-kugel-bewegung",
+   "type": "single",
+   "question": "Welche Bewegungen erlaubt der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "Flexion/Extension, Abduktion/Adduktion und Innen-/Außenrotation",
+     "correct": true
+    },
+    {
+     "text": "Flexion/Extension und Abduktion/Adduktion"
+    },
+    {
+     "text": "Flexion/Extension"
+    },
+    {
+     "text": "Rotation um die Längsachse"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-1.jpg",
+   "explanation": "Abgebildet ist ein Kugelgelenk (Articulatio spheroidea). Ein kugelförmiger Gelenkkopf in einer Pfanne erlaubt Bewegungen um alle drei Achsen, dazu die Zirkumduktion.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: dreiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-kugel-beispiel",
+   "type": "single",
+   "question": "Welches dieser Gelenke gehört zum abgebildeten Gelenktyp?",
+   "options": [
+    {
+     "text": "Art. humeri",
+     "correct": true
+    },
+    {
+     "text": "Art. radiocarpalis"
+    },
+    {
+     "text": "Art. carpometacarpalis pollicis"
+    },
+    {
+     "text": "Art. humeroulnaris"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-1.jpg",
+   "explanation": "Abgebildet ist ein Kugelgelenk (Articulatio spheroidea), das Skript nennt als Beispiel die Art. humeri.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: dreiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-ei-achsen",
+   "type": "single",
+   "question": "Wie viele Bewegungsachsen hat der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "2",
+     "correct": true
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "keine (nur Gleiten)"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-2.jpg",
+   "explanation": "Abgebildet ist ein Eigelenk (Articulatio ellipsoidea). Der eiförmige Gelenkkörper kann um seine lange und seine kurze Achse kippen, sich aber nicht in der Pfanne drehen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-ei-bewegung",
+   "type": "single",
+   "question": "Welche Bewegungen erlaubt der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "Flexion/Extension und Abduktion/Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Flexion/Extension, Abduktion/Adduktion und Innen-/Außenrotation"
+    },
+    {
+     "text": "Flexion/Extension"
+    },
+    {
+     "text": "Rotation um die Längsachse"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-2.jpg",
+   "explanation": "Abgebildet ist ein Eigelenk (Articulatio ellipsoidea). Der eiförmige Gelenkkörper kann um seine lange und seine kurze Achse kippen, sich aber nicht in der Pfanne drehen.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-ei-beispiel",
+   "type": "single",
+   "question": "Welches dieser Gelenke gehört zum abgebildeten Gelenktyp?",
+   "options": [
+    {
+     "text": "Art. radiocarpalis",
+     "correct": true
+    },
+    {
+     "text": "Art. humeri"
+    },
+    {
+     "text": "Art. carpometacarpalis pollicis"
+    },
+    {
+     "text": "Art. humeroulnaris"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-2.jpg",
+   "explanation": "Abgebildet ist ein Eigelenk (Articulatio ellipsoidea), das Skript nennt als Beispiel die Art. radiocarpalis.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-sattel-achsen",
+   "type": "single",
+   "question": "Wie viele Bewegungsachsen hat der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "2",
+     "correct": true
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "keine (nur Gleiten)"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-3.jpg",
+   "explanation": "Abgebildet ist ein Sattelgelenk (Articulatio sellaris). Zwei sattelförmige Gelenkkörper greifen ineinander.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-sattel-bewegung",
+   "type": "single",
+   "question": "Welche Bewegungen erlaubt der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "Flexion/Extension und Abduktion/Adduktion",
+     "correct": true
+    },
+    {
+     "text": "Flexion/Extension, Abduktion/Adduktion und Innen-/Außenrotation"
+    },
+    {
+     "text": "Flexion/Extension"
+    },
+    {
+     "text": "Rotation um die Längsachse"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-3.jpg",
+   "explanation": "Abgebildet ist ein Sattelgelenk (Articulatio sellaris). Zwei sattelförmige Gelenkkörper greifen ineinander.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-sattel-beispiel",
+   "type": "single",
+   "question": "Welches dieser Gelenke gehört zum abgebildeten Gelenktyp?",
+   "options": [
+    {
+     "text": "Art. carpometacarpalis pollicis",
+     "correct": true
+    },
+    {
+     "text": "Art. humeri"
+    },
+    {
+     "text": "Art. radiocarpalis"
+    },
+    {
+     "text": "Art. humeroulnaris"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-3.jpg",
+   "explanation": "Abgebildet ist ein Sattelgelenk (Articulatio sellaris), das Skript nennt als Beispiel die Art. carpometacarpalis pollicis.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: zweiachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-scharnier-achsen",
+   "type": "single",
+   "question": "Wie viele Bewegungsachsen hat der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "1",
+     "correct": true
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "keine (nur Gleiten)"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-4.jpg",
+   "explanation": "Abgebildet ist ein Scharniergelenk (Ginglymus). Ein walzenförmiger, konvexer Gelenkkörper liegt in einer rinnenförmigen, konkaven Pfanne, möglich ist nur die Bewegung um die Walzenachse.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-scharnier-bewegung",
+   "type": "single",
+   "question": "Welche Bewegungen erlaubt der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "Flexion/Extension",
+     "correct": true
+    },
+    {
+     "text": "Flexion/Extension, Abduktion/Adduktion und Innen-/Außenrotation"
+    },
+    {
+     "text": "Flexion/Extension und Abduktion/Adduktion"
+    },
+    {
+     "text": "Rotation um die Längsachse"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-4.jpg",
+   "explanation": "Abgebildet ist ein Scharniergelenk (Ginglymus). Ein walzenförmiger, konvexer Gelenkkörper liegt in einer rinnenförmigen, konkaven Pfanne, möglich ist nur die Bewegung um die Walzenachse.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-scharnier-beispiel",
+   "type": "single",
+   "question": "Welches dieser Gelenke gehört zum abgebildeten Gelenktyp?",
+   "options": [
+    {
+     "text": "Art. humeroulnaris",
+     "correct": true
+    },
+    {
+     "text": "Art. humeri"
+    },
+    {
+     "text": "Art. radiocarpalis"
+    },
+    {
+     "text": "Art. carpometacarpalis pollicis"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-4.jpg",
+   "explanation": "Abgebildet ist ein Scharniergelenk (Ginglymus), das Skript nennt als Beispiel die Art. humeroulnaris.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-rad-achsen",
+   "type": "single",
+   "question": "Wie viele Bewegungsachsen hat der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "1",
+     "correct": true
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "keine (nur Gleiten)"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-5.jpg",
+   "explanation": "Abgebildet ist ein Rad- bzw. Zapfengelenk (Articulatio trochoidea bzw. conoidea). Ein zylindrischer Gelenkkörper und eine ringförmige Führung drehen sich gegeneinander um die Längsachse.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-rad-bewegung",
+   "type": "single",
+   "question": "Welche Bewegungen erlaubt der abgebildete Gelenktyp?",
+   "options": [
+    {
+     "text": "Rotation um die Längsachse",
+     "correct": true
+    },
+    {
+     "text": "Flexion/Extension, Abduktion/Adduktion und Innen-/Außenrotation"
+    },
+    {
+     "text": "Flexion/Extension und Abduktion/Adduktion"
+    },
+    {
+     "text": "Flexion/Extension"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-5.jpg",
+   "explanation": "Abgebildet ist ein Rad- bzw. Zapfengelenk (Articulatio trochoidea bzw. conoidea). Ein zylindrischer Gelenkkörper und eine ringförmige Führung drehen sich gegeneinander um die Längsachse.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "id": "a1b-gt-rad-beispiel",
+   "type": "single",
+   "question": "Welches dieser Gelenke gehört zum abgebildeten Gelenktyp?",
+   "options": [
+    {
+     "text": "Art. radioulnaris proximalis",
+     "correct": true
+    },
+    {
+     "text": "Art. humeri"
+    },
+    {
+     "text": "Art. radiocarpalis"
+    },
+    {
+     "text": "Art. carpometacarpalis pollicis"
+    }
+   ],
+   "image": "images/ext-a1-gelenktyp-5.jpg",
+   "explanation": "Abgebildet ist ein Rad- bzw. Zapfengelenk (Articulatio trochoidea bzw. conoidea), das Skript nennt als Beispiel die Art. radioulnaris proximalis.",
+   "source": "Skript ANG 1 – Allgemeine Anatomie, Folie „Diarthrosen: einachsige Gelenke“. Abbildung: Produnis, CC BY-SA 3.0 (Wikimedia Commons)"
+  }
+ ]
+}
