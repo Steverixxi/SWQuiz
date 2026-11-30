@@ -64,6 +64,8 @@ h1, h2, h3 { margin: 0; font-weight: 650; letter-spacing: -0.012em; }
 
 /* ---------- shell ---------- */
 .app { display: grid; grid-template-columns: var(--sidebar-w) 1fr; height: 100vh; height: 100dvh; }
+.app.studying { grid-template-columns: 1fr; --sidebar-w: 0px; }
+.app.studying .sidebar { display: none; }
 .sidebar { background: var(--sidebar); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; padding: 16px 10px 12px; }
 .brand { display: flex; align-items: center; gap: 9px; font-weight: 650; font-size: 15px; padding: 2px 10px 18px; }
 .brand-mark { width: 22px; height: 22px; border-radius: 6px; background: var(--text); color: var(--bg); display: grid; place-items: center; font-size: 11px; }
@@ -153,7 +155,8 @@ details.qlist .row { padding: 10px 18px; font-size: 14px; }
 .study { display: flex; flex-direction: column; min-height: 100%; }
 .study-top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; padding: 10px 20px; background: var(--bg); border-bottom: 1px solid var(--line); }
 .study-top .where { flex: 1; min-width: 0; font-size: 13px; color: var(--text-3); }
-.study-top .where b { display: block; font-size: 14px; color: var(--text); font-weight: 600; }
+.study-top .where b { display: block; font-size: 15px; color: var(--text); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.study-top .where span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .study-counts { display: flex; gap: 12px; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .study-counts span { opacity: .5; }
 .study-counts span.cur { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }

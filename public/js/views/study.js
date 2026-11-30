@@ -24,6 +24,9 @@ export async function studyView({ exam, chapter, onChange }) {
   let suggested = null;
   let answered = 0;
   let busy = false;
+  // Header shows only the exam name, never the current card's chapter (that would
+  // give the answer away). A chapter appears only when the user picked it.
+  let examTitle = exam === 'all' ? 'Alles Fällige' : 'Lernen';
 
   function renderTop(data) {
     top.innerHTML = '';
@@ -33,10 +36,8 @@ export async function studyView({ exam, chapter, onChange }) {
     top.append(
       h('a', { class: 'btn icon', href: backHref, title: 'Beenden (Esc)' }, icon('xmark')),
       h('div', { class: 'where' },
-        h('b', {}, data?.card ? data.card.chapter ?? data.card.topic : exam === 'all' ? 'Alles Fällige' : 'Lernen'),
-        h('span', { class: 'faint' }, data?.card
-          ? [data.card.topic, data.card.daysLeft != null && data.card.daysLeft >= 0 ? `Prüfung in ${data.card.daysLeft} ${data.card.daysLeft === 1 ? 'Tag' : 'Tagen'}` : null].filter(Boolean).join(' · ')
-          : chapter ?? '')),
+        h('b', {}, data?.card?.examTitle ?? examTitle),
+        chapter ? h('span', { class: 'faint' }, chapter) : null),
       h('div', { class: 'study-counts', title: 'neu · Lernphase · fällig' },
         h('span', { class: `c-new${cur === 'new' ? ' cur' : ''}` }, String(c.new)),
         h('span', { class: `c-learn${cur === 'learning' ? ' cur' : ''}` }, String(c.learning)),
@@ -151,6 +152,9 @@ export async function studyView({ exam, chapter, onChange }) {
     }
   };
   window.addEventListener('keydown', onKey);
+  if (exam !== 'all') {
+    try { examTitle = (await api.exam(exam)).exam ?? examTitle; } catch { /* keep fallback */ }
+  }
   renderTop(null);
   await load();
   return { el, cleanup: () => window.removeEventListener('keydown', onKey) };
