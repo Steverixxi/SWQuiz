@@ -5,7 +5,8 @@
     {
       "id": "ds-skm-laengs-uebersicht",
       "type": "image",
-      "question": "Skelettmuskel längs (HE), Übersicht: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-skm-laengs-uebersicht.jpg",
       "labels": [
         {
@@ -35,13 +36,14 @@
         "Straffes parallelfaseriges Bindegewebe",
         "Hyaliner Knorpel"
       ],
-      "explanation": "Das Perimysium sind Bindegewebssepten, die vom Epimysium in den Muskel einstrahlen und ihn in Bündel teilen. In breiteren Septen verlaufen Blutgefäße und Nerven, oft mit Fettzellen.",
+      "explanation": "**Präparat:** Skelettmuskel, Längsschnitt (HE), Übersicht.\n\n**Woran du es erkennst:** Lange, parallele, unverzweigte, kräftig rosa Fasern von gleichmäßiger Dicke. Bei starker Vergrößerung zeigen sie eine feine **Querstreifung**. Viele längliche Kerne liegen **am Rand** der Faser, direkt unter der Zellmembran. Das ist Skelettmuskulatur im Längsschnitt.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Skelettmuskelfasern, längs:** Breite, parallele, rosa Bänder.\n**2 Perimysium-Septum mit Fettzellen:** Bindegewebsstraße zwischen den Faserbündeln, mit leeren Waben (Fettzellen).\n**3 Blutgefäß im Perimysium-Septum:** Längliches Lumen mit dicker, eigener Wand. Es liegt im Septum und nicht zwischen einzelnen Fasern.\n\n**Hintergrund:** Das Perimysium sind Bindegewebssepten, die vom Epimysium in den Muskel einstrahlen und ihn in Bündel teilen. In breiteren Septen verlaufen Blutgefäße und Nerven, oft mit Fettzellen.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln längs (HE); VL-Skript ZUG Teil 2, VL 20, S. 59–60"
     },
     {
       "id": "ds-skm-laengs-fasern",
       "type": "image",
-      "question": "Skelettmuskel längs (HE), mittlere Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-skm-laengs-fasern.jpg",
       "labels": [
         {
@@ -71,13 +73,14 @@
         "Nervenfaserbündel",
         "Plurivakuoläre Fettzellen"
       ],
-      "explanation": "Jede Skelettmuskelfaser ist ein langes, vielkerniges Synzytium mit feiner Querstreifung. Die hellen Spalten zwischen den Fasern entstehen meist bei der Präparation, dort liegt im Leben das zarte Endomysium.",
+      "explanation": "**Präparat:** Skelettmuskel, Längsschnitt (HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Lange, parallele, unverzweigte, kräftig rosa Fasern von gleichmäßiger Dicke. Bei starker Vergrößerung zeigen sie eine feine **Querstreifung**. Viele längliche Kerne liegen **am Rand** der Faser, direkt unter der Zellmembran. Das ist Skelettmuskulatur im Längsschnitt.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Skelettmuskelfaser:** Ein breites, rosa Band mit feiner Querstreifung und Kernen am Rand.\n**2 Fettzellen im Bindegewebe:** Leere, runde Waben zwischen den Fasern.\n**3 Bindegewebe (Perimysium):** Dunkler violetter, zellreicher Bereich zwischen den Faserbündeln.\n\n**Hintergrund:** Jede Skelettmuskelfaser ist ein langes, vielkerniges Synzytium mit feiner Querstreifung. Die hellen Spalten zwischen den Fasern entstehen meist bei der Präparation, dort liegt im Leben das zarte Endomysium.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln längs (HE); VL-Skript ZUG Teil 2, VL 20, S. 60–61"
     },
     {
       "id": "ds-skm-querstreifung",
       "type": "single",
-      "question": "Skelettmuskelfasern längs, starke Vergrößerung: Was erzeugt die feine Bänderung quer zur Faserrichtung?",
+      "blind": true,
+      "question": "Was erzeugt die feine Bänderung quer zur Faserrichtung?",
       "image": "images/ds-skm-laengs-streifung.jpg",
       "options": [
         {
@@ -97,13 +100,14 @@
           "explain": "Die Kerne liegen randständig und sind länglich, sie bilden keine Querbänder."
         }
       ],
-      "explanation": "Träger der Querstreifung sind die **Myofibrillen**. Ihre Sarkomere liegen auf gleicher Höhe. In HE ist die **A-Bande rot** (dunkler), die **I-Bande hell**, in ihr der feine Z-Streifen. Ein Sarkomer reicht von Z-Streifen zu Z-Streifen.",
+      "explanation": "**Präparat:** Skelettmuskel, Längsschnitt (HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Lange, parallele, unverzweigte, kräftig rosa Fasern von gleichmäßiger Dicke. Bei starker Vergrößerung zeigen sie eine feine **Querstreifung**. Viele längliche Kerne liegen **am Rand** der Faser, direkt unter der Zellmembran. Das ist Skelettmuskulatur im Längsschnitt.\n\n**Hintergrund:** Träger der Querstreifung sind die **Myofibrillen**. Ihre Sarkomere liegen auf gleicher Höhe. In HE ist die **A-Bande rot** (dunkler), die **I-Bande hell**, in ihr der feine Z-Streifen. Ein Sarkomer reicht von Z-Streifen zu Z-Streifen.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln längs (HE); VL-Skript ZUG Teil 2, VL 20, S. 61"
     },
     {
       "id": "ds-skm-banden",
       "type": "matching",
-      "question": "Ordne die Strukturen der Querstreifung im HE-Längsschnitt (Bild) zu.",
+      "blind": true,
+      "question": "Ordne die Strukturen der Querstreifung in diesem Präparat zu.",
       "image": "images/ds-skm-laengs-streifung.jpg",
       "pairs": [
         {
@@ -126,13 +130,14 @@
       "distractors": [
         "Glanzstreifen zwischen zwei Zellen"
       ],
-      "explanation": "Laut Skript: A-Bande rot, I-Bande hell, Z-Streifen als feine Linie in der I-Bande, Sarkomer zwischen zwei Z-Streifen.",
+      "explanation": "**Präparat:** Skelettmuskel, Längsschnitt (HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Lange, parallele, unverzweigte, kräftig rosa Fasern von gleichmäßiger Dicke. Bei starker Vergrößerung zeigen sie eine feine **Querstreifung**. Viele längliche Kerne liegen **am Rand** der Faser, direkt unter der Zellmembran. Das ist Skelettmuskulatur im Längsschnitt.\n\n**Hintergrund:** Laut Skript: A-Bande rot, I-Bande hell, Z-Streifen als feine Linie in der I-Bande, Sarkomer zwischen zwei Z-Streifen.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 61"
     },
     {
       "id": "ds-skm-quer-detail",
       "type": "image",
-      "question": "Skelettmuskel quer (HE), starke Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-skm-quer-detail.jpg",
       "labels": [
         {
@@ -166,13 +171,14 @@
         "Markhaltige Nervenfaser, quer",
         "Univakuoläre Fettzelle"
       ],
-      "explanation": "Im Querschnitt sind Skelettmuskelfasern **polygonal**, die länglichen, abgeflachten **Kerne liegen randständig** direkt unter dem Sarkolemm. Gruppen von Fasern werden vom Perimysium zu Bündeln zusammengefasst.",
+      "explanation": "**Präparat:** Skelettmuskel, Querschnitt (HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Dicht gepackte, **polygonale** Felder von ähnlicher Größe. Die Kerne sitzen **am Rand** jedes Feldes, nie in der Mitte. Zwischen Gruppen von Fasern ziehen schmale Bindegewebssepten. Das ist Skelettmuskulatur im Querschnitt.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Muskelfaser, quer (polygonal):** Ein rosa, eckiges Feld mit fein gepunkteter Fläche (quer getroffene Myofibrillen).\n**2 Randständiger Zellkern:** Dunkler Kern an der Kante eines Feldes, direkt unter dem Sarkolemm.\n**3 Perimysium (Bindegewebsseptum):** Feine Bindegewebslinie, die eine Gruppe von Fasern umgrenzt.\n\n**Hintergrund:** Im Querschnitt sind Skelettmuskelfasern **polygonal**, die länglichen, abgeflachten **Kerne liegen randständig** direkt unter dem Sarkolemm. Gruppen von Fasern werden vom Perimysium zu Bündeln zusammengefasst.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln quer (HE); VL-Skript ZUG Teil 2, VL 20, S. 58–61"
     },
     {
       "id": "ds-skm-quer-typ",
       "type": "single",
-      "question": "Querschnitt (HE): Polygonale Fasern, Kerne am Rand jeder Faser. Welches Muskelgewebe ist das?",
+      "blind": true,
+      "question": "Welches Muskelgewebe ist das?",
       "image": "images/ds-skm-quer-uebersicht.jpg",
       "options": [
         {
@@ -188,13 +194,14 @@
           "explain": "Glatte Muskelzellen haben einen zentralen, zigarrenförmigen Kern und sind viel kleiner."
         }
       ],
-      "explanation": "Die **randständige Lage der Kerne** ist das wichtigste Erkennungsmerkmal der Skelettmuskelfaser im Querschnitt. Herz- und glatte Muskelzellen haben zentrale Kerne.",
+      "explanation": "**Präparat:** Skelettmuskel, Querschnitt (HE), Übersicht.\n\n**Woran du es erkennst:** Dicht gepackte, **polygonale** Felder von ähnlicher Größe. Die Kerne sitzen **am Rand** jedes Feldes, nie in der Mitte. Zwischen Gruppen von Fasern ziehen schmale Bindegewebssepten. Das ist Skelettmuskulatur im Querschnitt.\n\n**Hintergrund:** Die **randständige Lage der Kerne** ist das wichtigste Erkennungsmerkmal der Skelettmuskelfaser im Querschnitt. Herz- und glatte Muskelzellen haben zentrale Kerne.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln quer (HE); VL-Skript ZUG Teil 2, VL 20, S. 58"
     },
     {
       "id": "ds-skm-huellen",
       "type": "matching",
-      "question": "Ordne die Bindegewebshüllen des Skelettmuskels zu.",
+      "blind": true,
+      "question": "Ordne die Bindegewebshüllen des hier gezeigten Gewebes zu.",
       "image": "images/ds-skm-quer-uebersicht.jpg",
       "pairs": [
         {
@@ -217,13 +224,14 @@
       "distractors": [
         "Perineurium"
       ],
-      "explanation": "Endomysium um jede Faser, Perimysium (externum: Sekundärbündel, internum: Primärbündel), Epimysium unter der Faszie, außen die Muskelfaszie aus straffem BGW.",
+      "explanation": "**Präparat:** Skelettmuskel, Querschnitt (HE), Übersicht.\n\n**Woran du es erkennst:** Dicht gepackte, **polygonale** Felder von ähnlicher Größe. Die Kerne sitzen **am Rand** jedes Feldes, nie in der Mitte. Zwischen Gruppen von Fasern ziehen schmale Bindegewebssepten. Das ist Skelettmuskulatur im Querschnitt.\n\n**Hintergrund:** Endomysium um jede Faser, Perimysium (externum: Sekundärbündel, internum: Primärbündel), Epimysium unter der Faszie, außen die Muskelfaszie aus straffem BGW.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 60"
     },
     {
       "id": "ds-skm-synzytium",
       "type": "multiple",
-      "question": "Welche Aussagen zur Skelettmuskelfaser in diesem Präparat sind richtig?",
+      "blind": true,
+      "question": "Welche Aussagen zu einer Faser dieses Gewebes sind richtig?",
       "image": "images/ds-skm-laengs-fasern.jpg",
       "options": [
         {
@@ -251,13 +259,14 @@
           "explain": "Das ist die glatte Muskelzelle."
         }
       ],
-      "explanation": "Skelettmuskelfaser: vielkernige, sehr lange Zelle (Synzytium) aus verschmolzenen Myoblasten, 40–100 µm dick, Kerne randständig, länglich, abgeflacht. Sarkoplasma eosinophil (Mitochondrien, Myofibrillen, Myoglobin).",
+      "explanation": "**Präparat:** Skelettmuskel, Längsschnitt (HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Lange, parallele, unverzweigte, kräftig rosa Fasern von gleichmäßiger Dicke. Bei starker Vergrößerung zeigen sie eine feine **Querstreifung**. Viele längliche Kerne liegen **am Rand** der Faser, direkt unter der Zellmembran. Das ist Skelettmuskulatur im Längsschnitt.\n\n**Hintergrund:** Skelettmuskelfaser: vielkernige, sehr lange Zelle (Synzytium) aus verschmolzenen Myoblasten, 40–100 µm dick, Kerne randständig, länglich, abgeflacht. Sarkoplasma eosinophil (Mitochondrien, Myofibrillen, Myoglobin).",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 59–61"
     },
     {
       "id": "ds-skm-schnittebene",
       "type": "single",
-      "question": "In welcher Schnittebene wurde dieser Skelettmuskel geschnitten? Woran erkennst du das?",
+      "blind": true,
+      "question": "In welcher Schnittebene wurde dieses Gewebe geschnitten? Woran erkennst du das?",
       "image": "images/ds-skm-quer-uebersicht.jpg",
       "options": [
         {
@@ -273,13 +282,14 @@
           "explain": "So sieht glatte Muskulatur im Querschnitt aus."
         }
       ],
-      "explanation": "Im **Querschnitt** sieht man die Fasern als polygonale Felder mit randständigen Kernen. Die Querstreifung ist nur im **Längsschnitt** sichtbar.",
+      "explanation": "**Präparat:** Skelettmuskel, Querschnitt (HE), Übersicht.\n\n**Woran du es erkennst:** Dicht gepackte, **polygonale** Felder von ähnlicher Größe. Die Kerne sitzen **am Rand** jedes Feldes, nie in der Mitte. Zwischen Gruppen von Fasern ziehen schmale Bindegewebssepten. Das ist Skelettmuskulatur im Querschnitt.\n\n**Hintergrund:** Im **Querschnitt** sieht man die Fasern als polygonale Felder mit randständigen Kernen. Die Querstreifung ist nur im **Längsschnitt** sichtbar.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln quer (HE); VL-Skript ZUG Teil 2, VL 20, S. 61"
     },
     {
       "id": "ds-hz-quer",
       "type": "image",
-      "question": "Herzmuskel quer (Azan), starke Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-herz-quer.jpg",
       "labels": [
         {
@@ -305,13 +315,14 @@
         "Kern eines Fibrozyten",
         "Chondrozyt in seiner Knorpelhöhle"
       ],
-      "explanation": "Kardiomyozyten sind meist einkernig, der große, kissenförmige **Kern liegt im Zentrum** der Zelle. Im Querschnitt haben die Zellen unregelmäßige Umrisse, weil sie sich verzweigen.",
+      "explanation": "**Präparat:** Herzmuskel, quer getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote Zellquerschnitte von **unregelmäßiger Form und Größe**, weil sich die Zellen verzweigen. Wo ein Kern getroffen ist, liegt er **in der Mitte** der Zelle. Dazwischen liegt feines, blaues Bindegewebe mit Kapillaren. Zentraler Kern plus unregelmäßige Profile: Herzmuskulatur im Querschnitt.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Herzmuskelzellen, quer:** Rote, unregelmäßig geformte Felder unterschiedlicher Größe.\n**2 Zentral gelegener Zellkern:** Kern mitten im Zellquerschnitt, nicht am Rand.\n\n**Hintergrund:** Kardiomyozyten sind meist einkernig, der große, kissenförmige **Kern liegt im Zentrum** der Zelle. Im Querschnitt haben die Zellen unregelmäßige Umrisse, weil sie sich verzweigen.",
       "source": "Digitaler Schnitt Herzmuskel (Azan); VL-Skript ZUG Teil 2, VL 20, S. 70"
     },
     {
       "id": "ds-hz-laengs",
       "type": "image",
-      "question": "Herzmuskel längs (Azan), starke Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-herz-laengs.jpg",
       "labels": [
         {
@@ -335,13 +346,14 @@
         "Perichondrium",
         "Epineurium"
       ],
-      "explanation": "Auch Herzmuskelzellen sind **quergestreift**: Ihre Sarkomere sind bis ca. 2,5 µm lang und gleichen denen der Skelettmuskulatur. Die Zellen verzweigen sich und sind an ihren Enden über Glanzstreifen verbunden. Zwischen ihnen liegt gefäßreiches Bindegewebe.",
+      "explanation": "**Präparat:** Herzmuskel, längs getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote, **quergestreifte** Zellen, die sich **verzweigen** und miteinander verbinden. Die Kerne liegen **zentral** in der Zelle. Zwischen den Zellen ziehen schmale Spalten mit blauem Bindegewebe. Querstreifung plus Verzweigung plus zentrale Kerne: Herzmuskulatur.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Quergestreifte Herzmuskelzellen:** Rote Bänder mit feiner Querstreifung, die sich aufzweigen und wieder verbinden.\n**2 Interstitielles Bindegewebe:** Helle bis blaue Zone zwischen den Muskelzellen, mit Kernen von Bindegewebszellen und kleinen Gefäßen.\n\n**Hintergrund:** Auch Herzmuskelzellen sind **quergestreift**: Ihre Sarkomere sind bis ca. 2,5 µm lang und gleichen denen der Skelettmuskulatur. Die Zellen verzweigen sich und sind an ihren Enden über Glanzstreifen verbunden. Zwischen ihnen liegt gefäßreiches Bindegewebe.",
       "source": "Digitaler Schnitt Herzmuskel (Azan); VL-Skript ZUG Teil 2, VL 20, S. 70–71"
     },
     {
       "id": "ds-hz-typ",
       "type": "multiple",
-      "question": "Woran unterscheidest du diese Herzmuskulatur von Skelettmuskulatur?",
+      "blind": true,
+      "question": "Dieses Muskelgewebe ist keine Skelettmuskulatur. Woran erkennst du das?",
       "image": "images/ds-herz-laengs.jpg",
       "options": [
         {
@@ -365,13 +377,14 @@
           "explain": "Das gilt für die Skelettmuskelfaser. Kardiomyozyten sind meist einkernig und bilden nur ein funktionelles Synzytium."
         }
       ],
-      "explanation": "Herzmuskulatur: verzweigte Einzelzellen, über Glanzstreifen verbunden (funktionelles Synzytium), zentraler rund-ovaler Kern, quergestreift.",
+      "explanation": "**Präparat:** Herzmuskel, längs getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote, **quergestreifte** Zellen, die sich **verzweigen** und miteinander verbinden. Die Kerne liegen **zentral** in der Zelle. Zwischen den Zellen ziehen schmale Spalten mit blauem Bindegewebe. Querstreifung plus Verzweigung plus zentrale Kerne: Herzmuskulatur.\n\n**Hintergrund:** Herzmuskulatur: verzweigte Einzelzellen, über Glanzstreifen verbunden (funktionelles Synzytium), zentraler rund-ovaler Kern, quergestreift.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 58, 70"
     },
     {
       "id": "ds-hz-kern",
       "type": "single",
-      "question": "Was liegt typischerweise an den beiden Enden des zentralen Kerns einer Herzmuskelzelle?",
+      "blind": true,
+      "question": "Was liegt typischerweise an den beiden Enden des Kerns dieser Zellen?",
       "image": "images/ds-herz-quer.jpg",
       "options": [
         {
@@ -391,13 +404,14 @@
           "explain": "Kardiomyozyten sind meist einkernig, selten zweikernig."
         }
       ],
-      "explanation": "An beiden Kernpolen liegen **myofilamentfreie Zytoplasmafelder** mit Organellen, Glykogen, Lipidtropfen und mit zunehmendem Alter **Lipofuszin** (braunes Abnutzungspigment).",
+      "explanation": "**Präparat:** Herzmuskel, quer getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote Zellquerschnitte von **unregelmäßiger Form und Größe**, weil sich die Zellen verzweigen. Wo ein Kern getroffen ist, liegt er **in der Mitte** der Zelle. Dazwischen liegt feines, blaues Bindegewebe mit Kapillaren. Zentraler Kern plus unregelmäßige Profile: Herzmuskulatur im Querschnitt.\n\n**Hintergrund:** An beiden Kernpolen liegen **myofilamentfreie Zytoplasmafelder** mit Organellen, Glykogen, Lipidtropfen und mit zunehmendem Alter **Lipofuszin** (braunes Abnutzungspigment).",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 70"
     },
     {
       "id": "ds-hz-glanzstreifen",
       "type": "matching",
-      "question": "Ordne die Kontakte des Glanzstreifens ihrer Lage und Funktion zu.",
+      "blind": true,
+      "question": "Die Zellen dieses Gewebes sind über besondere Kontakte verbunden. Ordne sie ihrer Lage und Funktion zu.",
       "image": "images/ds-herz-laengs.jpg",
       "pairs": [
         {
@@ -416,13 +430,14 @@
       "distractors": [
         "Zonula occludens als Diffusionsbarriere"
       ],
-      "explanation": "Glanzstreifen verlaufen im Längsschnitt treppenförmig. In den transversalen Abschnitten liegen Fasciae adhaerentes (Cadherine) und Desmosomen, in den longitudinalen Abschnitten große Nexus, über die sich die Erregung verzögerungsfrei ausbreitet.",
+      "explanation": "**Präparat:** Herzmuskel, längs getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote, **quergestreifte** Zellen, die sich **verzweigen** und miteinander verbinden. Die Kerne liegen **zentral** in der Zelle. Zwischen den Zellen ziehen schmale Spalten mit blauem Bindegewebe. Querstreifung plus Verzweigung plus zentrale Kerne: Herzmuskulatur.\n\n**Hintergrund:** Glanzstreifen verlaufen im Längsschnitt treppenförmig. In den transversalen Abschnitten liegen Fasciae adhaerentes (Cadherine) und Desmosomen, in den longitudinalen Abschnitten große Nexus, über die sich die Erregung verzögerungsfrei ausbreitet.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 71"
     },
     {
       "id": "ds-hz-raeumlich",
       "type": "single",
-      "question": "Herzmuskel, mittlere Vergrößerung: Warum sind im selben Schnitt Zellen längs, schräg und quer getroffen?",
+      "blind": true,
+      "question": "Warum sind in diesem Schnitt Zellen desselben Gewebes längs, schräg und quer getroffen?",
       "image": "images/ds-herz-uebersicht.jpg",
       "options": [
         {
@@ -438,13 +453,14 @@
           "explain": "Kardiomyozyten sind 50–120 µm lang und 15–20 µm dick."
         }
       ],
-      "explanation": "Durch die **3D-Verzweigungen** der Herzmuskelzellen entsteht eine komplexe räumliche Struktur. Deshalb sieht man in einem Schnitt Bündel in verschiedenen Richtungen.",
+      "explanation": "**Präparat:** Herzmuskel (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rote Muskelzellen, die im selben Schnitt längs, schräg und quer getroffen sind, weil sie sich räumlich verzweigen. Längs sieht man Querstreifung und zentrale Kerne, quer unregelmäßige Profile mit Kern in der Mitte. Dazwischen liegt feines, blaues Bindegewebe. Das ist Herzmuskulatur.\n\n**Hintergrund:** Durch die **3D-Verzweigungen** der Herzmuskelzellen entsteht eine komplexe räumliche Struktur. Deshalb sieht man in einem Schnitt Bündel in verschiedenen Richtungen.",
       "source": "Digitaler Schnitt Herzmuskel (Azan); VL-Skript ZUG Teil 2, VL 20, S. 70"
     },
     {
       "id": "ds-hz-kopplung",
       "type": "single",
-      "question": "Wie breitet sich die Erregung in diesem Myokard von Zelle zu Zelle aus?",
+      "blind": true,
+      "question": "Wie breitet sich die Erregung in diesem Gewebe von Zelle zu Zelle aus?",
       "image": "images/ds-herz-uebersicht.jpg",
       "options": [
         {
@@ -464,13 +480,14 @@
           "explain": "T-Tubuli sind Einstülpungen der eigenen Zellmembran."
         }
       ],
-      "explanation": "Die Herzmuskelzellen sind über **Nexus** (v. a. Connexin 43) elektrisch gekoppelt. Die Erregung entsteht myogen im Erregungsleitungssystem.",
+      "explanation": "**Präparat:** Herzmuskel (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rote Muskelzellen, die im selben Schnitt längs, schräg und quer getroffen sind, weil sie sich räumlich verzweigen. Längs sieht man Querstreifung und zentrale Kerne, quer unregelmäßige Profile mit Kern in der Mitte. Dazwischen liegt feines, blaues Bindegewebe. Das ist Herzmuskulatur.\n\n**Hintergrund:** Die Herzmuskelzellen sind über **Nexus** (v. a. Connexin 43) elektrisch gekoppelt. Die Erregung entsteht myogen im Erregungsleitungssystem.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 70–71"
     },
     {
       "id": "ds-hz-purkinje",
       "type": "single",
-      "question": "Wodurch unterscheiden sich Purkinje-Myozyten von den Arbeitsmyozyten dieses Präparats?",
+      "blind": true,
+      "question": "In diesem Organ gibt es neben den hier gezeigten Arbeitszellen spezialisierte Zellen für die Erregungsleitung. Wodurch unterscheiden sie sich?",
       "image": "images/ds-herz-laengs.jpg",
       "options": [
         {
@@ -486,13 +503,14 @@
           "explain": "Das beschreibt glatte Muskelzellen."
         }
       ],
-      "explanation": "Purkinje-Myozyten: ca. 50 µm lang und 30 µm dick, glykogenreiches Zytoplasma, Myofibrillen v. a. in der Peripherie, **ohne Glanzstreifen**. Sie übertragen die Erregung auf das Myokard.",
+      "explanation": "**Präparat:** Herzmuskel, längs getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote, **quergestreifte** Zellen, die sich **verzweigen** und miteinander verbinden. Die Kerne liegen **zentral** in der Zelle. Zwischen den Zellen ziehen schmale Spalten mit blauem Bindegewebe. Querstreifung plus Verzweigung plus zentrale Kerne: Herzmuskulatur.\n\n**Hintergrund:** Purkinje-Myozyten: ca. 50 µm lang und 30 µm dick, glykogenreiches Zytoplasma, Myofibrillen v. a. in der Peripherie, **ohne Glanzstreifen**. Sie übertragen die Erregung auf das Myokard.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 73"
     },
     {
       "id": "ds-hb-uebersicht",
       "type": "image",
-      "question": "Harnblase (HE), Übersicht: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-blase-uebersicht.jpg",
       "labels": [
         {
@@ -522,13 +540,14 @@
         "Mehrschichtiges Plattenepithel",
         "Brunner-Drüsen"
       ],
-      "explanation": "Die leere Harnblase hat eine stark gefaltete Schleimhaut mit Urothel. Darunter liegt eine dicke Wand aus **Bündeln glatter Muskulatur**, die in verschiedene Richtungen verlaufen und durch lockeres Bindegewebe getrennt sind.",
+      "explanation": "**Präparat:** Harnblase (JKU 80, HE), Übersicht.\n\n**Woran du es erkennst:** Eine stark gefaltete Schleimhaut mit dickem Urothel, darunter eine sehr dicke Wand aus **Bündeln glatter Muskulatur**, die kreuz und quer verlaufen und durch lockeres Bindegewebe getrennt sind. Urothel plus dicke, geflechtartige glatte Muskelwand: Harnblase. Der Ureter hat das gleiche Epithel, ist aber ein kleines Rohr mit sternförmigem Lumen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Gefaltete Schleimhaut mit Urothel:** Dunklerer, stark gefalteter Saum um das Lumen.\n**2 Bündel glatter Muskulatur:** Rosa, kompakte Pakete in der Wand, quer und längs getroffen.\n**3 Lumen:** Leerer Raum zwischen den Schleimhautfalten.\n\n**Hintergrund:** Die leere Harnblase hat eine stark gefaltete Schleimhaut mit Urothel. Darunter liegt eine dicke Wand aus **Bündeln glatter Muskulatur**, die in verschiedene Richtungen verlaufen und durch lockeres Bindegewebe getrennt sind.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 1, S. 99; Teil 2, VL 20, S. 74"
     },
     {
       "id": "ds-hb-muskulatur",
       "type": "image",
-      "question": "Harnblasenwand (HE), mittlere Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-blase-muskulatur.jpg",
       "labels": [
         {
@@ -564,13 +583,14 @@
         "Sehne, längs",
         "Faserknorpel"
       ],
-      "explanation": "Glatte Muskulatur besteht aus **Schichten oder Bündeln unterschiedlich angeordneter Zellen**. Deshalb sieht man im selben Schnitt quer und längs getroffene Bündel. Dazwischen liegt lockeres Bindegewebe mit Gefäßen und Nerven.",
+      "explanation": "**Präparat:** Harnblase, Muskelwand (JKU 80, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rosa Zellen **ohne Querstreifung**. Sie sind schlank und spindelförmig und haben **einen zentralen, länglichen Kern**. Die Bündel laufen in verschiedene Richtungen, deshalb sind sie im selben Schnitt quer und längs getroffen. Keine Querstreifung, keine randständigen Kerne, keine Verzweigungen: glatte Muskulatur.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Glatte Muskelbündel, quer:** Rundliche Pakete aus kleinen Zellprofilen. Kerne erscheinen als runde Punkte und nur in einem Teil der Zellen.\n**2 Glatte Muskelbündel, längs:** Streifige Züge mit länglichen Kernen in Faserrichtung.\n**3 Lockeres Bindegewebe zwischen den Bündeln:** Helles, faseriges, lückenreiches Gewebe zwischen den Paketen.\n**4 Kleines Blutgefäß im Bindegewebe zwischen den Muskelbündeln:** Rundes bis ovales Lumen mit eigener Wand, mitten im Bindegewebe.\n\n**Hintergrund:** Glatte Muskulatur besteht aus **Schichten oder Bündeln unterschiedlich angeordneter Zellen**. Deshalb sieht man im selben Schnitt quer und längs getroffene Bündel. Dazwischen liegt lockeres Bindegewebe mit Gefäßen und Nerven.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 1, S. 173; Teil 2, VL 20, S. 74"
     },
     {
       "id": "ds-hb-laengs",
       "type": "image",
-      "question": "Glatte Muskulatur längs (Harnblase, HE), starke Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-glatte-muskulatur-laengs.jpg",
       "labels": [
         {
@@ -596,13 +616,14 @@
         "Herzmuskelzellen, längs",
         "Peripherer Nerv, längs"
       ],
-      "explanation": "Glatte Muskelzellen sind schlank und spindelförmig, mit einem **mittig gelegenen, zigarrenförmigen Kern**. Das Zytoplasma ist in HE einheitlich rot, **ohne Querstreifung**.",
+      "explanation": "**Präparat:** Glatte Muskulatur der Harnblase, längs getroffen (JKU 80, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Rosa Zellen **ohne Querstreifung**. Sie sind schlank und spindelförmig und haben **einen zentralen, länglichen Kern**. Die Bündel laufen in verschiedene Richtungen, deshalb sind sie im selben Schnitt quer und längs getroffen. Keine Querstreifung, keine randständigen Kerne, keine Verzweigungen: glatte Muskulatur.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Zigarrenförmiger, zentraler Zellkern:** Länglicher Kern mit abgerundeten Enden, mitten in der Zelle und in Faserrichtung ausgerichtet.\n**2 Glatte Muskelzellen, längs:** Einheitlich rosa, spindelförmige Zellen dicht nebeneinander, ohne Querstreifung.\n\n**Hintergrund:** Glatte Muskelzellen sind schlank und spindelförmig, mit einem **mittig gelegenen, zigarrenförmigen Kern**. Das Zytoplasma ist in HE einheitlich rot, **ohne Querstreifung**.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 2, VL 20, S. 74"
     },
     {
       "id": "ds-hb-quer",
       "type": "image",
-      "question": "Glatte Muskulatur quer (Harnblase, HE), starke Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-glatte-muskulatur-quer.jpg",
       "labels": [
         {
@@ -628,13 +649,14 @@
         "Chondrozyt in seiner Knorpelhöhle",
         "Faszikel eines peripheren Nervs"
       ],
-      "explanation": "Im Querschnitt sind glatte Muskelzellen kleine, runde bis polygonale Profile. Nur Zellen, die in Kernhöhe getroffen sind, zeigen einen **zentralen runden Kern**, deshalb wirken die Kerne unregelmäßig verteilt.",
+      "explanation": "**Präparat:** Glatte Muskulatur der Harnblase, quer getroffen (JKU 80, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Pakete aus vielen kleinen, runden bis polygonalen Zellprofilen **unterschiedlicher Größe**. Nur Zellen, die in Kernhöhe getroffen sind, zeigen einen **zentralen, runden Kern**. Die anderen sind an ihren dünnen Enden getroffen und wirken kernlos. Das ist glatte Muskulatur im Querschnitt. Skelettmuskelfasern wären viel dicker und hätten Kerne am Rand.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Zentraler Kern im Zellquerschnitt:** Runder Kern in der Mitte eines kleinen Zellprofils.\n**2 Bündel glatter Muskelzellen:** Paket aus vielen kleinen, unterschiedlich großen Querschnitten, von Bindegewebe umgeben.\n\n**Hintergrund:** Im Querschnitt sind glatte Muskelzellen kleine, runde bis polygonale Profile. Nur Zellen, die in Kernhöhe getroffen sind, zeigen einen **zentralen runden Kern**, deshalb wirken die Kerne unregelmäßig verteilt.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 2, VL 20, S. 74–75"
     },
     {
       "id": "ds-hb-typ",
       "type": "single",
-      "question": "Woran erkennst du im Längsschnitt, dass hier glatte und nicht quergestreifte Muskulatur vorliegt?",
+      "blind": true,
+      "question": "Welche Merkmale zeigt das Muskelgewebe in diesem Längsschnitt?",
       "image": "images/ds-glatte-muskulatur-laengs.jpg",
       "options": [
         {
@@ -654,13 +676,14 @@
           "explain": "Das passt eher zu Bindegewebe oder Knorpel."
         }
       ],
-      "explanation": "In der glatten Muskulatur sind Aktin und Myosin **ohne besonderes Anordnungsprinzip** angeordnet, daher fehlt die Querstreifung. Kern: mittig, zigarrenförmig, hell, mit deutlichem Nukleolus.",
+      "explanation": "**Präparat:** Glatte Muskulatur der Harnblase, längs getroffen (JKU 80, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Rosa Zellen **ohne Querstreifung**. Sie sind schlank und spindelförmig und haben **einen zentralen, länglichen Kern**. Die Bündel laufen in verschiedene Richtungen, deshalb sind sie im selben Schnitt quer und längs getroffen. Keine Querstreifung, keine randständigen Kerne, keine Verzweigungen: glatte Muskulatur.\n\n**Hintergrund:** In der glatten Muskulatur sind Aktin und Myosin **ohne besonderes Anordnungsprinzip** angeordnet, daher fehlt die Querstreifung. Kern: mittig, zigarrenförmig, hell, mit deutlichem Nukleolus.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 59, 74"
     },
     {
       "id": "ds-hb-kern-kontraktion",
       "type": "single",
-      "question": "Wie sieht der Kern einer glatten Muskelzelle im kontrahierten Zustand aus?",
+      "blind": true,
+      "question": "Wie sieht der Kern dieser Zellen im kontrahierten Zustand aus?",
       "image": "images/ds-glatte-muskulatur-laengs.jpg",
       "options": [
         {
@@ -676,13 +699,14 @@
           "explain": "Glatte Muskelzellen sind einkernig."
         }
       ],
-      "explanation": "Laut Skript ist der Kern in kontrahierten glatten Muskelzellen **korkenzieherartig** verformt.",
+      "explanation": "**Präparat:** Glatte Muskulatur der Harnblase, längs getroffen (JKU 80, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Rosa Zellen **ohne Querstreifung**. Sie sind schlank und spindelförmig und haben **einen zentralen, länglichen Kern**. Die Bündel laufen in verschiedene Richtungen, deshalb sind sie im selben Schnitt quer und längs getroffen. Keine Querstreifung, keine randständigen Kerne, keine Verzweigungen: glatte Muskulatur.\n\n**Hintergrund:** Laut Skript ist der Kern in kontrahierten glatten Muskelzellen **korkenzieherartig** verformt.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 74"
     },
     {
       "id": "ds-hb-merkmale",
       "type": "multiple",
-      "question": "Welche Aussagen zur glatten Muskulatur in dieser Blasenwand sind richtig?",
+      "blind": true,
+      "question": "Welche Aussagen zu der Muskulatur in diesem Präparat sind richtig?",
       "image": "images/ds-blase-muskulatur.jpg",
       "options": [
         {
@@ -710,13 +734,14 @@
           "explain": "Aktin der glatten Muskulatur ist ohne Troponin, typisch ist Caldesmon."
         }
       ],
-      "explanation": "Glatte Muskulatur: vegetativ innerviert, langsam, ausdauernd, Zellen 20–200 µm lang, 3–10 µm dick. Dense bodies entsprechen den Z-Linien. Aktin ohne Troponin.",
+      "explanation": "**Präparat:** Harnblase, Muskelwand (JKU 80, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rosa Zellen **ohne Querstreifung**. Sie sind schlank und spindelförmig und haben **einen zentralen, länglichen Kern**. Die Bündel laufen in verschiedene Richtungen, deshalb sind sie im selben Schnitt quer und längs getroffen. Keine Querstreifung, keine randständigen Kerne, keine Verzweigungen: glatte Muskulatur.\n\n**Hintergrund:** Glatte Muskulatur: vegetativ innerviert, langsam, ausdauernd, Zellen 20–200 µm lang, 3–10 µm dick. Dense bodies entsprechen den Z-Linien. Aktin ohne Troponin.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 74, 76–77"
     },
     {
       "id": "ds-hb-vorkommen",
       "type": "multiple",
-      "question": "Wo kommt glatte Muskulatur wie in dieser Harnblase außerdem vor?",
+      "blind": true,
+      "question": "Wo kommt das hier gezeigte Muskelgewebe außerdem vor?",
       "image": "images/ds-blase-uebersicht.jpg",
       "options": [
         {
@@ -744,12 +769,13 @@
           "explain": "Die äußeren Augenmuskeln sind Skelettmuskulatur."
         }
       ],
-      "explanation": "Glatte Muskulatur: Magen-Darm-Trakt, Atemwege, Gefäße, Harnwege, Geschlechtsorgane, innere Augenmuskulatur.",
+      "explanation": "**Präparat:** Harnblase (JKU 80, HE), Übersicht.\n\n**Woran du es erkennst:** Eine stark gefaltete Schleimhaut mit dickem Urothel, darunter eine sehr dicke Wand aus **Bündeln glatter Muskulatur**, die kreuz und quer verlaufen und durch lockeres Bindegewebe getrennt sind. Urothel plus dicke, geflechtartige glatte Muskelwand: Harnblase. Der Ureter hat das gleiche Epithel, ist aber ein kleines Rohr mit sternförmigem Lumen.\n\n**Hintergrund:** Glatte Muskulatur: Magen-Darm-Trakt, Atemwege, Gefäße, Harnwege, Geschlechtsorgane, innere Augenmuskulatur.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 58"
     },
     {
       "id": "ds-hb-vergleich",
       "type": "matching",
+      "blind": true,
       "question": "Ordne den drei Muskelgeweben (Präparate Skelettmuskel, Herz, Harnblase) die Kernlage zu.",
       "image": "images/ds-glatte-muskulatur-quer.jpg",
       "pairs": [
@@ -769,7 +795,7 @@
       "distractors": [
         "Kein Kern"
       ],
-      "explanation": "Die Kernlage ist das schnellste Unterscheidungsmerkmal der drei Muskelgewebe im Präparat.",
+      "explanation": "**Präparat:** Glatte Muskulatur der Harnblase, quer getroffen (JKU 80, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Pakete aus vielen kleinen, runden bis polygonalen Zellprofilen **unterschiedlicher Größe**. Nur Zellen, die in Kernhöhe getroffen sind, zeigen einen **zentralen, runden Kern**. Die anderen sind an ihren dünnen Enden getroffen und wirken kernlos. Das ist glatte Muskulatur im Querschnitt. Skelettmuskelfasern wären viel dicker und hätten Kerne am Rand.\n\n**Hintergrund:** Die Kernlage ist das schnellste Unterscheidungsmerkmal der drei Muskelgewebe im Präparat.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 58"
     }
   ]
