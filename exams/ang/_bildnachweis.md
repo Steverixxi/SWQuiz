@@ -27,6 +27,7 @@ Hinweis zu den Lizenzen: Abbildungen unter CC BY und CC BY-SA dürfen bearbeitet
 | `ext-coracobrachialis.jpg` | [Coracobrachialis muscle01.png](https://commons.wikimedia.org/wiki/File:Coracobrachialis_muscle01.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-deltoideus-dorsal.jpg` | [Deltoid muscle back.png](https://commons.wikimedia.org/wiki/File:Deltoid_muscle_back.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-deltoideus.jpg` | [Deltoid muscle frontal.png](https://commons.wikimedia.org/wiki/File:Deltoid_muscle_frontal.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
+| `ext-diaphragma.jpg` | [Diaphragma.png](https://commons.wikimedia.org/wiki/File:Diaphragma.png) | Henry Vandyke Carter (Gray 1918), deutsche Beschriftung laut Dateiseite auf Wikimedia Commons | gemeinfrei | unverändert |
 | `ext-humerus-distal.jpg` | [Gray207.png](https://commons.wikimedia.org/wiki/File:Gray207.png) | Henry Vandyke Carter, in: Henry Gray, Anatomy of the Human Body (1918) | gemeinfrei | zugeschnitten, Beschriftung entfernt, neu nummeriert |
 | `ext-humerus-proximal.jpg` | [Gray207.png](https://commons.wikimedia.org/wiki/File:Gray207.png) | Henry Vandyke Carter, in: Henry Gray, Anatomy of the Human Body (1918) | gemeinfrei | zugeschnitten, Beschriftung entfernt, neu nummeriert |
 | `ext-iliocostalis.jpg` | [Iliostalis.png](https://commons.wikimedia.org/wiki/File:Iliostalis.png) | Henry Vandyke Carter (Gray 1918), Hervorhebung von Uwe Gille | gemeinfrei | zugeschnitten |
@@ -45,10 +46,12 @@ Hinweis zu den Lizenzen: Abbildungen unter CC BY und CC BY-SA dürfen bearbeitet
 | `ext-obliquus-capitis-inferior.jpg` | [Obliquus capitis inferior muscle back.png](https://commons.wikimedia.org/wiki/File:Obliquus_capitis_inferior_muscle_back.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-obliquus-capitis-superior.jpg` | [Obliquus capitis superior muscle01.png](https://commons.wikimedia.org/wiki/File:Obliquus_capitis_superior_muscle01.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-obliquus-externus.jpg` | [Grays Anatomy Muscle oblique externe.png](https://commons.wikimedia.org/wiki/File:Grays_Anatomy_Muscle_oblique_externe.png) | Henry Vandyke Carter (Gray 1918) | CC0 | zugeschnitten |
+| `ext-obliquus-internus.jpg` | [Gray395.png](https://commons.wikimedia.org/wiki/File:Gray395.png) | Henry Vandyke Carter (Gray 1918) | gemeinfrei | vergrößert |
 | `ext-pectoralis-major.jpg` | [Pectoralis major.png](https://commons.wikimedia.org/wiki/File:Pectoralis_major.png) | Urheber laut Dateiseite auf Wikimedia Commons | CC BY-SA 3.0 | zugeschnitten, Beschriftung entfernt |
 | `ext-pectoralis-minor.jpg` | [Pectoralis minor muscle frontal.png](https://commons.wikimedia.org/wiki/File:Pectoralis_minor_muscle_frontal.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-platysma.jpg` | [Platysma.png](https://commons.wikimedia.org/wiki/File:Platysma.png) | Henry Vandyke Carter (Gray 1918), Hervorhebung von Uwe Gille | gemeinfrei | zugeschnitten |
 | `ext-psoas-major.jpg` | [Psoas major muscle01.png](https://commons.wikimedia.org/wiki/File:Psoas_major_muscle01.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten, Hintergrund aufgehellt |
+| `ext-pyramidalis.jpg` | [PyramidalisMuscle.jpg](https://commons.wikimedia.org/wiki/File:PyramidalisMuscle.jpg) | Leo Testut, Traité d’anatomie humaine | gemeinfrei | unverändert |
 | `ext-quadratus-lumborum.jpg` | [Quadratuslumborum.png](https://commons.wikimedia.org/wiki/File:Quadratuslumborum.png) | Henry Vandyke Carter (Gray 1918), Hervorhebung von Uwe Gille | gemeinfrei | zugeschnitten |
 | `ext-rectus-abdominis.jpg` | [Rectus abdominis.png](https://commons.wikimedia.org/wiki/File:Rectus_abdominis.png) | Urheber laut Dateiseite auf Wikimedia Commons | CC BY-SA 3.0 | zugeschnitten, Beschriftung entfernt |
 | `ext-rectus-capitis-anterior.jpg` | [Rectus capitis anterior muscle01.png](https://commons.wikimedia.org/wiki/File:Rectus_capitis_anterior_muscle01.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
@@ -57,6 +60,7 @@ Hinweis zu den Lizenzen: Abbildungen unter CC BY und CC BY-SA dürfen bearbeitet
 | `ext-rectus-capitis-posterior-minor.jpg` | [Rectus capitis posterior minor muscle back.png](https://commons.wikimedia.org/wiki/File:Rectus_capitis_posterior_minor_muscle_back.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-rhomboideus-major.jpg` | [Rhomboid major muscle back.png](https://commons.wikimedia.org/wiki/File:Rhomboid_major_muscle_back.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-rhomboideus-minor.jpg` | [Rhomboid minor muscle back.png](https://commons.wikimedia.org/wiki/File:Rhomboid_minor_muscle_back.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
+| `ext-rotatores.jpg` | [Rotatores.png](https://commons.wikimedia.org/wiki/File:Rotatores.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-scalenus-anterior.jpg` | [Scalenus anterior01.png](https://commons.wikimedia.org/wiki/File:Scalenus_anterior01.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-scalenus-medius.jpg` | [Scalenus medius muscle01.png](https://commons.wikimedia.org/wiki/File:Scalenus_medius_muscle01.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |
 | `ext-scalenus-posterior.jpg` | [Scalenus posterior01.png](https://commons.wikimedia.org/wiki/File:Scalenus_posterior01.png) | Anatomography | CC BY-SA 2.1 JP | zugeschnitten |

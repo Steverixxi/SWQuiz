@@ -3223,6 +3223,168 @@
    "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
   },
   {
+   "id": "mb-rotatores-wer",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Muskeln sind hier rot hervorgehoben?",
+   "options": [
+    {
+     "text": "Mm. rotatores breves et longi thoracis",
+     "correct": true
+    },
+    {
+     "text": "M. multifidus"
+    },
+    {
+     "text": "M. semispinalis thoracis"
+    },
+    {
+     "text": "M. semispinalis cervicis"
+    }
+   ],
+   "image": "images/ext-rotatores.jpg",
+   "explanation": "Mm. rotatores breves et longi thoracis. Ursprung: Proc. transversus in der BWS; Ansatz: Proc. spinosus des nächsten (brevis) bzw. übernächsten (longus) kranialen Wirbels. Achte auf die kurzen, schrägen Muskelzüge, die nur ein bis zwei Segmente überspringen. Die Darstellung zeigt sie entlang der ganzen Wirbelsäule, das Skript beschreibt sie für die BWS.",
+   "source": "Skript ANG 2 – Rumpf, Folie 44. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rotatores-verlauf",
+   "type": "single",
+   "question": "Ansicht von dorsal: Von wo nach wo ziehen die rot hervorgehobenen Muskeln?",
+   "options": [
+    {
+     "text": "Ursprung: Proc. transversus in der BWS; Ansatz: Proc. spinosus des nächsten (brevis) bzw. übernächsten (longus) kranialen Wirbels",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Procc. transversi (vom Os sacrum bis C 2); Ansatz: Proc. spinosus des 3. bis 5. nächsthöheren Wirbels"
+    },
+    {
+     "text": "Ursprung: Procc. transversi der unteren BW; Ansatz: Procc. spinosi der unteren HW und oberen BW"
+    },
+    {
+     "text": "Ursprung: Procc. transversi der oberen BW; Ansatz: Procc. spinosi der HW"
+    }
+   ],
+   "image": "images/ext-rotatores.jpg",
+   "explanation": "Dargestellt sind die Mm. rotatores breves et longi thoracis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 44. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rotatores-nerv",
+   "type": "single",
+   "question": "Ansicht von dorsal: Wodurch werden die rot hervorgehobenen Muskeln innerviert?",
+   "options": [
+    {
+     "text": "Rr. dorsales nervorum spinalium",
+     "correct": true
+    },
+    {
+     "text": "R. dorsalis nervi spinalis C 1 (N. suboccipitalis)"
+    },
+    {
+     "text": "Rr. ventrales nervorum spinalium (C 3 bis C 8)"
+    },
+    {
+     "text": "Äste aus dem Plexus cervicalis"
+    }
+   ],
+   "image": "images/ext-rotatores.jpg",
+   "explanation": "Dargestellt sind die Mm. rotatores breves et longi thoracis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 44. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-rotatores-funktion",
+   "type": "single",
+   "question": "Ansicht von dorsal: Welche Funktion haben die rot hervorgehobenen Muskeln?",
+   "options": [
+    {
+     "text": "Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente",
+     "correct": true
+    },
+    {
+     "text": "Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule"
+    },
+    {
+     "text": "Dorsalextension, Lateralflexion und Rotation"
+    },
+    {
+     "text": "Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption"
+    }
+   ],
+   "image": "images/ext-rotatores.jpg",
+   "explanation": "Dargestellt sind die Mm. rotatores breves et longi thoracis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 44. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pyramidalis-wer",
+   "type": "single",
+   "question": "Kaudale Bauchwand mit Becken (gelb): Welcher kleine, dreieckige Muskel ist mit der Nummer 4 bezeichnet?",
+   "options": [
+    {
+     "text": "M. pyramidalis",
+     "correct": true
+    },
+    {
+     "text": "M. rectus abdominis",
+     "explain": "Das ist der lange, breite Muskel mit der Nummer 7."
+    },
+    {
+     "text": "M. obliquus internus abdominis"
+    },
+    {
+     "text": "M. psoas major"
+    }
+   ],
+   "image": "images/ext-pyramidalis.jpg",
+   "explanation": "M. pyramidalis. Ursprung: Symphysis pubica; Ansatz: Linea alba. Er spannt die Linea alba.",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Leo Testut, Traité d’anatomie humaine, gemeinfrei (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pyramidalis-verlauf",
+   "type": "single",
+   "question": "Kaudale Bauchwand mit Becken (gelb): Von wo nach wo zieht der kleine, dreieckige Muskel mit der Nummer 4?",
+   "options": [
+    {
+     "text": "Ursprung: Symphysis pubica; Ansatz: Linea alba",
+     "correct": true
+    },
+    {
+     "text": "Ursprung: Labium internum der Crista iliaca; Ansatz: Costa XII, Procc. costales von L 1 bis L 4"
+    },
+    {
+     "text": "Ursprung: Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea; Ansatz: Symphysis pubica, Tuberculum pubicum"
+    },
+    {
+     "text": "Ursprung: Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4; Ansatz: Trochanter minor des Femur"
+    }
+   ],
+   "image": "images/ext-pyramidalis.jpg",
+   "explanation": "Dargestellt ist der M. pyramidalis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Leo Testut, Traité d’anatomie humaine, gemeinfrei (Wikimedia Commons)"
+  },
+  {
+   "id": "mb-pyramidalis-funktion",
+   "type": "single",
+   "question": "Kaudale Bauchwand mit Becken (gelb): Welche Funktion hat der kleine, dreieckige Muskel mit der Nummer 4?",
+   "options": [
+    {
+     "text": "spannt die Linea alba",
+     "correct": true
+    },
+    {
+     "text": "Seitneigung des Rumpfes (einseitig), Extension und Stabilisierung der LWS"
+    },
+    {
+     "text": "Beugung des Rumpfes"
+    },
+    {
+     "text": "Flexion und Rotation in der Art. coxae, Seitneigung und Beugung der LWS"
+    }
+   ],
+   "image": "images/ext-pyramidalis.jpg",
+   "explanation": "Dargestellt ist der M. pyramidalis.",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Leo Testut, Traité d’anatomie humaine, gemeinfrei (Wikimedia Commons)"
+  },
+  {
    "id": "mb-trapezius-wer",
    "type": "single",
    "question": "Ansicht von dorsal: Welcher Muskel ist hier in drei Farben (orange, rot, violett) dargestellt?",
