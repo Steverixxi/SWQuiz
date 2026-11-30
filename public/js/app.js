@@ -38,18 +38,26 @@ function renderSidebar() {
   nav.append(item('#/', 'house', 'Übersicht'));
   nav.append(item('#/study/all', 'layer-group', 'Alles Fällige', d.totals.openToday));
 
+  // One "Prüfungen" header for all exams. An exam with several topic folders gets a
+  // small group label; archived topics go under a separate "Archiv" header.
   const groups = new Map();
+  const archived = [];
   for (const e of d.exams) {
-    const key = e.archived ? 'Archiv' : e.exam;
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(e);
+    if (e.archived) { archived.push(e); continue; }
+    if (!groups.has(e.exam)) groups.set(e.exam, []);
+    groups.get(e.exam).push(e);
   }
+  const examItem = (e, label) =>
+    item(`#/exam/${e.id}`, 'book-open', label, e.openToday, { sub: dayText(e.daysLeft), prefix: `#/exam/${e.id}` });
+  if (groups.size) nav.append(h('div', { class: 'nav-section' }, 'Prüfungen'));
   for (const [name, list] of groups) {
-    const single = list.length === 1 && list[0].topic === name;
-    nav.append(h('div', { class: 'nav-section' }, single ? 'Prüfungen' : name));
-    for (const e of list) {
-      nav.append(item(`#/exam/${e.id}`, 'book-open', e.topic, e.openToday, { sub: dayText(e.daysLeft), prefix: `#/exam/${e.id}` }));
-    }
+    if (list.length === 1) { nav.append(examItem(list[0], list[0].topic === name ? name : `${name}: ${list[0].topic}`)); continue; }
+    nav.append(h('div', { class: 'nav-group' }, name));
+    for (const e of list) nav.append(examItem(e, e.topic));
+  }
+  if (archived.length) {
+    nav.append(h('div', { class: 'nav-section' }, 'Archiv'));
+    for (const e of archived) nav.append(examItem(e, e.topic === e.exam ? e.exam : `${e.exam}: ${e.topic}`));
   }
   if (!d.exams.length) nav.append(h('div', { class: 'nav-section' }, 'Noch keine Prüfungen'));
 
