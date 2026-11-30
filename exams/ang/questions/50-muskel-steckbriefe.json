@@ -58,7 +58,9 @@
    "type": "flashcard",
    "front": "**Mm. rotatores breves et longi thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Proc. transversus in der BWS\n**Ansatz:** Proc. spinosus des nächsten (brevis) bzw. übernächsten (longus) kranialen Wirbels\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Rotation, Stabilisierung der Bewegungssegmente",
-   "source": "Skript ANG 2 – Rumpf, Folie 44"
+   "imageOnBack": true,
+   "image": "images/ext-rotatores.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 44. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-multifidus-steckbrief",
@@ -2516,7 +2518,9 @@
    "type": "flashcard",
    "front": "**Diaphragma**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Pars sternalis: Rückseite des Proc. xiphoideus, Vagina musculi recti abdominis. Pars costalis: Innenseite des Arcus costalis und Costae XI bis XII. Pars lumbalis: L 1 bis L 3 und Ligg. arcuata\n**Ansatz:** Centrum tendineum\n**Innervation:** N. phrenicus\n**Funktion:** Inspiration (wichtigster Atemmuskel), Widerlager für die Bauchmuskeln bei der Bauchpresse",
-   "source": "Skript ANG 2 – Rumpf, Folie 82"
+   "imageOnBack": true,
+   "image": "images/ext-diaphragma.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 82. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-obliquus-externus-steckbrief",
@@ -2634,7 +2638,9 @@
    "type": "flashcard",
    "front": "**M. obliquus internus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Fascia thoracolumbalis, Linea intermedia der Crista iliaca, Lig. inguinale\n**Ansatz:** Unterrand der Costae IX bis XII, über vorderes und hinteres Blatt der Vagina musculi recti abdominis an der Linea alba\n**Innervation:** kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis)\n**Funktion:** Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung und Neigung des Rumpfes nach ipsilateral",
-   "source": "Skript ANG 2 – Rumpf, Folie 86"
+   "imageOnBack": true,
+   "image": "images/ext-obliquus-internus.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 86. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-transversus-abdominis-steckbrief",
@@ -2812,7 +2818,9 @@
    "type": "flashcard",
    "front": "**M. pyramidalis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Symphysis pubica\n**Ansatz:** Linea alba\n**Innervation:** kaudale Nn. intercostales\n**Funktion:** spannt die Linea alba",
-   "source": "Skript ANG 2 – Rumpf, Folie 87"
+   "imageOnBack": true,
+   "image": "images/ext-pyramidalis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Leo Testut, Traité d’anatomie humaine, gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-quadratus-lumborum-steckbrief",
