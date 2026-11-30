@@ -31,7 +31,10 @@
       ],
       "distractors": [
         "Hinterwurzelganglion",
-        "Peripherer Nerv"
+        "Peripherer Nerv",
+        "Kleinhirnrinde",
+        "Lumen eines Blutgefäßes",
+        "Epineurium"
       ],
       "explanation": "Im Rückenmark liegt die **graue Substanz** innen (Schmetterlingsform, Perikarya der Neurone). Außen liegt die **weiße Substanz** aus myelinisierten Nervenfasern, die zu Tractus gebündelt sind. Die Klüver-Barrera-Färbung färbt Myelin kräftig blau, deshalb ist die weiße Substanz dunkler blau. In der Mitte liegt der Zentralkanal.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 112, 118, 128"
@@ -67,7 +70,11 @@
       ],
       "distractors": [
         "Ependymzelle",
-        "Schwann-Zelle"
+        "Schwann-Zelle",
+        "Pseudounipolares Neuron",
+        "Satellitenzelle",
+        "Purkinje-Zelle",
+        "Weiße Substanz mit quer getroffenen Axonen"
       ],
       "explanation": "Die großen, eckigen Zellen sind **multipolare Neurone**. Ihr Soma enthält viel raues ER (Nissl-Schollen) und ist daher kräftig angefärbt. Davon gehen mehrere Fortsätze aus. Dazwischen liegt das **Neuropil** aus Fortsätzen und Gliazellen mit kleinen Kernen.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 113–114, 118–119"
@@ -101,6 +108,7 @@
     {
       "id": "ds-rm-nissl",
       "type": "single",
+      "blind": true,
       "question": "Was sind die dunkel gefärbten Schollen im Zytoplasma der Neurone in diesem Präparat?",
       "image": "images/ds-rm-neurone.jpg",
       "options": [
@@ -179,7 +187,11 @@
       ],
       "distractors": [
         "Mehrschichtiges Plattenepithel",
-        "Endothel"
+        "Endothel",
+        "Urothel",
+        "Mesothel",
+        "Lumen eines Blutgefäßes",
+        "Weiße Substanz"
       ],
       "explanation": "Der Zentralkanal ist ein Liquorraum. Er wird von **Ependymzellen** in einer einlagigen Schicht ausgekleidet. Ependymzellen tragen Kinozilien und Mikrovilli und sind über Nexus, Desmosomen und Zonula adhaerens verbunden.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 124"
@@ -217,6 +229,7 @@
     {
       "id": "ds-rm-weisse-substanz",
       "type": "single",
+      "blind": true,
       "question": "Weiße Substanz des Rückenmarks (Klüver-Barrera), stark vergrößert: Was sind die vielen kleinen, blau umrandeten Ringe?",
       "image": "images/ds-rm-weisse-substanz.jpg",
       "options": [

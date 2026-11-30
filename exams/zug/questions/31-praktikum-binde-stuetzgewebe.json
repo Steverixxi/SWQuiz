@@ -71,7 +71,11 @@
       ],
       "distractors": [
         "Elastische Fasern",
-        "Glatte Muskelzelle"
+        "Glatte Muskelzelle",
+        "Chondrozyt in seiner Knorpelhöhle",
+        "Randständiger Kern einer Skelettmuskelfaser",
+        "Skelettmuskelfaser",
+        "Nervenfaserbündel"
       ],
       "explanation": "Zwischen den parallelen Kollagenfaserbündeln liegen nur einzelne, abgeflachte **Fibrozyten**. Blutgefäße ziehen in schmalen Septen aus **lockerem Bindegewebe** durch die Sehne, das Lumen ist von flachem Endothel ausgekleidet.",
       "source": "Digitaler Schnitt Sehnengewebe (HE); VL-Skript ZUG Teil 1, S. 168, 173–174"
@@ -227,7 +231,11 @@
       ],
       "distractors": [
         "Skelettmuskulatur",
-        "Elastischer Knorpel"
+        "Elastischer Knorpel",
+        "Faserknorpel",
+        "Lamellenknochen",
+        "Brunner-Drüsen",
+        "Schilddrüsenfollikel"
       ],
       "explanation": "Im Längsschnitt sieht man die Knorpelspangen als lange, kräftig basophile Platten aus **hyalinem Knorpel**. Außen liegt die Adventitia mit Fettgewebe, innen die Schleimhaut mit Drüsen und dem Epithel zum Lumen.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 100, 183"
@@ -275,7 +283,11 @@
       ],
       "distractors": [
         "Faserknorpel",
-        "Osteon"
+        "Osteon",
+        "Elastischer Knorpel",
+        "Periost",
+        "Plurivakuoläres Fettgewebe",
+        "Brunner-Drüsen"
       ],
       "explanation": "Der hyaline Knorpel ist von **Perichondrium** bedeckt: eine schmale, faserreiche Schicht mit abgeflachten Zellen am Knorpelrand. Der Knorpel selbst ist gefäßfrei, Gefäße liegen erst im umgebenden Bindegewebe.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 100, 180, 183"
@@ -311,7 +323,11 @@
       ],
       "distractors": [
         "Kollagenfaserbündel",
-        "Osteozyt"
+        "Osteozyt",
+        "Säulenknorpel der Wachstumszone",
+        "Havers-Kanal",
+        "Univakuoläre Fettzelle",
+        "Elastische Fasernetze"
       ],
       "explanation": "Ein sich teilender Chondroblast bildet eine **isogene Gruppe** aus Chondrozyten (Chondron). Chondron und territorialer Matrixsaum bilden zusammen ein Territorium, dazwischen liegen die Interterritorien. Die Kollagenfasern sind im LM nicht sichtbar.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 181–182"
@@ -389,6 +405,7 @@
     {
       "id": "ds-tl-basophilie",
       "type": "single",
+      "blind": true,
       "question": "Warum ist die Matrix direkt um die Chondrozyten (Knorpelkapsel) besonders basophil?",
       "image": "images/ds-hyaliner-knorpel.jpg",
       "options": [
@@ -510,7 +527,11 @@
       ],
       "distractors": [
         "Mehrschichtiges Plattenepithel",
-        "Hyaliner Knorpel"
+        "Hyaliner Knorpel",
+        "Urothel",
+        "Einschichtig isoprismatisches Epithel",
+        "Brunner-Drüsen",
+        "Straffes geflechtartiges Bindegewebe"
       ],
       "explanation": "Die Trachea ist von einschichtig mehrreihigem Flimmerepithel ausgekleidet. Darunter liegt lockeres Bindegewebe, tiefer gemischt seromuköse Atemwegsdrüsen.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 95, 100"
@@ -616,7 +637,11 @@
       ],
       "distractors": [
         "Hyaliner Knorpel",
-        "Skelettmuskulatur"
+        "Skelettmuskulatur",
+        "Faserknorpel",
+        "Lamellenknochen",
+        "Schilddrüsenfollikel",
+        "Unverhorntes Plattenepithel"
       ],
       "explanation": "In der Mitte liegt die Knorpelplatte mit großen Chondrozyten. Beidseits folgen Bindegewebe der Dermis und die verhornende Epidermis. In der Dermis liegen Gefäße und quer getroffene Haarfollikel. Der Knorpel selbst ist (fast) gefäßfrei.",
       "source": "Digitaler Schnitt Elastischer Knorpel (Elastika); VL-Skript ZUG Teil 1, S. 180, 184"
@@ -652,7 +677,11 @@
       ],
       "distractors": [
         "Isogene Gruppe mit vielen Zellen",
-        "Kollagenfasern Typ I in Bündeln"
+        "Kollagenfasern Typ I in Bündeln",
+        "Osteozyt in seiner Lakune",
+        "Periost",
+        "Univakuoläre Fettzelle",
+        "Homogene Matrix ohne sichtbare Fasern (hyaliner Knorpel)"
       ],
       "explanation": "Elastischer Knorpel hat **auffallend große Chondrozyten**, die einzeln oder in kleinen Chondronen liegen. In den Interterritorien liegen dichte **elastische Netze**, die die Elastikafärbung dunkel darstellt. Der Knorpel ist von **Perichondrium** umgeben.",
       "source": "Digitaler Schnitt Elastischer Knorpel (Elastika); VL-Skript ZUG Teil 1, S. 183–184"
@@ -882,7 +911,11 @@
       ],
       "distractors": [
         "Perichondrium",
-        "Isogene Gruppe mit vielen Zellen"
+        "Isogene Gruppe mit vielen Zellen",
+        "Osteozyt in seiner Lakune",
+        "Elastische Fasernetze",
+        "Säulenknorpel der Wachstumszone",
+        "Glatte Muskelzellen"
       ],
       "explanation": "Im Faserknorpel liegen die Chondrozyten **einzeln oder in Chondronen mit wenigen Zellen**, oft in Längsausrichtung zwischen den Kollagenbündeln. Ein Perichondrium fehlt.",
       "source": "Digitaler Schnitt Faserknorpel (Azan); VL-Skript ZUG Teil 1, S. 184"
@@ -1010,7 +1043,10 @@
       ],
       "distractors": [
         "Lamellenknochen mit Osteonen",
-        "Faserknorpel"
+        "Faserknorpel",
+        "Elastischer Knorpel",
+        "Glatte Muskulatur",
+        "Herzmuskulatur"
       ],
       "explanation": "Beim Fötus sind die meisten Skelettelemente zunächst **knorpelig** angelegt (blau). Im Schaft des Röhrenknochens hat die chondrale Ossifikation schon begonnen: dort liegen Knochenbälkchen und Knochenmark.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 180, 198–199"
@@ -1064,7 +1100,11 @@
       ],
       "distractors": [
         "Linea epiphysealis",
-        "Osteon"
+        "Osteon",
+        "Faserknorpel",
+        "Glatte Muskulatur",
+        "Havers-Kanal",
+        "Elastischer Knorpel"
       ],
       "explanation": "Die Epiphyse ist noch hyaliner Knorpel, vereinzelt mit gefäßführenden Knorpelkanälen. In der Diaphyse wurde der Knorpel abgebaut und durch Knochenbälkchen ersetzt, dazwischen liegt rotes Knochenmark. Außen umgibt die **perichondrale Knochenmanschette** den Schaft.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 182, 198"
@@ -1124,7 +1164,11 @@
       ],
       "distractors": [
         "Osteon",
-        "Perichondrium (Stratum fibrosum)"
+        "Perichondrium (Stratum fibrosum)",
+        "Havers-Kanal",
+        "Linea epiphysealis",
+        "Faserknorpel",
+        "Volkmann-Kanal"
       ],
       "explanation": "Von der Epiphyse zur Diaphyse: **Reservezone** (einzelne Chondrozyten im hyalinen Knorpel), **Proliferationszone** (abgeflachte Zellen in Säulen), **Hypertrophiezone** (blasig aufgetriebene Zellen), Resorptionszone und **Ossifikationszone** mit Knochenbälkchen und Markraum.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 198–199"
@@ -1162,7 +1206,10 @@
       ],
       "distractors": [
         "Isogene Gruppe des Gelenkknorpels",
-        "Faserknorpel"
+        "Faserknorpel",
+        "Elastischer Knorpel",
+        "Lamellenknochen mit Osteonen",
+        "Univakuoläres Fettgewebe"
       ],
       "explanation": "Im **Säulenknorpel** teilen sich die Chondroblasten hauptsächlich in der Längsachse, daher liegen die abgeflachten Zellen in Säulen. Im **Blasenknorpel** werden die Zellen groß und blasig. Danach verkalken die Knorpelwände, die Chondrozyten sterben, Gefäße und Osteoblasten wachsen ein.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 199"

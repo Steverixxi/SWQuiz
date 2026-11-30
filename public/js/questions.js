@@ -12,7 +12,60 @@ const LETTERS = 'ABCDEFGHIJKLMNOP';
 export function renderQuestion(q, ctx = {}) {
   const r = RENDERERS[q.type];
   if (!r) return { el: h('div', { class: 'notice' }, `Unbekannter Fragetyp: ${q.type}`), check: () => ({ correct: null }) };
-  return r(q, { shuffle: ctx.shuffle !== false && q.shuffle !== false });
+  const res = r(q, { shuffle: ctx.shuffle !== false && q.shuffle !== false });
+  // Bildbezogene Färbe-Erklärung bei Erkennungsfragen erst nach dem Prüfen zeigen
+  const check = res.check;
+  res.check = () => {
+    const out = check();
+    res.el.querySelectorAll('.stain-panel').forEach((p) => p.classList.remove('locked', 'note-locked'));
+    return out;
+  };
+  return res;
+}
+
+// ---------- stain info for histology slides ----------
+
+function stainInfo(q) {
+  const s = q.stain;
+  // Vor dem Prüfen verrät die Färbe-Info die Lösung: bei Erkennungsfragen (blind) bleibt alles zu,
+  // sonst nur die bildbezogene Erklärung. renderQuestion() öffnet beides nach dem Prüfen.
+  const lock = q.blind ? ' locked' : s.note ? ' note-locked' : '';
+  const panel = h('div', { class: `stain-panel${lock}`, hidden: true },
+    h('div', { class: 'stain-head' },
+      h('span', { class: 'stain-title' }, s.name), h('span', { class: 'stain-title-locked' }, 'Färbung'),
+      h('button', { class: 'stain-close', type: 'button', 'aria-label': 'Schließen' }, icon('xmark'))),
+    h('div', { class: 'stain-body' },
+      s.text ? rich('p', s.text) : null,
+      s.note ? h('div', { class: 'stain-note' }, h('div', { class: 'stain-sub' }, 'In diesem Bild'), rich('p', s.note)) : null),
+    h('p', { class: 'stain-hint stain-hint-all' }, 'Die Erklärung zur Färbung erscheint nach dem Prüfen, damit sie die Lösung nicht verrät.'),
+    h('p', { class: 'stain-hint stain-hint-note' }, 'Warum die Strukturen in diesem Bild so gefärbt sind, erscheint nach dem Prüfen.'));
+  const btn = h('button', { class: 'stain-btn', type: 'button', title: 'Färbung', 'aria-label': 'Färbung erklären' }, icon('circle-info'));
+  // Das Bild schneidet Überstehendes ab (overflow), deshalb liegt das Feld fest im Fenster unter dem Symbol.
+  const place = () => {
+    if (!window.matchMedia('(min-width: 641px)').matches) { panel.style.cssText = ''; return; }
+    const r = btn.getBoundingClientRect();
+    const top = r.bottom + 8;
+    panel.style.left = `${Math.max(8, Math.min(r.left, window.innerWidth - 436))}px`;
+    panel.style.top = `${top}px`;
+    panel.style.maxHeight = `${Math.max(140, window.innerHeight - top - 100)}px`;
+  };
+  const outside = (e) => { if (!panel.contains(e.target)) close(); };
+  const close = () => {
+    panel.hidden = true; btn.classList.remove('open');
+    document.removeEventListener('click', outside);
+    window.removeEventListener('scroll', outside, true);
+    window.removeEventListener('resize', close);
+  };
+  const open = () => {
+    place(); panel.hidden = false; btn.classList.add('open');
+    document.addEventListener('click', outside);
+    window.addEventListener('scroll', outside, true);
+    window.addEventListener('resize', close);
+  };
+  btn.addEventListener('click', (e) => { e.stopPropagation(); if (panel.hidden) open(); else close(); });
+  panel.addEventListener('click', (e) => e.stopPropagation());
+  panel.querySelector('.stain-close').addEventListener('click', close);
+  return [btn, panel];
 }
 
 // ---------- image with optional numbered pins and arrows ----------
@@ -58,6 +111,7 @@ function imageBlock(q, labels = []) {
     }
   }
   wrap.append(h('span', { class: 'zoom-hint' }, icon('magnifying-glass-plus')));
+  if (q.stain) wrap.append(...stainInfo(q));
   wrap.addEventListener('click', () => lightboxWithPins(wrap));
   return { el: wrap, pins };
 }
@@ -66,6 +120,7 @@ function lightboxWithPins(wrap) {
   const el = document.getElementById('lightbox');
   el.innerHTML = '';
   const clone = wrap.cloneNode(true);
+  clone.querySelectorAll('.stain-btn, .stain-panel').forEach((n) => n.remove());
   const ar = wrap.style.getPropertyValue('--ar') || '100';
   clone.style.cssText = `--ar:${ar};max-width:min(96vw,1600px,calc(92vh * ${ar}));width:100%;margin:0;cursor:zoom-out;box-shadow:none;background:transparent`;
   el.append(clone);

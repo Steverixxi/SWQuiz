@@ -4,10 +4,11 @@
 // exams/<folder>/questions/*.json   question files
 // exams/<folder>/notes/*.md         optional study notes
 // exams/<folder>/images/...         images referenced by questions
+// exams/<folder>/stains.json        optional: stain info per histology image
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { validateMeta, validateQuestion, normalizeQuestionFile } from '../core/validate.js';
+import { validateMeta, validateQuestion, validateStains, normalizeQuestionFile } from '../core/validate.js';
 
 function readJson(file) {
   const raw = fs.readFileSync(file, 'utf8');
@@ -49,6 +50,25 @@ export function loadExamFolder(dir) {
   const questions = [];
   const ids = new Set();
   const hasFile = (p) => fs.existsSync(path.join(dir, p));
+
+  // Färbe-Infos: { stains: { key: { name, text } }, images: { "images/x.jpg": { stain, note } } }
+  let stains = { stains: {}, images: {} };
+  const stainsFile = path.join(dir, 'stains.json');
+  if (fs.existsSync(stainsFile)) {
+    try {
+      const parsed = readJson(stainsFile);
+      const errs = validateStains(parsed, `${id}/stains.json`, { hasFile });
+      errors.push(...errs);
+      if (!errs.length) stains = { stains: parsed.stains ?? {}, images: parsed.images ?? {} };
+    } catch (e) {
+      errors.push(e.message);
+    }
+  }
+  const stainFor = (image) => {
+    const entry = image ? stains.images[image] : null;
+    const stain = entry ? stains.stains[entry.stain] : null;
+    return stain ? { name: stain.name, text: stain.text ?? null, note: entry.note ?? null } : null;
+  };
   for (const file of listFiles(path.join(dir, 'questions'), '.json')) {
     const where = `${id}/${rel(file)}`;
     let parsed;
@@ -71,6 +91,7 @@ export function loadExamFolder(dir) {
         ...q,
         chapter: q.chapter ?? parsed.chapter ?? null,
         source: q.source ?? parsed.source ?? null,
+        stain: stainFor(q.image),
         file: rel(file),
         cardId: `${id}/${q.id}`,
         examId: id,

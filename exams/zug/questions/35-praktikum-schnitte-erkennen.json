@@ -1,0 +1,2460 @@
+{
+  "chapter": "Praktikum – Schnitte erkennen (ohne Kontext)",
+  "source": "Digitale Schnitte JKU (OMERO), Datensatz Zelle und Gewebe",
+  "questions": [
+    {
+      "id": "ds3-sd-organ",
+      "type": "single",
+      "blind": true,
+      "question": "Aus welchem Organ stammt dieser Schnitt?",
+      "image": "images/ds3-schilddruese-follikel.jpg",
+      "options": [
+        {
+          "text": "Schilddrüse",
+          "correct": true
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind im Schnitt leer und weiß, weil das Fett herausgelöst wird, und haben keinen Epithelsaum. Hier sind die Hohlräume homogen rosa gefüllt und von Epithel umgeben."
+        },
+        {
+          "text": "Lunge",
+          "explain": "Alveolen sind leer und nur durch hauchdünne Septen getrennt, sie enthalten kein homogenes rosa Material."
+        },
+        {
+          "text": "Speicheldrüse mit serösen Azini",
+          "explain": "Seröse Azini sind klein und kompakt, mit kaum sichtbarem Lumen. Weite, gefüllte Bläschen gibt es dort nicht."
+        },
+        {
+          "text": "Duodenum mit Brunner-Drüsen",
+          "explain": "Brunner-Drüsen sind hell und schaumig (Schleim), ohne homogen rosa Inhalt, und liegen unter einer Schleimhaut mit Krypten."
+        },
+        {
+          "text": "Niere",
+          "explain": "Nierentubuli haben enge, meist leere Lumina und liegen dicht gepackt, sie bilden keine großen kolloidgefüllten Bläschen."
+        }
+      ],
+      "explanation": "Unterschiedlich große Bläschen (**Follikel**), prall gefüllt mit homogen rosa **Kolloid** und begrenzt von einem einschichtigen Epithel: Das ist die **Schilddrüse**. Die hellen Spalten zwischen Kolloid und Epithel sind Schrumpfartefakte.",
+      "source": "Digitaler Schnitt JKU 40 Schilddrüse (HE); VL-Skript ZUG Teil 1, S. 92–93"
+    },
+    {
+      "id": "ds3-sd-inhalt",
+      "type": "single",
+      "blind": true,
+      "question": "Womit sind die großen Hohlräume in diesem Präparat gefüllt?",
+      "image": "images/ds3-schilddruese-follikel.jpg",
+      "options": [
+        {
+          "text": "Kolloid (Speicherform des Sekrets)",
+          "correct": true
+        },
+        {
+          "text": "Schleim (Muzine)",
+          "explain": "Schleim färbt sich in HE kaum an und wirkt hell und schaumig, nicht homogen rosa."
+        },
+        {
+          "text": "Blutplasma",
+          "explain": "Gefäße wären von flachem Endothel ausgekleidet und enthielten Erythrozyten."
+        },
+        {
+          "text": "Herausgelöstes Fett",
+          "explain": "Fettvakuolen sind im Schnitt leer und ungefärbt."
+        },
+        {
+          "text": "Hyaline Knorpelmatrix",
+          "explain": "Knorpelmatrix ist in HE basophil (violett) und enthält Chondrozyten in Höhlen."
+        },
+        {
+          "text": "Liquor",
+          "explain": "Liquorräume sind im Schnitt leer und von Ependym ausgekleidet."
+        }
+      ],
+      "explanation": "Die Follikel der Schilddrüse speichern ihr Sekret extrazellulär im Follikellumen als **Kolloid**. Es ist eiweißreich und färbt sich deshalb mit Eosin homogen rosa.",
+      "source": "Digitaler Schnitt JKU 40 Schilddrüse (HE); VL-Skript ZUG Teil 1, S. 92–93"
+    },
+    {
+      "id": "ds3-sd-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds-schilddruese-epithel.jpg",
+      "options": [
+        {
+          "text": "Einschichtig isoprismatisches (kubisches) Epithel",
+          "correct": true
+        },
+        {
+          "text": "Einschichtig hochprismatisches Epithel",
+          "explain": "Hochprismatische Zellen sind deutlich höher als breit, mit länglichen, basal stehenden Kernen."
+        },
+        {
+          "text": "Einschichtiges Plattenepithel",
+          "explain": "Dort wären die Zellen extrem flach, die Kerne nur als schmale Striche zu sehen."
+        },
+        {
+          "text": "Einschichtig mehrreihiges Epithel",
+          "explain": "Mehrreihig heißt Kerne in mehreren Höhen. Hier liegt eine einzige Kernreihe."
+        },
+        {
+          "text": "Urothel",
+          "explain": "Urothel ist mehrschichtig und trägt große Deckzellen."
+        },
+        {
+          "text": "Mehrschichtig unverhorntes Plattenepithel",
+          "explain": "Hier liegt nur eine einzige Zelllage um jeden Hohlraum."
+        }
+      ],
+      "explanation": "Eine einzige Lage etwa gleich hoher wie breiter Zellen mit runden Kernen umgibt die kolloidgefüllten Follikel: **einschichtig isoprismatisches Epithel**. Das Präparat ist die Schilddrüse.",
+      "source": "Digitaler Schnitt JKU 40 Schilddrüse (HE); VL-Skript ZUG Teil 1, S. 92"
+    },
+    {
+      "id": "ds3-duo-abschnitt",
+      "type": "single",
+      "blind": true,
+      "question": "Aus welchem Abschnitt des Verdauungstrakts stammt dieser Schnitt?",
+      "image": "images/ds3-duodenum-krypten-brunner.jpg",
+      "options": [
+        {
+          "text": "Duodenum",
+          "correct": true
+        },
+        {
+          "text": "Jejunum",
+          "explain": "Das Jejunum hat ebenfalls Krypten, aber keine Drüsen in der Submukosa."
+        },
+        {
+          "text": "Kolon",
+          "explain": "Im Kolon gibt es nur Krypten mit sehr vielen Becherzellen, aber keine Drüsenpakete unter der Muscularis mucosae."
+        },
+        {
+          "text": "Magen",
+          "explain": "Die Magendrüsen liegen in der Schleimhaut selbst, also oberhalb der Muscularis mucosae."
+        },
+        {
+          "text": "Ösophagus",
+          "explain": "Der Ösophagus hat zwar muköse Drüsen, trägt aber ein mehrschichtiges Plattenepithel und keine Krypten."
+        },
+        {
+          "text": "Trachea",
+          "explain": "Die Trachea hat mehrreihiges Flimmerepithel, seromuköse Drüsen und Knorpelspangen."
+        }
+      ],
+      "explanation": "Oben quer und längs getroffene **Krypten** in einer zellreichen Lamina propria, darunter ein rosa Band glatter Muskulatur (Muscularis mucosae) und darunter helle, **muköse Drüsenpakete in der Submukosa**: Das sind **Brunner-Drüsen**, das Kennzeichen des **Duodenums**.",
+      "source": "Digitaler Schnitt JKU 68 Duodenum (HE); VL-Skript ZUG Teil 1, S. 94, 100"
+    },
+    {
+      "id": "ds3-duo-druesen",
+      "type": "single",
+      "blind": true,
+      "question": "Was sind die hellen Drüsenpakete am unteren Bildrand?",
+      "image": "images/ds3-duodenum-krypten-brunner.jpg",
+      "options": [
+        {
+          "text": "Brunner-Drüsen (muköse Drüsen der Submukosa)",
+          "correct": true
+        },
+        {
+          "text": "Seröse Azini",
+          "explain": "Seröse Zellen sind eiweißreich und färben sich kräftig an, mit rundem Kern und engem Lumen."
+        },
+        {
+          "text": "Lymphfollikel",
+          "explain": "Lymphfollikel sind dicht gepackte, dunkelviolette Zellhaufen ohne Drüsenlumina."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind große, völlig leere Waben mit randständigem Kern."
+        },
+        {
+          "text": "Schilddrüsenfollikel",
+          "explain": "Follikel wären mit homogen rosa Kolloid gefüllt."
+        },
+        {
+          "text": "Quer getroffene Krypten",
+          "explain": "Die Krypten liegen oberhalb des Muskelbands in der Schleimhaut und sind dunkler, mit dicht stehenden Kernen."
+        }
+      ],
+      "explanation": "Muköse Drüsenzellen sind hell und schaumig, weil Schleim in HE kaum anfärbt, ihre Kerne liegen abgeplattet an der Zellbasis. Laut Skript sind **Brunner-Drüsen** im Duodenum ein Beispiel für muköse Drüsen: zähflüssiges, muzinhaltiges Sekret, weites Lumen.",
+      "source": "Digitaler Schnitt JKU 68 Duodenum (HE); VL-Skript ZUG Teil 1, S. 100"
+    },
+    {
+      "id": "ds3-duo-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds-duodenum-epithel.jpg",
+      "options": [
+        {
+          "text": "Einschichtig hochprismatisches Epithel mit Becherzellen",
+          "correct": true
+        },
+        {
+          "text": "Einschichtig mehrreihiges Flimmerepithel",
+          "explain": "Dort lägen die Kerne in mehreren Höhen und die Oberfläche trüge Kinozilien."
+        },
+        {
+          "text": "Mehrschichtig unverhorntes Plattenepithel",
+          "explain": "Hier liegt nur eine Zelllage mit einer basalen Kernreihe."
+        },
+        {
+          "text": "Einschichtig isoprismatisches Epithel",
+          "explain": "Die Zellen sind deutlich höher als breit, die Kerne länglich."
+        },
+        {
+          "text": "Urothel",
+          "explain": "Urothel ist mehrschichtig, mit großen Deckzellen und ohne Becherzellen."
+        },
+        {
+          "text": "Mehrschichtiges hochprismatisches Epithel",
+          "explain": "Es gibt nur eine Zelllage, alle Zellen sitzen der Basalmembran auf und erreichen die Oberfläche."
+        }
+      ],
+      "explanation": "Hohe, schlanke Zellen in **einer** Lage, die Kerne basal in einer Reihe, dazwischen helle **Becherzellen**: einschichtig hochprismatisches Epithel, wie es laut Skript in Magen, Darm, Gallenblase und Uterus vorkommt. Das Präparat ist das Duodenum.",
+      "source": "Digitaler Schnitt JKU 68 Duodenum (HE); VL-Skript ZUG Teil 1, S. 92, 94"
+    },
+    {
+      "id": "ds3-tr-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds-trachea-laengs-epithel.jpg",
+      "options": [
+        {
+          "text": "Einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel)",
+          "correct": true
+        },
+        {
+          "text": "Mehrschichtig unverhorntes Plattenepithel",
+          "explain": "Dort flachen die Zellen zur Oberfläche hin ab. Hier bleiben sie hochprismatisch bis zur Oberfläche."
+        },
+        {
+          "text": "Urothel",
+          "explain": "Urothel hat große, gewölbte Deckzellen an der Oberfläche, keine schlanken hohen Zellen."
+        },
+        {
+          "text": "Einschichtig hochprismatisches Epithel",
+          "explain": "Dort liegen alle Kerne in einer Reihe an der Basis."
+        },
+        {
+          "text": "Mehrschichtiges hochprismatisches Epithel",
+          "explain": "Im mehrreihigen Epithel sitzen alle Zellen der Basalmembran auf, es ist deshalb einschichtig."
+        },
+        {
+          "text": "Mehrschichtig verhorntes Plattenepithel",
+          "explain": "Eine kernlose Hornschicht fehlt."
+        }
+      ],
+      "explanation": "Hohe Zellen, deren Kerne in **mehreren Höhen** liegen: Im mehrreihigen Epithel sitzen alle Zellen der Basalmembran auf, aber nicht alle erreichen die Oberfläche. Es kleidet als respiratorisches Epithel mit Kinozilien die Trachea aus.",
+      "source": "Digitaler Schnitt JKU 57 Trachea längs (HE); VL-Skript ZUG Teil 1, S. 95"
+    },
+    {
+      "id": "ds3-ur-organ",
+      "type": "single",
+      "blind": true,
+      "question": "Aus welchem Organ stammt dieser Schnitt?",
+      "image": "images/ds3-ureter-quer.jpg",
+      "options": [
+        {
+          "text": "Ureter",
+          "correct": true
+        },
+        {
+          "text": "Harnblase",
+          "explain": "Die Harnblase trägt das gleiche Epithel, hat aber ein weites Lumen und eine dicke Wand aus kräftigen Muskelbündeln. Ein so kleiner, kompletter Querschnitt passt nicht."
+        },
+        {
+          "text": "Ösophagus",
+          "explain": "Der Ösophagus ist von mehrschichtigem Plattenepithel ausgekleidet und hat eine viel dickere Muskelwand."
+        },
+        {
+          "text": "Samenleiter",
+          "explain": "Die Samenwege tragen Stereozilien auf einem schmaleren Epithel. Hier liegt ein hohes, vielschichtiges Epithel mit großen Deckzellen."
+        },
+        {
+          "text": "Trachea",
+          "explain": "Die Trachea hat ein weites, offenes Lumen, mehrreihiges Flimmerepithel und Knorpelspangen."
+        },
+        {
+          "text": "Dünndarm",
+          "explain": "Im Darm findet man einschichtig hochprismatisches Epithel mit Becherzellen, Zotten und Krypten."
+        },
+        {
+          "text": "Arterie",
+          "explain": "Gefäße sind innen von einschichtigem, flachem Endothel ausgekleidet."
+        }
+      ],
+      "explanation": "Ein kleines Hohlorgan mit **sternförmigem Lumen**, ausgekleidet von hohem **Urothel**, darum blaues Bindegewebe mit glatten Muskelbündeln und außen Fettgewebe: der **Ureter**. Das Lumen ist sternförmig, weil der Ureter ungedehnt ist.",
+      "source": "Digitaler Schnitt JKU 79 Ureter (Azan); VL-Skript ZUG Teil 1, S. 86, 99"
+    },
+    {
+      "id": "ds3-ur-schichten",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen dieses Hohlorgans zu.",
+      "image": "images/ds3-ureter-quer.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 52,
+          "y": 42,
+          "answer": "Urothel"
+        },
+        {
+          "n": 2,
+          "x": 58,
+          "y": 77,
+          "ax": 45,
+          "ay": 59.4,
+          "answer": "Sternförmiges Lumen"
+        },
+        {
+          "n": 3,
+          "x": 68,
+          "y": 60,
+          "answer": "Bündel glatter Muskulatur"
+        },
+        {
+          "n": 4,
+          "x": 91,
+          "y": 30,
+          "answer": "Fettgewebe der Adventitia"
+        }
+      ],
+      "distractors": [
+        "Mehrschichtig unverhorntes Plattenepithel",
+        "Hyaliner Knorpel",
+        "Skelettmuskelfasern",
+        "Einschichtig hochprismatisches Epithel",
+        "Seröse Drüsen",
+        "Lymphfollikel"
+      ],
+      "explanation": "Der **Ureter** von innen nach außen: Urothel um ein sternförmiges Lumen, kollagenes Bindegewebe (blau), Bündel glatter Muskulatur und außen die Adventitia mit Fettgewebe.",
+      "source": "Digitaler Schnitt JKU 79 Ureter (Azan); VL-Skript ZUG Teil 1, S. 86, 99"
+    },
+    {
+      "id": "ds3-ur-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds-ureter-urothel.jpg",
+      "options": [
+        {
+          "text": "Urothel (Übergangsepithel)",
+          "correct": true
+        },
+        {
+          "text": "Mehrschichtig unverhorntes Plattenepithel",
+          "explain": "Dort werden die Zellen zur Oberfläche hin flach. Beim Urothel bleiben die obersten Zellen groß und gewölbt."
+        },
+        {
+          "text": "Einschichtig mehrreihiges Flimmerepithel",
+          "explain": "Es fehlen Kinozilien und die schlanken, hohen Zellen."
+        },
+        {
+          "text": "Mehrschichtiges hochprismatisches Epithel",
+          "explain": "Die oberste Lage besteht nicht aus hochprismatischen Zellen, sondern aus großen Deckzellen."
+        },
+        {
+          "text": "Mehrschichtig verhorntes Plattenepithel",
+          "explain": "Eine kernlose Hornschicht fehlt."
+        },
+        {
+          "text": "Einschichtig hochprismatisches Epithel",
+          "explain": "Hier liegen viele Kernlagen übereinander."
+        }
+      ],
+      "explanation": "Mehrere Zelllagen, an der Oberfläche große **Deckzellen**, die oft mehrkernig sind: **Urothel**. Es kleidet Nierenbecken, Ureter, Harnblase und den proximalen Teil der Urethra aus. Dieses Präparat ist der Ureter.",
+      "source": "Digitaler Schnitt JKU 79 Ureter (Azan); VL-Skript ZUG Teil 1, S. 86, 99"
+    },
+    {
+      "id": "ds3-hb-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds3-blase-urothel.jpg",
+      "options": [
+        {
+          "text": "Urothel (Übergangsepithel)",
+          "correct": true
+        },
+        {
+          "text": "Mehrschichtig unverhorntes Plattenepithel",
+          "explain": "Im Plattenepithel sind die oberflächlichen Zellen stark abgeflacht. Hier sind die obersten Zellen groß, hell und gewölbt."
+        },
+        {
+          "text": "Mehrschichtig verhorntes Plattenepithel",
+          "explain": "Es gibt keine kernlose Hornschicht."
+        },
+        {
+          "text": "Einschichtig mehrreihiges Flimmerepithel",
+          "explain": "Kinozilien und schlanke hochprismatische Zellen fehlen."
+        },
+        {
+          "text": "Einschichtig hochprismatisches Epithel",
+          "explain": "Es liegen mehrere Kernlagen übereinander."
+        },
+        {
+          "text": "Mesothel",
+          "explain": "Mesothel ist ein einschichtiges, extrem flaches Plattenepithel."
+        }
+      ],
+      "explanation": "Mehrere Zelllagen, die oberste aus großen, hellen **Deckzellen** mit gewölbter Oberfläche: **Urothel**. Es ist sehr dehnungsfähig und passt sich dem Füllungszustand an. Das Präparat ist die Harnblase.",
+      "source": "Digitaler Schnitt JKU 80 Harnblase (HE); VL-Skript ZUG Teil 1, S. 99"
+    },
+    {
+      "id": "ds3-li-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds-lippe-epithel.jpg",
+      "options": [
+        {
+          "text": "Mehrschichtiges Plattenepithel",
+          "correct": true
+        },
+        {
+          "text": "Urothel",
+          "explain": "Beim Urothel bleibt die oberste Zelllage groß und gewölbt (Deckzellen). Hier flachen die Zellen zur Oberfläche hin ab."
+        },
+        {
+          "text": "Einschichtig mehrreihiges Flimmerepithel",
+          "explain": "Hier liegen echte Schichten übereinander, nur die Basalzellen erreichen die Basalmembran."
+        },
+        {
+          "text": "Mehrschichtiges hochprismatisches Epithel",
+          "explain": "Die oberflächlichen Zellen sind abgeflacht, nicht hochprismatisch."
+        },
+        {
+          "text": "Einschichtig hochprismatisches Epithel mit Becherzellen",
+          "explain": "Es gibt viele Zelllagen und keine Becherzellen."
+        },
+        {
+          "text": "Einschichtiges Plattenepithel",
+          "explain": "Einschichtiges Plattenepithel wäre nur eine hauchdünne Zelllage."
+        }
+      ],
+      "explanation": "Viele Zelllagen, basal dicht stehende Zellen, zur Oberfläche hin immer flacher, dazu hohe **Bindegewebspapillen**, die von unten ins Epithel ragen: **mehrschichtiges Plattenepithel**. Das Präparat ist die Lippe, deren Schleimhautepithel im Kurs als unverhornt geführt wird.",
+      "source": "Digitaler Schnitt JKU 60 Lippe (Azan); VL-Skript ZUG Teil 1, S. 97"
+    },
+    {
+      "id": "ds3-oe-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds3-oesophagus-epithel-azan.jpg",
+      "options": [
+        {
+          "text": "Mehrschichtiges Plattenepithel",
+          "correct": true
+        },
+        {
+          "text": "Urothel",
+          "explain": "Urothel hat an der Oberfläche große, gewölbte Deckzellen. Hier sind die obersten Zellen stark abgeflacht."
+        },
+        {
+          "text": "Einschichtig mehrreihiges Flimmerepithel",
+          "explain": "Hier liegen echte Zellschichten übereinander, Kinozilien fehlen."
+        },
+        {
+          "text": "Mehrschichtiges hochprismatisches Epithel",
+          "explain": "Die obersten Zellen sind flach, nicht hochprismatisch."
+        },
+        {
+          "text": "Einschichtig hochprismatisches Epithel",
+          "explain": "Es gibt viele Kernlagen übereinander."
+        },
+        {
+          "text": "Mesothel",
+          "explain": "Mesothel besteht aus einer einzigen, extrem flachen Zelllage."
+        }
+      ],
+      "explanation": "Viele Zelllagen: basal dicht stehende, hohe Zellen (Proliferationszone), darüber die Intermediärschicht und oben stark abgeflachte Zellen. Das ist **mehrschichtiges Plattenepithel**. Das Präparat ist der Ösophagus, er gehört laut Skript zu den Orten mit unverhorntem Plattenepithel.",
+      "source": "Digitaler Schnitt JKU 65 Ösophagus (Azan); VL-Skript ZUG Teil 1, S. 97–98"
+    },
+    {
+      "id": "ds3-oe-schichten",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ds3-oesophagus-epithel-azan.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 38,
+          "y": 52,
+          "answer": "Mehrschichtiges Plattenepithel"
+        },
+        {
+          "n": 2,
+          "x": 57,
+          "y": 66,
+          "answer": "Kollagenes Bindegewebe unter dem Epithel"
+        },
+        {
+          "n": 3,
+          "x": 30,
+          "y": 18,
+          "answer": "Lumen"
+        },
+        {
+          "n": 4,
+          "x": 8,
+          "y": 77,
+          "ax": 24,
+          "ay": 82,
+          "answer": "Basale Zelllage (Proliferationszone)"
+        }
+      ],
+      "distractors": [
+        "Urothel",
+        "Mehrreihiges Flimmerepithel",
+        "Hyaliner Knorpel",
+        "Große, gewölbte Deckzellen",
+        "Kinozilien",
+        "Glatte Muskulatur der Gefäßwand"
+      ],
+      "explanation": "Mehrschichtiges Plattenepithel des Ösophagus: Nur die **basalen Zellen** erreichen die Basalmembran, sie bilden die Proliferationszone. Darunter liegt blau gefärbtes kollagenes Bindegewebe.",
+      "source": "Digitaler Schnitt JKU 65 Ösophagus (Azan); VL-Skript ZUG Teil 1, S. 97–98"
+    },
+    {
+      "id": "ds3-haut-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier zu sehen?",
+      "image": "images/ds-haut-fingerbeere-papillen.jpg",
+      "options": [
+        {
+          "text": "Mehrschichtig verhorntes Plattenepithel",
+          "correct": true
+        },
+        {
+          "text": "Mehrschichtig unverhorntes Plattenepithel",
+          "explain": "Im unverhornten Epithel haben alle Zellen in allen Schichten erkennbare Kerne. Hier liegt oben eine dicke, kernlose Schicht."
+        },
+        {
+          "text": "Urothel",
+          "explain": "Urothel hat große Deckzellen an der Oberfläche und keine Hornschicht."
+        },
+        {
+          "text": "Mehrschichtiges hochprismatisches Epithel",
+          "explain": "Die Zellen flachen nach oben ab und verhornen."
+        },
+        {
+          "text": "Einschichtig mehrreihiges Flimmerepithel",
+          "explain": "Es gibt viele echte Schichten und keine Kinozilien."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Knorpel ist in Azan blau und enthält Chondrozyten in Höhlen."
+        }
+      ],
+      "explanation": "Eine dicke, kräftig rote, **kernlose Hornschicht** über einem vielschichtigen Epithel, das mit tiefen Leisten im blauen Bindegewebe verankert ist: **mehrschichtig verhorntes Plattenepithel** der Haut (Präparat Fingerbeere).",
+      "source": "Digitaler Schnitt Haut Fingerbeere (Azan); VL-Skript ZUG Teil 1, S. 97"
+    },
+    {
+      "id": "ds3-haut-schichten",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ds3-fingerbeere-epidermis.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 55,
+          "y": 9,
+          "answer": "Mehrschichtig verhorntes Plattenepithel"
+        },
+        {
+          "n": 2,
+          "x": 30,
+          "y": 62,
+          "answer": "Kollagenes Bindegewebe unter dem Epithel"
+        },
+        {
+          "n": 3,
+          "x": 93,
+          "y": 12,
+          "ax": 78,
+          "ay": 20,
+          "answer": "Bindegewebspapille"
+        }
+      ],
+      "distractors": [
+        "Mehrschichtig unverhorntes Plattenepithel",
+        "Urothel",
+        "Hyaliner Knorpel",
+        "Gallertiges Bindegewebe",
+        "Glatte Muskulatur",
+        "Epithelleiste aus hochprismatischem Epithel"
+      ],
+      "explanation": "Haut der Fingerbeere: Die Epidermis (rot) ist ein mehrschichtig verhorntes Plattenepithel. Sie ist mit der Dermis (blau, kollagenes Bindegewebe) über Bindegewebspapillen verzahnt.",
+      "source": "Digitaler Schnitt Haut Fingerbeere (Azan); VL-Skript ZUG Teil 1, S. 97"
+    },
+    {
+      "id": "ds3-tr-organ",
+      "type": "single",
+      "blind": true,
+      "question": "Aus welchem Organ stammt dieser Schnitt?",
+      "image": "images/ds-trachea-wand.jpg",
+      "options": [
+        {
+          "text": "Trachea",
+          "correct": true
+        },
+        {
+          "text": "Ösophagus",
+          "explain": "Der Ösophagus hat mehrschichtiges Plattenepithel und eine Muskelwand, aber keinen Knorpel."
+        },
+        {
+          "text": "Ohrmuschel",
+          "explain": "Die Ohrmuschel enthält elastischen Knorpel und ist von Haut mit Haaren bedeckt."
+        },
+        {
+          "text": "Ureter",
+          "explain": "Der Ureter hat Urothel und glatte Muskulatur, keinen Knorpel."
+        },
+        {
+          "text": "Gelenk mit Gelenkknorpel",
+          "explain": "Gelenkknorpel hat kein Perichondrium und grenzt nicht an ein Epithel."
+        },
+        {
+          "text": "Epiglottis",
+          "explain": "Die Epiglottis enthält elastischen Knorpel und trägt mehrschichtiges Plattenepithel."
+        }
+      ],
+      "explanation": "Innen ein dunkler Epithelsaum (mehrreihiges Flimmerepithel), darunter lockeres Bindegewebe mit Gefäßen, dann eine gebogene Spange aus **hyalinem Knorpel**: die Wand der **Trachea**.",
+      "source": "Digitaler Schnitt JKU 65 Trachea (Azan); VL-Skript ZUG Teil 1, S. 95, 182–184"
+    },
+    {
+      "id": "ds3-to-organe",
+      "type": "single",
+      "blind": true,
+      "question": "Welche zwei Organe sind in dieser Übersicht quer getroffen?",
+      "image": "images/ds-trachea-oesophagus-uebersicht.jpg",
+      "options": [
+        {
+          "text": "Trachea und Ösophagus",
+          "correct": true
+        },
+        {
+          "text": "Arterie und Vene",
+          "explain": "Gefäße haben keine Knorpelspange in der Wand und kein dickes Epithel."
+        },
+        {
+          "text": "Ureter und Harnblase",
+          "explain": "Beide tragen Urothel, keines von beiden hat Knorpel in der Wand."
+        },
+        {
+          "text": "Dünndarm und Dickdarm",
+          "explain": "Beide hätten Krypten in der Schleimhaut, Knorpel kommt dort nicht vor."
+        },
+        {
+          "text": "Bronchus und Lungenarterie",
+          "explain": "Ein Bronchus läge im Lungengewebe mit Alveolen, hier liegen beide Organe frei im Bindegewebe."
+        },
+        {
+          "text": "Samenleiter und Nebenhoden",
+          "explain": "Der Samenleiter hat eine sehr dicke glatte Muskelwand, aber keinen Knorpel."
+        }
+      ],
+      "explanation": "Das Organ mit weitem, offenem Lumen und blauer **Knorpelspange** in der Wand ist die **Trachea**. Daneben liegt ein Organ mit engem, gefaltetem Lumen und dicker rotbrauner **Muskelwand**: der **Ösophagus**.",
+      "source": "Digitaler Schnitt JKU 65 Trachea und Ösophagus (Azan); VL-Skript ZUG Teil 1, S. 95, 98"
+    },
+    {
+      "id": "ds3-hb-organ",
+      "type": "single",
+      "blind": true,
+      "question": "Aus welchem Organ stammt dieser Schnitt?",
+      "image": "images/ds-blase-uebersicht.jpg",
+      "options": [
+        {
+          "text": "Harnblase",
+          "correct": true
+        },
+        {
+          "text": "Ureter",
+          "explain": "Der Ureter hat das gleiche Epithel, ist aber ein kleines Rohr mit sternförmigem Lumen. Eine so dicke Wand aus Muskelbündeln passt nicht."
+        },
+        {
+          "text": "Dünndarm",
+          "explain": "Der Darm hätte Zotten und Krypten mit einschichtig hochprismatischem Epithel und Becherzellen."
+        },
+        {
+          "text": "Ösophagus",
+          "explain": "Der Ösophagus trägt mehrschichtiges Plattenepithel."
+        },
+        {
+          "text": "Herz",
+          "explain": "Herzmuskulatur ist quergestreift und verzweigt, eine gefaltete Schleimhaut gibt es dort nicht."
+        },
+        {
+          "text": "Trachea",
+          "explain": "Der Trachea fehlen dicke Muskelbündel, dafür hat sie Knorpelspangen."
+        }
+      ],
+      "explanation": "Eine in Falten gelegte Schleimhaut mit **Urothel** und darunter eine dicke Wand aus kreuz und quer verlaufenden **Bündeln glatter Muskulatur**: die **Harnblase**.",
+      "source": "Digitaler Schnitt JKU 80 Harnblase (HE); VL-Skript ZUG Teil 1, S. 99; VL-Skript ZUG Teil 2, VL 20, S. 74"
+    },
+    {
+      "id": "ds3-se-gewebe",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-sehne-fasern.jpg",
+      "options": [
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "correct": true
+        },
+        {
+          "text": "Peripherer Nerv, längs",
+          "explain": "Nervenfasern wirken schaumig (herausgelöstes Myelin) und enthalten viele längliche Schwann-Zell-Kerne. Hier liegen nur wenige, schmale Kerne zwischen kompakten Faserbündeln."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskelzellen haben je einen zentralen, zigarrenförmigen Kern und kräftig eosinophiles Zytoplasma, die Kerne stehen viel dichter."
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Skelettmuskelfasern sind quergestreift und kräftig rosarot, mit vielen randständigen Kernen."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Im Faserknorpel liegen Chondrozyten in Knorpelhöhlen zwischen den Bündeln."
+        },
+        {
+          "text": "Lockeres Bindegewebe",
+          "explain": "Lockeres Bindegewebe ist zellreich und hat viel Grundsubstanz zwischen wenigen, ungeordneten Fasern."
+        }
+      ],
+      "explanation": "Dicht gepackte, **parallel** verlaufende, leicht gewellte Kollagenfaserbündel (v. a. Typ I) mit wenigen, abgeflachten Fibrozytenkernen dazwischen: **straffes parallelfaseriges Bindegewebe** einer Sehne. Das kleine Gefäß oben rechts liegt in einem Septum aus lockerem Bindegewebe.",
+      "source": "Digitaler Schnitt JKU 12 Sehne (HE); VL-Skript ZUG Teil 1, S. 173–174"
+    },
+    {
+      "id": "ds3-nab-gewebe",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-nabelschnur-gallertig.jpg",
+      "options": [
+        {
+          "text": "Gallertiges Bindegewebe",
+          "correct": true
+        },
+        {
+          "text": "Lockeres faseriges Bindegewebe",
+          "explain": "Lockeres Bindegewebe enthält deutlich mehr und gröbere Fasern, dazu freie Zellen, Gefäße und oft Fettzellen."
+        },
+        {
+          "text": "Straffes geflechtartiges Bindegewebe",
+          "explain": "Dort liegen dicke Kollagenbündel dicht gepackt, mit kaum Grundsubstanz."
+        },
+        {
+          "text": "Retikuläres Bindegewebe",
+          "explain": "Retikuläres Bindegewebe bildet das Gerüst lymphatischer Organe und des Knochenmarks, seine Maschen sind mit freien Zellen gefüllt."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Knorpel hätte Chondrozyten in Knorpelhöhlen und eine homogene, feste Matrix."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind große, leere Waben mit randständigem Kern."
+        }
+      ],
+      "explanation": "Wenige verzweigte Fibrozyten in sehr viel wasser- und hyaluronanreicher Grundsubstanz mit nur einzelnen, feinen Kollagenfasern: **gallertiges Bindegewebe** (Wharton-Sulze). Es kommt in der Nabelschnur und in der Zahnpulpa vor, ist prall-elastisch und verhindert ein Abknicken der Gefäße.",
+      "source": "Digitaler Schnitt Nabelschnur (Azan); VL-Skript ZUG Teil 1, S. 175"
+    },
+    {
+      "id": "ds3-nab-organ",
+      "type": "single",
+      "blind": true,
+      "question": "Was zeigt dieser Querschnitt in der Übersicht?",
+      "image": "images/ds-nabelschnur-lupe.jpg",
+      "options": [
+        {
+          "text": "Nabelschnur",
+          "correct": true
+        },
+        {
+          "text": "Ureter mit Begleitgefäßen",
+          "explain": "Der Ureter hat ein sternförmiges Lumen mit Urothel, kein blutgefülltes."
+        },
+        {
+          "text": "Gefäß-Nerven-Straße in lockerem Bindegewebe",
+          "explain": "Dort lägen die Gefäße in faserreichem Bindegewebe mit Fett und Nerven, ohne glatte Oberfläche ringsum."
+        },
+        {
+          "text": "Peripherer Nerv mit drei Faszikeln",
+          "explain": "Faszikel enthalten Nervenfasern, kein Blut, und sind von Perineurium umgeben."
+        },
+        {
+          "text": "Trachea und Ösophagus",
+          "explain": "Beide wären von Epithel ausgekleidet und nicht mit Blut gefüllt, die Trachea hätte Knorpel."
+        },
+        {
+          "text": "Fötaler Röhrenknochen",
+          "explain": "Knochenanlagen bestehen aus Knorpel und Knochenbälkchen."
+        }
+      ],
+      "explanation": "Drei **blutgefüllte Gefäße** mit muskulöser Wand, eingebettet in viel hellblaues, zellarmes **gallertiges Bindegewebe** und außen glatt begrenzt: ein Querschnitt durch die **Nabelschnur**.",
+      "source": "Digitaler Schnitt Nabelschnur (Azan); VL-Skript ZUG Teil 1, S. 175"
+    },
+    {
+      "id": "ds3-nab-wand",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ds3-nabelschnur-gefaesswand.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 24,
+          "y": 94,
+          "answer": "Erythrozyten im Gefäßlumen"
+        },
+        {
+          "n": 2,
+          "x": 30,
+          "y": 60,
+          "answer": "Glatte Muskulatur der Gefäßwand"
+        },
+        {
+          "n": 3,
+          "x": 78,
+          "y": 22,
+          "answer": "Gallertiges Bindegewebe"
+        }
+      ],
+      "distractors": [
+        "Skelettmuskulatur",
+        "Hyaliner Knorpel",
+        "Straffes parallelfaseriges Bindegewebe",
+        "Urothel",
+        "Retikuläres Bindegewebe",
+        "Herzmuskulatur"
+      ],
+      "explanation": "Ausschnitt aus der Nabelschnur: unten das Lumen eines Gefäßes mit Erythrozyten, darum die Wand aus zirkulär verlaufenden **glatten Muskelzellen** und außen das **gallertige Bindegewebe** (Wharton-Sulze) mit wenigen Zellen und feinen Kollagenfasern.",
+      "source": "Digitaler Schnitt Nabelschnur (Azan); VL-Skript ZUG Teil 1, S. 175"
+    },
+    {
+      "id": "ds3-hk-he",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-hyaliner-knorpel.jpg",
+      "options": [
+        {
+          "text": "Hyaliner Knorpel",
+          "correct": true
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Elastischer Knorpel hat auffallend große, dicht liegende Chondrozyten und wenig Matrix dazwischen. Hier überwiegt die homogene Matrix."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Im Faserknorpel sind dicke Kollagenbündel sichtbar, die Zellen liegen einzeln oder in Reihen dazwischen."
+        },
+        {
+          "text": "Lamellenknochen",
+          "explain": "Knochen ist in HE eosinophil (rosa) und zeigt Lamellen mit Osteozyten und Gefäßkanälen."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind große, leere Waben ohne violette Matrix dazwischen."
+        },
+        {
+          "text": "Straffes geflechtartiges Bindegewebe",
+          "explain": "Dort sieht man sich kreuzende, rosa Kollagenbündel mit flachen Fibrozytenkernen."
+        }
+      ],
+      "explanation": "Eine **homogene, basophile Matrix ohne sichtbare Fasern**, darin Chondrozyten in Knorpelhöhlen, oft zu mehreren als **isogene Gruppen**: **hyaliner Knorpel**. Die Kollagenfasern sind maskiert, weil sie einen ähnlichen Brechungsindex wie die Grundsubstanz haben. Das Präparat ist eine Trachealspange.",
+      "source": "Digitaler Schnitt JKU 57 Trachea längs (HE); VL-Skript ZUG Teil 1, S. 182–184"
+    },
+    {
+      "id": "ds3-hk-azan",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Gewebe zu.",
+      "image": "images/ds3-trachea-knorpel-fett.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 45,
+          "y": 63,
+          "answer": "Hyaliner Knorpel"
+        },
+        {
+          "n": 2,
+          "x": 52,
+          "y": 32,
+          "answer": "Univakuoläres Fettgewebe"
+        },
+        {
+          "n": 3,
+          "x": 13,
+          "y": 37,
+          "ax": 28,
+          "ay": 49,
+          "answer": "Perichondrium"
+        }
+      ],
+      "distractors": [
+        "Elastischer Knorpel",
+        "Faserknorpel",
+        "Plurivakuoläres Fettgewebe",
+        "Gallertiges Bindegewebe",
+        "Periost",
+        "Glatte Muskulatur",
+        "Lamellenknochen"
+      ],
+      "explanation": "Blaue, homogene Matrix mit Chondrozyten in isogenen Gruppen: **hyaliner Knorpel**, außen bedeckt von **Perichondrium**. Die großen, leeren Waben mit dünner Wand sind **univakuoläre Fettzellen**, deren Fett herausgelöst wurde. Das Präparat ist die Trachea.",
+      "source": "Digitaler Schnitt JKU 65 Trachea (Azan); VL-Skript ZUG Teil 1, S. 177, 182–184"
+    },
+    {
+      "id": "ds3-hk-fetal",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-fetaler-knorpel-gelenkspalt.jpg",
+      "options": [
+        {
+          "text": "Hyaliner Knorpel (fetal, sehr zellreich)",
+          "correct": true
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Faserknorpel ist zellarm und zeigt dicke, sichtbare Kollagenbündel."
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Elastischer Knorpel hat auffallend große Chondrozyten und Fasernetze in der Matrix."
+        },
+        {
+          "text": "Mehrschichtiges Plattenepithel",
+          "explain": "Im Epithel liegen die Zellen ohne Matrix direkt aneinander und flachen zur Oberfläche hin ab. Hier ist jede Zelle von blauer Matrix umgeben."
+        },
+        {
+          "text": "Lymphatisches Gewebe",
+          "explain": "Lymphozyten liegen dicht gepackt ohne blaue Matrix dazwischen."
+        },
+        {
+          "text": "Geflechtknochen",
+          "explain": "Knochen enthielte Bälkchen mit Osteozyten und dazwischen Markräume mit Gefäßen."
+        }
+      ],
+      "explanation": "Viele kleine Chondrozyten, jeder in einer eigenen Höhle in einer homogenen, blauen Matrix ohne sichtbare Fasern: **hyaliner Knorpel**. Er ist hier besonders zellreich, weil es eine **fetale** Skelettanlage ist. Der helle Spalt ist ein Gelenkspalt zwischen zwei knorpeligen Epiphysen.",
+      "source": "Digitaler Schnitt JKU 6 Röhrenknochen (Azan); VL-Skript ZUG Teil 1, S. 180, 182"
+    },
+    {
+      "id": "ds3-ek-gewebe",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe bildet das helle Band großer Zellen im oberen Bilddrittel?",
+      "image": "images/ds3-ohr-elastischer-knorpel.jpg",
+      "options": [
+        {
+          "text": "Elastischer Knorpel",
+          "correct": true
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Im hyalinen Knorpel liegen kleinere Chondrozyten in isogenen Gruppen weit verstreut in viel homogener Matrix."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Faserknorpel zeigt dicke Kollagenbündel mit wenigen, kleinen Zellen."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind völlig leer und haben einen abgeplatteten, randständigen Kern. Hier liegen die Kerne mitten in der Zelle und zwischen den Zellen liegt kräftig gefärbte Matrix."
+        },
+        {
+          "text": "Plurivakuoläres Fettgewebe",
+          "explain": "Plurivakuoläre Fettzellen enthalten viele kleine Tröpfchen und liegen nicht in einer festen Matrix."
+        },
+        {
+          "text": "Blasenknorpel der Wachstumsfuge",
+          "explain": "Blasenknorpel liegt in Säulen zwischen Säulenknorpel und Ossifikationszone."
+        }
+      ],
+      "explanation": "**Auffallend große Chondrozyten**, einzeln oder in kleinen Chondronen dicht nebeneinander, dazwischen wenig Matrix mit kräftig angefärbten **elastischen Fasernetzen**, außen Perichondrium: **elastischer Knorpel**. Das Präparat ist die Ohrmuschel.",
+      "source": "Digitaler Schnitt JKU 11 Elastischer Knorpel (Elastika); VL-Skript ZUG Teil 1, S. 184"
+    },
+    {
+      "id": "ds3-ek-gewebe2",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-ohr-knorpel.jpg",
+      "options": [
+        {
+          "text": "Elastischer Knorpel",
+          "correct": true
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Hyaliner Knorpel hat eine homogene Matrix ohne sichtbare Fasern und kleinere Zellen in isogenen Gruppen."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Faserknorpel enthält dicke Bündel aus Kollagen Typ I und wenige Zellen."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind leer, mit randständigem Kern und ohne gefärbte Matrix dazwischen."
+        },
+        {
+          "text": "Lamellenknochen",
+          "explain": "Knochen zeigt konzentrische Lamellen um Gefäßkanäle."
+        },
+        {
+          "text": "Mehrschichtiges Plattenepithel",
+          "explain": "Epithelzellen liegen ohne Matrix aneinander und flachen zur Oberfläche hin ab."
+        }
+      ],
+      "explanation": "Große Chondrozyten dicht nebeneinander, dazwischen dunkel gefärbte **elastische Netze** in den Interterritorien: **elastischer Knorpel**. Vorkommen laut Skript: Auricula, Tuba auditiva, Epiglottis, lokal im Larynx und kleine Bronchialknorpel.",
+      "source": "Digitaler Schnitt JKU 11 Elastischer Knorpel (Elastika); VL-Skript ZUG Teil 1, S. 184"
+    },
+    {
+      "id": "ds3-fk-gewebe",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-faserknorpel-zellen.jpg",
+      "options": [
+        {
+          "text": "Faserknorpel",
+          "correct": true
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "Sehr ähnlich, aber in der Sehne liegen Fibrozyten als flache Kerne zwischen den Bündeln. Hier liegen rundliche Zellen in Knorpelhöhlen mit hellem Hof."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Im hyalinen Knorpel sind die Fasern maskiert, die Matrix wirkt homogen."
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Elastischer Knorpel hat große, dicht liegende Chondrozyten und elastische Netze."
+        },
+        {
+          "text": "Glatte Muskulatur",
+          "explain": "Glatte Muskelzellen haben zigarrenförmige, zentrale Kerne und liegen dicht an dicht."
+        },
+        {
+          "text": "Gallertiges Bindegewebe",
+          "explain": "Gallertiges Bindegewebe hat verzweigte Fibrozyten und kaum Fasern."
+        }
+      ],
+      "explanation": "Sichtbare Bündel aus Kollagenfasern (Typ I, nicht maskiert) und dazwischen wenige **Chondrozyten in Knorpelhöhlen**, einzeln oder in kurzen Reihen: **Faserknorpel**. Er ähnelt straffem Bindegewebe, hat kein Perichondrium und kommt z. B. in Menisci, Disci, der Symphyse und im Anulus fibrosus vor.",
+      "source": "Digitaler Schnitt JKU 9 Faserknorpel (Azan); VL-Skript ZUG Teil 1, S. 184"
+    },
+    {
+      "id": "ds3-ab-gewebe",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-hyalin-astrablau-zellen.jpg",
+      "options": [
+        {
+          "text": "Hyaliner Knorpel",
+          "correct": true
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Elastischer Knorpel hat größere, dichter liegende Zellen und sichtbare Fasernetze in der Matrix."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Faserknorpel zeigt dicke Kollagenbündel und wenige Zellen."
+        },
+        {
+          "text": "Gallertiges Bindegewebe",
+          "explain": "Dort liegen verzweigte Fibrozyten frei in der Grundsubstanz, nicht in Knorpelhöhlen."
+        },
+        {
+          "text": "Mehrschichtiges Plattenepithel",
+          "explain": "Im Epithel fehlt die Matrix zwischen den Zellen."
+        },
+        {
+          "text": "Geflechtknochen",
+          "explain": "Knochenmatrix enthält kaum saure Proteoglykane und würde sich hier nicht kräftig blau färben."
+        }
+      ],
+      "explanation": "Chondrozyten in Knorpelhöhlen, oft paarweise oder in kleinen **isogenen Gruppen**, in einer homogenen Matrix ohne sichtbare Fasern: **hyaliner Knorpel**. Die Matrix besteht zu ca. 30 % der organischen Anteile aus Proteoglykanen (v. a. Aggrecan), die hier blau angefärbt sind.",
+      "source": "Digitaler Schnitt Hyaliner Knorpel (Astrablau-Kernechtrot); VL-Skript ZUG Teil 1, S. 182–183"
+    },
+    {
+      "id": "ds3-kn-schliff",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-knochenschliff-osteone.jpg",
+      "options": [
+        {
+          "text": "Lamellenknochen (Substantia compacta mit Osteonen)",
+          "correct": true
+        },
+        {
+          "text": "Geflechtknochen",
+          "explain": "Im Geflechtknochen fehlen die regelmäßigen, konzentrischen Lamellensysteme."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Knorpel ist gefäßfrei und hat keine Kanäle mit konzentrisch angeordneten Zellhöhlen."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Faserknorpel zeigt Kollagenbündel, keine Lamellen um Kanäle."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Die hellen Löcher sind Gefäßkanäle, um die sich Lamellen ordnen, keine Fettzellen."
+        },
+        {
+          "text": "Schilddrüse",
+          "explain": "Follikel wären von Epithel begrenzt und mit Kolloid gefüllt."
+        }
+      ],
+      "explanation": "Helle **Havers-Kanäle**, jeweils umgeben von konzentrischen **Speziallamellen** mit den dunklen Lakunen der Osteozyten: Das sind **Osteone**, die Baueinheiten der Compacta des **Lamellenknochens**. Jedes Osteon ist außen durch eine Zementlinie begrenzt, dazwischen liegen Schaltlamellen.",
+      "source": "Digitaler Schnitt Knochen (Schmorl); VL-Skript ZUG Teil 1, S. 187, 189"
+    },
+    {
+      "id": "ds3-kn-struktur",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Struktur füllt dieses Bild fast vollständig aus?",
+      "image": "images/ds-knochen-schliff-havers.jpg",
+      "options": [
+        {
+          "text": "Ein Osteon (Havers-System)",
+          "correct": true
+        },
+        {
+          "text": "Ein Chondron (isogene Gruppe)",
+          "explain": "Ein Chondron ist eine Gruppe von Knorpelzellen ohne zentralen Kanal."
+        },
+        {
+          "text": "Ein Schilddrüsenfollikel",
+          "explain": "Ein Follikel wäre von Epithel begrenzt und mit Kolloid gefüllt."
+        },
+        {
+          "text": "Eine Arterie im Querschnitt",
+          "explain": "Eine Gefäßwand besteht aus Endothel, Muskulatur und Bindegewebe, nicht aus Lamellen mit Zellhöhlen."
+        },
+        {
+          "text": "Ein Volkmann-Kanal",
+          "explain": "Volkmann-Kanäle verlaufen quer und verbinden Havers-Kanäle, sie sind nicht von konzentrischen Lamellen umgeben."
+        },
+        {
+          "text": "Eine univakuoläre Fettzelle",
+          "explain": "Eine Fettzelle hat keinen Lamellenmantel mit Zellhöhlen."
+        }
+      ],
+      "explanation": "Ein zentraler **Havers-Kanal**, umgeben von konzentrischen Speziallamellen, in denen die Osteozyten in Lakunen liegen: ein **Osteon**. Laut Skript besteht es aus ca. 30 Speziallamellen und wird außen von der Zementlinie begrenzt.",
+      "source": "Digitaler Schnitt Knochen (Schmorl); VL-Skript ZUG Teil 1, S. 187, 189"
+    },
+    {
+      "id": "ds3-oss-vorgang",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Vorgang ist in diesem Präparat zu sehen?",
+      "image": "images/ds-ossifikation-detail.jpg",
+      "options": [
+        {
+          "text": "Chondrale Ossifikation (Wachstumszone eines Röhrenknochens)",
+          "correct": true
+        },
+        {
+          "text": "Desmale Ossifikation",
+          "explain": "Bei der desmalen Ossifikation entsteht Knochen direkt aus Mesenchym, ohne Knorpelmodell und ohne Säulenknorpel."
+        },
+        {
+          "text": "Appositionelles Knorpelwachstum am Perichondrium",
+          "explain": "Dabei lagern sich Zellen von außen an. Hier ordnen sich die Chondrozyten im Inneren zu Säulen und werden abgebaut."
+        },
+        {
+          "text": "Frakturheilung im Lamellenknochen",
+          "explain": "Osteone und Lamellen fehlen, es liegt ein fetales Knorpelmodell vor."
+        },
+        {
+          "text": "Umbau von Faserknorpel am Sehnenansatz",
+          "explain": "Faserknorpel zeigt dicke Kollagenbündel, keine Zellsäulen."
+        },
+        {
+          "text": "Verkalkung von Gelenkknorpel im Alter",
+          "explain": "Hier folgen geordnete Zonen aufeinander, bis Knochenbälkchen und Markraum entstehen."
+        }
+      ],
+      "explanation": "Von der blauen Knorpelepiphyse zum Markraum folgen geordnete Zonen: **Reservezone**, **Säulenknorpel** (Proliferation), **Blasenknorpel** (Hypertrophie) und **Ossifikationszone**. Das ist **chondrale Ossifikation**: Ein Modell aus hyalinem Knorpel wird abgebaut und durch Knochen ersetzt.",
+      "source": "Digitaler Schnitt JKU 6 Röhrenknochen (Azan); VL-Skript ZUG Teil 1, S. 196–199"
+    },
+    {
+      "id": "ds3-kn-baelkchen",
+      "type": "single",
+      "blind": true,
+      "question": "Was zeigt dieses Präparat?",
+      "image": "images/ds3-knochenbaelkchen-mark.jpg",
+      "options": [
+        {
+          "text": "Knochenbälkchen mit blutbildendem Knochenmark",
+          "correct": true
+        },
+        {
+          "text": "Hyaliner Knorpel mit Knorpelkanälen",
+          "explain": "Knorpel wäre in Azan gleichmäßig blau, mit Chondrozyten in isogenen Gruppen, und enthält kein Knochenmark."
+        },
+        {
+          "text": "Lamellenknochen mit Osteonen",
+          "explain": "Es gibt keine konzentrischen Lamellensysteme um Havers-Kanäle."
+        },
+        {
+          "text": "Skelettmuskulatur mit Blutgefäßen",
+          "explain": "Muskelfasern wären lang, quergestreift und hätten randständige Kerne."
+        },
+        {
+          "text": "Lymphknoten",
+          "explain": "Im Lymphknoten fehlen die Bälkchen aus fester Matrix mit eingeschlossenen Zellen."
+        },
+        {
+          "text": "Milz",
+          "explain": "In der Milz liegt kein Gerüst aus Matrixbälkchen mit eingemauerten Zellen."
+        }
+      ],
+      "explanation": "Verzweigte **Bälkchen** aus fester Matrix mit eingemauerten Zellen und dazwischen weite Räume voller dicht liegender Blutzellen: **Knochenbälkchen** und **Knochenmark** in der Diaphyse eines fetalen Röhrenknochens. Bei der Knochenbildung entsteht zunächst Geflechtknochen.",
+      "source": "Digitaler Schnitt JKU 6 Röhrenknochen (Azan); VL-Skript ZUG Teil 1, S. 186, 196–199"
+    },
+    {
+      "id": "ds3-skm-laengs",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-skm-laengs-streifung.jpg",
+      "options": [
+        {
+          "text": "Skelettmuskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskulatur, längs",
+          "explain": "Herzmuskelzellen sind ebenfalls quergestreift, aber verzweigt, mit zentralem Kern und Glanzstreifen. Hier liegen lange, unverzweigte Fasern mit Kernen am Rand."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskulatur hat keine Querstreifung."
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "Kollagenfasern sind nicht quergestreift und blasser."
+        },
+        {
+          "text": "Peripherer Nerv, längs",
+          "explain": "Nervenfasern sind gewellt, schaumig und nicht quergestreift."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Im Faserknorpel liegen Chondrozyten in Höhlen zwischen Kollagenbündeln."
+        }
+      ],
+      "explanation": "Lange, unverzweigte, sehr dicke Fasern mit feiner **Querstreifung** und Kernen am **Rand** der Faser: **Skelettmuskulatur**. Die Querstreifung entsteht, weil die Sarkomere der Myofibrillen auf gleicher Höhe liegen.",
+      "source": "Digitaler Schnitt JKU 13 Quergestreifte Muskulatur längs (HE); VL-Skript ZUG Teil 2, VL 20, S. 58–61"
+    },
+    {
+      "id": "ds3-skm-laengs2",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-skm-laengs-streifung.jpg",
+      "options": [
+        {
+          "text": "Skelettmuskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskulatur, längs",
+          "explain": "Herzmuskelzellen sind verzweigt, haben zentrale Kerne und Glanzstreifen."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskelzellen sind nicht quergestreift und haben zentrale, zigarrenförmige Kerne."
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "Kollagenfaserbündel zeigen keine Querstreifung und sind blasser."
+        },
+        {
+          "text": "Peripherer Nerv, längs",
+          "explain": "Ein Nerv zeigt gewellte, schaumige Fasern mit vielen Schwann-Zell-Kernen."
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Knorpel enthält Zellen in Höhlen einer festen Matrix."
+        }
+      ],
+      "explanation": "Breite, parallele, unverzweigte Fasern mit regelmäßiger **Querstreifung**: **Skelettmuskulatur** im Längsschnitt. In HE ist die A-Bande dunkler rot, die I-Bande hell.",
+      "source": "Digitaler Schnitt JKU 13 Quergestreifte Muskulatur längs (HE); VL-Skript ZUG Teil 2, VL 20, S. 61"
+    },
+    {
+      "id": "ds3-skm-quer",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-skm-quer-rand.jpg",
+      "options": [
+        {
+          "text": "Skelettmuskulatur, quer",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskulatur, quer",
+          "explain": "Herzmuskelzellen haben im Querschnitt einen zentralen Kern und sind kleiner und unregelmäßiger."
+        },
+        {
+          "text": "Glatte Muskulatur, quer",
+          "explain": "Glatte Muskelzellen sind im Querschnitt viel kleiner, mit zentralem Kern, und bilden Bündel ohne einzelne umhüllte Fasern."
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Im Nerv sieht man kleine runde Profile mit Axon und Myelinring, umgeben von Perineurium."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind leer und weiß, nicht rosa gefüllt."
+        },
+        {
+          "text": "Straffes Bindegewebe (Sehne), quer",
+          "explain": "Sehnenbündel zeigen keine einzelnen Zellprofile mit Kern am Rand."
+        }
+      ],
+      "explanation": "Große, **polygonale** Faserprofile, dicht gepackt, mit Kernen am **Rand** jeder Faser und feinem Bindegewebe (Endomysium) dazwischen: **Skelettmuskulatur** im Querschnitt. Die randständige Kernlage ist das wichtigste Erkennungsmerkmal.",
+      "source": "Digitaler Schnitt JKU 14 Quergestreifte Muskulatur quer (HE); VL-Skript ZUG Teil 2, VL 20, S. 58"
+    },
+    {
+      "id": "ds3-skm-quer2",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-skm-quer-detail.jpg",
+      "options": [
+        {
+          "text": "Skelettmuskulatur, quer",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskulatur, quer",
+          "explain": "Herzmuskelzellen haben einen zentralen, rund-ovalen Kern."
+        },
+        {
+          "text": "Glatte Muskulatur, quer",
+          "explain": "Glatte Muskelzellen sind viel kleiner und haben, wenn getroffen, einen zentralen Kern."
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Nervenfasern zeigen ein helles Axon mit Myelinring und sind viel kleiner."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Im Knorpel liegen Zellen in Höhlen einer homogenen Matrix."
+        },
+        {
+          "text": "Plurivakuoläres Fettgewebe",
+          "explain": "Fettzellen enthalten leere Vakuolen, kein rosa Sarkoplasma."
+        }
+      ],
+      "explanation": "Polygonale, eng aneinander liegende Faserquerschnitte mit **randständigen Kernen**: **Skelettmuskulatur**. Mehrere Fasern werden vom Perimysium zu Bündeln zusammengefasst.",
+      "source": "Digitaler Schnitt JKU 14 Quergestreifte Muskulatur quer (HE); VL-Skript ZUG Teil 2, VL 20, S. 58"
+    },
+    {
+      "id": "ds3-hz-laengs",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-herz-laengs-azan.jpg",
+      "options": [
+        {
+          "text": "Herzmuskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Skelettmuskelfasern sind unverzweigt, viel dicker und haben viele Kerne am Rand der Faser."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskulatur ist nicht quergestreift, ihre Kerne sind zigarrenförmig."
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "Kollagen wäre in Azan blau, nicht rot, und nicht quergestreift."
+        },
+        {
+          "text": "Peripherer Nerv, längs",
+          "explain": "Nervenfasern sind blass und schaumig, ohne Querstreifung."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Faserknorpel zeigt Kollagenbündel mit Chondrozyten in Höhlen."
+        }
+      ],
+      "explanation": "Quergestreifte Zellen, die sich **verzweigen** und miteinander verbinden, mit **zentral** gelegenen Kernen und feinem blauem Bindegewebe mit Kapillaren dazwischen: **Herzmuskulatur**. Die Zellen sind über Glanzstreifen zu einem funktionellen Synzytium verbunden.",
+      "source": "Digitaler Schnitt JKU 17 Herzmuskulatur; VL-Skript ZUG Teil 2, VL 20, S. 58, 70"
+    },
+    {
+      "id": "ds3-hz-laengs2",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-herz2-azan-detail.jpg",
+      "options": [
+        {
+          "text": "Herzmuskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Skelettmuskelfasern haben viele randständige, abgeflachte Kerne und verzweigen sich nicht."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskelzellen zeigen keine Querstreifung."
+        },
+        {
+          "text": "Peripherer Nerv, längs",
+          "explain": "Nervenfasern sind nicht quergestreift und wirken schaumig."
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "Kollagenfasern wären in Azan blau."
+        },
+        {
+          "text": "Sehnenansatz mit Faserknorpel",
+          "explain": "Dort lägen Chondrozyten in Höhlen zwischen blauen bis orangen Kollagenbündeln."
+        }
+      ],
+      "explanation": "Schlanke, quergestreifte Zellen mit **zentralem**, rund-ovalem Kern, die in leicht unterschiedlichen Richtungen verlaufen und sich verbinden: **Herzmuskulatur**. An den Kernpolen liegen myofilamentfreie Zytoplasmafelder.",
+      "source": "Digitaler Schnitt Herz (Azan); VL-Skript ZUG Teil 2, VL 20, S. 58, 70"
+    },
+    {
+      "id": "ds3-hz-quer",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-herz-quer.jpg",
+      "options": [
+        {
+          "text": "Herzmuskulatur, quer",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, quer",
+          "explain": "Skelettmuskelfasern sind größer, gleichmäßig polygonal und haben Kerne am Rand."
+        },
+        {
+          "text": "Glatte Muskulatur, quer",
+          "explain": "Glatte Muskelzellen sind noch kleiner und liegen ohne so viele Kapillaren dicht in Bündeln."
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Nervenfasern zeigen helle Axone mit Myelinring."
+        },
+        {
+          "text": "Lebergewebe",
+          "explain": "Leberzellen bilden Platten mit Sinusoiden dazwischen und haben runde Kerne in jeder Zelle."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Knorpel wäre in Azan blau."
+        }
+      ],
+      "explanation": "Unregelmäßig geformte, unterschiedlich große Zellquerschnitte mit **zentralem Kern** (wo er getroffen ist), dazwischen viel feines blaues Bindegewebe mit Kapillaren: **Herzmuskulatur** im Querschnitt.",
+      "source": "Digitaler Schnitt JKU 17 Herzmuskulatur; VL-Skript ZUG Teil 2, VL 20, S. 58, 70"
+    },
+    {
+      "id": "ds3-gm-buendel",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-blase-glatte-muskulatur.jpg",
+      "options": [
+        {
+          "text": "Glatte Muskulatur",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur",
+          "explain": "Skelettmuskelfasern sind viel dicker, quergestreift und haben randständige Kerne."
+        },
+        {
+          "text": "Herzmuskulatur",
+          "explain": "Herzmuskelzellen sind quergestreift und verzweigt."
+        },
+        {
+          "text": "Peripherer Nerv",
+          "explain": "Nervenfaszikel sind von Perineurium umhüllt, ihre Fasern wirken schaumig und gewellt."
+        },
+        {
+          "text": "Straffes Bindegewebe",
+          "explain": "Straffes Bindegewebe ist zellarm mit flachen Kernen zwischen Kollagenbündeln. Hier liegen viele Kerne mitten im eosinophilen Zytoplasma."
+        },
+        {
+          "text": "Mehrschichtiges Plattenepithel",
+          "explain": "Epithel grenzt an eine Oberfläche und liegt einer Basalmembran auf, es bildet keine Bündel im Bindegewebe."
+        }
+      ],
+      "explanation": "Bündel aus dicht gepackten, **spindelförmigen** Zellen ohne Querstreifung, jede mit einem **zentralen**, länglichen Kern, getrennt durch lockeres Bindegewebe mit Gefäßen: **glatte Muskulatur**. Das Präparat ist die Wand der Harnblase.",
+      "source": "Digitaler Schnitt JKU 80 Harnblase (HE); VL-Skript ZUG Teil 2, VL 20, S. 59, 74"
+    },
+    {
+      "id": "ds3-gm-laengs",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-glatte-muskulatur-laengs.jpg",
+      "options": [
+        {
+          "text": "Glatte Muskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "In der Sehne liegen wenige, sehr flache Kerne zwischen blassen Kollagenbündeln. Hier hat jede Zelle einen plumpen, zigarrenförmigen Kern im eosinophilen Zytoplasma."
+        },
+        {
+          "text": "Peripherer Nerv, längs",
+          "explain": "Nervenfasern verlaufen gewellt und wirken schaumig, weil das Myelin herausgelöst ist."
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Es fehlen Querstreifung und randständige Kerne."
+        },
+        {
+          "text": "Herzmuskulatur, längs",
+          "explain": "Es fehlen Querstreifung, Verzweigungen und Glanzstreifen."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Chondrozyten in Knorpelhöhlen fehlen."
+        }
+      ],
+      "explanation": "Spindelförmige Zellen ohne Querstreifung, jede mit einem **zentralen, zigarrenförmigen Kern**: **glatte Muskulatur**. Aktin und Myosin sind ohne besonderes Anordnungsprinzip verteilt, deshalb fehlt die Querstreifung.",
+      "source": "Digitaler Schnitt JKU 80 Harnblase (HE); VL-Skript ZUG Teil 2, VL 20, S. 59, 74"
+    },
+    {
+      "id": "ds3-gm-quer",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-glatte-muskulatur-quer.jpg",
+      "options": [
+        {
+          "text": "Glatte Muskulatur, quer",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, quer",
+          "explain": "Skelettmuskelfasern sind viel größer, mit Kernen am Rand jeder Faser."
+        },
+        {
+          "text": "Herzmuskulatur, quer",
+          "explain": "Herzmuskelzellen sind größer, und zwischen ihnen liegen viele Kapillaren."
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Dort sähe man helle Axone mit Myelinring in einer Hülle aus Perineurium."
+        },
+        {
+          "text": "Mehrschichtiges Plattenepithel",
+          "explain": "Epithel liegt an einer Oberfläche und zeigt eine Schichtung von basal nach apikal."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Knorpelzellen liegen in Höhlen einer basophilen Matrix."
+        }
+      ],
+      "explanation": "Kleine, rundliche Zellprofile unterschiedlicher Größe, nur ein Teil davon mit **zentralem** Kernanschnitt: quer getroffene **glatte Muskelzellen**. Weil die Zellen spindelförmig sind, trifft der Schnitt sie in verschiedenen Höhen.",
+      "source": "Digitaler Schnitt JKU 80 Harnblase (HE); VL-Skript ZUG Teil 2, VL 20, S. 58, 74"
+    },
+    {
+      "id": "ds3-nerv-laengs",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds3-nerv-laengs-gewellt.jpg",
+      "options": [
+        {
+          "text": "Peripherer Nerv, längs",
+          "correct": true
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskelzellen haben dichtes, homogen eosinophiles Zytoplasma und zigarrenförmige Kerne mitten in der Zelle. Hier wirken die Fasern schaumig und verlaufen im Zickzack."
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "Sehnenfasern sind kompakte Kollagenbündel mit sehr wenigen, flachen Kernen, sie wirken nicht schaumig."
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Eine Querstreifung fehlt."
+        },
+        {
+          "text": "Herzmuskulatur, längs",
+          "explain": "Querstreifung, Verzweigungen und zentrale Kerne fehlen."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Chondrozyten in Knorpelhöhlen fehlen."
+        }
+      ],
+      "explanation": "Dünne, parallel und auffallend **gewellt** (im Zickzack) verlaufende Fasern mit schaumiger Struktur und vielen länglichen Kernen: ein **peripherer Nerv** im Längsschnitt. Schaumig wirken die Fasern, weil die Lipide der Markscheiden herausgelöst sind. Am oberen Rand liegt die bindegewebige Hülle.",
+      "source": "Digitaler Schnitt Peripherer Nerv (HE); VL-Skript ZUG Teil 2, S. 133"
+    },
+    {
+      "id": "ds3-nerv-laengs2",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-nerv-laengs-fasern.jpg",
+      "options": [
+        {
+          "text": "Peripherer Nerv, längs",
+          "correct": true
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskulatur zeigt dicht gepackte Zellen mit zentralen, zigarrenförmigen Kernen und homogenem Zytoplasma."
+        },
+        {
+          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "explain": "Sehnen bestehen aus kompakten, kaum zellhaltigen Kollagenbündeln."
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Dicke Fasern mit Querstreifung und randständigen Kernen fehlen."
+        },
+        {
+          "text": "Weiße Substanz des Rückenmarks",
+          "explain": "Im ZNS gibt es kein Epi- und Perineurium und keine Schwann-Zellen."
+        },
+        {
+          "text": "Gallertiges Bindegewebe",
+          "explain": "Gallertiges Bindegewebe ist faserarm mit verzweigten Fibrozyten."
+        }
+      ],
+      "explanation": "Viele dünne, **wellig** verlaufende Fasern mit schaumiger Struktur: Nervenfasern eines **peripheren Nervs**. Jedes einzelne Axon ist von Endoneurium umgeben, die Fasern werden vom Perineurium zu Faszikeln gebündelt.",
+      "source": "Digitaler Schnitt Peripherer Nerv (HE); VL-Skript ZUG Teil 2, S. 133"
+    },
+    {
+      "id": "ds3-nerv-quer",
+      "type": "single",
+      "blind": true,
+      "question": "Was sind die runden, scharf begrenzten Bündel mit fein gepunktetem Inhalt?",
+      "image": "images/ds3-lippe-muskel-nerven.jpg",
+      "options": [
+        {
+          "text": "Quer getroffene periphere Nerven (Faszikel)",
+          "correct": true
+        },
+        {
+          "text": "Quer getroffene Skelettmuskelfasern",
+          "explain": "Die Muskelfasern sind die violetten, homogen gefüllten Profile ringsum. Die fraglichen Bündel bestehen aus vielen winzigen Einzelprofilen in einer gemeinsamen Hülle."
+        },
+        {
+          "text": "Bündel glatter Muskulatur",
+          "explain": "Glatte Muskelzellen wären kräftig rot gefärbt und hätten zentrale Kerne."
+        },
+        {
+          "text": "Blutgefäße mit Erythrozyten",
+          "explain": "Erythrozyten leuchten in Azan orange bis rot, und die Wand trüge ein Endothel um ein Lumen."
+        },
+        {
+          "text": "Drüsenendstücke",
+          "explain": "Drüsenendstücke haben ein Lumen und einen Kranz von Kernen."
+        },
+        {
+          "text": "Lymphfollikel",
+          "explain": "Lymphfollikel bestehen aus dicht gepackten, dunklen Zellkernen."
+        }
+      ],
+      "explanation": "Jedes runde Bündel ist ein **Nervenfaszikel**: viele kleine, quer getroffene Nervenfasern (helle Punkte), zusammengefasst und scharf begrenzt durch das **Perineurium**. Sie liegen hier zwischen Skelettmuskelfasern der Lippe.",
+      "source": "Digitaler Schnitt JKU 60 Lippe (Azan); VL-Skript ZUG Teil 2, S. 133"
+    },
+    {
+      "id": "ds3-spg-organ",
+      "type": "single",
+      "blind": true,
+      "question": "Was zeigt dieses Präparat?",
+      "image": "images/ds3-spinalganglion-zellen.jpg",
+      "options": [
+        {
+          "text": "Spinalganglion",
+          "correct": true
+        },
+        {
+          "text": "Graue Substanz des Rückenmarks",
+          "explain": "Dort liegen eckige, multipolare Neurone verstreut im Neuropil. Hier sind die Zellkörper rund und liegen dicht an dicht."
+        },
+        {
+          "text": "Kleinhirnrinde",
+          "explain": "Die Purkinje-Zellen der Kleinhirnrinde liegen in einer einzigen Reihe zwischen zwei Schichten."
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Ein Nerv enthält nur Fasern, keine Ansammlung großer Zellkörper."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen wären in dieser Färbung tiefschwarz und hätten keinen zentralen Kern mit Nukleolus."
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Chondrozyten liegen in einer festen Matrix, ohne Nervenfasern dazwischen."
+        }
+      ],
+      "explanation": "Große, **runde Nervenzellkörper** unterschiedlicher Größe, dicht nebeneinander, mit zentralem Kern und Nukleolus, dazwischen Bündel von Nervenfasern: ein **Spinalganglion**. Es enthält die Somata der pseudounipolaren, primär sensorischen Neurone. Jedes Soma ist von Satellitenzellen umgeben.",
+      "source": "Digitaler Schnitt Spinalganglion; VL-Skript ZUG Teil 2, S. 112, 141–142"
+    },
+    {
+      "id": "ds3-spg-neurontyp",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Neurontyp ist hier zu sehen?",
+      "image": "images/ds-spinalganglion-neurone.jpg",
+      "options": [
+        {
+          "text": "Pseudounipolare Neurone",
+          "correct": true
+        },
+        {
+          "text": "Multipolare Motoneurone",
+          "explain": "Multipolare Neurone sind eckig, mit mehreren abgehenden Fortsätzen. Hier sind die Zellkörper rund und glatt begrenzt."
+        },
+        {
+          "text": "Purkinje-Zellen",
+          "explain": "Purkinje-Zellen liegen in einer Reihe und tragen einen großen Dendritenbaum."
+        },
+        {
+          "text": "Bipolare Neurone",
+          "explain": "Bipolare Neurone sind spindelförmig mit zwei Fortsätzen an gegenüberliegenden Polen."
+        },
+        {
+          "text": "Pyramidenzellen",
+          "explain": "Pyramidenzellen haben einen dreieckigen Zellkörper mit Spitzendendrit."
+        },
+        {
+          "text": "Anaxonische Neurone",
+          "explain": "Sie sind kleine Zellen ohne Axon, keine großen runden Somata in einem Ganglion."
+        }
+      ],
+      "explanation": "Große, **runde** Somata ohne sichtbare Dendriten, dicht gepackt: **pseudounipolare** Neurone eines Spinalganglions. Von ihrem einen Fortsatz läuft ein Zweig nach peripher und einer nach zentral ins ZNS.",
+      "source": "Digitaler Schnitt Spinalganglion; VL-Skript ZUG Teil 2, S. 141"
+    },
+    {
+      "id": "ds3-rm-region",
+      "type": "single",
+      "blind": true,
+      "question": "Was zeigt dieses Präparat?",
+      "image": "images/ds3-rm-kb-vorderhorn.jpg",
+      "options": [
+        {
+          "text": "Rückenmark: graue Substanz mit multipolaren Neuronen, daneben weiße Substanz",
+          "correct": true
+        },
+        {
+          "text": "Spinalganglion",
+          "explain": "Im Spinalganglion sind die Zellkörper rund und glatt begrenzt und liegen dicht nebeneinander. Hier sind sie eckig mit mehreren Fortsätzen."
+        },
+        {
+          "text": "Kleinhirnrinde",
+          "explain": "In der Kleinhirnrinde liegen die Purkinje-Zellen in einer Reihe zwischen zwei Schichten."
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Ein peripherer Nerv enthält keine Nervenzellkörper."
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Chondrozyten liegen in einer homogenen Matrix, ohne Fortsätze und ohne Myelinringe."
+        },
+        {
+          "text": "Vegetatives Ganglion",
+          "explain": "Auch dort liegen die Somata in Gruppen und sind von Satellitenzellen umgeben, weiße Substanz mit Myelinringen fehlt."
+        }
+      ],
+      "explanation": "Links große, **eckige Nervenzellkörper mit mehreren Fortsätzen** (multipolare Neurone) im Neuropil: **graue Substanz**. Rechts unten viele kleine Ringe: quer getroffene, myelinisierte Axone der **weißen Substanz**. Diese Kombination zeigt das **Rückenmark**.",
+      "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 112–118, 128"
+    },
+    {
+      "id": "ds3-rm-zuordnen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ds3-rm-kb-vorderhorn.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 30,
+          "y": 60,
+          "ax": 40.5,
+          "ay": 54.5,
+          "answer": "Perikaryon eines multipolaren Neurons"
+        },
+        {
+          "n": 2,
+          "x": 72,
+          "y": 90,
+          "answer": "Weiße Substanz mit quer getroffenen, myelinisierten Axonen"
+        },
+        {
+          "n": 3,
+          "x": 13,
+          "y": 60,
+          "answer": "Neuropil der grauen Substanz"
+        }
+      ],
+      "distractors": [
+        "Pseudounipolares Neuron",
+        "Satellitenzelle",
+        "Purkinje-Zelle",
+        "Ependym",
+        "Faszikel eines peripheren Nervs",
+        "Fettzellen"
+      ],
+      "explanation": "In der grauen Substanz liegen die Perikarya der multipolaren Neurone im Neuropil (Geflecht aus Fortsätzen). In der weißen Substanz verlaufen myelinisierte Axone längs, quer getroffen erscheinen sie als Ringe.",
+      "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 112–118, 128"
+    },
+    {
+      "id": "ds3-rm-neurontyp",
+      "type": "single",
+      "blind": true,
+      "question": "Welcher Neurontyp ist hier zu sehen?",
+      "image": "images/ds-rm-neurone.jpg",
+      "options": [
+        {
+          "text": "Multipolare Neurone",
+          "correct": true
+        },
+        {
+          "text": "Pseudounipolare Neurone",
+          "explain": "Pseudounipolare Neurone haben runde, glatt begrenzte Somata und liegen dicht gepackt im Spinalganglion."
+        },
+        {
+          "text": "Bipolare Neurone",
+          "explain": "Bipolare Neurone haben nur zwei Fortsätze an gegenüberliegenden Polen."
+        },
+        {
+          "text": "Purkinje-Zellen",
+          "explain": "Purkinje-Zellen liegen in einer Reihe und haben einen flächigen Dendritenbaum in eine Richtung."
+        },
+        {
+          "text": "Ependymzellen",
+          "explain": "Ependymzellen bilden eine einlagige Auskleidung der Liquorräume."
+        },
+        {
+          "text": "Satellitenzellen",
+          "explain": "Satellitenzellen sind kleine Gliazellen um die Somata in Ganglien."
+        }
+      ],
+      "explanation": "Große, **eckige** Zellkörper, von denen **mehrere Fortsätze** abgehen: **multipolare Neurone** in der grauen Substanz des Rückenmarks. Die dunklen Schollen im Soma sind Nissl-Substanz (raues ER).",
+      "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 113–118"
+    },
+    {
+      "id": "ds3-rm-weiss",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
+      "image": "images/ds-rm-weisse-substanz.jpg",
+      "options": [
+        {
+          "text": "Weiße Substanz des ZNS, Fasern quer getroffen",
+          "correct": true
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Ein peripherer Nerv ist in Faszikel gegliedert, die von Perineurium und Epineurium umhüllt sind. Hier fehlen solche Bindegewebshüllen."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind viel größer und haben kein zentrales Axon."
+        },
+        {
+          "text": "Glatte Muskulatur, quer",
+          "explain": "Muskelzellen sind gefüllte Profile, keine Ringe um ein helles Zentrum."
+        },
+        {
+          "text": "Graue Substanz",
+          "explain": "Graue Substanz enthält Nervenzellkörper und Neuropil und ist arm an Myelin."
+        },
+        {
+          "text": "Spinalganglion",
+          "explain": "Dort lägen große runde Nervenzellkörper."
+        }
+      ],
+      "explanation": "Dicht an dicht kleine **Ringe**: Das helle Zentrum ist jeweils ein Axon, der blaue Ring seine **Myelinscheide**. So sieht quer getroffene **weiße Substanz** aus. Im ZNS wird das Myelin von Oligodendrozyten gebildet.",
+      "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 124, 128"
+    },
+    {
+      "id": "ds3-rm-ependym",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Zellen kleiden den schlitzförmigen Hohlraum in der Bildmitte aus?",
+      "image": "images/ds-rm-zentralkanal.jpg",
+      "options": [
+        {
+          "text": "Ependymzellen",
+          "correct": true
+        },
+        {
+          "text": "Endothelzellen",
+          "explain": "Endothel ist extrem flach. Hier bildet ein dichter Saum aus kubischen bis prismatischen Zellen die Wand."
+        },
+        {
+          "text": "Mesothelzellen",
+          "explain": "Mesothel kleidet die Körperhöhlen aus, nicht Hohlräume im Nervengewebe."
+        },
+        {
+          "text": "Urothelzellen",
+          "explain": "Urothel ist mehrschichtig mit großen Deckzellen."
+        },
+        {
+          "text": "Schwann-Zellen",
+          "explain": "Schwann-Zellen umhüllen Axone im peripheren Nervensystem."
+        },
+        {
+          "text": "Follikelepithelzellen",
+          "explain": "Follikelepithel umgibt kolloidgefüllte Bläschen der Schilddrüse."
+        }
+      ],
+      "explanation": "Der Hohlraum ist der **Zentralkanal** des Rückenmarks, ein Liquorraum. Er wird einlagig von **Ependymzellen** ausgekleidet, die Kinozilien und Mikrovilli tragen.",
+      "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 112, 124"
+    },
+    {
+      "id": "ds3-kh-organ",
+      "type": "single",
+      "blind": true,
+      "question": "Was zeigt dieses Präparat?",
+      "image": "images/ds-kleinhirn-purkinje.jpg",
+      "options": [
+        {
+          "text": "Kleinhirnrinde mit Purkinje-Zellen",
+          "correct": true
+        },
+        {
+          "text": "Graue Substanz des Rückenmarks",
+          "explain": "Dort liegen die großen Neurone verstreut, nicht in einer einzigen Reihe an einer Schichtgrenze."
+        },
+        {
+          "text": "Spinalganglion",
+          "explain": "Im Spinalganglion liegen runde Somata dicht gepackt in Gruppen."
+        },
+        {
+          "text": "Peripherer Nerv",
+          "explain": "Ein Nerv enthält keine Nervenzellkörper."
+        },
+        {
+          "text": "Knochenschliff",
+          "explain": "Im Knochenschliff sähe man Osteone mit Havers-Kanälen."
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Knorpelzellen liegen in Höhlen einer festen Matrix."
+        }
+      ],
+      "explanation": "Große Nervenzellkörper liegen in **einer Reihe** genau an der Grenze zwischen einer helleren und einer dunkleren, kernreichen Schicht: die **Purkinje-Zellen** der Kleinhirnrinde. Ihr ausgedehnter Dendritenbaum vergrößert die Oberfläche für Synapsen (ca. 250.000 pro Zelle).",
+      "source": "Digitaler Schnitt Kleinhirn (Golgi); VL-Skript ZUG Teil 2, S. 112"
+    },
+    {
+      "id": "ds3-f-he",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds3-skm-quer-rand.jpg",
+      "options": [
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "correct": true
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        },
+        {
+          "text": "Nissl-Färbung (Kresylviolett)",
+          "explain": "Die Nissl-Färbung zeigt nur violette Zellkerne und Nissl-Schollen auf fast farblosem Grund."
+        }
+      ],
+      "explanation": "Nur zwei Farbtöne: **blauviolette Kerne** (Hämatoxylin) und **rosa bis rotes** Zytoplasma und Bindegewebe (Eosin). Das ist **HE**. Bei Azan wäre das Bindegewebe zwischen den Muskelfasern blau.",
+      "source": "Digitaler Schnitt JKU 14 Quergestreifte Muskulatur quer (HE)"
+    },
+    {
+      "id": "ds3-f-he2",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds-duodenum-uebersicht.jpg",
+      "options": [
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "correct": true
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        },
+        {
+          "text": "Knochenfärbung nach Schmorl",
+          "explain": "Die Schmorl-Färbung zeigt rotbraune Knochenmatrix mit dunklen Lakunen und Kanälchen."
+        },
+        {
+          "text": "Versilberung nach Golgi",
+          "explain": "Versilberungen zeigen schwarze bis dunkelbraune Strukturen auf gelbbraunem Grund."
+        }
+      ],
+      "explanation": "Kernreiche Schleimhaut blauviolett, Muskulatur und Bindegewebe in Rosatönen, Schleimdrüsen hell: **HE**. Bei Azan wären Bindegewebe und Schleim blau.",
+      "source": "Digitaler Schnitt JKU 68 Duodenum (HE)"
+    },
+    {
+      "id": "ds3-f-azan",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds3-ureter-quer.jpg",
+      "options": [
+        {
+          "text": "Azan",
+          "correct": true
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        },
+        {
+          "text": "Nissl-Färbung (Kresylviolett)",
+          "explain": "Die Nissl-Färbung zeigt nur violette Zellkerne und Nissl-Schollen auf fast farblosem Grund."
+        }
+      ],
+      "explanation": "Drei Farben: **Bindegewebe kräftig blau** (Anilinblau am Kollagen), **Kerne rot** (Azokarmin) und Muskulatur rötlich-violett. Das ist **Azan**. In HE wäre das Bindegewebe rosa, bei Astrablau wäre das Kollagen nicht blau, sondern blassrosa.",
+      "source": "Digitaler Schnitt JKU 79 Ureter (Azan)"
+    },
+    {
+      "id": "ds3-f-azan2",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds-lippe-bindegewebe.jpg",
+      "options": [
+        {
+          "text": "Azan",
+          "correct": true
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        },
+        {
+          "text": "Knochenfärbung nach Schmorl",
+          "explain": "Die Schmorl-Färbung zeigt rotbraune Knochenmatrix mit dunklen Lakunen und Kanälchen."
+        }
+      ],
+      "explanation": "**Kollagenes Bindegewebe blau**, Epithel und Muskulatur rot bis violett, Kerne rot: **Azan**. Die leeren Waben sind Fettzellen, deren Fett herausgelöst wurde.",
+      "source": "Digitaler Schnitt JKU 60 Lippe (Azan)"
+    },
+    {
+      "id": "ds3-f-azan3",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds3-herz-laengs-azan.jpg",
+      "options": [
+        {
+          "text": "Azan",
+          "correct": true
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        },
+        {
+          "text": "Versilberung nach Golgi",
+          "explain": "Versilberungen zeigen schwarze bis dunkelbraune Strukturen auf gelbbraunem Grund."
+        }
+      ],
+      "explanation": "**Muskulatur kräftig rot**, das feine **Bindegewebe** dazwischen **blau**: Diese Trennung leistet die **Azan**-Färbung. In HE wären Muskel und Bindegewebe beide rosa.",
+      "source": "Digitaler Schnitt JKU 17 Herzmuskulatur"
+    },
+    {
+      "id": "ds3-f-el",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds3-ohr-elastischer-knorpel.jpg",
+      "options": [
+        {
+          "text": "Elastika-Färbung",
+          "correct": true
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
+        },
+        {
+          "text": "Versilberung nach Golgi",
+          "explain": "Versilberungen zeigen schwarze bis dunkelbraune Strukturen auf gelbbraunem Grund."
+        },
+        {
+          "text": "Knochenfärbung nach Schmorl",
+          "explain": "Die Schmorl-Färbung zeigt rotbraune Knochenmatrix mit dunklen Lakunen und Kanälchen."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        }
+      ],
+      "explanation": "Das ganze Präparat ist einfarbig **braunrot**, am kräftigsten dort, wo elastische Fasern liegen (Netze im Knorpel, Fasern in der Dermis): **Elastika-Färbung**. Eine Kernfärbung in anderer Farbe fehlt.",
+      "source": "Digitaler Schnitt JKU 11 Elastischer Knorpel (Elastika)"
+    },
+    {
+      "id": "ds3-f-ab",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds-hyalin-astrablau-perichondrium.jpg",
+      "options": [
+        {
+          "text": "Astrablau-Kernechtrot",
+          "correct": true
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        },
+        {
+          "text": "Nissl-Färbung (Kresylviolett)",
+          "explain": "Die Nissl-Färbung zeigt nur violette Zellkerne und Nissl-Schollen auf fast farblosem Grund."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        }
+      ],
+      "explanation": "**Knorpelmatrix blau**, **Kerne rot**, das kollagene Perichondrium nur **blassrosa**: **Astrablau-Kernechtrot**. Bei Azan wäre gerade das Kollagen des Perichondriums kräftig blau.",
+      "source": "Digitaler Schnitt Hyaliner Knorpel (Astrablau-Kernechtrot)"
+    },
+    {
+      "id": "ds3-f-kb",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds-rm-uebersicht.jpg",
+      "options": [
+        {
+          "text": "Klüver-Barrera",
+          "correct": true
+        },
+        {
+          "text": "Nissl-Färbung (Kresylviolett)",
+          "explain": "Die Nissl-Färbung zeigt nur violette Zellkerne und Nissl-Schollen auf fast farblosem Grund."
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Versilberung nach Golgi",
+          "explain": "Versilberungen zeigen schwarze bis dunkelbraune Strukturen auf gelbbraunem Grund."
+        }
+      ],
+      "explanation": "Die faserreiche weiße Substanz ist kräftig **blau bis türkis** (Myelin, Luxol Fast Blue), die graue Substanz blasser: **Klüver-Barrera**. Bei der reinen Nissl-Färbung bliebe das Myelin ungefärbt.",
+      "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera)"
+    },
+    {
+      "id": "ds3-f-nissl",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds-rm-nissl-neuron.jpg",
+      "options": [
+        {
+          "text": "Nissl-Färbung (Kresylviolett)",
+          "correct": true
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
+        },
+        {
+          "text": "Versilberung nach Golgi",
+          "explain": "Versilberungen zeigen schwarze bis dunkelbraune Strukturen auf gelbbraunem Grund."
+        },
+        {
+          "text": "Astrablau-Kernechtrot",
+          "explain": "Astrablau-Kernechtrot färbt proteoglykanreiche Matrix blau und Kerne rot, Kollagen bleibt blassrosa."
+        }
+      ],
+      "explanation": "Auf fast farblosem Grund sind nur **Zellkerne** und die **Nissl-Schollen** im Soma und in den Dendriten der Neurone violett: **Nissl-Färbung**. Bei Klüver-Barrera wären zusätzlich die Markscheiden blau.",
+      "source": "Digitaler Schnitt Rückenmark (Nissl)"
+    },
+    {
+      "id": "ds3-f-golgi",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds-kleinhirn-purkinje-detail.jpg",
+      "options": [
+        {
+          "text": "Versilberung nach Golgi",
+          "correct": true
+        },
+        {
+          "text": "Knochenfärbung nach Schmorl",
+          "explain": "Die Schmorl-Färbung zeigt rotbraune Knochenmatrix mit dunklen Lakunen und Kanälchen."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        },
+        {
+          "text": "Nissl-Färbung (Kresylviolett)",
+          "explain": "Die Nissl-Färbung zeigt nur violette Zellkerne und Nissl-Schollen auf fast farblosem Grund."
+        }
+      ],
+      "explanation": "**Schwarze** Fasern und Fortsätze auf **gelb- bis goldbraunem** Grund: eine **Versilberung**. Silbersalze lagern sich an Nervenzellen und ihren Fortsätzen ab.",
+      "source": "Digitaler Schnitt Kleinhirn (Versilberung nach Golgi)"
+    },
+    {
+      "id": "ds3-f-schmorl",
+      "type": "single",
+      "blind": true,
+      "question": "Mit welcher Färbung wurde dieses Präparat gefärbt?",
+      "image": "images/ds-knochen-schliff-osteone.jpg",
+      "options": [
+        {
+          "text": "Knochenfärbung nach Schmorl",
+          "correct": true
+        },
+        {
+          "text": "Versilberung nach Golgi",
+          "explain": "Versilberungen zeigen schwarze bis dunkelbraune Strukturen auf gelbbraunem Grund."
+        },
+        {
+          "text": "Elastika-Färbung",
+          "explain": "Die Elastika-Färbung hebt elastische Fasern einfarbig dunkel hervor (braunrot bis schwarzviolett), der Rest bleibt blass."
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
+        },
+        {
+          "text": "Klüver-Barrera",
+          "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
+        }
+      ],
+      "explanation": "**Rotbraune Knochenmatrix**, darin dunkle Lakunen und Kanälchen in konzentrischen Reihen um helle Kanäle: **Knochenfärbung nach Schmorl**. Sie stellt die Knochenzellhöhlen und ihre Ausläufer dar.",
+      "source": "Digitaler Schnitt Knochen (Schmorl)"
+    },
+    {
+      "id": "ds3-f-azan-farben",
+      "type": "single",
+      "blind": true,
+      "question": "Warum ist das Bindegewebe unter dem Epithel in diesem Präparat kräftig blau?",
+      "image": "images/ds3-oesophagus-epithel-azan.jpg",
+      "options": [
+        {
+          "text": "Azan-Färbung: Anilinblau bindet an die Kollagenfasern",
+          "correct": true
+        },
+        {
+          "text": "HE-Färbung: Hämatoxylin bindet an die DNA der Fibrozyten",
+          "explain": "In HE wäre Kollagen rosa, und Hämatoxylin färbt nur Kerne und basophiles Zytoplasma."
+        },
+        {
+          "text": "Astrablau: Der Farbstoff bindet an sulfatierte Glykosaminoglykane",
+          "explain": "Astrablau färbt proteoglykanreiche Matrix wie Knorpel. Kollagenes Bindegewebe bleibt dabei blassrosa."
+        },
+        {
+          "text": "Klüver-Barrera: Luxol Fast Blue bindet an Myelin",
+          "explain": "Luxol Fast Blue färbt Markscheiden im Nervengewebe, nicht das Kollagen unter einem Epithel."
+        },
+        {
+          "text": "Elastika-Färbung: Der Farbstoff bindet an Elastin",
+          "explain": "Elastische Fasern erscheinen braunrot bis schwarzviolett, nicht leuchtend blau."
+        },
+        {
+          "text": "Nissl-Färbung: Kresylviolett bindet an RNA",
+          "explain": "Die Nissl-Färbung stellt Zellkerne und raues ER dar, keine Fasern."
+        }
+      ],
+      "explanation": "In der **Azan**-Färbung bindet das große **Anilinblau**-Molekül an kollagene Fasern, deshalb ist Bindegewebe blau. Azokarmin färbt die Kerne rot, Orange G dichte Strukturen wie die oberflächliche Hornsubstanz orange.",
+      "source": "Digitaler Schnitt JKU 65 Ösophagus (Azan)"
+    },
+    {
+      "id": "ds3-f-he-knorpel",
+      "type": "single",
+      "blind": true,
+      "question": "Warum ist der Knorpel in diesem HE-Präparat kräftig violett und nicht rosa?",
+      "image": "images/ds-trachea-laengs-knorpel.jpg",
+      "options": [
+        {
+          "text": "Die sulfatierten Glykosaminoglykane der Matrix sind negativ geladen und binden Hämatoxylin (basophil)",
+          "correct": true
+        },
+        {
+          "text": "Die Matrix enthält viele Ribosomen",
+          "explain": "Ribosomen liegen im Zytoplasma, nicht in der extrazellulären Matrix."
+        },
+        {
+          "text": "Kollagen Typ II bindet Hämatoxylin",
+          "explain": "Kollagen ist azidophil, es bindet Eosin."
+        },
+        {
+          "text": "Die Matrix ist verkalkt",
+          "explain": "Verkalkung betrifft Kalkknorpel, nicht die normale Trachealspange."
+        },
+        {
+          "text": "Der Knorpel enthält besonders viele Zellkerne",
+          "explain": "Die Färbung liegt in der zellfreien Matrix zwischen den Chondrozyten."
+        },
+        {
+          "text": "Elastische Fasern färben sich mit Hämatoxylin",
+          "explain": "Hyaliner Knorpel enthält keine elastischen Netze, und Elastin wird mit Spezialfärbungen dargestellt."
+        }
+      ],
+      "explanation": "Die Knorpelmatrix ist **basophil**, besonders um die Chondrozyten (Knorpelkapsel und Knorpelhof), wegen ihres hohen Gehalts an **Aggrecan**. Dessen negativ geladene Glykosaminoglykane binden den positiv geladenen Farbstoff Hämatoxylin.",
+      "source": "Digitaler Schnitt JKU 57 Trachea längs (HE); VL-Skript ZUG Teil 1, S. 182"
+    },
+    {
+      "id": "ds3-f-fett-leer",
+      "type": "single",
+      "blind": true,
+      "question": "Warum erscheinen die Fettzellen in diesem Präparat als leere Waben?",
+      "image": "images/ds3-trachea-knorpel-fett.jpg",
+      "options": [
+        {
+          "text": "Das Fett wird bei der Einbettung durch Lösungsmittel herausgelöst",
+          "correct": true
+        },
+        {
+          "text": "Fett bindet nur saure Farbstoffe",
+          "explain": "Lipide binden weder saure noch basische Routinefarbstoffe nennenswert, entscheidend ist aber, dass sie gar nicht mehr im Schnitt sind."
+        },
+        {
+          "text": "Die Zellen sind abgestorben",
+          "explain": "Die dünnen Zytoplasmasäume und Kerne sind erhalten."
+        },
+        {
+          "text": "Es handelt sich um Lufträume (Alveolen)",
+          "explain": "Alveolen gehören zur Lunge. Hier liegen Fettzellen im Bindegewebe um die Knorpelspange."
+        },
+        {
+          "text": "Anilinblau färbt Fett weiß",
+          "explain": "Anilinblau färbt Kollagen blau, es gibt keinen weißen Farbstoff."
+        },
+        {
+          "text": "Es sind mit Schleim gefüllte Becherzellen",
+          "explain": "Becherzellen liegen einzeln in einem Epithel, nicht als Gewebe im Bindegewebe."
+        }
+      ],
+      "explanation": "Bei der Routine-Einbettung wird das Gewebe mit Alkohol und organischen Lösungsmitteln behandelt. Dabei werden die Lipide **herausgelöst**. Von der univakuolären Fettzelle bleiben nur der schmale Zytoplasmasaum und der randständige Kern.",
+      "source": "Digitaler Schnitt JKU 65 Trachea (Azan); VL-Skript ZUG Teil 1, S. 177"
+    }
+  ]
+}
