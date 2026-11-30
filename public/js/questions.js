@@ -128,10 +128,6 @@ function lightboxWithPins(wrap) {
   el.onclick = () => (el.hidden = true);
 }
 
-function kind(text) {
-  return h('div', { class: 'q-kind' }, text);
-}
-
 function header(q) {
   const parts = [];
   if (q.question) parts.push(rich('div', q.question, { class: 'q-text' }));
@@ -158,7 +154,6 @@ function choice(q, { shuffle: doShuffle }) {
   const selected = new Set();
   let locked = false;
   const el = h('div');
-  el.append(kind(multi ? 'Multiple Choice · mehrere Antworten richtig' : 'Single Choice · eine Antwort richtig'));
   if (q.image) el.append(imageBlock(q).el);
   el.append(...header(q));
   const list = h('div', { class: 'options' });
@@ -280,7 +275,6 @@ function assign(q, { shuffle: doShuffle }) {
   // Layout: Begriffe (pool) stehen über den Feldern. Mit Bild auf breiten
   // Bildschirmen Bild links, Begriffe + Felder rechts, damit alles auf eine Seite passt.
   const el = h('div', { class: `assign${q.image ? ' with-image' : ''}` });
-  el.append(kind(isImage ? 'Bildfrage · Strukturen zuordnen' : 'Zuordnung'));
   let pins = new Map();
   if (q.image) {
     const img = imageBlock(q, isImage ? q.labels : []);
@@ -288,7 +282,6 @@ function assign(q, { shuffle: doShuffle }) {
     el.append(img.el);
   }
   el.append(...header(q));
-  el.append(h('div', { class: 'q-hint' }, 'Ziehe die Begriffe in die Felder, oder tippe erst einen Begriff und dann ein Feld an.'));
 
   const slotsEl = h('div', { class: 'slots' });
   const pool = h('div', { class: 'pool' });
@@ -408,10 +401,8 @@ function order(q, { shuffle: doShuffle }) {
   let locked = false;
   let touched = false;
   const el = h('div');
-  el.append(kind('Reihenfolge'));
   if (q.image) el.append(imageBlock(q).el);
   el.append(...header(q));
-  el.append(h('div', { class: 'q-hint' }, 'Bringe die Einträge in die richtige Reihenfolge (ziehen oder Pfeile).'));
   const list = h('div', { class: 'order-list' });
   el.append(list);
 
@@ -495,7 +486,6 @@ function order(q, { shuffle: doShuffle }) {
 
 function flashcard(q) {
   const el = h('div');
-  el.append(kind('Karteikarte'));
   if (q.image && !q.imageOnBack) el.append(imageBlock(q).el);
   el.append(rich('div', q.front, { class: 'q-text' }));
   return {
