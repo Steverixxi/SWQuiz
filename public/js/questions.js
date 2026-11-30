@@ -70,7 +70,8 @@ function stainInfo(q) {
 
 // ---------- image with optional numbered pins and arrows ----------
 
-function imageBlock(q, labels = []) {
+// labels: Markierungen der Bildfrage. Andere Fragetypen zeigen "marks" (nur Nummer und Position, ohne Antwort).
+function imageBlock(q, labels = q.marks ?? []) {
   const src = api.asset(q.examId, q.image);
   const wrap = h('div', { class: 'q-image' });
   const img = h('img', { src, alt: '', draggable: 'false' });
@@ -140,7 +141,7 @@ function explanationBox(q, correct, extra) {
   if (correct === true) box.append(h('div', { class: 'head' }, icon('circle-check'), 'Richtig'));
   if (correct === false) box.append(h('div', { class: 'head' }, icon('circle-xmark'), 'Nicht richtig'));
   if (extra) box.append(extra);
-  if (q.explanation) box.append(rich('div', q.explanation));
+  if (q.explanation) box.append(rich('div', q.explanation, { class: 'expl' }));
   if (q.source) box.append(h('div', { class: 'src' }, `Quelle: ${q.source}`));
   if (!correct && !q.explanation && !q.source && !extra && correct == null) return null;
   return box;
@@ -277,8 +278,8 @@ function assign(q, { shuffle: doShuffle }) {
   const el = h('div', { class: `assign${q.image ? ' with-image' : ''}` });
   let pins = new Map();
   if (q.image) {
-    const img = imageBlock(q, isImage ? q.labels : []);
-    pins = img.pins;
+    const img = isImage ? imageBlock(q, q.labels) : imageBlock(q);
+    if (isImage) pins = img.pins;
     el.append(img.el);
   }
   el.append(...header(q));

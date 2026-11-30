@@ -5,7 +5,8 @@
     {
       "id": "ds-maus-organe",
       "type": "image",
-      "question": "Junge Maus, Sagittalschnitt (JKU 2, Azan): Ordne die markierten Organe zu.",
+      "blind": true,
+      "question": "Ordne die markierten Organe zu.",
       "image": "images/ds-maus-rumpf.jpg",
       "labels": [
         {
@@ -47,13 +48,14 @@
         "Thymus",
         "Harnblase"
       ],
-      "explanation": "Im Übersichtsschnitt sieht man die Körperhöhlen: Bauchhöhle (Peritonealhöhle) mit Leber und Darmschlingen, Brusthöhle mit Lunge und Herz. Alle diese Höhlen sind von **Mesothel** ausgekleidet.",
+      "explanation": "**Präparat:** Junge Maus, Sagittalschnitt durch den Rumpf (JKU 2, Azan), Lupe.\n\n**Woran du es erkennst:** Ein ganzer Körper in Lupenvergrößerung: außen Haut mit Haarfollikeln, innen die Körperhöhlen mit den Organen. Orientiere dich an eindeutigen Organen: Die Leber ist groß, dicht und gleichmäßig, der Darm zeigt viele runde Anschnitte mit Zotten, die Lunge ist schwammig mit vielen Lufträumen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Leber:** Das größte, dichte und gleichmäßig dunkel gefärbte Organ in der Bauchhöhle.\n**2 Darmschlinge:** Viele runde Anschnitte mit gefalteter Schleimhaut und Zotten nach innen.\n**3 Lunge:** Schwammig, von vielen Lufträumen durchsetzt, im Brustraum.\n**4 Herz:** Kompaktes, muskuläres Organ im Brustraum neben der Lunge, mit blutgefüllten Höhlen.\n**5 Haut mit Haarfollikeln:** Die äußerste Schicht des Körpers, zu erkennen an den regelmäßig aufgereihten Haarfollikeln.\n\n**Hintergrund:** Im Übersichtsschnitt sieht man die Körperhöhlen: Bauchhöhle (Peritonealhöhle) mit Leber und Darmschlingen, Brusthöhle mit Lunge und Herz. Alle diese Höhlen sind von **Mesothel** ausgekleidet.",
       "source": "Digitaler Schnitt JKU 2; VL-Skript ZUG Teil 1, S. 88–89"
     },
     {
       "id": "ds-maus-thorax",
       "type": "image",
-      "question": "Junge Maus, Brustraum (JKU 2, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-maus-thorax.jpg",
       "labels": [
         {
@@ -95,13 +97,14 @@
         "Milz",
         "Niere"
       ],
-      "explanation": "Das Zwerchfell trennt Bauch- und Brusthöhle. Im Azan färbt sich die Knorpelmatrix der Wirbelanlagen blau.",
+      "explanation": "**Präparat:** Junge Maus, Brustraum und Zwerchfellregion (JKU 2, Azan).\n\n**Woran du es erkennst:** Schwammiges Gewebe mit vielen leeren Lufträumen ist Lunge. Ein großer, mit Blut gefüllter Hohlraum mit Muskelwand ist das Herz. Die dichte, gleichmäßige Leber liegt auf der anderen Seite des Zwerchfells. Blaue Blöcke am Rücken sind Knorpel der Wirbelanlagen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Lunge (Alveolen):** Schwammartig: viele leere Lufträume mit dünnen Wänden.\n**2 Herz (mit Blut gefüllt):** Großer Hohlraum, gefüllt mit gleichmäßig rötlich-braunem Blut, umgeben von einer Muskelwand.\n**3 Leber:** Dichtes, gleichmäßig gebautes Organ ohne Lufträume.\n**4 Zwerchfell:** Dünne Muskelplatte zwischen Leber und Lunge. Sie trennt Bauch- und Brusthöhle.\n**5 Wirbelkörper-Anlage aus hyalinem Knorpel:** Kräftig blaue Matrix (Anilinblau färbt die Knorpelgrundsubstanz), am Rücken gelegen.\n\n**Hintergrund:** Das Zwerchfell trennt Bauch- und Brusthöhle. Im Azan färbt sich die Knorpelmatrix der Wirbelanlagen blau.",
       "source": "Digitaler Schnitt JKU 2"
     },
     {
       "id": "ds-maus-mesothel",
       "type": "image",
-      "question": "Oberfläche der Leber, starke Vergrößerung (JKU 2, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-maus-mesothel.jpg",
       "labels": [
         {
@@ -133,13 +136,15 @@
         "Lungenparenchym (Alveolen)",
         "Lumen eines Blutgefäßes"
       ],
-      "explanation": "Das Mesothel ist ein einschichtiges Plattenepithel der serösen Häute (Pleura, Peritoneum, Perikard). Die Zellen sind so flach, dass oft nur die abgeflachten Kerne als feine Linie auffallen.",
+      "explanation": "**Präparat:** Oberfläche der Leber zur Bauchhöhle, junge Maus (JKU 2, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine Organoberfläche grenzt an einen leeren Raum, die Körperhöhle. Die Grenze bildet **eine einzige Lage extrem flacher Zellen**: Man sieht nur eine dünne Linie mit einzelnen abgeflachten Kernen. Das ist einschichtiges Plattenepithel, an den serösen Höhlen heißt es Mesothel.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Mesothel (einschichtiges Plattenepithel):** Dünne Linie mit flachen Kernen genau an der Grenze zwischen Organ und Höhle.\n**2 Leberparenchym:** Dicht gepackte Zellen mit runden, rot gefärbten Kernen, ohne Lufträume.\n**3 Bauchhöhle (Peritonealhöhle):** Leerer, ungefärbter Raum vor der Organoberfläche. Die roten Krümel darin sind ausgetretene Erythrozyten.\n\n**Hintergrund:** Das Mesothel ist ein einschichtiges Plattenepithel der serösen Häute (Pleura, Peritoneum, Perikard). Die Zellen sind so flach, dass oft nur die abgeflachten Kerne als feine Linie auffallen.",
       "source": "Digitaler Schnitt JKU 2; VL-Skript ZUG Teil 1, S. 88–89"
     },
     {
       "id": "ds-maus-mesothel-typ",
       "type": "single",
-      "question": "Welcher Epitheltyp überzieht die Organe in der Bauch- und Brusthöhle (Pfeil)?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 30, "y": 70, "ax": 37.7, "ay": 46.5 }],
+      "question": "Welcher Epitheltyp bildet die markierte Oberfläche?",
       "image": "images/ds-maus-mesothel.jpg",
       "options": [
         {
@@ -156,12 +161,13 @@
           "text": "Urothel"
         }
       ],
-      "explanation": "Mesothel: einschichtiges Plattenepithel der Körperhöhlen ohne Verbindung zur Körperoberfläche, Zellen durch Tight Junctions verbunden, apikal Mikrovilli.",
+      "explanation": "**Präparat:** Oberfläche der Leber zur Bauchhöhle, junge Maus (JKU 2, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine Organoberfläche grenzt an einen leeren Raum, die Körperhöhle. Die Grenze bildet **eine einzige Lage extrem flacher Zellen**: Man sieht nur eine dünne Linie mit einzelnen abgeflachten Kernen. Das ist einschichtiges Plattenepithel, an den serösen Höhlen heißt es Mesothel.\n\n**Hintergrund:** Mesothel: einschichtiges Plattenepithel der Körperhöhlen ohne Verbindung zur Körperoberfläche, Zellen durch Tight Junctions verbunden, apikal Mikrovilli.",
       "source": "VL-Skript ZUG Teil 1, S. 88"
     },
     {
       "id": "ds-maus-mesothel-ort",
       "type": "multiple",
+      "blind": true,
       "question": "In diesem Schnitt sieht man mehrere seröse Höhlen. Welche Häute sind laut Skript mit Mesothel ausgekleidet?",
       "image": "images/ds-maus-rumpf.jpg",
       "options": [
@@ -186,12 +192,14 @@
           "explain": "Mehrschichtig verhorntes Plattenepithel."
         }
       ],
+      "explanation": "**Präparat:** Junge Maus, Sagittalschnitt durch den Rumpf (JKU 2, Azan), Lupe.\n\n**Woran du es erkennst:** Ein ganzer Körper in Lupenvergrößerung: außen Haut mit Haarfollikeln, innen die Körperhöhlen mit den Organen. Orientiere dich an eindeutigen Organen: Die Leber ist groß, dicht und gleichmäßig, der Darm zeigt viele runde Anschnitte mit Zotten, die Lunge ist schwammig mit vielen Lufträumen.",
       "source": "VL-Skript ZUG Teil 1, S. 88"
     },
     {
       "id": "ds-maus-darm-leber",
       "type": "image",
-      "question": "Bauchhöhle (JKU 2, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-maus-bauchhoehle.jpg",
       "labels": [
         {
@@ -220,13 +228,14 @@
         "Niere",
         "Perikardhöhle"
       ],
-      "explanation": "Darm und Leber liegen in der Peritonealhöhle und sind an ihrer Oberfläche von Mesothel (Serosa) überzogen. Die roten Klümpchen in der Höhle sind ausgetretene Erythrozyten (Präparationsartefakt).",
+      "explanation": "**Präparat:** Bauchhöhle der jungen Maus mit Darm und Leber (JKU 2, Azan).\n\n**Woran du es erkennst:** Zwei Organe liegen frei in einem leeren Raum, der Bauchhöhle. Ein rundes Hohlorgan mit fingerförmigen Zotten nach innen ist Darm. Ein dichtes, gleichmäßiges Organ mit glatter Kante ist die Leber.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Darmschlinge mit Zotten:** Runder Anschnitt, innen viele fingerförmige Zotten, die ins Lumen ragen.\n**2 Leber:** Dicht und gleichmäßig, mit scharfer, glatter Kante.\n**3 Peritonealhöhle:** Leerer Raum zwischen den Organen.\n\n**Hintergrund:** Darm und Leber liegen in der Peritonealhöhle und sind an ihrer Oberfläche von Mesothel (Serosa) überzogen. Die roten Klümpchen in der Höhle sind ausgetretene Erythrozyten (Präparationsartefakt).",
       "source": "Digitaler Schnitt JKU 2"
     },
     {
       "id": "ds-sd-organ",
       "type": "single",
-      "question": "Digitaler Schnitt (JKU 40, HE): Welches Organ ist hier in der Übersicht zu sehen?",
+      "blind": true,
+      "question": "Aus welchem Organ stammt dieser Schnitt?",
       "image": "images/ds-schilddruese-lupe.jpg",
       "options": [
         {
@@ -246,13 +255,14 @@
           "explain": "Alveolen sind leer und von dünnen Septen begrenzt."
         }
       ],
-      "explanation": "Typisch sind zahllose, unterschiedlich große **Follikel**, die mit homogen rosa gefärbtem **Kolloid** gefüllt sind, dazwischen bindegewebige Septen mit Blutgefäßen.",
+      "explanation": "**Präparat:** Schilddrüse (JKU 40, HE), Übersicht.\n\n**Woran du es erkennst:** Viele runde bis polygonale Hohlräume (**Follikel**) unterschiedlicher Größe. Jeder ist von einem einschichtigen Epithel umgeben und mit homogenem, rosa **Kolloid** gefüllt. Dazwischen liegen schmale Bindegewebssepten mit Gefäßen, Ausführungsgänge fehlen (endokrine Drüse). Kolloidgefüllte Follikel sind das Kennzeichen der Schilddrüse.\n\n**Hintergrund:** Typisch sind zahllose, unterschiedlich große **Follikel**, die mit homogen rosa gefärbtem **Kolloid** gefüllt sind, dazwischen bindegewebige Septen mit Blutgefäßen.",
       "source": "Digitaler Schnitt JKU 40; VL-Skript ZUG Teil 1, S. 92–93"
     },
     {
       "id": "ds-sd-follikel",
       "type": "image",
-      "question": "Schilddrüse (JKU 40, HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-schilddruese-follikel.jpg",
       "labels": [
         {
@@ -292,13 +302,14 @@
         "Einschichtig mehrreihiges Epithel",
         "Straffes parallelfaseriges Bindegewebe"
       ],
-      "explanation": "Die Follikel sind von einem einschichtigen Epithel ausgekleidet und mit Kolloid gefüllt. Zwischen Follikelgruppen liegt lockeres Bindegewebe mit Gefäßen.",
+      "explanation": "**Präparat:** Schilddrüse (JKU 40, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Viele runde bis polygonale Hohlräume (**Follikel**) unterschiedlicher Größe. Jeder ist von einem einschichtigen Epithel umgeben und mit homogenem, rosa **Kolloid** gefüllt. Dazwischen liegen schmale Bindegewebssepten mit Gefäßen, Ausführungsgänge fehlen (endokrine Drüse). Kolloidgefüllte Follikel sind das Kennzeichen der Schilddrüse.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kolloid im Follikellumen:** Homogene, rosa (eosinophile) Masse, die den Hohlraum ausfüllt. Runde Löcher und Spalten am Rand sind Schrumpfungsartefakte.\n**2 Follikelepithel:** Der schmale, dunklere Zellsaum, der jeden Follikel umgibt.\n**3 Blutgefäß im Bindegewebe zwischen den Follikelgruppen:** Liegt im Septum zwischen den Follikeln und enthält kräftig rote Erythrozyten.\n**4 Lockeres Bindegewebe als gefäßführendes Septum:** Helles, faseriges Gewebe zwischen den Follikelgruppen.\n\n**Hintergrund:** Die Follikel sind von einem einschichtigen Epithel ausgekleidet und mit Kolloid gefüllt. Zwischen Follikelgruppen liegt lockeres Bindegewebe mit Gefäßen.",
       "source": "Digitaler Schnitt JKU 40; VL-Skript ZUG Teil 1, S. 92–93, 173"
     },
     {
       "id": "ds-sd-epithel",
       "type": "image",
-      "question": "Schilddrüse, stärkere Vergrößerung (JKU 40, HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-schilddruese-epithel.jpg",
       "labels": [
         {
@@ -332,13 +343,14 @@
         "Muköses Drüsenendstück",
         "Univakuoläre Fettzelle"
       ],
-      "explanation": "Isoprismatisch (kubisch): Höhe und Breite der Zellen etwa gleich, Kerne rundlich. Hellblaue Pfeile im Skript (S. 93) markieren ebenfalls die mit Erythrozyten gefüllten Blutgefäße.",
+      "explanation": "**Präparat:** Schilddrüse (JKU 40, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Viele runde bis polygonale Hohlräume (**Follikel**) unterschiedlicher Größe. Jeder ist von einem einschichtigen Epithel umgeben und mit homogenem, rosa **Kolloid** gefüllt. Dazwischen liegen schmale Bindegewebssepten mit Gefäßen, Ausführungsgänge fehlen (endokrine Drüse). Kolloidgefüllte Follikel sind das Kennzeichen der Schilddrüse.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kolloid:** Homogene, rosa Masse im Follikel.\n**2 Einschichtig isoprismatisches Follikelepithel:** Eine einzige Zelllage um das Kolloid. Die Zellen sind etwa so hoch wie breit und haben runde Kerne, die wie eine Perlenkette aufgereiht sind.\n**3 Blutgefäß mit Erythrozyten:** Das Lumen ist dicht gefüllt mit kleinen, kernlosen, kräftig roten Scheiben.\n\n**Hintergrund:** Isoprismatisch (kubisch): Höhe und Breite der Zellen etwa gleich, Kerne rundlich. Hellblaue Pfeile im Skript (S. 93) markieren ebenfalls die mit Erythrozyten gefüllten Blutgefäße.",
       "source": "Digitaler Schnitt JKU 40; VL-Skript ZUG Teil 1, S. 92–93"
     },
     {
       "id": "ds-sd-epitheltyp",
       "type": "single",
-      "question": "Welcher Epitheltyp kleidet die Follikel in diesem Präparat aus?",
+      "blind": true,
+      "question": "Welcher Epitheltyp kleidet die Hohlräume in diesem Präparat aus?",
       "image": "images/ds-schilddruese-epithel.jpg",
       "options": [
         {
@@ -357,12 +369,13 @@
           "text": "Mehrschichtiges Epithel"
         }
       ],
-      "explanation": "Laut Skript kommt isoprismatisches Epithel u. a. in Schilddrüsenfollikeln, kleinen Gallengängen und im Sammelrohr der Niere vor.",
+      "explanation": "**Präparat:** Schilddrüse (JKU 40, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Viele runde bis polygonale Hohlräume (**Follikel**) unterschiedlicher Größe. Jeder ist von einem einschichtigen Epithel umgeben und mit homogenem, rosa **Kolloid** gefüllt. Dazwischen liegen schmale Bindegewebssepten mit Gefäßen, Ausführungsgänge fehlen (endokrine Drüse). Kolloidgefüllte Follikel sind das Kennzeichen der Schilddrüse.\n\n**Hintergrund:** Laut Skript kommt isoprismatisches Epithel u. a. in Schilddrüsenfollikeln, kleinen Gallengängen und im Sammelrohr der Niere vor.",
       "source": "Digitaler Schnitt JKU 40; VL-Skript ZUG Teil 1, S. 92"
     },
     {
       "id": "ds-sd-kolloid",
       "type": "single",
+      "blind": true,
       "question": "Was füllt die rundlichen Hohlräume in diesem Präparat aus?",
       "image": "images/ds-schilddruese-follikel.jpg",
       "options": [
@@ -381,13 +394,14 @@
           "explain": "Fettzellen erscheinen im HE-Schnitt leer, weil das Fett herausgelöst wird."
         }
       ],
-      "explanation": "Die Schilddrüse ist eine endokrine Drüse (kein Ausführungsgang). Das Sekret wird im Follikellumen als Kolloid gespeichert.",
+      "explanation": "**Präparat:** Schilddrüse (JKU 40, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Viele runde bis polygonale Hohlräume (**Follikel**) unterschiedlicher Größe. Jeder ist von einem einschichtigen Epithel umgeben und mit homogenem, rosa **Kolloid** gefüllt. Dazwischen liegen schmale Bindegewebssepten mit Gefäßen, Ausführungsgänge fehlen (endokrine Drüse). Kolloidgefüllte Follikel sind das Kennzeichen der Schilddrüse.\n\n**Hintergrund:** Die Schilddrüse ist eine endokrine Drüse (kein Ausführungsgang). Das Sekret wird im Follikellumen als Kolloid gespeichert.",
       "source": "Digitaler Schnitt JKU 40; VL-Skript ZUG Teil 1, S. 81 und 100"
     },
     {
       "id": "ds-duo-uebersicht",
       "type": "image",
-      "question": "Duodenum, Querschnitt (JKU 68, HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-duodenum-uebersicht.jpg",
       "labels": [
         {
@@ -427,13 +441,14 @@
         "Urothel",
         "Hyaliner Knorpel"
       ],
-      "explanation": "Kennzeichen des Duodenums sind die mukösen **Brunner-Drüsen** in der Submukosa. Die Schleimhaut ist von einschichtig hochprismatischem Epithel überzogen.",
+      "explanation": "**Präparat:** Duodenum, Querschnitt (JKU 68, HE), Übersicht.\n\n**Woran du es erkennst:** Darmwand mit fingerförmigen **Zotten** zum Lumen und einschichtig hochprismatischem Epithel mit hellen **Becherzellen**. Den Abschnitt verrät die Submukosa: Nur im **Duodenum** liegen dort dicke Pakete heller, muköser **Brunner-Drüsen**.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Schleimhaut (Mukosa) mit Zotten:** Die innerste Schicht am Lumen: dicht und dunkler violett, mit Zotten und schlauchförmigen Krypten.\n**2 Brunner-Drüsen in der Submukosa:** Helle, blass gefärbte Drüsenpakete unter der Schleimhaut, in Läppchen gegliedert.\n**3 Tunica muscularis:** Kräftig rosa Band aus glatter Muskulatur, das außen um die Wand läuft.\n**4 Blutgefäß in der Submukosa:** Rundes Lumen mit eigener Wand im Bindegewebe, gefüllt mit rosa Inhalt.\n\n**Hintergrund:** Kennzeichen des Duodenums sind die mukösen **Brunner-Drüsen** in der Submukosa. Die Schleimhaut ist von einschichtig hochprismatischem Epithel überzogen.",
       "source": "Digitaler Schnitt JKU 68; VL-Skript ZUG Teil 1, S. 92, 94, 100"
     },
     {
       "id": "ds-duo-schleimhaut",
       "type": "image",
-      "question": "Duodenum, mittlere Vergrößerung (JKU 68, HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-duodenum-schleimhaut.jpg",
       "labels": [
         {
@@ -465,13 +480,14 @@
         "Schleimhautfalte mit Urothel",
         "Lumen eines Blutgefäßes"
       ],
-      "explanation": "Die Brunner-Drüsen sind laut Skript ein Beispiel für rein muköse Drüsen.",
+      "explanation": "**Präparat:** Duodenum (JKU 68, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Darmwand mit fingerförmigen **Zotten** zum Lumen und einschichtig hochprismatischem Epithel mit hellen **Becherzellen**. Den Abschnitt verrät die Submukosa: Nur im **Duodenum** liegen dort dicke Pakete heller, muköser **Brunner-Drüsen**.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Brunner-Drüsen (mukös):** Helle, schaumige Drüsenzellen mit flachen, an die Basis gedrückten Kernen, in Läppchen angeordnet.\n**2 Zotte (Villus):** Fingerförmiger Fortsatz der Schleimhaut, der frei ins Lumen ragt.\n**3 Darmlumen:** Leerer Raum, in den die Zotten hineinragen.\n\n**Hintergrund:** Die Brunner-Drüsen sind laut Skript ein Beispiel für rein muköse Drüsen.",
       "source": "Digitaler Schnitt JKU 68; VL-Skript ZUG Teil 1, S. 100"
     },
     {
       "id": "ds-duo-epithel",
       "type": "image",
-      "question": "Duodenum, starke Vergrößerung (JKU 68, HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-duodenum-epithel.jpg",
       "labels": [
         {
@@ -505,13 +521,14 @@
         "Univakuoläre Fettzelle",
         "Straffes geflechtartiges Bindegewebe"
       ],
-      "explanation": "Hochprismatisch: Zellen höher als breit, längsovale Kerne in einer Reihe. Becherzellen sind intraepitheliale (unizelluläre) Drüsen und erscheinen im HE-Schnitt hell, weil der Schleim kaum angefärbt wird.",
+      "explanation": "**Präparat:** Duodenum, Zotten (JKU 68, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Fingerförmige Zotten, überzogen von **einer Lage hoher, schlanker Zellen** mit längsovalen Kernen in einer Reihe: einschichtig hochprismatisches Epithel. Dazwischen liegen helle, rundliche **Becherzellen**. Das Innere der Zotte ist zellreiches Bindegewebe. Dieses Bild ist typisch für die Darmschleimhaut.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Becherzelle:** Helle, rundliche bis kelchförmige Zelle im Epithel. Der Schleim wird in HE kaum angefärbt, deshalb wirkt sie leer.\n**2 Einschichtig hochprismatisches Epithel:** Eine Lage hoher, schlanker Zellen, die längsovalen Kerne stehen in einer Reihe nahe der Basis.\n**3 Lamina propria mit freien Bindegewebszellen:** Zellreiches Bindegewebe im Inneren der Zotte, voller kleiner, dunkler, runder Kerne.\n\n**Hintergrund:** Hochprismatisch: Zellen höher als breit, längsovale Kerne in einer Reihe. Becherzellen sind intraepitheliale (unizelluläre) Drüsen und erscheinen im HE-Schnitt hell, weil der Schleim kaum angefärbt wird.",
       "source": "Digitaler Schnitt JKU 68; VL-Skript ZUG Teil 1, S. 92, 94, 100"
     },
     {
       "id": "ds-duo-epitheltyp",
       "type": "single",
-      "question": "Welches Epithel kleidet die Schleimhaut des Duodenums aus?",
+      "blind": true,
+      "question": "Welches Epithel überzieht die Oberfläche in diesem Präparat?",
       "image": "images/ds-duodenum-epithel.jpg",
       "options": [
         {
@@ -530,13 +547,15 @@
           "text": "Einschichtig isoprismatisches Epithel"
         }
       ],
-      "explanation": "Laut Skript kommt hochprismatisches Epithel in vielen Hohlorganen vor, z. B. Magen, Darm, Gallenblase und Uterus.",
+      "explanation": "**Präparat:** Duodenum, Zotten (JKU 68, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Fingerförmige Zotten, überzogen von **einer Lage hoher, schlanker Zellen** mit längsovalen Kernen in einer Reihe: einschichtig hochprismatisches Epithel. Dazwischen liegen helle, rundliche **Becherzellen**. Das Innere der Zotte ist zellreiches Bindegewebe. Dieses Bild ist typisch für die Darmschleimhaut.\n\n**Hintergrund:** Laut Skript kommt hochprismatisches Epithel in vielen Hohlorganen vor, z. B. Magen, Darm, Gallenblase und Uterus.",
       "source": "VL-Skript ZUG Teil 1, S. 92 und 94"
     },
     {
       "id": "ds-duo-becherzelle",
       "type": "single",
-      "question": "Die hellen, rundlichen Zellen im Epithel (Pfeil 1 der Vorfrage) sind Becherzellen. Wie lassen sie sich als Drüse einordnen?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 40, "y": 92, "ax": 38.2, "ay": 80 }],
+      "question": "Wie lässt sich die markierte helle Zelle als Drüse einordnen?",
       "image": "images/ds-duodenum-epithel.jpg",
       "options": [
         {
@@ -553,13 +572,15 @@
           "text": "Holokrine Drüse"
         }
       ],
-      "explanation": "Intraepithelial: Drüsenzellen liegen zwischen den Zellen eines Oberflächenepithels. Becherzellen sind das Beispiel für unizelluläre Drüsen.",
+      "explanation": "**Präparat:** Duodenum, Zotten (JKU 68, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Fingerförmige Zotten, überzogen von **einer Lage hoher, schlanker Zellen** mit längsovalen Kernen in einer Reihe: einschichtig hochprismatisches Epithel. Dazwischen liegen helle, rundliche **Becherzellen**. Das Innere der Zotte ist zellreiches Bindegewebe. Dieses Bild ist typisch für die Darmschleimhaut.\n\n**Hintergrund:** Intraepithelial: Drüsenzellen liegen zwischen den Zellen eines Oberflächenepithels. Becherzellen sind das Beispiel für unizelluläre Drüsen.",
       "source": "VL-Skript ZUG Teil 1, S. 100"
     },
     {
       "id": "ds-duo-brunner",
       "type": "single",
-      "question": "Welche Beschaffenheit hat das Sekret der Drüsen in der Submukosa des Duodenums (Brunner-Drüsen)?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 6, "y": 62 }],
+      "question": "Welche Beschaffenheit hat das Sekret der markierten Drüsen?",
       "image": "images/ds-duodenum-schleimhaut.jpg",
       "options": [
         {
@@ -576,13 +597,14 @@
           "text": "Holokrin (ganze Zelle wird zum Sekret)"
         }
       ],
-      "explanation": "Mukös: zähflüssig, enthält Muzine, weites Lumen. Beispiele laut Skript: Brunner-Drüsen im Duodenum, Ösophagus.",
+      "explanation": "**Präparat:** Duodenum (JKU 68, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Darmwand mit fingerförmigen **Zotten** zum Lumen und einschichtig hochprismatischem Epithel mit hellen **Becherzellen**. Den Abschnitt verrät die Submukosa: Nur im **Duodenum** liegen dort dicke Pakete heller, muköser **Brunner-Drüsen**.\n\n**Hintergrund:** Mukös: zähflüssig, enthält Muzine, weites Lumen. Beispiele laut Skript: Brunner-Drüsen im Duodenum, Ösophagus.",
       "source": "VL-Skript ZUG Teil 1, S. 100"
     },
     {
       "id": "ds-to-uebersicht",
       "type": "image",
-      "question": "Trachea und Ösophagus, Querschnitt (JKU 65, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-trachea-oesophagus-uebersicht.jpg",
       "labels": [
         {
@@ -619,13 +641,14 @@
         "Lumen einer großen Arterie",
         "Lamellenknochen"
       ],
-      "explanation": "Die Trachea wird durch hufeisenförmige Spangen aus hyalinem Knorpel offen gehalten (im Azan blau). Der Ösophagus hat eine dicke Muskelwand und ein gefaltetes, mehrschichtiges Plattenepithel.",
+      "explanation": "**Präparat:** Trachea und Ösophagus, Querschnitt (JKU 65, Azan), Lupe.\n\n**Woran du es erkennst:** Zwei Hohlorgane liegen nebeneinander. Das eine hat ein weites, offenes Lumen und eine dünne Wand mit einer blauen, hufeisenförmigen **Knorpelspange**: die Trachea. Das andere hat ein enges, gefaltetes Lumen und eine dicke, rotbraune **Muskelwand**: der Ösophagus.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Lumen des Ösophagus:** Eng und unregelmäßig gefaltet, weil die Muskelwand das Lumen in Ruhe zusammenzieht.\n**2 Muskelwand des Ösophagus:** Dicke, rotbraune Schicht. Muskulatur färbt sich in Azan rot bis orange.\n**3 Lumen der Trachea:** Weit und offen, weil die Knorpelspange die Wand versteift.\n**4 Trachealknorpel (hyaliner Knorpel):** Schmales, homogen blaues Band in der Wand. Anilinblau färbt die Knorpelmatrix.\n\n**Hintergrund:** Die Trachea wird durch hufeisenförmige Spangen aus hyalinem Knorpel offen gehalten (im Azan blau). Der Ösophagus hat eine dicke Muskelwand und ein gefaltetes, mehrschichtiges Plattenepithel.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 95, 97, 183"
     },
     {
       "id": "ds-to-trachea-wand",
       "type": "image",
-      "question": "Trachea, Wand (JKU 65, Azan): Ordne die markierten Strukturen von innen nach außen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-trachea-wand.jpg",
       "labels": [
         {
@@ -663,13 +686,14 @@
         "Straffes parallelfaseriges Bindegewebe",
         "Einschichtig hochprismatisches Epithel mit Bürstensaum"
       ],
-      "explanation": "Hyaliner Knorpel kommt laut Skript in den Atemwegen vor. Er ist von Perichondrium umgeben und frei von Blutgefäßen.",
+      "explanation": "**Präparat:** Trachea, Wand im Querschnitt (JKU 65, Azan).\n\n**Woran du es erkennst:** Von innen nach außen: ein hohes, dunkles Epithel am Lumen, darunter lockeres Bindegewebe mit Gefäßen, dann eine Spange aus **hyalinem Knorpel** (homogen blau, Zellen in Höhlen), außen Fettgewebe. Flimmerepithel plus Knorpelspange ergibt die Trachea.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Respiratorisches Epithel:** Schmaler, dunkel rotvioletter Saum direkt am Lumen.\n**2 Lockeres Bindegewebe zwischen Epithel und Knorpel, mit Gefäßen:** Helle, locker gewebte Schicht mit feinen blauen Fasern und angeschnittenen Gefäßen.\n**3 Hyaliner Knorpel:** Homogen blaues Band, darin Chondrozyten in kleinen Höhlen, keine sichtbaren Fasern.\n**4 Adventitia mit Fettzellen:** Außen gelegen, große leere Waben. Das Fett wurde herausgelöst.\n\n**Hintergrund:** Hyaliner Knorpel kommt laut Skript in den Atemwegen vor. Er ist von Perichondrium umgeben und frei von Blutgefäßen.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 95, 180–183"
     },
     {
       "id": "ds-to-trachea-epithel",
       "type": "image",
-      "question": "Respiratorisches Epithel der Trachea, starke Vergrößerung (JKU 65, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-trachea-epithel.jpg",
       "labels": [
         {
@@ -715,13 +739,14 @@
         "Elastischer Knorpel",
         "Straffes parallelfaseriges Bindegewebe"
       ],
-      "explanation": "Mehrreihig: Alle Zellen sitzen der Basallamina auf, aber nicht alle erreichen die Oberfläche. Deshalb liegen die Kerne scheinbar in mehreren Reihen. Kinozilien (9×2+2) bewegen den Schleimfilm.",
+      "explanation": "**Präparat:** Trachea, Schleimhaut (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein hohes Epithel, dessen Kerne in **mehreren Höhen** liegen, mit einem feinen Saum aus **Kinozilien** auf der Oberfläche: einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel). Zusammen mit hyalinem Knorpel in der Wand spricht das für die Trachea.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kinozilien:** Feiner, heller, haarartiger Saum auf der Oberfläche des Epithels zum Lumen.\n**2 Einschichtig mehrreihiges Epithel:** Hohe Zellen, die Kerne liegen dicht in mehreren Etagen übereinander.\n**3 Lamina propria (lockeres Bindegewebe):** Weitmaschig, mit wenigen blauen Fasern und vielen einzelnen Zellen mit roten Kernen.\n**4 Blutgefäß in der Lamina propria:** Rundes Lumen mit eigener, dünner Wand im Bindegewebe.\n**5 Hyaliner Knorpel:** Homogen kräftig blau, am Bildrand.\n\n**Hintergrund:** Mehrreihig: Alle Zellen sitzen der Basallamina auf, aber nicht alle erreichen die Oberfläche. Deshalb liegen die Kerne scheinbar in mehreren Reihen. Kinozilien (9×2+2) bewegen den Schleimfilm.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 87 und 95"
     },
     {
       "id": "ds-to-trachea-typ",
       "type": "single",
-      "question": "Wie bezeichnet man das Epithel, das die Trachea auskleidet?",
+      "blind": true,
+      "question": "Wie bezeichnet man dieses Epithel?",
       "image": "images/ds-trachea-epithel.jpg",
       "options": [
         {
@@ -738,13 +763,15 @@
           "text": "Einschichtig hochprismatisches Epithel mit Bürstensaum"
         }
       ],
-      "explanation": "Die Kerne liegen scheinbar in mehreren Reihen. Die oberste Kernreihe gehört zu den Hauptzellen, die bis an die Oberfläche reichen, die unterste zu den Basalzellen (Regeneration).",
+      "explanation": "**Präparat:** Trachea, Schleimhaut (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein hohes Epithel, dessen Kerne in **mehreren Höhen** liegen, mit einem feinen Saum aus **Kinozilien** auf der Oberfläche: einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel). Zusammen mit hyalinem Knorpel in der Wand spricht das für die Trachea.\n\n**Hintergrund:** Die Kerne liegen scheinbar in mehreren Reihen. Die oberste Kernreihe gehört zu den Hauptzellen, die bis an die Oberfläche reichen, die unterste zu den Basalzellen (Regeneration).",
       "source": "VL-Skript ZUG Teil 1, S. 95"
     },
     {
       "id": "ds-to-zilien",
       "type": "single",
-      "question": "Welche Oberflächendifferenzierung trägt das Trachealepithel (Pfeil 1 der Bildfrage)?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 22, "y": 40, "ax": 33, "ay": 44 }],
+      "question": "Welche Oberflächendifferenzierung trägt dieses Epithel an der markierten Stelle?",
       "image": "images/ds-trachea-epithel.jpg",
       "options": [
         {
@@ -761,13 +788,14 @@
           "text": "Primäre Zilien, 9+0-Muster"
         }
       ],
-      "explanation": "Kinozilien kommen laut Skript im Flimmerepithel der Atemwege, in der Tuba uterina, den Ductuli efferentes und im Ependym vor.",
+      "explanation": "**Präparat:** Trachea, Schleimhaut (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein hohes Epithel, dessen Kerne in **mehreren Höhen** liegen, mit einem feinen Saum aus **Kinozilien** auf der Oberfläche: einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel). Zusammen mit hyalinem Knorpel in der Wand spricht das für die Trachea.\n\n**Hintergrund:** Kinozilien kommen laut Skript im Flimmerepithel der Atemwege, in der Tuba uterina, den Ductuli efferentes und im Ependym vor.",
       "source": "VL-Skript ZUG Teil 1, S. 87"
     },
     {
       "id": "ds-to-oeso-wand",
       "type": "image",
-      "question": "Ösophagus, Wand (JKU 65, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-oesophagus-wand.jpg",
       "labels": [
         {
@@ -799,13 +827,14 @@
         "Faserknorpel",
         "Brunner-Drüsen"
       ],
-      "explanation": "Im Azan erscheint kollagenes Bindegewebe blau, Muskulatur rötlich-braun. Das Epithel ist gefaltet und mehrschichtig.",
+      "explanation": "**Präparat:** Ösophagus, Wand im Querschnitt (JKU 65, Azan).\n\n**Woran du es erkennst:** Ein dickes, **mehrschichtiges Plattenepithel** kleidet ein gefaltetes Lumen aus. Darunter folgt blaues Bindegewebe, dann eine sehr dicke Schicht Muskulatur. Mehrschichtiges Plattenepithel plus kräftige Muskelwand, ohne Knorpel: Ösophagus.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Mehrschichtiges Plattenepithel:** Breites Band aus vielen Zelllagen am Lumen, die Zellen flachen nach oben ab.\n**2 Lockeres Bindegewebe unter dem Epithel (verschiebliche Verbindung zur Muskulatur):** Blau gefärbte Kollagenfasern, locker gewebt, mit Spalten.\n**3 Muskelschicht (Tunica muscularis):** Rotbraune, dicht gepackte Felder aus quer und längs getroffenen Muskelfasern.\n\n**Hintergrund:** Im Azan erscheint kollagenes Bindegewebe blau, Muskulatur rötlich-braun. Das Epithel ist gefaltet und mehrschichtig.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 97, 173"
     },
     {
       "id": "ds-to-oeso-epithel",
       "type": "image",
-      "question": "Ösophagus, Epithel (JKU 65, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-oesophagus-epithel.jpg",
       "labels": [
         {
@@ -853,13 +882,14 @@
         "Glatte Muskulatur",
         "Hyaliner Knorpel"
       ],
-      "explanation": "Mehrschichtiges Epithel gliedert sich in **Basalzellschicht, Intermediärschicht und Superfizialschicht**. Nur die Basalzellen erreichen die Basalmembran. Die Zellen wandern nach oben, reifen und flachen ab. Die Kerne werden flacher, bleiben aber bis in die oberste lebende Schicht erkennbar.",
+      "explanation": "**Präparat:** Ösophagus, Epithel (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Viele Zelllagen übereinander. Unten stehen kleine, dicht gepackte Zellen mit dunklen Kernen (Basalzellschicht), darüber werden die Zellen größer und heller (Intermediärschicht), zur Oberfläche hin immer flacher (Superfizialschicht). Dieses Abflachen nach oben kennzeichnet mehrschichtiges Plattenepithel.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Intermediärschicht:** Die breite mittlere Zone: Zellen größer und heller, Kerne weiter auseinander.\n**2 Superfizialschicht mit abgeflachten Zellen:** Die oberste Lage am Lumen: Zellen und Kerne stark abgeflacht, hier kräftig orange gefärbt.\n**3 Basalzellschicht (Proliferationszone):** Die unterste Lage direkt am Bindegewebe: kleine Zellen dicht an dicht, Kerne dunkelrot.\n**4 Bindegewebe der Lamina propria:** Blaue Kollagenfasern direkt unter dem Epithel.\n**5 Blutgefäß im Bindegewebe unter dem Epithel:** Kleines, rundes Lumen mit Wand im blauen Bindegewebe.\n\n**Hintergrund:** Mehrschichtiges Epithel gliedert sich in **Basalzellschicht, Intermediärschicht und Superfizialschicht**. Nur die Basalzellen erreichen die Basalmembran. Die Zellen wandern nach oben, reifen und flachen ab. Die Kerne werden flacher, bleiben aber bis in die oberste lebende Schicht erkennbar.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 97"
     },
     {
       "id": "ds-to-oeso-typ",
       "type": "single",
-      "question": "Wie wird das Epithel des Ösophagus im Kurs eingeordnet?",
+      "blind": true,
+      "question": "Wie wird dieses Epithel im Kurs eingeordnet?",
       "image": "images/ds-oesophagus-epithel.jpg",
       "options": [
         {
@@ -877,13 +907,14 @@
           "text": "Mehrschichtiges prismatisches Epithel"
         }
       ],
-      "explanation": "Laut Skript kommt unverhorntes Plattenepithel in Cornea, Plica vocalis, Mundhöhle, Ösophagus, Pharynx, Vagina und After vor. Präparat im Skript S. 98: Ösophagus.",
+      "explanation": "**Präparat:** Ösophagus, Epithel (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Viele Zelllagen übereinander. Unten stehen kleine, dicht gepackte Zellen mit dunklen Kernen (Basalzellschicht), darüber werden die Zellen größer und heller (Intermediärschicht), zur Oberfläche hin immer flacher (Superfizialschicht). Dieses Abflachen nach oben kennzeichnet mehrschichtiges Plattenepithel.\n\n**Hintergrund:** Laut Skript kommt unverhorntes Plattenepithel in Cornea, Plica vocalis, Mundhöhle, Ösophagus, Pharynx, Vagina und After vor. Präparat im Skript S. 98: Ösophagus.",
       "source": "VL-Skript ZUG Teil 1, S. 97–98"
     },
     {
       "id": "ds-to-basal",
       "type": "single",
-      "question": "Welche Zellen des Ösophagusepithels erreichen die Basalmembran?",
+      "blind": true,
+      "question": "Welche Zellen dieses Epithels erreichen die Basalmembran?",
       "image": "images/ds-oesophagus-epithel.jpg",
       "options": [
         {
@@ -900,13 +931,14 @@
           "text": "Keine, das Epithel liegt frei auf dem Muskel"
         }
       ],
-      "explanation": "Die Basalzellen bilden die Proliferationszone. Gliederung: Basalzellschicht, Intermediärschicht, Superfizialschicht.",
+      "explanation": "**Präparat:** Ösophagus, Epithel (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Viele Zelllagen übereinander. Unten stehen kleine, dicht gepackte Zellen mit dunklen Kernen (Basalzellschicht), darüber werden die Zellen größer und heller (Intermediärschicht), zur Oberfläche hin immer flacher (Superfizialschicht). Dieses Abflachen nach oben kennzeichnet mehrschichtiges Plattenepithel.\n\n**Hintergrund:** Die Basalzellen bilden die Proliferationszone. Gliederung: Basalzellschicht, Intermediärschicht, Superfizialschicht.",
       "source": "VL-Skript ZUG Teil 1, S. 97"
     },
     {
       "id": "ds-ur-uebersicht",
       "type": "image",
-      "question": "Ureter, Querschnitt (JKU 79, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-ureter-uebersicht.jpg",
       "labels": [
         {
@@ -944,13 +976,14 @@
         "Skelettmuskulatur",
         "Brunner-Drüsen"
       ],
-      "explanation": "Im ungedehnten Zustand ist die Schleimhaut des Ureters in Falten gelegt, das Lumen erscheint sternförmig. Das Urothel ist dann deutlich höher als im gedehnten Zustand.",
+      "explanation": "**Präparat:** Ureter, Querschnitt (JKU 79, Azan), Übersicht.\n\n**Woran du es erkennst:** Ein kleines Rohr mit **sternförmigem Lumen**, weil die Schleimhaut im ungedehnten Zustand in Falten liegt. Innen ein dickes, helles Epithel, darum eine Wand aus Muskulatur und blauem Bindegewebe, außen Fettgewebe. Urothel plus sternförmiges Lumen in einem kleinen Rohr: Ureter.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Sternförmiges Lumen:** Schmaler, verzweigter, leerer Spalt in der Mitte.\n**2 Urothel:** Dickes, helles, rötlich-violettes Epithel, das die Falten überzieht.\n**3 Muskelwand mit Bindegewebe:** Dichter, überwiegend blauer Ring um die Schleimhaut, darin rötliche Muskelbündel.\n**4 Adventitia mit Fettgewebe:** Außen gelegen, leere Waben der Fettzellen.\n\n**Hintergrund:** Im ungedehnten Zustand ist die Schleimhaut des Ureters in Falten gelegt, das Lumen erscheint sternförmig. Das Urothel ist dann deutlich höher als im gedehnten Zustand.",
       "source": "Digitaler Schnitt JKU 79; VL-Skript ZUG Teil 1, S. 99"
     },
     {
       "id": "ds-ur-urothel",
       "type": "image",
-      "question": "Ureter, starke Vergrößerung (JKU 79, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-ureter-urothel.jpg",
       "labels": [
         {
@@ -982,13 +1015,14 @@
         "Kinozilien",
         "Hyaliner Knorpel"
       ],
-      "explanation": "Das Urothel hat eine typische apikale Schicht großer, oft mehrkerniger **Deckzellen**. Ihre apikale Membran enthält Uroplakin-Plaques, die zusammen mit gut ausgebildeten Tight Junctions die Barriere gegen den Harn bilden.",
+      "explanation": "**Präparat:** Ureter, Schleimhaut (JKU 79, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein mehrschichtiges Epithel, dessen oberste Zellen **nicht abflachen**: An der Oberfläche liegen große, gewölbte **Deckzellen**. Das unterscheidet Urothel vom mehrschichtigen Plattenepithel. Die Zellen wirken hell, die Zellgrenzen sind gut zu sehen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Urothel (Übergangsepithel):** Dickes Epithel aus mehreren Lagen heller Zellen mit runden Kernen.\n**2 Lamina propria (kollagenes Bindegewebe):** Kräftig blau (Kollagen), direkt unter dem Epithel.\n**3 Apikale Deckzellschicht (Deckzellen, oft mehrkernig):** Die oberste Zelllage am Lumen: große Zellen, die sich kuppelförmig vorwölben.\n\n**Hintergrund:** Das Urothel hat eine typische apikale Schicht großer, oft mehrkerniger **Deckzellen**. Ihre apikale Membran enthält Uroplakin-Plaques, die zusammen mit gut ausgebildeten Tight Junctions die Barriere gegen den Harn bilden.",
       "source": "Digitaler Schnitt JKU 79; VL-Skript ZUG Teil 1, S. 99"
     },
     {
       "id": "ds-ur-typ",
       "type": "single",
-      "question": "Welcher Epitheltyp ist hier dargestellt (Ureter)?",
+      "blind": true,
+      "question": "Welcher Epitheltyp ist hier dargestellt?",
       "image": "images/ds-ureter-urothel.jpg",
       "options": [
         {
@@ -1006,13 +1040,14 @@
           "text": "Mehrschichtiges prismatisches Epithel"
         }
       ],
-      "explanation": "Urothel kleidet Nierenbecken, Ureter, Harnblase und den proximalen Teil der Urethra aus.",
+      "explanation": "**Präparat:** Ureter, Schleimhaut (JKU 79, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein mehrschichtiges Epithel, dessen oberste Zellen **nicht abflachen**: An der Oberfläche liegen große, gewölbte **Deckzellen**. Das unterscheidet Urothel vom mehrschichtigen Plattenepithel. Die Zellen wirken hell, die Zellgrenzen sind gut zu sehen.\n\n**Hintergrund:** Urothel kleidet Nierenbecken, Ureter, Harnblase und den proximalen Teil der Urethra aus.",
       "source": "VL-Skript ZUG Teil 1, S. 86 und 99"
     },
     {
       "id": "ds-ur-dehnung",
       "type": "single",
-      "question": "Warum ist das Urothel in diesem Präparat so hoch und das Lumen sternförmig?",
+      "blind": true,
+      "question": "Warum ist das Epithel in diesem Präparat so hoch und das Lumen sternförmig?",
       "image": "images/ds-ureter-uebersicht.jpg",
       "options": [
         {
@@ -1029,13 +1064,14 @@
           "text": "Das Urothel ist immer gleich hoch, das ist ein Schnittartefakt"
         }
       ],
-      "explanation": "Urothel ist sehr dehnungsfähig und passt sich dem Füllungszustand an. Bei Dehnung werden Reserve-Plaques (diskusförmige Vesikel) in die apikale Membran eingebaut.",
+      "explanation": "**Präparat:** Ureter, Querschnitt (JKU 79, Azan), Übersicht.\n\n**Woran du es erkennst:** Ein kleines Rohr mit **sternförmigem Lumen**, weil die Schleimhaut im ungedehnten Zustand in Falten liegt. Innen ein dickes, helles Epithel, darum eine Wand aus Muskulatur und blauem Bindegewebe, außen Fettgewebe. Urothel plus sternförmiges Lumen in einem kleinen Rohr: Ureter.\n\n**Hintergrund:** Urothel ist sehr dehnungsfähig und passt sich dem Füllungszustand an. Bei Dehnung werden Reserve-Plaques (diskusförmige Vesikel) in die apikale Membran eingebaut.",
       "source": "VL-Skript ZUG Teil 1, S. 99"
     },
     {
       "id": "ds-ur-barriere",
       "type": "multiple",
-      "question": "Welche Barriereeinrichtungen schützen das Urothel laut Skript vor dem Harn?",
+      "blind": true,
+      "question": "Welche Barriereeinrichtungen besitzt dieses Epithel laut Skript?",
       "image": "images/ds-ureter-urothel.jpg",
       "options": [
         {
@@ -1054,12 +1090,14 @@
           "text": "Ein dichter Bürstensaum aus Mikrovilli"
         }
       ],
+      "explanation": "**Präparat:** Ureter, Schleimhaut (JKU 79, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein mehrschichtiges Epithel, dessen oberste Zellen **nicht abflachen**: An der Oberfläche liegen große, gewölbte **Deckzellen**. Das unterscheidet Urothel vom mehrschichtigen Plattenepithel. Die Zellen wirken hell, die Zellgrenzen sind gut zu sehen.",
       "source": "VL-Skript ZUG Teil 1, S. 99"
     },
     {
       "id": "ds-li-uebersicht",
       "type": "image",
-      "question": "Lippe (JKU 60, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-lippe-uebersicht.jpg",
       "labels": [
         {
@@ -1091,13 +1129,14 @@
         "Mehrreihiges Flimmerepithel",
         "Straffes parallelfaseriges Bindegewebe (Sehne)"
       ],
-      "explanation": "Azan: Kollagenfasern blau, Muskelfasern rot. Das Epithel ist über Bindegewebspapillen fest mit dem darunterliegenden Bindegewebe verzahnt.",
+      "explanation": "**Präparat:** Lippe (JKU 60, Azan), Übersicht.\n\n**Woran du es erkennst:** Ein **mehrschichtiges Plattenepithel** mit hohen Bindegewebspapillen bedeckt die Oberfläche. Darunter liegt blaues Bindegewebe, in der Tiefe viele rot gefärbte, quer und längs getroffene **Skelettmuskelfasern**, die sich mit dem Bindegewebe durchflechten. Diese Kombination spricht für die Lippe (M. orbicularis oris).\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Mehrschichtiges Plattenepithel:** Rotvioletter Saum an der Oberfläche, zapfenartig mit dem Bindegewebe verzahnt.\n**2 Skelettmuskulatur (M. orbicularis oris):** Kräftig rote, dicke Fasern in Bündeln, in verschiedenen Richtungen getroffen.\n**3 Kollagenes Bindegewebe unter dem Epithel:** Blaue Fasern direkt unter dem Epithel.\n\n**Hintergrund:** Azan: Kollagenfasern blau, Muskelfasern rot. Das Epithel ist über Bindegewebspapillen fest mit dem darunterliegenden Bindegewebe verzahnt.",
       "source": "Digitaler Schnitt JKU 60"
     },
     {
       "id": "ds-li-epithel",
       "type": "image",
-      "question": "Lippe, Epithel (JKU 60, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-lippe-epithel.jpg",
       "labels": [
         {
@@ -1118,7 +1157,7 @@
           "n": 3,
           "x": 58,
           "y": 9,
-          "answer": "Kollagenes Bindegewebe (blau)"
+          "answer": "Kollagenes Bindegewebe"
         },
         {
           "n": 4,
@@ -1145,13 +1184,14 @@
         "Glatte Muskulatur",
         "Retikuläres Bindegewebe"
       ],
-      "explanation": "Die Basalzellen grenzen an das Bindegewebe und bilden die Proliferationszone. Zur Oberfläche hin flachen die Zellen ab.",
+      "explanation": "**Präparat:** Lippe, Epithel (JKU 60, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein dickes Epithel aus vielen Zelllagen, an der Basis tief mit dem blauen Bindegewebe verzahnt (Bindegewebspapillen). Unten kleine, dicht stehende Basalzellen, zur Oberfläche hin immer flachere Zellen: mehrschichtiges Plattenepithel.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Mehrschichtiges Plattenepithel:** Breite, rotviolette Zone aus vielen Zelllagen.\n**2 Bindegewebspapille:** Schmaler Zapfen aus blauem Bindegewebe, der in das Epithel hineinragt.\n**3 Kollagenes Bindegewebe:** Dichte blaue Fasern unter dem Epithel. Anilinblau färbt Kollagen.\n**4 Basalzellschicht:** Die unterste Zelllage an der Grenze zum Bindegewebe, die Kerne stehen dicht gedrängt und sind dunkler.\n**5 Oberflächliche, stark abgeflachte Zellen:** Die oberste Lage am freien Rand, dünn ausgezogen und hier orange gefärbt.\n\n**Hintergrund:** Die Basalzellen grenzen an das Bindegewebe und bilden die Proliferationszone. Zur Oberfläche hin flachen die Zellen ab.",
       "source": "Digitaler Schnitt JKU 60; VL-Skript ZUG Teil 1, S. 97"
     },
     {
       "id": "ds-li-epitheltyp",
       "type": "single",
-      "question": "Als welcher Epitheltyp wird das Epithel der Lippenschleimhaut (JKU 60) im Kurs geführt?",
+      "blind": true,
+      "question": "Als welcher Epitheltyp wird dieses Epithel im Kurs geführt?",
       "image": "images/ds-lippe-epithel.jpg",
       "options": [
         {
@@ -1168,13 +1208,14 @@
           "text": "Urothel"
         }
       ],
-      "explanation": "Laut Skript kommt unverhorntes Plattenepithel u. a. in der **Mundhöhle** vor. Zur Kontrolle: Unverhornt bedeutet, dass alle Zellen in allen Schichten erkennbare Kerne haben.",
+      "explanation": "**Präparat:** Lippe, Epithel (JKU 60, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein dickes Epithel aus vielen Zelllagen, an der Basis tief mit dem blauen Bindegewebe verzahnt (Bindegewebspapillen). Unten kleine, dicht stehende Basalzellen, zur Oberfläche hin immer flachere Zellen: mehrschichtiges Plattenepithel.\n\n**Hintergrund:** Laut Skript kommt unverhorntes Plattenepithel u. a. in der **Mundhöhle** vor. Zur Kontrolle: Unverhornt bedeutet, dass alle Zellen in allen Schichten erkennbare Kerne haben.",
       "source": "VL-Skript ZUG Teil 1, S. 97"
     },
     {
       "id": "ds-li-bgw",
       "type": "image",
-      "question": "Lippe, Bindegewebe unter dem Epithel (JKU 60, Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-lippe-bindegewebe.jpg",
       "labels": [
         {
@@ -1212,12 +1253,13 @@
         "Gallertiges Bindegewebe",
         "Urothel"
       ],
-      "explanation": "Lockeres BGW verbindet Epithelien verschieblich mit der Unterlage, z. B. mit Muskelgewebe. Fettzellen erscheinen leer, weil das Fett bei der Präparation herausgelöst wird.",
+      "explanation": "**Präparat:** Lippe, Bindegewebe unter dem Epithel (JKU 60, Azan).\n\n**Woran du es erkennst:** Unter einem mehrschichtigen Plattenepithel liegt **lockeres Bindegewebe**: weitmaschig, mit wenigen feinen, blauen Fasern und vielen Lücken. Darin liegen Fettzellen und quer getroffene, rote Skelettmuskelfasern.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Mehrschichtiges Plattenepithel:** Rotvioletter Saum an der Oberfläche.\n**2 Lockeres faseriges Bindegewebe:** Feine blaue Fasern in lockerem Geflecht, direkt unter dem Epithel.\n**3 Univakuoläres Fettgewebe:** Große, leere, runde Waben mit dünnem Rand. Das Fett wurde bei der Einbettung herausgelöst.\n**4 Quer angeschnittene Skelettmuskelfasern:** Kräftig rote, runde bis polygonale Scheiben in Gruppen.\n\n**Hintergrund:** Lockeres BGW verbindet Epithelien verschieblich mit der Unterlage, z. B. mit Muskelgewebe. Fettzellen erscheinen leer, weil das Fett bei der Präparation herausgelöst wird.",
       "source": "Digitaler Schnitt JKU 60; VL-Skript ZUG Teil 1, S. 173 und 177"
     },
     {
       "id": "ds-li-locker",
       "type": "multiple",
+      "blind": true,
       "question": "Woran erkennt man das lockere Bindegewebe in diesem Präparat bzw. was zeichnet es laut Skript aus?",
       "image": "images/ds-lippe-bindegewebe.jpg",
       "options": [
@@ -1241,13 +1283,14 @@
           "text": "Es ist frei von Blutgefäßen"
         }
       ],
+      "explanation": "**Präparat:** Lippe, Bindegewebe unter dem Epithel (JKU 60, Azan).\n\n**Woran du es erkennst:** Unter einem mehrschichtigen Plattenepithel liegt **lockeres Bindegewebe**: weitmaschig, mit wenigen feinen, blauen Fasern und vielen Lücken. Darin liegen Fettzellen und quer getroffene, rote Skelettmuskelfasern.",
       "source": "VL-Skript ZUG Teil 1, S. 173"
     },
     {
       "id": "ds-li-azan",
       "type": "matching",
       "blind": true,
-      "question": "Azan-Färbung der Lippe: Ordne die Farben den Geweben zu.",
+      "question": "Ordne die Farben in diesem Präparat den Geweben zu.",
       "image": "images/ds-lippe-bindegewebe.jpg",
       "pairs": [
         {
@@ -1263,6 +1306,7 @@
           "right": "Fettzellen (Fett herausgelöst)"
         }
       ],
+      "explanation": "**Präparat:** Lippe, Bindegewebe unter dem Epithel (JKU 60, Azan).\n\n**Woran du es erkennst:** Unter einem mehrschichtigen Plattenepithel liegt **lockeres Bindegewebe**: weitmaschig, mit wenigen feinen, blauen Fasern und vielen Lücken. Darin liegen Fettzellen und quer getroffene, rote Skelettmuskelfasern.",
       "source": "Digitaler Schnitt JKU 60"
     }
   ]

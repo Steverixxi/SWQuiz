@@ -64,6 +64,7 @@ Statt des Objekts darf die Datei auch direkt eine Liste von Fragen sein.
 | `chapter` | nein | Kapitel (sonst aus der Datei) |
 | `tags` | nein | Liste von Stichworten |
 | `blind` | nein | `true` bei Erkennungsfragen zu Schnittbildern: die ganze Färbe-Info (siehe unten) erscheint erst nach dem Prüfen, damit auch der Name der Färbung die Lösung nicht verrät |
+| `marks` | nein | Markierungen ohne Antwort für alle Typen außer `image`: `[{ "n": 1, "x": 22, "y": 40, "ax": 33, "ay": 44 }]` zeigt Nummer (und Pfeil) im Bild, wenn die Frage nach einer „markierten“ Stelle fragt. Koordinaten wie bei `labels` |
 
 Texte erlauben `**fett**`, `*kursiv*`, `^hoch^`, `~tief~` (z. B. `O~2~`, `Ca^2+^`).
 
@@ -179,6 +180,23 @@ Markdown-Dateien in `notes/` erscheinen im Thema unter „Lernunterlagen“. Die
 - Falsche Optionen plausibel machen, `explain` nutzen, um Verwechslungen zu klären.
 - Bei Bildern nie den Antworttext im Bild lassen (Beschriftungen wegschneiden).
 - IDs mit Kapitelpräfix vergeben (`epi-…`, `bgw-…`), nie wiederverwenden.
+
+### Fragen zu Schnittbildern
+
+- **Vorher wenig, nachher viel.** Der Fragetext nennt weder Organ noch Gewebe,
+  Präparat, Vergrößerung oder Färbung (also nicht „Trachea, starke Vergrößerung
+  (JKU 65, Azan): …“, sondern „Ordne die markierten Strukturen zu.“). Dazu
+  `"blind": true`.
+- Die `explanation` trägt alles nach, in Absätzen (Leerzeile = `\n\n`, neue
+  Zeile = `\n`):
+  1. `**Präparat:**` was es ist (Organ, Schnitt, Färbung, Vergrößerung).
+  2. `**Woran du es erkennst:**` die Merkmale, an denen man Gewebe bzw. Organ
+     erkennt, und wovon man es abgrenzt.
+  3. Bei Bildfragen `**Woran du die markierten Strukturen erkennst:**` mit einer
+     Zeile pro Nummer: `**1 Kinozilien:** Feiner, heller Saum …`.
+  4. `**Hintergrund:**` die Fakten aus dem Skript.
+- Fragt eine Auswahl- oder Zuordnungsfrage nach einer bestimmten Stelle, zeig
+  sie mit `marks` und schreib „die markierte Struktur“.
 
 ## Wie das Timing funktioniert (Kurzfassung)
 

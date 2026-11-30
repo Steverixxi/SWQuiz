@@ -58,6 +58,26 @@ export function validateQuestion(q, where, { hasFile } = {}) {
     errors.push(`${where}: Bild "${q.image}" nicht gefunden`);
   }
 
+  // "marks": Markierungen ohne Antwort, für Fragen, die sich auf eine markierte Stelle im Bild beziehen
+  if (q.marks != null) {
+    if (q.type === 'image') errors.push(`${where}: Bildfragen nutzen "labels", nicht "marks"`);
+    else if (!isStr(q.image)) errors.push(`${where}: "marks" braucht ein "image"`);
+    if (!Array.isArray(q.marks) || q.marks.length < 1) {
+      errors.push(`${where}: "marks" muss eine Liste mit mindestens 1 Markierung sein`);
+    } else {
+      q.marks.forEach((m, i) => {
+        if (!m || m.n == null || !isStr(String(m.n))) errors.push(`${where}: marks[${i}] braucht "n" (Nummer)`);
+        for (const k of ['x', 'y', 'ax', 'ay']) {
+          const need = k === 'x' || k === 'y';
+          if (m && m[k] == null && !need) continue;
+          if (!m || !(typeof m[k] === 'number' && m[k] >= 0 && m[k] <= 100)) {
+            errors.push(`${where}: marks[${i}].${k} muss eine Zahl 0–100 (Prozent) sein`);
+          }
+        }
+      });
+    }
+  }
+
   switch (q.type) {
     case 'single':
       checkOptions(q, where, errors, { exactlyOne: true });

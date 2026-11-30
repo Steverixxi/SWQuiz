@@ -259,6 +259,7 @@ details.qlist .row { padding: 10px 18px; font-size: 14px; }
 .feedback .head { font-weight: 650; margin-bottom: 4px; display: flex; gap: 8px; align-items: center; }
 .feedback.ok .head { color: var(--ok); }
 .feedback.bad .head { color: var(--bad); }
+.feedback .expl { white-space: pre-line; }
 .feedback .src { font-size: 12.5px; color: var(--text-3); margin-top: 8px; }
 
 .study-actions { position: fixed; bottom: 0; right: 0; left: var(--sidebar-w); z-index: 6; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); }

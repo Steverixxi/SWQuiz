@@ -5,7 +5,8 @@
     {
       "id": "ds-rm-uebersicht",
       "type": "image",
-      "question": "Rückenmark quer (Klüver-Barrera), Übersicht: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-rm-uebersicht.jpg",
       "labels": [
         {
@@ -36,13 +37,14 @@
         "Lumen eines Blutgefäßes",
         "Epineurium"
       ],
-      "explanation": "Im Rückenmark liegt die **graue Substanz** innen (Schmetterlingsform, Perikarya der Neurone). Außen liegt die **weiße Substanz** aus myelinisierten Nervenfasern, die zu Tractus gebündelt sind. Die Klüver-Barrera-Färbung färbt Myelin kräftig blau, deshalb ist die weiße Substanz dunkler blau. In der Mitte liegt der Zentralkanal.",
+      "explanation": "**Präparat:** Rückenmark, Querschnitt (Klüver-Barrera), Übersicht.\n\n**Woran du es erkennst:** Ein ovaler Querschnitt mit einer helleren, **schmetterlingsförmigen** Figur in der Mitte (graue Substanz) und einem kräftig blauen Mantel außen (weiße Substanz). Genau im Zentrum liegt ein kleiner Kanal. Graue Substanz innen, weiße Substanz außen: Rückenmark.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Graue Substanz (Schmetterlingsfigur):** Die hellere, schmetterlingsförmige Zone im Zentrum. Sie enthält die Nervenzellkörper.\n**2 Weiße Substanz:** Der kräftig blaue Mantel außen. Luxol Fast Blue färbt das Myelin der Nervenfasern.\n**3 Zentralkanal:** Kleine Öffnung genau in der Mitte der grauen Substanz.\n\n**Hintergrund:** Im Rückenmark liegt die **graue Substanz** innen (Schmetterlingsform, Perikarya der Neurone). Außen liegt die **weiße Substanz** aus myelinisierten Nervenfasern, die zu Tractus gebündelt sind. Die Klüver-Barrera-Färbung färbt Myelin kräftig blau, deshalb ist die weiße Substanz dunkler blau. In der Mitte liegt der Zentralkanal.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 112, 118, 128"
     },
     {
       "id": "ds-rm-neurone",
       "type": "image",
-      "question": "Graue Substanz des Rückenmarks, starke Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-rm-neurone.jpg",
       "labels": [
         {
@@ -76,13 +78,14 @@
         "Purkinje-Zelle",
         "Weiße Substanz mit quer getroffenen Axonen"
       ],
-      "explanation": "Die großen, eckigen Zellen sind **multipolare Neurone**. Ihr Soma enthält viel raues ER (Nissl-Schollen) und ist daher kräftig angefärbt. Davon gehen mehrere Fortsätze aus. Dazwischen liegt das **Neuropil** aus Fortsätzen und Gliazellen mit kleinen Kernen.",
+      "explanation": "**Präparat:** Graue Substanz des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Sehr große, **eckige Zellkörper mit mehreren Fortsätzen** liegen in einem feinfaserigen Filz. Ihr Zytoplasma ist schollig dunkel (Nissl-Substanz), der Kern groß und hell mit deutlichem Nukleolus. Das sind multipolare Neurone in grauer Substanz, hier im Rückenmark.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Perikaryon eines multipolaren Neurons:** Großer, dunkler, eckiger Zellkörper.\n**2 Fortsatz des Neurons:** Zipfel, der vom Zellkörper ausgeht und sich im Neuropil verliert.\n**3 Neuropil:** Feinfaseriger Filz zwischen den Zellkörpern aus Fortsätzen von Neuronen und Glia, ohne große Zellkörper.\n\n**Hintergrund:** Die großen, eckigen Zellen sind **multipolare Neurone**. Ihr Soma enthält viel raues ER (Nissl-Schollen) und ist daher kräftig angefärbt. Davon gehen mehrere Fortsätze aus. Dazwischen liegt das **Neuropil** aus Fortsätzen und Gliazellen mit kleinen Kernen.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 113–114, 118–119"
     },
     {
       "id": "ds-rm-neurontyp",
       "type": "single",
-      "question": "Welcher morphologische Neurontyp ist in diesem Bild der grauen Substanz zu sehen?",
+      "blind": true,
+      "question": "Welcher morphologische Neurontyp ist hier zu sehen?",
       "image": "images/ds-rm-neurone.jpg",
       "options": [
         {
@@ -102,14 +105,14 @@
           "explain": "Diese Zellen haben keinen Fortsatz, der als Axon erkennbar ist."
         }
       ],
-      "explanation": "Die großen Zellen mit mehreren Fortsätzen sind **multipolare Neurone**. Im Rückenmark sind das u. a. große Projektionsneurone (Golgi-Typ I).",
+      "explanation": "**Präparat:** Graue Substanz des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Sehr große, **eckige Zellkörper mit mehreren Fortsätzen** liegen in einem feinfaserigen Filz. Ihr Zytoplasma ist schollig dunkel (Nissl-Substanz), der Kern groß und hell mit deutlichem Nukleolus. Das sind multipolare Neurone in grauer Substanz, hier im Rückenmark.\n\n**Hintergrund:** Die großen Zellen mit mehreren Fortsätzen sind **multipolare Neurone**. Im Rückenmark sind das u. a. große Projektionsneurone (Golgi-Typ I).",
       "source": "VL-Skript ZUG Teil 2, VL 29, S. 114–115, 118"
     },
     {
       "id": "ds-rm-nissl",
       "type": "single",
       "blind": true,
-      "question": "Was sind die dunkel gefärbten Schollen im Zytoplasma der Neurone in diesem Präparat?",
+      "question": "Was sind die dunkel gefärbten Schollen im Zytoplasma der großen Zellen in diesem Präparat?",
       "image": "images/ds-rm-neurone.jpg",
       "options": [
         {
@@ -129,13 +132,14 @@
           "explain": "Gliakerne liegen außerhalb der Neurone im Neuropil."
         }
       ],
-      "explanation": "Im Soma der Neurone liegt viel **raues ER**, das als **Nissl-Schollen** bezeichnet wird. Axone enthalten kein raues ER. Das ist im LM ein wichtiges Kriterium zur Unterscheidung von Axon und Dendrit.",
+      "explanation": "**Präparat:** Graue Substanz des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Sehr große, **eckige Zellkörper mit mehreren Fortsätzen** liegen in einem feinfaserigen Filz. Ihr Zytoplasma ist schollig dunkel (Nissl-Substanz), der Kern groß und hell mit deutlichem Nukleolus. Das sind multipolare Neurone in grauer Substanz, hier im Rückenmark.\n\n**Hintergrund:** Im Soma der Neurone liegt viel **raues ER**, das als **Nissl-Schollen** bezeichnet wird. Axone enthalten kein raues ER. Das ist im LM ein wichtiges Kriterium zur Unterscheidung von Axon und Dendrit.",
       "source": "VL-Skript ZUG Teil 2, VL 29, S. 113"
     },
     {
       "id": "ds-rm-axon-dendrit",
       "type": "single",
-      "question": "Woran unterscheidest du im LM ein Axon von einem Dendriten eines solchen Neurons?",
+      "blind": true,
+      "question": "Woran unterscheidest du im LM ein Axon von einem Dendriten einer solchen Zelle?",
       "image": "images/ds-rm-neurone.jpg",
       "options": [
         {
@@ -155,13 +159,14 @@
           "explain": "Mikrotubuli kommen in Soma, Dendriten und Axon vor."
         }
       ],
-      "explanation": "Merke laut Skript: **Kein rER in Axonen** (im LM erkennbar). Im Axon findet keine Proteinbiosynthese statt, daher der axonale Transport.",
+      "explanation": "**Präparat:** Graue Substanz des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Sehr große, **eckige Zellkörper mit mehreren Fortsätzen** liegen in einem feinfaserigen Filz. Ihr Zytoplasma ist schollig dunkel (Nissl-Substanz), der Kern groß und hell mit deutlichem Nukleolus. Das sind multipolare Neurone in grauer Substanz, hier im Rückenmark.\n\n**Hintergrund:** Merke laut Skript: **Kein rER in Axonen** (im LM erkennbar). Im Axon findet keine Proteinbiosynthese statt, daher der axonale Transport.",
       "source": "VL-Skript ZUG Teil 2, VL 29, S. 113, 116"
     },
     {
       "id": "ds-rm-zentralkanal",
       "type": "image",
-      "question": "Zentralkanal des Rückenmarks (Klüver-Barrera): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-rm-zentralkanal.jpg",
       "labels": [
         {
@@ -193,13 +198,14 @@
         "Lumen eines Blutgefäßes",
         "Weiße Substanz"
       ],
-      "explanation": "Der Zentralkanal ist ein Liquorraum. Er wird von **Ependymzellen** in einer einlagigen Schicht ausgekleidet. Ependymzellen tragen Kinozilien und Mikrovilli und sind über Nexus, Desmosomen und Zonula adhaerens verbunden.",
+      "explanation": "**Präparat:** Zentralkanal des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein ovaler Hohlraum mitten im Nervengewebe, ausgekleidet von **einer einzigen Lage** dicht stehender Zellen mit dunklen Kernen: Ependym um den Zentralkanal. Das Gewebe darum ist feinfaserig mit einzelnen Nervenzellen (graue Substanz).\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Lumen des Zentralkanals (Liquorraum):** Leerer Hohlraum, im Leben mit Liquor gefüllt.\n**2 Ependym:** Kranz dunkler Kerne in einer einzigen Lage direkt am Lumen.\n**3 Graue Substanz:** Feinfaseriges Gewebe um den Kanal mit einzelnen Zellkörpern.\n\n**Hintergrund:** Der Zentralkanal ist ein Liquorraum. Er wird von **Ependymzellen** in einer einlagigen Schicht ausgekleidet. Ependymzellen tragen Kinozilien und Mikrovilli und sind über Nexus, Desmosomen und Zonula adhaerens verbunden.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 124"
     },
     {
       "id": "ds-rm-ependym",
       "type": "multiple",
-      "question": "Welche Aussagen zu den Zellen, die diesen Zentralkanal auskleiden, sind richtig?",
+      "blind": true,
+      "question": "Welche Aussagen zu den Zellen, die diesen Hohlraum auskleiden, sind richtig?",
       "image": "images/ds-rm-zentralkanal.jpg",
       "options": [
         {
@@ -223,14 +229,14 @@
           "explain": "Der Zentralkanal ist ein Liquorraum, kein Gefäß."
         }
       ],
-      "explanation": "Ependymzellen kleiden die Liquorräume des ZNS einlagig aus, tragen Kinozilien und Mikrovilli, entfernen überschüssige Neurotransmitter, puffern K^+^ und regulieren den Austausch zwischen Neuropil und Liquor.",
+      "explanation": "**Präparat:** Zentralkanal des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein ovaler Hohlraum mitten im Nervengewebe, ausgekleidet von **einer einzigen Lage** dicht stehender Zellen mit dunklen Kernen: Ependym um den Zentralkanal. Das Gewebe darum ist feinfaserig mit einzelnen Nervenzellen (graue Substanz).\n\n**Hintergrund:** Ependymzellen kleiden die Liquorräume des ZNS einlagig aus, tragen Kinozilien und Mikrovilli, entfernen überschüssige Neurotransmitter, puffern K^+^ und regulieren den Austausch zwischen Neuropil und Liquor.",
       "source": "VL-Skript ZUG Teil 2, VL 29, S. 112, 124"
     },
     {
       "id": "ds-rm-weisse-substanz",
       "type": "single",
       "blind": true,
-      "question": "Weiße Substanz des Rückenmarks (Klüver-Barrera), stark vergrößert: Was sind die vielen kleinen, blau umrandeten Ringe?",
+      "question": "Was sind die vielen kleinen, blau umrandeten Ringe?",
       "image": "images/ds-rm-weisse-substanz.jpg",
       "options": [
         {
@@ -250,13 +256,14 @@
           "explain": "Im ZNS gibt es kein Fettgewebe."
         }
       ],
-      "explanation": "In der weißen Substanz verlaufen myelinisierte Nervenfasern längs, gebündelt zu Tractus. Quer getroffen sieht man das helle Axon mit einem blau gefärbten **Myelinring** darum.",
+      "explanation": "**Präparat:** Weiße Substanz des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Dicht an dicht liegen kleine Ringe: in der Mitte jeweils ein helles Axon, darum ein blauer Ring aus Myelin. Das sind quer getroffene, myelinisierte Nervenfasern, also weiße Substanz. Große Nervenzellkörper fehlen.\n\n**Hintergrund:** In der weißen Substanz verlaufen myelinisierte Nervenfasern längs, gebündelt zu Tractus. Quer getroffen sieht man das helle Axon mit einem blau gefärbten **Myelinring** darum.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 128"
     },
     {
       "id": "ds-rm-myelin",
       "type": "multiple",
-      "question": "Wodurch unterscheidet sich das Myelin der weißen Substanz in diesem Präparat (ZNS) vom Myelin im PNS?",
+      "blind": true,
+      "question": "Wodurch unterscheidet sich das Myelin in diesem Präparat vom Myelin in einem peripheren Nerv?",
       "image": "images/ds-rm-weisse-substanz.jpg",
       "options": [
         {
@@ -280,13 +287,14 @@
           "explain": "Schwann-Zellen myelinisieren im PNS."
         }
       ],
-      "explanation": "Myelin im ZNS: von Fortsätzen der Oligodendrozyten gebildet, ein Oligodendrozyt bildet Internodien an bis zu 50 Axonen, keine Basallamina, keine Schmidt-Lantermann-Inzisuren.",
+      "explanation": "**Präparat:** Weiße Substanz des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Dicht an dicht liegen kleine Ringe: in der Mitte jeweils ein helles Axon, darum ein blauer Ring aus Myelin. Das sind quer getroffene, myelinisierte Nervenfasern, also weiße Substanz. Große Nervenzellkörper fehlen.\n\n**Hintergrund:** Myelin im ZNS: von Fortsätzen der Oligodendrozyten gebildet, ein Oligodendrozyt bildet Internodien an bis zu 50 Axonen, keine Basallamina, keine Schmidt-Lantermann-Inzisuren.",
       "source": "VL-Skript ZUG Teil 2, VL 29, S. 124, 128"
     },
     {
       "id": "ds-rm-substanzen",
       "type": "matching",
-      "question": "Ordne den Bereichen dieses Rückenmarksquerschnitts ihren Inhalt zu.",
+      "blind": true,
+      "question": "Ordne den Bereichen dieses Querschnitts ihren Inhalt zu.",
       "image": "images/ds-rm-graue-substanz.jpg",
       "pairs": [
         {
@@ -305,7 +313,7 @@
       "distractors": [
         "Spinalganglienzellen mit Mantelzellen"
       ],
-      "explanation": "In der mittleren Vergrößerung sieht man die hellere graue Substanz mit großen Neuronen in der Mitte, umgeben von der dunkler blauen, myelinreichen weißen Substanz.",
+      "explanation": "**Präparat:** Rückenmark, Querschnitt (Klüver-Barrera), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Ein ovaler Querschnitt mit einer helleren, **schmetterlingsförmigen** Figur in der Mitte (graue Substanz) und einem kräftig blauen Mantel außen (weiße Substanz). Genau im Zentrum liegt ein kleiner Kanal. Graue Substanz innen, weiße Substanz außen: Rückenmark.\n\n**Hintergrund:** In der mittleren Vergrößerung sieht man die hellere graue Substanz mit großen Neuronen in der Mitte, umgeben von der dunkler blauen, myelinreichen weißen Substanz.",
       "source": "Digitaler Schnitt Rückenmark quer (Klüver-Barrera); VL-Skript ZUG Teil 2, VL 29, S. 112, 124, 128"
     }
   ]

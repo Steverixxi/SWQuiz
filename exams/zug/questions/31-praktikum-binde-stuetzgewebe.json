@@ -5,7 +5,8 @@
     {
       "id": "ds-se-gewebe",
       "type": "single",
-      "question": "Digitaler Schnitt (HE), mittlere Vergrößerung: Welches Gewebe ist hier dargestellt?",
+      "blind": true,
+      "question": "Welches Gewebe ist hier dargestellt?",
       "image": "images/ds-sehne-uebersicht.jpg",
       "options": [
         {
@@ -25,13 +26,14 @@
           "explain": "Glatte Muskelzellen haben je einen zentralen, zigarrenförmigen Kern und kräftig eosinophiles Zytoplasma. Hier liegen wenige, abgeflachte Kerne zwischen blassen, gewellten Kollagenfasern."
         }
       ],
-      "explanation": "Dicht gepackte, **parallel** in Zugrichtung verlaufende, leicht gewellte Kollagenfaserbündel mit wenigen, abgeflachten Fibrozytenkernen dazwischen: straffes parallelfaseriges Bindegewebe einer Sehne. Unten rechts ein Blutgefäß in einem lockeren Bindegewebsseptum.",
+      "explanation": "**Präparat:** Sehne, Längsschnitt (HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicht gepackte, **parallel** verlaufende, leicht gewellte, rosa Kollagenfaserbündel. Dazwischen liegen nur wenige, schmale, **abgeflachte Kerne** (Fibrozyten) in Reihen. Es gibt keine Querstreifung, und die Kerne liegen zwischen den Bündeln statt in Muskelzellen: straffes parallelfaseriges Bindegewebe, also eine Sehne.\n\n**Hintergrund:** Dicht gepackte, **parallel** in Zugrichtung verlaufende, leicht gewellte Kollagenfaserbündel mit wenigen, abgeflachten Fibrozytenkernen dazwischen: straffes parallelfaseriges Bindegewebe einer Sehne. Unten rechts ein Blutgefäß in einem lockeren Bindegewebsseptum.",
       "source": "Digitaler Schnitt Sehnengewebe (HE); VL-Skript ZUG Teil 1, S. 173–174"
     },
     {
       "id": "ds-se-detail",
       "type": "image",
-      "question": "Sehne, starke Vergrößerung (HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-sehne-detail.jpg",
       "labels": [
         {
@@ -77,12 +79,13 @@
         "Skelettmuskelfaser",
         "Nervenfaserbündel"
       ],
-      "explanation": "Zwischen den parallelen Kollagenfaserbündeln liegen nur einzelne, abgeflachte **Fibrozyten**. Blutgefäße ziehen in schmalen Septen aus **lockerem Bindegewebe** durch die Sehne, das Lumen ist von flachem Endothel ausgekleidet.",
+      "explanation": "**Präparat:** Sehne, Längsschnitt (HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Dicht gepackte, **parallel** verlaufende, leicht gewellte, rosa Kollagenfaserbündel. Dazwischen liegen nur wenige, schmale, **abgeflachte Kerne** (Fibrozyten) in Reihen. Es gibt keine Querstreifung, und die Kerne liegen zwischen den Bündeln statt in Muskelzellen: straffes parallelfaseriges Bindegewebe, also eine Sehne.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Lumen eines kleinen Blutgefäßes:** Leerer, länglicher Hohlraum im Septum.\n**2 Endothel:** Flache Kerne, die das Lumen direkt auskleiden.\n**3 Fibrozytenkern:** Dünner, dunkler, länglicher Kern zwischen den Faserbündeln.\n**4 Kollagenfaserbündel (Typ I):** Gleichmäßig rosa, leicht gewellte Stränge, parallel ausgerichtet und fast kernfrei.\n**5 Lockeres Bindegewebe als gefäßführendes Septum in der Sehne:** Zellreicher Streifen mit vielen Kernen um das Gefäß, lockerer gebaut als die Faserbündel.\n\n**Hintergrund:** Zwischen den parallelen Kollagenfaserbündeln liegen nur einzelne, abgeflachte **Fibrozyten**. Blutgefäße ziehen in schmalen Septen aus **lockerem Bindegewebe** durch die Sehne, das Lumen ist von flachem Endothel ausgekleidet.",
       "source": "Digitaler Schnitt Sehnengewebe (HE); VL-Skript ZUG Teil 1, S. 168, 173–174"
     },
     {
       "id": "ds-se-kollagentyp",
       "type": "single",
+      "blind": true,
       "question": "Welcher Kollagentyp bildet den Hauptteil der Faserbündel in diesem Präparat?",
       "image": "images/ds-sehne-uebersicht.jpg",
       "options": [
@@ -103,13 +106,14 @@
           "explain": "Typ IV bildet keine Fasern, sondern Netzwerke in der Basalmembran."
         }
       ],
-      "explanation": "Straffes Bindegewebe besteht vor allem aus **Typ-I-Kollagen**. Typ I findet sich u. a. in Haut, Ligamenten, Sehnen, Knochen, Faszien und Organkapseln.",
+      "explanation": "**Präparat:** Sehne, Längsschnitt (HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicht gepackte, **parallel** verlaufende, leicht gewellte, rosa Kollagenfaserbündel. Dazwischen liegen nur wenige, schmale, **abgeflachte Kerne** (Fibrozyten) in Reihen. Es gibt keine Querstreifung, und die Kerne liegen zwischen den Bündeln statt in Muskelzellen: straffes parallelfaseriges Bindegewebe, also eine Sehne.\n\n**Hintergrund:** Straffes Bindegewebe besteht vor allem aus **Typ-I-Kollagen**. Typ I findet sich u. a. in Haut, Ligamenten, Sehnen, Knochen, Faszien und Organkapseln.",
       "source": "VL-Skript ZUG Teil 1, S. 168, 174"
     },
     {
       "id": "ds-se-merkmale",
       "type": "multiple",
-      "question": "Welche Aussagen zu diesem Sehnenpräparat sind richtig?",
+      "blind": true,
+      "question": "Welche Aussagen zu diesem Präparat sind richtig?",
       "image": "images/ds-sehne-uebersicht.jpg",
       "options": [
         {
@@ -133,13 +137,14 @@
           "explain": "Das beschreibt lockeres Bindegewebe."
         }
       ],
-      "explanation": "Straff parallelfaseriges BGW: dicke, regelmäßig parallel angeordnete Kollagenbündel (v. a. Typ I), wenig Zellen. Gefäß- und nervenführende Septen aus lockerem BGW durchziehen auch Sehnen.",
+      "explanation": "**Präparat:** Sehne, Längsschnitt (HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicht gepackte, **parallel** verlaufende, leicht gewellte, rosa Kollagenfaserbündel. Dazwischen liegen nur wenige, schmale, **abgeflachte Kerne** (Fibrozyten) in Reihen. Es gibt keine Querstreifung, und die Kerne liegen zwischen den Bündeln statt in Muskelzellen: straffes parallelfaseriges Bindegewebe, also eine Sehne.\n\n**Hintergrund:** Straff parallelfaseriges BGW: dicke, regelmäßig parallel angeordnete Kollagenbündel (v. a. Typ I), wenig Zellen. Gefäß- und nervenführende Septen aus lockerem BGW durchziehen auch Sehnen.",
       "source": "VL-Skript ZUG Teil 1, S. 173–174"
     },
     {
       "id": "ds-se-vorkommen",
       "type": "multiple",
-      "question": "Wo kommt straffes **parallelfaseriges** Bindegewebe wie in diesem Präparat vor?",
+      "blind": true,
+      "question": "Wo kommt das hier gezeigte Gewebe vor?",
       "image": "images/ds-sehne-uebersicht.jpg",
       "options": [
         {
@@ -167,13 +172,14 @@
           "explain": "Organstroma ist meist lockeres BGW."
         }
       ],
-      "explanation": "Laut Skript: parallelfaserig in Sehnen, Bändern, Aponeurosen und am Muskel-Sehnen-Übergang. Geflechtartig z. B. in der Kornea.",
+      "explanation": "**Präparat:** Sehne, Längsschnitt (HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicht gepackte, **parallel** verlaufende, leicht gewellte, rosa Kollagenfaserbündel. Dazwischen liegen nur wenige, schmale, **abgeflachte Kerne** (Fibrozyten) in Reihen. Es gibt keine Querstreifung, und die Kerne liegen zwischen den Bündeln statt in Muskelzellen: straffes parallelfaseriges Bindegewebe, also eine Sehne.\n\n**Hintergrund:** Laut Skript: parallelfaserig in Sehnen, Bändern, Aponeurosen und am Muskel-Sehnen-Übergang. Geflechtartig z. B. in der Kornea.",
       "source": "VL-Skript ZUG Teil 1, S. 173–174"
     },
     {
       "id": "ds-se-fasern-lm",
       "type": "single",
-      "question": "Wie erscheinen kollagene Fasern im Lichtmikroskop, wie hier in der Sehne?",
+      "blind": true,
+      "question": "Wie erscheinen kollagene Fasern im Lichtmikroskop, wie in diesem Präparat?",
       "image": "images/ds-sehne-detail.jpg",
       "options": [
         {
@@ -193,13 +199,14 @@
           "explain": "Das beschreibt Skelettmuskelfasern."
         }
       ],
-      "explanation": "Kollagene Fasern bestehen aus Fibrillen. Im LM sieht man sie als **gewellte Faserbündel**, mehrere Fasern laufen parallel nebeneinander, ohne sich zu verzweigen.",
+      "explanation": "**Präparat:** Sehne, Längsschnitt (HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Dicht gepackte, **parallel** verlaufende, leicht gewellte, rosa Kollagenfaserbündel. Dazwischen liegen nur wenige, schmale, **abgeflachte Kerne** (Fibrozyten) in Reihen. Es gibt keine Querstreifung, und die Kerne liegen zwischen den Bündeln statt in Muskelzellen: straffes parallelfaseriges Bindegewebe, also eine Sehne.\n\n**Hintergrund:** Kollagene Fasern bestehen aus Fibrillen. Im LM sieht man sie als **gewellte Faserbündel**, mehrere Fasern laufen parallel nebeneinander, ohne sich zu verzweigen.",
       "source": "VL-Skript ZUG Teil 1, S. 168, 170"
     },
     {
       "id": "ds-tl-uebersicht",
       "type": "image",
-      "question": "Trachea, Längsschnitt (HE), Übersicht: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-trachea-laengs-uebersicht.jpg",
       "labels": [
         {
@@ -237,13 +244,14 @@
         "Brunner-Drüsen",
         "Schilddrüsenfollikel"
       ],
-      "explanation": "Im Längsschnitt sieht man die Knorpelspangen als lange, kräftig basophile Platten aus **hyalinem Knorpel**. Außen liegt die Adventitia mit Fettgewebe, innen die Schleimhaut mit Drüsen und dem Epithel zum Lumen.",
+      "explanation": "**Präparat:** Trachea, Längsschnitt (JKU 57, HE), Übersicht.\n\n**Woran du es erkennst:** Lange, kräftig violette (basophile) Platten aus **hyalinem Knorpel** liegen hintereinander: längs geschnittene Knorpelspangen. Auf einer Seite liegt die Schleimhaut mit Drüsen und dem Epithel zum Lumen, auf der anderen Fettgewebe. Das ist die Wand der Trachea im Längsschnitt.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Hyaliner Knorpel (Knorpelspange):** Große, homogen violette Platte ohne Gefäße.\n**2 Adventitia mit Fettgewebe:** Helles Gewebe aus leeren Waben an der Außenseite.\n**3 Atemwegsdrüsen:** Kleine, dichte Drüsenpakete zwischen Knorpel und Epithel.\n**4 Schleimhautepithel zum Lumen:** Durchgehender, dunkler Saum an der inneren Oberfläche.\n\n**Hintergrund:** Im Längsschnitt sieht man die Knorpelspangen als lange, kräftig basophile Platten aus **hyalinem Knorpel**. Außen liegt die Adventitia mit Fettgewebe, innen die Schleimhaut mit Drüsen und dem Epithel zum Lumen.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 100, 183"
     },
     {
       "id": "ds-tl-knorpel-mittel",
       "type": "image",
-      "question": "Trachea längs, mittlere Vergrößerung (HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-trachea-laengs-knorpel.jpg",
       "labels": [
         {
@@ -289,13 +297,14 @@
         "Plurivakuoläres Fettgewebe",
         "Brunner-Drüsen"
       ],
-      "explanation": "Der hyaline Knorpel ist von **Perichondrium** bedeckt: eine schmale, faserreiche Schicht mit abgeflachten Zellen am Knorpelrand. Der Knorpel selbst ist gefäßfrei, Gefäße liegen erst im umgebenden Bindegewebe.",
+      "explanation": "**Präparat:** Trachea, Längsschnitt (JKU 57, HE), Knorpelspange bei mittlerer Vergrößerung.\n\n**Woran du es erkennst:** Hyaliner Knorpel: **homogene, basophile Matrix ohne sichtbare Fasern**, darin Chondrozyten in Höhlen. Am Rand geht er in eine schmale, faserige Hülle über, das Perichondrium. Im Knorpel selbst gibt es keine Gefäße, sie liegen erst im Bindegewebe daneben.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Hyaliner Knorpel:** Violette, glasig-homogene Matrix mit Zellen in Höhlen.\n**2 Perichondrium:** Schmaler, rosa, faseriger Saum direkt am Knorpelrand, mit abgeflachten Kernen.\n**3 Fettgewebe:** Leere Waben, das Fett wurde herausgelöst.\n**4 Seromuköse Drüsen:** Dichte Pakete aus Drüsenendstücken, dunklere (seröse) und hellere (muköse) gemischt.\n**5 Blutgefäß im Bindegewebe außerhalb des Knorpels:** Kleines Lumen mit Wand im Bindegewebe. Im Knorpel selbst liegen keine Gefäße.\n\n**Hintergrund:** Der hyaline Knorpel ist von **Perichondrium** bedeckt: eine schmale, faserreiche Schicht mit abgeflachten Zellen am Knorpelrand. Der Knorpel selbst ist gefäßfrei, Gefäße liegen erst im umgebenden Bindegewebe.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 100, 180, 183"
     },
     {
       "id": "ds-tl-knorpel-detail",
       "type": "image",
-      "question": "Hyaliner Knorpel der Trachea, starke Vergrößerung (HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-hyaliner-knorpel.jpg",
       "labels": [
         {
@@ -329,13 +338,14 @@
         "Univakuoläre Fettzelle",
         "Elastische Fasernetze"
       ],
-      "explanation": "Ein sich teilender Chondroblast bildet eine **isogene Gruppe** aus Chondrozyten (Chondron). Chondron und territorialer Matrixsaum bilden zusammen ein Territorium, dazwischen liegen die Interterritorien. Die Kollagenfasern sind im LM nicht sichtbar.",
+      "explanation": "**Präparat:** Hyaliner Knorpel einer Trachealspange (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine glasig-homogene, violette (basophile) Matrix **ohne sichtbare Fasern**. Die Zellen liegen in Knorpelhöhlen, oft zu mehreren dicht beieinander (**isogene Gruppen**). Direkt um die Zellen ist die Matrix am dunkelsten. Gefäße fehlen. Das ist hyaliner Knorpel, hier eine Knorpelspange der Trachea.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Isogene Gruppe (Chondron):** Zwei oder mehr Chondrozyten dicht nebeneinander, nur durch dünne Matrixwände getrennt. Sie stammen von einer Zelle ab.\n**2 Einzelner Chondrozyt in seiner Knorpelhöhle:** Eine einzelne Zelle in einer rundlichen Höhle. Der helle Spalt um die Zelle ist ein Schrumpfungsartefakt.\n**3 Knorpelmatrix:** Die homogene Fläche zwischen den Zellgruppen, ohne Zellen und ohne sichtbare Fasern.\n\n**Hintergrund:** Ein sich teilender Chondroblast bildet eine **isogene Gruppe** aus Chondrozyten (Chondron). Chondron und territorialer Matrixsaum bilden zusammen ein Territorium, dazwischen liegen die Interterritorien. Die Kollagenfasern sind im LM nicht sichtbar.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 181–182"
     },
     {
       "id": "ds-tl-knorpelart",
       "type": "single",
-      "question": "Welche Knorpelart bildet die Spangen dieser Trachea?",
+      "blind": true,
+      "question": "Welche Knorpelart ist hier zu sehen?",
       "image": "images/ds-hyaliner-knorpel.jpg",
       "options": [
         {
@@ -351,13 +361,14 @@
           "explain": "Faserknorpel zeigt sichtbare Kollagen-Typ-I-Bündel und hat kein Perichondrium."
         }
       ],
-      "explanation": "Homogene, basophile Matrix ohne sichtbare Fasern, isogene Gruppen, Perichondrium: **hyaliner Knorpel**. Vorkommen laut Skript: Atemwege, Teile des Nasenskeletts, Rippenansatz, Sternum, Gelenkflächen.",
+      "explanation": "**Präparat:** Hyaliner Knorpel einer Trachealspange (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine glasig-homogene, violette (basophile) Matrix **ohne sichtbare Fasern**. Die Zellen liegen in Knorpelhöhlen, oft zu mehreren dicht beieinander (**isogene Gruppen**). Direkt um die Zellen ist die Matrix am dunkelsten. Gefäße fehlen. Das ist hyaliner Knorpel, hier eine Knorpelspange der Trachea.\n\n**Hintergrund:** Homogene, basophile Matrix ohne sichtbare Fasern, isogene Gruppen, Perichondrium: **hyaliner Knorpel**. Vorkommen laut Skript: Atemwege, Teile des Nasenskeletts, Rippenansatz, Sternum, Gelenkflächen.",
       "source": "VL-Skript ZUG Teil 1, S. 182–184"
     },
     {
       "id": "ds-tl-fasern-unsichtbar",
       "type": "single",
-      "question": "Warum sieht man in der Matrix dieses hyalinen Knorpels keine Kollagenfasern?",
+      "blind": true,
+      "question": "Warum sieht man in der Matrix dieses Gewebes keine Kollagenfasern?",
       "image": "images/ds-hyaliner-knorpel.jpg",
       "options": [
         {
@@ -377,13 +388,14 @@
           "explain": "Herausgewaschen wird manchmal Aggrecan, nicht das Kollagen."
         }
       ],
-      "explanation": "Im hyalinen Knorpel sind die Kollagenfasern (ca. 90 % Typ II) **maskiert**: Sie haben einen ähnlichen Brechungsindex wie die Grundsubstanz und sind im LM nicht sichtbar.",
+      "explanation": "**Präparat:** Hyaliner Knorpel einer Trachealspange (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine glasig-homogene, violette (basophile) Matrix **ohne sichtbare Fasern**. Die Zellen liegen in Knorpelhöhlen, oft zu mehreren dicht beieinander (**isogene Gruppen**). Direkt um die Zellen ist die Matrix am dunkelsten. Gefäße fehlen. Das ist hyaliner Knorpel, hier eine Knorpelspange der Trachea.\n\n**Hintergrund:** Im hyalinen Knorpel sind die Kollagenfasern (ca. 90 % Typ II) **maskiert**: Sie haben einen ähnlichen Brechungsindex wie die Grundsubstanz und sind im LM nicht sichtbar.",
       "source": "VL-Skript ZUG Teil 1, S. 182–183"
     },
     {
       "id": "ds-tl-spalt",
       "type": "single",
-      "question": "Um viele Chondrozyten in diesem Bild sieht man einen hellen Spalt. Wie ist das zu deuten?",
+      "blind": true,
+      "question": "Um viele Zellen in diesem Bild sieht man einen hellen Spalt. Wie ist das zu deuten?",
       "image": "images/ds-hyaliner-knorpel.jpg",
       "options": [
         {
@@ -399,14 +411,14 @@
           "explain": "Die Knorpelkapsel ist die schmale, stark basophile perizelluläre Matrix, kein heller Spalt."
         }
       ],
-      "explanation": "Chondrozyten liegen in Knorpelzellhöhlen, **zwischen Zelle und Matrix gibt es keinen Spaltraum**. Der helle Spalt entsteht, wenn die Zellen bei der Fixierung schrumpfen.",
+      "explanation": "**Präparat:** Hyaliner Knorpel einer Trachealspange (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine glasig-homogene, violette (basophile) Matrix **ohne sichtbare Fasern**. Die Zellen liegen in Knorpelhöhlen, oft zu mehreren dicht beieinander (**isogene Gruppen**). Direkt um die Zellen ist die Matrix am dunkelsten. Gefäße fehlen. Das ist hyaliner Knorpel, hier eine Knorpelspange der Trachea.\n\n**Hintergrund:** Chondrozyten liegen in Knorpelzellhöhlen, **zwischen Zelle und Matrix gibt es keinen Spaltraum**. Der helle Spalt entsteht, wenn die Zellen bei der Fixierung schrumpfen.",
       "source": "VL-Skript ZUG Teil 1, S. 182"
     },
     {
       "id": "ds-tl-basophilie",
       "type": "single",
       "blind": true,
-      "question": "Warum ist die Matrix direkt um die Chondrozyten (Knorpelkapsel) besonders basophil?",
+      "question": "Warum ist die Matrix direkt um die Zellen besonders basophil?",
       "image": "images/ds-hyaliner-knorpel.jpg",
       "options": [
         {
@@ -426,13 +438,15 @@
           "explain": "Verkalkung tritt erst als Kalkknorpel ab der Adoleszenz auf."
         }
       ],
-      "explanation": "Die Knorpelmatrix ist basophil, besonders die perizelluläre Matrix (Knorpelkapsel, ca. 1 µm) wegen ihres hohen **Aggrecan**-Gehalts. Interterritorien sind am wenigsten basophil.",
+      "explanation": "**Präparat:** Hyaliner Knorpel einer Trachealspange (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine glasig-homogene, violette (basophile) Matrix **ohne sichtbare Fasern**. Die Zellen liegen in Knorpelhöhlen, oft zu mehreren dicht beieinander (**isogene Gruppen**). Direkt um die Zellen ist die Matrix am dunkelsten. Gefäße fehlen. Das ist hyaliner Knorpel, hier eine Knorpelspange der Trachea.\n\n**Hintergrund:** Die Knorpelmatrix ist basophil, besonders die perizelluläre Matrix (Knorpelkapsel, ca. 1 µm) wegen ihres hohen **Aggrecan**-Gehalts. Interterritorien sind am wenigsten basophil.",
       "source": "VL-Skript ZUG Teil 1, S. 182"
     },
     {
       "id": "ds-tl-perichondrium",
       "type": "matching",
-      "question": "Ordne die Schichten des Perichondriums (Bild: Nr. 2) ihren Merkmalen zu.",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 72, "y": 52, "ax": 65.2, "ay": 39.9 }],
+      "question": "Die markierte Hülle hat zwei Schichten. Ordne sie ihren Merkmalen zu.",
       "image": "images/ds-trachea-laengs-knorpel.jpg",
       "pairs": [
         {
@@ -448,13 +462,15 @@
         "Mehrschichtiges Plattenepithel",
         "Osteoblasten mit Osteoidsaum"
       ],
-      "explanation": "Das Perichondrium bedeckt hyalinen Knorpel (Ausnahme: Gelenkknorpel) und besteht aus innerem Stratum chondrogenicum und äußerem Stratum fibrosum.",
+      "explanation": "**Präparat:** Trachea, Längsschnitt (JKU 57, HE), Knorpelspange bei mittlerer Vergrößerung.\n\n**Woran du es erkennst:** Hyaliner Knorpel: **homogene, basophile Matrix ohne sichtbare Fasern**, darin Chondrozyten in Höhlen. Am Rand geht er in eine schmale, faserige Hülle über, das Perichondrium. Im Knorpel selbst gibt es keine Gefäße, sie liegen erst im Bindegewebe daneben.\n\n**Hintergrund:** Das Perichondrium bedeckt hyalinen Knorpel (Ausnahme: Gelenkknorpel) und besteht aus innerem Stratum chondrogenicum und äußerem Stratum fibrosum.",
       "source": "VL-Skript ZUG Teil 1, S. 183"
     },
     {
       "id": "ds-tl-wachstum",
       "type": "matching",
-      "question": "Ordne die Wachstumsarten des Knorpels zu.",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 54.9, "y": 14.5 }],
+      "question": "Ordne die Wachstumsarten des markierten Gewebes zu.",
       "image": "images/ds-trachea-laengs-knorpel.jpg",
       "pairs": [
         {
@@ -469,13 +485,15 @@
       "distractors": [
         "Umbau von Knochen durch Osteoklasten"
       ],
-      "explanation": "Interstitiell wächst der Knorpel von innen (isogene Gruppen). Appositionell differenzieren an der Oberfläche Zellen des Perichondriums zu Chondroblasten.",
+      "explanation": "**Präparat:** Trachea, Längsschnitt (JKU 57, HE), Knorpelspange bei mittlerer Vergrößerung.\n\n**Woran du es erkennst:** Hyaliner Knorpel: **homogene, basophile Matrix ohne sichtbare Fasern**, darin Chondrozyten in Höhlen. Am Rand geht er in eine schmale, faserige Hülle über, das Perichondrium. Im Knorpel selbst gibt es keine Gefäße, sie liegen erst im Bindegewebe daneben.\n\n**Hintergrund:** Interstitiell wächst der Knorpel von innen (isogene Gruppen). Appositionell differenzieren an der Oberfläche Zellen des Perichondriums zu Chondroblasten.",
       "source": "VL-Skript ZUG Teil 1, S. 181"
     },
     {
       "id": "ds-tl-versorgung",
       "type": "single",
-      "question": "Wie werden die Chondrozyten dieser Trachealspange versorgt?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 54.9, "y": 14.5 }],
+      "question": "Wie werden die Zellen des markierten Gewebes versorgt?",
       "image": "images/ds-trachea-laengs-knorpel.jpg",
       "options": [
         {
@@ -491,13 +509,14 @@
           "explain": "Diese Gefäßkanäle gibt es im Knochen."
         }
       ],
-      "explanation": "Ausgereifter Knorpel ist (fast) gefäßfrei und nervenfrei. Die Zellen werden durch **Diffusion** versorgt (maximal etwa 3–4 mm), die O~2~-Versorgung ist schlecht, daher anaerobe Glykolyse.",
+      "explanation": "**Präparat:** Trachea, Längsschnitt (JKU 57, HE), Knorpelspange bei mittlerer Vergrößerung.\n\n**Woran du es erkennst:** Hyaliner Knorpel: **homogene, basophile Matrix ohne sichtbare Fasern**, darin Chondrozyten in Höhlen. Am Rand geht er in eine schmale, faserige Hülle über, das Perichondrium. Im Knorpel selbst gibt es keine Gefäße, sie liegen erst im Bindegewebe daneben.\n\n**Hintergrund:** Ausgereifter Knorpel ist (fast) gefäßfrei und nervenfrei. Die Zellen werden durch **Diffusion** versorgt (maximal etwa 3–4 mm), die O~2~-Versorgung ist schlecht, daher anaerobe Glykolyse.",
       "source": "VL-Skript ZUG Teil 1, S. 180, 182"
     },
     {
       "id": "ds-tl-schleimhaut",
       "type": "image",
-      "question": "Trachea längs, Schleimhaut (HE): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-trachea-laengs-schleimhaut.jpg",
       "labels": [
         {
@@ -533,13 +552,14 @@
         "Brunner-Drüsen",
         "Straffes geflechtartiges Bindegewebe"
       ],
-      "explanation": "Die Trachea ist von einschichtig mehrreihigem Flimmerepithel ausgekleidet. Darunter liegt lockeres Bindegewebe, tiefer gemischt seromuköse Atemwegsdrüsen.",
+      "explanation": "**Präparat:** Trachea, Längsschnitt (JKU 57, HE), Schleimhaut.\n\n**Woran du es erkennst:** Am Lumen liegt ein hohes Epithel mit Kernen in mehreren Höhen (mehrreihig), darunter lockeres Bindegewebe, tiefer Drüsenpakete. Mehrreihiges Epithel mit seromukösen Drüsen in der Wand ist typisch für die Atemwege, hier die Trachea.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Mehrreihiges Epithel:** Dunkler Saum am Lumen, die Kerne liegen in mehreren Etagen.\n**2 Lockeres Bindegewebe der Lamina propria:** Helle, lockere Schicht direkt unter dem Epithel mit vielen einzelnen Zellen.\n**3 Seromuköse Drüsen:** Tiefer gelegene Pakete aus Drüsenendstücken, teils dunkler (serös), teils heller (mukös).\n**4 Lumen:** Leerer Raum vor dem Epithel.\n\n**Hintergrund:** Die Trachea ist von einschichtig mehrreihigem Flimmerepithel ausgekleidet. Darunter liegt lockeres Bindegewebe, tiefer gemischt seromuköse Atemwegsdrüsen.",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 95, 100"
     },
     {
       "id": "ds-tl-epithel",
       "type": "single",
-      "question": "Starke Vergrößerung des Trachealepithels: Die Kerne liegen in mehreren Höhen. Wie heißt dieses Epithel?",
+      "blind": true,
+      "question": "Wie heißt dieses Epithel?",
       "image": "images/ds-trachea-laengs-epithel.jpg",
       "options": [
         {
@@ -559,13 +579,14 @@
           "explain": "Urothel hat große Deckzellen und kommt in den Harnwegen vor."
         }
       ],
-      "explanation": "Im mehrreihigen Epithel sitzen **alle Zellen der Basalmembran auf**, aber nicht alle erreichen die Oberfläche. Deshalb liegen die Kerne in mehreren Höhen. In der Trachea trägt es Kinozilien (respiratorisches Epithel).",
+      "explanation": "**Präparat:** Trachea, Epithel (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Hohe Zellen, deren Kerne in **mehreren Höhen** liegen, obwohl alle Zellen der Basalmembran aufsitzen: einschichtig mehrreihiges Epithel. Es flacht zur Oberfläche hin nicht ab (kein Plattenepithel) und hat keine gewölbten Deckzellen (kein Urothel).\n\n**Hintergrund:** Im mehrreihigen Epithel sitzen **alle Zellen der Basalmembran auf**, aber nicht alle erreichen die Oberfläche. Deshalb liegen die Kerne in mehreren Höhen. In der Trachea trägt es Kinozilien (respiratorisches Epithel).",
       "source": "Digitaler Schnitt Trachea längs (HE); VL-Skript ZUG Teil 1, S. 95"
     },
     {
       "id": "ds-ohr-organ",
       "type": "single",
-      "question": "Digitaler Schnitt (Elastikafärbung), Lupe: Eine dünne Knorpelplatte, beidseits von behaarter Haut bedeckt. Welches Organ ist das?",
+      "blind": true,
+      "question": "Welches Organ ist das?",
       "image": "images/ds-ohr-lupe.jpg",
       "options": [
         {
@@ -585,13 +606,14 @@
           "explain": "Dort liegt Faserknorpel, ohne Hautüberzug."
         }
       ],
-      "explanation": "Eine zentrale Platte aus **elastischem Knorpel**, auf beiden Seiten Haut mit Haarfollikeln: typisch für die **Ohrmuschel**. Elastischer Knorpel kommt laut Skript in Auricula, Tuba auditiva, Epiglottis, lokal im Larynx und in kleinen Bronchialknorpeln vor.",
+      "explanation": "**Präparat:** Ohrmuschel (Elastika-Färbung), Lupe.\n\n**Woran du es erkennst:** In der Mitte liegt eine dünne Platte aus **elastischem Knorpel**, auf beiden Seiten bedeckt von Haut mit Haarfollikeln: Ohrmuschel. Der elastische Knorpel fällt durch **sehr große, dicht liegende Chondrozyten** auf. Zwischen ihnen bleiben nur schmale Matrixstege, die wegen der elastischen Fasern in der Elastika-Färbung dunkel sind.\n\n**Hintergrund:** Eine zentrale Platte aus **elastischem Knorpel**, auf beiden Seiten Haut mit Haarfollikeln: typisch für die **Ohrmuschel**. Elastischer Knorpel kommt laut Skript in Auricula, Tuba auditiva, Epiglottis, lokal im Larynx und in kleinen Bronchialknorpeln vor.",
       "source": "Digitaler Schnitt Elastischer Knorpel (Elastika); VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-ohr-uebersicht",
       "type": "image",
-      "question": "Ohrmuschel, Übersicht (Elastikafärbung): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-ohr-uebersicht.jpg",
       "labels": [
         {
@@ -643,13 +665,14 @@
         "Schilddrüsenfollikel",
         "Unverhorntes Plattenepithel"
       ],
-      "explanation": "In der Mitte liegt die Knorpelplatte mit großen Chondrozyten. Beidseits folgen Bindegewebe der Dermis und die verhornende Epidermis. In der Dermis liegen Gefäße und quer getroffene Haarfollikel. Der Knorpel selbst ist (fast) gefäßfrei.",
+      "explanation": "**Präparat:** Ohrmuschel (Elastika-Färbung), Übersicht.\n\n**Woran du es erkennst:** In der Mitte liegt eine dünne Platte aus **elastischem Knorpel**, auf beiden Seiten bedeckt von Haut mit Haarfollikeln: Ohrmuschel. Der elastische Knorpel fällt durch **sehr große, dicht liegende Chondrozyten** auf. Zwischen ihnen bleiben nur schmale Matrixstege, die wegen der elastischen Fasern in der Elastika-Färbung dunkel sind.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Elastischer Knorpel:** Band aus großen, hellen, blasigen Zellen mit dunklen Stegen dazwischen, in der Mitte des Schnitts.\n**2 Epidermis:** Dünnes, zellreiches Epithel an der Oberfläche der Haut.\n**3 Hornschicht:** Feine, abgehobene Lamellen außen auf der Epidermis, ohne Kerne.\n**4 Blutgefäß in der Dermis:** Längliches, leeres Lumen mit deutlicher, geschichteter Wand.\n**5 Haarfollikel (quer):** Rundliche, zellreiche Struktur im Bindegewebe der Haut.\n**6 Dermis (Bindegewebe):** Faseriges Bindegewebe zwischen Epidermis und Knorpel.\n\n**Hintergrund:** In der Mitte liegt die Knorpelplatte mit großen Chondrozyten. Beidseits folgen Bindegewebe der Dermis und die verhornende Epidermis. In der Dermis liegen Gefäße und quer getroffene Haarfollikel. Der Knorpel selbst ist (fast) gefäßfrei.",
       "source": "Digitaler Schnitt Elastischer Knorpel (Elastika); VL-Skript ZUG Teil 1, S. 180, 184"
     },
     {
       "id": "ds-ohr-knorpel",
       "type": "image",
-      "question": "Elastischer Knorpel, starke Vergrößerung: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-ohr-knorpel.jpg",
       "labels": [
         {
@@ -683,13 +706,14 @@
         "Univakuoläre Fettzelle",
         "Homogene Matrix ohne sichtbare Fasern (hyaliner Knorpel)"
       ],
-      "explanation": "Elastischer Knorpel hat **auffallend große Chondrozyten**, die einzeln oder in kleinen Chondronen liegen. In den Interterritorien liegen dichte **elastische Netze**, die die Elastikafärbung dunkel darstellt. Der Knorpel ist von **Perichondrium** umgeben.",
+      "explanation": "**Präparat:** Elastischer Knorpel der Ohrmuschel (Elastika-Färbung), starke Vergrößerung.\n\n**Woran du es erkennst:** **Sehr große, blasige Chondrozyten** liegen dicht an dicht, einzeln oder in kleinen Gruppen. Dazwischen bleiben nur schmale Matrixstege, die in der Elastika-Färbung dunkel sind, weil sie dichte elastische Netze enthalten. Am Rand liegt ein Perichondrium. Das ist elastischer Knorpel.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kern eines Chondrozyten:** Kleiner, dunkler Punkt in einer großen, hellen Zelle.\n**2 Matrix mit elastischen Fasern:** Dunkle, braunrote Stege zwischen den Zellen. Die Elastika-Färbung stellt die elastischen Netze dunkel dar.\n**3 Perichondrium:** Faseriger Streifen mit abgeflachten Zellen direkt am Knorpelrand.\n\n**Hintergrund:** Elastischer Knorpel hat **auffallend große Chondrozyten**, die einzeln oder in kleinen Chondronen liegen. In den Interterritorien liegen dichte **elastische Netze**, die die Elastikafärbung dunkel darstellt. Der Knorpel ist von **Perichondrium** umgeben.",
       "source": "Digitaler Schnitt Elastischer Knorpel (Elastika); VL-Skript ZUG Teil 1, S. 183–184"
     },
     {
       "id": "ds-ohr-merkmale",
       "type": "multiple",
-      "question": "Welche Merkmale des **elastischen Knorpels** erkennst du in diesem Präparat bzw. gelten laut Skript?",
+      "blind": true,
+      "question": "Welche Merkmale des hier gezeigten Knorpels erkennst du in diesem Präparat bzw. gelten laut Skript?",
       "image": "images/ds-ohr-knorpel.jpg",
       "options": [
         {
@@ -717,13 +741,14 @@
           "explain": "Weiß ist Faserknorpel. Elastischer Knorpel ist gelblich-trüb."
         }
       ],
-      "explanation": "Elastischer Knorpel: gelblich-trübe Eigenfarbe, große Chondrozyten einzeln oder in kleinen Chondronen, elastische Netze in den Interterritorien, von Perichondrium umgeben.",
+      "explanation": "**Präparat:** Elastischer Knorpel der Ohrmuschel (Elastika-Färbung), starke Vergrößerung.\n\n**Woran du es erkennst:** **Sehr große, blasige Chondrozyten** liegen dicht an dicht, einzeln oder in kleinen Gruppen. Dazwischen bleiben nur schmale Matrixstege, die in der Elastika-Färbung dunkel sind, weil sie dichte elastische Netze enthalten. Am Rand liegt ein Perichondrium. Das ist elastischer Knorpel.\n\n**Hintergrund:** Elastischer Knorpel: gelblich-trübe Eigenfarbe, große Chondrozyten einzeln oder in kleinen Chondronen, elastische Netze in den Interterritorien, von Perichondrium umgeben.",
       "source": "VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-ohr-funktion",
       "type": "single",
-      "question": "Wofür ist elastischer Knorpel, wie hier in der Ohrmuschel, besonders geeignet?",
+      "blind": true,
+      "question": "Wofür ist der Knorpel in diesem Präparat besonders geeignet?",
       "image": "images/ds-ohr-uebersicht.jpg",
       "options": [
         {
@@ -743,13 +768,14 @@
           "explain": "Das ist eine Funktion des Knochens."
         }
       ],
-      "explanation": "Laut Skript ist elastischer Knorpel geeignet für **starke mechanische Verformungen** und **Vibrationsbeanspruchungen**.",
+      "explanation": "**Präparat:** Ohrmuschel (Elastika-Färbung), Übersicht.\n\n**Woran du es erkennst:** In der Mitte liegt eine dünne Platte aus **elastischem Knorpel**, auf beiden Seiten bedeckt von Haut mit Haarfollikeln: Ohrmuschel. Der elastische Knorpel fällt durch **sehr große, dicht liegende Chondrozyten** auf. Zwischen ihnen bleiben nur schmale Matrixstege, die wegen der elastischen Fasern in der Elastika-Färbung dunkel sind.\n\n**Hintergrund:** Laut Skript ist elastischer Knorpel geeignet für **starke mechanische Verformungen** und **Vibrationsbeanspruchungen**.",
       "source": "VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-ohr-vorkommen",
       "type": "multiple",
-      "question": "Wo kommt elastischer Knorpel wie in diesem Präparat vor?",
+      "blind": true,
+      "question": "Wo kommt die Knorpelart dieses Präparats vor?",
       "image": "images/ds-ohr-lupe.jpg",
       "options": [
         {
@@ -777,13 +803,14 @@
           "explain": "Die Trachealspangen sind hyaliner Knorpel."
         }
       ],
-      "explanation": "Vorkommen laut Skript: Auricula, Tuba auditiva, Epiglottis, lokal im Larynx (u. a. Proc. vocalis des Stellknorpels) und kleine Bronchialknorpel.",
+      "explanation": "**Präparat:** Ohrmuschel (Elastika-Färbung), Lupe.\n\n**Woran du es erkennst:** In der Mitte liegt eine dünne Platte aus **elastischem Knorpel**, auf beiden Seiten bedeckt von Haut mit Haarfollikeln: Ohrmuschel. Der elastische Knorpel fällt durch **sehr große, dicht liegende Chondrozyten** auf. Zwischen ihnen bleiben nur schmale Matrixstege, die wegen der elastischen Fasern in der Elastika-Färbung dunkel sind.\n\n**Hintergrund:** Vorkommen laut Skript: Auricula, Tuba auditiva, Epiglottis, lokal im Larynx (u. a. Proc. vocalis des Stellknorpels) und kleine Bronchialknorpel.",
       "source": "VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-ohr-regeneration",
       "type": "single",
-      "question": "Ein Defekt in diesem Ohrknorpel heilt meist wie?",
+      "blind": true,
+      "question": "Ein Defekt in diesem Knorpel heilt meist wie?",
       "image": "images/ds-ohr-knorpel.jpg",
       "options": [
         {
@@ -799,13 +826,14 @@
           "explain": "Das ist keine normale Defektheilung des elastischen Knorpels."
         }
       ],
-      "explanation": "Hyaliner und elastischer Knorpel können nicht regenerieren. Defekte werden evtl. durch bindegewebige Narben verschlossen.",
+      "explanation": "**Präparat:** Elastischer Knorpel der Ohrmuschel (Elastika-Färbung), starke Vergrößerung.\n\n**Woran du es erkennst:** **Sehr große, blasige Chondrozyten** liegen dicht an dicht, einzeln oder in kleinen Gruppen. Dazwischen bleiben nur schmale Matrixstege, die in der Elastika-Färbung dunkel sind, weil sie dichte elastische Netze enthalten. Am Rand liegt ein Perichondrium. Das ist elastischer Knorpel.\n\n**Hintergrund:** Hyaliner und elastischer Knorpel können nicht regenerieren. Defekte werden evtl. durch bindegewebige Narben verschlossen.",
       "source": "VL-Skript ZUG Teil 1, S. 181"
     },
     {
       "id": "ds-fk-gewebe",
       "type": "single",
-      "question": "Digitaler Schnitt (Azan), Lupe: Ein keilförmiges Gewebestück aus dicht gepackten, unterschiedlich verlaufenden Faserbündeln mit wenigen Zellen. Welche Knorpelart ist das?",
+      "blind": true,
+      "question": "Lupenvergrößerung eines keilförmigen Gewebestücks. Welche Knorpelart ist das?",
       "image": "images/ds-faserknorpel-lupe.jpg",
       "options": [
         {
@@ -825,13 +853,14 @@
           "explain": "Fetaler Knorpel ist sehr zellreich."
         }
       ],
-      "explanation": "**Faserknorpel** ähnelt straffem Bindegewebe: dicke, sichtbare (nicht maskierte) Bündel aus Kollagen Typ I, dazwischen wenige Chondrozyten. Die Keilform passt zu einem Meniskus.",
+      "explanation": "**Präparat:** Faserknorpel, Meniskus (JKU 9, Azan), Lupe.\n\n**Woran du es erkennst:** In der Lupe sieht man ein **keilförmiges** Gewebestück aus dicht gepackten Faserbündeln, die in verschiedene Richtungen laufen, mit nur wenigen Zellen. Die Keilform passt zu einem Meniskus, und Menisken bestehen aus Faserknorpel.\n\n**Hintergrund:** **Faserknorpel** ähnelt straffem Bindegewebe: dicke, sichtbare (nicht maskierte) Bündel aus Kollagen Typ I, dazwischen wenige Chondrozyten. Die Keilform passt zu einem Meniskus.",
       "source": "Digitaler Schnitt Faserknorpel (Azan); VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-fk-vorkommen-form",
       "type": "single",
-      "question": "Dieser Faserknorpel ist im Querschnitt keilförmig. Aus welcher Struktur stammt er am ehesten?",
+      "blind": true,
+      "question": "Dieses Gewebestück ist im Querschnitt keilförmig. Aus welcher Struktur stammt es am ehesten?",
       "image": "images/ds-faserknorpel-lupe.jpg",
       "options": [
         {
@@ -851,13 +880,14 @@
           "explain": "Rippenknorpel ist hyaliner Knorpel."
         }
       ],
-      "explanation": "Menisken sind im Querschnitt keilförmig und bestehen aus **Faserknorpel**. Weitere Orte laut Skript: Anulus fibrosus (innere Anteile), Symphysis pubis, Disci, Kiefergelenk, Sehnenansätze am Knochen.",
+      "explanation": "**Präparat:** Faserknorpel, Meniskus (JKU 9, Azan), Lupe.\n\n**Woran du es erkennst:** In der Lupe sieht man ein **keilförmiges** Gewebestück aus dicht gepackten Faserbündeln, die in verschiedene Richtungen laufen, mit nur wenigen Zellen. Die Keilform passt zu einem Meniskus, und Menisken bestehen aus Faserknorpel.\n\n**Hintergrund:** Menisken sind im Querschnitt keilförmig und bestehen aus **Faserknorpel**. Weitere Orte laut Skript: Anulus fibrosus (innere Anteile), Symphysis pubis, Disci, Kiefergelenk, Sehnenansätze am Knochen.",
       "source": "VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-fk-fasern",
       "type": "single",
-      "question": "Faserknorpel, mittlere Vergrößerung (Azan): Woraus bestehen die rötlich bis orange gefärbten, gewellten Bündel?",
+      "blind": true,
+      "question": "Woraus bestehen die rötlich bis orange gefärbten, gewellten Bündel in diesem Präparat?",
       "image": "images/ds-faserknorpel-fasern.jpg",
       "options": [
         {
@@ -877,13 +907,14 @@
           "explain": "Faserknorpel enthält keine Muskelzellen."
         }
       ],
-      "explanation": "Faserknorpel hat einen **hohen Gehalt an Kollagen Typ I** in nicht maskierten Bündeln, deshalb ähnelt er straffem Bindegewebe. Die Bündel verlaufen in verschiedene Richtungen.",
+      "explanation": "**Präparat:** Faserknorpel (JKU 9, Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicke, **sichtbare Kollagenfaserbündel**, die in verschiedene Richtungen laufen, dazwischen nur wenige Zellen. Der Unterschied zur Sehne: Die Zellen sind **Chondrozyten**, rundlich und von einem hellen Hof (Knorpelhöhle) umgeben, einzeln oder in kurzen Reihen. Ein Perichondrium fehlt. Das ist Faserknorpel. In diesem Präparat sind die dichten Bündel in Azan eher orange bis rötlich als blau.\n\n**Hintergrund:** Faserknorpel hat einen **hohen Gehalt an Kollagen Typ I** in nicht maskierten Bündeln, deshalb ähnelt er straffem Bindegewebe. Die Bündel verlaufen in verschiedene Richtungen.",
       "source": "Digitaler Schnitt Faserknorpel (Azan); VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-fk-zellen",
       "type": "image",
-      "question": "Faserknorpel, starke Vergrößerung (Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-faserknorpel-zellen.jpg",
       "labels": [
         {
@@ -917,13 +948,14 @@
         "Säulenknorpel der Wachstumszone",
         "Glatte Muskelzellen"
       ],
-      "explanation": "Im Faserknorpel liegen die Chondrozyten **einzeln oder in Chondronen mit wenigen Zellen**, oft in Längsausrichtung zwischen den Kollagenbündeln. Ein Perichondrium fehlt.",
+      "explanation": "**Präparat:** Faserknorpel (JKU 9, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Dicke, **sichtbare Kollagenfaserbündel**, die in verschiedene Richtungen laufen, dazwischen nur wenige Zellen. Der Unterschied zur Sehne: Die Zellen sind **Chondrozyten**, rundlich und von einem hellen Hof (Knorpelhöhle) umgeben, einzeln oder in kurzen Reihen. Ein Perichondrium fehlt. Das ist Faserknorpel. In diesem Präparat sind die dichten Bündel in Azan eher orange bis rötlich als blau.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Einzelner Chondrozyt:** Rundliche Zelle mit rotem Kern in einem hellen Hof zwischen den Fasern.\n**2 Chondrozyten in Längsreihe:** Mehrere Zellen hintereinander, entlang der Faserrichtung aufgereiht.\n**3 Kollagenfaserbündel:** Streifige, gewellte Faserzüge ohne Zellen.\n\n**Hintergrund:** Im Faserknorpel liegen die Chondrozyten **einzeln oder in Chondronen mit wenigen Zellen**, oft in Längsausrichtung zwischen den Kollagenbündeln. Ein Perichondrium fehlt.",
       "source": "Digitaler Schnitt Faserknorpel (Azan); VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-fk-merkmale",
       "type": "multiple",
-      "question": "Welche Aussagen zum **Faserknorpel** in diesem Präparat sind richtig?",
+      "blind": true,
+      "question": "Welche Aussagen zu dem hier gezeigten Knorpel sind richtig?",
       "image": "images/ds-faserknorpel-fasern.jpg",
       "options": [
         {
@@ -951,13 +983,14 @@
           "explain": "Das gilt für hyalinen Knorpel. Im Faserknorpel sind die Typ-I-Bündel gut sichtbar."
         }
       ],
-      "explanation": "Faserknorpel: ähnelt straffem BGW, natürlich weiß, Chondrozyten einzeln oder in kleinen Chondronen, viel Kollagen Typ I in nicht maskierten Bündeln, **kein Perichondrium**, Übergang in straffes BGW oder hyalinen Knorpel.",
+      "explanation": "**Präparat:** Faserknorpel (JKU 9, Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicke, **sichtbare Kollagenfaserbündel**, die in verschiedene Richtungen laufen, dazwischen nur wenige Zellen. Der Unterschied zur Sehne: Die Zellen sind **Chondrozyten**, rundlich und von einem hellen Hof (Knorpelhöhle) umgeben, einzeln oder in kurzen Reihen. Ein Perichondrium fehlt. Das ist Faserknorpel. In diesem Präparat sind die dichten Bündel in Azan eher orange bis rötlich als blau.\n\n**Hintergrund:** Faserknorpel: ähnelt straffem BGW, natürlich weiß, Chondrozyten einzeln oder in kleinen Chondronen, viel Kollagen Typ I in nicht maskierten Bündeln, **kein Perichondrium**, Übergang in straffes BGW oder hyalinen Knorpel.",
       "source": "VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-fk-funktion",
       "type": "single",
-      "question": "Für welche Beanspruchung ist Faserknorpel wie in diesem Meniskus gebaut?",
+      "blind": true,
+      "question": "Für welche Beanspruchung ist das hier gezeigte Gewebe gebaut?",
       "image": "images/ds-faserknorpel-lupe.jpg",
       "options": [
         {
@@ -973,13 +1006,14 @@
           "explain": "Reine Zugbelastung trägt straffes parallelfaseriges BGW, z. B. die Sehne."
         }
       ],
-      "explanation": "Laut Skript ist Faserknorpel an **kombinierte Druck-, Zug- und Scherbeanspruchung** angepasst.",
+      "explanation": "**Präparat:** Faserknorpel, Meniskus (JKU 9, Azan), Lupe.\n\n**Woran du es erkennst:** In der Lupe sieht man ein **keilförmiges** Gewebestück aus dicht gepackten Faserbündeln, die in verschiedene Richtungen laufen, mit nur wenigen Zellen. Die Keilform passt zu einem Meniskus, und Menisken bestehen aus Faserknorpel.\n\n**Hintergrund:** Laut Skript ist Faserknorpel an **kombinierte Druck-, Zug- und Scherbeanspruchung** angepasst.",
       "source": "VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-fk-vorkommen",
       "type": "multiple",
-      "question": "Wo kommt Faserknorpel vor?",
+      "blind": true,
+      "question": "Wo kommt das hier gezeigte Gewebe vor?",
       "image": "images/ds-faserknorpel-fasern.jpg",
       "options": [
         {
@@ -1007,13 +1041,14 @@
           "explain": "Die Epiglottis ist elastischer Knorpel."
         }
       ],
-      "explanation": "Vorkommen laut Skript: innere Anteile des Anulus fibrosus, Symphysis pubis, Menisci und Disci, Gelenkknorpel einzelner Gelenke (z. B. Kiefergelenk), Sehnenansätze am Knochen, Endstrecke der Bronchioli terminales.",
+      "explanation": "**Präparat:** Faserknorpel (JKU 9, Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicke, **sichtbare Kollagenfaserbündel**, die in verschiedene Richtungen laufen, dazwischen nur wenige Zellen. Der Unterschied zur Sehne: Die Zellen sind **Chondrozyten**, rundlich und von einem hellen Hof (Knorpelhöhle) umgeben, einzeln oder in kurzen Reihen. Ein Perichondrium fehlt. Das ist Faserknorpel. In diesem Präparat sind die dichten Bündel in Azan eher orange bis rötlich als blau.\n\n**Hintergrund:** Vorkommen laut Skript: innere Anteile des Anulus fibrosus, Symphysis pubis, Menisci und Disci, Gelenkknorpel einzelner Gelenke (z. B. Kiefergelenk), Sehnenansätze am Knochen, Endstrecke der Bronchioli terminales.",
       "source": "VL-Skript ZUG Teil 1, S. 184"
     },
     {
       "id": "ds-kn-lupe",
       "type": "image",
-      "question": "Fötales Handgelenk (Azan), Lupe: Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-knochen-lupe.jpg",
       "labels": [
         {
@@ -1048,13 +1083,14 @@
         "Glatte Muskulatur",
         "Herzmuskulatur"
       ],
-      "explanation": "Beim Fötus sind die meisten Skelettelemente zunächst **knorpelig** angelegt (blau). Im Schaft des Röhrenknochens hat die chondrale Ossifikation schon begonnen: dort liegen Knochenbälkchen und Knochenmark.",
+      "explanation": "**Präparat:** Fötale Hand mit Handgelenk, Längsschnitt (Azan), Lupe.\n\n**Woran du es erkennst:** Ein ganzes Gliedmaßenende in Lupenvergrößerung. Die Skelettelemente sind noch **knorpelig** angelegt und deshalb kräftig **blau**. Wo ein Schaft schon verknöchert, ist er dunkel rotviolett. Daneben liegt Muskulatur, außen Haut mit Haaranlagen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Knorpelige Skelettanlagen:** Kräftig blaue, kompakte Blöcke. Die Knorpelmatrix bindet Anilinblau.\n**2 Verknöchernde Diaphyse:** Länglicher Schaft, dunkel rotviolett statt blau, weil dort schon Knochen und Knochenmark liegen.\n**3 Skelettmuskulatur:** Graurötliche, längs gestreifte Stränge neben dem Skelett.\n**4 Haut mit Haaranlagen:** Äußerer Saum mit vielen kurzen, parallelen Strichen (Haaranlagen).\n\n**Hintergrund:** Beim Fötus sind die meisten Skelettelemente zunächst **knorpelig** angelegt (blau). Im Schaft des Röhrenknochens hat die chondrale Ossifikation schon begonnen: dort liegen Knochenbälkchen und Knochenmark.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 180, 198–199"
     },
     {
       "id": "ds-kn-uebersicht",
       "type": "image",
-      "question": "Fötaler Röhrenknochen am Gelenk (Azan): Ordne die markierten Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
       "image": "images/ds-ossifikation-uebersicht.jpg",
       "labels": [
         {
@@ -1106,13 +1142,14 @@
         "Havers-Kanal",
         "Elastischer Knorpel"
       ],
-      "explanation": "Die Epiphyse ist noch hyaliner Knorpel, vereinzelt mit gefäßführenden Knorpelkanälen. In der Diaphyse wurde der Knorpel abgebaut und durch Knochenbälkchen ersetzt, dazwischen liegt rotes Knochenmark. Außen umgibt die **perichondrale Knochenmanschette** den Schaft.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen am Gelenk (Azan), Übersicht.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Epiphyse aus hyalinem Knorpel:** Homogen blaue Matrix mit gleichmäßig verteilten, einzelnen Chondrozyten.\n**2 Gelenkspalt:** Leerer Spalt zwischen zwei Knorpelflächen.\n**3 Gefäßführender Knorpelkanal:** Kleine, ovale Aufhellung mitten im Knorpel, darin Gefäßanschnitte.\n**4 Primäre Markhöhle mit Knochenmark:** Zellreicher, rot gesprenkelter Raum im Schaft zwischen dunklen Bälkchen.\n**5 Skelettmuskulatur:** Rötliche, parallele Faserzüge neben dem Knochen.\n**6 Perichondrale Knochenmanschette:** Schmaler, dunkel gefärbter Streifen außen am Schaft.\n\n**Hintergrund:** Die Epiphyse ist noch hyaliner Knorpel, vereinzelt mit gefäßführenden Knorpelkanälen. In der Diaphyse wurde der Knorpel abgebaut und durch Knochenbälkchen ersetzt, dazwischen liegt rotes Knochenmark. Außen umgibt die **perichondrale Knochenmanschette** den Schaft.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 182, 198"
     },
     {
       "id": "ds-kn-zonen",
       "type": "image",
-      "question": "Chondrale Ossifikation (Azan): Ordne die Zonen und Strukturen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Zonen und Strukturen zu.",
       "image": "images/ds-ossifikation-zonen.jpg",
       "labels": [
         {
@@ -1170,13 +1207,14 @@
         "Faserknorpel",
         "Volkmann-Kanal"
       ],
-      "explanation": "Von der Epiphyse zur Diaphyse: **Reservezone** (einzelne Chondrozyten im hyalinen Knorpel), **Proliferationszone** (abgeflachte Zellen in Säulen), **Hypertrophiezone** (blasig aufgetriebene Zellen), Resorptionszone und **Ossifikationszone** mit Knochenbälkchen und Markraum.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Reservezone:** Ruhender hyaliner Knorpel: kleine Chondrozyten, einzeln und gleichmäßig verteilt.\n**2 Proliferationszone (Säulenknorpel):** Abgeflachte Zellen, wie Münzrollen in Längssäulen gestapelt.\n**3 Hypertrophiezone (Blasenknorpel):** Zellen groß und blasig aufgetrieben, helle Höhlen, dazwischen nur noch dünne Matrixwände.\n**4 Ossifikationszone:** Dunkel gefärbte Bälkchen direkt hinter dem Blasenknorpel: Knochen auf Resten verkalkter Knorpelmatrix.\n**5 Perichondrale Knochenmanschette:** Dunkler Streifen außen entlang des Schafts.\n**6 Knorpelkanal mit Gefäß:** Ovale Aufhellung im Knorpel der Epiphyse, darin rötliche Erythrozyten.\n**7 Primäre Markhöhle:** Raum voller dicht gepackter, roter Blutzellen zwischen den Bälkchen.\n\n**Hintergrund:** Von der Epiphyse zur Diaphyse: **Reservezone** (einzelne Chondrozyten im hyalinen Knorpel), **Proliferationszone** (abgeflachte Zellen in Säulen), **Hypertrophiezone** (blasig aufgetriebene Zellen), Resorptionszone und **Ossifikationszone** mit Knochenbälkchen und Markraum.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 198–199"
     },
     {
       "id": "ds-kn-detail",
       "type": "image",
-      "question": "Chondrale Ossifikation, stärkere Vergrößerung: Ordne die Zonen zu.",
+      "blind": true,
+      "question": "Ordne die markierten Zonen zu.",
       "image": "images/ds-ossifikation-detail.jpg",
       "labels": [
         {
@@ -1211,13 +1249,14 @@
         "Lamellenknochen mit Osteonen",
         "Univakuoläres Fettgewebe"
       ],
-      "explanation": "Im **Säulenknorpel** teilen sich die Chondroblasten hauptsächlich in der Längsachse, daher liegen die abgeflachten Zellen in Säulen. Im **Blasenknorpel** werden die Zellen groß und blasig. Danach verkalken die Knorpelwände, die Chondrozyten sterben, Gefäße und Osteoblasten wachsen ein.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Reservezone:** Kleine Chondrozyten, einzeln und gleichmäßig in blauer Matrix verteilt.\n**2 Säulenknorpel:** Flache Zellen, in Längssäulen wie Münzrollen gestapelt.\n**3 Blasenknorpel:** Große, blasig aufgetriebene Zellen in hellen Höhlen, die Säulen sind noch erkennbar.\n**4 Ossifikationszone mit Markraum:** Dunkle Bälkchen und dazwischen zellreiche Markräume.\n\n**Hintergrund:** Im **Säulenknorpel** teilen sich die Chondroblasten hauptsächlich in der Längsachse, daher liegen die abgeflachten Zellen in Säulen. Im **Blasenknorpel** werden die Zellen groß und blasig. Danach verkalken die Knorpelwände, die Chondrozyten sterben, Gefäße und Osteoblasten wachsen ein.",
       "source": "Digitaler Schnitt Knochengelenk (Azan); VL-Skript ZUG Teil 1, S. 199"
     },
     {
       "id": "ds-kn-zonen-reihenfolge",
       "type": "order",
-      "question": "Ordne die Zonen der chondralen Ossifikation von der Epiphyse zur Diaphyse.",
+      "blind": true,
+      "question": "Ordne die Zonen des hier gezeigten Vorgangs von der Epiphyse zur Diaphyse.",
       "image": "images/ds-ossifikation-zonen.jpg",
       "items": [
         "Reservezone",
@@ -1226,13 +1265,14 @@
         "Resorptionszone",
         "Ossifikationszone"
       ],
-      "explanation": "1 Reservezone, 2 Proliferationszone (Säulenknorpel, mit Maturationszone als Übergang), 3 Hypertrophiezone (Blasenknorpel), 4 Resorptionszone, 5 Ossifikationszone.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** 1 Reservezone, 2 Proliferationszone (Säulenknorpel, mit Maturationszone als Übergang), 3 Hypertrophiezone (Blasenknorpel), 4 Resorptionszone, 5 Ossifikationszone.",
       "source": "VL-Skript ZUG Teil 1, S. 199"
     },
     {
       "id": "ds-kn-ossifikationsart",
       "type": "single",
-      "question": "Welche Art der Knochenbildung zeigt dieser fötale Röhrenknochen?",
+      "blind": true,
+      "question": "Welche Art der Knochenbildung ist hier zu sehen?",
       "image": "images/ds-ossifikation-uebersicht.jpg",
       "options": [
         {
@@ -1248,13 +1288,15 @@
           "explain": "Das Modell ist hyaliner Knorpel, nicht Faserknorpel."
         }
       ],
-      "explanation": "Bei der **chondralen Ossifikation** entsteht aus Mesenchym zuerst ein Modell aus **hyalinem Knorpel**, das dann abgebaut und durch Knochen ersetzt wird. So entstehen die meisten Knochen des Körpers.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen am Gelenk (Azan), Übersicht.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** Bei der **chondralen Ossifikation** entsteht aus Mesenchym zuerst ein Modell aus **hyalinem Knorpel**, das dann abgebaut und durch Knochen ersetzt wird. So entstehen die meisten Knochen des Körpers.",
       "source": "VL-Skript ZUG Teil 1, S. 196–198"
     },
     {
       "id": "ds-kn-saeulen",
       "type": "single",
-      "question": "Warum liegen die Chondrozyten in der markierten Zone 2 in Säulen?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 64.6, "y": 48.4 }],
+      "question": "Warum liegen die Zellen in der markierten Zone in Säulen?",
       "image": "images/ds-ossifikation-zonen.jpg",
       "options": [
         {
@@ -1274,13 +1316,14 @@
           "explain": "Das wäre appositionelles Wachstum an der Oberfläche."
         }
       ],
-      "explanation": "In der **Proliferationszone** teilen sich die Chondroblasten stark, durch Wachstumsfaktoren stimuliert, hauptsächlich in der Längsachse. Daher entstehen Säulen abgeflachter Zellen, und die Epiphysen werden von der Diaphyse weggeschoben.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** In der **Proliferationszone** teilen sich die Chondroblasten stark, durch Wachstumsfaktoren stimuliert, hauptsächlich in der Längsachse. Daher entstehen Säulen abgeflachter Zellen, und die Epiphysen werden von der Diaphyse weggeschoben.",
       "source": "VL-Skript ZUG Teil 1, S. 199"
     },
     {
       "id": "ds-kn-zonen-funktion",
       "type": "matching",
-      "question": "Ordne den Zonen der chondralen Ossifikation zu, was dort passiert.",
+      "blind": true,
+      "question": "Ordne den Zonen des hier gezeigten Vorgangs zu, was dort passiert.",
       "image": "images/ds-ossifikation-detail.jpg",
       "pairs": [
         {
@@ -1307,13 +1350,15 @@
       "distractors": [
         "Osteoklasten bilden Osteoid"
       ],
-      "explanation": "Die Abfolge entspricht dem Weg von der Epiphyse zur Diaphyse. In der Ossifikationszone wird später Lamellenknochen gebildet, Osteoklasten erweitern die Markhöhle.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** Die Abfolge entspricht dem Weg von der Epiphyse zur Diaphyse. In der Ossifikationszone wird später Lamellenknochen gebildet, Osteoklasten erweitern die Markhöhle.",
       "source": "VL-Skript ZUG Teil 1, S. 199"
     },
     {
       "id": "ds-kn-manschette",
       "type": "single",
-      "question": "Wie entsteht die markierte perichondrale Knochenmanschette (5)?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 6, "y": 12, "ax": 14, "ay": 26.2 }],
+      "question": "Wie entsteht die markierte Struktur?",
       "image": "images/ds-ossifikation-zonen.jpg",
       "options": [
         {
@@ -1333,12 +1378,13 @@
           "explain": "Sie entsteht ab der 7. Embryonalwoche, zunächst als Geflechtknochen."
         }
       ],
-      "explanation": "**Perichondrale Verknöcherung**: ab der 7. Embryonalwoche entstehen im Perichondrium der Diaphyse Osteoblasten. Sie bilden eine Knochenmanschette aus **Geflechtknochen**. Innen läuft gleichzeitig die enchondrale Verknöcherung.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** **Perichondrale Verknöcherung**: ab der 7. Embryonalwoche entstehen im Perichondrium der Diaphyse Osteoblasten. Sie bilden eine Knochenmanschette aus **Geflechtknochen**. Innen läuft gleichzeitig die enchondrale Verknöcherung.",
       "source": "VL-Skript ZUG Teil 1, S. 198"
     },
     {
       "id": "ds-kn-enchondral",
       "type": "multiple",
+      "blind": true,
       "question": "Welche Schritte gehören zur **enchondralen** Verknöcherung der Diaphyse, wie man sie hier sieht?",
       "image": "images/ds-ossifikation-uebersicht.jpg",
       "options": [
@@ -1367,13 +1413,15 @@
           "explain": "Zuerst entsteht spongiöser Geflechtknochen, Lamellenknochen erst beim Umbau."
         }
       ],
-      "explanation": "Enchondral: Chondrozyten hypertrophieren, Matrix verkalkt, Gefäße wachsen über VEGF ein, mit ihnen Mesenchymzellen, die zu Osteoblasten und Osteoklasten werden. Osteoklasten bauen verkalkte Matrix ab, Osteoblasten bilden spongiösen Geflechtknochen, rotes Knochenmark besiedelt die Räume.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen am Gelenk (Azan), Übersicht.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** Enchondral: Chondrozyten hypertrophieren, Matrix verkalkt, Gefäße wachsen über VEGF ein, mit ihnen Mesenchymzellen, die zu Osteoblasten und Osteoklasten werden. Osteoklasten bauen verkalkte Matrix ab, Osteoblasten bilden spongiösen Geflechtknochen, rotes Knochenmark besiedelt die Räume.",
       "source": "VL-Skript ZUG Teil 1, S. 198"
     },
     {
       "id": "ds-kn-knorpelkanal",
       "type": "single",
-      "question": "Was ist die markierte ovale Struktur (6) im Knorpel der Epiphyse?",
+      "blind": true,
+      "marks": [{ "n": 1, "x": 52, "y": 6, "ax": 61.1, "ay": 12.7 }],
+      "question": "Was ist die markierte ovale Struktur?",
       "image": "images/ds-ossifikation-zonen.jpg",
       "options": [
         {
@@ -1393,12 +1441,13 @@
           "explain": "Osteoklasten sind vielkernige Riesenzellen an der Knochenoberfläche."
         }
       ],
-      "explanation": "Ausgereifter Knorpel ist (fast) gefäßfrei und wird durch Diffusion versorgt. Größere Knorpelstücke wie diese Epiphysenanlage enthalten jedoch einige **gefäßführende Knorpelkanäle**. Man sieht darin Erythrozyten.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** Ausgereifter Knorpel ist (fast) gefäßfrei und wird durch Diffusion versorgt. Größere Knorpelstücke wie diese Epiphysenanlage enthalten jedoch einige **gefäßführende Knorpelkanäle**. Man sieht darin Erythrozyten.",
       "source": "VL-Skript ZUG Teil 1, S. 180, 182"
     },
     {
       "id": "ds-kn-laengenwachstum",
       "type": "single",
+      "blind": true,
       "question": "Die hier sichtbare Wachstumszone wird später zur Epiphysenfuge. Was gilt für sie?",
       "image": "images/ds-ossifikation-detail.jpg",
       "options": [
@@ -1419,7 +1468,7 @@
           "explain": "Die Wachstumszone besteht aus hyalinem Knorpel."
         }
       ],
-      "explanation": "Epiphysenfugen sind für das **Längenwachstum** verantwortlich, bleiben 16–20 Jahre aktiv und verknöchern gegen Ende der Pubertät zur **Linea epiphysealis**.",
+      "explanation": "**Präparat:** Fötaler Röhrenknochen, Wachstumszone (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** Epiphysenfugen sind für das **Längenwachstum** verantwortlich, bleiben 16–20 Jahre aktiv und verknöchern gegen Ende der Pubertät zur **Linea epiphysealis**.",
       "source": "VL-Skript ZUG Teil 1, S. 198"
     }
   ]

@@ -61,6 +61,13 @@ test('validation reports readable errors', () => {
   assert.match(validateQuestion({ id: 'x', type: 'nope' }, 'f')[0], /type/);
 });
 
+test('marks show a pin on non-image questions and are validated', () => {
+  const base = { id: 'x', type: 'single', question: 'q', image: 'a.jpg', options: [{ text: 'a', correct: true }, { text: 'b' }] };
+  assert.deepEqual(validateQuestion({ ...base, marks: [{ n: 1, x: 10, y: 20, ax: 30, ay: 40 }] }, 'f'), []);
+  assert.match(validateQuestion({ ...base, marks: [{ n: 1, x: 10 }] }, 'f')[0], /marks\[0\]\.y/);
+  assert.match(validateQuestion({ ...base, image: undefined, marks: [{ n: 1, x: 10, y: 20 }] }, 'f')[0], /image/);
+});
+
 test('formerIds keeps progress of renamed or merged folders', () => {
   const { root, mk } = setup();
   const metaFile = path.join(root, 'exams', 'demo', 'meta.json');
