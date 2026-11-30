@@ -43,7 +43,9 @@
       ],
       "distractors": [
         "Niere",
-        "Milz"
+        "Milz",
+        "Thymus",
+        "Harnblase"
       ],
       "explanation": "Im Übersichtsschnitt sieht man die Körperhöhlen: Bauchhöhle (Peritonealhöhle) mit Leber und Darmschlingen, Brusthöhle mit Lunge und Herz. Alle diese Höhlen sind von **Mesothel** ausgekleidet.",
       "source": "Digitaler Schnitt JKU 2; VL-Skript ZUG Teil 1, S. 88–89"
@@ -89,7 +91,9 @@
       ],
       "distractors": [
         "Thymus",
-        "Darmschlinge"
+        "Darmschlinge",
+        "Milz",
+        "Niere"
       ],
       "explanation": "Das Zwerchfell trennt Bauch- und Brusthöhle. Im Azan färbt sich die Knorpelmatrix der Wirbelanlagen blau.",
       "source": "Digitaler Schnitt JKU 2"
@@ -123,7 +127,11 @@
       ],
       "distractors": [
         "Endothel",
-        "Mehrschichtiges Plattenepithel"
+        "Mehrschichtiges Plattenepithel",
+        "Einschichtig isoprismatisches Epithel",
+        "Urothel",
+        "Lungenparenchym (Alveolen)",
+        "Lumen eines Blutgefäßes"
       ],
       "explanation": "Das Mesothel ist ein einschichtiges Plattenepithel der serösen Häute (Pleura, Peritoneum, Perikard). Die Zellen sind so flach, dass oft nur die abgeflachten Kerne als feine Linie auffallen.",
       "source": "Digitaler Schnitt JKU 2; VL-Skript ZUG Teil 1, S. 88–89"
@@ -207,7 +215,10 @@
       ],
       "distractors": [
         "Lunge",
-        "Pleurahöhle"
+        "Pleurahöhle",
+        "Milz",
+        "Niere",
+        "Perikardhöhle"
       ],
       "explanation": "Darm und Leber liegen in der Peritonealhöhle und sind an ihrer Oberfläche von Mesothel (Serosa) überzogen. Die roten Klümpchen in der Höhle sind ausgetretene Erythrozyten (Präparationsartefakt).",
       "source": "Digitaler Schnitt JKU 2"
@@ -275,7 +286,11 @@
       ],
       "distractors": [
         "Becherzelle",
-        "Seröser Azinus"
+        "Seröser Azinus",
+        "Muköses Drüsenendstück",
+        "Univakuoläre Fettzelle",
+        "Einschichtig mehrreihiges Epithel",
+        "Straffes parallelfaseriges Bindegewebe"
       ],
       "explanation": "Die Follikel sind von einem einschichtigen Epithel ausgekleidet und mit Kolloid gefüllt. Zwischen Follikelgruppen liegt lockeres Bindegewebe mit Gefäßen.",
       "source": "Digitaler Schnitt JKU 40; VL-Skript ZUG Teil 1, S. 92–93, 173"
@@ -311,7 +326,11 @@
       ],
       "distractors": [
         "Mehrschichtiges Plattenepithel",
-        "Basalzellen"
+        "Basalzellen",
+        "Einschichtig hochprismatisches Epithel mit Bürstensaum",
+        "Einschichtig mehrreihiges Epithel mit Kinozilien",
+        "Muköses Drüsenendstück",
+        "Univakuoläre Fettzelle"
       ],
       "explanation": "Isoprismatisch (kubisch): Höhe und Breite der Zellen etwa gleich, Kerne rundlich. Hellblaue Pfeile im Skript (S. 93) markieren ebenfalls die mit Erythrozyten gefüllten Blutgefäße.",
       "source": "Digitaler Schnitt JKU 40; VL-Skript ZUG Teil 1, S. 92–93"
@@ -402,7 +421,11 @@
       ],
       "distractors": [
         "Lymphfollikel",
-        "Mehrschichtiges Plattenepithel"
+        "Mehrschichtiges Plattenepithel",
+        "Seröse Drüsenendstücke",
+        "Skelettmuskulatur",
+        "Urothel",
+        "Hyaliner Knorpel"
       ],
       "explanation": "Kennzeichen des Duodenums sind die mukösen **Brunner-Drüsen** in der Submukosa. Die Schleimhaut ist von einschichtig hochprismatischem Epithel überzogen.",
       "source": "Digitaler Schnitt JKU 68; VL-Skript ZUG Teil 1, S. 92, 94, 100"
@@ -436,7 +459,11 @@
       ],
       "distractors": [
         "Seröse Azini",
-        "Kolloid"
+        "Kolloid",
+        "Schilddrüsenfollikel",
+        "Univakuoläres Fettgewebe",
+        "Schleimhautfalte mit Urothel",
+        "Lumen eines Blutgefäßes"
       ],
       "explanation": "Die Brunner-Drüsen sind laut Skript ein Beispiel für rein muköse Drüsen.",
       "source": "Digitaler Schnitt JKU 68; VL-Skript ZUG Teil 1, S. 100"
@@ -472,7 +499,11 @@
       ],
       "distractors": [
         "Kinozilien",
-        "Mehrkernige Deckzelle"
+        "Mehrkernige Deckzelle",
+        "Einschichtig mehrreihiges Epithel",
+        "Mehrschichtiges Plattenepithel",
+        "Univakuoläre Fettzelle",
+        "Straffes geflechtartiges Bindegewebe"
       ],
       "explanation": "Hochprismatisch: Zellen höher als breit, längsovale Kerne in einer Reihe. Becherzellen sind intraepitheliale (unizelluläre) Drüsen und erscheinen im HE-Schnitt hell, weil der Schleim kaum angefärbt wird.",
       "source": "Digitaler Schnitt JKU 68; VL-Skript ZUG Teil 1, S. 92, 94, 100"
@@ -583,7 +614,10 @@
       ],
       "distractors": [
         "Schilddrüse",
-        "Elastischer Knorpel"
+        "Elastischer Knorpel",
+        "Faserknorpel",
+        "Lumen einer großen Arterie",
+        "Lamellenknochen"
       ],
       "explanation": "Die Trachea wird durch hufeisenförmige Spangen aus hyalinem Knorpel offen gehalten (im Azan blau). Der Ösophagus hat eine dicke Muskelwand und ein gefaltetes, mehrschichtiges Plattenepithel.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 95, 97, 183"
@@ -623,7 +657,11 @@
       ],
       "distractors": [
         "Elastischer Knorpel",
-        "Mehrschichtiges Plattenepithel"
+        "Mehrschichtiges Plattenepithel",
+        "Faserknorpel",
+        "Urothel",
+        "Straffes parallelfaseriges Bindegewebe",
+        "Einschichtig hochprismatisches Epithel mit Bürstensaum"
       ],
       "explanation": "Hyaliner Knorpel kommt laut Skript in den Atemwegen vor. Er ist von Perichondrium umgeben und frei von Blutgefäßen.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 95, 180–183"
@@ -671,7 +709,11 @@
       ],
       "distractors": [
         "Mikrovilli (Bürstensaum)",
-        "Hornschicht"
+        "Hornschicht",
+        "Mehrschichtiges Plattenepithel",
+        "Urothel",
+        "Elastischer Knorpel",
+        "Straffes parallelfaseriges Bindegewebe"
       ],
       "explanation": "Mehrreihig: Alle Zellen sitzen der Basallamina auf, aber nicht alle erreichen die Oberfläche. Deshalb liegen die Kerne scheinbar in mehreren Reihen. Kinozilien (9×2+2) bewegen den Schleimfilm.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 87 und 95"
@@ -751,7 +793,11 @@
       ],
       "distractors": [
         "Hyaliner Knorpel",
-        "Respiratorisches Epithel"
+        "Respiratorisches Epithel",
+        "Urothel",
+        "Straffes parallelfaseriges Bindegewebe",
+        "Faserknorpel",
+        "Brunner-Drüsen"
       ],
       "explanation": "Im Azan erscheint kollagenes Bindegewebe blau, Muskulatur rötlich-braun. Das Epithel ist gefaltet und mehrschichtig.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 97, 173"
@@ -801,7 +847,11 @@
       ],
       "distractors": [
         "Kinozilien",
-        "Becherzelle"
+        "Becherzelle",
+        "Deckzellschicht eines Urothels",
+        "Mikrovilli (Bürstensaum)",
+        "Glatte Muskulatur",
+        "Hyaliner Knorpel"
       ],
       "explanation": "Mehrschichtiges Epithel gliedert sich in **Basalzellschicht, Intermediärschicht und Superfizialschicht**. Nur die Basalzellen erreichen die Basalmembran. Die Zellen wandern nach oben, reifen und flachen ab. Die Kerne werden flacher, bleiben aber bis in die oberste lebende Schicht erkennbar.",
       "source": "Digitaler Schnitt JKU 65; VL-Skript ZUG Teil 1, S. 97"
@@ -888,7 +938,11 @@
       ],
       "distractors": [
         "Hyaliner Knorpel",
-        "Respiratorisches Epithel"
+        "Respiratorisches Epithel",
+        "Mehrschichtiges Plattenepithel",
+        "Einschichtig hochprismatisches Epithel",
+        "Skelettmuskulatur",
+        "Brunner-Drüsen"
       ],
       "explanation": "Im ungedehnten Zustand ist die Schleimhaut des Ureters in Falten gelegt, das Lumen erscheint sternförmig. Das Urothel ist dann deutlich höher als im gedehnten Zustand.",
       "source": "Digitaler Schnitt JKU 79; VL-Skript ZUG Teil 1, S. 99"
@@ -922,7 +976,11 @@
       ],
       "distractors": [
         "Hornschicht",
-        "Becherzellen"
+        "Becherzellen",
+        "Mehrschichtig unverhorntes Plattenepithel",
+        "Einschichtig mehrreihiges Epithel",
+        "Kinozilien",
+        "Hyaliner Knorpel"
       ],
       "explanation": "Das Urothel hat eine typische apikale Schicht großer, oft mehrkerniger **Deckzellen**. Ihre apikale Membran enthält Uroplakin-Plaques, die zusammen mit gut ausgebildeten Tight Junctions die Barriere gegen den Harn bilden.",
       "source": "Digitaler Schnitt JKU 79; VL-Skript ZUG Teil 1, S. 99"
@@ -1027,7 +1085,11 @@
       ],
       "distractors": [
         "Hyaliner Knorpel",
-        "Glatte Muskulatur"
+        "Glatte Muskulatur",
+        "Herzmuskulatur",
+        "Urothel",
+        "Mehrreihiges Flimmerepithel",
+        "Straffes parallelfaseriges Bindegewebe (Sehne)"
       ],
       "explanation": "Azan: Kollagenfasern blau, Muskelfasern rot. Das Epithel ist über Bindegewebspapillen fest mit dem darunterliegenden Bindegewebe verzahnt.",
       "source": "Digitaler Schnitt JKU 60"
@@ -1077,7 +1139,11 @@
       ],
       "distractors": [
         "Basallamina mit Kinozilien",
-        "Becherzellen"
+        "Becherzellen",
+        "Deckzellschicht eines Urothels",
+        "Darmzotte",
+        "Glatte Muskulatur",
+        "Retikuläres Bindegewebe"
       ],
       "explanation": "Die Basalzellen grenzen an das Bindegewebe und bilden die Proliferationszone. Zur Oberfläche hin flachen die Zellen ab.",
       "source": "Digitaler Schnitt JKU 60; VL-Skript ZUG Teil 1, S. 97"
@@ -1140,7 +1206,11 @@
       ],
       "distractors": [
         "Plurivakuoläres Fettgewebe",
-        "Straffes parallelfaseriges Bindegewebe"
+        "Straffes parallelfaseriges Bindegewebe",
+        "Glatte Muskelbündel, quer",
+        "Herzmuskelzellen, quer",
+        "Gallertiges Bindegewebe",
+        "Urothel"
       ],
       "explanation": "Lockeres BGW verbindet Epithelien verschieblich mit der Unterlage, z. B. mit Muskelgewebe. Fettzellen erscheinen leer, weil das Fett bei der Präparation herausgelöst wird.",
       "source": "Digitaler Schnitt JKU 60; VL-Skript ZUG Teil 1, S. 173 und 177"
@@ -1176,6 +1246,7 @@
     {
       "id": "ds-li-azan",
       "type": "matching",
+      "blind": true,
       "question": "Azan-Färbung der Lippe: Ordne die Farben den Geweben zu.",
       "image": "images/ds-lippe-bindegewebe.jpg",
       "pairs": [

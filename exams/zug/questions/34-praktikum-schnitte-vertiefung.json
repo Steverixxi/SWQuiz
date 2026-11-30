@@ -10,7 +10,7 @@
         { "n": 2, "x": 60, "y": 18, "ax": 44.8, "ay": 44, "answer": "Größeres Blutgefäß im Epineurium" },
         { "n": 3, "x": 30, "y": 70, "answer": "Nervenfaserbündel (Faszikel) mit gewellt verlaufenden Nervenfasern" }
       ],
-      "distractors": ["Skelettmuskelfasern", "Hyaliner Knorpel"],
+      "distractors": ["Skelettmuskelfasern", "Hyaliner Knorpel", "Glatte Muskulatur, längs", "Sehne (straffes parallelfaseriges Bindegewebe)", "Herzmuskulatur", "Spinalganglion"],
       "explanation": "Das **Epineurium** ist die äußere Hülle größerer Nerven. Es besteht aus straffem kollagenem Bindegewebe mit elastischen Fasern und enthält **Fettzellen und größere Blutgefäße**. Es fasst mehrere Nervenfaserbündel zusammen.",
       "source": "Digitaler Schnitt Peripherer Nerv (HE); VL-Skript ZUG Teil 2, S. 133" },
     { "id": "ds2-nerv-laengs-huellen", "type": "image",
@@ -22,7 +22,7 @@
         { "n": 3, "x": 96, "y": 76, "ax": 88.5, "ay": 59.5, "answer": "Größeres Blutgefäß im Epineurium" },
         { "n": 4, "x": 55, "y": 88, "answer": "Faszikel mit gewellt verlaufenden Nervenfasern" }
       ],
-      "distractors": ["Endoneurium um ein einzelnes Axon", "Glatte Muskulatur"],
+      "distractors": ["Endoneurium um ein einzelnes Axon", "Glatte Muskulatur", "Sehne (straffes parallelfaseriges Bindegewebe)", "Skelettmuskelfasern, längs", "Perichondrium", "Perimysium"],
       "explanation": "Von außen nach innen: Das **Epineurium** (straffes kollagenes BGW mit Fettzellen und größeren Gefäßen) fasst die Bündel zusammen. Das **Perineurium** geht davon aus und bündelt die Nervenfasern zu Faszikeln. Das **Endoneurium** (retikuläres BGW) umhüllt einzelne Axone und ist bei dieser Vergrößerung nicht als eigene Schicht abgrenzbar.",
       "source": "Digitaler Schnitt Peripherer Nerv (HE); VL-Skript ZUG Teil 2, S. 133" },
     { "id": "ds2-nerv-laengs-endoneurium", "type": "single",
@@ -47,7 +47,7 @@
       "explanation": "Sie entspricht der Pars epitheloidea des Perineuriums und bleibt bis in die Faserenden erhalten. Jede Lage ist außen und innen von einer Basallamina bedeckt.",
       "source": "VL-Skript ZUG Teil 2, S. 133" },
 
-    { "id": "ds2-spinalganglion-erkennen", "type": "single",
+    { "id": "ds2-spinalganglion-erkennen", "type": "single", "blind": true,
       "question": "Was zeigt dieser digitale Schnitt mit dicht liegenden, großen runden Nervenzellkörpern in einer Bindegewebskapsel?",
       "image": "images/ds-spinalganglion-lupe.jpg",
       "options": [
@@ -76,7 +76,7 @@
         { "n": 1, "x": 90, "y": 62, "ax": 76, "ay": 42, "answer": "Soma eines pseudounipolaren Neurons" },
         { "n": 2, "x": 38, "y": 88, "ax": 51.2, "ay": 51.8, "answer": "Zellkern mit Nukleolus" }
       ],
-      "distractors": ["Myelinisierte Nervenfaser", "Purkinje-Zelle"],
+      "distractors": ["Myelinisierte Nervenfaser", "Purkinje-Zelle", "Multipolares Motoneuron", "Kern einer Satellitenzelle", "Chondrozyt in seiner Knorpelhöhle", "Univakuoläre Fettzelle"],
       "explanation": "Die Somata im Spinalganglion sind groß und rund. Im Lebenden werden sie von **Satellitenzellen (Mantelzellen)** umgeben, das ist die periphere Glia. Die hellen Säume um die Somata entstehen beim Präparieren.",
       "source": "Digitaler Schnitt Spinalganglion; VL-Skript ZUG Teil 2, S. 112, 141" },
     { "id": "ds2-spinalganglion-satelliten", "type": "single",
@@ -97,7 +97,7 @@
         { "n": 1, "x": 74, "y": 24, "ax": 60, "ay": 42, "answer": "Blutgefäß der Nabelschnur" },
         { "n": 2, "x": 27, "y": 38, "answer": "Gallertiges Bindegewebe (Wharton-Sulze)" }
       ],
-      "distractors": ["Hyaliner Knorpel", "Retikuläres Bindegewebe"],
+      "distractors": ["Hyaliner Knorpel", "Retikuläres Bindegewebe", "Lockeres Bindegewebe", "Straffes geflechtartiges Bindegewebe", "Lumen der Trachea", "Univakuoläres Fettgewebe"],
       "explanation": "Die Gefäße der Nabelschnur liegen in **gallertigem Bindegewebe**. Es ist prall-elastisch und verhindert so ein Abknicken.",
       "source": "Digitaler Schnitt Nabelschnur; VL-Skript ZUG Teil 1, S. 175" },
     { "id": "ds2-nabelschnur-gallertig", "type": "single",
@@ -120,7 +120,7 @@
         { "n": 2, "x": 66, "y": 44, "answer": "Stratum chondrogenicum (zellreich, abgeplattete Zellen)" },
         { "n": 3, "x": 50, "y": 79, "answer": "Stratum fibrosum (straffes kollagenes BGW)" }
       ],
-      "distractors": ["Faserknorpel", "Osteon"],
+      "distractors": ["Faserknorpel", "Osteon", "Elastischer Knorpel", "Periost", "Säulenknorpel der Wachstumszone", "Glatte Muskulatur"],
       "explanation": "Das Perichondrium hat zwei Schichten: innen das zellreiche **Stratum chondrogenicum** mit abgeplatteten Zellen, die sich zu Fibroblasten oder Chondroblasten differenzieren können, außen das **Stratum fibrosum** aus straffem kollagenem BGW (Typ I) mit Blutgefäßen und Nervenfasern.",
       "source": "Digitaler Schnitt Hyaliner Knorpel (Astrablau); VL-Skript ZUG Teil 1, S. 183" },
     { "id": "ds2-hyalin-perichondrium-kollagen", "type": "matching",
@@ -149,7 +149,7 @@
         { "n": 2, "x": 21, "y": 35, "answer": "Osteon (Havers-System aus Speziallamellen)" },
         { "n": 3, "x": 40, "y": 24, "ax": 28.75, "ay": 44.7, "answer": "Zementlinie (Grenze des Osteons)" }
       ],
-      "distractors": ["Markhöhle", "Generallamellen"],
+      "distractors": ["Markhöhle", "Generallamellen", "Volkmann-Kanal", "Knorpelhöhle mit Chondrozyt", "Isogene Gruppe", "Knorpelkanal"],
       "explanation": "Osteone bestehen aus ca. 30 konzentrischen **Speziallamellen** um einen zentralen **Havers-Kanal**. Außen werden sie scharf durch die **Zementlinie** begrenzt (1–2 µm, kollagenfrei, basophil). Zwischen den Osteonen liegen Schaltlamellen als Reste alter, abgebauter Osteone.",
       "source": "Digitaler Schnitt Knochen (Schmorl); VL-Skript ZUG Teil 1, S. 187, 189" },
     { "id": "ds2-knochen-havers", "type": "image",
@@ -161,7 +161,7 @@
         { "n": 3, "x": 12, "y": 22, "ax": 26.7, "ay": 45, "answer": "Zementlinie" },
         { "n": 4, "x": 85, "y": 88, "ax": 61.7, "ay": 76, "answer": "Speziallamellen (konzentrisch um den Kanal)" }
       ],
-      "distractors": ["Schaltlamellen", "Volkmann-Kanal"],
+      "distractors": ["Schaltlamellen", "Volkmann-Kanal", "Generallamellen", "Knorpelhöhle mit Chondrozyt", "Markhöhle", "Periost"],
       "explanation": "Die Osteozyten-Lakunen liegen ringförmig um den Havers-Kanal. Sie sind über feine Kanälchen mit den Fortsätzen der Osteozyten untereinander und zentral mit dem Havers-Kanal verbunden.",
       "source": "Digitaler Schnitt Knochen (Schmorl); VL-Skript ZUG Teil 1, S. 187, 189" },
     { "id": "ds2-knochen-masse", "type": "matching",
@@ -191,7 +191,7 @@
         { "n": 1, "x": 30, "y": 82, "ax": 44.6, "ay": 57.2, "answer": "Soma einer Purkinje-Zelle" },
         { "n": 2, "x": 66, "y": 12, "ax": 52.5, "ay": 39.6, "answer": "Dendriten (Oberflächenvergrößerung für viele Synapsen)" }
       ],
-      "distractors": ["Pseudounipolares Neuron", "Satellitenzelle"],
+      "distractors": ["Pseudounipolares Neuron", "Satellitenzelle", "Multipolares Motoneuron des Rückenmarks", "Axon mit Myelinscheide", "Blutgefäßnetz"],
       "explanation": "Die großen Somata der **Purkinje-Zellen** liegen in einer Reihe. Ihre Dendriten dienen der Oberflächenvergrößerung, eine Purkinje-Zelle trägt ca. 250.000 Synapsen.",
       "source": "Digitaler Schnitt Kleinhirn (Golgi); VL-Skript ZUG Teil 2, S. 112" },
     { "id": "ds2-kleinhirn-synapsen", "type": "single",
@@ -216,10 +216,10 @@
         { "n": 4, "x": 82, "y": 70, "ax": 61.9, "ay": 79.9, "answer": "Kleiner Gliazellkern" },
         { "n": 5, "x": 20, "y": 30, "answer": "Neuropil" }
       ],
-      "distractors": ["Satellitenzelle", "Myelinscheide"],
+      "distractors": ["Satellitenzelle", "Myelinscheide", "Pseudounipolares Neuron", "Kern eines Fibrozyten", "Purkinje-Zelle", "Kollagenes Bindegewebe"],
       "explanation": "Das große **multipolare Neuron** hat viel rER im Soma, das in der Nissl-Färbung als Nissl-Scholle erscheint. Dendriten enthalten rER, **Axone nicht**: Das ist im Lichtmikroskop ein wichtiges Kriterium zur Unterscheidung.",
       "source": "Digitaler Schnitt Rückenmark (Nissl); VL-Skript ZUG Teil 2, S. 112–114, 118" },
-    { "id": "ds2-rm-nissl-axon", "type": "single",
+    { "id": "ds2-rm-nissl-axon", "type": "single", "blind": true,
       "question": "Du siehst in der Nissl-Färbung einen Fortsatz eines Neurons, der Nissl-Substanz enthält. Was folgt daraus?",
       "image": "images/ds-rm-nissl-neuron.jpg",
       "options": [
@@ -238,7 +238,7 @@
         { "n": 1, "x": 85, "y": 18, "answer": "Mehrschichtig verhorntes Plattenepithel (Epidermis)" },
         { "n": 2, "x": 22, "y": 62, "answer": "Bindegewebe unter dem Epithel (Dermis)" }
       ],
-      "distractors": ["Unverhorntes Plattenepithel", "Hyaliner Knorpel"],
+      "distractors": ["Unverhorntes Plattenepithel", "Hyaliner Knorpel", "Urothel", "Faserknorpel", "Straffes parallelfaseriges Bindegewebe (Sehne)", "Glatte Muskulatur"],
       "explanation": "Die Fingerbeere ist das Kurspräparat für **verhorntes Plattenepithel**. Das Epithel greift zapfenartig in das darunterliegende Bindegewebe. Die oberste Schicht besteht aus abgestorbenen, kernlosen Zellen (Hornhaut).",
       "source": "Digitaler Schnitt Haut Fingerbeere (Azan); VL-Skript ZUG Teil 1, S. 97–98" },
     { "id": "ds2-haut-verhornt-merkmale", "type": "multiple",

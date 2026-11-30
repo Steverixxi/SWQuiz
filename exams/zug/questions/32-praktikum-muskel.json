@@ -29,7 +29,11 @@
       ],
       "distractors": [
         "Glatte Muskelzellen",
-        "Sehne"
+        "Sehne",
+        "Herzmuskulatur",
+        "Peripherer Nerv, längs",
+        "Straffes parallelfaseriges Bindegewebe",
+        "Hyaliner Knorpel"
       ],
       "explanation": "Das Perimysium sind Bindegewebssepten, die vom Epimysium in den Muskel einstrahlen und ihn in Bündel teilen. In breiteren Septen verlaufen Blutgefäße und Nerven, oft mit Fettzellen.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln längs (HE); VL-Skript ZUG Teil 2, VL 20, S. 59–60"
@@ -61,7 +65,11 @@
       ],
       "distractors": [
         "Glanzstreifen",
-        "Herzmuskelzelle"
+        "Herzmuskelzelle",
+        "Glatte Muskelzellen",
+        "Kollagenfaserbündel einer Sehne",
+        "Nervenfaserbündel",
+        "Plurivakuoläre Fettzellen"
       ],
       "explanation": "Jede Skelettmuskelfaser ist ein langes, vielkerniges Synzytium mit feiner Querstreifung. Die hellen Spalten zwischen den Fasern entstehen meist bei der Präparation, dort liegt im Leben das zarte Endomysium.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln längs (HE); VL-Skript ZUG Teil 2, VL 20, S. 60–61"
@@ -152,7 +160,11 @@
       ],
       "distractors": [
         "Zentraler Zellkern",
-        "Glanzstreifen"
+        "Glanzstreifen",
+        "Glatte Muskelzelle, quer",
+        "Herzmuskelzelle, quer",
+        "Markhaltige Nervenfaser, quer",
+        "Univakuoläre Fettzelle"
       ],
       "explanation": "Im Querschnitt sind Skelettmuskelfasern **polygonal**, die länglichen, abgeflachten **Kerne liegen randständig** direkt unter dem Sarkolemm. Gruppen von Fasern werden vom Perimysium zu Bündeln zusammengefasst.",
       "source": "Digitaler Schnitt Quergestreifte Muskeln quer (HE); VL-Skript ZUG Teil 2, VL 20, S. 58–61"
@@ -287,7 +299,11 @@
       ],
       "distractors": [
         "Randständiger Zellkern",
-        "Glatte Muskelzelle"
+        "Glatte Muskelzelle",
+        "Skelettmuskelfasern, quer",
+        "Markhaltige Nervenfasern, quer",
+        "Kern eines Fibrozyten",
+        "Chondrozyt in seiner Knorpelhöhle"
       ],
       "explanation": "Kardiomyozyten sind meist einkernig, der große, kissenförmige **Kern liegt im Zentrum** der Zelle. Im Querschnitt haben die Zellen unregelmäßige Umrisse, weil sie sich verzweigen.",
       "source": "Digitaler Schnitt Herzmuskel (Azan); VL-Skript ZUG Teil 2, VL 20, S. 70"
@@ -313,7 +329,11 @@
       ],
       "distractors": [
         "Skelettmuskelfaser",
-        "Glatte Muskelzellen"
+        "Glatte Muskelzellen",
+        "Kollagenfaserbündel einer Sehne",
+        "Peripherer Nerv, längs",
+        "Perichondrium",
+        "Epineurium"
       ],
       "explanation": "Auch Herzmuskelzellen sind **quergestreift**: Ihre Sarkomere sind bis ca. 2,5 µm lang und gleichen denen der Skelettmuskulatur. Die Zellen verzweigen sich und sind an ihren Enden über Glanzstreifen verbunden. Zwischen ihnen liegt gefäßreiches Bindegewebe.",
       "source": "Digitaler Schnitt Herzmuskel (Azan); VL-Skript ZUG Teil 2, VL 20, S. 70–71"
@@ -496,7 +516,11 @@
       ],
       "distractors": [
         "Skelettmuskulatur",
-        "Hyaliner Knorpel"
+        "Hyaliner Knorpel",
+        "Darmzotten mit hochprismatischem Epithel",
+        "Herzmuskulatur",
+        "Mehrschichtiges Plattenepithel",
+        "Brunner-Drüsen"
       ],
       "explanation": "Die leere Harnblase hat eine stark gefaltete Schleimhaut mit Urothel. Darunter liegt eine dicke Wand aus **Bündeln glatter Muskulatur**, die in verschiedene Richtungen verlaufen und durch lockeres Bindegewebe getrennt sind.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 1, S. 99; Teil 2, VL 20, S. 74"
@@ -534,7 +558,11 @@
       ],
       "distractors": [
         "Skelettmuskelfasern mit randständigen Kernen",
-        "Knorpelspange"
+        "Knorpelspange",
+        "Herzmuskelzellen, quer",
+        "Peripherer Nerv, quer",
+        "Sehne, längs",
+        "Faserknorpel"
       ],
       "explanation": "Glatte Muskulatur besteht aus **Schichten oder Bündeln unterschiedlich angeordneter Zellen**. Deshalb sieht man im selben Schnitt quer und längs getroffene Bündel. Dazwischen liegt lockeres Bindegewebe mit Gefäßen und Nerven.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 1, S. 173; Teil 2, VL 20, S. 74"
@@ -562,7 +590,11 @@
       ],
       "distractors": [
         "Randständiger Kern",
-        "Glanzstreifen"
+        "Glanzstreifen",
+        "Fibrozytenkern zwischen Kollagenfaserbündeln",
+        "Kollagenfaserbündel einer Sehne",
+        "Herzmuskelzellen, längs",
+        "Peripherer Nerv, längs"
       ],
       "explanation": "Glatte Muskelzellen sind schlank und spindelförmig, mit einem **mittig gelegenen, zigarrenförmigen Kern**. Das Zytoplasma ist in HE einheitlich rot, **ohne Querstreifung**.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 2, VL 20, S. 74"
@@ -590,7 +622,11 @@
       ],
       "distractors": [
         "Randständiger Kern einer Skelettmuskelfaser",
-        "Isogene Gruppe"
+        "Isogene Gruppe",
+        "Herzmuskelzellen, quer",
+        "Markhaltige Nervenfasern, quer",
+        "Chondrozyt in seiner Knorpelhöhle",
+        "Faszikel eines peripheren Nervs"
       ],
       "explanation": "Im Querschnitt sind glatte Muskelzellen kleine, runde bis polygonale Profile. Nur Zellen, die in Kernhöhe getroffen sind, zeigen einen **zentralen runden Kern**, deshalb wirken die Kerne unregelmäßig verteilt.",
       "source": "Digitaler Schnitt Harnblase (HE); VL-Skript ZUG Teil 2, VL 20, S. 74–75"

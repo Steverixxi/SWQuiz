@@ -1,0 +1,410 @@
+{
+  "stains": {
+    "he": {
+      "name": "Hämatoxylin-Eosin (HE)",
+      "text": "Die Standard-Übersichtsfärbung mit zwei Farbstoffen. **Hämatoxylin** (als Hämalaun) ist positiv geladen und bindet an saure, negativ geladene Strukturen: Zellkerne (DNA) und ribosomenreiches Zytoplasma (RNA, raues ER) werden **blauviolett**. Solche Strukturen heißen basophil. **Eosin** ist negativ geladen und bindet an basische Proteine: Zytoplasma, Kollagenfasern und Muskulatur werden **rosa bis rot** (azidophil bzw. eosinophil). Fett wird bei der Einbettung herausgelöst und Schleim kaum angefärbt, beides bleibt hell."
+    },
+    "azan": {
+      "name": "Azan (Azokarmin, Anilinblau, Orange G)",
+      "text": "Trichromfärbung, die Bindegewebe von Epithel und Muskulatur trennt. **Azokarmin** färbt Zellkerne kräftig **rot**. **Anilinblau** färbt kollagene und retikuläre Fasern, Knorpelgrundsubstanz und Schleim **blau**: Das große Farbstoffmolekül dringt vor allem in locker gebaute Faserstrukturen ein. **Orange G** färbt dichte, proteinreiche Strukturen **orange bis rot**: Muskulatur, Zytoplasma, Hornsubstanz und Erythrozyten."
+    },
+    "elastika": {
+      "name": "Elastika-Färbung",
+      "text": "Spezialfärbung für elastische Fasern (z. B. mit Orcein oder Resorcin-Fuchsin). Der Farbstoff lagert sich selektiv an **Elastin** an. Elastische Fasern und Netze erscheinen deshalb kräftig dunkel, je nach Farbstoff **braunrot** bis **schwarzviolett**. Kollagen, Zytoplasma und Zellkerne nehmen den Farbstoff nur schwach an und bleiben blasser."
+    },
+    "astrablau": {
+      "name": "Astrablau-Kernechtrot",
+      "text": "**Astrablau** ist ein positiv geladener Farbstoff. Er bindet an saure, sulfatierte Glykosaminoglykane: proteoglykanreiche Grundsubstanz und saurer Schleim werden **blau**. **Kernechtrot** ist die Gegenfärbung: Zellkerne werden **rot**, Zytoplasma und Kollagenfasern blassrosa."
+    },
+    "schmorl": {
+      "name": "Knochenfärbung nach Schmorl (Thionin-Pikrinsäure)",
+      "text": "Darstellung der Knochenzellhöhlen und ihrer Ausläufer. **Thionin** schlägt sich an den Wänden der Hohlräume im Knochen nieder: Lakunen und Knochenkanälchen (Canaliculi) erscheinen **dunkelbraun bis schwarz**. **Pikrinsäure** färbt die Knochenmatrix **gelb- bis rotbraun**. Weite Hohlräume wie Gefäßkanäle bleiben hell."
+    },
+    "kb": {
+      "name": "Klüver-Barrera (Luxol-Fast-Blue und Kresylviolett)",
+      "text": "Kombinierte Markscheiden- und Zellfärbung. **Luxol Fast Blue** bindet an die Lipoproteine der Markscheiden: **Myelin** wird **blau bis türkis**. **Kresylviolett** ist ein basischer Farbstoff und bindet an Nukleinsäuren: Zellkerne und die Nissl-Substanz (raues ER) der Nervenzellkörper werden **violett**. Faserreiche Gebiete sind deshalb kräftig blau, zellkörperreiche Gebiete blasser mit violetten Zellen."
+    },
+    "nissl": {
+      "name": "Nissl-Färbung (Kresylviolett)",
+      "text": "Ein basischer Farbstoff (Kresylviolett oder Toluidinblau) bindet an negativ geladene Nukleinsäuren. **Violettblau** werden die **Nissl-Schollen** (raues ER und freie Ribosomen) im Zellkörper und in den Dendriten der Neurone sowie alle **Zellkerne**. Axone und Markscheiden bleiben ungefärbt, deshalb ist das übrige Gewebe sehr blass."
+    },
+    "golgi": {
+      "name": "Versilberung (Silberimprägnation nach Golgi)",
+      "text": "Silbersalze lagern sich an Nervenzellen und ihren Fortsätzen ab und werden zu einem dunklen Niederschlag reduziert. Imprägnierte Strukturen erscheinen **schwarz bis dunkelbraun**, der Hintergrund **gelb- bis goldbraun**. Bei der klassischen Golgi-Methode (Kaliumdichromat, dann Silbernitrat) wird nur ein kleiner Teil der Neurone erfasst, diese dafür mit allen Fortsätzen."
+    },
+    "osmium": {
+      "name": "Osmierung (Osmiumtetroxid)",
+      "text": "Osmiumtetroxid bindet an ungesättigte Lipide und wird dabei zu schwarzem Osmium reduziert. **Lipidreiche Strukturen werden schwarz**: Markscheiden (Myelin) und Fett, das hier nicht herausgelöst wird. Das übrige Gewebe bleibt grau- bis gelbbraun. Hinweis: Das Etikett dieses Präparats nennt keine Färbung, die Zuordnung beruht auf dem Farbbild."
+    }
+  },
+  "images": {
+    "images/ds-blase-muskulatur.jpg": {
+      "stain": "he",
+      "note": "Glatte Muskelzellen sind kräftig rosa, weil ihr Zytoplasma dicht mit Aktin und Myosin gefüllt ist (eosinophil). Die Kerne sind blauviolett. Das lockere Bindegewebe zwischen den Bündeln ist blassrosa, weil die Kollagenfasern dort weit auseinander liegen."
+    },
+    "images/ds-blase-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Das Urothel der Schleimhautfalten wirkt dunkler violett, weil viele Zellkerne dicht übereinander liegen. Die glatten Muskelbündel sind kräftig rosa (eosinophiles Zytoplasma), das Bindegewebe dazwischen blassrosa."
+    },
+    "images/ds-duodenum-epithel.jpg": {
+      "stain": "he",
+      "note": "Die Enterozyten haben rosa Zytoplasma und basal liegende, blauviolette Kerne. Die Becherzellen bleiben hell: Ihr Schleim (Muzine) bindet in HE kaum Farbstoff. Die Lamina propria ist dunkel, weil dort viele Kerne freier Zellen dicht liegen."
+    },
+    "images/ds-duodenum-schleimhaut.jpg": {
+      "stain": "he",
+      "note": "Zotten und Krypten sind violett, weil Epithel und Lamina propria sehr kernreich sind. Die Brunner-Drüsen in der Submukosa sind auffallend hell: Muköse Drüsenzellen sind voller Schleim, der in HE kaum anfärbt."
+    },
+    "images/ds-duodenum-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Die Schleimhaut ist dunkelviolett (viele Zellkerne), die Brunner-Drüsen sind hell (Schleim färbt kaum), die Muskelschichten kräftig rosa (eosinophiles Zytoplasma) und das Bindegewebe blassrosa."
+    },
+    "images/ds-faserknorpel-fasern.jpg": {
+      "stain": "azan",
+      "note": "Die dicht gepackten Kollagenbündel sind hier orange bis rötlich statt blau. In sehr dichtes, straffes Kollagen dringt das große Anilinblau-Molekül schlecht ein, es behält die roten und orangen Farbstoffe. Locker gebaute Bereiche färben sich blau."
+    },
+    "images/ds-faserknorpel-lupe.jpg": {
+      "stain": "azan",
+      "note": "Der größte Teil des Keils ist orange bis rötlich: Sehr dichtes Kollagen nimmt Anilinblau schlecht auf und behält Azokarmin und Orange G. Am lockerer gebauten Rand (rechts) ist das Gewebe blau."
+    },
+    "images/ds-faserknorpel-zellen.jpg": {
+      "stain": "azan",
+      "note": "Die Kerne der Chondrozyten sind rot (Azokarmin). Die Faserbündel sind blass orange, weil dichtes Kollagen kaum Anilinblau aufnimmt. Die helle Zone um die Zellen entspricht der Knorpelhöhle."
+    },
+    "images/ds-glatte-muskulatur-laengs.jpg": {
+      "stain": "he",
+      "note": "Glatte Muskelzellen sind kräftig rosa, weil ihr Zytoplasma dicht mit Aktin und Myosin gefüllt ist (eosinophil). Die Kerne sind blauviolett. Im Längsschnitt sind die Kerne lang und zigarrenförmig."
+    },
+    "images/ds-glatte-muskulatur-quer.jpg": {
+      "stain": "he",
+      "note": "Glatte Muskelzellen sind kräftig rosa, weil ihr Zytoplasma dicht mit Aktin und Myosin gefüllt ist (eosinophil). Die Kerne sind blauviolett. Im Querschnitt ist nur in einem Teil der Zellprofile ein Kern getroffen, weil die Zellen spindelförmig sind."
+    },
+    "images/ds-haut-fingerbeere-papillen.jpg": {
+      "stain": "azan",
+      "note": "Die Epidermis ist rot bis orangerot: Ihr keratinreiches Zytoplasma und vor allem die Hornschicht binden Azokarmin und Orange G. Die Dermis ist blau, weil Anilinblau an ihr dichtes Kollagengeflecht bindet."
+    },
+    "images/ds-herz-laengs.jpg": {
+      "stain": "azan",
+      "note": "Die Herzmuskelzellen sind rot: Ihr myofibrillenreiches Zytoplasma bindet Azokarmin und Orange G. Das spärliche Bindegewebe zwischen den Zellen (mit Kapillaren) ist blau, weil Anilinblau an die Kollagenfasern bindet. Hinweis: Das Etikett nennt keine Färbung, das Farbbild (Muskulatur rot, Kollagen blau) entspricht Azan."
+    },
+    "images/ds-herz-quer.jpg": {
+      "stain": "azan",
+      "note": "Die Herzmuskelzellen sind rot: Ihr myofibrillenreiches Zytoplasma bindet Azokarmin und Orange G. Das spärliche Bindegewebe zwischen den Zellen (mit Kapillaren) ist blau, weil Anilinblau an die Kollagenfasern bindet. Hinweis: Das Etikett nennt keine Färbung, das Farbbild (Muskulatur rot, Kollagen blau) entspricht Azan."
+    },
+    "images/ds-herz-uebersicht.jpg": {
+      "stain": "azan",
+      "note": "Die Herzmuskelzellen sind rot: Ihr myofibrillenreiches Zytoplasma bindet Azokarmin und Orange G. Das spärliche Bindegewebe zwischen den Zellen (mit Kapillaren) ist blau, weil Anilinblau an die Kollagenfasern bindet. Hinweis: Das Etikett nennt keine Färbung, das Farbbild (Muskulatur rot, Kollagen blau) entspricht Azan."
+    },
+    "images/ds-hyalin-astrablau-perichondrium.jpg": {
+      "stain": "astrablau",
+      "note": "Die Knorpelmatrix ist blau: Astrablau bindet an die sulfatierten Glykosaminoglykane des Aggrecans. Die Kerne der Chondrozyten sind rot (Kernechtrot). Das Perichondrium ist rosa, denn sein Kollagen enthält kaum saure Proteoglykane und nimmt nur die Gegenfärbung an."
+    },
+    "images/ds-hyaliner-knorpel.jpg": {
+      "stain": "he",
+      "note": "Die Knorpelmatrix ist kräftig violett (basophil): Die sulfatierten Glykosaminoglykane des Aggrecans sind negativ geladen und binden Hämatoxylin, am stärksten direkt um die Chondrozyten. Hinweis: Das Etikett nennt keine Färbung, das Farbbild entspricht HE. Die hellen Spalten um die Zellen sind Schrumpfartefakte."
+    },
+    "images/ds-kleinhirn-purkinje.jpg": {
+      "stain": "golgi",
+      "note": "Der Hintergrund ist goldbraun. Die großen, dunkelbraunen Zellkörper in einer Reihe sind Purkinje-Zellen, die schwarzen Linien sind versilberte Nervenfasern und Fortsätze."
+    },
+    "images/ds-kleinhirn-purkinje-detail.jpg": {
+      "stain": "golgi",
+      "note": "Schwarz sind die versilberten Nervenfasern, die als feines Geflecht um und über den Zellen liegen. Die großen Zellkörper der Purkinje-Zellen sind braun, der Hintergrund gelbbraun."
+    },
+    "images/ds-knochen-lupe.jpg": {
+      "stain": "azan",
+      "note": "Die knorpeligen Skelettanlagen sind kräftig blau: Anilinblau bindet an die Knorpelgrundsubstanz. Muskulatur und Knochenmark sind rötlich-violett, lockeres Bindegewebe ist hellblau."
+    },
+    "images/ds-knochen-schliff-havers.jpg": {
+      "stain": "schmorl",
+      "note": "Die kleinen dunklen Punkte in konzentrischen Reihen sind die Lakunen der Osteozyten, die feinen Striche ihre Canaliculi. Die Matrix der Lamellen ist rotbraun. Der Havers-Kanal bleibt als weiter Hohlraum hell."
+    },
+    "images/ds-knochen-schliff-osteone.jpg": {
+      "stain": "schmorl",
+      "note": "Die Knochenmatrix ist rotbraun, die Lakunen der Osteozyten erscheinen als dunkle Punkte. Die Havers-Kanäle sind helle, leere Löcher. Die Grenzen der Osteone (Zementlinien) heben sich als hellere Linien ab."
+    },
+    "images/ds-lippe-bindegewebe.jpg": {
+      "stain": "azan",
+      "note": "Blau ist das kollagene Bindegewebe (Anilinblau). Das Epithel ist rotviolett: rote Kerne (Azokarmin) und dichtes Zytoplasma. Skelettmuskelfasern sind rot bis violett, Fettzellen leer, weil das Fett herausgelöst wurde."
+    },
+    "images/ds-lippe-epithel.jpg": {
+      "stain": "azan",
+      "note": "Blau ist das kollagene Bindegewebe (Anilinblau). Das Epithel ist rotviolett: rote Kerne (Azokarmin) und dichtes Zytoplasma. Skelettmuskelfasern sind rot bis violett, Fettzellen leer, weil das Fett herausgelöst wurde."
+    },
+    "images/ds-lippe-uebersicht.jpg": {
+      "stain": "azan",
+      "note": "Blau ist das kollagene Bindegewebe (Anilinblau). Das Epithel ist rotviolett: rote Kerne (Azokarmin) und dichtes Zytoplasma. Skelettmuskelfasern sind rot bis violett, Fettzellen leer, weil das Fett herausgelöst wurde."
+    },
+    "images/ds-maus-bauchhoehle.jpg": {
+      "stain": "azan",
+      "note": "Das Darmepithel ist dunkel rotviolett, weil die Zellkerne dicht stehen (Azokarmin). Die Leber ist rotviolett: Hepatozyten haben viel dichtes Zytoplasma. Erythrozyten leuchten orange bis rot (Orange G)."
+    },
+    "images/ds-maus-mesothel.jpg": {
+      "stain": "azan",
+      "note": "Die Leberzellen sind rotviolett (dichtes Zytoplasma, rote Kerne), Erythrozyten leuchten orangerot. Das Mesothel ist nur eine dünne Linie mit flachen roten Kernen, weil die Zellen extrem platt sind."
+    },
+    "images/ds-maus-rumpf.jpg": {
+      "stain": "azan",
+      "note": "Blau sind Knorpel und kollagenes Bindegewebe (Anilinblau). Muskulatur und zellreiche Organe wie Leber und Herz sind rot bis violett, Blut leuchtet orangerot (Orange G)."
+    },
+    "images/ds-maus-thorax.jpg": {
+      "stain": "azan",
+      "note": "Blau sind die knorpeligen Wirbelanlagen und das Bindegewebe (Anilinblau). Herz, Leber und Zwerchfell sind rot bis violett (zytoplasmareiche Zellen), das Blut im Herzen ist rotbraun."
+    },
+    "images/ds-nabelschnur-gallertig.jpg": {
+      "stain": "azan",
+      "note": "Das Gewebe ist nur zart hellblau: Die wenigen, feinen Kollagenfasern binden Anilinblau, dazwischen liegt viel wasserreiche Grundsubstanz. Die Kerne der Fibrozyten sind rot."
+    },
+    "images/ds-nabelschnur-lupe.jpg": {
+      "stain": "azan",
+      "note": "Das gallertige Bindegewebe ist hellblau (wenige Kollagenfasern in viel Grundsubstanz). Die Muskelwand der Gefäße ist rotviolett, das Blut in den Lumina leuchtet orangerot, weil Erythrozyten Orange G und Azokarmin binden."
+    },
+    "images/ds-nerv-laengs-fasern.jpg": {
+      "stain": "he",
+      "note": "Die Nervenfasern sind blass rosa-violett und wirken schaumig: Die Lipide der Markscheiden werden bei der Einbettung herausgelöst, übrig bleibt ein schwach eosinophiles Proteingerüst. Die blauvioletten Kerne gehören vor allem zu Schwann-Zellen und Fibrozyten."
+    },
+    "images/ds-nerv-laengs-huellen.jpg": {
+      "stain": "he",
+      "note": "Das Kollagen des Epineuriums ist rosa (eosinophil). Die Fettzellen sind leer, weil das Fett herausgelöst wurde. Die Nervenfasern im Faszikel sind blass, weil vom Myelin nur das Proteingerüst übrig bleibt."
+    },
+    "images/ds-nerv-laengs-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Die Faszikel sind blass rosa-violett (Markscheiden-Lipide herausgelöst), das Kollagen des Epineuriums kräftiger rosa. Fettzellen erscheinen als leere Waben."
+    },
+    "images/ds-oesophagus-epithel.jpg": {
+      "stain": "azan",
+      "note": "Im Epithel sind die Kerne rot (Azokarmin), das Zytoplasma blauviolett. Die oberflächlichste Lage leuchtet orange: Dicht gepackte Keratinfilamente binden Orange G. Das Bindegewebe darunter ist kräftig blau (Kollagen)."
+    },
+    "images/ds-oesophagus-wand.jpg": {
+      "stain": "azan",
+      "note": "Das Bindegewebe unter dem Epithel ist blau (Kollagen, Anilinblau). Die Muskulatur ist rotbraun, weil ihr dichtes Zytoplasma Azokarmin und Orange G bindet. Die Epitheloberfläche leuchtet orange (Keratin)."
+    },
+    "images/ds-ohr-knorpel.jpg": {
+      "stain": "elastika",
+      "note": "Braunrot gefärbt sind die elastischen Fasern: dichte Netze in der Matrix des elastischen Knorpels und Fasern in der Dermis. Die großen Chondrozyten bleiben hell, weil ihr Zytoplasma den Farbstoff kaum bindet."
+    },
+    "images/ds-ohr-lupe.jpg": {
+      "stain": "elastika",
+      "note": "Braunrot gefärbt sind die elastischen Fasern: dichte Netze in der Matrix des elastischen Knorpels und Fasern in der Dermis. Die großen Chondrozyten bleiben hell, weil ihr Zytoplasma den Farbstoff kaum bindet."
+    },
+    "images/ds-ohr-uebersicht.jpg": {
+      "stain": "elastika",
+      "note": "Braunrot gefärbt sind die elastischen Fasern: dichte Netze in der Matrix des elastischen Knorpels und Fasern in der Dermis. Die großen Chondrozyten bleiben hell, weil ihr Zytoplasma den Farbstoff kaum bindet."
+    },
+    "images/ds-ossifikation-detail.jpg": {
+      "stain": "azan",
+      "note": "Blau ist der hyaline Knorpel: Anilinblau bindet an die Knorpelgrundsubstanz. Knochenbälkchen und verkalkende Matrix sind dunkel violett bis rot, das Knochenmark ist durch die vielen Blutzellen rot. Kollagenes Bindegewebe und Perichondrium sind blau."
+    },
+    "images/ds-ossifikation-uebersicht.jpg": {
+      "stain": "azan",
+      "note": "Blau ist der hyaline Knorpel: Anilinblau bindet an die Knorpelgrundsubstanz. Knochenbälkchen und verkalkende Matrix sind dunkel violett bis rot, das Knochenmark ist durch die vielen Blutzellen rot. Kollagenes Bindegewebe und Perichondrium sind blau."
+    },
+    "images/ds-ossifikation-zonen.jpg": {
+      "stain": "azan",
+      "note": "Blau ist der hyaline Knorpel: Anilinblau bindet an die Knorpelgrundsubstanz. Knochenbälkchen und verkalkende Matrix sind dunkel violett bis rot, das Knochenmark ist durch die vielen Blutzellen rot. Kollagenes Bindegewebe und Perichondrium sind blau."
+    },
+    "images/ds-rm-graue-substanz.jpg": {
+      "stain": "kb",
+      "note": "Die weiße Substanz ist kräftig blau, weil Luxol Fast Blue an das Myelin der dicht liegenden Nervenfasern bindet. Die graue Substanz ist blasser, sie enthält weniger Myelin, dafür violette Zellkörper mit Nissl-Substanz."
+    },
+    "images/ds-rm-neurone.jpg": {
+      "stain": "kb",
+      "note": "Die Nervenzellkörper sind dunkel violettblau, weil Kresylviolett an ihre Nissl-Substanz (raues ER) bindet. Das Neuropil dazwischen ist blau gestreift: Dort verlaufen myelinisierte Fasern, deren Myelin Luxol Fast Blue bindet."
+    },
+    "images/ds-rm-nissl-neuron.jpg": {
+      "stain": "nissl",
+      "note": "Violett sind die Nissl-Schollen im Zellkörper und in den Dendriten der Neurone sowie die kleinen Kerne der Gliazellen. Der große Kern des Neurons ist hell (viel Euchromatin) mit dunklem Nukleolus. Das Neuropil mit Axonen und Markscheiden bleibt fast ungefärbt."
+    },
+    "images/ds-rm-uebersicht.jpg": {
+      "stain": "kb",
+      "note": "Die weiße Substanz ist kräftig blau, weil Luxol Fast Blue an das Myelin der dicht liegenden Nervenfasern bindet. Die graue Substanz ist blasser, sie enthält weniger Myelin, dafür violette Zellkörper mit Nissl-Substanz."
+    },
+    "images/ds-rm-weisse-substanz.jpg": {
+      "stain": "kb",
+      "note": "Jede Nervenfaser erscheint als blauer Ring: Luxol Fast Blue färbt die Myelinscheide, das Axon in der Mitte bleibt hell. Die wenigen violetten Kerne gehören zu Gliazellen."
+    },
+    "images/ds-rm-zentralkanal.jpg": {
+      "stain": "kb",
+      "note": "Die Ependymzellen bilden einen dunklen Saum um das Lumen, weil ihre Kerne dicht nebeneinander liegen (Kresylviolett). Das umgebende Gewebe ist blau durch myelinisierte Fasern."
+    },
+    "images/ds-schilddruese-epithel.jpg": {
+      "stain": "he",
+      "note": "Das Kolloid ist homogen rosa: Es besteht aus Protein (Thyreoglobulin) und bindet Eosin. Die Kerne des Follikelepithels sind blauviolett und liegen wie eine Perlenkette um jedes Follikel."
+    },
+    "images/ds-schilddruese-follikel.jpg": {
+      "stain": "he",
+      "note": "Das Kolloid in den Follikeln ist homogen rosa (eiweißreich, bindet Eosin). Das Follikelepithel bildet dünne, blauviolette Säume aus Zellkernen. Bindegewebige Septen sind blassrosa."
+    },
+    "images/ds-schilddruese-lupe.jpg": {
+      "stain": "he",
+      "note": "Rosa gefüllte Bläschen: Das eiweißreiche Kolloid bindet Eosin. Violette Linien dazwischen sind die Kerne des Follikelepithels, blassrosa Straßen sind Bindegewebssepten mit Gefäßen."
+    },
+    "images/ds-sehne-detail.jpg": {
+      "stain": "he",
+      "note": "Die Kollagenfasern sind blass rosa-violett (eosinophil). Die blauvioletten Kerne gehören zu Fibrozyten und zum Endothel des kleinen Gefäßes."
+    },
+    "images/ds-sehne-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Die parallelen Kollagenfaserbündel sind gleichmäßig blass rosa-violett (Eosin bindet an Kollagen). Die wenigen schmalen, blauvioletten Kerne zwischen den Bündeln gehören zu Fibrozyten."
+    },
+    "images/ds-skm-laengs-fasern.jpg": {
+      "stain": "he",
+      "note": "Das Sarkoplasma der Skelettmuskelfasern ist kräftig rosarot: Myofibrillen, Mitochondrien und Myoglobin sind eosinophil. Die randständigen Kerne sind blauviolett."
+    },
+    "images/ds-skm-laengs-streifung.jpg": {
+      "stain": "he",
+      "note": "Das Sarkoplasma der Skelettmuskelfasern ist kräftig rosarot: Myofibrillen, Mitochondrien und Myoglobin sind eosinophil. Die randständigen Kerne sind blauviolett. Die Querstreifung entsteht, weil die A-Banden der Sarkomere dunkler rot sind als die hellen I-Banden."
+    },
+    "images/ds-skm-laengs-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Das Sarkoplasma der Skelettmuskelfasern ist kräftig rosarot: Myofibrillen, Mitochondrien und Myoglobin sind eosinophil. Die randständigen Kerne sind blauviolett. Fettzellen im Bindegewebe sind leer, weil das Fett herausgelöst wurde."
+    },
+    "images/ds-skm-quer-detail.jpg": {
+      "stain": "he",
+      "note": "Das Sarkoplasma der Skelettmuskelfasern ist kräftig rosarot: Myofibrillen, Mitochondrien und Myoglobin sind eosinophil. Die randständigen Kerne sind blauviolett."
+    },
+    "images/ds-skm-quer-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Das Sarkoplasma der Skelettmuskelfasern ist kräftig rosarot: Myofibrillen, Mitochondrien und Myoglobin sind eosinophil. Die randständigen Kerne sind blauviolett."
+    },
+    "images/ds-spinalganglion-lupe.jpg": {
+      "stain": "osmium",
+      "note": "Schwarz sind lipidreiche Strukturen: die Markscheiden der Nervenfasern und Fettzellen. Die großen Nervenzellkörper sind grau- bis gelbbraun, ihr Zytoplasma enthält kaum Lipide. Helle Spalten um die Zellen sind Schrumpfartefakte. Die tiefschwarzen runden Gebilde am Rand sind Fettzellen."
+    },
+    "images/ds-spinalganglion-neurone.jpg": {
+      "stain": "osmium",
+      "note": "Schwarz sind lipidreiche Strukturen: die Markscheiden der Nervenfasern und Fettzellen. Die großen Nervenzellkörper sind grau- bis gelbbraun, ihr Zytoplasma enthält kaum Lipide. Helle Spalten um die Zellen sind Schrumpfartefakte."
+    },
+    "images/ds-spinalganglion-uebersicht.jpg": {
+      "stain": "osmium",
+      "note": "Schwarz sind lipidreiche Strukturen: die Markscheiden der Nervenfasern und Fettzellen. Die großen Nervenzellkörper sind grau- bis gelbbraun, ihr Zytoplasma enthält kaum Lipide. Helle Spalten um die Zellen sind Schrumpfartefakte. Die tiefschwarzen runden Gebilde am Rand sind Fettzellen."
+    },
+    "images/ds-trachea-epithel.jpg": {
+      "stain": "azan",
+      "note": "Das Epithel ist dunkel rotviolett, weil die Kerne in mehreren Höhen dicht stehen (Azokarmin). Das lockere Bindegewebe darunter ist zart blau (wenige Kollagenfasern), Erythrozyten in den Gefäßen leuchten rot."
+    },
+    "images/ds-trachea-laengs-epithel.jpg": {
+      "stain": "he",
+      "note": "Das Epithel ist kräftig violett, weil seine Kerne in mehreren Reihen dicht stehen. Das Zytoplasma ist rosa. Das lockere Bindegewebe darunter ist blass. Hinweis: Das Etikett nennt keine Färbung, das Farbbild entspricht HE."
+    },
+    "images/ds-trachea-laengs-knorpel.jpg": {
+      "stain": "he",
+      "note": "Die Knorpelmatrix ist kräftig violett (basophil): Die sulfatierten Glykosaminoglykane des Aggrecans sind negativ geladen und binden Hämatoxylin, am stärksten direkt um die Chondrozyten. Hinweis: Das Etikett nennt keine Färbung, das Farbbild entspricht HE. Das Perichondrium ist rosa (Kollagen bindet Eosin), Fettzellen sind leer."
+    },
+    "images/ds-trachea-laengs-schleimhaut.jpg": {
+      "stain": "he",
+      "note": "Epithel und Drüsen sind violett (viele Kerne, ribosomenreiches Zytoplasma der Drüsenzellen), das Bindegewebe ist blassrosa. Hinweis: Das Etikett nennt keine Färbung, das Farbbild entspricht HE."
+    },
+    "images/ds-trachea-laengs-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Die Knorpelspangen sind tief violett: Die sauren Glykosaminoglykane der Knorpelmatrix binden Hämatoxylin. Bindegewebe und Epithel sind rosa bis violett, Fettgewebe ist hell. Hinweis: Das Etikett nennt keine Färbung, das Farbbild entspricht HE."
+    },
+    "images/ds-trachea-oesophagus-uebersicht.jpg": {
+      "stain": "azan",
+      "note": "Der Trachealknorpel ist blau (Anilinblau in der Knorpelgrundsubstanz), ebenso das Bindegewebe. Die Muskelwand des Ösophagus ist rotbraun, weil Muskulatur Azokarmin und Orange G bindet."
+    },
+    "images/ds-trachea-wand.jpg": {
+      "stain": "azan",
+      "note": "Der hyaline Knorpel ist blau (Anilinblau in der Grundsubstanz), das Epithel innen rotviolett (dicht stehende Kerne). Das lockere Bindegewebe und die Adventitia sind zart blau, Fettzellen leer."
+    },
+    "images/ds-ureter-uebersicht.jpg": {
+      "stain": "azan",
+      "note": "Das Urothel ist hell rötlich-violett (rote Kerne, helles Zytoplasma). Das Bindegewebe ist kräftig blau (Kollagen). Die glatte Muskulatur liegt als violett-rote Bündel im blauen Bindegewebe."
+    },
+    "images/ds-ureter-urothel.jpg": {
+      "stain": "azan",
+      "note": "Im Urothel sind die Kerne rot (Azokarmin), das Zytoplasma ist hell. Die Lamina propria darunter ist kräftig blau, weil Anilinblau an ihre Kollagenfasern bindet."
+    },
+    "images/ds3-blase-glatte-muskulatur.jpg": {
+      "stain": "he",
+      "note": "Glatte Muskelzellen sind kräftig rosa, weil ihr Zytoplasma dicht mit Aktin und Myosin gefüllt ist (eosinophil). Die Kerne sind blauviolett. Das lockere Bindegewebe zwischen den Bündeln ist blassrosa, die Gefäßwände sind kräftiger rosa."
+    },
+    "images/ds3-blase-urothel.jpg": {
+      "stain": "he",
+      "note": "Das Urothel ist violett, weil viele Zellkerne übereinander liegen. Die großen Deckzellen an der Oberfläche haben helles, rosa Zytoplasma. Das Bindegewebe darunter ist rosa mit verstreuten blauvioletten Kernen."
+    },
+    "images/ds3-duodenum-krypten-brunner.jpg": {
+      "stain": "he",
+      "note": "Die Krypten sind violett, weil ihre Zellkerne dicht stehen, die Lamina propria dazwischen ist durch viele freie Zellen ebenfalls dunkel. Die Brunner-Drüsen am unteren Rand sind hell: Schleim bindet in HE kaum Farbstoff. Das rosa Band dazwischen ist glatte Muskulatur (Muscularis mucosae)."
+    },
+    "images/ds3-fetaler-knorpel-gelenkspalt.jpg": {
+      "stain": "azan",
+      "note": "Die Knorpelgrundsubstanz ist kräftig blau (Anilinblau). Die Kerne der vielen, dicht liegenden Chondrozyten sind rot (Azokarmin). Der helle Streifen ist der zellfreie Gelenkspalt."
+    },
+    "images/ds3-fingerbeere-epidermis.jpg": {
+      "stain": "azan",
+      "note": "Die Epidermis ist leuchtend rot bis orangerot: Keratinreiches Zytoplasma und Hornschicht binden Azokarmin und Orange G. Die Dermis ist blau, weil Anilinblau an ihr dichtes Kollagengeflecht bindet."
+    },
+    "images/ds3-herz-laengs-azan.jpg": {
+      "stain": "azan",
+      "note": "Die Herzmuskelzellen sind rot: Ihr myofibrillenreiches Zytoplasma bindet Azokarmin und Orange G. Das spärliche Bindegewebe zwischen den Zellen (mit Kapillaren) ist blau, weil Anilinblau an die Kollagenfasern bindet. Hinweis: Das Etikett nennt keine Färbung, das Farbbild (Muskulatur rot, Kollagen blau) entspricht Azan."
+    },
+    "images/ds3-herz2-azan-detail.jpg": {
+      "stain": "azan",
+      "note": "Das Zytoplasma der Herzmuskelzellen ist braunrot bis violett (Azokarmin und Orange G in den Myofibrillen), die zentral liegenden Kerne sind rot. Das feine Bindegewebe zwischen den Zellen ist blau."
+    },
+    "images/ds3-hyalin-astrablau-zellen.jpg": {
+      "stain": "astrablau",
+      "note": "Die Matrix ist blau, weil Astrablau an die sulfatierten Glykosaminoglykane des Aggrecans bindet. Die Kerne der Chondrozyten sind rot (Kernechtrot). Um die Zellen ist die Matrix oft dunkler blau: Dort ist der Proteoglykangehalt am höchsten."
+    },
+    "images/ds3-knochenbaelkchen-mark.jpg": {
+      "stain": "azan",
+      "note": "Die Knochenbälkchen sind violett bis blau (kollagenreiche Matrix), in ihnen liegen Zellen in kleinen Höhlen. Das Knochenmark ist durch die dicht liegenden Blutzellen rot (Azokarmin und Orange G). Straffes Bindegewebe am Rand ist blau."
+    },
+    "images/ds3-knochenschliff-osteone.jpg": {
+      "stain": "schmorl",
+      "note": "Die Knochenmatrix ist rotbraun. Die vielen kleinen dunklen Punkte sind die Lakunen der Osteozyten, in konzentrischen Reihen um die hellen Havers-Kanäle angeordnet. Die Zementlinien an den Grenzen der Osteone sind als hellere Linien zu sehen."
+    },
+    "images/ds3-lippe-muskel-nerven.jpg": {
+      "stain": "azan",
+      "note": "Die Skelettmuskelfasern sind violett bis rot (Azokarmin und Orange G im Zytoplasma), das Bindegewebe dazwischen ist blau (Kollagen). Die runden, fein gepunkteten Bündel sind quer getroffene Nerven: blass, weil die Markscheiden kaum Farbstoff binden, mit blauer Bindegewebshülle."
+    },
+    "images/ds3-nabelschnur-gefaesswand.jpg": {
+      "stain": "azan",
+      "note": "Die glatte Muskulatur der Gefäßwand ist rotviolett (rote Kerne, dichtes Zytoplasma). Das gallertige Bindegewebe außen ist blau (Kollagenfasern, Anilinblau). Die Erythrozyten im Lumen leuchten rot, weil sie Azokarmin und Orange G binden."
+    },
+    "images/ds3-nerv-laengs-gewellt.jpg": {
+      "stain": "he",
+      "note": "Die Nervenfasern sind rosa-violett und wirken schaumig: Die Lipide der Markscheiden sind herausgelöst, übrig bleibt ein eosinophiles Proteingerüst. Die länglichen blauvioletten Kerne gehören vor allem zu Schwann-Zellen. Das Bindegewebe am oberen Rand ist kräftiger rosa (Kollagen)."
+    },
+    "images/ds3-oesophagus-epithel-azan.jpg": {
+      "stain": "azan",
+      "note": "Im Epithel sind die Kerne rot (Azokarmin), das Zytoplasma ist blauviolett, basal dichter und röter. Die oberflächlichste Lage leuchtet orange: Dicht gepackte Keratinfilamente binden Orange G. Das Bindegewebe darunter ist kräftig blau (Kollagen)."
+    },
+    "images/ds3-ohr-elastischer-knorpel.jpg": {
+      "stain": "elastika",
+      "note": "Braunrot gefärbt sind die elastischen Fasern: dichte Netze in der Matrix des elastischen Knorpels und Fasern in der Dermis. Die großen Chondrozyten bleiben hell, weil ihr Zytoplasma den Farbstoff kaum bindet."
+    },
+    "images/ds3-rm-kb-vorderhorn.jpg": {
+      "stain": "kb",
+      "note": "Die großen Nervenzellkörper sind dunkel violettblau: Kresylviolett bindet an ihre Nissl-Substanz. Rechts unten liegt weiße Substanz, dort zeigt jede Faser einen blauen Myelinring (Luxol Fast Blue) um ein helles Axon. Helle Höfe um die Zellen sind Schrumpfartefakte."
+    },
+    "images/ds3-schilddruese-follikel.jpg": {
+      "stain": "he",
+      "note": "Das Kolloid ist homogen rosa: Es besteht aus Protein (Thyreoglobulin) und bindet Eosin. Die dünnen blauvioletten Säume sind die Kerne des einschichtigen Follikelepithels. Helle Spalten zwischen Kolloid und Epithel sind Schrumpfartefakte."
+    },
+    "images/ds3-sehne-fasern.jpg": {
+      "stain": "he",
+      "note": "Die gewellten Kollagenfaserbündel sind blass rosa-violett (Eosin bindet an Kollagen). Die wenigen schmalen, blauvioletten Kerne dazwischen gehören zu Fibrozyten."
+    },
+    "images/ds3-skm-laengs-streifung.jpg": {
+      "stain": "he",
+      "note": "Das Sarkoplasma der Skelettmuskelfasern ist kräftig rosarot: Myofibrillen, Mitochondrien und Myoglobin sind eosinophil. Die randständigen Kerne sind blauviolett. Die Querstreifung entsteht, weil die A-Banden der Sarkomere dunkler rot sind als die hellen I-Banden."
+    },
+    "images/ds3-skm-quer-rand.jpg": {
+      "stain": "he",
+      "note": "Das Sarkoplasma der Skelettmuskelfasern ist kräftig rosarot: Myofibrillen, Mitochondrien und Myoglobin sind eosinophil. Die randständigen Kerne sind blauviolett. Das Bindegewebe am Rand (Kollagen) ist kräftig rosa."
+    },
+    "images/ds3-spinalganglion-zellen.jpg": {
+      "stain": "osmium",
+      "note": "Schwarz sind lipidreiche Strukturen: die Markscheiden der Nervenfasern und Fettzellen. Die großen Nervenzellkörper sind grau- bis gelbbraun, ihr Zytoplasma enthält kaum Lipide. Helle Spalten um die Zellen sind Schrumpfartefakte. Die kleinen hellen Kreise mit dunklem Rand sind quer getroffene markhaltige Nervenfasern."
+    },
+    "images/ds3-trachea-knorpel-fett.jpg": {
+      "stain": "azan",
+      "note": "Der hyaline Knorpel ist blau (Anilinblau in der Grundsubstanz), die Kerne der Chondrozyten sind rot. Das Perichondrium ist dunkelblau mit orangen Anteilen (sehr dichtes Kollagen). Fettzellen sind leer, ihre dünnen Wände blau."
+    },
+    "images/ds3-ureter-quer.jpg": {
+      "stain": "azan",
+      "note": "Das Urothel ist hell rötlich-violett (rote Kerne, helles Zytoplasma). Lamina propria und Adventitia sind kräftig blau (Kollagen). Die glatten Muskelbündel heben sich grauviolett bis rot vom blauen Bindegewebe ab. Fettzellen außen sind leer."
+    }
+  }
+}

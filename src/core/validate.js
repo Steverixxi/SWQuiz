@@ -121,3 +121,25 @@ export function normalizeQuestionFile(data, file) {
   }
   throw new Error(`${file}: muss eine Liste von Fragen oder { "questions": [...] } sein`);
 }
+
+/** stains.json: { stains: { key: { name, text } }, images: { "images/x.jpg": { stain, note } } } */
+export function validateStains(data, where = 'stains.json', { hasFile } = {}) {
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return [`${where}: muss ein JSON-Objekt sein`];
+  const errors = [];
+  const stains = data.stains ?? {};
+  const images = data.images ?? {};
+  if (typeof stains !== 'object' || Array.isArray(stains)) errors.push(`${where}: "stains" muss ein Objekt sein`);
+  if (typeof images !== 'object' || Array.isArray(images)) errors.push(`${where}: "images" muss ein Objekt sein`);
+  if (errors.length) return errors;
+  for (const [key, s] of Object.entries(stains)) {
+    if (!s || !isStr(s.name)) errors.push(`${where}: stains.${key} braucht "name"`);
+    if (s && s.text != null && !isStr(s.text)) errors.push(`${where}: stains.${key}.text muss Text sein`);
+  }
+  for (const [img, e] of Object.entries(images)) {
+    if (!e || !isStr(e.stain)) errors.push(`${where}: images["${img}"] braucht "stain"`);
+    else if (!stains[e.stain]) errors.push(`${where}: images["${img}"]: Färbung "${e.stain}" ist unter "stains" nicht definiert`);
+    if (e && e.note != null && !isStr(e.note)) errors.push(`${where}: images["${img}"].note muss Text sein`);
+    if (hasFile && !hasFile(img)) errors.push(`${where}: Bild "${img}" nicht gefunden`);
+  }
+  return errors;
+}

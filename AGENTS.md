@@ -63,6 +63,7 @@ Statt des Objekts darf die Datei auch direkt eine Liste von Fragen sein.
 | `source` | nein | Quelle, z. B. Skriptseite |
 | `chapter` | nein | Kapitel (sonst aus der Datei) |
 | `tags` | nein | Liste von Stichworten |
+| `blind` | nein | `true` bei Erkennungsfragen zu Schnittbildern: die ganze Färbe-Info (siehe unten) erscheint erst nach dem Prüfen, damit auch der Name der Färbung die Lösung nicht verrät |
 
 Texte erlauben `**fett**`, `*kursiv*`, `^hoch^`, `~tief~` (z. B. `O~2~`, `Ca^2+^`).
 
@@ -137,6 +138,34 @@ alles oder nichts.
 ```json
 { "id": "osteon", "type": "flashcard", "front": "Aufbau eines Osteons?", "back": "Speziallamellen um einen Havers-Kanal …", "image": "images/x.jpg", "imageOnBack": true }
 ```
+
+## Färbe-Info zu Schnittbildern (`stains.json`)
+
+Liegt im Ordner eine `stains.json`, zeigt die App auf jedem dort eingetragenen
+Bild ein kleines Info-Symbol. Ein Klick erklärt die Färbung und warum die
+Strukturen in genau diesem Bild so gefärbt sind. Der Eintrag gilt für alle
+Fragen, die das Bild verwenden.
+
+```json
+{
+  "stains": {
+    "he": { "name": "Hämatoxylin-Eosin (HE)", "text": "Allgemeine Erklärung der Färbung …" }
+  },
+  "images": {
+    "images/ds-sehne-detail.jpg": { "stain": "he", "note": "Warum die Strukturen in diesem Bild so aussehen …" }
+  }
+}
+```
+
+- `stains` = jede Färbung einmal: `name` und allgemeiner `text` (verrät kein Gewebe).
+- `images` = pro Bildpfad die Färbung (`stain` = Schlüssel aus `stains`) und eine
+  bildbezogene `note`. Die `note` darf das Gewebe und die Strukturen nennen: sie
+  erscheint immer erst nach dem Prüfen. Vorher zeigt die Info nur Name und
+  allgemeinen Text der Färbung, bei Fragen mit `"blind": true` gar nichts.
+- `"blind": true` gehört an jede Frage, bei der schon die Färbung die Lösung
+  verrät (Gewebe oder Organ erkennen, Fragen nach der Färbung selbst).
+- **Jedes neue Schnittbild bekommt einen Eintrag.** Die Färbung muss zum Präparat
+  stimmen (Objektträger-Etikett bzw. Name des digitalen Schnitts).
 
 ## Lernunterlagen
 
