@@ -116,7 +116,9 @@
    "type": "flashcard",
    "front": "**M. multifidus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi (vom Os sacrum bis C 2)\n**Ansatz:** Proc. spinosus des 3. bis 5. nächsthöheren Wirbels\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 44"
+   "imageOnBack": true,
+   "image": "images/ext-multifidus.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 44. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-semispinalis-thoracis-steckbrief",
@@ -174,7 +176,9 @@
    "type": "flashcard",
    "front": "**M. semispinalis thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi der unteren BW\n**Ansatz:** Procc. spinosi der unteren HW und oberen BW\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 45"
+   "imageOnBack": true,
+   "image": "images/ext-semispinalis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 45. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-semispinalis-cervicis-steckbrief",
@@ -232,7 +236,9 @@
    "type": "flashcard",
    "front": "**M. semispinalis cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi der oberen BW\n**Ansatz:** Procc. spinosi der HW\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 45"
+   "imageOnBack": true,
+   "image": "images/ext-semispinalis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 45. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-semispinalis-capitis-steckbrief",
@@ -290,7 +296,9 @@
    "type": "flashcard",
    "front": "**M. semispinalis capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi der unteren HW und oberen BW\n**Ansatz:** Os occipitale zwischen Linea nuchalis superior und inferior\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Rotation, Verspannen und Stabilisieren der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 45"
+   "imageOnBack": true,
+   "image": "images/ext-semispinalis-capitis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 45. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-longissimus-thoracis-steckbrief",
@@ -348,7 +356,9 @@
    "type": "flashcard",
    "front": "**M. longissimus thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Os sacrum, Crista iliaca, Procc. spinosi der LWS, Procc. transversi der unteren BWS, Fascia thoracolumbalis\n**Ansatz:** Costae, Procc. costales der LWS, Procc. transversi der BWS\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 46"
+   "imageOnBack": true,
+   "image": "images/ext-longissimus.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 46. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-longissimus-cervicis-steckbrief",
@@ -406,7 +416,9 @@
    "type": "flashcard",
    "front": "**M. longissimus cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi der oberen BW\n**Ansatz:** Procc. transversi von C 2 bis C 5\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 46"
+   "imageOnBack": true,
+   "image": "images/ext-longissimus.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 46. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-longissimus-capitis-steckbrief",
@@ -464,7 +476,9 @@
    "type": "flashcard",
    "front": "**M. longissimus capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi der oberen BW sowie Procc. transversi und Procc. articulares der unteren HW\n**Ansatz:** Proc. mastoideus\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 46"
+   "imageOnBack": true,
+   "image": "images/ext-longissimus.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 46. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-iliocostalis-lumborum-steckbrief",
@@ -522,7 +536,9 @@
    "type": "flashcard",
    "front": "**M. iliocostalis lumborum**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Os sacrum, Crista iliaca, Fascia thoracolumbalis (Aponeurosis lumbodorsalis)\n**Ansatz:** untere Costae, Procc. costales der oberen LWS\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 47"
+   "imageOnBack": true,
+   "image": "images/ext-iliocostalis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 47. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-iliocostalis-thoracis-steckbrief",
@@ -580,7 +596,9 @@
    "type": "flashcard",
    "front": "**M. iliocostalis thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** untere Costae\n**Ansatz:** obere Costae\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 47"
+   "imageOnBack": true,
+   "image": "images/ext-iliocostalis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 47. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-iliocostalis-cervicis-steckbrief",
@@ -638,7 +656,9 @@
    "type": "flashcard",
    "front": "**M. iliocostalis cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Costae III bis VII\n**Ansatz:** Procc. transversi von C 4 bis C 6\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion, Verspannen der Wirbelsäule",
-   "source": "Skript ANG 2 – Rumpf, Folie 47"
+   "imageOnBack": true,
+   "image": "images/ext-iliocostalis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 47. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-splenius-cervicis-steckbrief",
@@ -696,7 +716,9 @@
    "type": "flashcard",
    "front": "**M. splenius cervicis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi von Th 3 bis Th 6\n**Ansatz:** Procc. transversi von Atlas und Axis\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion und Rotation",
-   "source": "Skript ANG 2 – Rumpf, Folie 48"
+   "imageOnBack": true,
+   "image": "images/ext-splenius-cervicis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-splenius-capitis-steckbrief",
@@ -754,7 +776,9 @@
    "type": "flashcard",
    "front": "**M. splenius capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi der unteren HW und oberen BW\n**Ansatz:** Proc. mastoideus und laterale Linea nuchalis superior\n**Innervation:** Rr. dorsales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion und Rotation",
-   "source": "Skript ANG 2 – Rumpf, Folie 48"
+   "imageOnBack": true,
+   "image": "images/ext-splenius-capitis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 48. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-levatores-costarum-steckbrief",
@@ -812,7 +836,9 @@
    "type": "flashcard",
    "front": "**Mm. levatores costarum breves et longi**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi von C 7 und der oberen 10 bis 11 BW\n**Ansatz:** Angulus costae der nächsttieferen (breves) bzw. übernächsten (longi) Costa\n**Innervation:** Rr. dorsales et Rr. ventrales nervorum spinalium\n**Funktion:** Dorsalextension, Lateralflexion und Rotation",
-   "source": "Skript ANG 2 – Rumpf, Folie 50"
+   "imageOnBack": true,
+   "image": "images/ext-levatores-costarum.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 50. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-rectus-capitis-posterior-major-steckbrief",
@@ -870,7 +896,9 @@
    "type": "flashcard",
    "front": "**M. rectus capitis posterior major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Proc. spinosus des Axis\n**Ansatz:** mittleres Drittel der Linea nuchalis inferior\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
-   "source": "Skript ANG 2 – Rumpf, Folie 51"
+   "imageOnBack": true,
+   "image": "images/ext-rectus-capitis-posterior-major.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-rectus-capitis-posterior-minor-steckbrief",
@@ -928,7 +956,9 @@
    "type": "flashcard",
    "front": "**M. rectus capitis posterior minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Tuberculum posterius des Atlas\n**Ansatz:** inneres Drittel der Linea nuchalis inferior\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
-   "source": "Skript ANG 2 – Rumpf, Folie 51"
+   "imageOnBack": true,
+   "image": "images/ext-rectus-capitis-posterior-minor.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-obliquus-capitis-superior-steckbrief",
@@ -986,7 +1016,9 @@
    "type": "flashcard",
    "front": "**M. obliquus capitis superior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Proc. transversus des Atlas\n**Ansatz:** oberhalb des mittleren Drittels der Linea nuchalis inferior\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
-   "source": "Skript ANG 2 – Rumpf, Folie 51"
+   "imageOnBack": true,
+   "image": "images/ext-obliquus-capitis-superior.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-obliquus-capitis-inferior-steckbrief",
@@ -1044,7 +1076,9 @@
    "type": "flashcard",
    "front": "**M. obliquus capitis inferior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Proc. spinosus des Axis\n**Ansatz:** Proc. transversus des Atlas\n**Innervation:** R. dorsalis nervi spinalis C 1 (N. suboccipitalis)\n**Funktion:** Dorsalextension (beidseitig), Drehen des Kopfes zur ipsilateralen Seite (einseitig), Propriozeption",
-   "source": "Skript ANG 2 – Rumpf, Folie 51"
+   "imageOnBack": true,
+   "image": "images/ext-obliquus-capitis-inferior.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 51. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-scalenus-anterior-steckbrief",
@@ -1102,7 +1136,9 @@
    "type": "flashcard",
    "front": "**M. scalenus anterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Tubercula anteriora von C 3 bis C 6\n**Ansatz:** Tuberculum m. scaleni anterioris der Costa I\n**Innervation:** Rr. ventrales nervorum spinalium (C 3 bis C 8)\n**Funktion:** Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
-   "source": "Skript ANG 2 – Rumpf, Folie 53"
+   "imageOnBack": true,
+   "image": "images/ext-scalenus-anterior.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-scalenus-medius-steckbrief",
@@ -1160,7 +1196,9 @@
    "type": "flashcard",
    "front": "**M. scalenus medius**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Tubercula posteriora von C 3 bis C 7\n**Ansatz:** Costa I, dorsal des Sulcus arteriae subclaviae\n**Innervation:** Rr. ventrales nervorum spinalium (C 3 bis C 8)\n**Funktion:** Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
-   "source": "Skript ANG 2 – Rumpf, Folie 53"
+   "imageOnBack": true,
+   "image": "images/ext-scalenus-medius.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-scalenus-posterior-steckbrief",
@@ -1218,7 +1256,9 @@
    "type": "flashcard",
    "front": "**M. scalenus posterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Tubercula posteriora von C 5 bis C 7\n**Ansatz:** Costa II, Außenfläche\n**Innervation:** Rr. ventrales nervorum spinalium (C 3 bis C 8)\n**Funktion:** Ventralflexion des Halses (beidseitig) und ipsilaterale Lateralflexion der HWS (einseitig), bei Punctum mobile an den Costae Heben der oberen Costae (Inspiration)",
-   "source": "Skript ANG 2 – Rumpf, Folie 53"
+   "imageOnBack": true,
+   "image": "images/ext-scalenus-posterior.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 53. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-longus-capitis-steckbrief",
@@ -1276,7 +1316,9 @@
    "type": "flashcard",
    "front": "**M. longus capitis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Tubercula anteriora der Procc. transversi von C 3 bis C 6\n**Ansatz:** Pars basilaris ossis occipitalis\n**Innervation:** Äste aus dem Plexus cervicalis\n**Funktion:** Ventralflexion des Kopfes, Lateralflexion und Rotation",
-   "source": "Skript ANG 2 – Rumpf, Folie 54"
+   "imageOnBack": true,
+   "image": "images/ext-longus-capitis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-longus-colli-steckbrief",
@@ -1334,7 +1376,9 @@
    "type": "flashcard",
    "front": "**M. longus colli**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Corpora vertebrarum und Tubercula anteriora der Procc. transversi der oberen BW und unteren HW\n**Ansatz:** Vorderseiten und Tubercula anteriora der Procc. transversi von C 1 bis C 6\n**Innervation:** Äste aus dem Plexus cervicalis\n**Funktion:** Ventralflexion der HWS, Lateralflexion und Rotation",
-   "source": "Skript ANG 2 – Rumpf, Folie 54"
+   "imageOnBack": true,
+   "image": "images/ext-longus-colli.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-rectus-capitis-anterior-steckbrief",
@@ -1392,7 +1436,9 @@
    "type": "flashcard",
    "front": "**M. rectus capitis anterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Massa lateralis des Atlas\n**Ansatz:** Pars basilaris ossis occipitalis\n**Innervation:** R. ventralis C 1\n**Funktion:** Ventralflexion (beidseitig) und Lateralflexion (einseitig) im oberen Kopfgelenk",
-   "source": "Skript ANG 2 – Rumpf, Folie 54"
+   "imageOnBack": true,
+   "image": "images/ext-rectus-capitis-anterior.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-rectus-capitis-lateralis-steckbrief",
@@ -1450,7 +1496,9 @@
    "type": "flashcard",
    "front": "**M. rectus capitis lateralis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Proc. transversus des Atlas\n**Ansatz:** Pars basilaris ossis occipitalis\n**Innervation:** R. ventralis C 1\n**Funktion:** Lateralflexion (einseitig) und Ventralflexion (beidseitig) im oberen Kopfgelenk",
-   "source": "Skript ANG 2 – Rumpf, Folie 54"
+   "imageOnBack": true,
+   "image": "images/ext-rectus-capitis-lateralis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 54. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-platysma-steckbrief",
@@ -1508,7 +1556,9 @@
    "type": "flashcard",
    "front": "**Platysma**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Basis mandibulae, Fascia parotidea\n**Ansatz:** Haut unterhalb der Clavicula, Fascia pectoralis\n**Innervation:** N. facialis (VII)\n**Funktion:** Spannung der Haut, Herabziehen von Unterkiefer, Mundwinkel und Unterlippe",
-   "source": "Skript ANG 2 – Rumpf, Folie 55"
+   "imageOnBack": true,
+   "image": "images/ext-platysma.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 55. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-sternocleidomastoideus-steckbrief",
@@ -1566,7 +1616,9 @@
    "type": "flashcard",
    "front": "**M. sternocleidomastoideus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Caput sternale: Ventralfläche des Manubrium sterni. Caput claviculare: mediales Drittel der Clavicula\n**Ansatz:** Proc. mastoideus, laterale Linea nuchalis superior\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** einseitig Lateralflexion ipsilateral und Rotation kontralateral, beidseitig Extension im oberen Kopfgelenk und Flexion der HWS, Atemhilfsmuskel (Inspiration)",
-   "source": "Skript ANG 2 – Rumpf, Folie 55"
+   "imageOnBack": true,
+   "image": "images/ext-sternocleidomastoideus.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 55. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-serratus-posterior-superior-steckbrief",
@@ -1624,7 +1676,9 @@
    "type": "flashcard",
    "front": "**M. serratus posterior superior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi von C 6, C 7, Th 1 und Th 2\n**Ansatz:** Costae II bis V auf Höhe des Angulus costae\n**Innervation:** Nn. intercostales Th 1 bis Th 4\n**Funktion:** Hebung der Costae, Unterstützung der Inspiration",
-   "source": "Skript ANG 2 – Rumpf, Folie 58"
+   "imageOnBack": true,
+   "image": "images/ext-serratus-posterior-superior.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-serratus-posterior-inferior-steckbrief",
@@ -1682,7 +1736,9 @@
    "type": "flashcard",
    "front": "**M. serratus posterior inferior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi von Th 11, Th 12, L 1 und L 2, Fascia thoracolumbalis\n**Ansatz:** Unterrand der Costae IX bis XII\n**Innervation:** Nn. intercostales Th 9 bis Th 12\n**Funktion:** Senkung der Costae (Exspiration), Fixierung der unteren Costae als Punctum fixum für das Diaphragma (Inspiration)",
-   "source": "Skript ANG 2 – Rumpf, Folie 58"
+   "imageOnBack": true,
+   "image": "images/ext-serratus-posterior-inferior.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 58. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-rhomboideus-major-steckbrief",
@@ -1740,7 +1796,9 @@
    "type": "flashcard",
    "front": "**M. rhomboideus major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi von Th 1 bis Th 4\n**Ansatz:** Margo medialis unterhalb der Spina scapulae\n**Innervation:** N. dorsalis scapulae\n**Funktion:** Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+   "imageOnBack": true,
+   "image": "images/ext-rhomboideus-major.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-rhomboideus-minor-steckbrief",
@@ -1798,7 +1856,9 @@
    "type": "flashcard",
    "front": "**M. rhomboideus minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi von C 6 und C 7\n**Ansatz:** Margo medialis oberhalb bzw. auf Höhe der Spina scapulae\n**Innervation:** N. dorsalis scapulae\n**Funktion:** Fixierung der Scapula, Zug nach kranial-medial (Retraktion), Drehung der Scapula (Angulus inferior nach medial)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+   "imageOnBack": true,
+   "image": "images/ext-rhomboideus-minor.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-levator-scapulae-steckbrief",
@@ -1856,7 +1916,9 @@
    "type": "flashcard",
    "front": "**M. levator scapulae**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. transversi von C 1 bis C 4\n**Ansatz:** Angulus superior und Margo medialis der Scapula\n**Innervation:** N. dorsalis scapulae\n**Funktion:** hebt die Scapula nach kranial-medial (Elevation), dreht die Scapula (Angulus inferior nach medial), neigt den Hals zur ipsilateralen Seite",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 27"
+   "imageOnBack": true,
+   "image": "images/ext-levator-scapulae.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 27. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-trapezius-descendens-steckbrief",
@@ -1914,7 +1976,9 @@
    "type": "flashcard",
    "front": "**M. trapezius, Pars descendens**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Linea nuchalis superior, Protuberantia occipitalis externa, über das Lig. nuchae an den Procc. spinosi der HW\n**Ansatz:** laterales Drittel der Clavicula\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** hebt die Scapula nach kranial-lateral (Elevation), dreht die Scapula (Cavitas glenoidalis nach kranial), Kopfbewegungen",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+   "imageOnBack": true,
+   "image": "images/ext-trapezius.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-trapezius-transversa-steckbrief",
@@ -1972,7 +2036,9 @@
    "type": "flashcard",
    "front": "**M. trapezius, Pars transversa**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Sehnenspiegel an den Procc. spinosi von Th 1 bis Th 5\n**Ansatz:** Acromion, Spina scapulae\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** verlagert die Scapula nach medial (Retraktion)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+   "imageOnBack": true,
+   "image": "images/ext-trapezius.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-trapezius-ascendens-steckbrief",
@@ -2030,7 +2096,9 @@
    "type": "flashcard",
    "front": "**M. trapezius, Pars ascendens**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi von Th 5 bis Th 12\n**Ansatz:** Spina scapulae\n**Innervation:** R. externus des N. accessorius (XI), Äste des Plexus cervicalis\n**Funktion:** senkt die Scapula nach kaudal-medial (Depression), dreht die Scapula (Angulus inferior nach lateral)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 26"
+   "imageOnBack": true,
+   "image": "images/ext-trapezius.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 26. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-latissimus-dorsi-steckbrief",
@@ -2088,7 +2156,9 @@
    "type": "flashcard",
    "front": "**M. latissimus dorsi**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Procc. spinosi von Th 7 bis Th 12, über die Fascia thoracolumbalis Procc. spinosi der LWS und Os sacrum, hinteres Drittel der Crista iliaca, Costae IX bis XII, Angulus inferior scapulae\n**Ansatz:** Crista tuberculi minoris humeri\n**Innervation:** N. thoracodorsalis\n**Funktion:** Art. humeri: Adduktion, Retroversion, Innenrotation. Bei fixiertem Arm Rippenhebung (oberer Teil) oder Rippensenkung (unterer Teil, „Hustenmuskel“)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+   "imageOnBack": true,
+   "image": "images/ext-latissimus-dorsi.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-pectoralis-minor-steckbrief",
@@ -2146,7 +2216,9 @@
    "type": "flashcard",
    "front": "**M. pectoralis minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Costae III bis V, Knorpel-Knochen-Grenze\n**Ansatz:** Proc. coracoideus\n**Innervation:** Nn. pectorales medialis und lateralis\n**Funktion:** Senken der Scapula, Rückführung des elevierten Arms, bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+   "imageOnBack": true,
+   "image": "images/ext-pectoralis-minor.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-serratus-anterior-steckbrief",
@@ -2204,7 +2276,9 @@
    "type": "flashcard",
    "front": "**M. serratus anterior**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Costae I bis IX (Pars superior I bis II, Pars intermedia II bis III, Pars inferior IV bis IX)\n**Ansatz:** Angulus superior, Margo medialis und Angulus inferior der Scapula\n**Innervation:** N. thoracicus longus\n**Funktion:** Verschiebung der Scapula nach ventrolateral, Drehung der Scapula für die Elevation des Arms (Partes inferior und superior), bei fixiertem Schultergürtel Heben der Costae",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 28"
+   "imageOnBack": true,
+   "image": "images/ext-serratus-anterior.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 28. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-intercostales-externi-steckbrief",
@@ -2262,7 +2336,9 @@
    "type": "flashcard",
    "front": "**Mm. intercostales externi**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Unterrand einer Costa\n**Ansatz:** Oberrand der nächsten tiefer liegenden Costa\n**Innervation:** Nn. intercostales\n**Funktion:** Heben der Costae (Inspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
-   "source": "Skript ANG 2 – Rumpf, Folie 73"
+   "imageOnBack": true,
+   "image": "images/ext-intercostales-externi.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 73. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-intercostales-interni-steckbrief",
@@ -2320,7 +2396,9 @@
    "type": "flashcard",
    "front": "**Mm. intercostales interni**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Oberrand einer Costa\n**Ansatz:** Unterrand der nächsten höher gelegenen Costa\n**Innervation:** Nn. intercostales\n**Funktion:** Senken der Costae (Exspiration), Verspannen der Spatia intercostalia, Stabilisation der Thoraxwand",
-   "source": "Skript ANG 2 – Rumpf, Folie 74"
+   "imageOnBack": true,
+   "image": "images/ext-intercostales-interni.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 74. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-transversus-thoracis-steckbrief",
@@ -2378,7 +2456,9 @@
    "type": "flashcard",
    "front": "**M. transversus thoracis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Innenseite des Sternum (Corpus sterni und Proc. xiphoideus)\n**Ansatz:** Innenseite der Cartilagines costales II bis VI\n**Innervation:** Nn. intercostales\n**Funktion:** Senken der Costae (Exspiration)",
-   "source": "Skript ANG 2 – Rumpf, Folie 75"
+   "imageOnBack": true,
+   "image": "images/ext-transversus-thoracis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 75. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-diaphragma-steckbrief",
@@ -2494,7 +2574,9 @@
    "type": "flashcard",
    "front": "**M. obliquus externus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Außenfläche der Costae V/VI bis XII\n**Ansatz:** Labium externum der Crista iliaca, Lig. inguinale, über das vordere Blatt der Vagina musculi recti abdominis an der Linea alba\n**Innervation:** kaudale Nn. intercostales\n**Funktion:** Beugung des Rumpfes, Bauchpresse, Ausatmung, einseitig Drehung des Rumpfes nach kontralateral und Neigung nach ipsilateral",
-   "source": "Skript ANG 2 – Rumpf, Folie 86"
+   "imageOnBack": true,
+   "image": "images/ext-obliquus-externus.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 86. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-obliquus-internus-steckbrief",
@@ -2610,7 +2692,9 @@
    "type": "flashcard",
    "front": "**M. transversus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Innenfläche der sechs kaudalen Cartilagines costales, Fascia thoracolumbalis, Procc. costales der LW, Labium internum der Crista iliaca, Lig. inguinale\n**Ansatz:** über das hintere Blatt der Vagina musculi recti abdominis (kaudal der Linea arcuata über das vordere Blatt) an der Linea alba\n**Innervation:** kaudale Nn. intercostales, Plexus lumbalis (N. iliohypogastricus, N. ilioinguinalis, N. genitofemoralis)\n**Funktion:** Einschnürung der Taille, Beugung des Rumpfes, Bauchpresse, Ausatmung",
-   "source": "Skript ANG 2 – Rumpf, Folie 87"
+   "imageOnBack": true,
+   "image": "images/ext-transversus-abdominis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-rectus-abdominis-steckbrief",
@@ -2668,7 +2752,9 @@
    "type": "flashcard",
    "front": "**M. rectus abdominis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Außenfläche der Cartilagines costales V bis VII, Ligg. costoxiphoidea\n**Ansatz:** Symphysis pubica, Tuberculum pubicum\n**Innervation:** kaudale Nn. intercostales\n**Funktion:** Beugung des Rumpfes",
-   "source": "Skript ANG 2 – Rumpf, Folie 87"
+   "imageOnBack": true,
+   "image": "images/ext-rectus-abdominis.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 87. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "id": "msk-pyramidalis-steckbrief",
@@ -2784,7 +2870,9 @@
    "type": "flashcard",
    "front": "**M. quadratus lumborum**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Labium internum der Crista iliaca\n**Ansatz:** Costa XII, Procc. costales von L 1 bis L 4\n**Innervation:** kaudale Nn. intercostales (N. subcostalis), Plexus lumbalis (direkte Äste)\n**Funktion:** Seitneigung des Rumpfes (einseitig), Extension und Stabilisierung der LWS",
-   "source": "Skript ANG 2 – Rumpf, Folie 88"
+   "imageOnBack": true,
+   "image": "images/ext-quadratus-lumborum.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 88. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-psoas-major-steckbrief",
@@ -2842,7 +2930,9 @@
    "type": "flashcard",
    "front": "**M. psoas major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Seitenflächen von Th 12 und L 1 bis L 4, Procc. costales von L 1 bis L 4\n**Ansatz:** Trochanter minor des Femur\n**Innervation:** N. femoralis, Plexus lumbalis (direkte Äste)\n**Funktion:** Flexion und Rotation in der Art. coxae, Seitneigung und Beugung der LWS",
-   "source": "Skript ANG 2 – Rumpf, Folie 88"
+   "imageOnBack": true,
+   "image": "images/ext-psoas-major.jpg",
+   "source": "Skript ANG 2 – Rumpf, Folie 88. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-supraspinatus-steckbrief",
@@ -2900,7 +2990,9 @@
    "type": "flashcard",
    "front": "**M. supraspinatus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Fossa supraspinata\n**Ansatz:** Tuberculum majus\n**Innervation:** N. suprascapularis\n**Funktion:** Abduktion (Start)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+   "imageOnBack": true,
+   "image": "images/ext-supraspinatus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-infraspinatus-steckbrief",
@@ -2958,7 +3050,9 @@
    "type": "flashcard",
    "front": "**M. infraspinatus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Fossa infraspinata\n**Ansatz:** Tuberculum majus\n**Innervation:** N. suprascapularis\n**Funktion:** Außenrotation",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+   "imageOnBack": true,
+   "image": "images/ext-infraspinatus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-teres-minor-steckbrief",
@@ -3016,7 +3110,9 @@
    "type": "flashcard",
    "front": "**M. teres minor**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Margo lateralis der Scapula\n**Ansatz:** Tuberculum majus\n**Innervation:** N. axillaris\n**Funktion:** Außenrotation, schwache Adduktion",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+   "imageOnBack": true,
+   "image": "images/ext-teres-minor.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-subscapularis-steckbrief",
@@ -3074,7 +3170,9 @@
    "type": "flashcard",
    "front": "**M. subscapularis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Fossa subscapularis\n**Ansatz:** Tuberculum minus\n**Innervation:** N. subscapularis\n**Funktion:** Innenrotation",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 35"
+   "imageOnBack": true,
+   "image": "images/ext-subscapularis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 35. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-teres-major-steckbrief",
@@ -3132,7 +3230,9 @@
    "type": "flashcard",
    "front": "**M. teres major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Angulus inferior scapulae\n**Ansatz:** Crista tuberculi minoris (medial vom M. latissimus dorsi)\n**Innervation:** N. thoracodorsalis oder N. subscapularis\n**Funktion:** Retroversion, Adduktion, Innenrotation",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 37"
+   "imageOnBack": true,
+   "image": "images/ext-teres-major.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 37. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-pectoralis-major-steckbrief",
@@ -3190,7 +3290,9 @@
    "type": "flashcard",
    "front": "**M. pectoralis major**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Pars clavicularis: mediale Hälfte der Clavicula. Pars sternocostalis: Sternum und Cartilagines costales II bis VI. Pars abdominalis: Lamina anterior der Vagina musculi recti abdominis\n**Ansatz:** Crista tuberculi majoris humeri\n**Innervation:** Nn. pectorales medialis und lateralis\n**Funktion:** Adduktion, Innenrotation, Anteversion (Partes clavicularis und sternocostalis), bei fixiertem Schultergürtel Heben der Costae (Inspiration)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+   "imageOnBack": true,
+   "image": "images/ext-pectoralis-major.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "id": "msk-coracobrachialis-steckbrief",
@@ -3248,7 +3350,9 @@
    "type": "flashcard",
    "front": "**M. coracobrachialis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Proc. coracoideus\n**Ansatz:** medial an der Mitte des Humerus\n**Innervation:** N. musculocutaneus\n**Funktion:** Adduktion, Anteversion, Fixierung des Caput humeri in der Cavitas glenoidalis",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 38"
+   "imageOnBack": true,
+   "image": "images/ext-coracobrachialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 38. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-deltoideus-steckbrief",
@@ -3306,7 +3410,9 @@
    "type": "flashcard",
    "front": "**M. deltoideus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Pars clavicularis: akromiales Drittel der Clavicula. Pars acromialis: Acromion. Pars spinalis: Spina scapulae\n**Ansatz:** Tuberositas deltoidea\n**Innervation:** N. axillaris\n**Funktion:** Abduktion (Pars acromialis bis zur Horizontalen). Pars clavicularis: Anteversion, Innenrotation. Pars spinalis: Retroversion, Außenrotation",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 39"
+   "imageOnBack": true,
+   "image": "images/ext-deltoideus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 39. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-biceps-brachii-steckbrief",
@@ -3364,7 +3470,9 @@
    "type": "flashcard",
    "front": "**M. biceps brachii**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Caput longum: Tuberculum supraglenoidale. Caput breve: Proc. coracoideus\n**Ansatz:** Tuberositas radii und über die Aponeurosis bicipitalis an der Fascia antebrachii\n**Innervation:** N. musculocutaneus\n**Funktion:** Art. cubiti: Flexion, Supination. Art. humeri: Anteversion, schwache Abduktion (Caput longum), schwache Adduktion (Caput breve)",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+   "imageOnBack": true,
+   "image": "images/ext-biceps-brachii.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-brachialis-steckbrief",
@@ -3422,7 +3530,9 @@
    "type": "flashcard",
    "front": "**M. brachialis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Margo und Facies anterior humeri, Septa intermuscularia brachii mediale und laterale\n**Ansatz:** Tuberositas ulnae\n**Innervation:** N. musculocutaneus\n**Funktion:** Flexion in der Art. cubiti, unabhängig von der Pro-/Supinationsstellung",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 46"
+   "imageOnBack": true,
+   "image": "images/ext-brachialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 46. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-triceps-brachii-steckbrief",
@@ -3480,7 +3590,9 @@
    "type": "flashcard",
    "front": "**M. triceps brachii**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Caput longum: Tuberculum infraglenoidale. Caput laterale: oberes Drittel der Facies posterior und Margo lateralis humeri. Caput mediale: mittleres Drittel der Facies posterior und Margo medialis humeri\n**Ansatz:** Olecranon ulnae\n**Innervation:** N. radialis\n**Funktion:** Extension in der Art. cubiti, Caput longum: Retroversion und schwache Adduktion in der Art. humeri",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+   "imageOnBack": true,
+   "image": "images/ext-triceps-brachii.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: BodyParts3D/Anatomography, CC BY-SA 2.1 JP (Wikimedia Commons)"
   },
   {
    "id": "msk-anconeus-steckbrief",
@@ -3538,7 +3650,9 @@
    "type": "flashcard",
    "front": "**M. anconeus**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Epicondylus lateralis humeri, Gelenkkapsel der Art. cubiti\n**Ansatz:** Olecranon ulnae (lateral), proximales Viertel der Ulna\n**Innervation:** N. radialis\n**Funktion:** Extension in der Art. cubiti, Pronation (Führung der proximalen Ulna), Spannung der Gelenkkapsel",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 48"
+   "imageOnBack": true,
+   "image": "images/ext-anconeus.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 48. Abbildung: Wikimedia Commons, gemeinfrei"
   },
   {
    "id": "msk-brachioradialis-steckbrief",
@@ -3596,7 +3710,9 @@
    "type": "flashcard",
    "front": "**M. brachioradialis**\nNenne Ursprung, Ansatz, Innervation und Funktion.",
    "back": "**Ursprung:** Margo lateralis des distalen Humerus, Septum intermusculare brachii laterale\n**Ansatz:** Proc. styloideus radii\n**Innervation:** N. radialis\n**Funktion:** Flexion in der Art. cubiti (in Semipronationsstellung), Pronation aus Supination und Supination aus Pronation, jeweils bis zur Semipronation",
-   "source": "Skript ANG 3 – Obere Extremität, Folie 50"
+   "imageOnBack": true,
+   "image": "images/ext-brachioradialis.jpg",
+   "source": "Skript ANG 3 – Obere Extremität, Folie 50. Abbildung: nach Gray, Anatomy of the Human Body (1918), gemeinfrei (Wikimedia Commons)"
   },
   {
    "id": "msk-ort-mastoideus",
