@@ -264,11 +264,23 @@ function makeDraggable(chip, { onDrop, onTap }) {
 
 function assign(q, { shuffle: doShuffle }) {
   const isImage = q.type === 'image';
-  const targets = isImage
+  let targets = isImage
     ? q.labels.map((l) => ({ key: String(l.n), left: String(l.n), answer: l.answer, label: l }))
     : q.pairs.map((p, i) => ({ key: String(i), left: p.left, answer: p.right }));
+  // Bei jeder Anzeige neu mischen: die Zeilen (bei Zuordnungen, Bildfragen bleiben
+  // nach Nummer sortiert) und die Begriffe. Die Begriffe stehen dabei nie in derselben
+  // Reihenfolge wie die Zeilen, sonst ließe sich die Lösung einfach abzählen.
+  if (doShuffle && !isImage) targets = shuffle(targets);
   const chipTexts = [...targets.map((t) => t.answer), ...(q.distractors ?? [])];
-  const chips = (doShuffle ? shuffle(chipTexts) : chipTexts).map((text, i) => ({ id: i, text }));
+  let chipOrder = chipTexts;
+  if (doShuffle) {
+    const sameAsRows = (list) => targets.length > 1 && targets.every((t, i) => list[i] === t.answer);
+    for (let tries = 0; tries < 10; tries++) {
+      chipOrder = shuffle(chipTexts);
+      if (!sameAsRows(chipOrder)) break;
+    }
+  }
+  const chips = chipOrder.map((text, i) => ({ id: i, text }));
   const placed = new Map(); // target key -> chip id
   let picked = null;
   let locked = false;
