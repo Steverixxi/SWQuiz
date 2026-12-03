@@ -160,7 +160,8 @@ Fragen, die das Bild verwenden.
 
 - `stains` = jede Färbung einmal: `name` und allgemeiner `text` (verrät kein Gewebe).
 - `images` = pro Bildpfad die Färbung (`stain` = Schlüssel aus `stains`) und eine
-  bildbezogene `note`. Die `note` darf das Gewebe und die Strukturen nennen: sie
+  bildbezogene `note`. Optional `omero`: https-Link auf den ganzen digitalen Schnitt in OMERO;
+  die App zeigt dann bei Hover über dem Bild einen kleinen Link-Knopf. Die `note` darf das Gewebe und die Strukturen nennen: sie
   erscheint immer erst nach dem Prüfen. Vorher zeigt die Info nur Name und
   allgemeinen Text der Färbung, bei Fragen mit `"blind": true` gar nichts.
 - `"blind": true` gehört an jede Frage, bei der schon die Färbung die Lösung

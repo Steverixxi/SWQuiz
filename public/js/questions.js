@@ -112,6 +112,12 @@ function imageBlock(q, labels = q.marks ?? []) {
     }
   }
   wrap.append(h('span', { class: 'zoom-hint' }, icon('magnifying-glass-plus')));
+  // Link zum ganzen digitalen Schnitt in OMERO (erscheint bei Hover, am Touchscreen immer)
+  if (q.omero && /^https:\/\//.test(q.omero)) {
+    const link = h('a', { class: 'omero-btn', href: q.omero, target: '_blank', rel: 'noopener noreferrer', title: 'Ganzen Schnitt in OMERO öffnen', 'aria-label': 'In OMERO öffnen' }, icon('arrow-up-right-from-square'));
+    link.addEventListener('click', (e) => e.stopPropagation());
+    wrap.append(link);
+  }
   if (q.stain) wrap.append(...stainInfo(q));
   wrap.addEventListener('click', () => lightboxWithPins(wrap));
   return { el: wrap, pins };
