@@ -17,6 +17,8 @@ export async function studyView({ exam, chapter, onChange }) {
   el.append(top, body, actions);
 
   const backHref = exam === 'all' ? '#/' : `#/exam/${exam}`;
+  // new random card order every time a study session starts
+  const seed = Math.random().toString(36).slice(2, 12);
   let current = null;
   let renderer = null;
   let phase = 'loading';
@@ -48,7 +50,7 @@ export async function studyView({ exam, chapter, onChange }) {
 
   async function load() {
     phase = 'loading';
-    const data = await api.next({ exam, chapter });
+    const data = await api.next({ exam, chapter, seed });
     current = data;
     renderTop(data);
     body.innerHTML = '';

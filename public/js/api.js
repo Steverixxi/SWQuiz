@@ -16,8 +16,9 @@ export const api = {
   dashboard: () => req('GET', '/api/dashboard'),
   exam: (id) => req('GET', `/api/exams/${encodeURIComponent(id)}`),
   questions: (id) => req('GET', `/api/exams/${encodeURIComponent(id)}/questions`),
-  next: ({ exam = 'all', chapter, exclude } = {}) => {
+  next: ({ exam = 'all', chapter, exclude, seed } = {}) => {
     const p = new URLSearchParams({ exam });
+    if (seed) p.set('seed', seed);
     if (chapter) p.set('chapter', chapter);
     if (exclude) p.set('exclude', exclude);
     return req('GET', `/api/study/next?${p}`);

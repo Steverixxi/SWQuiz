@@ -164,14 +164,14 @@ export class StudyService {
    * Next card for a scope.
    * @param {{exam?: string, chapter?: string, now?: number}} opts  exam "all" = all active exams
    */
-  next({ exam = 'all', chapter = null, now = Date.now(), exclude = null } = {}) {
+  next({ exam = 'all', chapter = null, now = Date.now(), exclude = null, seed = null } = {}) {
     const snap = this.snapshot(now);
     const { states, settings, history, dayStart } = snap;
     const exams = exam === 'all' ? snap.exams.filter((e) => e.meta.archived !== true) : snap.exams.filter((e) => e.id === exam);
     if (!exams.length) return { error: 'Prüfung nicht gefunden' };
     const rank = new Map();
     const rankOf = (q) => {
-      if (!rank.has(q.cardId)) rank.set(q.cardId, shuffleRank(dayStart, q.cardId));
+      if (!rank.has(q.cardId)) rank.set(q.cardId, shuffleRank(seed ?? dayStart, q.cardId)); // new random order for every study session
       return rank.get(q.cardId);
     };
     const byRank = (a, b) => rankOf(a.q ?? a) - rankOf(b.q ?? b);
