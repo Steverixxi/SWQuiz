@@ -35,6 +35,18 @@
     "osmium": {
       "name": "Osmierung (Osmiumtetroxid)",
       "text": "Osmiumtetroxid bindet an ungesättigte Lipide und wird dabei zu schwarzem Osmium reduziert. **Lipidreiche Strukturen werden schwarz**: Markscheiden (Myelin) und Fett, das hier nicht herausgelöst wird. Das übrige Gewebe bleibt grau- bis gelbbraun. Hinweis: Das Etikett dieses Präparats nennt keine Färbung, die Zuordnung beruht auf dem Farbbild."
+    },
+    "semiduenn": {
+      "name": "Semidünnschnitt (Toluidinblau bzw. Methylenblau)",
+      "text": "Das Gewebe ist in Kunstharz eingebettet und sehr dünn geschnitten (etwa 1 µm), deshalb ist das Bild besonders scharf. Gefärbt wird mit **einem** basischen blauen Farbstoff (Toluidinblau oder Methylenblau): Alles erscheint in **Blautönen**, dichte Strukturen wie Zellkerne, Myelin und Erythrozyten dunkelblau, lockere blass. Anders als im Paraffinschnitt bleiben **Lipide erhalten**: Fetttropfen und Markscheiden sind gefüllt und angefärbt statt leer."
+    },
+    "silber": {
+      "name": "Silberfärbung (Versilberung)",
+      "text": "Silbersalze lagern sich an bestimmte Strukturen an und werden zu metallischem Silber reduziert. Imprägnierte Strukturen wie Nervenzellen und ihre Fortsätze erscheinen **braun bis schwarz** auf **gelb- bis goldbraunem** Grund. Zellkerne werden dabei nicht deutlich dargestellt."
+    },
+    "em": {
+      "name": "Elektronenmikroskopie (TEM)",
+      "text": "Kein Farbbild, sondern ein Bild aus dem Transmissionselektronenmikroskop. Ultradünne Schnitte werden mit Schwermetallen kontrastiert (z. B. Osmiumtetroxid, Uran- und Bleisalze). Wo viel Schwermetall gebunden ist, werden die Elektronen gestreut: Diese Stellen erscheinen **dunkel (elektronendicht)**, etwa Membranen, Chromatin, Ribosomen und Myelin. Wenig kontrastierte Bereiche bleiben **hell**. Die Auflösung reicht bis zu einzelnen Membranen und Filamenten."
     }
   },
   "images": {
@@ -497,6 +509,238 @@
       "stain": "azan",
       "note": "Das Urothel ist hell rötlich-violett (rote Kerne, helles Zytoplasma). Lamina propria und Adventitia sind kräftig blau (Kollagen). Die glatten Muskelbündel heben sich grauviolett bis rot vom blauen Bindegewebe ab. Fettzellen außen sind leer.",
       "omero": "https://omero.jku.at/webclient/img_detail/409/"
+    },
+    "images/ps-arterie-wand.jpg": {
+      "stain": "azan",
+      "note": "Arterie des Meerschweinchens (JKU 24). Die Zellkerne des Endothels sind rot, das Bindegewebe der Wand blau. Die Elastica interna hebt sich als homogenes, gewelltes Band ab."
+    },
+    "images/ps-arterie-vene-uebersicht.jpg": {
+      "stain": "azan",
+      "note": "Arterie und Vene des Meerschweinchens (JKU 24). Kollagenes Bindegewebe ist blau, die muskelreiche Gefäßwand rötlich, Erythrozyten orange bis rot."
+    },
+    "images/ps-schilddruese-detail.jpg": {
+      "stain": "he",
+      "note": "Schilddrüse. Die Kerne der kubischen Epithelzellen sind blauviolett, das eiweißreiche Kolloid homogen rosa, Erythrozyten in den Gefäßen kräftig rot."
+    },
+    "images/ps-schilddruese-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Schilddrüse. Das Kolloid in den Follikeln ist homogen rosa (eiweißreich, eosinophil), die Epithelkerne sind blauviolett."
+    },
+    "images/ps-erkennen-kubisch.jpg": {
+      "stain": "he",
+      "note": "Schilddrüsenfollikel. Runde, blauviolette Kerne in einer Reihe, rosa Kolloid im Lumen. Die Färbung ist im Übungsskript nicht angegeben, die Zuordnung beruht auf dem Farbbild."
+    },
+    "images/ps-fusssohle-epithelien.jpg": {
+      "stain": "semiduenn",
+      "note": "Fußsohle der Ratte (MAN SD 13). Die zellreiche Epidermis und die Schweißdrüsen sind dunkelblau, die Kollagenfaserbündel der Dermis blass."
+    },
+    "images/ps-fusssohle-grundgewebe.jpg": {
+      "stain": "semiduenn",
+      "note": "Fußsohle (MAN SD 13). Drüsenepithel und Nervenfaserbündel sind dunkelblau, Kollagenfaserbündel blass, Erythrozyten kräftig blau."
+    },
+    "images/ps-fusssohle-bindegewebe.jpg": {
+      "stain": "semiduenn",
+      "note": "Fußsohle (MAN SD 13). Kollagenfaserbündel nehmen wenig Farbstoff auf und bleiben blass, die Fibrozyten dazwischen sind dunkelblau."
+    },
+    "images/ps-fusssohle-adipozyten.jpg": {
+      "stain": "semiduenn",
+      "note": "Fußsohle (MAN 13 SD). Weil Lipide im Semidünnschnitt erhalten bleiben, erscheinen die univakuolären Adipozyten als homogen gefüllte Kugeln und nicht als leere Ringe."
+    },
+    "images/ps-hals-schilddruese.jpg": {
+      "stain": "semiduenn",
+      "note": "Halsquerschnitt mit Schilddrüse (MAN 15 SD). Myelinscheiden im Nervenfaserbündel sind als dunkle Ringe erhalten, die Fetttropfen der plurivakuolären Adipozyten sind gefüllt, das Kolloid ist homogen blau."
+    },
+    "images/ps-hals-adipozyten.jpg": {
+      "stain": "semiduenn",
+      "note": "Plurivakuoläre Adipozyten (MAN 15 SD). Die vielen Fetttropfen sind erhalten und angefärbt, der Kern ist dunkelblau."
+    },
+    "images/ps-duodenum-epithel.jpg": {
+      "stain": "he",
+      "note": "Duodenum des Menschen (JKU 68). Die Kerne der Enterozyten sind blauviolett, ihr Zytoplasma rosa. Becherzellen bleiben hell, weil Schleim in HE kaum angefärbt wird."
+    },
+    "images/ps-klausur-duodenum.jpg": {
+      "stain": "he",
+      "note": "Duodenum. Enterozyten mit blauvioletten Kernen und rosa Zytoplasma, Becherzellen hell, da Schleim in HE kaum angefärbt wird."
+    },
+    "images/ps-lippe-grundgewebe.jpg": {
+      "stain": "he",
+      "note": "Lippe (MAN 53). Das Epithel ist durch die vielen Kerne dunkelviolett, die Skelettmuskulatur kräftig rosarot (eosinophil), das Bindegewebe blasser rosa."
+    },
+    "images/ps-lippe-detail.jpg": {
+      "stain": "he",
+      "note": "Lippe (MAN 53). Muskelfasern sind kräftig rosarot, Kollagenfasern blasser rosa, alle Kerne blauviolett."
+    },
+    "images/ps-sehne.jpg": {
+      "stain": "he",
+      "note": "Sehne (JKU 12). Die dicht gepackten Kollagenfasern sind kräftig rosa (eosinophil), die schmalen Kerne der Tendinozyten blauviolett, das lockere Peritendineum blasser."
+    },
+    "images/ps-haut-elastika.jpg": {
+      "stain": "elastika",
+      "note": "Haut des Menschen (FRA 15), Resorcinfuchsin. Elastische Fasern sind schwarzviolett, Kollagenfaserbündel und Zellen bleiben blassrosa."
+    },
+    "images/ps-nabelschnur.jpg": {
+      "stain": "azan",
+      "note": "Nabelschnur des Menschen. Kollagenfasern sind blau, die Kerne der Fibroblasten rot, die Grundsubstanz bleibt fast ungefärbt."
+    },
+    "images/ps-chondrale-osteogenese.jpg": {
+      "stain": "azan",
+      "note": "Epiphysenfuge des Menschen. Knorpelgrundsubstanz und Kollagen sind blau, Zellkerne und Knochenmark rot."
+    },
+    "images/ps-desmale-osteogenese.jpg": {
+      "stain": "he",
+      "note": "Knochenbälkchen sind homogen rosa (eosinophile Matrix), Erythrozyten in den venösen Gefäßen kräftig rot, Zellkerne blauviolett. Die Färbung ist im Übungsskript nicht angegeben, die Zuordnung beruht auf dem Farbbild."
+    },
+    "images/ps-lamellenknochen.jpg": {
+      "stain": "schmorl",
+      "note": "Lamellenknochen (MAN 29b). Die Knochenmatrix ist gelb, Lakunen und Canaliculi sind dunkel, weil sich der Farbstoff an den Wänden der Hohlräume niederschlägt."
+    },
+    "images/ps-lamellenknochen-canaliculi.jpg": {
+      "stain": "schmorl",
+      "note": "Lamellenknochen (MAN 29b). Lakune und Canaliculi sind dunkel auf gelber Matrix."
+    },
+    "images/ps-typ-glatt-quer.jpg": {
+      "stain": "he",
+      "note": "Glatte Muskulatur, quer. Das Zytoplasma der Muskelzellen ist rosa (Aktin und Myosin sind eosinophil), die Kerne sind blauviolett. Die Färbung ist im Übungsskript nicht angegeben, die Zuordnung beruht auf dem Farbbild."
+    },
+    "images/ps-typ-glatt-laengs.jpg": {
+      "stain": "he",
+      "note": "Glatte Muskulatur, längs. Das Zytoplasma der Muskelzellen ist rosa (Aktin und Myosin sind eosinophil), die Kerne sind blauviolett. Die Färbung ist im Übungsskript nicht angegeben, die Zuordnung beruht auf dem Farbbild."
+    },
+    "images/ps-typ-skelett-quer.jpg": {
+      "stain": "he",
+      "note": "Skelettmuskulatur, quer. Das Zytoplasma der Muskelzellen ist rosa (Aktin und Myosin sind eosinophil), die Kerne sind blauviolett. Die Färbung ist im Übungsskript nicht angegeben, die Zuordnung beruht auf dem Farbbild."
+    },
+    "images/ps-typ-skelett-laengs.jpg": {
+      "stain": "he",
+      "note": "Skelettmuskulatur, längs. Das Zytoplasma der Muskelzellen ist rosa (Aktin und Myosin sind eosinophil), die Kerne sind blauviolett. Die Färbung ist im Übungsskript nicht angegeben, die Zuordnung beruht auf dem Farbbild."
+    },
+    "images/ps-rm-grau-weiss.jpg": {
+      "stain": "semiduenn",
+      "note": "Rückenmark (MAN SD 7). Die Markscheiden der weißen Substanz sind als dunkelblaue Ringe erhalten. In der grauen Substanz sind die Zellkörper der Neurone blau, das Neuropil blass."
+    },
+    "images/ps-rm-neurone.jpg": {
+      "stain": "semiduenn",
+      "note": "Rückenmark (MAN SD 7). Der basische Farbstoff färbt die Nissl-Schollen (raues ER) in Soma und Dendriten dunkelblau. Der Axonhügel bleibt hell."
+    },
+    "images/ps-rm-zentralkanal.jpg": {
+      "stain": "he",
+      "note": "Rückenmark des Menschen (MAN 38). Die dicht stehenden Kerne der Ependymzellen sind dunkelviolett, ihr Zytoplasma und das umgebende Nervengewebe rosa."
+    },
+    "images/ps-nerv-laengs-uebersicht.jpg": {
+      "stain": "he",
+      "note": "Peripherer Nerv des Menschen (MAN 35). Das lipidreiche Myelin wird bei der Paraffineinbettung herausgelöst, die Markscheiden erscheinen deshalb hell und leer. Axone und Bindegewebe sind rosa, Kerne violett."
+    },
+    "images/ps-nerv-laengs-detail.jpg": {
+      "stain": "he",
+      "note": "Peripherer Nerv des Menschen (MAN 35). Das lipidreiche Myelin wird bei der Paraffineinbettung herausgelöst, die Markscheiden erscheinen deshalb hell und leer. Axone und Bindegewebe sind rosa, Kerne violett."
+    },
+    "images/ps-nerv-quer.jpg": {
+      "stain": "he",
+      "note": "Peripherer Nerv des Menschen (MAN 35). Das lipidreiche Myelin wird bei der Paraffineinbettung herausgelöst, die Markscheiden erscheinen deshalb hell und leer. Axone und Bindegewebe sind rosa, Kerne violett."
+    },
+    "images/ps-vegetatives-ganglion.jpg": {
+      "stain": "silber",
+      "note": "Vegetatives Ganglion. Die Zellkörper der Neurone sind braun, die Axone dunkelbraun bis schwarz. Kerne, auch die der Mantelzellen, sind nicht deutlich gefärbt."
+    },
+    "images/ps-em-kapillare.jpg": {
+      "stain": "em",
+      "note": "Kapillare (EM 35)."
+    },
+    "images/ps-em-kapillare-caveolae.jpg": {
+      "stain": "em",
+      "note": "Endothel einer Kapillare mit Caveolae (EM 35)."
+    },
+    "images/ps-em-arteriole.jpg": {
+      "stain": "em",
+      "note": "Arteriole (EM 36)."
+    },
+    "images/ps-em-hochprismatisch.jpg": {
+      "stain": "em",
+      "note": "Hochprismatisches Epithel (EM 49a)."
+    },
+    "images/ps-em-flimmerepithel.jpg": {
+      "stain": "em",
+      "note": "Flimmerepithel (EM 44a)."
+    },
+    "images/ps-em-flimmerepithel-detail.jpg": {
+      "stain": "em",
+      "note": "Flimmerepithel, apikaler Zellpol (EM 44b)."
+    },
+    "images/ps-em-lockeres-bgw.jpg": {
+      "stain": "em",
+      "note": "Lockeres faseriges Bindegewebe."
+    },
+    "images/ps-em-kollagen-schnittrichtungen.jpg": {
+      "stain": "em",
+      "note": "Kollagenfibrillen in verschiedenen Schnittrichtungen."
+    },
+    "images/ps-em-kollagen-querstreifung.jpg": {
+      "stain": "em",
+      "note": "Kollagenfibrillen im Positivkontrast: Das Kontrastmittel wird erst im Schnitt angewendet."
+    },
+    "images/ps-em-proteoglykane.jpg": {
+      "stain": "em",
+      "note": "Extrazelluläre Matrix mit Proteoglykanen."
+    },
+    "images/ps-em-proteoglykane-uebersicht.jpg": {
+      "stain": "em",
+      "note": "Extrazelluläre Matrix mit Proteoglykanen."
+    },
+    "images/ps-em-elastische-fasern.jpg": {
+      "stain": "em",
+      "note": "Elastische Fasern. Der Elastinkern erscheint homogen dunkel."
+    },
+    "images/ps-em-straffes-geflecht.jpg": {
+      "stain": "em",
+      "note": "Straffes geflechtartiges Bindegewebe."
+    },
+    "images/ps-em-skelettmuskel-triade.jpg": {
+      "stain": "em",
+      "note": "Skelettmuskulatur (EM 28). Glykogen erscheint als sehr dunkle Körnchen."
+    },
+    "images/ps-em-skelettmuskel-arbeitsblatt.jpg": {
+      "stain": "em",
+      "note": "Skelettmuskulatur. Die A-Streifen sind dunkel, weil hier die dicken Myosinfilamente liegen."
+    },
+    "images/ps-em-herz-glanzstreifen.jpg": {
+      "stain": "em",
+      "note": "Herzmuskulatur, Glanzstreifen (EM 30). Fasciae adhaerentes und Desmosomen sind besonders elektronendicht."
+    },
+    "images/ps-em-herz-uebersicht.jpg": {
+      "stain": "em",
+      "note": "Herzmuskulatur (EM 30)."
+    },
+    "images/ps-em-glatte-muskulatur-laengs.jpg": {
+      "stain": "em",
+      "note": "Glatte Muskulatur, längs (EM 25). Dense bodies und Anheftungsplaques sind elektronendicht."
+    },
+    "images/ps-em-glatte-muskulatur-quer.jpg": {
+      "stain": "em",
+      "note": "Glatte Muskulatur, quer (EM 26)."
+    },
+    "images/ps-em-neuron.jpg": {
+      "stain": "em",
+      "note": "Neuron. Myelinscheiden sind schwarz, weil Osmiumtetroxid mit dem lipidreichen Myelin reagiert."
+    },
+    "images/ps-em-axonursprung.jpg": {
+      "stain": "em",
+      "note": "Neuron mit Axonursprung."
+    },
+    "images/ps-em-synapsen.jpg": {
+      "stain": "em",
+      "note": "Synapsen im Rückenmark. Die Myelinscheide ist schwarz (osmiophil), die synaptischen Membranen sind verdichtet."
+    },
+    "images/ps-em-ranvier.jpg": {
+      "stain": "em",
+      "note": "Ranvier-Schnürring. Myelin ist tiefschwarz, weil Osmiumtetroxid mit den Lipiden reagiert (osmiophil)."
+    },
+    "images/ps-em-marklose-axone.jpg": {
+      "stain": "em",
+      "note": "Periphere marklose Axone."
+    },
+    "images/ps-em-gemischter-nerv.jpg": {
+      "stain": "em",
+      "note": "Gemischter Nerv. Myelinscheiden sind als dunkle Ringe zu sehen (osmiophil)."
     }
   }
 }

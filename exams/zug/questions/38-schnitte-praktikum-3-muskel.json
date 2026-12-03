@@ -1,0 +1,1008 @@
+{
+  "chapter": "Schnitte vom Praktikum",
+  "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen)",
+  "questions": [
+    {
+      "id": "ps3-lippe-muskel",
+      "type": "single",
+      "question": "Um welche Art von Muskulatur handelt es sich bei den markierten Fasern?",
+      "options": [
+        {
+          "text": "Skelettmuskulatur",
+          "correct": true
+        },
+        {
+          "text": "Glatte Muskulatur",
+          "explain": "Glatte Muskelzellen sind viel dünner und haben je einen zentralen Kern. Hier liegen dicke Fasern mit randständigen Kernen."
+        },
+        {
+          "text": "Herzmuskulatur",
+          "explain": "Herzmuskulatur kommt nur im Herzen vor."
+        },
+        {
+          "text": "Myoepithelzellen"
+        }
+      ],
+      "explanation": "**Präparat:** Lippe (MAN 53, HE).\n\n**Woran du es erkennst:** Dicke, kräftig rosarote Fasern in Bündeln, quer und längs getroffen, mit Kernen am Rand der Faser. Sie liegen in der Tiefe unter Epithel und Bindegewebe.\n\n**Hintergrund:** Die Muskulatur der Lippe ist **Skelettmuskulatur**. Im Skript sind alle Muskelanschnitte dieses Präparats grün umrandet.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), MAN 53",
+      "image": "images/ps-lippe-grundgewebe.jpg",
+      "blind": true,
+      "marks": [
+        {
+          "n": 1,
+          "x": 9,
+          "y": 80
+        },
+        {
+          "n": 2,
+          "x": 22,
+          "y": 74
+        },
+        {
+          "n": 3,
+          "x": 62,
+          "y": 82
+        }
+      ]
+    },
+    {
+      "id": "ps3-qs-lm-banden",
+      "type": "single",
+      "question": "Dieses Gewebe zeigt eine regelmäßige Querstreifung aus dunklen und hellen Banden. Woraus bestehen die dunklen Banden?",
+      "options": [
+        {
+          "text": "A-Banden: Bereich der Myosinfilamente, in dem Myosin und Aktin überlappen",
+          "correct": true
+        },
+        {
+          "text": "I-Banden: hier liegen nur Aktinfilamente",
+          "explain": "Die I-Banden sind die hellen Streifen."
+        },
+        {
+          "text": "Z-Linien: Verankerung der Aktinfilamente",
+          "explain": "Die Z-Linie ist nur eine sehr feine Linie in der Mitte der hellen I-Bande."
+        },
+        {
+          "text": "Glanzstreifen",
+          "explain": "Glanzstreifen gibt es nur in der Herzmuskulatur, als einzelne Querlinien an den Zellgrenzen."
+        },
+        {
+          "text": "T-Tubuli",
+          "explain": "T-Tubuli sind lichtmikroskopisch nicht sichtbar."
+        }
+      ],
+      "explanation": "**Präparat:** Skelettmuskulatur, Längsschnitt, starke Vergrößerung.\n\n**Woran du es erkennst:** Lange, unverzweigte Fasern mit sehr regelmäßiger Querstreifung über die ganze Faserbreite und randständigen Kernen.\n\n**Hintergrund:** Die Querstreifung entsteht durch die regelmäßige Anordnung der Aktin- und Myosinfilamente in den Sarkomeren. **A-Bande** (dunkel): hier überlappen Myosin- und Aktinfilamente. **I-Bande** (hell): hier nur Aktinfilamente. Ein **Sarkomer** reicht von Z-Streifen zu Z-Streifen.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Zelluläre Grundlagen der Querstreifung",
+      "image": "images/ps-skelettmuskel-querstreifung.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-qs-begriffe",
+      "type": "matching",
+      "question": "Zelluläre Grundlagen der Querstreifung: Ordne zu.",
+      "pairs": [
+        {
+          "left": "Z-Linie",
+          "right": "Plus-Enden der Aktinfilamente zweier benachbarter Sarkomere sind hier verknüpft"
+        },
+        {
+          "left": "M-Linie",
+          "right": "Mitte der A-Bande, Verbindungsproteine halten die Filamente in Position"
+        },
+        {
+          "left": "H-Zone",
+          "right": "Nur Myosin-, keine Aktinfilamente"
+        },
+        {
+          "left": "A-Bande",
+          "right": "Myosin- und Aktinfilamente überlappen"
+        },
+        {
+          "left": "I-Bande",
+          "right": "Nur Aktinfilamente"
+        },
+        {
+          "left": "Titinfilamente",
+          "right": "Reichen von der M-Linie bis zur Z-Linie"
+        }
+      ],
+      "explanation": "**Z-Linie:** Plus-Enden der Aktinfilamente zweier benachbarter Sarkomere sind hier miteinander verknüpft (Z-Scheibe = dieselbe Struktur in dreidimensionaler Ansicht). **M-Linie:** Mitte der A-Bande, hier werden Myosin- und Aktinfilamente über Verbindungsproteine in Position gehalten. **H-Zone:** nur Myosin-, keine Aktinfilamente. **A-Bande:** hier überlappen Myosin- und Aktinfilamente. **I-Bande:** hier nur Aktinfilamente. **Titin:** von der M-Linie bis zur Z-Linie.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Zelluläre Grundlagen der Querstreifung"
+    },
+    {
+      "id": "ps3-qs-z-scheibe",
+      "type": "single",
+      "question": "Was ist der Unterschied zwischen Z-Linie und Z-Scheibe?",
+      "options": [
+        {
+          "text": "Es ist dieselbe Struktur: „Scheibe“ beschreibt sie in dreidimensionaler Ansicht",
+          "correct": true
+        },
+        {
+          "text": "Die Z-Scheibe liegt in der Mitte der A-Bande",
+          "explain": "Dort liegt die M-Linie."
+        },
+        {
+          "text": "Die Z-Linie gibt es nur im Herzmuskel"
+        },
+        {
+          "text": "Die Z-Scheibe besteht aus Myosin, die Z-Linie aus Aktin"
+        }
+      ],
+      "explanation": "Z-Scheibe ist die Bezeichnung derselben Struktur in dreidimensionaler Ansicht. An der Z-Linie sind die Plus-Enden der Aktinfilamente zweier benachbarter Sarkomere miteinander verknüpft.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Zelluläre Grundlagen der Querstreifung"
+    },
+    {
+      "id": "ps3-qs-titin-verlauf",
+      "type": "multiple",
+      "question": "Welche Aussagen zu den Titinfilamenten treffen zu?",
+      "options": [
+        {
+          "text": "Sie reichen von der M-Linie bis zur Z-Linie",
+          "correct": true
+        },
+        {
+          "text": "In der A-Bande sind sie mit den Myosinfilamenten verbunden",
+          "correct": true
+        },
+        {
+          "text": "In der I-Bande ist Titin dehnbar",
+          "correct": true
+        },
+        {
+          "text": "Sie verbinden zwei benachbarte Z-Linien direkt über das ganze Sarkomer"
+        },
+        {
+          "text": "Sie bestehen aus Aktin"
+        }
+      ],
+      "explanation": "Titinfilamente reichen von der M-Linie bis zur Z-Linie, sind in der A-Bande mit den Myosinfilamenten verbunden, in der I-Bande ist Titin dehnbar.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Zelluläre Grundlagen der Querstreifung"
+    },
+    {
+      "id": "ps3-qs-titin-funktion",
+      "type": "multiple",
+      "question": "Welche Funktion hat das Makromolekül Titin?",
+      "options": [
+        {
+          "text": "Es zentriert die Myosinfilamente elastisch zwischen den Aktinfilamenten",
+          "correct": true
+        },
+        {
+          "text": "Es sorgt für Ruhespannung, Elastizität und Stabilität des Sarkomers",
+          "correct": true
+        },
+        {
+          "text": "Es wirkt durch seine Rückstellkraft einer übermäßigen Dehnung des Sarkomers entgegen",
+          "correct": true
+        },
+        {
+          "text": "Es spaltet ATP für den Querbrückenzyklus",
+          "explain": "Die ATPase sitzt im Myosinkopf."
+        },
+        {
+          "text": "Es bindet Ca^2+^ und gibt die Myosinbindungsstellen frei",
+          "explain": "Das ist die Aufgabe von Troponin."
+        }
+      ],
+      "explanation": "Titinfilamente zentrieren die Myosinfilamente elastisch zwischen den Aktinfilamenten und sorgen damit für die Ruhespannung, Elastizität und Stabilität des Sarkomers. Sie wirken durch ihre Rückstellkraft einer übermäßigen Dehnung des Sarkomers entgegen.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Zelluläre Grundlagen der Querstreifung"
+    },
+    {
+      "id": "ps3-qs-kontraktion",
+      "type": "multiple",
+      "question": "Was passiert im Sarkomer bei der Kontraktion?",
+      "options": [
+        {
+          "text": "Der Abstand zwischen zwei Z-Streifen (Sarkomerlänge) wird kürzer",
+          "correct": true
+        },
+        {
+          "text": "Die I-Bande wird kürzer",
+          "correct": true
+        },
+        {
+          "text": "Der H-Streifen wird kürzer",
+          "correct": true
+        },
+        {
+          "text": "Die Breite der A-Bande bleibt gleich",
+          "correct": true
+        },
+        {
+          "text": "Die Aktin- und Myosinfilamente selbst verkürzen sich",
+          "explain": "Die Länge der Filamente ändert sich nicht, sie gleiten nur ineinander."
+        },
+        {
+          "text": "Die A-Bande wird kürzer"
+        }
+      ],
+      "explanation": "**Kontraktion:** Sarkomere verkürzen sich, der Abstand zwischen zwei Z-Streifen wird kürzer. Die Länge der Aktin- und Myosinfilamente selbst verändert sich dabei nicht. Die I-Bande wird kürzer, auch der H-Streifen wird kürzer, aber die A-Bande verändert ihre Breite nicht.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Zelluläre Grundlagen der Querstreifung"
+    },
+    {
+      "id": "ps3-qs-dehnung",
+      "type": "single",
+      "question": "Was passiert im Sarkomer bei passiver Dehnung?",
+      "options": [
+        {
+          "text": "I-Bande und H-Streifen werden breiter",
+          "correct": true
+        },
+        {
+          "text": "I-Bande und H-Streifen werden schmaler",
+          "explain": "Das geschieht bei der Kontraktion."
+        },
+        {
+          "text": "Die A-Bande wird breiter",
+          "explain": "Die A-Bande entspricht der Länge der Myosinfilamente und bleibt gleich."
+        },
+        {
+          "text": "Nur die A-Bande verändert sich"
+        }
+      ],
+      "explanation": "**Dehnung:** Bei passiver Dehnung werden I-Bande und H-Streifen breiter.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Zelluläre Grundlagen der Querstreifung"
+    },
+    {
+      "id": "ps3-em28",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-skelettmuskel-triade.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 30,
+          "y": 7,
+          "ax": 40,
+          "ay": 5.5,
+          "answer": "Terminale Zisterne (des SR)"
+        },
+        {
+          "n": 2,
+          "x": 74,
+          "y": 9,
+          "ax": 65.5,
+          "ay": 7.5,
+          "answer": "T-Tubulus"
+        },
+        {
+          "n": 3,
+          "x": 6,
+          "y": 18,
+          "ax": 8,
+          "ay": 8.5,
+          "answer": "Z-Linie"
+        },
+        {
+          "n": 4,
+          "x": 10,
+          "y": 82,
+          "answer": "I-Bande (nur Aktinfilamente)"
+        },
+        {
+          "n": 5,
+          "x": 10,
+          "y": 33,
+          "answer": "A-Bande"
+        },
+        {
+          "n": 6,
+          "x": 13,
+          "y": 49.3,
+          "answer": "H-Zone (nur Myosinfilamente)"
+        },
+        {
+          "n": 7,
+          "x": 62,
+          "y": 49,
+          "ax": 51,
+          "ay": 49.3,
+          "answer": "Longitudinales sarkoplasmatisches Retikulum (LSR)"
+        },
+        {
+          "n": 8,
+          "x": 48,
+          "y": 81.5,
+          "answer": "Glykogeneinschlüsse"
+        },
+        {
+          "n": 9,
+          "x": 82,
+          "y": 92.5,
+          "ax": 63,
+          "ay": 92.5,
+          "answer": "Triade"
+        }
+      ],
+      "distractors": [
+        "Mitochondrium",
+        "Glanzstreifen",
+        "Dense body"
+      ],
+      "explanation": "**Präparat:** Skelettmuskulatur im Elektronenmikroskop (EM 28), Längsschnitt.\n\n**Woran du es erkennst:** Links und rechts liegen Myofibrillen mit Banden unterschiedlicher Dichte. Dazwischen zieht ein Streifen Sarkoplasma mit Membranschläuchen und dunklen Körnchen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Terminale Zisterne:** Erweiterter Abschnitt des sarkoplasmatischen Retikulums direkt neben dem T-Tubulus.\n**2 T-Tubulus:** Schmaler, quer verlaufender Schlauch mit dunklen Wänden zwischen zwei terminalen Zisternen.\n**3 Z-Linie:** Schmale, dunkle Linie in der Mitte der hellen I-Bande.\n**4 I-Bande:** Heller Abschnitt der Myofibrille, hier liegen nur Aktinfilamente.\n**5 A-Bande:** Dunkler, breiter Abschnitt der Myofibrille.\n**6 H-Zone:** Etwas hellere Zone in der Mitte der A-Bande, hier liegen nur Myosinfilamente. In ihrer Mitte liegt die M-Linie.\n**7 LSR:** Längs verlaufende, verzweigte Membranschläuche zwischen den Myofibrillen.\n**8 Glykogeneinschlüsse:** Haufen kleiner, sehr dunkler Körnchen.\n**9 Triade:** Ein T-Tubulus mit den zwei anliegenden terminalen Zisternen.\n\n**Hintergrund:** Das **Sarkomer** reicht von Z-Linie zu Z-Linie. Die **Triade** besteht aus einem T-Tubulus und zwei terminalen Zisternen des sarkoplasmatischen Retikulums.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 28"
+    },
+    {
+      "id": "ps3-em28-triade",
+      "type": "single",
+      "question": "Woraus besteht eine Triade der Skelettmuskulatur?",
+      "options": [
+        {
+          "text": "Ein T-Tubulus und zwei anliegende terminale Zisternen des SR",
+          "correct": true
+        },
+        {
+          "text": "Zwei T-Tubuli und eine terminale Zisterne"
+        },
+        {
+          "text": "Z-Linie, I-Bande und A-Bande"
+        },
+        {
+          "text": "Aktin, Myosin und Titin"
+        }
+      ],
+      "explanation": "Eine Triade besteht aus einem **T-Tubulus** und den **zwei terminalen Zisternen** des sarkoplasmatischen Retikulums, die ihm anliegen.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 28",
+      "image": "images/ps-em-skelettmuskel-triade.jpg",
+      "blind": true,
+      "marks": [
+        {
+          "n": 9,
+          "x": 82,
+          "y": 92.5,
+          "ax": 63,
+          "ay": 92.5
+        }
+      ]
+    },
+    {
+      "id": "ps3-arbeitsblatt",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die im Bild markierten Strukturen zu.",
+      "image": "images/ps-em-skelettmuskel-arbeitsblatt.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "answer": "Sarkomer"
+        },
+        {
+          "n": 2,
+          "answer": "I-Streifen"
+        },
+        {
+          "n": 3,
+          "answer": "A-Streifen"
+        },
+        {
+          "n": 4,
+          "answer": "H-Streifen"
+        },
+        {
+          "n": 5,
+          "answer": "M-Linie"
+        },
+        {
+          "n": 6,
+          "answer": "Z-Linie"
+        },
+        {
+          "n": "*",
+          "answer": "Glykogen"
+        },
+        {
+          "n": "Pfeil",
+          "answer": "Triade"
+        }
+      ],
+      "distractors": [
+        "Mitochondrium",
+        "Glanzstreifen",
+        "T-Tubulus allein"
+      ],
+      "explanation": "**Präparat:** Skelettmuskulatur im Elektronenmikroskop, Längsschnitt (Arbeitsblatt 1).\n\n**Woran du es erkennst:** Sehr regelmäßige Folge heller und dunkler Querbanden, quer über mehrere Myofibrillen hinweg auf gleicher Höhe.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Sarkomer:** Die ganze Strecke von einer Z-Linie zur nächsten.\n**2 I-Streifen:** Heller Streifen beidseits der Z-Linie.\n**3 A-Streifen:** Breiter, dunkler Streifen.\n**4 H-Streifen:** Etwas hellere Zone in der Mitte des A-Streifens.\n**5 M-Linie:** Feine dunkle Linie in der Mitte des H-Streifens.\n**6 Z-Linie:** Scharfe, dunkle Linie in der Mitte des I-Streifens.\n*** Glykogen:** Dunkle Körnchen zwischen den Myofibrillen.\n**Pfeil Triade:** Kleine Membranprofile zwischen den Myofibrillen auf Höhe der Grenze zwischen A- und I-Streifen.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Arbeitsblatt 1 (modifiziert nach Welsch, Histologie, Elsevier)",
+      "tags": [
+        "lehrbuch"
+      ]
+    },
+    {
+      "id": "ps3-sarkomer-reihenfolge",
+      "type": "order",
+      "question": "Ordne die Strukturen eines halben Sarkomers von der Z-Linie zur Mitte.",
+      "items": [
+        "Z-Linie",
+        "I-Streifen (nur Aktin)",
+        "A-Streifen, Überlappungszone",
+        "H-Streifen (nur Myosin)",
+        "M-Linie"
+      ],
+      "explanation": "Von außen nach innen: Z-Linie, I-Streifen, A-Streifen mit Überlappung von Aktin und Myosin, in dessen Mitte der H-Streifen und ganz zentral die M-Linie.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Arbeitsblatt 1"
+    },
+    {
+      "id": "ps3-typ-glatt-quer",
+      "type": "single",
+      "question": "Welcher Muskeltyp ist hier gezeigt und wie ist er angeschnitten?",
+      "options": [
+        {
+          "text": "Glatte Muskulatur, quer",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, quer",
+          "explain": "Skelettmuskelfasern sind viel dicker, etwa gleich groß, und ihre Kerne liegen am Rand der Faser."
+        },
+        {
+          "text": "Herzmuskulatur, quer",
+          "explain": "Herzmuskelzellen sind dicker und zeigen im Querschnitt ein gefeldertes Zytoplasma um den zentralen Kern."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Im Längsschnitt wären lange Spindeln mit länglichen Kernen zu sehen."
+        },
+        {
+          "text": "Straffes Bindegewebe, quer",
+          "explain": "Kollagenfaserbündel enthalten keine Kerne in ihrem Inneren."
+        },
+        {
+          "text": "Skelettmuskulatur, längs"
+        }
+      ],
+      "explanation": "**Präparat:** Glatte Muskulatur, Querschnitt.\n\n**Woran du es erkennst:** Kleine, unterschiedlich große, rundliche Felder dicht an dicht. Nur manche enthalten einen Kern, und der liegt dann **in der Mitte** des Feldes. Die Zellen sind spindelförmig, deshalb trifft der Schnitt sie auf verschiedener Höhe und nicht jede am Kern.\n\n**Hintergrund:** Vorkommen: z. B. Magen-Darm-Trakt, Atemwege, Gefäße, Harnwege und Geschlechtsorgane, innere Augenmuskulatur.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen",
+      "image": "images/ps-typ-glatt-quer.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-typ-herz-quer",
+      "type": "single",
+      "question": "Welcher Muskeltyp ist hier gezeigt und wie ist er angeschnitten?",
+      "options": [
+        {
+          "text": "Herzmuskulatur, quer",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, quer",
+          "explain": "Dort liegen die Kerne am Rand der Faser, und die Fasern sind gleichmäßiger polygonal."
+        },
+        {
+          "text": "Glatte Muskulatur, quer",
+          "explain": "Glatte Muskelzellen sind deutlich kleiner."
+        },
+        {
+          "text": "Herzmuskulatur, längs",
+          "explain": "Im Längsschnitt wären verzweigte Zellen mit Querstreifung und Glanzstreifen zu sehen."
+        },
+        {
+          "text": "Peripherer Nerv, quer",
+          "explain": "Im Nerv sieht man Ringe (Markscheiden) um ein zentrales Axon."
+        },
+        {
+          "text": "Glatte Muskulatur, längs"
+        }
+      ],
+      "explanation": "**Präparat:** Herzmuskulatur, Querschnitt.\n\n**Woran du es erkennst:** Unregelmäßig geformte, mittelgroße Zellanschnitte mit **zentral** liegendem Kern, wobei nicht jeder Anschnitt einen Kern enthält. Dazwischen feines Bindegewebe mit vielen Kapillaren.\n\n**Hintergrund:** Vorkommen: Herz.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen",
+      "image": "images/ps-typ-herz-quer.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-typ-skelett-laengs",
+      "type": "single",
+      "question": "Welcher Muskeltyp ist hier gezeigt und wie ist er angeschnitten?",
+      "options": [
+        {
+          "text": "Skelettmuskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskulatur, längs",
+          "explain": "Herzmuskelzellen sind verzweigt, haben zentrale Kerne und Glanzstreifen."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskulatur hat keine Querstreifung."
+        },
+        {
+          "text": "Sehne, längs",
+          "explain": "Eine Sehne zeigt wellige Kollagenfasern ohne Querstreifung."
+        },
+        {
+          "text": "Skelettmuskulatur, quer"
+        },
+        {
+          "text": "Herzmuskulatur, quer"
+        }
+      ],
+      "explanation": "**Präparat:** Skelettmuskulatur, Längsschnitt.\n\n**Woran du es erkennst:** Breite, parallel verlaufende, unverzweigte Fasern mit einer feinen, sehr regelmäßigen **Querstreifung** über die gesamte Breite. Glanzstreifen fehlen.\n\n**Hintergrund:** Vorkommen: z. B. Bewegungsapparat, Zunge, Larynx, Pharynx, Zwerchfell, äußere Augenmuskeln.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen",
+      "image": "images/ps-typ-skelett-laengs.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-typ-skelett-quer",
+      "type": "single",
+      "question": "Welcher Muskeltyp ist hier gezeigt und wie ist er angeschnitten?",
+      "options": [
+        {
+          "text": "Skelettmuskulatur, quer",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskulatur, quer",
+          "explain": "Dort liegt der Kern zentral."
+        },
+        {
+          "text": "Glatte Muskulatur, quer",
+          "explain": "Glatte Muskelzellen sind viel kleiner und haben einen zentralen Kern."
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Im Längsschnitt wären lange Fasern mit Querstreifung zu sehen."
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen erscheinen im Paraffinschnitt leer."
+        },
+        {
+          "text": "Glatte Muskulatur, längs"
+        }
+      ],
+      "explanation": "**Präparat:** Skelettmuskulatur, Querschnitt.\n\n**Woran du es erkennst:** Große, polygonale, etwa gleich große Faseranschnitte dicht nebeneinander. Die Kerne liegen **am Rand** der Fasern, direkt unter der Zellmembran.\n\n**Hintergrund:** Vorkommen: z. B. Bewegungsapparat, Zunge, Larynx, Pharynx, Zwerchfell, äußere Augenmuskeln.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen",
+      "image": "images/ps-typ-skelett-quer.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-typ-glatt-laengs",
+      "type": "single",
+      "question": "Welcher Muskeltyp ist hier gezeigt und wie ist er angeschnitten?",
+      "options": [
+        {
+          "text": "Glatte Muskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Skelettmuskulatur zeigt Querstreifung und randständige Kerne."
+        },
+        {
+          "text": "Herzmuskulatur, längs",
+          "explain": "Herzmuskulatur zeigt Querstreifung, Verzweigungen und Glanzstreifen."
+        },
+        {
+          "text": "Sehne, längs",
+          "explain": "In der Sehne liegen sehr schmale Kerne zwischen den Fasern, nicht in ihnen, und die Fasern sind kräftig rosa und gewellt."
+        },
+        {
+          "text": "Peripherer Nerv, längs",
+          "explain": "Ein Nerv verläuft wellig und zeigt ausgewaschene, schaumige Markscheiden."
+        },
+        {
+          "text": "Glatte Muskulatur, quer"
+        }
+      ],
+      "explanation": "**Präparat:** Glatte Muskulatur, Längsschnitt.\n\n**Woran du es erkennst:** Lange, schlanke Zellen in parallelen Zügen, **ohne Querstreifung**. Jede Zelle hat einen länglichen, zigarrenförmigen Kern in der Zellmitte.\n\n**Hintergrund:** Vorkommen: z. B. Magen-Darm-Trakt, Atemwege, Gefäße, Harnwege und Geschlechtsorgane, innere Augenmuskulatur.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen",
+      "image": "images/ps-typ-glatt-laengs.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-typ-herz-laengs",
+      "type": "single",
+      "question": "Welcher Muskeltyp ist hier gezeigt und wie ist er angeschnitten?",
+      "options": [
+        {
+          "text": "Herzmuskulatur, längs",
+          "correct": true
+        },
+        {
+          "text": "Skelettmuskulatur, längs",
+          "explain": "Skelettmuskelfasern sind unverzweigt, haben randständige Kerne und keine Glanzstreifen."
+        },
+        {
+          "text": "Glatte Muskulatur, längs",
+          "explain": "Glatte Muskulatur hat keine Querstreifung."
+        },
+        {
+          "text": "Sehne, längs"
+        },
+        {
+          "text": "Herzmuskulatur, quer"
+        },
+        {
+          "text": "Skelettmuskulatur, quer"
+        }
+      ],
+      "explanation": "**Präparat:** Herzmuskulatur, Längsschnitt.\n\n**Woran du es erkennst:** Quer gestreifte Zellen, die sich **verzweigen** und ein Netz bilden. Die Kerne liegen zentral. Quer zu den Zellen laufen einzelne dunkle Linien: die Glanzstreifen an den Zellgrenzen.\n\n**Hintergrund:** Vorkommen: Herz.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen",
+      "image": "images/ps-typ-herz-laengs.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-typ-vorkommen",
+      "type": "matching",
+      "question": "Wo kommt welche Art von Muskulatur vor?",
+      "pairs": [
+        {
+          "left": "Glatte Muskulatur",
+          "right": "Magen-Darm-Trakt, Atemwege, Gefäße, Harnwege, Geschlechtsorgane, innere Augenmuskulatur"
+        },
+        {
+          "left": "Herzmuskulatur",
+          "right": "Herz"
+        },
+        {
+          "left": "Skelettmuskulatur",
+          "right": "Bewegungsapparat, Zunge, Larynx, Pharynx, Zwerchfell, äußere Augenmuskeln"
+        }
+      ],
+      "explanation": "Glatte Muskulatur: z. B. Magen-Darm-Trakt, Atemwege, Gefäße, Harnwege und Geschlechtsorgane, innere Augenmuskulatur. Herzmuskulatur: Herz. Skelettmuskulatur: z. B. Bewegungsapparat, Zunge, Larynx, Pharynx, Zwerchfell, äußere Augenmuskeln.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen"
+    },
+    {
+      "id": "ps3-typ-augenmuskeln",
+      "type": "single",
+      "question": "Welche Muskulatur bildet die inneren, welche die äußeren Augenmuskeln?",
+      "options": [
+        {
+          "text": "Innere: glatte Muskulatur. Äußere: Skelettmuskulatur",
+          "correct": true
+        },
+        {
+          "text": "Innere: Skelettmuskulatur. Äußere: glatte Muskulatur",
+          "explain": "Genau umgekehrt."
+        },
+        {
+          "text": "Beide: Skelettmuskulatur"
+        },
+        {
+          "text": "Beide: glatte Muskulatur"
+        }
+      ],
+      "explanation": "Die innere Augenmuskulatur ist glatte Muskulatur, die äußeren Augenmuskeln sind Skelettmuskulatur.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), Muskeltypen"
+    },
+    {
+      "id": "ps3-em30",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-herz-glanzstreifen.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 47,
+          "y": 40,
+          "answer": "Fascia adhaerens"
+        },
+        {
+          "n": 2,
+          "x": 11,
+          "y": 21,
+          "ax": 23.5,
+          "ay": 26,
+          "answer": "Desmosom"
+        },
+        {
+          "n": 3,
+          "x": 14,
+          "y": 6,
+          "answer": "Mitochondrium"
+        },
+        {
+          "n": 4,
+          "x": 44,
+          "y": 8,
+          "answer": "Myofibrillen"
+        },
+        {
+          "n": 5,
+          "x": 8,
+          "y": 53,
+          "ax": 2.5,
+          "ay": 49.5,
+          "answer": "Basallamina"
+        },
+        {
+          "n": 6,
+          "x": 91,
+          "y": 62.5,
+          "ax": 77.5,
+          "ay": 62.5,
+          "answer": "Lage der Nexus"
+        }
+      ],
+      "distractors": [
+        "T-Tubulus",
+        "Z-Linie",
+        "Zellkern"
+      ],
+      "explanation": "**Präparat:** Herzmuskulatur im Elektronenmikroskop (EM 30), Glanzstreifen im Längsschnitt.\n\n**Woran du es erkennst:** Parallel verlaufende Myofibrillen werden von einem dunklen, **treppenförmig** verlaufenden Band unterbrochen: Hier stoßen zwei Herzmuskelzellen aneinander.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Fascia adhaerens:** Breite, dunkle, unscharfe Verdichtung im quer (transversal) verlaufenden Abschnitt. Hier sind die Aktinfilamente verankert.\n**2 Desmosom:** Sehr dichter, kompakter Fleck im transversalen Abschnitt.\n**3 Mitochondrium:** Organell mit dicht gepackten Cristae am Bildrand.\n**4 Myofibrillen:** Längs verlaufende Filamentbündel, alle parallel.\n**5 Basallamina:** Feiner Saum außen an der Zelloberfläche am linken Bildrand.\n**6 Lage der Nexus:** Längs (longitudinal) verlaufender Abschnitt der Zellgrenze, an dem die beiden Membranen eng aneinanderliegen.\n\n**Hintergrund:** Glanzstreifen sind die Kontaktstrukturen, über die die Herzmuskelzellen an ihren Enden miteinander verknüpft sind. **Transversale Abschnitte:** Fasciae adhaerentes und Desmosomen (mechanisch). **Longitudinale Abschnitte:** Nexus (elektrisch).",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 30"
+    },
+    {
+      "id": "ps3-em30-glanzstreifen",
+      "type": "single",
+      "question": "Wie heißen die dunklen, treppenförmigen Bänder, die in der unteren Aufnahme quer durch die Myofibrillen ziehen?",
+      "options": [
+        {
+          "text": "Glanzstreifen (Disci intercalares)",
+          "correct": true
+        },
+        {
+          "text": "Z-Linien",
+          "explain": "Z-Linien sind die feinen, regelmäßigen Linien in jedem Sarkomer."
+        },
+        {
+          "text": "Triaden"
+        },
+        {
+          "text": "T-Tubuli"
+        },
+        {
+          "text": "M-Linien"
+        }
+      ],
+      "explanation": "**Präparat:** Herzmuskulatur im Elektronenmikroskop, Übersicht mit Kern (oben) und Glanzstreifen (unten).\n\n**Woran du es erkennst:** Quer gestreifte Myofibrillen, dazwischen sehr viele Mitochondrien, ein zentral liegender Kern. Die Zellgrenzen verlaufen als dunkle, gezackte Stufen.\n\n**Hintergrund:** Glanzstreifen sind im Längsschnitt durch die Herzmuskulatur **treppenförmig** strukturiert.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 30",
+      "image": "images/ps-em-herz-uebersicht.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps3-em30-transversal",
+      "type": "multiple",
+      "question": "Was liegt in den transversal verlaufenden Abschnitten eines Glanzstreifens?",
+      "options": [
+        {
+          "text": "Fasciae adhaerentes, in denen die Aktinfilamente verankert sind",
+          "correct": true
+        },
+        {
+          "text": "Desmosomen zur festen mechanischen Verbindung",
+          "correct": true
+        },
+        {
+          "text": "Große Nexus (Gap Junctions)",
+          "explain": "Die größeren Nexus liegen in den longitudinalen Abschnitten."
+        },
+        {
+          "text": "Triaden"
+        }
+      ],
+      "explanation": "**Transversale Abschnitte:** Hier enden die halben I-Streifen der letzten Sarkomere. Die Aktinfilamente sind in **Fasciae adhaerentes** verankert, die praktisch einem Z-Streifen entsprechen. Hier liegen auch **Desmosomen**, die zusätzlich der festen mechanischen Verbindung der Herzmuskelzellen dienen.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 30"
+    },
+    {
+      "id": "ps3-em30-longitudinal",
+      "type": "single",
+      "question": "Was liegt in den longitudinal verlaufenden Abschnitten eines Glanzstreifens, und wozu dient es?",
+      "options": [
+        {
+          "text": "Größere Nexus (Gap Junctions, überwiegend Connexin 43) zur elektrischen Kopplung",
+          "correct": true
+        },
+        {
+          "text": "Fasciae adhaerentes zur Verankerung der Aktinfilamente",
+          "explain": "Sie liegen in den transversalen Abschnitten."
+        },
+        {
+          "text": "Desmosomen zur mechanischen Verbindung",
+          "explain": "Sie liegen in den transversalen Abschnitten."
+        },
+        {
+          "text": "Tight Junctions zur Abdichtung"
+        }
+      ],
+      "explanation": "**Longitudinale Abschnitte:** Hier sind größere **Nexus** (Gap Junctions, überwiegend aus **Connexin 43**) ausgebildet, über die die Herzmuskelzellen elektrisch gekoppelt sind, sodass sich die elektrische Erregung verzögerungsfrei in der Herzmuskulatur ausbreiten kann.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 30"
+    },
+    {
+      "id": "ps3-em30-fascia-z",
+      "type": "single",
+      "question": "Welcher Struktur des Sarkomers entspricht die Fascia adhaerens im Glanzstreifen praktisch?",
+      "options": [
+        {
+          "text": "Einem Z-Streifen",
+          "correct": true
+        },
+        {
+          "text": "Einer M-Linie"
+        },
+        {
+          "text": "Einem H-Streifen"
+        },
+        {
+          "text": "Einer Triade"
+        }
+      ],
+      "explanation": "In den transversalen Abschnitten enden die halben I-Streifen der letzten Sarkomere. Die Aktinfilamente sind in Fasciae adhaerentes verankert, die praktisch **einem Z-Streifen entsprechen**.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 30"
+    },
+    {
+      "id": "ps3-em25",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-glatte-muskulatur-laengs.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 16,
+          "y": 20,
+          "answer": "Zellkern"
+        },
+        {
+          "n": 2,
+          "x": 87,
+          "y": 40.5,
+          "ax": 80,
+          "ay": 42.5,
+          "answer": "Anheftungsplaque"
+        },
+        {
+          "n": 3,
+          "x": 63,
+          "y": 66,
+          "ax": 55.5,
+          "ay": 69.5,
+          "answer": "Verdichtungszone (dense body)"
+        },
+        {
+          "n": 4,
+          "x": 35,
+          "y": 62,
+          "ax": 28.5,
+          "ay": 62,
+          "answer": "Zellorganellen am Kernpol, vor allem Mitochondrien"
+        }
+      ],
+      "distractors": [
+        "Z-Linie",
+        "Glanzstreifen",
+        "Triade",
+        "Sarkomer"
+      ],
+      "explanation": "**Präparat:** Glatte Muskulatur im Elektronenmikroskop (EM 25), Längsschnitt.\n\n**Woran du es erkennst:** Lange, spindelförmige Zellen liegen parallel und versetzt nebeneinander. Jede hat einen langen, zentralen Kern. Eine Querstreifung fehlt.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Zellkern:** Langer, heller, zigarrenförmiger Kern in der Zellmitte.\n**2 Anheftungsplaque:** Dunkle Verdichtung direkt an der Innenseite der Zellmembran.\n**3 Verdichtungszone (dense body):** Kleine, dunkle, längliche Verdichtung mitten im Zytoplasma.\n**4 Zellorganellen am Kernpol:** Organellenreiche Zone direkt ober- und unterhalb des Kerns, hier vor allem Mitochondrien.\n\n**Hintergrund:** Glatte Muskelzellen haben keine Sarkomere. Ihre Aktinfilamente sind in **Verdichtungszonen (dense bodies)** im Zytoplasma und in **Anheftungsplaques** an der Membran verankert. Untereinander sind glatte Muskelzellen in der Regel über **Nexus** verbunden.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 25"
+    },
+    {
+      "id": "ps3-em25-nexus",
+      "type": "single",
+      "question": "Wie sind glatte Muskelzellen in der Regel untereinander verbunden?",
+      "options": [
+        {
+          "text": "Über Nexus",
+          "correct": true
+        },
+        {
+          "text": "Über Glanzstreifen",
+          "explain": "Glanzstreifen gibt es nur in der Herzmuskulatur."
+        },
+        {
+          "text": "Über Synapsen"
+        },
+        {
+          "text": "Über Tight Junctions"
+        }
+      ],
+      "explanation": "Über **Nexus** (Gap Junctions).",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 25"
+    },
+    {
+      "id": "ps3-em26",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-glatte-muskulatur-quer.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 57,
+          "y": 26,
+          "answer": "Kern einer glatten Muskelzelle"
+        },
+        {
+          "n": 2,
+          "x": 47,
+          "y": 21.5,
+          "ax": 37,
+          "ay": 21.5,
+          "answer": "Mitochondrium"
+        },
+        {
+          "n": 3,
+          "x": 57,
+          "y": 52.5,
+          "ax": 57,
+          "ay": 45.5,
+          "answer": "Basallamina"
+        },
+        {
+          "n": 4,
+          "x": 9,
+          "y": 57,
+          "ax": 19,
+          "ay": 64,
+          "answer": "Kollagenfasern im extrazellulären Raum"
+        },
+        {
+          "n": 5,
+          "x": 71,
+          "y": 40,
+          "ax": 65.5,
+          "ay": 35,
+          "answer": "Verdichtungszone (dense body)"
+        },
+        {
+          "n": 6,
+          "x": 50,
+          "y": 6,
+          "ax": 58.5,
+          "ay": 9.5,
+          "answer": "Anheftungsplaque"
+        }
+      ],
+      "distractors": [
+        "Desmosom",
+        "Caveolae",
+        "Myelinscheide"
+      ],
+      "explanation": "**Präparat:** Glatte Muskulatur im Elektronenmikroskop (EM 26), Querschnitt.\n\n**Woran du es erkennst:** Rundliche bis unregelmäßige Zellanschnitte liegen dicht aneinander, getrennt durch schmale helle Spalten. Nur manche Anschnitte enthalten einen großen, zentralen Kern.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kern:** Großer Kern mit dunklem Randchromatin in der Zellmitte.\n**2 Mitochondrium:** Kleines, dunkles, rundliches Organell im Zytoplasma.\n**3 Basallamina:** Feine Linie außen um die Zelle herum. **Jede Zelle hat ihre eigene.**\n**4 Kollagenfasern:** Felder kleiner Punkte in den Spalten zwischen den Zellen: quer getroffene Fibrillen.\n**5 Verdichtungszone:** Dunkler Fleck mitten im Zytoplasma.\n**6 Anheftungsplaque:** Dunkle Verdichtung direkt an der Innenseite der Zellmembran.\n\n**Hintergrund:** Jede glatte Muskelzelle ist von einer eigenen Basallamina umgeben. Im extrazellulären Raum dazwischen liegen Kollagenfasern.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 26"
+    },
+    {
+      "id": "ps3-em26-basallamina",
+      "type": "single",
+      "question": "Welche Aussage zur Basallamina der glatten Muskulatur trifft zu?",
+      "options": [
+        {
+          "text": "Jede glatte Muskelzelle hat ihre eigene Basallamina",
+          "correct": true
+        },
+        {
+          "text": "Ein ganzes Muskelbündel teilt sich eine gemeinsame Basallamina"
+        },
+        {
+          "text": "Glatte Muskelzellen haben keine Basallamina"
+        },
+        {
+          "text": "Nur Zellen am Rand des Bündels haben eine Basallamina"
+        }
+      ],
+      "explanation": "Basallamina: **jede Zelle hat ihre eigene**.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 26"
+    },
+    {
+      "id": "ps3-glatt-verankerung",
+      "type": "multiple",
+      "question": "Welche zwei Strukturen der glatten Muskelzelle sind im Elektronenmikroskop als dunkle Verdichtungen zu erkennen?",
+      "options": [
+        {
+          "text": "Verdichtungszonen (dense bodies) im Zytoplasma",
+          "correct": true
+        },
+        {
+          "text": "Anheftungsplaques an der Zellmembran",
+          "correct": true
+        },
+        {
+          "text": "Z-Scheiben",
+          "explain": "Z-Scheiben gibt es nur in quergestreifter Muskulatur."
+        },
+        {
+          "text": "Triaden"
+        },
+        {
+          "text": "Glanzstreifen"
+        }
+      ],
+      "explanation": "In den EM-Bildern der glatten Muskulatur (EM 25, EM 26) sind **Verdichtungszonen (dense bodies)** und **Anheftungsplaques** markiert.",
+      "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 25 und EM 26"
+    }
+  ]
+}
