@@ -65,6 +65,7 @@ export function createServer(config = loadConfig()) {
           exam: url.searchParams.get('exam') ?? 'all',
           chapter: url.searchParams.get('chapter') || null,
           exclude: url.searchParams.get('exclude') || null,
+          seed: (url.searchParams.get('seed') || '').slice(0, 32) || null,
         }));
       }
 
