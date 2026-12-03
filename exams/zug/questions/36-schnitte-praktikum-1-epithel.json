@@ -1,0 +1,1863 @@
+{
+  "chapter": "Schnitte vom Praktikum",
+  "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen)",
+  "questions": [
+    {
+      "id": "ps1-art-wand",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-arterie-wand.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 30,
+          "y": 47,
+          "ax": 26.5,
+          "ay": 59,
+          "answer": "Kerne von Endothelzellen"
+        },
+        {
+          "n": 2,
+          "x": 68,
+          "y": 50,
+          "answer": "Lumen des Blutgefäßes"
+        },
+        {
+          "n": 3,
+          "x": 36,
+          "y": 41,
+          "ax": 43,
+          "ay": 30,
+          "answer": "Elastica interna (innere elastische Schicht)"
+        }
+      ],
+      "distractors": [
+        "Kerne glatter Muskelzellen",
+        "Basallamina",
+        "Adventitia",
+        "Erythrozyten"
+      ],
+      "explanation": "**Präparat:** Arterie des Meerschweinchens, Ausschnitt der Gefäßwand (JKU 24, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein heller, leerer Raum (Lumen) wird beidseits von einer stark gewellten, leuchtend gefärbten Linie begrenzt. Das ist die innere elastische Schicht einer Arterie. Direkt auf ihr sitzen zum Lumen hin einzelne flache Kerne.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kerne von Endothelzellen:** Flache, dunkle Kerne direkt an der Grenze zum Lumen. Vom Endothel sind im Histobild **nur die Kerne** klar erkennbar, das Zytoplasma nicht.\n**2 Lumen des Blutgefäßes:** Der helle, strukturlose Raum zwischen den beiden Wandanschnitten.\n**3 Elastica interna:** Das stark gewellte, homogene Band unmittelbar unter dem Endothel. Im Skript ist es mit einer grünen und einer hellblauen Linie umrandet.\n\n**Hintergrund:** Das Epithel, das Gefäße auskleidet, heißt **Endothel** (einschichtiges Plattenepithel). Darunter liegt bei Arterien die **Elastica interna**. Eine Spezialfärbung für elastische Fasern (Elastika-Färbung mit Resorcinfuchsin) macht sie als elastische Schicht deutlich.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 24"
+    },
+    {
+      "id": "ps1-art-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Epithel kleidet den hellen Raum aus? Die Markierung zeigt seine Kerne.",
+      "image": "images/ps-arterie-wand.jpg",
+      "marks": [
+        {
+          "n": 1,
+          "x": 30,
+          "y": 47,
+          "ax": 26.5,
+          "ay": 59
+        }
+      ],
+      "options": [
+        {
+          "text": "Endothel",
+          "correct": true
+        },
+        {
+          "text": "Mesothel",
+          "explain": "Mesothel kleidet Körperhöhlen aus, nicht Gefäße. Beide sind einschichtige Plattenepithelien."
+        },
+        {
+          "text": "Urothel (Übergangsepithel)",
+          "explain": "Urothel ist mehrschichtig und kleidet die harnleitenden Organe aus."
+        },
+        {
+          "text": "Einschichtiges kubisches Epithel",
+          "explain": "Kubische Zellen wären so hoch wie breit, mit runden Kernen. Hier sind nur flache Kerne an der Oberfläche zu sehen."
+        },
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel",
+          "explain": "Das wäre ein hohes Epithel mit mehreren Kernreihen, z. B. in der Trachea."
+        },
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel",
+          "explain": "Das hätte viele Zelllagen, z. B. im Ösophagus."
+        }
+      ],
+      "explanation": "**Präparat:** Arterie des Meerschweinchens, Gefäßwand (JKU 24, Azan).\n\n**Woran du es erkennst:** Der helle Raum ist das Lumen eines Blutgefäßes. Die Wand ist zum Lumen hin nur von einer einzigen Lage ganz flacher Zellen bedeckt, von denen man lediglich die Kerne sieht.\n\n**Hintergrund:** **Endothel** ist die Auskleidung von Gefäßen und gehört zum einfachen (einschichtigen) Plattenepithel. Vom Endothel sind im Histobild nur die Kerne klar erkennbar.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 24"
+    },
+    {
+      "id": "ps1-art-gefaesstyp",
+      "type": "single",
+      "blind": true,
+      "question": "Um welchen Gefäßtyp handelt es sich beim markierten Gefäß?",
+      "image": "images/ps-arterie-vene-uebersicht.jpg",
+      "marks": [
+        {
+          "n": 1,
+          "x": 51.7,
+          "y": 56,
+          "ax": 51.7,
+          "ay": 49.6
+        }
+      ],
+      "options": [
+        {
+          "text": "Arterie",
+          "correct": true
+        },
+        {
+          "text": "Vene",
+          "explain": "Die Lösung im Skript ordnet die gewellte innere elastische Schicht (Elastica interna) dieses Gefäßes einer Arterie zu."
+        },
+        {
+          "text": "Lymphgefäß",
+          "explain": "Lymphgefäße haben eine sehr dünne Wand."
+        },
+        {
+          "text": "Kapillare",
+          "explain": "Kapillaren bestehen nur aus Endothel und Basallamina und sind viel kleiner."
+        }
+      ],
+      "explanation": "**Präparat:** Arterie und Vene des Meerschweinchens (JKU 24, Azan), Übersicht.\n\n**Woran du es erkennst:** Das markierte Gefäß hat eine dicke, kompakte Wand. In der Vergrößerung dieser Stelle sieht man unter dem Endothel eine kräftige, gewellte **Elastica interna**.\n\n**Hintergrund:** Die Übungslösung bezeichnet das Gefäß als Arterie und die markierte Schicht als ihre innere elastische Schicht (Elastica interna). Sie liegt direkt unter dem Endothel.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 24"
+    },
+    {
+      "id": "ps1-art-endothel-lm",
+      "type": "single",
+      "question": "Was ist vom Endothel im lichtmikroskopischen Präparat einer Arterie klar erkennbar?",
+      "image": "images/ps-arterie-wand.jpg",
+      "blind": true,
+      "options": [
+        {
+          "text": "Nur die Kerne der Endothelzellen",
+          "correct": true
+        },
+        {
+          "text": "Kerne und Zytoplasma gleichermaßen",
+          "explain": "Das Zytoplasma der Endothelzellen ist so dünn ausgezogen, dass es im Histobild nicht sichtbar ist."
+        },
+        {
+          "text": "Die Zellgrenzen zwischen den Endothelzellen",
+          "explain": "Zellgrenzen des Endothels sieht man erst im Elektronenmikroskop."
+        },
+        {
+          "text": "Die Basallamina",
+          "explain": "Die Basallamina ist im Lichtmikroskop nicht sichtbar."
+        }
+      ],
+      "explanation": "Vom Endothel sind im Histobild **nur die Kerne** klar erkennbar, das Zytoplasma nicht. Unter dem Endothel liegt die Elastica interna.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 24"
+    },
+    {
+      "id": "ps1-art-elastica-faerbung",
+      "type": "single",
+      "question": "Mit welcher Spezialfärbung wird die Elastica interna einer Arterie als elastische Schicht deutlich?",
+      "options": [
+        {
+          "text": "Elastika-Färbung mit Resorcinfuchsin",
+          "correct": true
+        },
+        {
+          "text": "Hämatoxylin-Eosin (HE)",
+          "explain": "HE ist eine Übersichtsfärbung, elastische Fasern heben sich darin kaum ab."
+        },
+        {
+          "text": "Toluidinblau am Semidünnschnitt"
+        },
+        {
+          "text": "Versilberung",
+          "explain": "Versilberungen stellen z. B. Nervenzellen oder retikuläre Fasern dar."
+        },
+        {
+          "text": "Thionin-Pikrinsäure",
+          "explain": "Das ist eine Knochenfärbung."
+        }
+      ],
+      "explanation": "Eine spezielle Färbung für elastische Fasern, die **Elastika-Färbung mit Resorcinfuchsin**, macht die Elastica interna als elastische Schicht deutlich.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 24"
+    },
+    {
+      "id": "ps1-kap-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-kapillare.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 25,
+          "y": 31,
+          "answer": "Nukleus einer Endothelzelle"
+        },
+        {
+          "n": 2,
+          "x": 86,
+          "y": 85,
+          "answer": "Zytoplasma einer Bindegewebszelle"
+        },
+        {
+          "n": 3,
+          "x": 92,
+          "y": 7,
+          "answer": "Kollagenfibrillen im Querschnitt"
+        },
+        {
+          "n": 4,
+          "x": 20,
+          "y": 5,
+          "answer": "Muskelzelle"
+        },
+        {
+          "n": 5,
+          "x": 21,
+          "y": 60,
+          "ax": 12.5,
+          "ay": 62,
+          "answer": "Zellgrenze zwischen Endothelzellen"
+        },
+        {
+          "n": 6,
+          "x": 35,
+          "y": 7,
+          "ax": 35.5,
+          "ay": 15.5,
+          "answer": "Basallamina"
+        },
+        {
+          "n": 7,
+          "x": 52,
+          "y": 7.5,
+          "ax": 52,
+          "ay": 13.5,
+          "answer": "Bereich mit Caveolae"
+        }
+      ],
+      "distractors": [
+        "Erythrozyt",
+        "Mikrovilli",
+        "Kollagenfibrillen im Längsschnitt"
+      ],
+      "explanation": "**Präparat:** Kapillare im Elektronenmikroskop (EM 35).\n\n**Woran du es erkennst:** Ein großes, leeres Lumen wird von einem sehr dünnen Zellsaum umschlossen. Die Wand besteht nur aus Endothel und Basallamina. An einer Stelle wölbt der Zellkern die Endothelzelle vor.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Nukleus einer Endothelzelle:** Großer, länglicher Kern, der sich der Rundung des Lumens anpasst.\n**2 Zytoplasma einer Bindegewebszelle:** Zellanschnitt außerhalb der Basallamina im umgebenden Bindegewebe.\n**3 Kollagenfibrillen im Querschnitt:** Felder aus vielen gleich großen Punkten: quer getroffene Fibrillen.\n**4 Muskelzelle:** Großflächige, dichte Zellanschnitte am Bildrand.\n**5 Zellgrenze:** Stelle, an der sich zwei Endothelzellen überlappen und aneinanderstoßen.\n**6 Basallamina:** Feine, durchgehende Linie außen um das Endothel.\n**7 Caveolae:** Im Endothelsaum liegen viele kleine Bläschen, Einstülpungen der Plasmamembran. Im Skript als roter Kasten vergrößert.\n\n**Hintergrund:** Im EM lassen sich am Endothel **Zellgrenzen**, **Basallamina** und **Caveolae** zeigen, die im Lichtmikroskop nicht aufzulösen sind.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 35"
+    },
+    {
+      "id": "ps1-kap-caveolae",
+      "type": "single",
+      "blind": true,
+      "question": "Die Ausschnittsvergrößerung zeigt den Zellsaum, der ein kleines Gefäß auskleidet. Wie heißen die vielen bläschenförmigen Einstülpungen der Plasmamembran?",
+      "image": "images/ps-em-kapillare-caveolae.jpg",
+      "options": [
+        {
+          "text": "Caveolae",
+          "correct": true
+        },
+        {
+          "text": "Mikrovilli",
+          "explain": "Mikrovilli sind fingerförmige Ausstülpungen nach außen, keine Bläschen."
+        },
+        {
+          "text": "Kernporen",
+          "explain": "Kernporen liegen in der Kernhülle."
+        },
+        {
+          "text": "Desmosomen",
+          "explain": "Desmosomen sind dichte Haftplatten zwischen zwei Zellen."
+        },
+        {
+          "text": "Kinetosomen",
+          "explain": "Kinetosomen sind die Basalkörperchen von Kinozilien."
+        }
+      ],
+      "explanation": "Die kleinen, omegaförmigen Einstülpungen an der Oberfläche der Endothelzelle sind **Caveolae**. Im Skript (EM 35, Kapillare) sind sie im roten Kasten vergrößert gezeigt.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 35"
+    },
+    {
+      "id": "ps1-arl-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-arteriole.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 83,
+          "y": 41,
+          "answer": "Nukleus einer Endothelzelle"
+        },
+        {
+          "n": 2,
+          "x": 28,
+          "y": 45.5,
+          "answer": "Glatte Muskelzelle"
+        },
+        {
+          "n": 3,
+          "x": 76.5,
+          "y": 72.5,
+          "answer": "Fibrozyt"
+        },
+        {
+          "n": 4,
+          "x": 16,
+          "y": 13,
+          "answer": "Lymphgefäß"
+        }
+      ],
+      "distractors": [
+        "Erythrozyt",
+        "Perizyt",
+        "Vene",
+        "Makrophage"
+      ],
+      "explanation": "**Präparat:** Arteriole im Elektronenmikroskop (EM 36).\n\n**Woran du es erkennst:** Ein rundes Lumen, innen von flachen Endothelzellen ausgekleidet, außen von einer geschlossenen Lage glatter Muskelzellen umgeben.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Nukleus einer Endothelzelle:** Kern in der innersten Zelllage direkt am Lumen. Im Bild sind mindestens drei Endothelzellen sichtbar, zwei davon mit Nukleus.\n**2 Glatte Muskelzelle:** Liegt außen um das Endothel herum. Typisch ist der **zigarrenförmige Nukleus**.\n**3 Fibrozyt:** Zelle im Bindegewebe, das das Gefäß in der Umgebung verankert.\n**4 Lymphgefäß:** Weiter, heller Raum am oberen Bildrand mit sehr dünner Wand.\n\n**Hintergrund:** Im Skript trennt eine blaue Linie Endothel und glatte Muskulatur. Die Wand des Lymphgefäßes zeigt in der Vergrößerung ein **diskontinuierliches Endothel mit Diaphragmen**.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 36"
+    },
+    {
+      "id": "ps1-arl-muskelzelle",
+      "type": "single",
+      "blind": true,
+      "question": "An welchem Merkmal erkennst du die markierte Zelle als glatte Muskelzelle?",
+      "image": "images/ps-em-arteriole.jpg",
+      "marks": [
+        {
+          "n": 2,
+          "x": 28,
+          "y": 45.5
+        }
+      ],
+      "options": [
+        {
+          "text": "Zigarrenförmiger Nukleus, die Zelle liegt außen um das Endothel",
+          "correct": true
+        },
+        {
+          "text": "Sie grenzt direkt an das Lumen",
+          "explain": "Direkt am Lumen liegen die Endothelzellen."
+        },
+        {
+          "text": "Sie trägt Kinozilien"
+        },
+        {
+          "text": "Sie ist mehrkernig mit randständigen Kernen",
+          "explain": "Das ist ein Merkmal der Skelettmuskelfaser."
+        }
+      ],
+      "explanation": "Die glatte Muskelzelle der Arteriole umgibt das Endothel ringförmig. Die Übungslösung hebt den **zigarrenförmigen Nukleus** hervor.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 36"
+    },
+    {
+      "id": "ps1-arl-lymphendothel",
+      "type": "single",
+      "blind": true,
+      "question": "Die Vergrößerung unten links stammt aus der Wand des Gefäßes am oberen Bildrand. Welche Art von Endothel zeigen die markierten Stellen?",
+      "image": "images/ps-em-arteriole.jpg",
+      "marks": [
+        {
+          "n": "↓",
+          "x": 22.5,
+          "y": 89,
+          "ax": 22.5,
+          "ay": 95
+        }
+      ],
+      "options": [
+        {
+          "text": "Diskontinuierliches Endothel mit Diaphragmen",
+          "correct": true
+        },
+        {
+          "text": "Kontinuierliches, lückenloses Endothel",
+          "explain": "An den markierten Stellen ist die Endothelschicht unterbrochen."
+        },
+        {
+          "text": "Mehrschichtiges Endothel",
+          "explain": "Endothel ist immer einschichtig."
+        },
+        {
+          "text": "Endothel mit Bürstensaum",
+          "explain": "Einen Bürstensaum haben z. B. Enterozyten."
+        }
+      ],
+      "explanation": "Das Gefäß am oberen Bildrand ist ein **Lymphgefäß**. Die Ausschnittsvergrößerung seiner Wand zeigt ein **diskontinuierliches Endothel mit Diaphragmen** (im Skript grüne Pfeile).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 36"
+    },
+    {
+      "id": "ps1-sd-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-schilddruese-detail.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 35,
+          "y": 21.5,
+          "ax": 24.5,
+          "ay": 19,
+          "answer": "Kubische Epithelzellen"
+        },
+        {
+          "n": 2,
+          "x": 42,
+          "y": 70.5,
+          "ax": 34,
+          "ay": 68.5,
+          "answer": "Blutgefäß"
+        },
+        {
+          "n": 3,
+          "x": 27,
+          "y": 46,
+          "ax": 19,
+          "ay": 43.5,
+          "answer": "Kern einer Endothelzelle"
+        }
+      ],
+      "distractors": [
+        "Becherzelle",
+        "Fettzelle",
+        "Kollagenfaserbündel",
+        "Hochprismatische Epithelzellen"
+      ],
+      "explanation": "**Präparat:** Schilddrüse (HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Runde Hohlräume, gefüllt mit homogen rosa Material und begrenzt von **einer** Lage würfelförmiger Zellen mit runden Kernen: einschichtiges kubisches Epithel. Zwischen den Follikeln liegen Gefäße mit kräftig roten Erythrozyten.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kubische Epithelzellen:** Eine einzige Zelllage rund um den Follikel, die Zellen sind etwa so hoch wie breit, der Kern ist rund.\n**2 Blutgefäß:** Raum zwischen den Follikeln, gefüllt mit leuchtend roten Erythrozyten.\n**3 Kern einer Endothelzelle:** Flacher, dunkler Kern direkt an der Wand eines Blutgefäßes.\n\n**Hintergrund:** Die Follikel der Schilddrüse sind das Standardbeispiel für **einschichtiges kubisches (isoprismatisches) Epithel**.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Einschichtiges kubisches Epithel"
+    },
+    {
+      "id": "ps1-sd-faerbung",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Färbung ist hier genutzt worden?",
+      "image": "images/ps-schilddruese-uebersicht.jpg",
+      "options": [
+        {
+          "text": "H.E.-Färbung (Hämatoxylin-Eosin)",
+          "correct": true
+        },
+        {
+          "text": "Azan",
+          "explain": "In Azan wäre das Bindegewebe leuchtend blau."
+        },
+        {
+          "text": "Toluidinblau (Semidünnschnitt)",
+          "explain": "Semidünnschnitte in Toluidinblau sind einfarbig blau."
+        },
+        {
+          "text": "Elastika-Färbung (Resorcinfuchsin)",
+          "explain": "Hier wären elastische Fasern dunkel hervorgehoben."
+        },
+        {
+          "text": "Versilberung",
+          "explain": "Eine Versilberung ist schwarz-braun."
+        }
+      ],
+      "explanation": "Die Übungslösung nennt die **H.E.-Färbung**: Kerne blauviolett, Kolloid und Zytoplasma rosa, Erythrozyten kräftig rot.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Einschichtiges kubisches Epithel"
+    },
+    {
+      "id": "ps1-sd-epithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Epithel begrenzt die runden Hohlräume in diesem Präparat?",
+      "image": "images/ps-schilddruese-detail.jpg",
+      "options": [
+        {
+          "text": "Einschichtiges kubisches Epithel",
+          "correct": true
+        },
+        {
+          "text": "Einschichtiges hochprismatisches Epithel",
+          "explain": "Die Zellen sind hier nicht deutlich höher als breit."
+        },
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel",
+          "explain": "Es gibt nur eine Kernreihe."
+        },
+        {
+          "text": "Urothel (Übergangsepithel)",
+          "explain": "Urothel ist mehrschichtig mit großen Deckzellen."
+        },
+        {
+          "text": "Mesothel",
+          "explain": "Mesothel ist ganz flach und kleidet Körperhöhlen aus."
+        },
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel"
+        }
+      ],
+      "explanation": "**Präparat:** Schilddrüse (HE).\n\n**Woran du es erkennst:** Um jeden Hohlraum liegt genau **eine** Lage Zellen mit runden Kernen, die etwa so hoch wie breit sind.\n\n**Hintergrund:** Einschichtiges kubisches Epithel, z. B. Follikel der Schilddrüse.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Einschichtiges kubisches Epithel"
+    },
+    {
+      "id": "ps1-fs-epithelien",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-fusssohle-epithelien.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 54.5,
+          "y": 35,
+          "ax": 42.5,
+          "ay": 37.5,
+          "answer": "Endothel"
+        },
+        {
+          "n": 2,
+          "x": 66,
+          "y": 55,
+          "answer": "Drüsen (Schweißdrüsen)"
+        },
+        {
+          "n": 3,
+          "x": 18,
+          "y": 65,
+          "answer": "Verhorntes Plattenepithel der Epidermis"
+        },
+        {
+          "n": 4,
+          "x": 37,
+          "y": 58,
+          "ax": 30.3,
+          "ay": 58,
+          "answer": "Lage der Basalmembran"
+        }
+      ],
+      "distractors": [
+        "Talgdrüse",
+        "Univakuoläre Adipozyten",
+        "Unverhorntes Plattenepithel",
+        "Nervenfaserbündel"
+      ],
+      "explanation": "**Präparat:** Fußsohle der Ratte (MAN SD 13, Semidünnschnitt, Toluidinblau).\n\n**Woran du es erkennst:** Links ein sehr dickes, dunkel gefärbtes Epithel mit vielen Lagen, rechts helleres Bindegewebe mit einem Knäuel quer und schräg getroffener Gänge mit engem Lumen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Endothel:** Kleidet die hellen, leeren Gefäßanschnitte im Bindegewebe aus.\n**2 Drüsen (Schweißdrüsen):** Knäuel aus runden und länglichen Anschnitten mit Lumen in der Mitte.\n**3 Verhorntes Plattenepithel der Epidermis:** Dickes, vielschichtiges, dunkles Epithel an der Oberfläche.\n**4 Lage der Basalmembran:** Die Grenze zwischen dem dunklen Epithel und dem helleren Bindegewebe. Im Skript ist sie als grüne Linie eingezeichnet.\n\n**Hintergrund:** Die Aufgabe im Skript: alle Stellen finden, die zum **Epithel** gehören. Epithelien haben verschiedene Aufgaben und Formen: Oberflächenepithel (Epidermis), Drüsenepithel (Schweißdrüsen) und Endothel (Gefäße).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), MAN SD 13"
+    },
+    {
+      "id": "ps1-fs-was-ist-epithel",
+      "type": "multiple",
+      "question": "In einem Schnitt durch die Fußsohle sollst du alle Stellen aufsuchen, die zum Epithel gehören. Welche Strukturen zählen dazu?",
+      "options": [
+        {
+          "text": "Endothel der Blutgefäße",
+          "correct": true
+        },
+        {
+          "text": "Schweißdrüsen",
+          "correct": true
+        },
+        {
+          "text": "Verhorntes Plattenepithel der Epidermis",
+          "correct": true
+        },
+        {
+          "text": "Kollagenfaserbündel der Dermis",
+          "explain": "Kollagenfasern gehören zum Bindegewebe."
+        },
+        {
+          "text": "Fibrozyten",
+          "explain": "Fibrozyten sind Bindegewebszellen."
+        }
+      ],
+      "explanation": "Laut Übungslösung (MAN SD 13): **1 Endothel, 2 Drüsen (Schweißdrüsen), 3 verhorntes Plattenepithel der Epidermis**. Epithelien können Oberflächen bedecken, Drüsen bilden oder Gefäße auskleiden.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), MAN SD 13"
+    },
+    {
+      "id": "ps1-duo-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-duodenum-epithel.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 60,
+          "y": 22,
+          "ax": 55.5,
+          "ay": 27.5,
+          "answer": "Becherzelle"
+        },
+        {
+          "n": 2,
+          "x": 88,
+          "y": 31,
+          "ax": 80,
+          "ay": 31,
+          "answer": "Enterozyten (reguläre Epithelzellen)"
+        },
+        {
+          "n": 3,
+          "x": 49,
+          "y": 21,
+          "ax": 43.8,
+          "ay": 20.2,
+          "answer": "Basalmembran"
+        },
+        {
+          "n": 4,
+          "x": 62,
+          "y": 42,
+          "ax": 57.5,
+          "ay": 36,
+          "answer": "Apikale Seite des Epithels"
+        }
+      ],
+      "distractors": [
+        "Kinozilien",
+        "Basalzelle",
+        "Paneth-Zelle",
+        "Endothel"
+      ],
+      "explanation": "**Präparat:** Duodenum des Menschen (JKU 68, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Hohe, schlanke Zellen mit basal liegenden, länglichen Kernen stehen in einer Reihe. Dazwischen liegen helle, bauchige Zellen. Die schmalen hellen Spalten sind das Lumen zwischen benachbarten Zotten.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Becherzelle:** Helle, bauchige Zelle mit schaumigem Inhalt mitten im Epithel.\n**2 Enterozyten:** Die regulären hochprismatischen Epithelzellen, im Darm Enterozyten genannt.\n**3 Basalmembran:** Grenze zwischen der Basis der Epithelzellen und dem zellreichen Bindegewebe im Zotteninneren.\n**4 Apikale Seite:** Die Seite der Epithelzellen, die zum hellen Spalt (Lumen) zeigt. Achtung, das Gewebe enthält Zotten und liegt in Windungen vor.\n\n**Hintergrund:** Das Epithel ist **einschichtig hochprismatisch**. Manche Bereiche scheinen mehrere Kernreihen zu haben, weil das Präparat dick ist und tiefer liegende Kernreihen durchscheinen. Oberflächendifferenzierungen sind nur als **Saum** am Apex erkennbar: Mikrovilli lassen sich im Lichtmikroskop nicht einzeln auflösen.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 68"
+    },
+    {
+      "id": "ps1-duo-epitheltyp",
+      "type": "single",
+      "blind": true,
+      "question": "Um welche Art von hochprismatischem Epithel handelt es sich?",
+      "image": "images/ps-duodenum-epithel.jpg",
+      "options": [
+        {
+          "text": "Einschichtig",
+          "correct": true
+        },
+        {
+          "text": "Mehrschichtig",
+          "explain": "Der Eindruck mehrerer Kernreihen entsteht nur durch die Dicke des Präparats."
+        },
+        {
+          "text": "Mehrreihig",
+          "explain": "Mehrreihig ist z. B. das Epithel der Trachea. Hier scheinen tiefer liegende Kernreihen lediglich durch."
+        }
+      ],
+      "explanation": "**Einschichtiges** Epithel. Dennoch scheinen manche Bereiche mehrere Kernreihen übereinander zu haben. Grund ist die Dicke des Präparats, wodurch die nachfolgenden Kernreihen „durchscheinen“.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 68"
+    },
+    {
+      "id": "ps1-duo-kernreihen",
+      "type": "single",
+      "question": "Im einschichtigen hochprismatischen Epithel des Duodenums scheinen stellenweise mehrere Kernreihen übereinander zu liegen. Warum?",
+      "options": [
+        {
+          "text": "Das Präparat ist dick, tiefer liegende Kernreihen scheinen durch",
+          "correct": true
+        },
+        {
+          "text": "Das Epithel ist dort mehrschichtig",
+          "explain": "Das Epithel des Duodenums ist überall einschichtig."
+        },
+        {
+          "text": "Dort liegen Basalzellen unter den Enterozyten",
+          "explain": "Das wäre das Bauprinzip eines mehrreihigen Epithels wie in der Trachea."
+        },
+        {
+          "text": "Die Enterozyten sind mehrkernig"
+        }
+      ],
+      "explanation": "Grund ist die **Dicke des Präparats**: Die nachfolgenden Kernreihen „scheinen durch“. Das Epithel bleibt einschichtig.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 68"
+    },
+    {
+      "id": "ps1-duo-oberflaeche",
+      "type": "single",
+      "question": "Was erkennst du lichtmikroskopisch von den Oberflächendifferenzierungen des Duodenalepithels?",
+      "options": [
+        {
+          "text": "Nur einen Saum am Apex der Zellen",
+          "correct": true
+        },
+        {
+          "text": "Einzelne Mikrovilli",
+          "explain": "Mikrovilli sind zu klein, um im Lichtmikroskop einzeln aufgelöst zu werden."
+        },
+        {
+          "text": "Einzelne Kinozilien mit Basalkörperchen",
+          "explain": "Das Darmepithel hat keine Kinozilien."
+        },
+        {
+          "text": "Gar nichts"
+        }
+      ],
+      "explanation": "Nur als **„Saum“** auf dem Apex der Zellen. Im Lichtmikroskop sind Oberflächenvergrößerungen wie Mikrovilli oder Kinozilien nicht aufzulösen, da sie zu klein sind.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), JKU 68"
+    },
+    {
+      "id": "ps1-klausur-duodenum",
+      "type": "single",
+      "blind": true,
+      "question": "Typische Klausurfrage: Welche Aussage zu diesem Bildausschnitt trifft zu?",
+      "image": "images/ps-klausur-duodenum.jpg",
+      "options": [
+        {
+          "text": "E kennzeichnet eine intraepitheliale Drüsenzelle mit Kontakt zur Basalmembran",
+          "correct": true
+        },
+        {
+          "text": "A kennzeichnet Flimmerepithel, welches typisch für den Darm ist",
+          "explain": "Der Darm hat einen Bürstensaum aus Mikrovilli, kein Flimmerepithel."
+        },
+        {
+          "text": "B kennzeichnet den Nukleus einer Endothelzelle"
+        },
+        {
+          "text": "C kennzeichnet isoprismatische Epithelzellen",
+          "explain": "Die Enterozyten sind hochprismatisch, also höher als breit."
+        },
+        {
+          "text": "D: Der Kasten kennzeichnet mehrschichtiges Epithel",
+          "explain": "Das Epithel des Duodenums ist einschichtig."
+        }
+      ],
+      "explanation": "Richtig ist **E**: Der Pfeil zeigt auf eine **Becherzelle**, eine intraepitheliale Drüsenzelle mit Kontakt zur Basalmembran. Das Bild stammt aus dem Duodenum (HE).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Typische Klausurfragen"
+    },
+    {
+      "id": "ps1-e49-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-hochprismatisch.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 29,
+          "y": 23,
+          "answer": "Becherzelle"
+        },
+        {
+          "n": 2,
+          "x": 54,
+          "y": 6,
+          "answer": "Mikrovilli, längs geschnitten"
+        },
+        {
+          "n": 3,
+          "x": 79,
+          "y": 10,
+          "ax": 88,
+          "ay": 4,
+          "answer": "Mikrovilli, quer geschnitten"
+        },
+        {
+          "n": 4,
+          "x": 54,
+          "y": 70.5,
+          "answer": "Zellkern"
+        },
+        {
+          "n": 5,
+          "x": 72,
+          "y": 76.5,
+          "answer": "Golgi-Feld"
+        },
+        {
+          "n": 6,
+          "x": 11,
+          "y": 90,
+          "ax": 3.5,
+          "ay": 97,
+          "answer": "Basallamina"
+        }
+      ],
+      "distractors": [
+        "Kinozilien",
+        "Mitochondrium",
+        "Kinetosom",
+        "Basalzelle"
+      ],
+      "explanation": "**Präparat:** Hochprismatisches Epithel im Elektronenmikroskop (EM 49a).\n\n**Woran du es erkennst:** Oben ein dichter Rasen gleich langer, feiner Fortsätze (Bürstensaum), darunter hohe, schlanke Zellen. Die Kerne liegen im unteren Bildteil.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Becherzelle:** Zelle voller dunkler Sekretgranula. Sie erscheint „ohne“ Kern, weil dieser nicht in der Schnittebene getroffen wurde.\n**2 Mikrovilli, längs:** Parallele, fingerförmige Fortsätze am apikalen Zellpol.\n**3 Mikrovilli, quer:** Feld aus vielen kleinen Punkten: dieselben Fortsätze, quer getroffen.\n**4 Zellkern:** Große, runde bis ovale Strukturen im basalen Zellteil.\n**5 Golgi-Feld:** Stapel flacher Zisternen im Zytoplasma.\n**6 Basallamina:** Feine Linie an der Basis des Epithels, ganz unten im Bild.\n\n**Hintergrund:** Apikal ist oben (Mikrovilli), basal ist unten (Basallamina). Mindestens **7 Zellen** sind über ihre lateralen Grenzen abgrenzbar.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 49a"
+    },
+    {
+      "id": "ps1-e49-becher-kern",
+      "type": "single",
+      "question": "Im EM-Bild eines hochprismatischen Epithels erscheint die Becherzelle „ohne“ Kern. Warum?",
+      "image": "images/ps-em-hochprismatisch.jpg",
+      "blind": true,
+      "marks": [
+        {
+          "n": 1,
+          "x": 29,
+          "y": 23
+        }
+      ],
+      "options": [
+        {
+          "text": "Der Kern wurde in dieser Schnittebene nicht getroffen",
+          "correct": true
+        },
+        {
+          "text": "Becherzellen haben keinen Kern"
+        },
+        {
+          "text": "Der Kern wurde mit dem Sekret ausgestoßen",
+          "explain": "Becherzellen sezernieren merokrin, die Zelle bleibt erhalten."
+        },
+        {
+          "text": "Der Kern ist vom Sekret verdeckt"
+        }
+      ],
+      "explanation": "Die Zelle erscheint „ohne“ Kern, da dieser **nicht in dieser Schnittebene** getroffen wurde.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 49a"
+    },
+    {
+      "id": "ps1-e49-zellzahl",
+      "type": "single",
+      "blind": true,
+      "question": "Wie viele Zellen sind in diesem Bild mindestens abgrenzbar?",
+      "image": "images/ps-em-hochprismatisch.jpg",
+      "options": [
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "explanation": "Mindestens **7 Zellen** haben erkennbare laterale Grenzen und sind daher abgrenzbar (im Skript mit X markiert).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 49a"
+    },
+    {
+      "id": "ps1-e44-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-flimmerepithel.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 69,
+          "y": 15.5,
+          "answer": "Flimmerzelle"
+        },
+        {
+          "n": 2,
+          "x": 51.5,
+          "y": 38,
+          "answer": "Becherzelle mit sekretorischen Vesikeln"
+        },
+        {
+          "n": 3,
+          "x": 26.5,
+          "y": 90.5,
+          "answer": "Basalzelle"
+        },
+        {
+          "n": 4,
+          "x": 33,
+          "y": 10,
+          "ax": 26.5,
+          "ay": 14,
+          "answer": "Mitochondrien"
+        },
+        {
+          "n": 5,
+          "x": 86,
+          "y": 79,
+          "ax": 91.5,
+          "ay": 84.5,
+          "answer": "Raues ER"
+        },
+        {
+          "n": 6,
+          "x": 45,
+          "y": 57.5,
+          "answer": "Nukleus"
+        },
+        {
+          "n": 7,
+          "x": 56,
+          "y": 5,
+          "ax": 44.5,
+          "ay": 9.5,
+          "answer": "Kinozilien und Kinetosomen (Querschnitte)"
+        }
+      ],
+      "distractors": [
+        "Mikrovilli (Bürstensaum)",
+        "Golgi-Feld",
+        "Enterozyt"
+      ],
+      "explanation": "**Präparat:** Flimmerepithel der Trachea im Elektronenmikroskop (EM 44a).\n\n**Woran du es erkennst:** Am oberen Rand liegen Querschnitte durch Kinozilien und direkt darunter die Kinetosomen. Die Zellen sind unterschiedlich gebaut und reichen nicht alle bis zur Oberfläche.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Flimmerzelle:** Trägt am apikalen Pol Kinozilien.\n**2 Becherzelle:** Apikales Zytoplasma dicht gefüllt mit dunklen sekretorischen Vesikeln.\n**3 Basalzelle:** Kubische Form, eher runder Kern, Kontakt zur Basallamina, erreicht die Oberfläche nicht.\n**4 Mitochondrien:** Kleine, dunkle, ovale Organellen im apikalen Zytoplasma der Flimmerzellen.\n**5 Raues ER:** Feld dicht gepackter Membranen (im Skript blau umrandet).\n**6 Nukleus:** Großer, heller, ovaler Anschnitt mit Kernhülle.\n**7 Kinozilien und Kinetosomen:** Reihe runder Anschnitte direkt am und im apikalen Zellpol.\n\n**Hintergrund:** Flimmerepithel hat **Kinozilien**, der Bürstensaum des Duodenums dagegen **Mikrovilli**. So grenzt man die beiden ab.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 44a"
+    },
+    {
+      "id": "ps1-e44-zelltypen",
+      "type": "matching",
+      "question": "Im Flimmerepithel der Trachea lassen sich drei Zelltypen eindeutig unterscheiden. Ordne jedem sein Erkennungsmerkmal zu.",
+      "pairs": [
+        {
+          "left": "Becherzelle",
+          "right": "Apikales Zytoplasma mit Sekret"
+        },
+        {
+          "left": "Basalzelle",
+          "right": "Kubische Form, eher runder Kern, Kontakt zur Basallamina"
+        },
+        {
+          "left": "Flimmerzelle",
+          "right": "Kinozilien am apikalen Pol"
+        }
+      ],
+      "distractors": [
+        "Bürstensaum aus Mikrovilli",
+        "Mehrere randständige Kerne"
+      ],
+      "explanation": "Becherzellen: apikales Zytoplasma mit Sekret. Basalzelle: kubische Form, eher runder Kern, Kontakt zur Basallamina. Flimmerzellen: Kinozilien am apikalen Pol.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 44a"
+    },
+    {
+      "id": "ps1-e44-flimmer-vs-buerste",
+      "type": "single",
+      "question": "Wie grenzt du das Flimmerepithel der Trachea gegen den Bürstensaum des Duodenums ab?",
+      "options": [
+        {
+          "text": "Flimmerepithel trägt Kinozilien, der Bürstensaum besteht aus Mikrovilli",
+          "correct": true
+        },
+        {
+          "text": "Flimmerepithel trägt Mikrovilli, der Bürstensaum Kinozilien",
+          "explain": "Genau umgekehrt."
+        },
+        {
+          "text": "Beide tragen Kinozilien, im Duodenum sind sie nur kürzer"
+        },
+        {
+          "text": "Flimmerepithel trägt Stereozilien",
+          "explain": "Stereozilien sind besonders große Mikrovilli, z. B. im Innenohr."
+        }
+      ],
+      "explanation": "**Flimmerepithel: Kinozilien. Bürstensaum: Mikrovilli.** Im EM erkennt man das Flimmerepithel an den Querschnitten durch Kinozilien und Kinetosomen.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 44a"
+    },
+    {
+      "id": "ps1-e44b-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-flimmerepithel-detail.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 44,
+          "y": 20,
+          "ax": 39.5,
+          "ay": 15,
+          "answer": "Kinozilie, quer geschnitten"
+        },
+        {
+          "n": 2,
+          "x": 85,
+          "y": 20,
+          "ax": 78.5,
+          "ay": 20,
+          "answer": "Kinozilie, längs geschnitten"
+        },
+        {
+          "n": 3,
+          "x": 58,
+          "y": 26,
+          "ax": 53,
+          "ay": 26,
+          "answer": "Kinetosom (Basalkörperchen)"
+        },
+        {
+          "n": 4,
+          "x": 8,
+          "y": 9,
+          "ax": 14.5,
+          "ay": 8.2,
+          "answer": "Mikrovilli, quer geschnitten"
+        },
+        {
+          "n": 5,
+          "x": 60,
+          "y": 90,
+          "ax": 60,
+          "ay": 84.5,
+          "answer": "Mikrovilli, längs geschnitten"
+        }
+      ],
+      "distractors": [
+        "Stereozilien",
+        "Zentriol in der Zellmitte",
+        "Caveolae"
+      ],
+      "explanation": "**Präparat:** Flimmerepithel im Elektronenmikroskop, Detail des apikalen Zellpols (EM 44b).\n\n**Woran du es erkennst:** Außerhalb der Zelle liegen große runde Anschnitte mit regelmäßigem Innenmuster neben viel kleineren, strukturlosen Anschnitten. Im Zytoplasma direkt unter der Oberfläche liegen dichte, runde Körperchen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kinozilie, quer:** Großer runder Anschnitt mit dem **9×2+2**-Muster der Mikrotubuli.\n**2 Kinozilie, längs:** Langer Schaft mit längs verlaufenden Mikrotubuli, der in die Zelle hineinreicht.\n**3 Kinetosom:** Dichtes Körperchen im apikalen Zellpol, aus dem die Kinozilie entspringt (9×3+0-Muster).\n**4 Mikrovilli, quer:** Viel kleinere runde Anschnitte ohne Mikrotubuli-Muster zwischen den Kinozilien.\n**5 Mikrovilli, längs:** Kurze, dünne Fortsätze an der Zelloberfläche zwischen den Kinozilien.\n\n**Hintergrund:** **Mikrovilli:** Aktinfilamente, reine Oberflächenvergrößerung, keine Eigenbeweglichkeit. **Kinozilien:** Mikrotubuli, eigenbeweglich. **Stereozilien:** Aktinfilamente, besonders groß, z. B. im Innenohr.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 44b"
+    },
+    {
+      "id": "ps1-e44b-aufbau",
+      "type": "matching",
+      "question": "Woraus bestehen diese Oberflächendifferenzierungen?",
+      "pairs": [
+        {
+          "left": "Mikrovilli",
+          "right": "Aktinfilamente, reine Oberflächenvergrößerung, nicht eigenbeweglich"
+        },
+        {
+          "left": "Kinozilien",
+          "right": "Mikrotubuli (9×2+2), eigenbeweglich"
+        },
+        {
+          "left": "Stereozilien",
+          "right": "Aktinfilamente, besonders groß, z. B. im Innenohr"
+        },
+        {
+          "left": "Kinetosom",
+          "right": "Mikrotubuli-Tripletts (9×3+0), im apikalen Zellpol"
+        }
+      ],
+      "explanation": "Mikrovilli: Aktinfilamente, reine Oberflächenvergrößerungen, keine Eigenbeweglichkeit. Kinozilien: Mikrotubuli, Eigenbeweglichkeit. Stereozilien: Aktinfilamente (besonders groß), Vorkommen z. B. im Innenohr. Das Kinetosom (Basalkörperchen) zeigt das 9×3+0-Muster.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 44b"
+    },
+    {
+      "id": "ps1-sp-strukturen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-speicheldruese-gang.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 57,
+          "y": 19,
+          "ax": 47.5,
+          "ay": 22,
+          "answer": "Kern einer Endothelzelle (Kapillare)"
+        },
+        {
+          "n": 2,
+          "x": 59,
+          "y": 39.5,
+          "ax": 49.5,
+          "ay": 42,
+          "answer": "Erythrozyt"
+        },
+        {
+          "n": 3,
+          "x": 18,
+          "y": 75,
+          "answer": "Epithel des Ausführgangs (2–3 Schichten)"
+        },
+        {
+          "n": 4,
+          "x": 42,
+          "y": 72,
+          "answer": "Lumen des Ausführgangs"
+        }
+      ],
+      "distractors": [
+        "Becherzelle",
+        "Kern eines Fibrozyten",
+        "Seröser Azinus"
+      ],
+      "explanation": "**Präparat:** Ausführgang einer Speicheldrüse, starke Vergrößerung.\n\n**Woran du es erkennst:** Ein gewundener Gang mit hellem Lumen, dessen Wand aus mehreren Lagen rundkerniger Zellen besteht. Außen liegen sehr dünne Zellen mit flachen Kernen an.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kern einer Endothelzelle:** Schmaler, dunkler Kern in der Wand einer Kapillare direkt neben dem Gang.\n**2 Erythrozyt:** Kernloser, dunkler Anschnitt im Lumen der Kapillare. Achtung, kein Zellkern!\n**3 Epithel des Ausführgangs:** Kubische Epithelzellen in **2–3 Schichten** übereinander.\n**4 Lumen:** Der helle Raum, den das Epithel umschließt.\n\n**Hintergrund:** Große Ausführgänge von Speicheldrüsen sind das Beispiel im Skript für **mehrschichtiges prismatisches Epithel**.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Mehrschichtiges prismatisches Epithel"
+    },
+    {
+      "id": "ps1-sp-schichten",
+      "type": "single",
+      "blind": true,
+      "question": "Welches Epithel kleidet die großen, hell umrandeten Gänge in der Bildmitte aus?",
+      "image": "images/ps-speicheldruese-uebersicht.jpg",
+      "options": [
+        {
+          "text": "Mehrschichtiges prismatisches Epithel (2–3 Schichten kubischer Zellen)",
+          "correct": true
+        },
+        {
+          "text": "Einschichtiges Plattenepithel",
+          "explain": "Die Gangwand ist deutlich mehrlagig."
+        },
+        {
+          "text": "Mehrschichtiges verhorntes Plattenepithel",
+          "explain": "Eine Hornschicht fehlt."
+        },
+        {
+          "text": "Urothel",
+          "explain": "Urothel kommt nur in den harnleitenden Organen vor."
+        },
+        {
+          "text": "Mehrreihiges Flimmerepithel",
+          "explain": "Es gibt keine Kinozilien und echte Schichten statt Reihen."
+        }
+      ],
+      "explanation": "**Präparat:** Speicheldrüse, Übersicht mit Ausführgängen.\n\n**Woran du es erkennst:** Dicht gepackte Drüsenläppchen, getrennt durch helle Bindegewebsstraßen. Darin liegen die großen Ausführgänge mit weitem Lumen und dicker Wand.\n\n**Hintergrund:** Der Ausführgang einer Speicheldrüse hat ein **mehrschichtiges prismatisches Epithel**: kubische Epithelzellen in 2–3 Schichten.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Mehrschichtiges prismatisches Epithel"
+    },
+    {
+      "id": "ps1-pl-schichten",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Schichten und Strukturen zu.",
+      "image": "images/ps-plattenepithel-unverhornt.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 84,
+          "y": 13,
+          "answer": "Superfizialschicht"
+        },
+        {
+          "n": 2,
+          "x": 55,
+          "y": 42,
+          "answer": "Intermediärschicht"
+        },
+        {
+          "n": 3,
+          "x": 37,
+          "y": 85,
+          "answer": "Basalzellschicht"
+        },
+        {
+          "n": 4,
+          "x": 46,
+          "y": 20,
+          "ax": 46,
+          "ay": 13.5,
+          "answer": "Zellkern in der obersten Schicht"
+        }
+      ],
+      "distractors": [
+        "Hornschicht (Stratum corneum)",
+        "Lamina propria",
+        "Becherzelle"
+      ],
+      "explanation": "**Präparat:** Mehrschichtiges unverhorntes Plattenepithel, starke Vergrößerung.\n\n**Woran du es erkennst:** Viele Zelllagen übereinander. Unten stehen die Zellen dicht und hoch, nach oben werden sie immer flacher. **Bis in die oberste Lage sind Zellkerne vorhanden.**\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Superfizialschicht:** Oberste Lage aus ganz flachen Zellen, die noch Kerne enthalten.\n**2 Intermediärschicht:** Breite mittlere Zone mit größeren, nach oben flacher werdenden Zellen.\n**3 Basalzellschicht:** Unterste, dicht gepackte Lage mit eng stehenden Kernen, sie folgt der gewellten Grenze zum Bindegewebe.\n**4 Zellkern in der obersten Schicht:** Flacher, dunkler Kern in der Superfizialschicht: der Beweis, dass das Epithel unverhornt ist.\n\n**Hintergrund:** Das unverhornte Plattenepithel trägt **Zellkerne bis in die oberste Schicht** und enthält keine Hornhaut. Es kommt z. B. im Ösophagus und in der Mundhöhle vor.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Mehrschichtiges unverhorntes Plattenepithel"
+    },
+    {
+      "id": "ps1-pl-reihenfolge",
+      "type": "order",
+      "question": "Ordne die drei Schichten des mehrschichtigen unverhornten Plattenepithels von basal nach apikal.",
+      "items": [
+        "Basalzellschicht",
+        "Intermediärschicht",
+        "Superfizialschicht"
+      ],
+      "explanation": "Von unten nach oben: **Basalzellschicht, Intermediärschicht, Superfizialschicht**.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Mehrschichtiges unverhorntes Plattenepithel"
+    },
+    {
+      "id": "ps1-pl-unterschied",
+      "type": "single",
+      "question": "Wie unterscheidet sich unverhorntes von verhorntem Plattenepithel?",
+      "options": [
+        {
+          "text": "Unverhorntes trägt Zellkerne bis in die oberste Schicht und hat keine Hornhaut",
+          "correct": true
+        },
+        {
+          "text": "Unverhorntes ist einschichtig, verhorntes mehrschichtig",
+          "explain": "Beide sind mehrschichtig."
+        },
+        {
+          "text": "Unverhorntes hat keine Basalzellschicht",
+          "explain": "Beide erneuern sich aus der Basalzellschicht."
+        },
+        {
+          "text": "Im unverhornten ist die oberste Zellschicht tot und kernlos",
+          "explain": "Das trifft auf das verhornte Epithel zu."
+        }
+      ],
+      "explanation": "Das unverhornte Plattenepithel trägt **Zellkerne bis in die oberste Schicht** und enthält **keine Hornhaut**.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Mehrschichtiges unverhorntes Plattenepithel"
+    },
+    {
+      "id": "ps1-erk-urothel",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Art von Epithel liegt hier vor?",
+      "image": "images/ps-erkennen-urothel.jpg",
+      "options": [
+        {
+          "text": "Urothel (Übergangsepithel, mehrschichtig)",
+          "correct": true
+        },
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel",
+          "explain": "Dort werden die Zellen zur Oberfläche hin ganz flach. Hier sind die obersten Zellen groß und rundlich."
+        },
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel",
+          "explain": "Dort erreichen alle Zellen die Basalmembran, und die Oberfläche trägt Kinozilien."
+        },
+        {
+          "text": "Einschichtiges kubisches Epithel",
+          "explain": "Hier liegen viele Zelllagen übereinander."
+        },
+        {
+          "text": "Mehrschichtiges verhorntes Plattenepithel",
+          "explain": "Eine kernlose Hornschicht fehlt."
+        },
+        {
+          "text": "Einschichtiges hochprismatisches Epithel",
+          "explain": "Hier liegen viele Kernlagen übereinander."
+        }
+      ],
+      "explanation": "**Präparat:** Urothel, starke Vergrößerung.\n\n**Woran du es erkennst:** Mehrere Zelllagen, aber keine Abflachung nach oben: An der Oberfläche liegen große, rundliche Deckzellen statt platter Zellen. Es gibt weder Hornschicht noch Kinozilien.\n\n**Hintergrund:** Urothel (Übergangsepithel, mehrschichtig). Vorkommen: harnleitende Organe.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Verschiedene Präparate"
+    },
+    {
+      "id": "ps1-erk-kubisch",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Art von Epithel begrenzt die Hohlräume?",
+      "image": "images/ps-erkennen-kubisch.jpg",
+      "options": [
+        {
+          "text": "Einschichtiges kubisches Epithel",
+          "correct": true
+        },
+        {
+          "text": "Einschichtiges Plattenepithel (Mesothel)",
+          "explain": "Mesothel wäre viel flacher, mit weit auseinander liegenden, platten Kernen."
+        },
+        {
+          "text": "Einschichtiges hochprismatisches Epithel",
+          "explain": "Die Zellen sind nicht deutlich höher als breit."
+        },
+        {
+          "text": "Urothel (Übergangsepithel)",
+          "explain": "Urothel ist mehrschichtig."
+        },
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel",
+          "explain": "Es gibt nur eine Kernreihe."
+        },
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel"
+        }
+      ],
+      "explanation": "**Präparat:** Schilddrüsenfollikel (HE).\n\n**Woran du es erkennst:** Jeder Hohlraum ist von genau einer Lage Zellen mit runden, dicht stehenden Kernen umgeben. Die Zellen sind etwa so hoch wie breit.\n\n**Hintergrund:** Einschichtiges kubisches Epithel. Vorkommen: z. B. Follikel der Schilddrüse.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Verschiedene Präparate"
+    },
+    {
+      "id": "ps1-erk-hochprismatisch",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Art von Epithel liegt hier vor?",
+      "image": "images/ps-duodenum-epithel.jpg",
+      "options": [
+        {
+          "text": "Einschichtiges hochprismatisches Epithel",
+          "correct": true
+        },
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel",
+          "explain": "Typisch für die Trachea, mit Kinozilien. Hier ist das Epithel einschichtig."
+        },
+        {
+          "text": "Einschichtiges kubisches Epithel",
+          "explain": "Die Zellen sind deutlich höher als breit."
+        },
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel"
+        },
+        {
+          "text": "Urothel (Übergangsepithel)"
+        },
+        {
+          "text": "Mesothel"
+        }
+      ],
+      "explanation": "**Präparat:** Duodenum (HE).\n\n**Woran du es erkennst:** Hohe, schlanke Zellen in einer Reihe, die länglichen Kerne liegen basal. Dazwischen helle Becherzellen. Scheinbar zusätzliche Kernreihen entstehen nur durch die Schnittdicke.\n\n**Hintergrund:** Einschichtiges hochprismatisches Epithel. Vorkommen: z. B. Magen-Darm-Trakt.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Verschiedene Präparate"
+    },
+    {
+      "id": "ps1-erk-plattenepithel",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Art von Epithel liegt hier vor?",
+      "image": "images/ps-plattenepithel-unverhornt.jpg",
+      "options": [
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel",
+          "correct": true
+        },
+        {
+          "text": "Mehrschichtiges verhorntes Plattenepithel",
+          "explain": "Dann wäre die oberste Schicht kernlos (Hornhaut). Hier reichen die Kerne bis ganz nach oben."
+        },
+        {
+          "text": "Urothel (Übergangsepithel)",
+          "explain": "Urothel hat an der Oberfläche große, rundliche Deckzellen statt flacher Zellen."
+        },
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel"
+        },
+        {
+          "text": "Einschichtiges hochprismatisches Epithel"
+        },
+        {
+          "text": "Einschichtiges kubisches Epithel"
+        }
+      ],
+      "explanation": "**Präparat:** Mehrschichtiges unverhorntes Plattenepithel.\n\n**Woran du es erkennst:** Viele Zelllagen, die nach oben immer flacher werden, und Zellkerne bis in die oberste Schicht.\n\n**Hintergrund:** Mehrschichtiges unverhorntes Plattenepithel. Vorkommen: z. B. Ösophagus und Mundhöhle.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Verschiedene Präparate"
+    },
+    {
+      "id": "ps1-erk-mehrreihig",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Art von Epithel liegt hier vor?",
+      "image": "images/ps-erkennen-mehrreihig.jpg",
+      "options": [
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel",
+          "correct": true
+        },
+        {
+          "text": "Einschichtiges hochprismatisches Epithel",
+          "explain": "Dort liegen die Kerne in einer Reihe auf gleicher Höhe."
+        },
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel",
+          "explain": "Dort werden die Zellen nach oben flach."
+        },
+        {
+          "text": "Urothel (Übergangsepithel)"
+        },
+        {
+          "text": "Einschichtiges kubisches Epithel"
+        },
+        {
+          "text": "Mesothel"
+        }
+      ],
+      "explanation": "**Präparat:** Trachea, starke Vergrößerung.\n\n**Woran du es erkennst:** Ein hohes Epithel, dessen Kerne in mehreren Höhen liegen, obwohl es nur eine Zellschicht ist. Dazwischen einzelne helle, bauchige Zellen.\n\n**Hintergrund:** Mehrreihiges hochprismatisches Epithel. Vorkommen: z. B. Trachea.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Verschiedene Präparate"
+    },
+    {
+      "id": "ps1-erk-mesothel",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Art von Epithel ist markiert?",
+      "image": "images/ps-erkennen-mesothel.jpg",
+      "options": [
+        {
+          "text": "Mesothel (einschichtiges Plattenepithel)",
+          "correct": true
+        },
+        {
+          "text": "Endothel",
+          "explain": "Endothel ist ebenfalls ein einschichtiges Plattenepithel, kleidet aber Gefäße aus. Hier grenzt die Zelllage an eine große Körperhöhle."
+        },
+        {
+          "text": "Einschichtiges kubisches Epithel",
+          "explain": "Die Zellen sind ganz flach, nicht würfelförmig."
+        },
+        {
+          "text": "Urothel (Übergangsepithel)"
+        },
+        {
+          "text": "Mehrschichtiges unverhorntes Plattenepithel"
+        },
+        {
+          "text": "Mehrreihiges hochprismatisches Epithel"
+        }
+      ],
+      "explanation": "**Präparat:** Mesothel, starke Vergrößerung.\n\n**Woran du es erkennst:** Eine einzige, hauchdünne Zelllage mit flachen Kernen begrenzt einen großen, freien Raum. Darunter liegen leere Fettzellen.\n\n**Hintergrund:** Mesothel (einschichtiges Plattenepithel). Vorkommen: z. B. Auskleidung der Körperhöhlen.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Verschiedene Präparate",
+      "marks": [
+        {
+          "n": 1,
+          "x": 58,
+          "y": 45,
+          "ax": 63.2,
+          "ay": 58.2
+        }
+      ]
+    },
+    {
+      "id": "ps1-erk-vorkommen",
+      "type": "matching",
+      "question": "Ordne jedem Epitheltyp sein Vorkommen zu.",
+      "pairs": [
+        {
+          "left": "Urothel",
+          "right": "Harnleitende Organe"
+        },
+        {
+          "left": "Einschichtiges kubisches Epithel",
+          "right": "Follikel der Schilddrüse"
+        },
+        {
+          "left": "Einschichtiges hochprismatisches Epithel",
+          "right": "Magen-Darm-Trakt"
+        },
+        {
+          "left": "Mehrschichtiges unverhorntes Plattenepithel",
+          "right": "Ösophagus und Mundhöhle"
+        },
+        {
+          "left": "Mehrreihiges hochprismatisches Epithel",
+          "right": "Trachea"
+        },
+        {
+          "left": "Mesothel",
+          "right": "Auskleidung der Körperhöhlen"
+        }
+      ],
+      "distractors": [
+        "Auskleidung der Blutgefäße"
+      ],
+      "explanation": "So sind die Präparate in der Übung beschriftet. Die Auskleidung der Gefäße wäre Endothel.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Verschiedene Präparate"
+    },
+    {
+      "id": "ps1-ue-meso-endo",
+      "type": "single",
+      "question": "Was unterscheidet Mesothel und Endothel, und zu welcher Epithelart gehören sie?",
+      "options": [
+        {
+          "text": "Endothel kleidet Gefäße aus, Mesothel Körperhöhlen; beide sind einfaches Plattenepithel",
+          "correct": true
+        },
+        {
+          "text": "Endothel kleidet Körperhöhlen aus, Mesothel Gefäße; beide sind einfaches Plattenepithel",
+          "explain": "Genau umgekehrt."
+        },
+        {
+          "text": "Endothel ist einschichtig, Mesothel mehrschichtig",
+          "explain": "Beide sind einschichtig."
+        },
+        {
+          "text": "Beide sind einschichtiges kubisches Epithel",
+          "explain": "Beide sind platt."
+        }
+      ],
+      "explanation": "**Endothel** = Auskleidung von Gefäßen. **Mesothel** = Auskleidung von Körperhöhlen. Beide: einfaches Plattenepithel.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-basallamina",
+      "type": "multiple",
+      "question": "Welche Aussagen zu Basallamina und Basalmembran treffen zu?",
+      "options": [
+        {
+          "text": "Die Basallamina besteht aus Lamina rara und Lamina densa",
+          "correct": true
+        },
+        {
+          "text": "Die Lamina densa enthält Kollagen IV",
+          "correct": true
+        },
+        {
+          "text": "Die Basalmembran besteht aus Basallamina und Lamina fibroreticularis",
+          "correct": true
+        },
+        {
+          "text": "Die Basalmembran ist im Lichtmikroskop sichtbar",
+          "correct": true
+        },
+        {
+          "text": "Die Basallamina ist im Lichtmikroskop sichtbar",
+          "explain": "Die Basallamina allein ist im Lichtmikroskop nicht sichtbar."
+        },
+        {
+          "text": "Die Lamina fibroreticularis wird von den Epithelzellen gebildet",
+          "explain": "Sie gehört zum darunterliegenden Bindegewebe."
+        }
+      ],
+      "explanation": "**Basallamina:** Lamina rara und Lamina densa, letztere aus Kollagen IV; wird z. B. von Epithelzellen produziert, im Lichtmikroskop nicht sichtbar. **Basalmembran:** Basallamina plus Lamina fibroreticularis des darunterliegenden Bindegewebes, im Lichtmikroskop sichtbar.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-alle-bm",
+      "type": "single",
+      "question": "Haben alle Epithelien eine Basalmembran?",
+      "options": [
+        {
+          "text": "Ja",
+          "correct": true
+        },
+        {
+          "text": "Nein, nur einschichtige Epithelien"
+        },
+        {
+          "text": "Nein, Endothel und Mesothel haben keine"
+        },
+        {
+          "text": "Nein, nur Epithelien mit Basalzellen"
+        }
+      ],
+      "explanation": "**Ja**, alle Epithelien haben eine Basalmembran.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-iso-hoch",
+      "type": "single",
+      "question": "Was ist der Unterschied zwischen isoprismatischen und hochprismatischen Epithelzellen?",
+      "options": [
+        {
+          "text": "Isoprismatisch: so hoch wie breit. Hochprismatisch: höher als breit",
+          "correct": true
+        },
+        {
+          "text": "Isoprismatisch: höher als breit. Hochprismatisch: so hoch wie breit",
+          "explain": "Genau umgekehrt."
+        },
+        {
+          "text": "Isoprismatisch: einschichtig. Hochprismatisch: mehrschichtig",
+          "explain": "Die Begriffe beschreiben die Zellform, nicht die Schichtung."
+        },
+        {
+          "text": "Isoprismatisch: mit Kinozilien. Hochprismatisch: mit Mikrovilli"
+        }
+      ],
+      "explanation": "**Isoprismatisch** (kubisch): alle Zellen so hoch, wie sie breit sind. **Hochprismatisch:** alle Zellen höher als breit.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-mehrreihig",
+      "type": "single",
+      "question": "Richtig oder falsch: Im mehrreihigen Epithel haben nicht alle Zellen Kontakt zur Basalmembran.",
+      "options": [
+        {
+          "text": "Falsch",
+          "correct": true
+        },
+        {
+          "text": "Richtig",
+          "explain": "Im mehrreihigen Epithel sitzen alle Zellen der Basalmembran auf, aber nicht alle erreichen die Oberfläche."
+        }
+      ],
+      "explanation": "**Falsch.** Im mehrreihigen Epithel haben alle Zellen Kontakt zur Basalmembran. Nicht alle erreichen jedoch die Oberfläche, deshalb liegen die Kerne in mehreren Reihen.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-kinetosom",
+      "type": "multiple",
+      "question": "Welche Aussagen zum Kinetosom (Basalkörperchen) treffen zu?",
+      "options": [
+        {
+          "text": "Es verankert die Zilie intrazellulär",
+          "correct": true
+        },
+        {
+          "text": "Es dient als Mikrotubuli-organisierendes Zentrum (MTOC) dem Wachstum der Zilie",
+          "correct": true
+        },
+        {
+          "text": "Es ist ein modifiziertes Zentriol",
+          "correct": true
+        },
+        {
+          "text": "Es besteht aus 27 Mikrotubuli in Tripletts (9×3)",
+          "correct": true
+        },
+        {
+          "text": "Es zeigt wie die Zilie das Muster 9×2+2",
+          "explain": "Das ist das Muster der Zilie selbst."
+        },
+        {
+          "text": "Es besteht aus Aktinfilamenten"
+        }
+      ],
+      "explanation": "Das Kinetosom dient der intrazellulären Verankerung und als MTOC dem Wachstum der Zilien. Es handelt sich um Zentriolen, die durch andere Proteine modifiziert sind, mit zylindrischer Grundform. Sie bestehen aus **27 Mikrotubuli in Tripletts (9×3)** und unterscheiden sich dadurch von den Zilien (9×2+2).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-stereozilien",
+      "type": "single",
+      "question": "Richtig oder falsch: Stereozilien sind die spezialisierten Mikrovilli im Innenohr.",
+      "options": [
+        {
+          "text": "Richtig",
+          "correct": true
+        },
+        {
+          "text": "Falsch, es sind spezialisierte Kinozilien",
+          "explain": "Stereozilien enthalten Aktin, keine Mikrotubuli."
+        }
+      ],
+      "explanation": "**Richtig.** Man bezeichnet sie auch als Stereovilli, da sie aus Mikrovilli (Aktin), nicht aus Mikrotubuli aufgebaut sind.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-kino-mikro",
+      "type": "multiple",
+      "question": "Welche Unterschiede zwischen Kinozilien und Mikrovilli treffen zu?",
+      "options": [
+        {
+          "text": "Kinozilien enthalten Mikrotubuli",
+          "correct": true
+        },
+        {
+          "text": "Kinozilien sind eigenbeweglich",
+          "correct": true
+        },
+        {
+          "text": "Mikrovilli enthalten Aktin",
+          "correct": true
+        },
+        {
+          "text": "Mikrovilli sind nicht eigenbeweglich",
+          "correct": true
+        },
+        {
+          "text": "Mikrovilli sind über ein Kinetosom verankert",
+          "explain": "Ein Kinetosom haben nur Kinozilien."
+        }
+      ],
+      "explanation": "**Kinozilien:** Mikrotubuli, eigenbeweglich. **Mikrovilli:** Aktin, nicht eigenbeweglich.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-urothel-schichtung",
+      "type": "single",
+      "question": "Was trifft zu: Urothel ist …",
+      "options": [
+        {
+          "text": "Mehrschichtig",
+          "correct": true
+        },
+        {
+          "text": "Mehrreihig"
+        },
+        {
+          "text": "Beides"
+        },
+        {
+          "text": "Einschichtig"
+        }
+      ],
+      "explanation": "Urothel ist **mehrschichtig**.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-urothel-merkmale",
+      "type": "multiple",
+      "question": "Wodurch zeichnet sich Urothel besonders aus?",
+      "options": [
+        {
+          "text": "Apikale Zellschicht aus Deckzellen, die oft mehrkernig sind",
+          "correct": true
+        },
+        {
+          "text": "Plattenförmige Areale der apikalen Plasmamembran mit verdickter äußerer Lamelle",
+          "correct": true
+        },
+        {
+          "text": "Integrale Membranproteine (Uroplakin) in der apikalen Membran",
+          "correct": true
+        },
+        {
+          "text": "Kinozilien auf den Deckzellen"
+        },
+        {
+          "text": "Eine kernlose Hornschicht"
+        }
+      ],
+      "explanation": "Typische apikale Zellschicht mit **Deckzellen** (oft mehrkernig). Plattenförmige Areale der apikalen Plasmamembran, hier ist die äußere Lamelle der Plasmamembran verdickt und enthält integrale Membranproteine (**Uroplakin**).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-durchblutung",
+      "type": "single",
+      "question": "Ist Epithel durchblutet, und wie werden die Zellen versorgt?",
+      "options": [
+        {
+          "text": "In der Regel nicht; Versorgung durch Zelltransport und Diffusion",
+          "correct": true
+        },
+        {
+          "text": "Ja, über eigene Kapillaren zwischen den Epithelzellen",
+          "explain": "Nur wenige Ausnahmen sind durchblutet."
+        },
+        {
+          "text": "Nein; Versorgung ausschließlich über Lymphgefäße im Epithel",
+          "explain": "Epithelien enthalten auch keine Lymphgefäße."
+        },
+        {
+          "text": "Ja, aber nur mehrschichtige Epithelien"
+        }
+      ],
+      "explanation": "**In der Regel nicht.** Versorgung durch Zelltransport und Diffusion. Wenige Ausnahmen: z. B. Epithel des Ziliarkörpers im Auge, Stria vascularis im Innenohr.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-durchblutung-ausnahmen",
+      "type": "multiple",
+      "question": "Welche Epithelien sind als Ausnahme durchblutet?",
+      "options": [
+        {
+          "text": "Epithel des Ziliarkörpers im Auge",
+          "correct": true
+        },
+        {
+          "text": "Stria vascularis im Innenohr",
+          "correct": true
+        },
+        {
+          "text": "Epidermis der Haut"
+        },
+        {
+          "text": "Urothel der Harnblase"
+        },
+        {
+          "text": "Epithel des Duodenums"
+        }
+      ],
+      "explanation": "Epithelien sind in der Regel nicht durchblutet. Ausnahmen: **Epithel des Ziliarkörpers** im Auge und **Stria vascularis** im Innenohr.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-unverhornt-tot",
+      "type": "single",
+      "question": "Richtig oder falsch: Im unverhornten Epithel ist die oberste Zellschicht tot und Kerne lassen sich lichtmikroskopisch nicht mehr nachweisen.",
+      "options": [
+        {
+          "text": "Falsch",
+          "correct": true
+        },
+        {
+          "text": "Richtig",
+          "explain": "Das beschreibt das verhornte Epithel."
+        }
+      ],
+      "explanation": "**Falsch.** Das unverhornte Plattenepithel trägt Zellkerne bis in die oberste Schicht.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-basalzellen",
+      "type": "single",
+      "question": "Was ist die wichtigste Funktion der Basalzellen im Epithel?",
+      "options": [
+        {
+          "text": "Zellerneuerung im Gewebeverband",
+          "correct": true
+        },
+        {
+          "text": "Sekretion von Schleim",
+          "explain": "Das machen Becherzellen."
+        },
+        {
+          "text": "Transport von Schleim durch Zilienschlag",
+          "explain": "Das machen Flimmerzellen."
+        },
+        {
+          "text": "Bildung der Hornschicht"
+        }
+      ],
+      "explanation": "Basalzellen dienen der **Zellerneuerung** im Gewebeverband.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-exo-endo",
+      "type": "matching",
+      "question": "Exokrine und endokrine Drüsen: Ordne zu.",
+      "pairs": [
+        {
+          "left": "Exokrine Drüse",
+          "right": "Entleert ihr Sekret durch einen Ausführungsgang"
+        },
+        {
+          "left": "Endokrine Drüse",
+          "right": "Gibt Hormone direkt in die Blutbahn ab, ohne Ausführungsgang"
+        },
+        {
+          "left": "Speicheldrüse",
+          "right": "Exokrin, Abgabe an eine innere Oberfläche"
+        },
+        {
+          "left": "Schweißdrüse",
+          "right": "Exokrin, Abgabe an eine äußere Oberfläche"
+        },
+        {
+          "left": "Schilddrüse, Hypophyse",
+          "right": "Endokrin"
+        }
+      ],
+      "explanation": "**Exokrine Drüsen** entleeren Sekrete durch einen Ausführungsgang an innere (z. B. Speicheldrüsen in die Mundhöhle) oder äußere Oberflächen (z. B. Schweißdrüsen auf die Haut). **Endokrine Drüsen** geben ihr Sekret (Hormone) direkt in die Blutbahn ab, ohne Ausführungsgang (z. B. Schilddrüse, Hypophyse).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-ue-sekretion",
+      "type": "matching",
+      "question": "Ordne die Sekretionsmechanismen exokriner Drüsen zu.",
+      "pairs": [
+        {
+          "left": "Merokrin (ekkrin)",
+          "right": "Exozytose: Sekretvesikel verschmelzen mit der apikalen Zellmembran"
+        },
+        {
+          "left": "Apokrin",
+          "right": "Apozytose: Vesikelabschnürung, z. B. Mamma lactans"
+        },
+        {
+          "left": "Holokrin",
+          "right": "Die ganze Zelle stirbt ab und wird zum Sekret, z. B. Talgdrüsen"
+        }
+      ],
+      "explanation": "**Merokrin/ekkrin (Exozytose):** Sekretvesikel verschmelzen mit der apikalen Zellmembran und setzen ihren Inhalt frei. **Apokrin (Apozytose):** Vesikelabschnürung (z. B. Mamma lactans). **Holokrin:** Die ganze Zelle stirbt ab und wird so zum Sekret (z. B. Talgdrüsen).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Übungsaufgaben"
+    },
+    {
+      "id": "ps1-klausur-trifft-zu",
+      "type": "single",
+      "question": "Typische Klausurfrage: Welche Aussage zu Epithelgeweben trifft zu?",
+      "options": [
+        {
+          "text": "Alle Epithelzellen zeigen eine deutliche Polarität.",
+          "correct": true
+        },
+        {
+          "text": "Hochprismatische Epithelien kleiden Körperhöhlen aus.",
+          "explain": "Körperhöhlen kleidet Mesothel aus, ein einfaches Plattenepithel."
+        },
+        {
+          "text": "Die Epidermis der Haut besteht aus unverhorntem Plattenepithel.",
+          "explain": "Die Epidermis ist verhorntes Plattenepithel."
+        },
+        {
+          "text": "Caveolae dienen vor allem dem Transport von Wasser durch die Zelle."
+        },
+        {
+          "text": "Basalzellen kommen in allen Epithelarten vor."
+        }
+      ],
+      "explanation": "Richtig ist: **Alle Epithelzellen zeigen eine deutliche Polarität** (apikal und basal).",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Typische Klausurfragen"
+    },
+    {
+      "id": "ps1-klausur-trifft-nicht-zu",
+      "type": "single",
+      "question": "Typische Klausurfrage: Welche Aussage zu Epithelgeweben trifft NICHT zu?",
+      "options": [
+        {
+          "text": "Die Epithelien der Trachea und des Darms zeichnen sich beide durch einen Bürstensaum aus.",
+          "correct": true
+        },
+        {
+          "text": "Das Epithel der Peritonealhöhle ist ein einfaches Plattenepithel (Mesothel).",
+          "explain": "Diese Aussage stimmt."
+        },
+        {
+          "text": "Das Epithel in Gefäßen ist ein einfaches Plattenepithel (Endothel).",
+          "explain": "Diese Aussage stimmt."
+        },
+        {
+          "text": "Kinozilien sind über ein Kinetosom (Basalkörperchen) in der apikalen Zellmembran verankert.",
+          "explain": "Diese Aussage stimmt."
+        },
+        {
+          "text": "Epithelien sind, mit wenigen Ausnahmen, nicht durchblutet und enthalten keine Lymphgefäße.",
+          "explain": "Diese Aussage stimmt."
+        }
+      ],
+      "explanation": "Falsch ist die Aussage zum Bürstensaum: Nur der Darm hat einen Bürstensaum (Mikrovilli). Die Trachea hat ein **Flimmerepithel mit Kinozilien**.",
+      "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), Typische Klausurfragen"
+    }
+  ]
+}

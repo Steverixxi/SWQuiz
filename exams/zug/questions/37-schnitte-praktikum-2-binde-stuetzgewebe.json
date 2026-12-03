@@ -1,0 +1,1509 @@
+{
+  "chapter": "Schnitte vom Praktikum",
+  "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen)",
+  "questions": [
+    {
+      "id": "ps2-lippe-grundgewebe",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-lippe-grundgewebe.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 46,
+          "y": 10,
+          "ax": 40.8,
+          "ay": 20,
+          "answer": "Gefäß"
+        },
+        {
+          "n": 2,
+          "x": 60,
+          "y": 25.5,
+          "answer": "Epithel"
+        },
+        {
+          "n": 3,
+          "x": 67,
+          "y": 42,
+          "answer": "Lockeres Bindegewebe"
+        },
+        {
+          "n": 4,
+          "x": 8,
+          "y": 79,
+          "answer": "Muskelgewebe"
+        },
+        {
+          "n": 5,
+          "x": 35,
+          "y": 70,
+          "ax": 37.8,
+          "ay": 59.5,
+          "answer": "Drüsenepithel"
+        },
+        {
+          "n": 6,
+          "x": 56,
+          "y": 61.5,
+          "ax": 48.3,
+          "ay": 63,
+          "answer": "Haar"
+        }
+      ],
+      "distractors": [
+        "Nervenfaserbündel",
+        "Knorpel",
+        "Fettgewebe",
+        "Straffes parallelfaseriges Bindegewebe"
+      ],
+      "explanation": "**Präparat:** Lippe (MAN 53, HE), Übersicht.\n\n**Woran du es erkennst:** Unter einem mehrschichtigen Epithel liegt faseriges Bindegewebe, in der Tiefe quer und längs getroffene, kräftig rote Muskelfasern, dazwischen schräg angeschnittene Haare mit ihren Drüsen. In einem Präparat sind hier mehrere Grundgewebe nebeneinander zu sehen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Gefäß:** Kleiner Hohlraum mit eigener Wand im Bindegewebe direkt unter dem Epithel.\n**2 Epithel:** Dunkelviolettes, zellreiches Band an der Oberfläche: viele dicht stehende Kerne.\n**3 Lockeres Bindegewebe:** Rosa, ungeordnet verlaufende Fasern mit wenigen Zellen unter dem Epithel.\n**4 Muskelgewebe:** Kräftig rosarote, dicke Fasern in Bündeln, hier Skelettmuskulatur.\n**5 Drüsenepithel:** Helle, schaumige Zellgruppen neben den Haaren.\n**6 Haar:** Länglicher, schräg getroffener Schaft in einer Epithelscheide.\n\n**Hintergrund:** Die Lippe eignet sich, um die Grundgewebe zu wiederholen: Epithel (Oberflächen- und Drüsenepithel), Bindegewebe und Muskelgewebe. Die Muskulatur der Lippe ist **Skelettmuskulatur**.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 53"
+    },
+    {
+      "id": "ps2-lippe-detail",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-lippe-detail.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 77,
+          "y": 10,
+          "answer": "(Oberflächen-)Epithel"
+        },
+        {
+          "n": 2,
+          "x": 5,
+          "y": 73.5,
+          "answer": "Drüsenepithel"
+        },
+        {
+          "n": 3,
+          "x": 42,
+          "y": 23.5,
+          "ax": 47.3,
+          "ay": 27,
+          "answer": "Kern eines Fibrozyten im Bindegewebe um einen Muskel"
+        },
+        {
+          "n": 4,
+          "x": 69,
+          "y": 57,
+          "answer": "Muskulatur, quer getroffen"
+        },
+        {
+          "n": 5,
+          "x": 50,
+          "y": 50,
+          "answer": "Muskulatur, längs getroffen"
+        },
+        {
+          "n": 6,
+          "x": 84,
+          "y": 40,
+          "ax": 85.2,
+          "ay": 30,
+          "answer": "Kollagenfasern im lockeren Bindegewebe, längs"
+        }
+      ],
+      "distractors": [
+        "Glatte Muskulatur, quer getroffen",
+        "Nervenfaserbündel, quer getroffen",
+        "Elastische Fasern",
+        "Kern einer Endothelzelle"
+      ],
+      "explanation": "**Präparat:** Lippe (MAN 53, HE), Vergrößerung eines Ausschnitts.\n\n**Woran du es erkennst:** Dieselben Gewebe wie in der Übersicht, jetzt mit erkennbarer Schnittrichtung: Muskelfasern erscheinen je nach Verlauf als lange Bänder oder als rundliche Felder.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 (Oberflächen-)Epithel:** Dunkles, kernreiches Band am oberen Bildrand.\n**2 Drüsenepithel:** Helle Zellgruppe mit rundlichen Kernen am linken Rand.\n**3 Kern eines Fibrozyten:** Schmaler, länglicher Kern in der dünnen Bindegewebshülle direkt am Rand eines Muskelbündels, längs getroffen.\n**4 Muskulatur, quer:** Rundliche bis polygonale rosa Felder dicht nebeneinander.\n**5 Muskulatur, längs:** Langes, homogen rosarotes Band.\n**6 Kollagenfasern, längs:** Feine, wellige rosa Fasern im lockeren Bindegewebe unter dem Epithel.\n\n**Hintergrund:** Zu jeder Struktur gehört die Überlegung, welche **Schnittebene** vorliegt (quer oder längs).",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 53 Ausschnitt"
+    },
+    {
+      "id": "ps2-fs-grundgewebe",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-fusssohle-grundgewebe.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 26,
+          "y": 11,
+          "ax": 19,
+          "ay": 15.5,
+          "answer": "Erythrozyten"
+        },
+        {
+          "n": 2,
+          "x": 14,
+          "y": 73,
+          "ax": 9,
+          "ay": 80,
+          "answer": "Kollagenfaserbündel"
+        },
+        {
+          "n": 3,
+          "x": 15,
+          "y": 40,
+          "answer": "Drüsenepithel"
+        },
+        {
+          "n": 4,
+          "x": 66,
+          "y": 74.5,
+          "ax": 57.5,
+          "ay": 74.5,
+          "answer": "Gefäß"
+        },
+        {
+          "n": 5,
+          "x": 52.5,
+          "y": 52,
+          "answer": "Nervenfaserbündel"
+        }
+      ],
+      "distractors": [
+        "Univakuoläre Adipozyten",
+        "Glatte Muskulatur",
+        "Haarfollikel"
+      ],
+      "explanation": "**Präparat:** Fußsohle (MAN SD 13, Semidünnschnitt, Methylenblau).\n\n**Woran du es erkennst:** Einfarbig blauer Semidünnschnitt. Dunkelblaue, gewundene Schläuche mit Lumen liegen in hellerem Bindegewebe aus breiten, blassen Bändern.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Erythrozyten:** Kleine runde Scheibchen im Lumen eines kleinen Gefäßes zwischen den Drüsenschläuchen.\n**2 Kollagenfaserbündel:** Breite, blasse, homogene Bänder, je nach Verlauf längs oder quer getroffen.\n**3 Drüsenepithel:** Dunkelblaue Schläuche mit engem Lumen: Schweißdrüsen.\n**4 Gefäß:** Leerer, heller Hohlraum mit dünner Wand.\n**5 Nervenfaserbündel:** Langer, schmaler, dunkler Strang, der von einer eigenen Hülle umgeben ist.\n\n**Hintergrund:** Auch dieses Präparat zeigt mehrere Grundgewebe nebeneinander: Epithel (Drüsen), Bindegewebe (Kollagenfaserbündel, Fibrozyten), Nervengewebe und Gefäße.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN SD 13"
+    },
+    {
+      "id": "ps2-fs-bindegewebe",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-fusssohle-bindegewebe.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 38,
+          "y": 45,
+          "answer": "Kollagenfaserbündel"
+        },
+        {
+          "n": 2,
+          "x": 72,
+          "y": 82,
+          "ax": 68.5,
+          "ay": 71.5,
+          "answer": "Fibrozyten"
+        }
+      ],
+      "distractors": [
+        "Elastische Fasern",
+        "Mastzelle",
+        "Erythrozyten",
+        "Retikuläre Fasern"
+      ],
+      "explanation": "**Präparat:** Fußsohle (MAN SD 13, Semidünnschnitt, Methylenblau), Bindegewebe der Dermis stark vergrößert.\n\n**Woran du es erkennst:** Breite, blasse, wellige Bänder ohne Kerne, dazwischen wenige kleine, dunkle, spindelförmige Zellen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kollagenfaserbündel:** Breites, blasses, homogenes Band.\n**2 Fibrozyten:** Kleine, dunkle Zellen mit Ausläufern, eingeklemmt zwischen den Faserbündeln.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN SD 13"
+    },
+    {
+      "id": "ps2-em-lockeres-bgw",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-lockeres-bgw.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 50,
+          "y": 93.5,
+          "ax": 43,
+          "ay": 91,
+          "answer": "Kern einer Endothelzelle"
+        },
+        {
+          "n": 2,
+          "x": 23,
+          "y": 31,
+          "ax": 16.5,
+          "ay": 26.5,
+          "answer": "Dendritische Retikulumzelle"
+        },
+        {
+          "n": 3,
+          "x": 30,
+          "y": 33.5,
+          "ax": 34.3,
+          "ay": 26.8,
+          "answer": "Retikuläre Fasern"
+        },
+        {
+          "n": 4,
+          "x": 21,
+          "y": 68,
+          "ax": 29.5,
+          "ay": 72,
+          "answer": "Fibrozyt"
+        },
+        {
+          "n": 5,
+          "x": 66,
+          "y": 23,
+          "ax": 58.5,
+          "ay": 29,
+          "answer": "Kollagenfasern, längs"
+        },
+        {
+          "n": 6,
+          "x": 74,
+          "y": 66,
+          "ax": 69.5,
+          "ay": 57,
+          "answer": "Kollagenfasern, quer"
+        },
+        {
+          "n": 7,
+          "x": 56,
+          "y": 45,
+          "ax": 50,
+          "ay": 48.5,
+          "answer": "Makrophage"
+        },
+        {
+          "n": 8,
+          "x": 12,
+          "y": 60,
+          "answer": "Lumen einer Vene"
+        }
+      ],
+      "distractors": [
+        "Elastische Faser",
+        "Mastzelle",
+        "Plasmazelle"
+      ],
+      "explanation": "**Präparat:** Lockeres faseriges Bindegewebe im Elektronenmikroskop.\n\n**Woran du es erkennst:** Viel heller, leerer Raum, durchzogen von dünnen Zellausläufern. Dazwischen liegen kleine Felder aus Fasern und einzelne Zellen. Am oberen Rand die dichte Wand einer Arterie.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kern einer Endothelzelle:** Dunkler Kern in der dünnen Wand einer Kapillare am unteren Bildrand.\n**2 Dendritische Retikulumzelle:** Zelle mit großem, dunklem, gelapptem Kern und Fortsätzen.\n**3 Retikuläre Fasern:** Sehr feine Fäserchen, viel dünner als die Kollagenfaserbündel.\n**4 Fibrozyt:** Langgestreckte Zelle mit dunklem Kern und langen, dünnen Ausläufern.\n**5 Kollagenfasern, längs:** Bündel paralleler Fibrillen als Streifen.\n**6 Kollagenfasern, quer:** Felder aus vielen kleinen Punkten.\n**7 Makrophage:** Freie Bindegewebszelle mit unregelmäßiger Oberfläche und vielen kurzen Fortsätzen.\n**8 Lumen einer Vene:** Großer, leerer, von einer sehr dünnen Wand begrenzter Raum.\n\n**Hintergrund:** Zu erkennen sind ortsständige Zellen (Fibrozyten), **freie Bindegewebszellen** (Makrophage, dendritische Retikulumzelle), Kollagenfasern in verschiedenen Schnittrichtungen und retikuläre Fasern.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM lockeres faseriges Bindegewebe"
+    },
+    {
+      "id": "ps2-em-kollagen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-kollagen-schnittrichtungen.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 14.5,
+          "y": 6.6,
+          "answer": "Epithel"
+        },
+        {
+          "n": 2,
+          "x": 30.0,
+          "y": 23.1,
+          "ax": 22.5,
+          "ay": 28.1,
+          "answer": "Kollagenfasern, quer"
+        },
+        {
+          "n": 3,
+          "x": 75.0,
+          "y": 31.4,
+          "answer": "Kollagenfasern, längs"
+        },
+        {
+          "n": 4,
+          "x": 52.0,
+          "y": 66.9,
+          "answer": "Kollagenfasern, tangential"
+        },
+        {
+          "n": 5,
+          "x": 30.0,
+          "y": 59.5,
+          "answer": "Ausläufer einer weiteren Zelle"
+        }
+      ],
+      "distractors": [
+        "Elastische Faser",
+        "Proteoglykane",
+        "Mikrovilli"
+      ],
+      "explanation": "**Präparat:** Lockeres Bindegewebe unter einem Epithel im Elektronenmikroskop.\n\n**Woran du es erkennst:** Kollagenfibrillen sind in allen Schnittrichtungen getroffen: als Punkte, als lange quer gestreifte Bänder und als kurze Ovale.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Epithel:** Zellen am oberen linken Bildrand, durch eine Basallamina vom Bindegewebe getrennt.\n**2 Kollagenfasern, quer:** Runde, gleich große Punkte.\n**3 Kollagenfasern, längs:** Lange, parallele Bänder mit feiner Querstreifung.\n**4 Kollagenfasern, tangential:** Kurze, ovale bis längliche Anschnitte: schräg getroffene Fibrillen.\n**5 Ausläufer einer weiteren Zelle:** Körniges Zytoplasmaband zwischen den Faserbündeln.\n\n**Hintergrund:** Die Schnittrichtung bestimmt das Bild der Kollagenfibrille: quer = Punkt, längs = Band mit periodischer Querstreifung, tangential = Oval.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM lockeres Bindegewebe"
+    },
+    {
+      "id": "ps2-em-kollagen-querstreifung",
+      "type": "single",
+      "question": "Diese Fibrillen zeigen im Elektronenmikroskop eine periodische Querstreifung. Wodurch entsteht sie?",
+      "options": [
+        {
+          "text": "Das Kontrastmittel bindet an geladene Aminosäuren der gestaffelt gelagerten Tropokollagen-Moleküle",
+          "correct": true
+        },
+        {
+          "text": "Durch regelmäßig eingelagerte Proteoglykane",
+          "explain": "Proteoglykane liegen zwischen den Fibrillen, nicht als Streifen in ihnen."
+        },
+        {
+          "text": "Durch Überlappung von Aktin- und Myosinfilamenten",
+          "explain": "Das erklärt die Querstreifung der Muskulatur, nicht die der Kollagenfibrille."
+        },
+        {
+          "text": "Durch Mikrotubuli-Dubletten",
+          "explain": "Mikrotubuli gibt es in Zilien, nicht in Kollagenfibrillen."
+        }
+      ],
+      "explanation": "**Positivkontrast:** Das Kontrastierungsmittel wird erst im Schnitt angewendet, dadurch werden feinere Unterteilungen sichtbar. Es bindet geladene Aminosäuren des **Tropokollagens**, die untereinander gelagert sind. So entsteht das periodische Streifenmuster der Kollagenfibrille.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM lockeres Bindegewebe",
+      "image": "images/ps-em-kollagen-querstreifung.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps2-em-proteoglykane",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-proteoglykane.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 51,
+          "y": 43,
+          "ax": 42.5,
+          "ay": 36.5,
+          "answer": "Proteoglykane"
+        },
+        {
+          "n": 2,
+          "x": 41,
+          "y": 78,
+          "ax": 34.8,
+          "ay": 68.5,
+          "answer": "Kollagenfasern"
+        }
+      ],
+      "distractors": [
+        "Elastinkern",
+        "Mikrotubuli",
+        "Ribosomen",
+        "Glykogen"
+      ],
+      "explanation": "**Präparat:** Extrazelluläre Matrix im Elektronenmikroskop, Darstellung der Proteoglykane.\n\n**Woran du es erkennst:** Zwischen und auf den streifigen Kollagenfibrillen liegt ein feines Netz aus kleinen, dunklen Körnchen und Fädchen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Proteoglykane:** Kleine dunkle Punkte und Fädchen, die ein Netz zwischen den Fibrillen bilden.\n**2 Kollagenfasern:** Bänder aus parallelen Fibrillen.\n\n**Hintergrund:** Proteoglykane füllen als Teil der Grundsubstanz den Raum zwischen den Fasern. Im selben Bild sind laut Lösung auch Teile der Basallamina (Lamina rara, Lamina densa mit Kollagen Typ IV) angeschnitten.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM Proteoglykane"
+    },
+    {
+      "id": "ps2-em-proteoglykane-netz",
+      "type": "single",
+      "question": "Welche Moleküle bilden in dieser EM-Aufnahme der extrazellulären Matrix das feine, körnige Netz zwischen den Kollagenfibrillen?",
+      "options": [
+        {
+          "text": "Proteoglykane",
+          "correct": true
+        },
+        {
+          "text": "Elastin",
+          "explain": "Elastin bildet im EM einen homogenen, amorphen Kern."
+        },
+        {
+          "text": "Tropokollagen",
+          "explain": "Tropokollagen ist der Baustein der Fibrillen selbst."
+        },
+        {
+          "text": "Fibrillin-Mikrofibrillen",
+          "explain": "Mikrofibrillen liegen um den Elastinkern elastischer Fasern."
+        }
+      ],
+      "explanation": "Das feine Netz zwischen den Kollagenfibrillen besteht aus **Proteoglykanen** (Aufgabe: Kollagen und Proteoglykane identifizieren).",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM Proteoglykane",
+      "image": "images/ps-em-proteoglykane-uebersicht.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps2-haut-elastika",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-haut-elastika.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 30,
+          "y": 26,
+          "ax": 37,
+          "ay": 40.5,
+          "answer": "Gefäß, mit Erythrozyten gefüllt"
+        },
+        {
+          "n": 2,
+          "x": 39.5,
+          "y": 73.5,
+          "ax": 40.5,
+          "ay": 65,
+          "answer": "Elastische Fasern im lockeren Bindegewebe der Dermis"
+        },
+        {
+          "n": 3,
+          "x": 74.5,
+          "y": 53,
+          "ax": 76,
+          "ay": 43,
+          "answer": "Elastische Fasern der tiefen Schichten der Dermis"
+        },
+        {
+          "n": 4,
+          "x": 65,
+          "y": 41,
+          "ax": 57.5,
+          "ay": 45.5,
+          "answer": "Kollagenfaserbündel"
+        },
+        {
+          "n": 5,
+          "x": 35,
+          "y": 88,
+          "answer": "Epithel der Epidermis"
+        },
+        {
+          "n": 6,
+          "x": 9.5,
+          "y": 61.5,
+          "answer": "Lockeres Bindegewebe, überwiegend aus Kollagenfasern"
+        }
+      ],
+      "distractors": [
+        "Retikuläre Fasern",
+        "Nervenfaserbündel",
+        "Glatte Muskelzellen"
+      ],
+      "explanation": "**Präparat:** Haut des Menschen (FRA 15, Resorcinfuchsin).\n\n**Woran du es erkennst:** Auf blassrosa Grund heben sich feine, **schwarzviolette Fasern** scharf ab: Das sind die elastischen Fasern, die diese Spezialfärbung selektiv darstellt. Unten liegt das Epithel der Epidermis.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Gefäß, mit Erythrozyten gefüllt:** Kleine Gruppe dicht liegender, kräftig gefärbter Scheibchen in einem dünnwandigen Raum.\n**2 Elastische Fasern im lockeren BGW:** Dünne, verzweigte, dunkle Fäserchen direkt unter der Epidermis.\n**3 Elastische Fasern der tiefen Dermis:** Dickere, längere, dunkle Fasern zwischen den groben Kollagenbündeln.\n**4 Kollagenfaserbündel:** Breite, blassrosa, wellige Bänder.\n**5 Epithel der Epidermis:** Kräftig gefärbtes, zellreiches Band am unteren Bildrand.\n**6 Lockeres BGW:** Zone feiner, blasser Fasern direkt unter dem Epithel, überwiegend Kollagenfasern.\n\n**Hintergrund:** Die Dermis besteht oberflächlich aus lockerem Bindegewebe mit feinen elastischen Fasern, in der Tiefe aus groben Kollagenfaserbündeln mit kräftigeren elastischen Fasern.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), FRA 15"
+    },
+    {
+      "id": "ps2-haut-faerbung",
+      "type": "single",
+      "question": "Welche Färbung stellt die dunklen, feinen Fasern in diesem Präparat selektiv dar?",
+      "options": [
+        {
+          "text": "Resorcinfuchsin (Elastika-Färbung)",
+          "correct": true
+        },
+        {
+          "text": "Hämatoxylin-Eosin",
+          "explain": "In HE heben sich elastische Fasern kaum ab."
+        },
+        {
+          "text": "Azan",
+          "explain": "Azan färbt Kollagen leuchtend blau."
+        },
+        {
+          "text": "Methylenblau am Semidünnschnitt",
+          "explain": "Das ergäbe ein einfarbig blaues Bild."
+        },
+        {
+          "text": "Thionin-Pikrinsäure",
+          "explain": "Das ist eine Knochenfärbung mit gelbem Grund."
+        }
+      ],
+      "explanation": "**Resorcinfuchsin** färbt elastische Fasern selektiv dunkel (schwarzviolett). Kollagen und Zellen bleiben blass.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), FRA 15",
+      "image": "images/ps-haut-elastika.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps2-em-elastisch",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-elastische-fasern.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 84,
+          "y": 27,
+          "answer": "Elastinkern"
+        },
+        {
+          "n": 2,
+          "x": 62.5,
+          "y": 77,
+          "answer": "Fibrozytenausläufer"
+        },
+        {
+          "n": 3,
+          "x": 30,
+          "y": 70,
+          "ax": 27,
+          "ay": 64.5,
+          "answer": "Kollagenfasern der Lamina fibroreticularis"
+        },
+        {
+          "n": 4,
+          "x": 84,
+          "y": 72,
+          "ax": 88,
+          "ay": 67,
+          "answer": "Mikrofibrillen"
+        },
+        {
+          "n": 5,
+          "x": 37,
+          "y": 38,
+          "ax": 32,
+          "ay": 45.5,
+          "answer": "Basallamina-Kollagen (Typ IV) der Lamina densa"
+        },
+        {
+          "n": 6,
+          "x": 17,
+          "y": 37,
+          "answer": "Epithelzelle"
+        }
+      ],
+      "distractors": [
+        "Proteoglykane",
+        "Retikulumzelle",
+        "Desmosom"
+      ],
+      "explanation": "**Präparat:** Elastische Fasern unter einem Epithel im Elektronenmikroskop.\n\n**Woran du es erkennst:** Rechts liegt eine große, dunkle, strukturlose Masse, umgeben von einem Saum kleiner Pünktchen. Links eine Zelle, deren Rand von einer feinen, dichten Linie begleitet wird.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Elastinkern:** Große, homogene, dunkle Masse ohne Innenstruktur.\n**2 Fibrozytenausläufer:** Schmales, langes Zytoplasmaband mit eigener Membran, das quer durch das Bindegewebe zieht.\n**3 Kollagenfasern der Lamina fibroreticularis:** Gruppen dunkler, runder bis ovaler Fibrillenanschnitte dicht unter der Basallamina.\n**4 Mikrofibrillen:** Sehr kleine Pünktchen rund um den Elastinkern, deutlich kleiner als Kollagenfibrillen.\n**5 Lamina densa:** Feine, dichte Linie, die dem Zellrand mit kleinem Abstand folgt.\n**6 Epithelzelle:** Große, körnige Zellfläche links oben.\n\n**Hintergrund:** Eine elastische Faser besteht aus einem amorphen **Elastinkern** und einem Mantel aus **Mikrofibrillen**. Die Basalmembran setzt sich aus Basallamina (mit Typ-IV-Kollagen in der Lamina densa) und Lamina fibroreticularis zusammen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM elastische Fasern"
+    },
+    {
+      "id": "ps2-nabelschnur",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-nabelschnur.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 47,
+          "y": 34,
+          "ax": 41,
+          "ay": 31.5,
+          "answer": "Fibroblast mit zytoplasmatischen Ausläufern"
+        },
+        {
+          "n": 2,
+          "x": 40,
+          "y": 57,
+          "ax": 35.5,
+          "ay": 64,
+          "answer": "Kollagenfasern"
+        },
+        {
+          "n": 3,
+          "x": 86,
+          "y": 65,
+          "answer": "Grundsubstanz"
+        }
+      ],
+      "distractors": [
+        "Elastische Fasern",
+        "Makrophage",
+        "Kapillare",
+        "Retikuläre Fasern"
+      ],
+      "explanation": "**Präparat:** Nabelschnur des Menschen (Azan).\n\n**Woran du es erkennst:** Weit auseinander liegende, sternförmige Zellen mit rot gefärbtem Kern in sehr viel heller Zwischensubstanz, durchzogen von feinen blauen Fasern.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Fibroblast:** Rot gefärbter Kern mit klar erkennbaren zytoplasmatischen Ausläufern.\n**2 Kollagenfasern:** Feine, wellige, blau gefärbte Fasern.\n**3 Grundsubstanz:** Helle, fast ungefärbte Flächen zwischen Zellen und Fasern.\n\n**Hintergrund:** Azan färbt Kollagenfasern blau und Kerne rot. Die drei Bestandteile jedes Bindegewebes sind hier gut zu trennen: Zellen, Fasern, Grundsubstanz.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Nabelschnur"
+    },
+    {
+      "id": "ps2-sehne",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-sehne.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 18,
+          "y": 20.5,
+          "ax": 15.8,
+          "ay": 28,
+          "answer": "Fibrozytenkern im Peritendineum"
+        },
+        {
+          "n": 2,
+          "x": 70,
+          "y": 24,
+          "answer": "Peritendineum internum (lockeres Bindegewebe)"
+        },
+        {
+          "n": 3,
+          "x": 33,
+          "y": 54.5,
+          "ax": 24.5,
+          "ay": 57.8,
+          "answer": "Kern eines Tendinozyten"
+        },
+        {
+          "n": 4,
+          "x": 62,
+          "y": 75,
+          "answer": "Parallel angeordnete Kollagenfasern"
+        }
+      ],
+      "distractors": [
+        "Glatte Muskelzelle",
+        "Elastische Membran",
+        "Kern einer Schwann-Zelle"
+      ],
+      "explanation": "**Präparat:** Sehne (JKU 12, HE), Längsschnitt.\n\n**Woran du es erkennst:** Dicht gepackte, streng parallele, kräftig rosa Fasern mit wenigen, sehr schmalen Kernen in Reihen. Dazwischen zieht ein blasser, lockerer Streifen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Fibrozytenkern im Peritendineum:** Kleiner dunkler Kern im blassen, lockeren Streifen.\n**2 Peritendineum internum:** Blasser Streifen aus lockerem Bindegewebe zwischen den Sehnenfaserbündeln.\n**3 Kern eines Tendinozyten:** Sehr schmaler, lang gestreckter Kern zwischen den parallelen Kollagenfasern.\n**4 Parallel angeordnete Kollagenfasern:** Dicht gepackte, kräftig rosa Fasern, alle in Zugrichtung.\n\n**Hintergrund:** **Tendinozyten** sind die Fibrozyten der Sehne. Das **Peritendineum internum** ist lockeres Bindegewebe, das die Faserbündel umhüllt. Die Sehne ist das Beispiel für straffes parallelfaseriges Bindegewebe.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), JKU 12"
+    },
+    {
+      "id": "ps2-sehne-tendinozyten",
+      "type": "single",
+      "question": "Wie heißen die Fibrozyten der Sehne, deren Kerne zwischen den parallelen Kollagenfasern liegen?",
+      "options": [
+        {
+          "text": "Tendinozyten",
+          "correct": true
+        },
+        {
+          "text": "Chondrozyten",
+          "explain": "Chondrozyten sind Knorpelzellen."
+        },
+        {
+          "text": "Lemnozyten",
+          "explain": "Lemnozyten sind Schwann-Zellen."
+        },
+        {
+          "text": "Osteozyten"
+        },
+        {
+          "text": "Retikulumzellen"
+        }
+      ],
+      "explanation": "„Kerne von **Tendinozyten** = Fibrozyten“ (Lösung JKU 12, Sehne).",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), JKU 12"
+    },
+    {
+      "id": "ps2-em-geflecht",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-straffes-geflecht.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 55,
+          "y": 41,
+          "ax": 49.8,
+          "ay": 51,
+          "answer": "Fibrozytenausläufer"
+        },
+        {
+          "n": 2,
+          "x": 65,
+          "y": 76,
+          "answer": "Kollagenbündel, quer"
+        },
+        {
+          "n": 3,
+          "x": 78,
+          "y": 64.5,
+          "answer": "Kollagenbündel, längs"
+        },
+        {
+          "n": 4,
+          "x": 77,
+          "y": 47,
+          "answer": "Kollagenbündel, tangential"
+        }
+      ],
+      "distractors": [
+        "Elastische Faser",
+        "Kapillare",
+        "Glatte Muskelzelle"
+      ],
+      "explanation": "**Präparat:** Straffes geflechtartiges Bindegewebe im Elektronenmikroskop.\n\n**Woran du es erkennst:** Das ganze Bild ist dicht mit Kollagenfibrillen gefüllt. Benachbarte Bündel verlaufen in verschiedene Richtungen, deshalb wechseln Punktfelder und Streifen ab. Zellen sind kaum zu sehen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Fibrozytenausläufer:** Schmales, dunkleres Zytoplasmaband zwischen zwei Bündeln.\n**2 Quer:** Feld aus Punkten.\n**3 Längs:** Lange, parallele Linien.\n**4 Tangential:** Kurze Striche bzw. Ovale: schräg getroffenes Bündel.\n\n**Hintergrund:** Mindestens drei Schnittebenen der Kollagenbündel sind zu sehen. Hier kommt überwiegend **Kollagen Typ I** vor.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM straffes geflechtartiges Bindegewebe"
+    },
+    {
+      "id": "ps2-em-geflecht-kollagentyp",
+      "type": "single",
+      "question": "Welches Kollagen kommt im straffen geflechtartigen Bindegewebe überwiegend vor?",
+      "options": [
+        {
+          "text": "Typ I",
+          "correct": true
+        },
+        {
+          "text": "Typ II",
+          "explain": "Typ II ist das Kollagen des Knorpels."
+        },
+        {
+          "text": "Typ III",
+          "explain": "Typ III bildet retikuläre Fasern."
+        },
+        {
+          "text": "Typ IV",
+          "explain": "Typ IV liegt in der Lamina densa der Basallamina."
+        }
+      ],
+      "explanation": "Überwiegend **Kollagen Typ I**.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), EM straffes geflechtartiges Bindegewebe"
+    },
+    {
+      "id": "ps2-hals-sd",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-hals-schilddruese.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 53,
+          "y": 5.5,
+          "answer": "Nervenfaserbündel"
+        },
+        {
+          "n": 2,
+          "x": 80,
+          "y": 22,
+          "answer": "Plurivakuoläre Adipozyten"
+        },
+        {
+          "n": 3,
+          "x": 20,
+          "y": 56,
+          "ax": 24.5,
+          "ay": 65,
+          "answer": "Kubisches Epithel (Thyreozyten)"
+        },
+        {
+          "n": 4,
+          "x": 24,
+          "y": 78,
+          "answer": "Schilddrüsenfollikel, Lumen"
+        }
+      ],
+      "distractors": [
+        "Univakuoläre Adipozyten",
+        "Blutgefäß mit Erythrozyten",
+        "Hyaliner Knorpel",
+        "Becherzellen"
+      ],
+      "explanation": "**Präparat:** Halsquerschnitt mit Schilddrüse (MAN 15 SD, Semidünnschnitt, Methylenblau).\n\n**Woran du es erkennst:** Einfarbig blauer Semidünnschnitt mit viel leerem Raum. Unten links ein großer, homogen gefüllter Hohlraum mit einschichtigem Epithelsaum, oben ein rundes Bündel aus vielen dunkel umrandeten Ringen, rechts Zellen voller Bläschen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Nervenfaserbündel:** Rundes Bündel aus vielen Ringen: Jeder Ring ist eine dunkel gefärbte Myelinscheide um ein helles Axon.\n**2 Plurivakuoläre Adipozyten:** Zellen mit vielen, unterschiedlich großen Fetttropfen.\n**3 Kubisches Epithel (Thyreozyten):** Eine Lage kubischer Zellen rund um den Follikel.\n**4 Schilddrüsenfollikel, Lumen:** Großer, homogen blau gefüllter Raum (Kolloid).\n\n**Hintergrund:** Im Semidünnschnitt bleibt das Fett erhalten und ist angefärbt, deshalb sind die Fetttropfen als gefüllte Kugeln zu sehen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 15 SD"
+    },
+    {
+      "id": "ps2-hals-adipozyten",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-hals-adipozyten.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 53,
+          "y": 16,
+          "ax": 47,
+          "ay": 21.5,
+          "answer": "Nukleus eines plurivakuolären Adipozyten"
+        },
+        {
+          "n": 2,
+          "x": 37,
+          "y": 94.5,
+          "ax": 23.5,
+          "ay": 94.5,
+          "answer": "Kapillare"
+        },
+        {
+          "n": 3,
+          "x": 56,
+          "y": 51,
+          "answer": "Fetttropfen"
+        }
+      ],
+      "distractors": [
+        "Nukleolus",
+        "Sekretgranulum",
+        "Erythrozyt"
+      ],
+      "explanation": "**Präparat:** Plurivakuoläre Adipozyten (MAN 15 SD, Semidünnschnitt, Methylenblau), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine Zellgruppe, deren Zytoplasma mit vielen runden Tropfen unterschiedlicher Größe gefüllt ist.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Nukleus:** Kleiner, dunkelblauer Fleck im Zytoplasma zwischen den Fetttropfen. Bei plurivakuolären Adipozyten wird der Kern nicht ganz an den Rand gedrängt.\n**2 Kapillare:** Kleines, helles, rundes Lumen direkt am Rand der Zellgruppe.\n**3 Fetttropfen:** Runder, homogen gefüllter Tropfen mit hellem Rand.\n\n**Hintergrund:** **Plurivakuolär** heißt: viele Fetttropfen pro Zelle (braunes Fettgewebe). **Univakuoläre** Adipozyten enthalten einen einzigen großen Tropfen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 15 SD"
+    },
+    {
+      "id": "ps2-fs-adipozyten",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-fusssohle-adipozyten.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 32.5,
+          "y": 7.5,
+          "ax": 18.5,
+          "ay": 8,
+          "answer": "Gefäß"
+        },
+        {
+          "n": 2,
+          "x": 67,
+          "y": 13,
+          "ax": 60.5,
+          "ay": 18.5,
+          "answer": "Bindegewebe mit Fibrozyten"
+        },
+        {
+          "n": 3,
+          "x": 13.5,
+          "y": 57,
+          "ax": 12.6,
+          "ay": 41.5,
+          "answer": "Gefäß mit Erythrozyten"
+        },
+        {
+          "n": 5,
+          "x": 42,
+          "y": 82,
+          "ax": 29,
+          "ay": 75.5,
+          "answer": "Univakuoläre Adipozyten"
+        },
+        {
+          "n": 6,
+          "x": 74.5,
+          "y": 65.5,
+          "ax": 63.8,
+          "ay": 62.3,
+          "answer": "Drüsenepithel"
+        }
+      ],
+      "distractors": [
+        "Plurivakuoläre Adipozyten",
+        "Nervenfaserbündel",
+        "Becherzellen"
+      ],
+      "explanation": "**Präparat:** Fußsohle (MAN 13 SD, Semidünnschnitt, Methylenblau).\n\n**Woran du es erkennst:** Lockeres, blasses Bindegewebe mit vielen leeren Gefäßanschnitten, dunkelblauen Drüsenschläuchen und einzelnen großen, runden, homogen gefüllten Kugeln.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Gefäß:** Leerer, heller Raum mit dünner Wand.\n**2 Bindegewebe mit Fibrozyten:** Blasse Faserbündel mit kleinen, dunklen, spindelförmigen Zellen.\n**3 Gefäß mit Erythrozyten:** Kleiner Gefäßanschnitt, dessen Lumen runde Scheibchen enthält.\n**5 Univakuoläre Adipozyten:** Große, runde, gleichmäßig gefüllte Zellen: ein einziger Fetttropfen füllt die ganze Zelle.\n**6 Drüsenepithel:** Dunkelblauer Schlauch mit Lumen (Schweißdrüse).\n\n**Hintergrund:** Die Frage im Skript: Welche Markierung zeigt **univakuoläre Adipozyten**? Antwort: 5. Im Semidünnschnitt ist das Fett erhalten, die Zelle erscheint deshalb als gefüllte Kugel und nicht als leerer Ring.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 13 SD"
+    },
+    {
+      "id": "ps2-knorpel-a",
+      "type": "single",
+      "question": "Welche Knorpelart ist hier zu sehen?",
+      "options": [
+        {
+          "text": "Elastischer Knorpel",
+          "correct": true
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Im hyalinen Knorpel ist die Matrix homogen, Fasern sind nicht sichtbar. Hier durchzieht ein dichtes Fasernetz die Matrix."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Faserknorpel hat wenige Zellen zwischen dichten, parallelen Kollagenfaserzügen."
+        },
+        {
+          "text": "Straffes Bindegewebe",
+          "explain": "Die Zellen liegen in Knorpelhöhlen."
+        },
+        {
+          "text": "Hyaliner Knorpel der Epiphysenfuge",
+          "explain": "Dort stehen die Zellen in Säulen."
+        }
+      ],
+      "explanation": "**Präparat:** Elastischer Knorpel.\n\n**Woran du es erkennst:** Viele Knorpelzellen in Höhlen, und zwischen ihnen ein **dichtes Netz feiner, dunkler Fasern** in der Matrix. Diese sichtbaren elastischen Fasernetze unterscheiden ihn vom hyalinen Knorpel.\n\n**Hintergrund:** Vorkommen: z. B. Ohrmuschel (Auricula), Tuba auditiva, Epiglottis, lokal im Larynx (u. a. Proc. vocalis im Stellknorpel), in kleinen Bronchialknorpeln.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Knorpeltypen",
+      "image": "images/ps-knorpel-a.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps2-knorpel-b",
+      "type": "single",
+      "question": "Welche Knorpelart ist hier zu sehen?",
+      "options": [
+        {
+          "text": "Hyaliner Knorpel",
+          "correct": true
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Dann wäre die Matrix von einem sichtbaren Fasernetz durchzogen."
+        },
+        {
+          "text": "Faserknorpel",
+          "explain": "Dann lägen wenige Zellen zwischen sichtbaren Kollagenfaserzügen."
+        },
+        {
+          "text": "Plurivakuoläres Fettgewebe",
+          "explain": "Die Zellen liegen einzeln oder in kleinen Gruppen in einer festen, homogenen Matrix."
+        },
+        {
+          "text": "Gallertiges Bindegewebe"
+        }
+      ],
+      "explanation": "**Präparat:** Hyaliner Knorpel, starke Vergrößerung.\n\n**Woran du es erkennst:** Knorpelzellen liegen einzeln oder in kleinen Gruppen in Höhlen, umgeben von einem dunkleren Hof. Die Matrix dazwischen ist **homogen und glasig**, Fasern sind nicht zu sehen.\n\n**Hintergrund:** Vorkommen: z. B. Atemwege, Teile des Nasenskeletts, Ansatz der Rippen, am Sternum und auf den Gelenkflächen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Knorpeltypen",
+      "image": "images/ps-knorpel-b.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps2-knorpel-c",
+      "type": "single",
+      "question": "Welche Knorpelart ist hier zu sehen?",
+      "options": [
+        {
+          "text": "Faserknorpel",
+          "correct": true
+        },
+        {
+          "text": "Hyaliner Knorpel",
+          "explain": "Die Matrix wäre homogen ohne sichtbare Faserzüge, mit vielen Zellgruppen."
+        },
+        {
+          "text": "Elastischer Knorpel",
+          "explain": "Er ist zellreich und hat ein feines Fasernetz."
+        },
+        {
+          "text": "Glatte Muskulatur",
+          "explain": "Glatte Muskulatur hätte viele längliche Kerne in den Zellen."
+        },
+        {
+          "text": "Sehne",
+          "explain": "In der Sehne liegen schmale Tendinozytenkerne in Reihen, nicht einzelne Zellen in Höhlen."
+        }
+      ],
+      "explanation": "**Präparat:** Faserknorpel.\n\n**Woran du es erkennst:** Dichte, deutlich sichtbare Faserzüge beherrschen das Bild. Dazwischen liegen nur **wenige, einzelne Knorpelzellen** in kleinen Höhlen.\n\n**Hintergrund:** Vorkommen: z. B. innere Anteile des Anulus fibrosus der Zwischenwirbelscheiben, Symphysis pubis, Menisci und Disci von Gelenken, Gelenkknorpel einzelner Gelenke (z. B. Kiefergelenk), Bereich der Sehnenansätze am Knochen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Knorpeltypen",
+      "image": "images/ps-knorpel-c.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps2-knorpel-vork-elastisch",
+      "type": "multiple",
+      "question": "Wo kommt elastischer Knorpel vor?",
+      "options": [
+        {
+          "text": "Ohrmuschel (Auricula)",
+          "correct": true
+        },
+        {
+          "text": "Tuba auditiva",
+          "correct": true
+        },
+        {
+          "text": "Epiglottis",
+          "correct": true
+        },
+        {
+          "text": "Lokal im Larynx (u. a. Proc. vocalis im Stellknorpel)",
+          "correct": true
+        },
+        {
+          "text": "Kleine Bronchialknorpel",
+          "correct": true
+        },
+        {
+          "text": "Symphysis pubis",
+          "explain": "Faserknorpel."
+        },
+        {
+          "text": "Gelenkflächen",
+          "explain": "In der Regel hyaliner Knorpel."
+        }
+      ],
+      "explanation": "Elastischer Knorpel: z. B. Ohrmuschel (Auricula), Tuba auditiva, Epiglottis, lokal im Larynx (u. a. Proc. vocalis im Stellknorpel), in kleinen Bronchialknorpeln.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Knorpeltypen"
+    },
+    {
+      "id": "ps2-knorpel-vork-hyalin",
+      "type": "multiple",
+      "question": "Wo kommt hyaliner Knorpel vor?",
+      "options": [
+        {
+          "text": "Atemwege",
+          "correct": true
+        },
+        {
+          "text": "Teile des Nasenskeletts",
+          "correct": true
+        },
+        {
+          "text": "Ansatz der Rippen und am Sternum",
+          "correct": true
+        },
+        {
+          "text": "Gelenkflächen",
+          "correct": true
+        },
+        {
+          "text": "Ohrmuschel",
+          "explain": "Elastischer Knorpel."
+        },
+        {
+          "text": "Menisci",
+          "explain": "Faserknorpel."
+        },
+        {
+          "text": "Epiglottis",
+          "explain": "Elastischer Knorpel."
+        }
+      ],
+      "explanation": "Hyaliner Knorpel: z. B. Atemwege, Teile des Nasenskeletts, Ansatz der Rippen, am Sternum und auf den Gelenkflächen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Knorpeltypen"
+    },
+    {
+      "id": "ps2-knorpel-vork-faser",
+      "type": "multiple",
+      "question": "Wo kommt Faserknorpel vor?",
+      "options": [
+        {
+          "text": "Innere Anteile des Anulus fibrosus der Zwischenwirbelscheiben",
+          "correct": true
+        },
+        {
+          "text": "Symphysis pubis",
+          "correct": true
+        },
+        {
+          "text": "Menisci und Disci von Gelenken",
+          "correct": true
+        },
+        {
+          "text": "Gelenkknorpel des Kiefergelenks",
+          "correct": true
+        },
+        {
+          "text": "Bereich der Sehnenansätze am Knochen",
+          "correct": true
+        },
+        {
+          "text": "Tuba auditiva",
+          "explain": "Elastischer Knorpel."
+        },
+        {
+          "text": "Trachealspangen",
+          "explain": "Hyaliner Knorpel (Atemwege)."
+        }
+      ],
+      "explanation": "Faserknorpel: z. B. innere Anteile des Anulus fibrosus der Zwischenwirbelscheiben, Symphysis pubis, Menisci und Disci von Gelenken, Gelenkknorpel einzelner Gelenke (z. B. Kiefergelenk), Bereich der Sehnenansätze am Knochen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Knorpeltypen"
+    },
+    {
+      "id": "ps2-desmal",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die im Bild markierten Strukturen zu.",
+      "image": "images/ps-desmale-osteogenese.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "answer": "Osteoklasten"
+        },
+        {
+          "n": 2,
+          "answer": "Osteoblasten"
+        },
+        {
+          "n": 3,
+          "answer": "Osteozyten"
+        },
+        {
+          "n": 4,
+          "answer": "Venöse Gefäße"
+        },
+        {
+          "n": "*",
+          "answer": "Knochenbälkchen"
+        },
+        {
+          "n": "Pfeil",
+          "answer": "Osteoidsaum"
+        }
+      ],
+      "distractors": [
+        "Chondrozyten",
+        "Arteriolen",
+        "Knochenmark"
+      ],
+      "explanation": "**Präparat:** Desmale Osteogenese.\n\n**Woran du es erkennst:** Rosa Knochenbälkchen liegen direkt in zellreichem, lockerem Bindegewebe (Mesenchym), ohne Knorpelvorstufe. An ihren Rändern sitzen Zellreihen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Osteoklasten:** Große, mehrkernige Zellen, die dem Bälkchen anliegen.\n**2 Osteoblasten:** Einreihiger Saum kubischer Zellen direkt auf der Oberfläche des Bälkchens.\n**3 Osteozyten:** Einzelne Zellen in Höhlen mitten in der rosa Knochenmatrix.\n**4 Venöse Gefäße:** Weite, dünnwandige Räume voller roter Erythrozyten.\n*** Knochenbälkchen:** Homogen rosa Matrix.\n**Pfeil Osteoidsaum:** Schmaler, blasserer Saum zwischen Osteoblasten und Knochen: noch nicht mineralisierte Matrix.\n\n**Hintergrund:** Bei der **desmalen Osteogenese** entsteht Knochen direkt aus dem Bindegewebe. Osteoblasten bilden das Osteoid, mauern sich ein und werden zu Osteozyten. Osteoklasten bauen Knochen ab.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Desmale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-zonen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Zonen zu.",
+      "image": "images/ps-chondrale-osteogenese.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 56.9,
+          "y": 25.6,
+          "answer": "Reservezone"
+        },
+        {
+          "n": 2,
+          "x": 51.4,
+          "y": 52.2,
+          "answer": "Proliferationszone (Säulenknorpel)"
+        },
+        {
+          "n": 3,
+          "x": 66.7,
+          "y": 73.3,
+          "ax": 46.5,
+          "ay": 65.8,
+          "answer": "Hypertrophiezone (Blasenknorpel)"
+        },
+        {
+          "n": 4,
+          "x": 18.1,
+          "y": 63.3,
+          "ax": 33.3,
+          "ay": 71.1,
+          "answer": "Resorptionszone"
+        },
+        {
+          "n": 5,
+          "x": 29.2,
+          "y": 83.3,
+          "answer": "Ossifikationszone"
+        }
+      ],
+      "distractors": [
+        "Perichondrium",
+        "Gelenkknorpel",
+        "Markhöhle der Diaphyse"
+      ],
+      "explanation": "**Präparat:** Chondrale Osteogenese, Epiphysenfuge des Menschen (Azan).\n\n**Woran du es erkennst:** Von oben nach unten ändert sich das Bild schrittweise: erst gleichmäßig verteilte Knorpelzellen, dann geordnete Zellsäulen, dann große, blasige Zellen, darunter Knochenbälkchen mit Mark.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Reservezone:** Hyaliner Knorpel mit hauptsächlich einzeln liegenden Chondrozyten, zwischen Epiphyse und Epiphysenfuge.\n**2 Proliferationszone:** Abgeflachte Zellen in Säulen (Geldrollen): „Säulenknorpel“.\n**3 Hypertrophiezone:** Zellen deutlich größer, blasig aufgetrieben: „Blasenknorpel“.\n**4 Resorptionszone:** Schmaler Streifen am Übergang zum Knochen: verkalkte Längswände, die Zellen gehen zugrunde.\n**5 Ossifikationszone:** Längs gerichtete Bälkchen mit Mark und Gefäßen dazwischen.\n\n**Hintergrund:** Reihenfolge von der Epiphyse zur Diaphyse: **Reserve-, Proliferations-, (Maturations-,) Hypertrophie-, Resorptions-, Ossifikationszone**.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-reihenfolge",
+      "type": "order",
+      "question": "Ordne die Zonen der Epiphysenfuge von der Epiphyse zur Diaphyse.",
+      "items": [
+        "Reservezone",
+        "Proliferationszone (Säulenknorpel)",
+        "Hypertrophiezone (Blasenknorpel)",
+        "Resorptionszone",
+        "Ossifikationszone"
+      ],
+      "explanation": "Reservezone, Proliferationszone, Hypertrophiezone, Resorptionszone, Ossifikationszone. Zwischen Proliferations- und Hypertrophiezone liegt als Übergang die Maturationszone (Reifungszone).",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-vorgaenge",
+      "type": "matching",
+      "question": "Was geschieht in welcher Zone der Epiphysenfuge?",
+      "pairs": [
+        {
+          "left": "Reservezone",
+          "right": "Hyaliner Knorpel mit hauptsächlich einzeln liegenden Chondrozyten"
+        },
+        {
+          "left": "Proliferationszone",
+          "right": "Chondroblasten mit starker Mitoseaktivität, Zellsäulen"
+        },
+        {
+          "left": "Hypertrophiezone",
+          "right": "Dickenzunahme: Zellen blasig aufgetrieben, besonders stoffwechselaktiv"
+        },
+        {
+          "left": "Resorptionszone",
+          "right": "Verkalkung der longitudinalen Knorpelwände, Chondrozyten gehen durch Apoptose zugrunde"
+        },
+        {
+          "left": "Ossifikationszone",
+          "right": "Osteoblasten bilden zunächst Geflechtknochen, Kapillaren sprossen ein"
+        }
+      ],
+      "explanation": "**Reservezone:** hyaliner Knorpel, einzeln liegende Chondrozyten. **Proliferationszone:** starke Mitoseaktivität, Säulen. **Hypertrophiezone:** blasig aufgetriebene, stoffwechselaktive Zellen. **Resorptionszone:** Verkalkung der longitudinalen Knorpelwände, Apoptose der Chondrozyten. **Ossifikationszone:** Geflechtknochen, Kapillareinsprossung, später Osteone und Lamellenknochen.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-reservezone",
+      "type": "multiple",
+      "question": "Welche Aussagen zur Reservezone der Epiphysenfuge treffen zu?",
+      "options": [
+        {
+          "text": "Sie liegt zwischen Epiphyse und Epiphysenfuge",
+          "correct": true
+        },
+        {
+          "text": "Sie besteht aus hyalinem Knorpel",
+          "correct": true
+        },
+        {
+          "text": "Die Chondrozyten liegen hauptsächlich einzeln",
+          "correct": true
+        },
+        {
+          "text": "Die Zellen sind blasig aufgetrieben",
+          "explain": "Das gilt für die Hypertrophiezone."
+        },
+        {
+          "text": "Die Zellen stehen in Säulen",
+          "explain": "Das gilt für die Proliferationszone."
+        }
+      ],
+      "explanation": "Die Reservezone liegt zwischen Epiphyse und Epiphysenfuge, besteht aus hyalinem Knorpel mit hauptsächlich einzeln liegenden Chondrozyten.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-proliferation",
+      "type": "multiple",
+      "question": "Welche Aussagen zur Proliferationszone („Säulenknorpel“) treffen zu?",
+      "options": [
+        {
+          "text": "Sie enthält Chondroblasten mit starker Mitoseaktivität",
+          "correct": true
+        },
+        {
+          "text": "Die Zellen werden durch Wachstumsfaktoren stimuliert",
+          "correct": true
+        },
+        {
+          "text": "Die Zellteilung erfolgt hauptsächlich in der Längsachse",
+          "correct": true
+        },
+        {
+          "text": "Die Zellen sind säulenförmig angeordnet und abgeflacht",
+          "correct": true
+        },
+        {
+          "text": "Die Epiphysen werden von den Diaphysen entfernt",
+          "correct": true
+        },
+        {
+          "text": "Die Chondrozyten gehen durch Apoptose zugrunde",
+          "explain": "Das geschieht in der Resorptionszone."
+        },
+        {
+          "text": "Kapillaren sprossen ein",
+          "explain": "Das geschieht in der Ossifikationszone."
+        }
+      ],
+      "explanation": "Proliferationszone = „Säulenknorpel“: Chondroblasten mit starker Mitoseaktivität, durch Wachstumsfaktoren stimuliert. Die Zellteilung erfolgt hauptsächlich in der Längsachse, daher säulenförmige Anordnung und Abflachung der Zellen. Die Epiphysen werden so von den Diaphysen entfernt (Längenwachstum).",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-maturation",
+      "type": "single",
+      "question": "Was ist die Maturationszone („Reifungszone“) der Epiphysenfuge?",
+      "options": [
+        {
+          "text": "Die Übergangszone zwischen Proliferations- und Hypertrophiezone",
+          "correct": true
+        },
+        {
+          "text": "Die Zone zwischen Reserve- und Proliferationszone"
+        },
+        {
+          "text": "Ein anderer Name für die Ossifikationszone"
+        },
+        {
+          "text": "Die Zone, in der Osteoklasten die Markhöhle erweitern",
+          "explain": "Das geschieht in der Ossifikationszone."
+        }
+      ],
+      "explanation": "Maturationszone = „Reifungszone“: Übergangszone zwischen Proliferations- und Hypertrophiezone.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-hypertrophie",
+      "type": "single",
+      "question": "Wie nennt man die Hypertrophiezone der Epiphysenfuge auch, und warum?",
+      "options": [
+        {
+          "text": "Blasenknorpel: Die Knorpelzellen nehmen an Dicke zu und erscheinen blasig aufgetrieben",
+          "correct": true
+        },
+        {
+          "text": "Säulenknorpel: Die Zellen stehen in Säulen",
+          "explain": "Säulenknorpel ist die Proliferationszone."
+        },
+        {
+          "text": "Geflechtknochen: Hier entsteht der erste Knochen",
+          "explain": "Geflechtknochen entsteht in der Ossifikationszone."
+        },
+        {
+          "text": "Reserveknorpel: Die Zellen ruhen"
+        }
+      ],
+      "explanation": "Hypertrophiezone = „**Blasenknorpel**“: Dickenzunahme der Knorpelzellen, sie erscheinen blasig aufgetrieben und sind besonders stoffwechselaktiv.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-resorption",
+      "type": "multiple",
+      "question": "Was geschieht in der Resorptionszone der Epiphysenfuge?",
+      "options": [
+        {
+          "text": "Die longitudinalen Knorpelwände verkalken",
+          "correct": true
+        },
+        {
+          "text": "Die verkalkten Wände umgeben die Zellsäulen rohrförmig",
+          "correct": true
+        },
+        {
+          "text": "Die Chondrozyten gehen durch Apoptose zugrunde",
+          "correct": true
+        },
+        {
+          "text": "Die Chondroblasten teilen sich besonders häufig",
+          "explain": "Das ist die Proliferationszone."
+        },
+        {
+          "text": "Es bilden sich Osteone",
+          "explain": "Das geschieht in der Ossifikationszone."
+        }
+      ],
+      "explanation": "Resorptionszone: Verkalkung der longitudinalen Knorpelwände, die die Zellsäulen rohrförmig umgeben. Die Chondrozyten gehen durch Apoptose zugrunde.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-chondral-ossifikation",
+      "type": "multiple",
+      "question": "Was geschieht in der Ossifikationszone?",
+      "options": [
+        {
+          "text": "Osteoblasten bilden zunächst Geflechtknochen",
+          "correct": true
+        },
+        {
+          "text": "Kapillaren sprossen ein",
+          "correct": true
+        },
+        {
+          "text": "Es bilden sich Osteone und damit Lamellenknochen",
+          "correct": true
+        },
+        {
+          "text": "Osteoklasten erweitern die Markhöhle",
+          "correct": true
+        },
+        {
+          "text": "Chondrozyten hypertrophieren",
+          "explain": "Das geschieht in der Hypertrophiezone."
+        }
+      ],
+      "explanation": "Ossifikationszone: Osteoblasten bilden zunächst Geflechtknochen, Kapillaren sprossen ein, es bilden sich Osteone und damit Lamellenknochen, Osteoklasten erweitern die Markhöhle.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
+    },
+    {
+      "id": "ps2-lamellenknochen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-lamellenknochen.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 49,
+          "y": 61,
+          "ax": 43.5,
+          "ay": 53.5,
+          "answer": "Havers-Kanal mit Gefäßen"
+        },
+        {
+          "n": 2,
+          "x": 33,
+          "y": 13,
+          "ax": 37,
+          "ay": 19,
+          "answer": "Osteozyt in seiner Lakune"
+        },
+        {
+          "n": 3,
+          "x": 47.5,
+          "y": 32,
+          "ax": 41.7,
+          "ay": 41.5,
+          "answer": "Endostale Saumzellen"
+        }
+      ],
+      "distractors": [
+        "Volkmann-Kanal",
+        "Osteoklast",
+        "Chondrozyt",
+        "Osteoblast"
+      ],
+      "explanation": "**Präparat:** Lamellenknochen (MAN 29b, Thionin-Pikrinsäure).\n\n**Woran du es erkennst:** Gelbe Knochenmatrix mit konzentrischen Linien um einen zentralen Kanal. Darin verteilt kleine, dunkle, linsenförmige Höhlen, von denen feine Linien ausstrahlen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Havers-Kanal mit Gefäßen:** Zentraler, heller Kanal in der Mitte des Osteons.\n**2 Osteozyt in seiner Lakune:** Kleine, dunkle, linsenförmige Höhle in der Matrix, darin die Zelle.\n**3 Endostale Saumzellen:** Flache Zellen, die die Wand des Havers-Kanals von innen auskleiden.\n\n**Hintergrund:** Die Osteozyten liegen in **Lakunen** und stehen über ihre Fortsätze in den **Canaliculi** miteinander in Verbindung, und zwar über **Nexus** (Gap Junctions).",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 29b"
+    },
+    {
+      "id": "ps2-lk-canaliculi",
+      "type": "single",
+      "question": "Wie heißen die feinen, dunklen Linien, die in diesem Präparat von der Zellhöhle ausstrahlen?",
+      "options": [
+        {
+          "text": "Canaliculi (Knochenkanälchen)",
+          "correct": true
+        },
+        {
+          "text": "Volkmann-Kanäle",
+          "explain": "Volkmann-Kanäle sind Gefäßkanäle, die Havers-Kanäle quer verbinden."
+        },
+        {
+          "text": "Kittlinien",
+          "explain": "Kittlinien begrenzen das Osteon nach außen."
+        },
+        {
+          "text": "Sharpey-Fasern"
+        },
+        {
+          "text": "Kollagenfibrillen"
+        }
+      ],
+      "explanation": "**Präparat:** Lamellenknochen (MAN 29b, Thionin-Pikrinsäure), Ausschnitt um einen Osteozyten.\n\n**Woran du es erkennst:** Die Färbung schlägt sich an den Wänden der Hohlräume nieder, deshalb sind Lakune und Kanälchen dunkel auf gelbem Grund.\n\n**Hintergrund:** In den **Canaliculi** liegen die Fortsätze der Osteozyten. Über sie stehen die Zellen miteinander in Verbindung.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 29b",
+      "image": "images/ps-lamellenknochen-canaliculi.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps2-lk-nexus",
+      "type": "single",
+      "question": "Wie stehen die Osteozyten untereinander in Verbindung?",
+      "options": [
+        {
+          "text": "Über Nexus (Gap Junctions)",
+          "correct": true
+        },
+        {
+          "text": "Über Desmosomen"
+        },
+        {
+          "text": "Über Tight Junctions"
+        },
+        {
+          "text": "Über Synapsen"
+        },
+        {
+          "text": "Gar nicht, sie sind in der Matrix isoliert",
+          "explain": "Ihre Fortsätze berühren sich in den Canaliculi."
+        }
+      ],
+      "explanation": "Über **Nexus (Gap Junctions)** an den Fortsätzen in den Canaliculi.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 29b"
+    },
+    {
+      "id": "ps2-lk-volkmann",
+      "type": "single",
+      "question": "Was sind Volkmann-Kanäle?",
+      "options": [
+        {
+          "text": "Querverbindungen zwischen den längs verlaufenden Gefäßen der Havers-Kanäle",
+          "correct": true
+        },
+        {
+          "text": "Die Kanälchen mit den Fortsätzen der Osteozyten",
+          "explain": "Das sind die Canaliculi."
+        },
+        {
+          "text": "Die Höhlen, in denen die Osteozyten liegen",
+          "explain": "Das sind die Lakunen."
+        },
+        {
+          "text": "Die zentralen Kanäle der Osteone",
+          "explain": "Das sind die Havers-Kanäle."
+        }
+      ],
+      "explanation": "Gefäße und Osteone können sich verzweigen bzw. den Havers-Kanal verlassen und Querverbindungen zwischen den längs verlaufenden Gefäßen der Havers-Kanäle aufbauen. Diese bezeichnet man als **Volkmann-Kanäle**.",
+      "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), MAN 29b"
+    }
+  ]
+}

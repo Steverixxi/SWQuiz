@@ -1,0 +1,1886 @@
+{
+  "chapter": "Schnitte vom Praktikum",
+  "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen)",
+  "questions": [
+    {
+      "id": "ps4-rm-uebersicht",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-rm-grau-weiss.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 90,
+          "y": 26,
+          "ax": 84,
+          "ay": 19.5,
+          "answer": "Blutgefäß, mit Erythrozyten gefüllt"
+        },
+        {
+          "n": 2,
+          "x": 95,
+          "y": 66,
+          "ax": 91,
+          "ay": 57.5,
+          "answer": "(Moto-)Neuron"
+        },
+        {
+          "n": 3,
+          "x": 70,
+          "y": 84,
+          "ax": 75.5,
+          "ay": 79.5,
+          "answer": "Interneuron"
+        },
+        {
+          "n": 4,
+          "x": 61,
+          "y": 24,
+          "ax": 54.5,
+          "ay": 28,
+          "answer": "Myelinisierte Axone in der grauen Substanz, längs"
+        },
+        {
+          "n": 5,
+          "x": 32,
+          "y": 44,
+          "ax": 26,
+          "ay": 50.5,
+          "answer": "Myelinisiertes Axon, quer"
+        },
+        {
+          "n": 6,
+          "x": 28,
+          "y": 18.5,
+          "ax": 35,
+          "ay": 13.5,
+          "answer": "Myelinisiertes Axon in der weißen Substanz, längs"
+        },
+        {
+          "n": 7,
+          "x": 9,
+          "y": 41,
+          "ax": 14,
+          "ay": 26.5,
+          "answer": "Nukleus eines Oligodendrozyten"
+        }
+      ],
+      "distractors": [
+        "Ependymzelle",
+        "Mantelzelle",
+        "Kern einer Schwann-Zelle"
+      ],
+      "explanation": "**Präparat:** Rückenmark (MAN SD 7, Semidünnschnitt, Methylenblau), Grenze zwischen weißer und grauer Substanz.\n\n**Woran du es erkennst:** Links ein dichtes Feld aus vielen dunkel umrandeten Ringen: quer getroffene Markscheiden der **weißen Substanz**. Rechts ein blasseres, feinfaseriges Gebiet mit großen Zellkörpern: die **graue Substanz**.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Blutgefäß mit Erythrozyten:** Kleines Lumen mit dunkelblauen, runden Scheibchen.\n**2 (Moto-)Neuron:** Sehr großer Zellkörper mit großem, hellem Kern und deutlichem Nukleolus.\n**3 Interneuron:** Deutlich kleinerer Nervenzellkörper in der grauen Substanz.\n**4 Myelinisierte Axone, längs:** Dunkle Doppellinien, die als Strang durch die graue Substanz ziehen.\n**5 Myelinisiertes Axon, quer:** Dunkler Ring (Markscheide) um ein helles Zentrum (Axon).\n**6 Myelinisiertes Axon, längs:** Langer, heller Schlauch mit dunklem Rand in der weißen Substanz.\n**7 Nukleus eines Oligodendrozyten:** Kleiner, runder, dunkler Kern zwischen den Markscheiden.\n\n**Hintergrund:** Im Skript trennt eine rote Linie graue und weiße Substanz. Im ZNS bilden **Oligodendrozyten** die Markscheiden.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN SD 7"
+    },
+    {
+      "id": "ps4-rm-grau-weiss",
+      "type": "single",
+      "question": "In welchem Bereich dieses Präparats liegt die weiße Substanz?",
+      "options": [
+        {
+          "text": "Links, wo dicht an dicht die dunkel umrandeten Ringe liegen",
+          "correct": true
+        },
+        {
+          "text": "Rechts, wo die großen Zellkörper liegen",
+          "explain": "Zellkörper von Neuronen liegen in der grauen Substanz."
+        },
+        {
+          "text": "Unten, im hellen Bereich ohne Ringe"
+        },
+        {
+          "text": "Weiße und graue Substanz lassen sich hier nicht trennen"
+        }
+      ],
+      "explanation": "**Präparat:** Rückenmark (MAN SD 7, Semidünnschnitt, Methylenblau).\n\n**Woran du es erkennst:** Die weiße Substanz besteht aus myelinisierten Axonen: Im Querschnitt sieht man viele dunkle Ringe (Markscheiden). Die graue Substanz enthält die Zellkörper der Neurone und Neuropil.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN SD 7",
+      "image": "images/ps-rm-grau-weiss.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps4-rm-neurone",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-rm-neurone.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 42,
+          "y": 92.5,
+          "ax": 50.5,
+          "ay": 96,
+          "answer": "Kapillare"
+        },
+        {
+          "n": 2,
+          "x": 13,
+          "y": 24.5,
+          "ax": 4,
+          "ay": 24.5,
+          "answer": "Interneuron"
+        },
+        {
+          "n": 3,
+          "x": 67,
+          "y": 13,
+          "answer": "Neuropil"
+        },
+        {
+          "n": 4,
+          "x": 25,
+          "y": 89,
+          "ax": 31,
+          "ay": 91.5,
+          "answer": "Kern einer Makroglia-Zelle (Astrozyt)"
+        },
+        {
+          "n": 5,
+          "x": 42,
+          "y": 37,
+          "ax": 34.5,
+          "ay": 35,
+          "answer": "Dendrit"
+        },
+        {
+          "n": 6,
+          "x": 58,
+          "y": 82.5,
+          "ax": 48.5,
+          "ay": 78.5,
+          "answer": "Axon"
+        }
+      ],
+      "distractors": [
+        "Oligodendrozyt",
+        "Mantelzelle",
+        "Ependymzelle",
+        "Nissl-Scholle"
+      ],
+      "explanation": "**Präparat:** Rückenmark, graue Substanz (MAN SD 7, Semidünnschnitt, Methylenblau), starke Vergrößerung.\n\n**Woran du es erkennst:** Mehrere sehr große, kantige Zellkörper mit großem, hellem Kern, markantem Nukleolus und fleckig dunklem Zytoplasma. Dazwischen ein feines, blasses Geflecht.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kapillare:** Kleines Gefäß mit dunkel gefärbten Erythrozyten im Lumen.\n**2 Interneuron:** Kleiner, blasser Nervenzellkörper mit rundem Kern.\n**3 Neuropil:** Feines, blasses Geflecht zwischen den Zellkörpern, ohne Somata.\n**4 Kern einer Makroglia-Zelle:** Kleiner, runder bis ovaler Kern ohne sichtbares eigenes Zytoplasma.\n**5 Dendrit:** Breiter Fortsatz, der sich allmählich verjüngt und fleckige, dunkle Schollen wie das Soma enthält.\n**6 Axon:** Abgang an einer hellen, schollenfreien Stelle des Zellkörpers (Axonhügel, im Skript grün umrandet).\n\n**Hintergrund:** Kriterium im Lichtmikroskop: **Nissl-Schollen** (raues ER) reichen in die Dendriten hinein, fehlen aber am Axonhügel und im Axon.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN SD 7"
+    },
+    {
+      "id": "ps4-rm-axon-dendrit",
+      "type": "single",
+      "question": "Woran erkennst du in diesem Präparat, dass der markierte Fortsatz ein Dendrit und kein Axon ist?",
+      "options": [
+        {
+          "text": "Er enthält dunkle Nissl-Schollen wie der Zellkörper",
+          "correct": true
+        },
+        {
+          "text": "Er trägt eine Markscheide",
+          "explain": "Eine Markscheide wäre ein Merkmal des Axons."
+        },
+        {
+          "text": "Er ist der dünnste Fortsatz der Zelle"
+        },
+        {
+          "text": "Er entspringt an einem hellen, schollenfreien Hügel",
+          "explain": "Das beschreibt den Axonhügel."
+        }
+      ],
+      "explanation": "Kriterien zur Unterscheidung: **Nissl-Schollen** kommen nur in Dendriten (und im Soma) vor, eine **Myelinscheide** nur an Axonen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN SD 7",
+      "image": "images/ps-rm-neurone.jpg",
+      "blind": true,
+      "marks": [
+        {
+          "n": 5,
+          "x": 42,
+          "y": 37,
+          "ax": 34.5,
+          "ay": 35
+        }
+      ]
+    },
+    {
+      "id": "ps4-em-neuron",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-neuron.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 43,
+          "y": 44,
+          "answer": "Nukleus"
+        },
+        {
+          "n": 2,
+          "x": 43,
+          "y": 31,
+          "answer": "Nukleolus"
+        },
+        {
+          "n": 3,
+          "x": 91,
+          "y": 5,
+          "ax": 79,
+          "ay": 4,
+          "answer": "Myelinscheide"
+        },
+        {
+          "n": 4,
+          "x": 38,
+          "y": 59.5,
+          "ax": 34,
+          "ay": 62,
+          "answer": "Mitochondrium"
+        },
+        {
+          "n": 5,
+          "x": 23,
+          "y": 74,
+          "ax": 33,
+          "ay": 77,
+          "answer": "Neurit: Dendrit"
+        },
+        {
+          "n": 6,
+          "x": 10,
+          "y": 54,
+          "ax": 15,
+          "ay": 53.5,
+          "answer": "Raues ER"
+        },
+        {
+          "n": 7,
+          "x": 79,
+          "y": 13.5,
+          "ax": 71.5,
+          "ay": 13.5,
+          "answer": "Golgi-Apparat"
+        },
+        {
+          "n": 8,
+          "x": 85,
+          "y": 45,
+          "answer": "Neuropil"
+        }
+      ],
+      "distractors": [
+        "Axonhügel",
+        "Basalmembran",
+        "Synaptische Vesikel"
+      ],
+      "explanation": "**Präparat:** Neuron im Elektronenmikroskop.\n\n**Woran du es erkennst:** In der Bildmitte ein großer Zellkörper mit hellem, gelapptem Kern und sehr dunklem Nukleolus. Rundherum liegt ein dichtes Gewirr aus kleinen Anschnitten, viele davon mit dicker schwarzer Hülle.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Nukleus:** Großer, heller Kern mit unregelmäßig eingebuchteter Kernhülle.\n**2 Nukleolus:** Sehr dunkler, kompakter Fleck im Kern.\n**3 Myelinscheide:** Dicker, schwarzer Ring um ein Axon in der Umgebung.\n**4 Mitochondrium:** Kleines, dunkleres, ovales Organell im Zytoplasma.\n**5 Dendrit:** Breiter Fortsatz, der aus dem Zellkörper nach unten zieht und Organellen enthält. Er trägt keine Myelinscheide.\n**6 Raues ER:** Kleine Membranstapel im Zytoplasma nahe dem Kern.\n**7 Golgi-Apparat:** Stapel glatter Zisternen nahe dem Kern.\n**8 Neuropil:** Die Umgebungsstrukturen des Neurons: dichtes Geflecht aus Fortsätzen.\n\n**Hintergrund:** Neurone im ZNS haben **keine Basalmembran**. Dendriten und Axone unterscheidet man eindeutig so: **Nur Axone können eine Myelinscheide tragen**, Dendriten sind nicht myelinisiert. Bestandteile von Gliazellen sind in diesem Bild nicht eindeutig zuzuordnen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Neuron"
+    },
+    {
+      "id": "ps4-em-neuron-bm",
+      "type": "single",
+      "question": "Haben Neurone im ZNS eine Basalmembran?",
+      "options": [
+        {
+          "text": "Nein",
+          "correct": true
+        },
+        {
+          "text": "Ja, jedes Neuron hat eine eigene"
+        },
+        {
+          "text": "Ja, aber nur myelinisierte Neurone"
+        },
+        {
+          "text": "Nur am Axonhügel"
+        }
+      ],
+      "explanation": "**Nein.** Neurone im ZNS haben keine Basalmembran.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Neuron"
+    },
+    {
+      "id": "ps4-em-neuron-neuropil",
+      "type": "single",
+      "question": "Was wird in der EM-Aufnahme eines Neurons als Neuropil bezeichnet?",
+      "options": [
+        {
+          "text": "Die Umgebungsstrukturen des einzelnen Neurons",
+          "correct": true
+        },
+        {
+          "text": "Das Zytoplasma des Zellkörpers",
+          "explain": "Das ist das Perikaryon."
+        },
+        {
+          "text": "Die Myelinscheiden"
+        },
+        {
+          "text": "Der Zellkern mit Nukleolus"
+        }
+      ],
+      "explanation": "Die Umgebungsstrukturen des einzelnen Neurons im Zentrum werden als **Neuropil** bezeichnet: ein dichtes Geflecht aus Axonen, Dendriten und glialen Fortsätzen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Neuron"
+    },
+    {
+      "id": "ps4-em-neuron-unterscheidung",
+      "type": "single",
+      "question": "Wie können Dendriten von Axonen im EM eindeutig unterschieden werden?",
+      "options": [
+        {
+          "text": "Nur Axone können eine Myelinscheide tragen, Dendriten sind nicht myelinisiert",
+          "correct": true
+        },
+        {
+          "text": "Nur Dendriten können eine Myelinscheide tragen",
+          "explain": "Genau umgekehrt."
+        },
+        {
+          "text": "Axone enthalten Nissl-Schollen, Dendriten nicht",
+          "explain": "Nissl-Schollen (rER) kommen in Dendriten vor, nicht im Axon."
+        },
+        {
+          "text": "Dendriten enthalten keine Mitochondrien"
+        }
+      ],
+      "explanation": "**Nur Axone** können eine Myelinscheide tragen, Dendriten sind nicht myelinisiert.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Neuron"
+    },
+    {
+      "id": "ps4-em-axonursprung",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-axonursprung.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 45,
+          "y": 9,
+          "answer": "Nukleus mit Kernmembran"
+        },
+        {
+          "n": 2,
+          "x": 18,
+          "y": 30,
+          "answer": "Mitochondrium"
+        },
+        {
+          "n": 3,
+          "x": 36,
+          "y": 26,
+          "ax": 31,
+          "ay": 25.5,
+          "answer": "Raues ER"
+        },
+        {
+          "n": 4,
+          "x": 74,
+          "y": 74,
+          "ax": 66,
+          "ay": 74,
+          "answer": "Faszikulierte Mikrotubuli im Axon"
+        },
+        {
+          "n": 5,
+          "x": 35,
+          "y": 91,
+          "ax": 48,
+          "ay": 87,
+          "answer": "Raues ER im Dendriten (Axonabgang)"
+        },
+        {
+          "n": 6,
+          "x": 94,
+          "y": 57,
+          "ax": 89.5,
+          "ay": 44.5,
+          "answer": "Zellgrenze des Neurons"
+        }
+      ],
+      "distractors": [
+        "Myelinscheide",
+        "Golgi-Apparat",
+        "Synaptischer Spalt"
+      ],
+      "explanation": "**Präparat:** Neuron mit Axonursprung im Elektronenmikroskop.\n\n**Woran du es erkennst:** Oben der Rand des Zellkerns. Darunter verjüngt sich der Zellkörper trichterförmig zu einem Fortsatz, in dem dichte, parallele Stränge nach unten ziehen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Nukleus mit Kernmembran:** Großes, feinkörniges Feld am oberen Bildrand, scharf begrenzt.\n**2 Mitochondrium:** Rundes bis ovales, dunkleres Organell im Zytoplasma.\n**3 Raues ER:** Lang gestreckte, schmale Membranprofile im Zytoplasma.\n**4 Faszikulierte Mikrotubuli:** Deutlich sichtbare, gebündelte Stränge im Fortsatz. Sie kommen nur in Axonen vor.\n**5 Raues ER im Dendriten:** An dieser Stelle ist noch rER sichtbar, es handelt sich also um einen Dendriten. Der Axonabgang liegt hier an einem Dendriten.\n**6 Zellgrenze:** Membran, die das Neuron vom umgebenden Neuropil trennt.\n\n**Hintergrund:** Die deutlich sichtbaren Stränge im Axon sind **faszikulierte Mikrotubuli**, die nur in Axonen vorkommen. In diesem Fall liegt der **Axonabgang an einem Dendriten**, in dem rER sichtbar ist.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Neuron mit Axonursprung"
+    },
+    {
+      "id": "ps4-em-axon-mikrotubuli",
+      "type": "single",
+      "question": "Welche Struktur im EM-Bild kommt nur in Axonen vor und hilft, den Axonursprung zu erkennen?",
+      "options": [
+        {
+          "text": "Faszikulierte (gebündelte) Mikrotubuli",
+          "correct": true
+        },
+        {
+          "text": "Raues ER",
+          "explain": "rER fehlt im Axon, es kommt im Soma und in Dendriten vor."
+        },
+        {
+          "text": "Mitochondrien",
+          "explain": "Mitochondrien gibt es in allen Zellabschnitten."
+        },
+        {
+          "text": "Der Nukleolus"
+        }
+      ],
+      "explanation": "Die deutlich sichtbaren Stränge im Axon sind **faszikulierte Mikrotubuli**, die ebenfalls nur in Axonen vorkommen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Neuron mit Axonursprung"
+    },
+    {
+      "id": "ps4-em-axon-abgang",
+      "type": "single",
+      "question": "Wo entspringt das Axon in der EM-Aufnahme „Neuron mit Axonursprung“?",
+      "options": [
+        {
+          "text": "An einem Dendriten, in dem noch rER sichtbar ist",
+          "correct": true
+        },
+        {
+          "text": "Direkt am Zellkern"
+        },
+        {
+          "text": "An einem anderen Axon"
+        },
+        {
+          "text": "An einer Synapse"
+        }
+      ],
+      "explanation": "Die Grenze zwischen Axon, Dendrit und Soma ist im Skript in Cyan eingezeichnet. In diesem Fall liegt der **Axonabgang an einem Dendriten**, in dem rER sichtbar ist. Meistens entspringt das Axon am Axonhügel des Somas.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Neuron mit Axonursprung"
+    },
+    {
+      "id": "ps4-em-synapsen",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-synapsen.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 23,
+          "y": 48,
+          "answer": "Synaptische Vesikel"
+        },
+        {
+          "n": 2,
+          "x": 27,
+          "y": 71,
+          "ax": 25,
+          "ay": 62.5,
+          "answer": "Synapse mit prä- und postsynaptischer Membran und synaptischem Spalt"
+        },
+        {
+          "n": 3,
+          "x": 81,
+          "y": 35,
+          "answer": "Axon (myelinisiert)"
+        },
+        {
+          "n": 4,
+          "x": 84,
+          "y": 13,
+          "ax": 76,
+          "ay": 21.5,
+          "answer": "Myelinscheide"
+        },
+        {
+          "n": 5,
+          "x": 42,
+          "y": 84,
+          "answer": "Mitochondrium"
+        }
+      ],
+      "distractors": [
+        "Nukleus",
+        "Ranvier-Schnürring",
+        "Desmosom"
+      ],
+      "explanation": "**Präparat:** Synapsen im Rückenmark im Elektronenmikroskop.\n\n**Woran du es erkennst:** Viele Zellfortsätze liegen dicht aneinander. Einige sind prall mit kleinen runden Bläschen gefüllt. An mehreren Stellen liegen zwei Membranen parallel und verdichtet aneinander.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Synaptische Vesikel:** Wolke vieler kleiner, runder Bläschen in einer präsynaptischen Endigung.\n**2 Synapse:** Zwei parallel verlaufende, verdichtete Membranen mit schmalem Spalt dazwischen, die Vesikel liegen auf der präsynaptischen Seite.\n**3 Axon (myelinisiert):** Großer, heller Anschnitt innerhalb einer dicken schwarzen Hülle.\n**4 Myelinscheide:** Dickes, schwarzes Band um das Axon.\n**5 Mitochondrium:** Organell mit dicht gepackten inneren Membranen (Cristae).\n\n**Hintergrund:** Im Bild sind **acht (8) Synapsen** eindeutig zu erkennen. Dendriten sind hier nicht eindeutig zuzuordnen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Synapsen im Rückenmark"
+    },
+    {
+      "id": "ps4-em-synapsen-anzahl",
+      "type": "single",
+      "question": "Wie viele Synapsen sind in der EM-Aufnahme „Synapsen im Rückenmark“ eindeutig zu erkennen?",
+      "options": [
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "explanation": "**Acht (8)** Synapsen (im Skript grün eingekreist).",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Synapsen im Rückenmark",
+      "image": "images/ps-em-synapsen.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps4-em-synapsen-merkmale",
+      "type": "multiple",
+      "question": "Welche typischen strukturellen Merkmale hat eine Synapse im EM?",
+      "options": [
+        {
+          "text": "Präsynaptische Membran",
+          "correct": true
+        },
+        {
+          "text": "Postsynaptische Membran",
+          "correct": true
+        },
+        {
+          "text": "Synaptischer Spalt",
+          "correct": true
+        },
+        {
+          "text": "Synaptische Vesikel",
+          "correct": true
+        },
+        {
+          "text": "Myelinscheide"
+        },
+        {
+          "text": "Basallamina im Spalt"
+        }
+      ],
+      "explanation": "Synapsen erkennt man an **prä- und postsynaptischer Membran, synaptischem Spalt und synaptischen Vesikeln**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Synapsen im Rückenmark"
+    },
+    {
+      "id": "ps4-ependym",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-rm-zentralkanal.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 80,
+          "y": 36,
+          "ax": 67,
+          "ay": 41,
+          "answer": "Zytoplasma von Ependymzellen"
+        },
+        {
+          "n": 2,
+          "x": 82,
+          "y": 53,
+          "ax": 70,
+          "ay": 53,
+          "answer": "Kerne von Ependymzellen"
+        },
+        {
+          "n": 3,
+          "x": 8,
+          "y": 42,
+          "ax": 17,
+          "ay": 41.5,
+          "answer": "Basale Fortsätze (Tanyzyten)"
+        },
+        {
+          "n": 4,
+          "x": 7,
+          "y": 72,
+          "ax": 11,
+          "ay": 65.5,
+          "answer": "Kern einer Gliazelle"
+        },
+        {
+          "n": 5,
+          "x": 91,
+          "y": 20,
+          "ax": 91.5,
+          "ay": 11,
+          "answer": "Kapillare"
+        }
+      ],
+      "distractors": [
+        "Becherzelle",
+        "Motoneuron",
+        "Kinozilien",
+        "Oligodendrozyt in der weißen Substanz"
+      ],
+      "explanation": "**Präparat:** Rückenmark des Menschen (MAN 38, HE), Zentralkanal.\n\n**Woran du es erkennst:** Ein ovaler Hohlraum, ausgekleidet von einer Lage hoher Zellen mit dicht stehenden, dunklen Kernen. Rundherum blassrosa, feinfaseriges Gewebe.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Zytoplasma von Ependymzellen:** Rosa Saum zwischen der dunklen Kernreihe und dem Lumen.\n**2 Kerne von Ependymzellen:** Dicht gedrängte, dunkelviolette Kerne in einer Reihe um den Kanal.\n**3 Basale Fortsätze (Tanyzyten):** Feine Fasern, die von der Basis der Ependymzellen radiär in das umgebende Gewebe ziehen.\n**4 Kern einer Gliazelle:** Kleiner, dunkler Kern frei im blassrosa Gewebe.\n**5 Kapillare:** Kleiner Ring mit Lumen im umgebenden Gewebe.\n\n**Hintergrund:** Der markierte Zelltyp ist die **Ependymzelle**. Ependymzellen kleiden die inneren Liquorräume aus, hier den Zentralkanal des Rückenmarks.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN 38"
+    },
+    {
+      "id": "ps4-ependym-zelltyp",
+      "type": "single",
+      "question": "Welcher Zelltyp kleidet den Hohlraum in diesem Präparat aus?",
+      "options": [
+        {
+          "text": "Ependymzellen",
+          "correct": true
+        },
+        {
+          "text": "Endothelzellen",
+          "explain": "Endothel ist ganz flach und kleidet Gefäße aus."
+        },
+        {
+          "text": "Mesothelzellen",
+          "explain": "Mesothel kleidet Körperhöhlen aus."
+        },
+        {
+          "text": "Oligodendrozyten",
+          "explain": "Oligodendrozyten bilden die Markscheiden im ZNS."
+        },
+        {
+          "text": "Schwann-Zellen",
+          "explain": "Schwann-Zellen gibt es nur im PNS."
+        },
+        {
+          "text": "Mantelzellen",
+          "explain": "Mantelzellen umgeben Neurone in Ganglien."
+        }
+      ],
+      "explanation": "**Präparat:** Rückenmark des Menschen (MAN 38, HE), Zentralkanal.\n\n**Woran du es erkennst:** Der Hohlraum liegt mitten im Nervengewebe und ist von einer einzelnen Lage hoher Zellen mit dicht stehenden Kernen ausgekleidet.\n\n**Hintergrund:** **Ependymzellen** sind Gliazellen des ZNS. Ihre basalen Fortsätze werden im Skript als Tanyzyten bezeichnet.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN 38",
+      "image": "images/ps-rm-zentralkanal.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps4-nerv-uebersicht",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-nerv-laengs-uebersicht.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 43.5,
+          "y": 10,
+          "ax": 40,
+          "ay": 15,
+          "answer": "Septum aus Bindegewebe zwischen zwei Nervenfaserbündeln"
+        },
+        {
+          "n": 2,
+          "x": 75,
+          "y": 39,
+          "answer": "Einzelnes Nervenfaserbündel"
+        },
+        {
+          "n": 3,
+          "x": 20,
+          "y": 67,
+          "ax": 15.5,
+          "ay": 59.5,
+          "answer": "Blutgefäß im Bindegewebe"
+        },
+        {
+          "n": 4,
+          "x": 65,
+          "y": 82.5,
+          "ax": 61.5,
+          "ay": 74,
+          "answer": "Kerne von Schwann-Zellen"
+        },
+        {
+          "n": 5,
+          "x": 56,
+          "y": 54.5,
+          "ax": 49,
+          "ay": 53,
+          "answer": "Myelin"
+        }
+      ],
+      "distractors": [
+        "Glatte Muskelzellen",
+        "Kollagenfaserbündel einer Sehne",
+        "Ranvier-Schnürring"
+      ],
+      "explanation": "**Präparat:** Peripherer Nerv des Menschen (MAN 35, HE), Längsschnitt.\n\n**Woran du es erkennst:** Lange, parallel und leicht **wellig** verlaufende Fasern, die blass und schaumig wirken. Dazwischen längliche Kerne. Helle Spalten trennen einzelne Bündel.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Septum aus Bindegewebe:** Heller Streifen zwischen zwei Nervenfaserbündeln.\n**2 Einzelnes Nervenfaserbündel:** Breites Bündel parallel verlaufender Nervenfasern.\n**3 Blutgefäß im Bindegewebe:** Kleiner, dunkel umrandeter Ring im hellen Septum.\n**4 Kerne von Schwann-Zellen:** Längliche, dunkle Kerne, die den Nervenfasern anliegen.\n**5 Myelin:** Helle, ausgewaschen wirkende Streifen: Das lipidreiche Myelin wird bei der Präparation herausgelöst.\n\n**Hintergrund:** Im HE-Paraffinschnitt ist Myelin ausgewaschen und erscheint deshalb hell. Im PNS bilden **Schwann-Zellen** die Markscheiden.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN 35"
+    },
+    {
+      "id": "ps4-nerv-detail",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-nerv-laengs-detail.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 54,
+          "y": 6,
+          "ax": 46.5,
+          "ay": 7,
+          "answer": "Axon"
+        },
+        {
+          "n": 2,
+          "x": 46,
+          "y": 22.5,
+          "ax": 38.5,
+          "ay": 21,
+          "answer": "Myelinscheide"
+        },
+        {
+          "n": 3,
+          "x": 27,
+          "y": 50,
+          "ax": 19,
+          "ay": 46.5,
+          "answer": "Ranvier-Schnürring"
+        },
+        {
+          "n": 4,
+          "x": 60,
+          "y": 33,
+          "ax": 58.5,
+          "ay": 44.5,
+          "answer": "Kern einer Schwann-Zelle"
+        }
+      ],
+      "distractors": [
+        "Schmidt-Lanterman-Inzisur",
+        "Kern eines Fibrozyten im Perineurium",
+        "Kollagenfaser"
+      ],
+      "explanation": "**Präparat:** Peripherer Nerv des Menschen (MAN 35, HE), Längsschnitt, starke Vergrößerung.\n\n**Woran du es erkennst:** Wellig verlaufende Nervenfasern. Jede besteht aus einem dünnen, durchgehenden, kräftiger gefärbten Faden in der Mitte und einem hellen Hof darum.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Axon:** Dünner, rosa Faden in der Mitte der Nervenfaser.\n**2 Myelinscheide:** Heller, schaumig wirkender Hof um das Axon. Das Myelin ist ausgewaschen.\n**3 Ranvier-Schnürring:** Stelle, an der die hellen Myelinauftreibungen unterbrochen sind und das Axon als durchgehende Linie sichtbar bleibt.\n**4 Kern einer Schwann-Zelle:** Länglicher, dunkler Kern, der der Nervenfaser außen anliegt.\n\n**Hintergrund:** Einen **Ranvier-Schnürring** erkennst du im LM an den ballonartigen Auftreibungen des Myelins (weiß, da ausgewaschen). Zwischen den Myelinauftreibungen bleibt das Axon als durchgehende Linie sichtbar. Die Basalmembran der Schwann-Zellen ist im Skript gelb nachgezeichnet.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN 35"
+    },
+    {
+      "id": "ps4-nerv-quer",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-nerv-quer.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 76,
+          "y": 25,
+          "ax": 68.5,
+          "ay": 25,
+          "answer": "Einzelne Nervenfaser (Axon + Myelin)"
+        },
+        {
+          "n": 2,
+          "x": 49,
+          "y": 50,
+          "ax": 43,
+          "ay": 44.5,
+          "answer": "Axon"
+        },
+        {
+          "n": 3,
+          "x": 31,
+          "y": 8.5,
+          "ax": 24,
+          "ay": 13,
+          "answer": "Kerne von Schwann-Zellen oder endoneuralen Fibroblasten"
+        },
+        {
+          "n": 4,
+          "x": 90,
+          "y": 26,
+          "ax": 87,
+          "ay": 37,
+          "answer": "Kerne von Perineuralzellen bzw. Fibrozyten der Perineuralscheide"
+        },
+        {
+          "n": 5,
+          "x": 89,
+          "y": 18,
+          "ax": 81.5,
+          "ay": 16.5,
+          "answer": "Perineurium"
+        },
+        {
+          "n": 6,
+          "x": 34,
+          "y": 26,
+          "ax": 34,
+          "ay": 34,
+          "answer": "Basallamina von Schwann-Zellen"
+        },
+        {
+          "n": 7,
+          "x": 7.5,
+          "y": 73,
+          "ax": 6.5,
+          "ay": 86,
+          "answer": "Myelinscheide (ausgewaschen)"
+        },
+        {
+          "n": 8,
+          "x": 80,
+          "y": 74,
+          "ax": 87.5,
+          "ay": 72.5,
+          "answer": "Kapillare"
+        }
+      ],
+      "distractors": [
+        "Epineurium",
+        "Mantelzellen",
+        "Univakuoläre Adipozyten"
+      ],
+      "explanation": "**Präparat:** Peripherer Nerv des Menschen (MAN 35, HE), Querschnitt.\n\n**Woran du es erkennst:** Dicht gepackte, helle, runde „Löcher“, jedes mit einem kleinen, rosa Punkt in der Mitte. Das ganze Feld ist von einer kräftig rosa, mehrlagigen Hülle umgeben.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Einzelne Nervenfaser:** Ein heller Ring mit Punkt in der Mitte: Axon plus Myelinscheide.\n**2 Axon:** Kleiner rosa Punkt im Zentrum des hellen Rings.\n**3 Kerne von Schwann-Zellen oder endoneuralen Fibroblasten:** Dunkle Kerne zwischen den Nervenfasern. Im Querschnitt sind die beiden Zelltypen nicht sicher zu trennen.\n**4 Kerne von Perineuralzellen:** Längliche Kerne in der rosa Hülle.\n**5 Perineurium:** Kräftig rosa, konzentrisch geschichtete Hülle um das Faserbündel.\n**6 Basallamina von Schwann-Zellen:** Feine rosa Linie außen um den hellen Ring.\n**7 Myelinscheide:** Heller, leer wirkender Ring um das Axon.\n**8 Kapillare:** Kleines Gefäß im Endoneurium nahe der Hülle.\n\n**Hintergrund:** **Nervenfaser = Axon + Myelinscheide.** Achtung: Die hellen Ringe sind keine Fettzellen. Jeder hat ein Axon im Zentrum.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN 35"
+    },
+    {
+      "id": "ps4-nerv-quer-erkennen",
+      "type": "single",
+      "question": "Welches Gewebe ist hier quer getroffen?",
+      "options": [
+        {
+          "text": "Peripherer Nerv",
+          "correct": true
+        },
+        {
+          "text": "Univakuoläres Fettgewebe",
+          "explain": "Fettzellen sind größer, haben einen randständigen Kern und keinen Punkt (Axon) im Zentrum."
+        },
+        {
+          "text": "Skelettmuskulatur",
+          "explain": "Muskelfasern sind im Querschnitt homogen rosa gefüllt."
+        },
+        {
+          "text": "Sehne",
+          "explain": "Eine Sehne zeigt im Querschnitt dicht gepacktes rosa Kollagen ohne helle Ringe."
+        },
+        {
+          "text": "Schilddrüse",
+          "explain": "Follikel sind mit rosa Kolloid gefüllt und von kubischem Epithel umgeben."
+        },
+        {
+          "text": "Glatte Muskulatur"
+        }
+      ],
+      "explanation": "**Präparat:** Peripherer Nerv des Menschen (MAN 35, HE), Querschnitt.\n\n**Woran du es erkennst:** Viele helle Ringe (ausgewaschene Myelinscheiden), jeder mit einem rosa Punkt (Axon) in der Mitte, zusammengefasst von einer rosa, geschichteten Hülle (Perineurium).",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), MAN 35",
+      "image": "images/ps-nerv-quer.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps4-em-ranvier",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-ranvier.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 64.5,
+          "y": 43,
+          "ax": 64.5,
+          "ay": 34,
+          "answer": "Nodale Region des Schnürrings"
+        },
+        {
+          "n": 2,
+          "x": 41,
+          "y": 39,
+          "ax": 41,
+          "ay": 31,
+          "answer": "Paranodale Region"
+        },
+        {
+          "n": 3,
+          "x": 79,
+          "y": 11,
+          "answer": "Zytoplasma einer Schwann-Zelle"
+        },
+        {
+          "n": 4,
+          "x": 91,
+          "y": 11.5,
+          "ax": 84.5,
+          "ay": 6.5,
+          "answer": "Basalmembran einer Schwann-Zelle"
+        },
+        {
+          "n": 5,
+          "x": 6,
+          "y": 76.5,
+          "answer": "Myelin"
+        },
+        {
+          "n": 6,
+          "x": 57,
+          "y": 52,
+          "answer": "Axon"
+        }
+      ],
+      "distractors": [
+        "Schmidt-Lanterman-Inzisur",
+        "Synaptischer Spalt",
+        "Perineurium"
+      ],
+      "explanation": "**Präparat:** Ranvier-Schnürring im Elektronenmikroskop, Längsschnitt einer markhaltigen Nervenfaser.\n\n**Woran du es erkennst:** Ein heller Strang (Axon) wird oben und unten von dicken schwarzen Bändern begleitet. In der Bildmitte sind die Bänder unterbrochen und enden in vielen kleinen Schlaufen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Nodale Region:** Der kurze Abschnitt ohne Myelin, an dem das Axon frei liegt.\n**2 Paranodale Region:** Abschnitt beidseits des Knotens, in dem die Myelinlamellen in Schlaufen am Axon enden.\n**3 Zytoplasma einer Schwann-Zelle:** Organellenreicher Saum außen auf dem Myelin.\n**4 Basalmembran einer Schwann-Zelle:** Feine Linie außen um die Schwann-Zelle.\n**5 Myelin:** Dickes, tiefschwarzes Band.\n**6 Axon:** Heller Strang in der Mitte mit längs verlaufenden Filamenten.\n\n**Hintergrund:** Der durchgehend myelinisierte Abschnitt zwischen zwei Schnürringen heißt **Internodium** (im Bild ganz links, wo das Myelin wieder kompakt ist). Myelin erscheint im EM schwarz, weil die Osmiumtetroxid-Fixierung mit dem stark lipidhaltigen Myelin reagiert (Myelin ist osmiophil).",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Ranvier-Schnürring"
+    },
+    {
+      "id": "ps4-em-ranvier-internodium",
+      "type": "single",
+      "question": "Wie heißt der durchgehend myelinisierte Abschnitt einer Nervenfaser zwischen zwei Ranvier-Schnürringen?",
+      "options": [
+        {
+          "text": "Internodium",
+          "correct": true
+        },
+        {
+          "text": "Paranodium",
+          "explain": "Die paranodale Region liegt direkt neben dem Knoten, dort enden die Myelinlamellen in Schlaufen."
+        },
+        {
+          "text": "Nodium",
+          "explain": "Die nodale Region ist der myelinfreie Knoten selbst."
+        },
+        {
+          "text": "Axonhügel"
+        },
+        {
+          "text": "Initialsegment"
+        }
+      ],
+      "explanation": "Am Ranvier-Schnürring unterscheidet man die **nodale Region** (ohne Myelin), die **paranodalen Regionen** beidseits davon und das **Internodium**, den myelinisierten Abschnitt zwischen zwei Schnürringen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM Ranvier-Schnürring"
+    },
+    {
+      "id": "ps4-em-marklos",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-marklose-axone.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 26,
+          "y": 22,
+          "answer": "Zytoplasma einer Schwann-Zelle"
+        },
+        {
+          "n": 2,
+          "x": 11,
+          "y": 45,
+          "answer": "Mitochondrium"
+        },
+        {
+          "n": 3,
+          "x": 42,
+          "y": 45.5,
+          "ax": 41.5,
+          "ay": 39.5,
+          "answer": "Mikrotubuli (quer)"
+        },
+        {
+          "n": 4,
+          "x": 21,
+          "y": 80,
+          "ax": 15,
+          "ay": 73.5,
+          "answer": "Neurofilamente"
+        },
+        {
+          "n": 5,
+          "x": 56,
+          "y": 68,
+          "ax": 49,
+          "ay": 71,
+          "answer": "Basallamina"
+        },
+        {
+          "n": 6,
+          "x": 68,
+          "y": 32,
+          "answer": "Markloses Axon"
+        }
+      ],
+      "distractors": [
+        "Myelinscheide",
+        "Kollagenfibrillen",
+        "Synaptische Vesikel"
+      ],
+      "explanation": "**Präparat:** Periphere marklose Axone im Elektronenmikroskop.\n\n**Woran du es erkennst:** Mehrere rundliche Anschnitte, gefüllt mit vielen kleinen Kreisen und Punkten, liegen eingebettet in das Zytoplasma einer Hüllzelle. Eine dicke schwarze Myelinscheide fehlt.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Zytoplasma einer Schwann-Zelle:** Körniges Zytoplasmaband, das die Axone umgibt.\n**2 Mitochondrium:** Großes, ovales, dichtes Organell im Axon.\n**3 Mikrotubuli:** Kleine runde Ringe mit hellem Zentrum: quer getroffene Röhrchen.\n**4 Neurofilamente:** Noch kleinere, kompakte Punkte in Gruppen zwischen den Mikrotubuli.\n**5 Basallamina:** Feine, durchgehende Linie zwischen der Hüllzelle und dem angrenzenden Gewebe.\n**6 Markloses Axon:** Ein ganzer rundlicher Anschnitt mit Mikrotubuli und Neurofilamenten, nur von Schwann-Zell-Zytoplasma umgeben.\n\n**Hintergrund:** In den Axonen liegen **Mitochondrien, Mikrotubuli und Neurofilamente**. Marklose Axone sind in Schwann-Zellen eingebettet, ohne dass diese eine Myelinscheide wickeln.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM periphere marklose Axone"
+    },
+    {
+      "id": "ps4-em-marklos-inhalt",
+      "type": "multiple",
+      "question": "Welche Zellorganellen und Zytoskelettanteile liegen in peripheren marklosen Axonen?",
+      "options": [
+        {
+          "text": "Mitochondrien",
+          "correct": true
+        },
+        {
+          "text": "Mikrotubuli",
+          "correct": true
+        },
+        {
+          "text": "Neurofilamente",
+          "correct": true
+        },
+        {
+          "text": "Raues ER (Nissl-Schollen)",
+          "explain": "Im Axon gibt es kein raues ER."
+        },
+        {
+          "text": "Myofibrillen"
+        }
+      ],
+      "explanation": "In den Axonen: **Mitochondrien, Mikrotubuli, Neurofilamente**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM periphere marklose Axone"
+    },
+    {
+      "id": "ps4-em-gemischt",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-em-gemischter-nerv.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 18,
+          "y": 47.5,
+          "answer": "Kern einer Schwann-Zelle"
+        },
+        {
+          "n": 2,
+          "x": 90,
+          "y": 77.5,
+          "ax": 83,
+          "ay": 76.5,
+          "answer": "Myelinscheide"
+        },
+        {
+          "n": 3,
+          "x": 21,
+          "y": 82.5,
+          "answer": "Kollagenfasern des Endoneuriums"
+        },
+        {
+          "n": 4,
+          "x": 57,
+          "y": 7,
+          "ax": 50,
+          "ay": 7.5,
+          "answer": "Fortsatz einer Perineuralzelle"
+        },
+        {
+          "n": 5,
+          "x": 89.5,
+          "y": 10.5,
+          "answer": "Kern einer Perineuralzelle"
+        },
+        {
+          "n": 6,
+          "x": 14,
+          "y": 9,
+          "answer": "Perineuralscheide"
+        },
+        {
+          "n": 7,
+          "x": 70,
+          "y": 76,
+          "answer": "Myelinisiertes Axon"
+        },
+        {
+          "n": 8,
+          "x": 71,
+          "y": 26,
+          "answer": "Marklose Fasern (Remak-Bündel)"
+        }
+      ],
+      "distractors": [
+        "Kern eines Oligodendrozyten",
+        "Epineurium",
+        "Kapillare"
+      ],
+      "explanation": "**Präparat:** Gemischter Nerv im Elektronenmikroskop, Querschnitt durch ein kleines Nervenfaserbündel.\n\n**Woran du es erkennst:** Innerhalb einer dünnen, mehrlagigen Zellhülle liegen Axone mit dunklem Ring neben Gruppen kleiner Axone ohne Ring, dazu zwei große, dunkle Zellkerne.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kern einer Schwann-Zelle:** Großer Kern mit dunklem Randchromatin, der einem Axon direkt anliegt.\n**2 Myelinscheide:** Dunkler Ring um ein Axon.\n**3 Kollagenfasern des Endoneuriums:** Feld feiner Pünktchen zwischen den Nervenfasern.\n**4 Fortsatz einer Perineuralzelle:** Sehr dünnes, langes Zytoplasmaband in der Hülle.\n**5 Kern einer Perineuralzelle:** Langer, dunkler Kern außen in der Hülle.\n**6 Perineuralscheide:** Die Hülle aus mehreren Lagen flacher Zellen um das ganze Bündel.\n**7 Myelinisiertes Axon:** Heller Anschnitt mit Organellen innerhalb eines dunklen Myelinrings.\n**8 Marklose Fasern:** Gruppe kleiner Axone ohne Myelin, gemeinsam in eine Schwann-Zelle eingebettet.\n\n**Hintergrund:** Ein **gemischter Nerv** besteht aus myelinisierten (markhaltigen) und nicht-myelinisierten (marklosen) Fasern. Marklose Fasern bilden **Remak-Bündel**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM gemischter Nerv"
+    },
+    {
+      "id": "ps4-em-gemischt-remak",
+      "type": "single",
+      "question": "Wie nennt man die Gruppen markloser Fasern in einem peripheren Nerv?",
+      "options": [
+        {
+          "text": "Remak-Bündel",
+          "correct": true
+        },
+        {
+          "text": "Ranvier-Bündel"
+        },
+        {
+          "text": "Schmidt-Lanterman-Bündel"
+        },
+        {
+          "text": "Nissl-Bündel"
+        },
+        {
+          "text": "Internodien"
+        }
+      ],
+      "explanation": "Marklose Fasern = **Remak-Bündel**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), EM gemischter Nerv"
+    },
+    {
+      "id": "ps4-spinalganglion",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-spinalganglion.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 16,
+          "y": 34.5,
+          "answer": "A-Zelle"
+        },
+        {
+          "n": 2,
+          "x": 79,
+          "y": 86,
+          "answer": "B-Zelle"
+        },
+        {
+          "n": 3,
+          "x": 7,
+          "y": 43,
+          "ax": 4.5,
+          "ay": 31,
+          "answer": "Kerne von Mantelzellen (Lemnozyten)"
+        },
+        {
+          "n": 4,
+          "x": 51.5,
+          "y": 19,
+          "answer": "Axone"
+        },
+        {
+          "n": 5,
+          "x": 33.5,
+          "y": 63.5,
+          "answer": "Gefäß"
+        }
+      ],
+      "distractors": [
+        "Multipolares Neuron",
+        "Ependymzelle",
+        "Fettzelle"
+      ],
+      "explanation": "**Präparat:** Spinalganglion.\n\n**Woran du es erkennst:** Sehr große, runde Zellkörper mit großem, hellem Kern und Nukleolus. Jeder ist von einem Kranz kleiner, flacher Kerne umgeben. Dazwischen Bündel aus Ringen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 A-Zelle:** Besonders großer, heller Nervenzellkörper.\n**2 B-Zelle:** Kleinerer, etwas dunklerer Nervenzellkörper.\n**3 Kerne von Mantelzellen:** Kleine, dunkle Kerne, die den Zellkörper des Neurons kranzförmig umgeben.\n**4 Axone:** Gruppe kleiner Ringe: quer getroffene, myelinisierte Nervenfasern.\n**5 Gefäß:** Rundes Lumen mit dicker, kräftig gefärbter Wand.\n\n**Hintergrund:** Im Spinalganglion ist das **pseudounipolare Neuron** vorherrschend. Seine Zellkörper sind von Mantelzellen (Lemnozyten) umgeben.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Spinalganglion"
+    },
+    {
+      "id": "ps4-spinalganglion-zelltyp",
+      "type": "single",
+      "question": "Welcher morphologische Neuronentyp ist in diesem Präparat vorherrschend?",
+      "options": [
+        {
+          "text": "Pseudounipolares Neuron",
+          "correct": true
+        },
+        {
+          "text": "Multipolares Neuron",
+          "explain": "Multipolare Neurone findet man im vegetativen Ganglion und im Rückenmark. Dort sind die Zellkörper eckig."
+        },
+        {
+          "text": "Bipolares Neuron"
+        },
+        {
+          "text": "Purkinje-Zelle",
+          "explain": "Purkinje-Zellen liegen im Kleinhirn."
+        },
+        {
+          "text": "Motoneuron"
+        }
+      ],
+      "explanation": "**Präparat:** Spinalganglion.\n\n**Woran du es erkennst:** Große, kugelrunde Zellkörper ohne sichtbare Fortsätze, jeder von einem geschlossenen Kranz aus Mantelzellkernen umgeben.\n\n**Hintergrund:** Im Spinalganglion ist das **pseudounipolare Neuron** vorherrschend.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Spinalganglion",
+      "image": "images/ps-spinalganglion.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps4-veg-ganglion",
+      "type": "image",
+      "blind": true,
+      "question": "Ordne die markierten Strukturen zu.",
+      "image": "images/ps-vegetatives-ganglion.jpg",
+      "labels": [
+        {
+          "n": 1,
+          "x": 41,
+          "y": 40.5,
+          "answer": "Neuron (multipolare Zelle)"
+        },
+        {
+          "n": 2,
+          "x": 81,
+          "y": 29.5,
+          "answer": "Axone, quer getroffen"
+        },
+        {
+          "n": 3,
+          "x": 80,
+          "y": 59.5,
+          "answer": "Axone, längs getroffen"
+        }
+      ],
+      "distractors": [
+        "Mantelzelle",
+        "Kollagenfaserbündel",
+        "Pseudounipolares Neuron",
+        "Blutgefäß"
+      ],
+      "explanation": "**Präparat:** Vegetatives Ganglion, z. B. aus dem Truncus sympathicus (Silberfärbung).\n\n**Woran du es erkennst:** Braun-goldenes Bild. Große, braune Zellkörper mit Fortsätzen liegen in einem Filz aus dunklen Fasern, rechts ziehen dichte, parallele Faserzüge.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Neuron:** Großer, homogen brauner Zellkörper. Im Skript ist einer gelb umrandet, an ihm sieht man mehrere Fortsätze: multipolare Zelle.\n**2 Axone, quer:** Feld aus vielen kleinen, dunklen Punkten.\n**3 Axone, längs:** Dichte, parallele, dunkelbraune Fasern.\n\n**Hintergrund:** Im vegetativen Ganglion liegen **multipolare** Neurone. Den Axonabgang am Soma kann man hier **nicht** eindeutig bestimmen, weil die Silberfärbung keine Abgrenzung des rER erlaubt. **Mantelzellen** sind nicht sichtbar, weil die Silberfärbung die Kerne nicht deutlich färbt. Sie kommen aber vor.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Vegetatives Ganglion"
+    },
+    {
+      "id": "ps4-veg-zelltyp",
+      "type": "single",
+      "question": "Welcher morphologische Neuronentyp liegt in diesem Präparat vor?",
+      "options": [
+        {
+          "text": "Multipolare Zelle",
+          "correct": true
+        },
+        {
+          "text": "Pseudounipolares Neuron",
+          "explain": "Pseudounipolare Neurone sind kugelrund und typisch für das Spinalganglion."
+        },
+        {
+          "text": "Bipolares Neuron"
+        },
+        {
+          "text": "Unipolares Neuron"
+        }
+      ],
+      "explanation": "**Präparat:** Vegetatives Ganglion, z. B. Truncus sympathicus (Silberfärbung).\n\n**Woran du es erkennst:** Die Zellkörper sind nicht kugelrund, sondern haben mehrere abgehende Fortsätze.\n\n**Hintergrund:** Im vegetativen Ganglion liegen **multipolare** Neurone.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Vegetatives Ganglion",
+      "image": "images/ps-vegetatives-ganglion.jpg",
+      "blind": true
+    },
+    {
+      "id": "ps4-veg-mantelzellen",
+      "type": "single",
+      "question": "Warum sind im silbergefärbten Präparat eines vegetativen Ganglions keine Mantelzellen sichtbar?",
+      "options": [
+        {
+          "text": "Die Silberfärbung färbt die Kerne nicht deutlich; Mantelzellen kommen aber vor",
+          "correct": true
+        },
+        {
+          "text": "Vegetative Ganglien haben keine Mantelzellen",
+          "explain": "Sie kommen vor, sind nur nicht dargestellt."
+        },
+        {
+          "text": "Mantelzellen gibt es nur im ZNS",
+          "explain": "Mantelzellen (Satellitenzellen) gehören zum PNS."
+        },
+        {
+          "text": "Sie wurden bei der Präparation ausgewaschen"
+        }
+      ],
+      "explanation": "In der Silberfärbung werden die Kerne nicht deutlich gefärbt, daher sind Mantelzellen nicht zu sehen. **Sie kommen aber vor!**",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Vegetatives Ganglion"
+    },
+    {
+      "id": "ps4-veg-axonabgang",
+      "type": "single",
+      "question": "Könnte man im silbergefärbten Präparat eines vegetativen Ganglions den Axonabgang am Soma eindeutig bestimmen?",
+      "options": [
+        {
+          "text": "Nein, die Silberfärbung erlaubt keine Abgrenzung des rER",
+          "correct": true
+        },
+        {
+          "text": "Ja, das Axon ist immer der dickste Fortsatz"
+        },
+        {
+          "text": "Ja, am Axonhügel fehlt die Silberimprägnation"
+        },
+        {
+          "text": "Nein, weil multipolare Neurone kein Axon haben"
+        }
+      ],
+      "explanation": "**Nein.** Die Silberfärbung erlaubt keine Abgrenzung des rER. Den Axonhügel erkennt man sonst daran, dass ihm das rER (Nissl-Schollen) fehlt.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Vegetatives Ganglion"
+    },
+    {
+      "id": "ps4-ganglien-vergleich",
+      "type": "matching",
+      "question": "Spinalganglion und vegetatives Ganglion: Ordne zu.",
+      "pairs": [
+        {
+          "left": "Spinalganglion",
+          "right": "Pseudounipolare Neurone"
+        },
+        {
+          "left": "Vegetatives Ganglion (z. B. Truncus sympathicus)",
+          "right": "Multipolare Neurone"
+        },
+        {
+          "left": "A-Zellen und B-Zellen",
+          "right": "Große und kleinere Neurone im Spinalganglion"
+        },
+        {
+          "left": "Mantelzellen (Lemnozyten)",
+          "right": "Umgeben die Zellkörper der Ganglienneurone"
+        }
+      ],
+      "explanation": "Im Spinalganglion ist das pseudounipolare Neuron vorherrschend (A- und B-Zellen), im vegetativen Ganglion liegen multipolare Zellen. Mantelzellen umgeben die Neurone in beiden, in der Silberfärbung sind ihre Kerne nur nicht sichtbar.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Spinalganglion und vegetatives Ganglion"
+    },
+    {
+      "id": "ps4-ue-dendrit-axon",
+      "type": "multiple",
+      "question": "Welche Eigenschaften gehören zum Dendriten (und nicht zum Axon derselben Zelle)?",
+      "options": [
+        {
+          "text": "Eingangsstation für Impulse anderer Neurone",
+          "correct": true
+        },
+        {
+          "text": "Stabilisierung der Mikrotubuli durch MAP2",
+          "correct": true
+        },
+        {
+          "text": "Kann Dornfortsätze zur Bildung von Synapsen ausbilden",
+          "correct": true
+        },
+        {
+          "text": "Generierung von Aktionspotentialen am Initialsegment",
+          "explain": "Das ist eine Eigenschaft des Axons."
+        },
+        {
+          "text": "Kann myelinisiert sein",
+          "explain": "Nur Axone können myelinisiert sein."
+        },
+        {
+          "text": "Bestimmt die Polarität des Neurons",
+          "explain": "Das Axon bestimmt die Polarität."
+        }
+      ],
+      "explanation": "**Dendrit:** Eingangsstation für Impulse anderer Neurone, Stabilisierung der Mikrotubuli durch MAP2, kann Dornfortsätze zur Bildung von Synapsen ausbilden. **Axon:** Generierung von APs am Axoninitialsegment (meistens am Axonhügel), kann myelinisiert sein, bestimmt die Polarität eines Neurons.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-kriterien",
+      "type": "multiple",
+      "question": "Welche Kriterien helfen, Axone und Dendriten im LM- bzw. EM-Bild zu unterscheiden?",
+      "options": [
+        {
+          "text": "Nissl-Schollen kommen nur in Dendriten vor",
+          "correct": true
+        },
+        {
+          "text": "Eine Myelinscheide kommt nur an Axonen vor",
+          "correct": true
+        },
+        {
+          "text": "Mitochondrien kommen nur in Axonen vor"
+        },
+        {
+          "text": "Nur Dendriten enthalten Mikrotubuli"
+        }
+      ],
+      "explanation": "Kriterien: Vorkommen von **Nissl-Schollen (nur in Dendriten)**, **Myelinscheide (nur an Axonen)**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-gray",
+      "type": "matching",
+      "question": "Ordne die Merkmale den Synapsentypen nach Gray zu.",
+      "pairs": [
+        {
+          "left": "Gray-Typ I",
+          "right": "Exzitatorisch, asymmetrische Membranen, runde Vesikel vorherrschend"
+        },
+        {
+          "left": "Gray-Typ II",
+          "right": "Inhibitorisch, symmetrische Membranen, runde und ovale Vesikel"
+        }
+      ],
+      "explanation": "**Gray-Typ I:** exzitatorisch, asymmetrische synaptische Membranen, runde Vesikel vorherrschend. **Gray-Typ II:** inhibitorisch, symmetrische synaptische Membranen, runde und ovale Vesikel.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone",
+      "distractors": [
+        "Exzitatorisch, symmetrische Membranen, ovale Vesikel",
+        "Inhibitorisch, asymmetrische Membranen, nur runde Vesikel"
+      ]
+    },
+    {
+      "id": "ps4-ue-gray-2",
+      "type": "multiple",
+      "question": "Welche Merkmale hat eine Gray-Typ-II-Synapse?",
+      "options": [
+        {
+          "text": "Inhibitorisch",
+          "correct": true
+        },
+        {
+          "text": "Symmetrische synaptische Membranen",
+          "correct": true
+        },
+        {
+          "text": "Runde und ovale Vesikel",
+          "correct": true
+        },
+        {
+          "text": "Exzitatorisch",
+          "explain": "Exzitatorisch ist Typ I."
+        },
+        {
+          "text": "Asymmetrische synaptische Membranen",
+          "explain": "Asymmetrisch ist Typ I."
+        }
+      ],
+      "explanation": "**Gray-Typ II:** inhibitorisch, symmetrische synaptische Membranen, runde und ovale Vesikel. Typ I: exzitatorisch, asymmetrisch, runde Vesikel vorherrschend.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-axoaxonisch",
+      "type": "single",
+      "question": "Wie unterscheiden sich axo-axonische von axo-somatischen Synapsen funktionell?",
+      "options": [
+        {
+          "text": "Axo-axonische Synapsen sind in der Regel inhibitorisch",
+          "correct": true
+        },
+        {
+          "text": "Axo-axonische Synapsen sind immer exzitatorisch"
+        },
+        {
+          "text": "Axo-axonische Synapsen sind elektrische Synapsen"
+        },
+        {
+          "text": "Es gibt keinen funktionellen Unterschied"
+        }
+      ],
+      "explanation": "Axo-axonische Synapsen sind in der Regel **inhibitorisch**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-neuropil",
+      "type": "multiple",
+      "question": "Woraus besteht Neuropil?",
+      "options": [
+        {
+          "text": "Überwiegend nicht-myelinisierte Axone",
+          "correct": true
+        },
+        {
+          "text": "Dendriten",
+          "correct": true
+        },
+        {
+          "text": "Gliale Fortsätze",
+          "correct": true
+        },
+        {
+          "text": "Überwiegend Zellkörper von Neuronen",
+          "explain": "Im Neuropil liegen eher wenige Somata."
+        },
+        {
+          "text": "Überwiegend myelinisierte Axone",
+          "explain": "Das wäre weiße Substanz."
+        }
+      ],
+      "explanation": "Neuropil ist eine Region des Nervensystems, in der überwiegend **nicht-myelinisierte Axone, Dendriten und gliale Fortsätze** vorkommen. Sie formen ein synaptisch dichtes Geflecht, in dem eher weniger Somata liegen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-ais",
+      "type": "multiple",
+      "question": "Welche Aussagen zum Axoninitialsegment treffen zu?",
+      "options": [
+        {
+          "text": "Es liegt in der Regel am Axonhügel",
+          "correct": true
+        },
+        {
+          "text": "Hier werden Aktionspotentiale initiiert",
+          "correct": true
+        },
+        {
+          "text": "Es hat einen sehr hohen Besatz mit spannungsabhängigen Na^+^- und K^+^-Kanälen",
+          "correct": true
+        },
+        {
+          "text": "Es ähnelt im Aufbau dem Ranvier-Schnürring",
+          "correct": true
+        },
+        {
+          "text": "Es ist von einer besonders dicken Myelinscheide umgeben"
+        },
+        {
+          "text": "Hier findet die Proteinbiosynthese des Axons statt"
+        }
+      ],
+      "explanation": "Lage in der Regel am **Axonhügel**. Funktion: **Initiation von APs**. Strukturelle Voraussetzung: sehr hoher Besatz mit spannungsabhängigen Na- und K-Kanälen. Es ähnelt damit im Aufbau dem Ranvier-Schnürring.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-transport-warum",
+      "type": "single",
+      "question": "Warum ist axonaler Transport für Neurone unverzichtbar?",
+      "options": [
+        {
+          "text": "Im reifen Axon findet keine Proteinbiosynthese statt, alles muss transportiert werden",
+          "correct": true
+        },
+        {
+          "text": "Im Axon gibt es keine Mitochondrien, ATP muss geliefert werden",
+          "explain": "Axone enthalten Mitochondrien."
+        },
+        {
+          "text": "Aktionspotentiale werden durch Transportvesikel weitergeleitet"
+        },
+        {
+          "text": "Myelin muss ständig vom Soma nachgeliefert werden",
+          "explain": "Myelin wird von Gliazellen gebildet."
+        }
+      ],
+      "explanation": "**Keine Proteinbiosynthese im maturen Axon**, daher muss alles transportiert werden.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-transport",
+      "type": "matching",
+      "question": "Axonaler Transport: Ordne zu.",
+      "pairs": [
+        {
+          "left": "Anterograd",
+          "right": "Vom Soma zum distalen Axon"
+        },
+        {
+          "left": "Retrograd",
+          "right": "Vom Axonende zum Soma"
+        },
+        {
+          "left": "Kinesin",
+          "right": "Motorprotein des anterograden Transports"
+        },
+        {
+          "left": "Dynein",
+          "right": "Motorprotein des retrograden Transports"
+        }
+      ],
+      "explanation": "**Anterograd:** vom Soma zum distalen Axon, Motorprotein **Kinesin**. **Retrograd:** vom Axonende zum Soma, Motorprotein **Dynein**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Neurone"
+    },
+    {
+      "id": "ps4-ue-glia-funktionen",
+      "type": "multiple",
+      "question": "Welche Funktionen haben Gliazellen im ZNS?",
+      "options": [
+        {
+          "text": "Mechanische Stützfunktion",
+          "correct": true
+        },
+        {
+          "text": "Regulation der Extrazellulärflüssigkeit (vor allem K^+^)",
+          "correct": true
+        },
+        {
+          "text": "Steuerung der neuronalen Migration",
+          "correct": true
+        },
+        {
+          "text": "Sezernierung von Wachstumsfaktoren",
+          "correct": true
+        },
+        {
+          "text": "Bildung der Blut-Hirn-Schranke",
+          "correct": true
+        },
+        {
+          "text": "Generierung von Aktionspotentialen"
+        }
+      ],
+      "explanation": "Mechanische Stützfunktion, Regulation der Extrazellulärflüssigkeit (vor allem K^+^), Steuerung der neuronalen Migration, Sezernierung von Wachstumsfaktoren, Bildung der Blut-Hirn-Schranke usw.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Gliazellen"
+    },
+    {
+      "id": "ps4-ue-glia-zns-pns",
+      "type": "multiple",
+      "question": "Welche Gliazellen kommen nur im ZNS vor?",
+      "options": [
+        {
+          "text": "Astrozyten",
+          "correct": true
+        },
+        {
+          "text": "Oligodendrozyten",
+          "correct": true
+        },
+        {
+          "text": "Mikroglia",
+          "correct": true
+        },
+        {
+          "text": "Ependymzellen",
+          "correct": true
+        },
+        {
+          "text": "Schwann-Zellen",
+          "explain": "Schwann-Zellen kommen nur im PNS vor."
+        },
+        {
+          "text": "Satellitenzellen (Mantelzellen)",
+          "explain": "Satellitenzellen kommen nur im PNS vor."
+        }
+      ],
+      "explanation": "**ZNS:** Astrozyten, Oligodendrozyten, Mikroglia, Ependymzellen. **PNS:** Schwann-Zellen, Satellitenzellen.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Gliazellen"
+    },
+    {
+      "id": "ps4-ue-myelin-zns",
+      "type": "single",
+      "question": "Wie bilden sich die Myelinscheiden im ZNS?",
+      "options": [
+        {
+          "text": "Ein Oligodendrozyt umwickelt mit je einem Fortsatz ein Internodium, an bis zu 50 Axonen",
+          "correct": true
+        },
+        {
+          "text": "Eine Schwann-Zelle wickelt sich als Ganzes um ein Internodium",
+          "explain": "So entsteht Myelin im PNS."
+        },
+        {
+          "text": "Ein Astrozyt umwickelt ein ganzes Axon"
+        },
+        {
+          "text": "Ein Oligodendrozyt wickelt sich als Ganzes um genau ein Internodium"
+        }
+      ],
+      "explanation": "**ZNS:** Ein Oligodendrozyt umwickelt mit einem Fortsatz ein Internodium (von bis zu 50 Axonen).",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Gliazellen"
+    },
+    {
+      "id": "ps4-ue-myelin-pns",
+      "type": "single",
+      "question": "Wie bilden sich die Myelinscheiden im PNS?",
+      "options": [
+        {
+          "text": "Eine Schwann-Zelle wickelt sich als Gesamtheit um ein Internodium",
+          "correct": true
+        },
+        {
+          "text": "Eine Schwann-Zelle myelinisiert mit Fortsätzen bis zu 50 Axone",
+          "explain": "Das gilt für Oligodendrozyten im ZNS."
+        },
+        {
+          "text": "Mehrere Schwann-Zellen teilen sich ein Internodium",
+          "explain": "Immer nur 1 Schwann-Zelle pro Internodium."
+        },
+        {
+          "text": "Mantelzellen umwickeln das Axon"
+        }
+      ],
+      "explanation": "**PNS:** Eine Schwann-Zelle wickelt sich als Gesamtheit um ein Internodium (immer nur 1 Schwann-Zelle / 1 Internodium).",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Gliazellen"
+    },
+    {
+      "id": "ps4-ue-myelin-schwarz",
+      "type": "single",
+      "question": "Warum erscheint Myelin im EM-Bild oft schwarz?",
+      "options": [
+        {
+          "text": "Osmiumtetroxid reagiert mit dem stark lipidhaltigen Myelin zu einem schwarzen Ausfallprodukt",
+          "correct": true
+        },
+        {
+          "text": "Myelin enthält besonders viele Ribosomen"
+        },
+        {
+          "text": "Myelin wird mit Silber imprägniert"
+        },
+        {
+          "text": "Myelin ist besonders proteinreich und bindet Hämatoxylin"
+        }
+      ],
+      "explanation": "Die Osmiumtetroxid-Fixierung reagiert mit dem stark lipidhaltigen Myelin durch ein schwarzes Ausfallprodukt. **Myelin ist osmiophil.**",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Gliazellen"
+    },
+    {
+      "id": "ps4-ue-nervenfaser",
+      "type": "single",
+      "question": "Wie ist der Begriff Nervenfaser definiert?",
+      "options": [
+        {
+          "text": "Axon plus Myelinscheide",
+          "correct": true
+        },
+        {
+          "text": "Axon plus Dendriten"
+        },
+        {
+          "text": "Ein Bündel vieler Axone mit Perineurium",
+          "explain": "Das ist ein Faszikel."
+        },
+        {
+          "text": "Zellkörper plus Axon"
+        }
+      ],
+      "explanation": "**Axon plus Myelinscheide = Nervenfaser.**",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Gliazellen"
+    },
+    {
+      "id": "ps4-ue-gemischter-nerv",
+      "type": "single",
+      "question": "Was ist ein gemischter Nerv?",
+      "options": [
+        {
+          "text": "Ein Nerv aus myelinisierten (markhaltigen) und nicht-myelinisierten (marklosen) Fasern",
+          "correct": true
+        },
+        {
+          "text": "Ein Nerv mit Axonen und Dendriten"
+        },
+        {
+          "text": "Ein Nerv, der Arterien und Venen enthält"
+        },
+        {
+          "text": "Ein Nerv aus Fasern des ZNS und des PNS"
+        }
+      ],
+      "explanation": "Ein gemischter Nerv besteht aus **myelinisierten (markhaltigen) und nicht-myelinisierten (nicht markhaltigen) Fasern**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben periphere Nervenfasern"
+    },
+    {
+      "id": "ps4-ue-huellen-reihenfolge",
+      "type": "order",
+      "question": "Ordne die Bindegewebshüllen eines peripheren Nervs von innen nach außen.",
+      "items": [
+        "Endoneurium",
+        "Perineurium",
+        "Epineurium"
+      ],
+      "explanation": "Von innen nach außen: **Endoneurium** (um die einzelne Nervenfaser), **Perineurium** (um das Faszikel), **Epineurium** (um den gesamten Nerv).",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben periphere Nervenfasern"
+    },
+    {
+      "id": "ps4-ue-huellen",
+      "type": "matching",
+      "question": "Ordne den Hüllen des peripheren Nervs ihre Merkmale zu.",
+      "pairs": [
+        {
+          "left": "Endoneurium",
+          "right": "Dünne Schicht aus lockerem Bindegewebe um die einzelnen Nervenfasern"
+        },
+        {
+          "left": "Perineurium",
+          "right": "Bündelt einzelne Nervenfasern zu Faszikeln"
+        },
+        {
+          "left": "Epineurium",
+          "right": "Umgibt den gesamten Nerv inklusive seiner Blutgefäße, enthält Fettgewebe"
+        }
+      ],
+      "explanation": "**Endoneurium:** dünne Schicht aus lockerem Bindegewebe, umgibt die einzelnen Nervenfasern. **Perineurium:** umgibt den Endoneuralraum, aus straffem Bindegewebe, bündelt Nervenfasern zu Faszikeln. **Epineurium:** umgibt den Perineuralraum, aus straffem Bindegewebe mit zahlreichen Kollagenfasern und Fettgewebe, umgibt den gesamten Nerv inklusive seiner Blutgefäße.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben periphere Nervenfasern"
+    },
+    {
+      "id": "ps4-ue-huellen-kontinuitaet",
+      "type": "matching",
+      "question": "Mit welcher Struktur des ZNS steht welche Nervenhülle in Kontinuität?",
+      "pairs": [
+        {
+          "left": "Endoneuralraum",
+          "right": "Subarachnoidalraum"
+        },
+        {
+          "left": "Perineurium",
+          "right": "Arachnoidea"
+        },
+        {
+          "left": "Epineurium",
+          "right": "Dura mater"
+        }
+      ],
+      "explanation": "Der Interzellulärraum des Endoneuriums ist eine Kontinuität mit dem **Subarachnoidalraum**. Das Perineurium steht in Kontinuität mit der **Arachnoidea**, das Epineurium mit der **Dura mater**.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben periphere Nervenfasern",
+      "distractors": [
+        "Pia mater"
+      ]
+    },
+    {
+      "id": "ps4-ue-blut-nerven-schranke",
+      "type": "multiple",
+      "question": "Wo wird die Blut-Nerven-Schranke gebildet?",
+      "options": [
+        {
+          "text": "Am Endothel der Kapillaren im Endoneurium",
+          "correct": true
+        },
+        {
+          "text": "Das Perineurium bildet ihre äußere Schicht",
+          "correct": true
+        },
+        {
+          "text": "Am Epineurium"
+        },
+        {
+          "text": "An den Ranvier-Schnürringen"
+        }
+      ],
+      "explanation": "Die **Blut-Nerven-Schranke** bildet sich am Endothel der Kapillaren im Endoneurium. Das Perineurium bildet die äußere Schicht der Blut-Nerven-Schranke.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben periphere Nervenfasern"
+    },
+    {
+      "id": "ps4-ue-ranvier-lm",
+      "type": "single",
+      "question": "Woran erkennst du im LM-Präparat einen Ranvier-Schnürring?",
+      "options": [
+        {
+          "text": "An den ballonartigen Auftreibungen des Myelins, zwischen denen das Axon als durchgehende Linie sichtbar bleibt",
+          "correct": true
+        },
+        {
+          "text": "An einem besonders dunklen Querband über dem Axon"
+        },
+        {
+          "text": "An einer Verdickung des Axons"
+        },
+        {
+          "text": "An einem Schwann-Zell-Kern genau über der Einschnürung"
+        }
+      ],
+      "explanation": "An den **ballonartigen Auftreibungen des Myelins** (im LM-Präparat weiß, da Myelin ausgewaschen wurde). Zwischen den Myelinauftreibungen bleibt das Axon als durchgehende Linie sichtbar.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben periphere Nervenfasern"
+    },
+    {
+      "id": "ps4-ue-sli",
+      "type": "multiple",
+      "question": "Welche Aussagen zu Schmidt-Lanterman-Inzisuren treffen zu?",
+      "options": [
+        {
+          "text": "Es sind segmentierte Zytoplasmaräume der Schwann-Zellen",
+          "correct": true
+        },
+        {
+          "text": "Dort ist kein kompaktes Myelin ausgebildet",
+          "correct": true
+        },
+        {
+          "text": "Sie dienen der Ernährung des Axons in der Tiefe der Myelinscheide",
+          "correct": true
+        },
+        {
+          "text": "Sie kommen nur im PNS vor",
+          "correct": true
+        },
+        {
+          "text": "Sie kommen auch bei Oligodendrozyten vor",
+          "explain": "Sie kommen nur bei Schwann-Zellen vor."
+        },
+        {
+          "text": "Sie sind die myelinfreien Abschnitte zwischen zwei Schwann-Zellen",
+          "explain": "Das sind die Ranvier-Schnürringe."
+        }
+      ],
+      "explanation": "Schmidt-Lanterman-Inzisuren sind **segmentierte Zytoplasmaräume der Schwann-Zellen**, an denen kein kompaktes Myelin ausgebildet wurde. Sie dienen der Ernährung des Axons in der Tiefe der Myelinscheide. Sie kommen nur bei Schwann-Zellen vor, daher nur im PNS.",
+      "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben periphere Nervenfasern"
+    }
+  ]
+}
