@@ -92,6 +92,7 @@ export function loadExamFolder(dir) {
         chapter: q.chapter ?? parsed.chapter ?? null,
         source: q.source ?? parsed.source ?? null,
         stain: stainFor(q.image),
+        omero: (q.image && stains.images[q.image]?.omero) || null,
         file: rel(file),
         cardId: `${id}/${q.id}`,
         examId: id,

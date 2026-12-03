@@ -159,6 +159,7 @@ export function validateStains(data, where = 'stains.json', { hasFile } = {}) {
     if (!e || !isStr(e.stain)) errors.push(`${where}: images["${img}"] braucht "stain"`);
     else if (!stains[e.stain]) errors.push(`${where}: images["${img}"]: Färbung "${e.stain}" ist unter "stains" nicht definiert`);
     if (e && e.note != null && !isStr(e.note)) errors.push(`${where}: images["${img}"].note muss Text sein`);
+    if (e && e.omero != null && !(isStr(e.omero) && /^https:\/\//.test(e.omero))) errors.push(`${where}: images["${img}"].omero muss ein https-Link sein`);
     if (hasFile && !hasFile(img)) errors.push(`${where}: Bild "${img}" nicht gefunden`);
   }
   return errors;
