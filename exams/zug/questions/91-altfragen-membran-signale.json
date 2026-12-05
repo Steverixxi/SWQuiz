@@ -1,0 +1,731 @@
+{
+  "chapter": "Altfragen",
+  "questions": [
+    {
+      "id": "af-lipiddoppelschicht",
+      "type": "single",
+      "question": "Wie ist die **Lipiddoppelschicht** der Plasmamembran aufgebaut?",
+      "options": [
+        {
+          "text": "Hydrophile Köpfe zeigen nach außen zum Wasser, hydrophobe Kohlenwasserstoffketten nach innen",
+          "correct": true
+        },
+        {
+          "text": "Hydrophobe Köpfe zeigen nach außen, hydrophile Kohlenwasserstoffketten nach innen"
+        },
+        {
+          "text": "Die Phospholipide sind chemisch inert und bilden in hydrophober Umgebung spontan Mizellen"
+        },
+        {
+          "text": "Beide Schichten haben exakt dieselbe Lipidzusammensetzung"
+        },
+        {
+          "text": "Die Phospholipide sind kovalent miteinander verbunden und daher unbeweglich"
+        }
+      ],
+      "explanation": "Phospholipide sind **amphiphil**: polarer Kopf (Phosphat + Alkohol) und zwei unpolare Fettsäureschwänze. In Wasser lagern sie sich spontan zur Doppelschicht zusammen. Die Membran ist flüssig (laterale Diffusion) und **asymmetrisch** (z. B. Phosphatidylserin innen, Glykolipide außen).",
+      "source": "Altfragen 2019/20, 2025"
+    },
+    {
+      "id": "af-membran-bestandteile",
+      "type": "single",
+      "question": "Was findet man typischerweise **gemeinsam** in einer Plasmamembran?",
+      "options": [
+        {
+          "text": "Transportproteine, Cholesterin und Rezeptoren für Wachstumsfaktoren",
+          "correct": true
+        },
+        {
+          "text": "Transportproteine, Cholesterin und Ribosomen"
+        },
+        {
+          "text": "Phospholipide, Histone und Rezeptoren"
+        },
+        {
+          "text": "Cholesterin, Kollagen Typ I und Ionenkanäle"
+        },
+        {
+          "text": "Glykolipide, Aktinfilamente als Transmembranprotein und mtDNA"
+        }
+      ],
+      "explanation": "Bestandteile der Plasmamembran: Phospholipide, Cholesterin, Glykolipide und Membranproteine (Transporter, Kanäle, Rezeptoren wie die Rezeptor-Tyrosinkinasen für Wachstumsfaktoren, Adhäsionsmoleküle).",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-diffusion-schnell",
+      "type": "single",
+      "question": "Welches Molekül gelangt am schnellsten durch eine reine Lipiddoppelschicht?",
+      "options": [
+        {
+          "text": "H~2~O",
+          "correct": true
+        },
+        {
+          "text": "K^+^"
+        },
+        {
+          "text": "Mg^2+^"
+        },
+        {
+          "text": "Fe^2+^"
+        },
+        {
+          "text": "Ca^2+^"
+        }
+      ],
+      "explanation": "Durch die reine Lipiddoppelschicht diffundieren am besten kleine, ungeladene Moleküle (O~2~, CO~2~, H~2~O). Ionen sind wegen ihrer Ladung und Hydrathülle praktisch impermeabel und brauchen Kanäle oder Transporter.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-na-extrazellulaer",
+      "type": "single",
+      "question": "Welches Kation hat die höchste **extrazelluläre** Konzentration?",
+      "options": [
+        {
+          "text": "Na^+^",
+          "correct": true
+        },
+        {
+          "text": "K^+^"
+        },
+        {
+          "text": "Ca^2+^"
+        },
+        {
+          "text": "Mg^2+^"
+        },
+        {
+          "text": "Fe^2+^"
+        }
+      ],
+      "explanation": "Extrazellulär: Na^+^ ~145 mM, K^+^ ~4 mM, Ca^2+^ ~2 mM, Mg^2+^ ~1 mM. Intrazellulär dominiert K^+^ (~140 mM).",
+      "source": "Altfragen 2022/23, Zweittermin"
+    },
+    {
+      "id": "af-atp-pumpe",
+      "type": "single",
+      "question": "Wie viel des gesamten ATP-Verbrauchs einer Zelle entfällt etwa auf die **Na^+^/K^+^-ATPase**?",
+      "options": [
+        {
+          "text": "Etwa 30 %",
+          "correct": true
+        },
+        {
+          "text": "Etwa 5 %"
+        },
+        {
+          "text": "Etwa 15 %"
+        },
+        {
+          "text": "Etwa 45 %"
+        },
+        {
+          "text": "Etwa 50 %"
+        }
+      ],
+      "explanation": "Laut Skript ist die Na^+^/K^+^-Pumpe (3 Na^+^ hinaus, 2 K^+^ hinein) für **ca. 30 %** des gesamten ATP-Verbrauchs einer Zelle verantwortlich.",
+      "source": "Altfragen 2022/23, Zweittermin"
+    },
+    {
+      "id": "af-zytosol-falsch",
+      "type": "single",
+      "question": "Welche Aussage zum **Zytosol** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Die freie Ca^2+^-Konzentration liegt bei etwa 2 mM und ist damit höher als in allen Organellen",
+          "correct": true
+        },
+        {
+          "text": "Der pH-Wert liegt bei etwa 7,2"
+        },
+        {
+          "text": "Viele Stoffwechselwege laufen dort ab, deshalb muss es Protonen puffern"
+        },
+        {
+          "text": "Es enthält gelöste Proteine, Nukleinsäuren und Ionen"
+        },
+        {
+          "text": "Die K^+^-Konzentration ist viel höher als im Extrazellulärraum"
+        }
+      ],
+      "explanation": "Die freie zytosolische Ca^2+^-Konzentration ist **sehr niedrig** (~100 nM), etwa 10.000-fach niedriger als extrazellulär (~2 mM). Ca^2+^-Pumpen in Zellmembran und ER halten sie niedrig, nur so kann Ca^2+^ als Signal dienen.",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-membranpotenzial",
+      "type": "single",
+      "question": "Wie verändert eine Zelle **aktiv** ihr Membranpotenzial?",
+      "options": [
+        {
+          "text": "Durch Hinein- und Herauspumpen anorganischer Ionen",
+          "correct": true
+        },
+        {
+          "text": "Durch Veränderung der Lipidzusammensetzung der Membran"
+        },
+        {
+          "text": "Durch Transport von Wasser über Aquaporine"
+        },
+        {
+          "text": "Durch Anlagern oder Abspalten von Ladungen an Membranproteinen"
+        },
+        {
+          "text": "Durch Einbau von Cholesterin in die Membran"
+        }
+      ],
+      "explanation": "Das Membranpotenzial entsteht durch ungleich verteilte Ionen. Aktiv (ATP-abhängig) verändern Pumpen wie die Na^+^/K^+^-ATPase diese Verteilung, Ionenkanäle lassen sie passiv ausgleichen.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-kanal-transporter",
+      "type": "single",
+      "question": "Welche Eigenschaft haben **Transporter (Carrier) und Ionenkanäle** gemeinsam?",
+      "options": [
+        {
+          "text": "Beide sind selektiv, sie lassen nur bestimmte Stoffe durch",
+          "correct": true
+        },
+        {
+          "text": "Beide besitzen einen Selektivitätsfilter in einer Pore"
+        },
+        {
+          "text": "Beide transportieren sowohl aktiv als auch passiv"
+        },
+        {
+          "text": "Beide ändern für jedes transportierte Teilchen ihre Konformation"
+        },
+        {
+          "text": "Beide transportieren mit ähnlicher Geschwindigkeit"
+        }
+      ],
+      "explanation": "Beide Proteinklassen sind **selektiv**. Kanäle bilden eine Pore mit Selektivitätsfilter und sind sehr schnell (bis 10^8^ Ionen/s), immer passiv. Carrier binden ihr Substrat, ändern die Konformation und sind langsamer, sie können passiv oder aktiv arbeiten.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-osmose",
+      "type": "single",
+      "question": "Was ist **Osmose**?",
+      "options": [
+        {
+          "text": "Wasser diffundiert durch eine semipermeable Membran von der Seite mit geringerer zur Seite mit höherer Konzentration gelöster Stoffe",
+          "correct": true
+        },
+        {
+          "text": "Gelöste Stoffe diffundieren durch eine semipermeable Membran von geringerer zu höherer Konzentration"
+        },
+        {
+          "text": "Gelöste Stoffe gleichen ihre Konzentration von hoch nach niedrig ohne Membran aus"
+        },
+        {
+          "text": "Ein Gas tritt ungerichtet durch eine semipermeable Membran"
+        },
+        {
+          "text": "Wasser wird unter ATP-Verbrauch gegen ein Konzentrationsgefälle gepumpt"
+        }
+      ],
+      "explanation": "Bei der Osmose bewegt sich nur das **Lösungsmittel Wasser**, die gelösten Teilchen können die Membran nicht passieren. Wasser folgt dabei dem Gefälle zur höheren Teilchenkonzentration.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-hypoton",
+      "type": "single",
+      "question": "Ein Patient hat viel Blut verloren. Darf man ihm **steriles destilliertes Wasser** infundieren?",
+      "options": [
+        {
+          "text": "Nein, die Erythrozyten würden Wasser aufnehmen und platzen",
+          "correct": true
+        },
+        {
+          "text": "Ja, steriles Wasser ist unbedenklich"
+        },
+        {
+          "text": "Nein, die Erythrozyten würden Wasser abgeben und schrumpfen"
+        },
+        {
+          "text": "Ja, wenn es langsam infundiert wird"
+        },
+        {
+          "text": "Nein, weil Wasser die Gerinnung aktiviert"
+        }
+      ],
+      "explanation": "Destilliertes Wasser ist **hypoton**. Wasser strömt osmotisch in die Erythrozyten, sie schwellen an und platzen (Hämolyse). Deshalb infundiert man isotone Lösungen (z. B. 0,9 % NaCl).",
+      "source": "Altfragen 2024, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-oedem-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **Ödemen** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Beim Ödem sammelt sich die Flüssigkeit ausschließlich in den Zellen an",
+          "correct": true
+        },
+        {
+          "text": "Ein Ödem ist eine Ansammlung von Flüssigkeit im Interstitium"
+        },
+        {
+          "text": "Ein erhöhter hydrostatischer Druck in den Kapillaren kann ein Ödem verursachen"
+        },
+        {
+          "text": "Ein niedriger kolloidosmotischer Druck des Plasmas, z. B. bei Proteinmangel, kann ein Ödem verursachen"
+        },
+        {
+          "text": "Eine erhöhte Kapillarpermeabilität, z. B. bei einer Allergie, kann ein Ödem verursachen"
+        }
+      ],
+      "explanation": "Ödeme sind Flüssigkeitsansammlungen im **Interstitium** (extrazellulär). Ursachen laut Skript: hydrostatisch (z. B. Herzinsuffizienz), onkotisch (Proteinmangel, Leberzirrhose), kapillartoxisch (Entzündung, Allergie) und lymphatisch.",
+      "source": "Altfragen 2019/20, Zweittermin"
+    },
+    {
+      "id": "af-vesikel-nicht",
+      "type": "single",
+      "question": "Was wird **nicht** in Vesikeln transportiert?",
+      "options": [
+        {
+          "text": "Ionen",
+          "correct": true
+        },
+        {
+          "text": "Neurotransmitter"
+        },
+        {
+          "text": "Lysosomale Enzyme"
+        },
+        {
+          "text": "Membranlipide"
+        },
+        {
+          "text": "Sekretproteine wie Insulin"
+        }
+      ],
+      "explanation": "Ionen gelangen über Kanäle, Carrier und Pumpen durch die Membran. In Vesikeln werden Neurotransmitter, Sekretproteine, Enzyme sowie Membranproteine und -lipide (in der Vesikelmembran) transportiert.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-clathrin",
+      "type": "single",
+      "question": "Wofür wird **Clathrin** benötigt?",
+      "options": [
+        {
+          "text": "Für die rezeptorvermittelte Endozytose (Clathrin-umhüllte Vesikel)",
+          "correct": true
+        },
+        {
+          "text": "Für die Bildung von Caveolae",
+          "explain": "Caveolae sind von Caveolin umhüllt."
+        },
+        {
+          "text": "Für die Verankerung von Aktin an der Z-Scheibe"
+        },
+        {
+          "text": "Für den Transport vom ER zum Golgi (COPII)"
+        },
+        {
+          "text": "Für die Kondensation der Chromosomen"
+        }
+      ],
+      "explanation": "Clathrin bildet ein Gitter (Triskelions) an der Membraninnenseite, es entsteht ein „coated pit“ und daraus ein Vesikel, das Dynamin abschnürt. Caveolae werden von Caveolin gebildet, ER→Golgi-Vesikel tragen COPII.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-fh",
+      "type": "single",
+      "question": "Was ist die Ursache der **familiären Hypercholesterinämie**?",
+      "options": [
+        {
+          "text": "Eine Mutation im LDL-Rezeptor, die Zellen können LDL-Cholesterin nicht ausreichend endozytotisch aufnehmen",
+          "correct": true
+        },
+        {
+          "text": "Eine Autoimmunerkrankung mit Antikörpern gegen LDL"
+        },
+        {
+          "text": "Eine Überaktivität der Cholesterinesterase, die HDL in LDL umbaut"
+        },
+        {
+          "text": "Eine Mutation im CFTR-Kanal"
+        },
+        {
+          "text": "Ein Defekt der lysosomalen Säure-Lipase"
+        }
+      ],
+      "explanation": "Bei der FH ist die **rezeptorvermittelte Endozytose** von LDL gestört (defekter oder fehlender LDL-Rezeptor). LDL bleibt im Blut, das Cholesterin steigt stark, es drohen früh Atherosklerose und Herzinfarkt.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-cftr",
+      "type": "single",
+      "question": "Zu welcher Transporterklasse gehört das **CFTR-Protein** (Mukoviszidose)?",
+      "options": [
+        {
+          "text": "ABC-Transporter",
+          "correct": true
+        },
+        {
+          "text": "Ligandengesteuerter Ionenkanal"
+        },
+        {
+          "text": "Spannungsgesteuerter Ionenkanal"
+        },
+        {
+          "text": "V-Typ-ATPase"
+        },
+        {
+          "text": "P-Typ-ATPase"
+        }
+      ],
+      "explanation": "CFTR (Cystic Fibrosis Transmembrane Conductance Regulator) gehört zur Familie der **ABC-Transporter**, funktioniert aber als ATP- und phosphorylierungsabhängiger **Chloridkanal**. Bei Mukoviszidose (häufig ΔF508) ist der Cl^-^-Transport gestört, die Sekrete werden zäh.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-cf-mutation",
+      "type": "single",
+      "question": "Welche Art von Mutation liegt der häufigsten Form der **Mukoviszidose** (ΔF508) zugrunde, und was ist die Folge?",
+      "options": [
+        {
+          "text": "Eine Deletion von drei Basen ohne Leserasterverschiebung, die zum Funktionsverlust (Loss of function) des CFTR führt",
+          "correct": true
+        },
+        {
+          "text": "Eine Stoppmutation mit Funktionsgewinn (Gain of function) des CFTR"
+        },
+        {
+          "text": "Eine Translokation zwischen zwei Chromosomen"
+        },
+        {
+          "text": "Eine Trinukleotid-Expansion wie bei Chorea Huntington"
+        },
+        {
+          "text": "Eine stille Mutation ohne Folgen für die Aminosäuresequenz"
+        }
+      ],
+      "explanation": "Bei ΔF508 fehlt Phenylalanin an Position 508 (3 Basenpaare deletiert, Leseraster bleibt erhalten). Das Protein faltet falsch, wird im ER abgebaut und erreicht die Membran nicht: **Loss of function**, autosomal-rezessiv vererbt.",
+      "source": "Altfragen Modulprüfung Grundbausteine 2018/19"
+    },
+    {
+      "id": "af-signalwege-4",
+      "type": "single",
+      "question": "Welcher Weg gehört **nicht** zu den vier Kategorien der chemischen Signalübertragung zwischen Zellen?",
+      "options": [
+        {
+          "text": "Exokrin",
+          "correct": true
+        },
+        {
+          "text": "Parakrin"
+        },
+        {
+          "text": "Endokrin"
+        },
+        {
+          "text": "Autokrin"
+        },
+        {
+          "text": "Signalübertragung durch direkten Kontakt"
+        }
+      ],
+      "explanation": "Laut Skript: **autokrin, parakrin, endokrin und durch direkten Kontakt**. „Exokrin“ beschreibt Drüsen, die ihr Sekret über einen Ausführungsgang auf eine Oberfläche abgeben, das ist keine Signalübertragung zwischen Zellen.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-parakrin",
+      "type": "single",
+      "question": "Ein Bild zeigt eine Zelle, die ein Signalmolekül an eine **benachbarte** Zelle in der unmittelbaren Umgebung abgibt, ohne Blutgefäß. Welche Signalübertragung ist das?",
+      "options": [
+        {
+          "text": "Parakrin",
+          "correct": true
+        },
+        {
+          "text": "Endokrin"
+        },
+        {
+          "text": "Autokrin"
+        },
+        {
+          "text": "Juxtakrin über membrangebundene Liganden"
+        },
+        {
+          "text": "Synaptisch über ein Axon"
+        }
+      ],
+      "explanation": "**Parakrin:** lokale Diffusion zu Nachbarzellen. **Endokrin:** Hormon gelangt über das Blut zu entfernten Zellen. **Autokrin:** die Zelle reagiert auf ihr eigenes Signal. **Direkter Kontakt (juxtakrin):** Ligand und Rezeptor sitzen beide in Membranen.",
+      "source": "Altfragen 2019/20, 2022/23"
+    },
+    {
+      "id": "af-endokrin",
+      "type": "single",
+      "question": "Ein Bild zeigt eine Zelle, die ein Signalmolekül in ein **Blutgefäß** abgibt, das es zu einer weit entfernten Zielzelle bringt. Welche Signalübertragung ist das?",
+      "options": [
+        {
+          "text": "Endokrin",
+          "correct": true
+        },
+        {
+          "text": "Parakrin"
+        },
+        {
+          "text": "Autokrin"
+        },
+        {
+          "text": "Exokrin"
+        },
+        {
+          "text": "Signalübertragung durch direkten Kontakt"
+        }
+      ],
+      "explanation": "Bei der **endokrinen** Signalübertragung gelangen Hormone über den Blutkreislauf zu entfernten Zielzellen. Endokrine Drüsen haben keinen Ausführungsgang.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-kommunikation-falsch",
+      "type": "single",
+      "question": "Welche Aussage zur **Kommunikation zwischen Zellen** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Die Zielzelle braucht keinen spezifischen Rezeptor für den Liganden",
+          "correct": true
+        },
+        {
+          "text": "Ein Signal wird nur von Zellen beantwortet, die den passenden Rezeptor besitzen"
+        },
+        {
+          "text": "Dasselbe Signal kann in verschiedenen Zelltypen unterschiedliche Antworten auslösen"
+        },
+        {
+          "text": "Hydrophobe Liganden können an intrazelluläre Rezeptoren binden"
+        },
+        {
+          "text": "Signalkaskaden verstärken ein Signal"
+        }
+      ],
+      "explanation": "Ohne passenden **Rezeptor** reagiert eine Zelle nicht. Welche Antwort folgt, hängt von der Ausstattung der Zelle ab (z. B. Acetylcholin: Herz langsamer, Skelettmuskel Kontraktion).",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-membranrezeptor",
+      "type": "single",
+      "question": "Welche Aufgabe haben **Membranrezeptoren**?",
+      "options": [
+        {
+          "text": "Sie binden Liganden, die nicht durch die Membran gelangen, und lösen intrazellulär ein Signal aus",
+          "correct": true
+        },
+        {
+          "text": "Sie transportieren hydrophile Liganden ins Zellinnere, wo diese an die DNA binden"
+        },
+        {
+          "text": "Sie binden ausschließlich Steroidhormone"
+        },
+        {
+          "text": "Sie wirken als Ionenpumpen unter ATP-Verbrauch"
+        },
+        {
+          "text": "Sie verankern die Zelle an der Basallamina"
+        }
+      ],
+      "explanation": "Hydrophile Signalmoleküle (Peptidhormone, Neurotransmitter, Wachstumsfaktoren) binden an Rezeptoren der Zelloberfläche: Ionenkanal-gekoppelte, G-Protein-gekoppelte und enzymgekoppelte Rezeptoren (z. B. Rezeptor-Tyrosinkinasen).",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-intrazellulaere-rezeptoren",
+      "type": "single",
+      "question": "Welche Liganden binden an **intrazelluläre Rezeptoren**?",
+      "options": [
+        {
+          "text": "Steroidhormone wie Östrogen, Testosteron und Cortisol",
+          "correct": true
+        },
+        {
+          "text": "Insulin und andere Peptidhormone"
+        },
+        {
+          "text": "Glutamat"
+        },
+        {
+          "text": "Acetylcholin"
+        },
+        {
+          "text": "Adrenalin"
+        }
+      ],
+      "explanation": "Kleine, **hydrophobe** Moleküle (Steroidhormone, Schilddrüsenhormone, Vitamin D, Retinsäure) diffundieren durch die Membran und binden an Rezeptoren im Zytoplasma oder Kern. Der Komplex wirkt als Transkriptionsfaktor.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-intrazellulaere-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **intrazellulären Rezeptoren** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Ihre Liganden sind stark hydrophil und brauchen deshalb einen eigenen Rezeptor im Zellinneren",
+          "correct": true
+        },
+        {
+          "text": "Ihre Liganden sind kleine, hydrophobe Moleküle, die frei durch die Membran gelangen"
+        },
+        {
+          "text": "Cortisol und Östradiol sind Beispiele für ihre Liganden"
+        },
+        {
+          "text": "Der Ligand-Rezeptor-Komplex bindet an die DNA und verändert die Genexpression"
+        },
+        {
+          "text": "Bindet der Ligand, ändert der Rezeptor seine Konformation"
+        }
+      ],
+      "explanation": "Liganden intrazellulärer Rezeptoren sind **hydrophob** (lipophil), sonst kämen sie nicht durch die Membran. Hydrophile Liganden brauchen Rezeptoren an der Zelloberfläche.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-signalkaskade",
+      "type": "single",
+      "question": "Warum laufen Signale in der Zelle meist über **Signalkaskaden** mit mehreren Schritten?",
+      "options": [
+        {
+          "text": "Jeder Schritt kann das Signal verstärken, verteilen und regulieren",
+          "correct": true
+        },
+        {
+          "text": "Weil Signalmoleküle sonst zu schnell abgebaut würden"
+        },
+        {
+          "text": "Weil jeder Rezeptor nur ein einziges Molekül binden kann"
+        },
+        {
+          "text": "Weil Kaskaden die Signalübertragung beschleunigen, indem sie Zwischenschritte überspringen"
+        },
+        {
+          "text": "Weil nur so Steroidhormone wirken können"
+        }
+      ],
+      "explanation": "Kaskaden ermöglichen **Amplifikation** (ein Rezeptor aktiviert viele Moleküle), **Verzweigung** auf mehrere Ziele, **Integration** verschiedener Signale und Regulation an jedem Schritt.",
+      "source": "Altfragen 2019/20 (rekonstruiert)"
+    },
+    {
+      "id": "af-plc-pip2",
+      "type": "single",
+      "question": "Welches Enzym spaltet **PIP~2~** in IP~3~ und DAG?",
+      "options": [
+        {
+          "text": "Phospholipase C (PLC)",
+          "correct": true
+        },
+        {
+          "text": "Proteinkinase C (PKC)"
+        },
+        {
+          "text": "Proteinkinase A (PKA)"
+        },
+        {
+          "text": "Adenylatcyclase"
+        },
+        {
+          "text": "Phospholipase A~2~"
+        }
+      ],
+      "explanation": "Ein G~q~-gekoppelter Rezeptor aktiviert die **Phospholipase C-β**. Sie spaltet PIP~2~ in **IP~3~** (löst Ca^2+^-Freisetzung aus dem ER aus) und **DAG** (aktiviert mit Ca^2+^ die PKC).",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-ip3",
+      "type": "single",
+      "question": "Welcher Second Messenger führt zur **Ca^2+^-Freisetzung aus dem ER**?",
+      "options": [
+        {
+          "text": "IP~3~",
+          "correct": true
+        },
+        {
+          "text": "cAMP"
+        },
+        {
+          "text": "PIP~2~"
+        },
+        {
+          "text": "DAG"
+        },
+        {
+          "text": "cGMP"
+        }
+      ],
+      "explanation": "IP~3~ ist wasserlöslich, diffundiert ins Zytosol und öffnet die IP~3~-Rezeptoren (ligandengesteuerte Ca^2+^-Kanäle) in der ER-Membran.",
+      "source": "Altfragen 2024, 2025 (Altfrage)"
+    },
+    {
+      "id": "af-dag",
+      "type": "single",
+      "question": "Was geschieht nach der Spaltung von PIP~2~ mit dem **DAG**?",
+      "options": [
+        {
+          "text": "DAG bleibt in der Membran und aktiviert zusammen mit Ca^2+^ die Proteinkinase C",
+          "correct": true
+        },
+        {
+          "text": "DAG diffundiert ins Zytosol und öffnet Ca^2+^-Kanäle im ER"
+        },
+        {
+          "text": "DAG wandert in den Zellkern und bindet an die DNA"
+        },
+        {
+          "text": "DAG aktiviert die Adenylatcyclase"
+        },
+        {
+          "text": "DAG wird sofort zu PIP~2~ zurückphosphoryliert und ist inaktiv"
+        }
+      ],
+      "explanation": "DAG (Diacylglycerin) ist hydrophob und **bleibt membranständig**. Dort rekrutiert und aktiviert es zusammen mit dem durch IP~3~ freigesetzten Ca^2+^ die **PKC**.",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-phospho-as",
+      "type": "single",
+      "question": "Welche Aminosäuren werden von Proteinkinasen **phosphoryliert**?",
+      "options": [
+        {
+          "text": "Serin, Threonin und Tyrosin",
+          "correct": true
+        },
+        {
+          "text": "Lysin, Arginin und Histidin"
+        },
+        {
+          "text": "Glycin, Alanin und Valin"
+        },
+        {
+          "text": "Cystein, Methionin und Serin"
+        },
+        {
+          "text": "Aspartat, Glutamat und Asparagin"
+        }
+      ],
+      "explanation": "Proteinkinasen übertragen Phosphat von ATP auf die OH-Gruppe von **Serin, Threonin** (Ser/Thr-Kinasen, z. B. PKA, PKC) oder **Tyrosin** (Tyrosinkinasen, z. B. Insulinrezeptor).",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-genexpression-signal",
+      "type": "single",
+      "question": "Über welche Schritte können **Signale die Genexpression** einer Zelle verändern?",
+      "options": [
+        {
+          "text": "Ligand bindet Rezeptor, Second Messenger und Kinasen (Phosphorylierung) leiten weiter, ein Transkriptionsfaktor wird aktiviert und in den Kern transportiert",
+          "correct": true
+        },
+        {
+          "text": "Das Signalmolekül wird ins Spleißosom eingebaut und verändert die Introns"
+        },
+        {
+          "text": "Das Signal verschließt die Kernporen, sodass keine mRNA mehr exportiert wird"
+        },
+        {
+          "text": "Der Ligand wird ubiquitiniert und direkt in die DNA eingebaut"
+        },
+        {
+          "text": "Der Rezeptor schneidet die DNA am Promotor und fügt neue Sequenzen ein"
+        }
+      ],
+      "explanation": "Typischer Ablauf: Rezeptor → G-Protein oder Kinase → Second Messenger → Kinasekaskade → Phosphorylierung (oder Abbau eines Inhibitors durch Ubiquitinierung) → **Kerntransport des Transkriptionsfaktors** → veränderte Transkription.",
+      "source": "Altfragen 2025"
+    }
+  ]
+}

@@ -741,6 +741,38 @@
     "images/ps-em-gemischter-nerv.jpg": {
       "stain": "em",
       "note": "Gemischter Nerv. Myelinscheiden sind als dunkle Ringe zu sehen (osmiophil)."
+    },
+    "images/af-osteon.jpg": {
+      "stain": "schmorl",
+      "note": "Knochenschliff eines Lamellenknochens (Prüfungsbild). Die Matrix ist gelb (Pikrinsäure), Lakunen und Canaliculi sind dunkel, weil sich der Farbstoff in den Hohlräumen niederschlägt."
+    },
+    "images/af-epiphysenfuge.jpg": {
+      "stain": "azan",
+      "note": "Epiphysenfuge (Prüfungsbild). Knorpelgrundsubstanz und Kollagen sind blau, Zellkerne, Erythrozyten und Knochenmark rot."
+    },
+    "images/af-herz-em.jpg": {
+      "stain": "em",
+      "note": "Herzmuskulatur, Längsschnitt (Prüfungsbild). Mitochondrien und Glanzstreifen erscheinen dunkel, der Kern liegt zentral."
+    },
+    "images/af-nerv-em.jpg": {
+      "stain": "em",
+      "note": "Peripheres Nervenfaserbündel, Querschnitt (Prüfungsbild). Myelinscheiden sind als dunkle Ringe zu sehen (osmiophil)."
+    },
+    "images/af-nerv-em-remak.jpg": {
+      "stain": "em",
+      "note": "Peripheres Nervenfaserbündel, Querschnitt (Prüfungsbild). Myelinscheiden dunkel (osmiophil), marklose Axone hell."
+    },
+    "images/af-basallamina-em.jpg": {
+      "stain": "em",
+      "note": "Zellgrenze zum Bindegewebe (Prüfungsbild). Die Lamina densa der Basallamina ist als feiner grauer Saum sichtbar."
+    },
+    "images/af-fusssohle.jpg": {
+      "stain": "semiduenn",
+      "note": "Fußsohle der Ratte (Prüfungsbild). Die zellreiche Epidermis und die Schweißdrüsen sind dunkelblau, das Bindegewebe der Dermis heller."
+    },
+    "images/af-hals.jpg": {
+      "stain": "semiduenn",
+      "note": "Halsquerschnitt (Prüfungsbild). Die Knorpelmatrix der Trachea ist kräftig blau (metachromatisch durch Proteoglykane), die Skelettmuskulatur mittelblau."
     }
   }
 }

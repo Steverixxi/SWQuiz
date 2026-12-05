@@ -1,0 +1,1031 @@
+{
+  "chapter": "Altfragen",
+  "questions": [
+    {
+      "id": "af-fixierung",
+      "type": "single",
+      "question": "Warum werden Zellen und Gewebe für histologische Präparate **fixiert**?",
+      "options": [
+        {
+          "text": "Damit Struktur und Zusammensetzung erhalten bleiben und Autolyse und Fäulnis verhindert werden",
+          "correct": true
+        },
+        {
+          "text": "Damit die Zellen weiterleben und sich teilen können"
+        },
+        {
+          "text": "Damit sich die Präparate leichter mit Trypanblau anfärben"
+        },
+        {
+          "text": "Damit die Lipide vollständig erhalten bleiben"
+        },
+        {
+          "text": "Damit die Präparate durchsichtig werden"
+        }
+      ],
+      "explanation": "Fixierung (z. B. Formalin, Glutaraldehyd) vernetzt bzw. denaturiert Proteine, stoppt enzymatischen Selbstverdau (Autolyse) und bakteriellen Abbau und erhält die Struktur möglichst lebensnah.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-faerbung",
+      "type": "single",
+      "question": "Welche Aussage zur **Färbung** histologischer Präparate trifft zu?",
+      "options": [
+        {
+          "text": "Saure Farbstoffe wie Eosin werden von positiv geladenen (basischen) Strukturen gebunden, diese nennt man azidophil",
+          "correct": true
+        },
+        {
+          "text": "Basophile Strukturen erscheinen im HE-Schnitt hellrot bis rosa"
+        },
+        {
+          "text": "Azidophile Strukturen erscheinen im HE-Schnitt dunkelblau bis lila"
+        },
+        {
+          "text": "Lipidreiche Strukturen erscheinen im Elektronenmikroskop nach Osmierung hell"
+        },
+        {
+          "text": "Hämatoxylin färbt vor allem das Zytoplasma und Kollagen rot"
+        }
+      ],
+      "explanation": "**Basophil** (bindet basische Farbstoffe wie Hämatoxylin): Zellkerne, raues ER, Ribosomen (Nukleinsäuren) → blau-violett. **Azidophil/eosinophil** (bindet saure Farbstoffe wie Eosin): Zytoplasmaproteine, Kollagen, Hämoglobin → rot/rosa. Osmiumtetroxid bindet Lipide, sie erscheinen im EM **dunkel**.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-trypanblau",
+      "type": "single",
+      "question": "Welche Aussage zur **Trypanblau-Färbung** trifft zu?",
+      "options": [
+        {
+          "text": "Es färben sich nur tote Zellen an, weil Trypanblau nur durch geschädigte Membranen eindringt",
+          "correct": true
+        },
+        {
+          "text": "Es färben sich nur lebende Zellen an"
+        },
+        {
+          "text": "Lebende und tote Zellen färben sich gleich stark an"
+        },
+        {
+          "text": "Trypanblau färbt spezifisch die DNA im Zellkern"
+        },
+        {
+          "text": "Trypanblau wird aktiv von lebenden Zellen aufgenommen und ausgeschieden"
+        }
+      ],
+      "explanation": "Trypanblau ist eine **Ausschlussfärbung**: Intakte Membranen lassen den Farbstoff nicht durch, lebende Zellen bleiben hell. In toten Zellen bindet Trypanblau an Zellproteine. Mit der Neubauer-Kammer bestimmt man so die Vitalität.",
+      "source": "Altfragen 2019/20, 2022/23, 2024, Zweittermin"
+    },
+    {
+      "id": "af-primaerzellen",
+      "type": "single",
+      "question": "Welche Aussage zu **primären Zellen** trifft zu?",
+      "options": [
+        {
+          "text": "Sie werden direkt aus dem Gewebe isoliert und können sich nur begrenzt teilen",
+          "correct": true
+        },
+        {
+          "text": "Sie können sich unbegrenzt teilen"
+        },
+        {
+          "text": "Sie sind kommerziell erhältliche, immortalisierte Zelllinien"
+        },
+        {
+          "text": "Ihre Teilung ist begrenzt, weil die Stoffwechselenzyme aufgebraucht werden",
+          "explain": "Die Grenze entsteht durch Telomerverkürzung und Seneszenz."
+        },
+        {
+          "text": "Sie verlieren sofort alle physiologischen Eigenschaften des Gewebes"
+        }
+      ],
+      "explanation": "Primärzellen stammen direkt aus Gewebe, sind physiologisch nah am Organismus (Mittelding zwischen Tierversuch und Zelllinie), aber **seneszieren** nach einer begrenzten Zahl von Teilungen (Telomerverkürzung, Hayflick-Limit), nicht weil Enzyme „aufgebraucht“ werden.",
+      "source": "Altfragen 2019/20, 2022/23, Zweittermin, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-organoid",
+      "type": "single",
+      "question": "Was ist ein **Organoid**?",
+      "options": [
+        {
+          "text": "Eine dreidimensionale, aus Stammzellen gezüchtete Mini-Organstruktur, die Aufbau und Funktion eines Organs teilweise nachbildet",
+          "correct": true
+        },
+        {
+          "text": "Ein membranumhülltes Organell der Zelle"
+        },
+        {
+          "text": "Eine zweidimensionale Monolayer-Kultur einer Zelllinie"
+        },
+        {
+          "text": "Ein tierisches Organ, das für Transplantationen gezüchtet wird"
+        },
+        {
+          "text": "Ein Bakterium, das in einer Wirtszelle lebt"
+        }
+      ],
+      "explanation": "Organoide entstehen aus pluripotenten oder adulten Stammzellen in einer 3D-Matrix (z. B. Matrigel). Sie dienen als Krankheitsmodelle und zum Testen von Medikamenten.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-ihc-indirekt",
+      "type": "single",
+      "question": "Was kennzeichnet die **indirekte Immunhistochemie**?",
+      "options": [
+        {
+          "text": "Ein unmarkierter Primärantikörper bindet das Antigen, ein markierter Sekundärantikörper bindet den Primärantikörper und verstärkt das Signal",
+          "correct": true
+        },
+        {
+          "text": "Ein markierter Primärantikörper bindet direkt an das Antigen"
+        },
+        {
+          "text": "Das Antigen wird mit einem Farbstoff direkt angefärbt, ganz ohne Antikörper"
+        },
+        {
+          "text": "Ein Sekundärantikörper bindet direkt an das Antigen im Gewebe"
+        },
+        {
+          "text": "Das Gewebe wird mit radioaktiv markierter DNA hybridisiert"
+        }
+      ],
+      "explanation": "Bei der indirekten Methode binden mehrere markierte Sekundärantikörper (gegen das Fc-Teil der Spezies des Primärantikörpers) an jeden Primärantikörper: **Signalverstärkung** und flexibler Einsatz. Die direkte Methode nutzt einen markierten Primärantikörper.",
+      "source": "Altfragen 2019/20, Nebentermin 2018/19 (rekonstruiert)"
+    },
+    {
+      "id": "af-western-blot",
+      "type": "single",
+      "question": "Was weist man mit dem **Western Blot** nach?",
+      "options": [
+        {
+          "text": "Proteine",
+          "correct": true
+        },
+        {
+          "text": "DNA"
+        },
+        {
+          "text": "RNA"
+        },
+        {
+          "text": "Lipide"
+        },
+        {
+          "text": "Protein-DNA-Interaktionen"
+        }
+      ],
+      "explanation": "Western Blot: Auftrennung von Proteinen nach Größe (SDS-PAGE), Übertragung auf eine Membran und Nachweis mit Antikörpern. Southern Blot: DNA, Northern Blot: RNA.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-proteinanalyse",
+      "type": "single",
+      "question": "Welche Methode eignet sich **nicht** zur Proteinbestimmung?",
+      "options": [
+        {
+          "text": "PCR",
+          "correct": true
+        },
+        {
+          "text": "Biuret-Methode"
+        },
+        {
+          "text": "BCA-Assay"
+        },
+        {
+          "text": "Lowry-Methode"
+        },
+        {
+          "text": "Bradford-Assay"
+        }
+      ],
+      "explanation": "Die **PCR** vervielfältigt DNA. Biuret, BCA, Lowry und Bradford sind photometrische Proteinbestimmungen.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-pcr-nicht",
+      "type": "single",
+      "question": "Was wird für die **PCR nicht** benötigt?",
+      "options": [
+        {
+          "text": "Restriktionsenzym",
+          "correct": true
+        },
+        {
+          "text": "Hitzestabile DNA-Polymerase"
+        },
+        {
+          "text": "dNTPs"
+        },
+        {
+          "text": "Primer (Oligonukleotide)"
+        },
+        {
+          "text": "DNA-Matrize"
+        }
+      ],
+      "explanation": "PCR-Zutaten: Matrize, zwei Primer, dNTPs, hitzestabile Polymerase (z. B. Taq), Puffer mit Mg^2+^. Restriktionsenzyme schneiden DNA und werden z. B. beim Klonieren gebraucht.",
+      "source": "Altfragen Modulprüfung Grundbausteine 2018/19"
+    },
+    {
+      "id": "af-pyroseq",
+      "type": "single",
+      "question": "Welches Enzym ist für die **Pyrosequenzierung nicht** relevant?",
+      "options": [
+        {
+          "text": "Restriktionsenzym",
+          "correct": true
+        },
+        {
+          "text": "DNA-Polymerase"
+        },
+        {
+          "text": "ATP-Sulfurylase"
+        },
+        {
+          "text": "Luciferase"
+        },
+        {
+          "text": "Apyrase"
+        }
+      ],
+      "explanation": "Beim Einbau eines Nukleotids entsteht Pyrophosphat → ATP-Sulfurylase macht daraus ATP → Luciferase erzeugt Licht → Apyrase baut überschüssige Nukleotide ab.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-ngs",
+      "type": "single",
+      "question": "Wofür steht **NGS**?",
+      "options": [
+        {
+          "text": "Next Generation Sequencing",
+          "correct": true
+        },
+        {
+          "text": "Nucleotide Gel Separation"
+        },
+        {
+          "text": "New Genome Synthesis"
+        },
+        {
+          "text": "Northern Gel Staining"
+        },
+        {
+          "text": "Nested Gene Screening"
+        }
+      ],
+      "explanation": "NGS sequenziert Millionen DNA-Fragmente parallel (Hochdurchsatz) und hat Sequenzierung drastisch billiger und schneller gemacht.",
+      "source": "Altfragen 2019/20, Zweittermin"
+    },
+    {
+      "id": "af-ngs-kosten",
+      "type": "single",
+      "question": "Um etwa welchen Faktor sind die Kosten der Genomsequenzierung seit Anfang der 2000er Jahre gesunken?",
+      "options": [
+        {
+          "text": "Etwa 100.000",
+          "correct": true
+        },
+        {
+          "text": "Etwa 10"
+        },
+        {
+          "text": "Etwa 100"
+        },
+        {
+          "text": "Etwa 1.000"
+        },
+        {
+          "text": "Etwa 10.000"
+        }
+      ],
+      "explanation": "Ein menschliches Genom kostete 2001 rund 100 Millionen US-Dollar, mit NGS sind es heute unter 1.000 Dollar, also etwa ein Faktor 100.000.",
+      "source": "Altfragen Haupttermin 2018/19 (Antwort nach NHGRI-Daten, im Protokoll nicht markiert)"
+    },
+    {
+      "id": "af-crispr",
+      "type": "single",
+      "question": "Welcher Begriff ist **nicht** Teil der Abkürzung **CRISPR**?",
+      "options": [
+        {
+          "text": "Sharp",
+          "correct": true
+        },
+        {
+          "text": "Clustered"
+        },
+        {
+          "text": "Regularly Interspaced"
+        },
+        {
+          "text": "Short Palindromic"
+        },
+        {
+          "text": "Repeats"
+        }
+      ],
+      "explanation": "CRISPR = **C**lustered **R**egularly **I**nterspaced **S**hort **P**alindromic **R**epeats, ein bakterielles Abwehrsystem gegen Phagen, das als Genschere (Cas9) genutzt wird.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-zellaufschluss",
+      "type": "single",
+      "question": "Welches Verfahren zum Zellaufschluss ist **mechanisch**?",
+      "options": [
+        {
+          "text": "Potter-Elvehjem-Homogenisator",
+          "correct": true
+        },
+        {
+          "text": "Enzymatische Lyse"
+        },
+        {
+          "text": "Osmotische Lyse"
+        },
+        {
+          "text": "Alkalische Lyse"
+        },
+        {
+          "text": "Detergenzien-Lyse"
+        }
+      ],
+      "explanation": "Beim **Potter** wird das Gewebe zwischen Glaskolben und Pistill zerrieben. Enzymatische, osmotische, alkalische und Detergenzien-Lyse sind nicht-mechanische Verfahren.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-durchfluss",
+      "type": "single",
+      "question": "Was misst man bei der **Durchflusszytometrie nicht**?",
+      "options": [
+        {
+          "text": "Die Geschwindigkeit der Zellen",
+          "correct": true
+        },
+        {
+          "text": "Die Zellgröße (Vorwärtsstreulicht)"
+        },
+        {
+          "text": "Die Granularität (Seitwärtsstreulicht)"
+        },
+        {
+          "text": "Oberflächenmarker (CD-Moleküle) mit Fluoreszenzantikörpern"
+        },
+        {
+          "text": "Den DNA-Gehalt mit DNA-Farbstoffen"
+        }
+      ],
+      "explanation": "Die Zellen passieren einzeln den Laser. **FSC** ≈ Größe, **SSC** ≈ Granularität/Innenstruktur, Fluoreszenz ≈ Marker (z. B. CD4, CD8) oder DNA-Gehalt (Zellzyklus).",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-pbmc",
+      "type": "single",
+      "question": "Was isoliert man als **PBMC**?",
+      "options": [
+        {
+          "text": "Einkernige Zellen des peripheren Blutes (Lymphozyten und Monozyten)",
+          "correct": true
+        },
+        {
+          "text": "Kernlose Blutzellen (Erythrozyten und Thrombozyten)"
+        },
+        {
+          "text": "Granulozyten mit segmentiertem Kern"
+        },
+        {
+          "text": "Viren aus dem Blutplasma"
+        },
+        {
+          "text": "Bakterien aus Blutkulturen"
+        }
+      ],
+      "explanation": "PBMC = **P**eripheral **B**lood **M**ononuclear **C**ells, gewonnen z. B. über Ficoll-Dichtegradienten. Erythrozyten und Granulozyten sedimentieren dabei nach unten.",
+      "source": "Altfragen Nebentermin 2018/19"
+    },
+    {
+      "id": "af-leukozyten",
+      "type": "single",
+      "question": "Was zählt **nicht** zu den Leukozyten?",
+      "options": [
+        {
+          "text": "Thrombozyten",
+          "correct": true
+        },
+        {
+          "text": "Eosinophile Granulozyten"
+        },
+        {
+          "text": "Lymphozyten"
+        },
+        {
+          "text": "Monozyten"
+        },
+        {
+          "text": "Basophile Granulozyten"
+        }
+      ],
+      "explanation": "Thrombozyten sind kernlose Zellfragmente der Megakaryozyten. Leukozyten: Granulozyten (neutrophil, eosinophil, basophil), Lymphozyten und Monozyten.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-antibiogramm",
+      "type": "single",
+      "question": "Wo werden **Hemmhöfe** abgelesen?",
+      "options": [
+        {
+          "text": "Beim Antibiogramm (Agardiffusionstest)",
+          "correct": true
+        },
+        {
+          "text": "Bei der Gramfärbung"
+        },
+        {
+          "text": "Beim Oxidase-Test"
+        },
+        {
+          "text": "Bei der Neubauer-Zählkammer"
+        },
+        {
+          "text": "Beim Western Blot"
+        }
+      ],
+      "explanation": "Antibiotika-Plättchen auf einem bewachsenen Agar: Um wirksame Antibiotika entsteht ein **Hemmhof** ohne Bakterienwachstum, sein Durchmesser zeigt die Empfindlichkeit.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-gram",
+      "type": "single",
+      "question": "Was unterscheidet **gramnegative** von grampositiven Bakterien?",
+      "options": [
+        {
+          "text": "Gramnegative Bakterien besitzen eine dünne Mureinschicht und eine zusätzliche äußere Membran mit Lipopolysaccharid",
+          "correct": true
+        },
+        {
+          "text": "Gramnegative Bakterien besitzen eine dicke Mureinschicht ohne äußere Membran"
+        },
+        {
+          "text": "Gramnegative Bakterien haben einen Zellkern"
+        },
+        {
+          "text": "Gramnegative Bakterien besitzen keine Zellwand"
+        },
+        {
+          "text": "Gramnegative Bakterien färben sich bei der Gramfärbung dunkelblau-violett"
+        }
+      ],
+      "explanation": "**Grampositiv:** dicke Mureinschicht, behält den Kristallviolett-Iod-Komplex → blau-violett. **Gramnegativ:** dünne Mureinschicht + äußere Membran mit **LPS** (Endotoxin) → wird entfärbt, mit Safranin rot gegengefärbt.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-mykoplasmen",
+      "type": "single",
+      "question": "Welche Aussage zu **Mykoplasmen** trifft zu?",
+      "options": [
+        {
+          "text": "Sie besitzen keine Zellwand und sind im Lichtmikroskop praktisch nicht sichtbar",
+          "correct": true
+        },
+        {
+          "text": "Sie sind im Lichtmikroskop leicht an ihrer dicken Zellwand zu erkennen"
+        },
+        {
+          "text": "Sie werden durch Sterilfiltration mit 0,2-µm-Filtern zuverlässig zurückgehalten"
+        },
+        {
+          "text": "Sie sind empfindlich gegenüber Penicillin"
+        },
+        {
+          "text": "Sie sind Viren ohne eigene Ribosomen"
+        }
+      ],
+      "explanation": "Mykoplasmen sind sehr kleine Bakterien (0,1–0,3 µm) **ohne Zellwand**. Deshalb wirken zellwandaktive Antibiotika wie Penicillin nicht, sie passieren Sterilfilter und kontaminieren Zellkulturen unbemerkt (Nachweis z. B. mit PCR oder DNA-Färbung).",
+      "source": "Altfragen Zweittermin"
+    },
+    {
+      "id": "af-virus-zyklus",
+      "type": "single",
+      "question": "Was gehört **nicht** zum Vermehrungszyklus von Viren?",
+      "options": [
+        {
+          "text": "Konjugation",
+          "correct": true
+        },
+        {
+          "text": "Adsorption an die Wirtszelle"
+        },
+        {
+          "text": "Penetration und Uncoating"
+        },
+        {
+          "text": "Replikation und Zusammenbau (Assembly)"
+        },
+        {
+          "text": "Freisetzung durch Budding oder Lyse"
+        }
+      ],
+      "explanation": "Viraler Zyklus: Adsorption → Penetration → Uncoating → Replikation/Synthese → Zusammenbau → Reifung → **Freisetzung**. **Konjugation** ist die Übertragung von DNA zwischen Bakterien über einen Pilus.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-virus-freisetzung",
+      "type": "single",
+      "question": "Wie werden neu gebildete Viren aus der Wirtszelle **freigesetzt**?",
+      "options": [
+        {
+          "text": "Durch Knospung (Budding) bei behüllten Viren oder durch Lyse der Wirtszelle",
+          "correct": true
+        },
+        {
+          "text": "Durch Mitose der Wirtszelle"
+        },
+        {
+          "text": "Durch Meiose der Wirtszelle"
+        },
+        {
+          "text": "Durch Konjugation mit benachbarten Zellen"
+        },
+        {
+          "text": "Durch Phagozytose in Nachbarzellen"
+        }
+      ],
+      "explanation": "Behüllte Viren (z. B. HIV, Influenza) knospen an der Zellmembran und nehmen dabei ein Stück Membran als Hülle mit. Unbehüllte Viren werden meist durch **Lyse** freigesetzt.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-hiv",
+      "type": "single",
+      "question": "Welche Aussage zum **HI-Virus** trifft zu?",
+      "options": [
+        {
+          "text": "Es ist der Auslöser von AIDS und selbst nicht unmittelbar krebsauslösend",
+          "correct": true
+        },
+        {
+          "text": "Es ist ein Retrovirus mit doppelsträngiger DNA"
+        },
+        {
+          "text": "Es ist die häufigste sexuell übertragene Infektion, es gibt eine Impfung"
+        },
+        {
+          "text": "Es wird vor allem durch Tröpfcheninfektion übertragen"
+        },
+        {
+          "text": "Es ist sehr resistent gegen Desinfektionsmittel"
+        }
+      ],
+      "explanation": "HIV ist ein **Retrovirus** mit zwei Kopien **einzelsträngiger RNA**, die durch reverse Transkriptase in DNA umgeschrieben wird. Es gibt keine Impfung. Übertragung über Blut, Sexualkontakt, vertikal. Als behülltes Virus ist es empfindlich gegen Desinfektion. Krebs (z. B. Kaposi-Sarkom durch HHV-8) entsteht indirekt durch die Immunschwäche.",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-lad",
+      "type": "single",
+      "question": "Was verursacht den **Leukozytenadhäsionsdefekt** (LAD)?",
+      "options": [
+        {
+          "text": "Ein angeborener Defekt der Adhäsionsmoleküle, die Leukozyten zum Andocken ans Endothel brauchen, z. B. fehlende β~2~-Integrine (LAD I) oder Selektin-Liganden (LAD II)",
+          "correct": true
+        },
+        {
+          "text": "Ein Überschuss an Selektinen"
+        },
+        {
+          "text": "Ein Überschuss an Integrinen"
+        },
+        {
+          "text": "Eine Mutation der Cadherin-Gene"
+        },
+        {
+          "text": "Eine übermäßige Auswanderung von Leukozyten ins Gewebe"
+        }
+      ],
+      "explanation": "Bei LAD können Leukozyten nicht am Endothel rollen bzw. fest haften und nicht ins Gewebe auswandern: schwere bakterielle Infektionen ohne Eiter, sehr hohe Leukozytenzahl im Blut. LAD I: CD18 (β~2~-Integrin) fehlt, LAD II: Fucosylierung der Selektin-Liganden gestört.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-dignitaet",
+      "type": "single",
+      "question": "Was versteht man unter der **Dignität** eines Tumors?",
+      "options": [
+        {
+          "text": "Sein biologisches Verhalten im Gesamtorganismus, also ob er gutartig oder bösartig ist",
+          "correct": true
+        },
+        {
+          "text": "Die Zahl der Mutationen pro Megabase im Tumorgenom"
+        },
+        {
+          "text": "Die Zahl der Metastasen zum Zeitpunkt der Diagnose"
+        },
+        {
+          "text": "Die Angabe, ob der Tumor aus epithelialem oder mesenchymalem Gewebe stammt"
+        },
+        {
+          "text": "Den Differenzierungsgrad der Tumorzellen (Grading)"
+        }
+      ],
+      "explanation": "Dignität = „Wertigkeit“: **benigne**, **semimaligne** (lokal destruierend, kaum Metastasen) oder **maligne**. Mutationen pro Megabase = Tumormutationslast, Herkunftsgewebe = Histogenese, Differenzierungsgrad = Grading.",
+      "source": "Altfragen 2023, 2025 (Altfrage)"
+    },
+    {
+      "id": "af-fistel",
+      "type": "single",
+      "question": "Was ist eine **Fistel**?",
+      "options": [
+        {
+          "text": "Eine nicht natürliche, röhrenförmige Verbindung zwischen zwei Hohlorganen oder zwischen einem Organ und der Körperoberfläche",
+          "correct": true
+        },
+        {
+          "text": "Ein ausgedehnter Gewebeuntergang durch Abschnürung der Blutzufuhr"
+        },
+        {
+          "text": "Ein Rückstau von Gallenflüssigkeit"
+        },
+        {
+          "text": "Ein Darmverschluss durch einen von außen drückenden Tumor"
+        },
+        {
+          "text": "Eine sackförmige Ausstülpung der Darmwand"
+        }
+      ],
+      "explanation": "Fisteln entstehen z. B. bei Morbus Crohn, durch Tumoren oder nach Operationen. Gewebeuntergang durch fehlende Durchblutung = Infarkt/Nekrose, Ausstülpung = Divertikel, Darmverschluss = Ileus.",
+      "source": "Altfragen 2023, 2025 (Altfrage)"
+    },
+    {
+      "id": "af-kachexie",
+      "type": "single",
+      "question": "Was versteht man unter **Kachexie**?",
+      "options": [
+        {
+          "text": "Einen krankheitsbedingten starken Gewichtsverlust mit Abbau von Muskel- und Fettgewebe, z. B. bei Tumorerkrankungen",
+          "correct": true
+        },
+        {
+          "text": "Die Verdrängung von Gewebe durch einen Tumor, die zur Nekrose führt"
+        },
+        {
+          "text": "Eine chronische Entzündung der Magenschleimhaut"
+        },
+        {
+          "text": "Eine Essstörung mit absichtlicher Nahrungsverweigerung (Anorexia nervosa)"
+        },
+        {
+          "text": "Einen Rückstau von Gallenflüssigkeit in die Leber"
+        }
+      ],
+      "explanation": "Tumorkachexie entsteht durch Entzündungsmediatoren (z. B. TNF-α, IL-6) und einen veränderten Stoffwechsel, nicht nur durch zu wenig Nahrung.",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-tumorzelle-nicht",
+      "type": "single",
+      "question": "Was kennzeichnet eine **Tumorzelle nicht**?",
+      "options": [
+        {
+          "text": "Sie ist für ihr Wachstum auf Wachstumssignale von außen angewiesen",
+          "correct": true
+        },
+        {
+          "text": "Sie stimuliert sich autokrin selbst"
+        },
+        {
+          "text": "Sie reagiert nicht auf wachstumshemmende Signale"
+        },
+        {
+          "text": "Sie überexprimiert Wachstumsfaktor-Rezeptoren an der Oberfläche"
+        },
+        {
+          "text": "Sie entgeht dem programmierten Zelltod"
+        }
+      ],
+      "explanation": "Zu den Hallmarks of Cancer gehört die **Unabhängigkeit von externen Wachstumssignalen** (z. B. durch autokrine Schleifen, Rezeptor-Überexpression, aktivierte Onkogene wie RAS), außerdem Unempfindlichkeit gegen Hemmsignale, Apoptose-Resistenz, unbegrenzte Teilung, Angiogenese, Invasion und Metastasierung.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-emt",
+      "type": "single",
+      "question": "Welche Aussage zur **epithelial-mesenchymalen Transition (EMT)** trifft zu?",
+      "options": [
+        {
+          "text": "Epithelzellen verlieren ihre Zell-Zell-Kontakte und Polarität und werden beweglich, z. B. bei Embryonalentwicklung, Wundheilung und Metastasierung",
+          "correct": true
+        },
+        {
+          "text": "EMT kommt bei Krebszellen nicht vor"
+        },
+        {
+          "text": "EMT wird bei einer Chemotherapie als Zeichen des Therapieerfolgs gewertet"
+        },
+        {
+          "text": "Bei der EMT steigt die Expression von E-Cadherin"
+        },
+        {
+          "text": "Bei der EMT wandeln sich Fibroblasten durch Telomerase in Epithel um"
+        }
+      ],
+      "explanation": "Bei der EMT wird **E-Cadherin herunterreguliert** (Verlust der Adhärens-Kontakte), mesenchymale Marker wie Vimentin und N-Cadherin steigen. Tumorzellen nutzen die EMT für Invasion und Metastasierung.",
+      "source": "Altfragen 2019/20, 2025"
+    },
+    {
+      "id": "af-tumorstammzellen",
+      "type": "single",
+      "question": "Welche Aussage zu **Tumorstammzellen** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Sie teilen sich besonders schnell und sprechen deshalb besonders gut auf Chemotherapie an",
+          "correct": true
+        },
+        {
+          "text": "Sie teilen sich oft langsam und überstehen so Chemotherapien, die proliferierende Zellen treffen"
+        },
+        {
+          "text": "Sie können sich selbst erneuern und den Tumor neu aufbauen"
+        },
+        {
+          "text": "Sie exprimieren Membranpumpen, die Zytostatika aus der Zelle transportieren"
+        },
+        {
+          "text": "Sie werden für Rezidive nach einer Therapie verantwortlich gemacht"
+        }
+      ],
+      "explanation": "Tumorstammzellen sind oft **ruhend oder langsam teilend**, besitzen effiziente DNA-Reparatur und **ABC-Transporter** (Efflux von Zytostatika). Deshalb überleben sie die Therapie und verursachen Rezidive.",
+      "source": "Altfragen 2019/20 (rekonstruiert)"
+    },
+    {
+      "id": "af-krebs-ursache",
+      "type": "single",
+      "question": "Was führt **nicht** zu einem erhöhten Krebsrisiko?",
+      "options": [
+        {
+          "text": "Eine akute bakterielle Bindehautentzündung durch Staphylokokken oder Streptokokken",
+          "correct": true
+        },
+        {
+          "text": "Eine chronische Infektion mit *Helicobacter pylori*"
+        },
+        {
+          "text": "Eine chronische Refluxösophagitis"
+        },
+        {
+          "text": "Eine Infektion mit humanen Papillomviren (HPV 16/18)"
+        },
+        {
+          "text": "Eine Infektion mit dem Epstein-Barr-Virus (Pfeiffersches Drüsenfieber)"
+        }
+      ],
+      "explanation": "Krebsfördernd sind vor allem **chronische** Entzündungen und onkogene Erreger: *H. pylori* (Magenkarzinom, MALT-Lymphom), Reflux (Barrett-Ösophagus → Adenokarzinom), HPV (Zervixkarzinom), EBV (Burkitt-Lymphom, Nasopharynxkarzinom). Eine **akute**, ausheilende Konjunktivitis erhöht das Risiko nicht.",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-krebsvorsorge",
+      "type": "single",
+      "question": "Was ist **keine** Maßnahme der Krebsvorsorge bzw. -früherkennung?",
+      "options": [
+        {
+          "text": "HIV-Impfung",
+          "correct": true
+        },
+        {
+          "text": "HPV-Impfung"
+        },
+        {
+          "text": "PAP-Abstrich vom Gebärmutterhals"
+        },
+        {
+          "text": "Darmspiegelung (Koloskopie)"
+        },
+        {
+          "text": "Gesunde Ernährung und Vermeidung von Übergewicht"
+        }
+      ],
+      "explanation": "Gegen HIV gibt es **keine Impfung**. Die HPV-Impfung schützt dagegen vor Zervix- und anderen HPV-bedingten Karzinomen. Übergewicht begünstigt viele Krebsarten.",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-primaertumor",
+      "type": "single",
+      "question": "Was ist ein **Primärtumor**?",
+      "options": [
+        {
+          "text": "Der Tumor am Ort seiner Entstehung, von dem Metastasen ausgehen können",
+          "correct": true
+        },
+        {
+          "text": "Die erste Metastase in einem Lymphknoten"
+        },
+        {
+          "text": "Ein gutartiger Tumor, der nie metastasiert"
+        },
+        {
+          "text": "Ein Tumor, der aus mehreren Geweben gleichzeitig entsteht"
+        },
+        {
+          "text": "Der Tumor, der bei einem Patienten zuerst behandelt werden muss"
+        }
+      ],
+      "explanation": "Primärtumor = Ursprungstumor. **Metastasen** (Tochtergeschwülste) entstehen durch Verschleppung von Tumorzellen über Lymphe, Blut oder Körperhöhlen und tragen die Eigenschaften des Primärtumors.",
+      "source": "Altfragen Nebentermin 2018/19, 2019/20 (rekonstruiert)"
+    },
+    {
+      "id": "af-darmpolyp",
+      "type": "single",
+      "question": "Ein Bild zeigt eine gestielte Vorwölbung der Dickdarmschleimhaut ins Lumen (**Darmpolyp**, Adenom). Welche Aussage trifft zu?",
+      "options": [
+        {
+          "text": "Kolorektale Adenome sind Vorläufer des Kolonkarzinoms (Adenom-Karzinom-Sequenz) und werden bei der Koloskopie entfernt",
+          "correct": true
+        },
+        {
+          "text": "Darmpolypen sind immer bösartig und metastasieren früh"
+        },
+        {
+          "text": "Darmpolypen entstehen aus der glatten Muskulatur der Darmwand"
+        },
+        {
+          "text": "Darmpolypen sind Fisteln zwischen Darm und Haut"
+        },
+        {
+          "text": "Darmpolypen bilden sich nach einiger Zeit immer von selbst zurück"
+        }
+      ],
+      "explanation": "Bei der **Adenom-Karzinom-Sequenz** sammeln Epithelzellen schrittweise Mutationen an (z. B. APC, KRAS, p53). Deshalb entfernt man Adenome bei der Vorsorge-Koloskopie.",
+      "source": "Altfragen 2019/20 (Bildfrage, rekonstruiert)"
+    },
+    {
+      "id": "af-apoptose",
+      "type": "single",
+      "question": "Was ist **Apoptose**?",
+      "options": [
+        {
+          "text": "Ein programmierter, kontrollierter Zelltod ohne Entzündungsreaktion",
+          "correct": true
+        },
+        {
+          "text": "Ein unkontrollierter Zelltod mit Schwellung der Zelle"
+        },
+        {
+          "text": "Der Abbau zelleigener Bestandteile durch Autophagosomen"
+        },
+        {
+          "text": "Eine Zellteilung mit ungleichen Tochterzellen"
+        },
+        {
+          "text": "Der Zelltod durch Erfrieren des Gewebes"
+        }
+      ],
+      "explanation": "Apoptose: Schrumpfung, Chromatinkondensation, DNA-Fragmentierung, Bläschenbildung (Blebbing), Zerfall in **Apoptosekörperchen**, die Makrophagen phagozytieren, ohne Entzündung.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-apoptose-nicht",
+      "type": "single",
+      "question": "Was trifft auf die **Apoptose nicht** zu?",
+      "options": [
+        {
+          "text": "Die Zelle schwillt an und platzt",
+          "correct": true
+        },
+        {
+          "text": "Die Zelle bildet Bläschen an der Oberfläche (Blebbing)"
+        },
+        {
+          "text": "Die Zelle zerfällt in membranumhüllte Apoptosekörperchen"
+        },
+        {
+          "text": "Das Chromatin kondensiert"
+        },
+        {
+          "text": "Phosphatidylserin wird auf die Außenseite der Membran verlagert"
+        }
+      ],
+      "explanation": "Anschwellen und Platzen der Zelle mit Entzündung kennzeichnet die **Nekrose**. Bei der Apoptose schrumpft die Zelle.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-nekrose",
+      "type": "single",
+      "question": "Was passiert bei der **Nekrose**?",
+      "options": [
+        {
+          "text": "Unkontrollierter Zelltod: Die Zelle schwillt an, die Membran reißt und der Inhalt löst eine Entzündung aus",
+          "correct": true
+        },
+        {
+          "text": "Die Zelle schrumpft und zerfällt geordnet in Apoptosekörperchen"
+        },
+        {
+          "text": "Der Zelltod wird über Caspasen kontrolliert und ist energieabhängig"
+        },
+        {
+          "text": "Die Zelle baut ihre eigenen Organellen in Autophagosomen ab"
+        },
+        {
+          "text": "Die Zelle teilt sich unkontrolliert"
+        }
+      ],
+      "explanation": "Nekrose entsteht durch äußere Schädigung (Ischämie, Toxine, Hitze): Energiemangel → Ionenpumpen versagen → Wassereinstrom, **Schwellung**, Ruptur, **Entzündung**.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-makroautophagie",
+      "type": "single",
+      "question": "Welche Form der Autophagie ist **am häufigsten**?",
+      "options": [
+        {
+          "text": "Makroautophagie",
+          "correct": true
+        },
+        {
+          "text": "Mikroautophagie"
+        },
+        {
+          "text": "Chaperon-vermittelte Autophagie"
+        },
+        {
+          "text": "Mitophagie durch Lysosomenfusion ohne Membran"
+        },
+        {
+          "text": "Apoptose"
+        }
+      ],
+      "explanation": "Bei der **Makroautophagie** umschließt eine Doppelmembran (Phagophor) Zytoplasma und Organellen, das **Autophagosom** verschmilzt mit einem Lysosom. Mikroautophagie: direkte Einstülpung der Lysosomenmembran. CMA: Hsc70 bringt Proteine mit KFERQ-Motiv über LAMP-2A ins Lysosom.",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-autophagie-falsch",
+      "type": "single",
+      "question": "Welche Aussage zur **Autophagie** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Sie findet nur statt, wenn die Zelle hungert",
+          "correct": true
+        },
+        {
+          "text": "Sie ist ein Recyclingverfahren der Zelle"
+        },
+        {
+          "text": "Sie dient bei Nährstoffmangel der Energiegewinnung"
+        },
+        {
+          "text": "Hauptprodukte des Abbaus sind Aminosäuren"
+        },
+        {
+          "text": "Für den Abbau werden Lysosomen benötigt"
+        }
+      ],
+      "explanation": "Autophagie läuft auch **basal** ständig ab (Qualitätskontrolle: Abbau fehlgefalteter Proteine und defekter Organellen). Bei Hunger wird sie stark hochreguliert (mTOR-Hemmung).",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-stammzelle-def",
+      "type": "single",
+      "question": "Was definiert eine **Stammzelle**?",
+      "options": [
+        {
+          "text": "Eine relativ undifferenzierte Zelle, die sich selbst erneuern kann und bei ihrer Teilung auch differenzierte Zellen hervorbringt",
+          "correct": true
+        },
+        {
+          "text": "Eine voll ausdifferenzierte Zelle, die sich nicht mehr teilt"
+        },
+        {
+          "text": "Eine Zelle, die sich unbegrenzt teilt, aber nie differenziert"
+        },
+        {
+          "text": "Eine Zelle, die nur im Embryo vorkommt"
+        },
+        {
+          "text": "Eine Tumorzelle mit hoher Telomeraseaktivität"
+        }
+      ],
+      "explanation": "Stammzellen: **Selbsterneuerung** + **Differenzierungspotenzial**. Sie leben in **Stammzellnischen**, die ihre Teilung und Differenzierung steuern. Adulte Stammzellen gibt es z. B. im Knochenmark, Darmkrypten und Basalschicht der Epidermis.",
+      "source": "Altfragen 2022/23, 2025"
+    },
+    {
+      "id": "af-asymmetrisch",
+      "type": "single",
+      "question": "Was ist eine **asymmetrische Zellteilung**?",
+      "options": [
+        {
+          "text": "Aus einer Stammzelle entstehen eine Stammzelle und eine Zelle, die sich differenziert",
+          "correct": true
+        },
+        {
+          "text": "Aus einer Zelle entstehen zwei identische Stammzellen"
+        },
+        {
+          "text": "Aus einer Zelle entstehen zwei differenzierte Tochterzellen"
+        },
+        {
+          "text": "Eine Zelle teilt sich ohne vorherige DNA-Replikation"
+        },
+        {
+          "text": "Eine Tumorzelle teilt sich in zwei ungleich große Zellen"
+        }
+      ],
+      "explanation": "Die asymmetrische Teilung hält den Stammzellpool konstant und liefert gleichzeitig Nachschub an differenzierten Zellen. Störungen der symmetrischen Teilung (zu viele Stammzellen) können zu Tumoren führen, Störungen der asymmetrischen zu Gewebeschäden.",
+      "source": "Altfragen 2023, 2024"
+    }
+  ]
+}

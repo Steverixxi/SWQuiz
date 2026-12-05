@@ -1,0 +1,1509 @@
+{
+  "chapter": "Altfragen",
+  "questions": [
+    {
+      "id": "af-epithel-definition",
+      "type": "single",
+      "question": "Was ist ein **Epithel**?",
+      "options": [
+        {
+          "text": "Ein geschlossener Zellverband mit Zellkontakten, der innere und äußere Oberflächen bedeckt und einer Basalmembran aufsitzt",
+          "correct": true
+        },
+        {
+          "text": "Ein Gewebe aus locker verteilten Zellen in viel Extrazellulärmatrix"
+        },
+        {
+          "text": "Ein Gewebe, das vor allem Stützfunktion hat und Blutgefäße enthält"
+        },
+        {
+          "text": "Ein Verband kontraktiler Zellen mit Myofibrillen"
+        },
+        {
+          "text": "Ein Netz aus fortsatzreichen Zellen ohne Zellpolarität"
+        }
+      ],
+      "explanation": "Epithelien: Zellen dicht aneinander (wenig Interzellularsubstanz), über Zellkontakte verbunden, **polar** (apikal/basolateral), **gefäßfrei** und durch Diffusion aus dem Bindegewebe ernährt, auf einer **Basalmembran**.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-epithel-keine-funktion",
+      "type": "single",
+      "question": "Was ist **keine** Funktion von Epithelgewebe?",
+      "options": [
+        {
+          "text": "Stützfunktion",
+          "correct": true
+        },
+        {
+          "text": "Schutz von Oberflächen"
+        },
+        {
+          "text": "Resorption"
+        },
+        {
+          "text": "Sekretion"
+        },
+        {
+          "text": "Reizaufnahme (Sinnesepithel)"
+        }
+      ],
+      "explanation": "Epithelien schützen, resorbieren, sezernieren, transportieren und nehmen Reize auf. **Stützfunktion** haben Binde- und Stützgewebe (Knorpel, Knochen).",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-polaritaet",
+      "type": "single",
+      "question": "Was bedeutet **morphologische Polarität** einer Epithelzelle?",
+      "options": [
+        {
+          "text": "Apikaler und basolateraler Zellpol unterscheiden sich in Struktur und Ausstattung",
+          "correct": true
+        },
+        {
+          "text": "Die Zelle hat an beiden Enden eine Geißel"
+        },
+        {
+          "text": "Die Zelle trägt eine elektrische Ladung"
+        },
+        {
+          "text": "Alle Organellen sind gleichmäßig in der Zelle verteilt"
+        },
+        {
+          "text": "Die Zelle teilt sich immer asymmetrisch"
+        }
+      ],
+      "explanation": "Apikal z. B. Mikrovilli, Kinozilien, Schlussleisten. Basolateral z. B. Na^+^/K^+^-Pumpe, Hemidesmosomen, basales Labyrinth. Die Tight Junctions trennen die beiden Membrandomänen.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-schlussleiste",
+      "type": "single",
+      "question": "Wo liegt der **Schlussleistenkomplex** und welche Funktion hat er?",
+      "options": [
+        {
+          "text": "Er liegt apikal an den seitlichen Zellgrenzen und dichtet den Interzellularspalt ab",
+          "correct": true
+        },
+        {
+          "text": "Er liegt basal und verankert die Zelle an der Basallamina"
+        },
+        {
+          "text": "Er liegt basolateral und dient nur dem mechanischen Zusammenhalt"
+        },
+        {
+          "text": "Er liegt im Zellkern und ordnet das Chromatin"
+        },
+        {
+          "text": "Er liegt apikal und bewegt Schleim über die Oberfläche"
+        }
+      ],
+      "explanation": "Der Schlussleistenkomplex (Haftkomplex) besteht von apikal nach basal aus **Zonula occludens** (Abdichtung), **Zonula adhaerens** und **Desmosom** (Macula adhaerens).",
+      "source": "Altfragen Haupttermin 2018/19, 2019/20"
+    },
+    {
+      "id": "af-tight-junction",
+      "type": "single",
+      "question": "In welchem Zellkontakt kommen **Occludine und Claudine** vor?",
+      "options": [
+        {
+          "text": "Tight Junction (Zonula occludens)",
+          "correct": true
+        },
+        {
+          "text": "Desmosom"
+        },
+        {
+          "text": "Gap Junction (Nexus)"
+        },
+        {
+          "text": "Hemidesmosom"
+        },
+        {
+          "text": "Zonula adhaerens"
+        }
+      ],
+      "explanation": "Occludine und Claudine sind die Transmembranproteine der **Tight Junctions**, sie verschließen den Interzellularspalt (parazelluläre Barriere). Desmosomen: Desmogleine/Desmocolline. Nexus: Connexine.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-zonula-adhaerens",
+      "type": "single",
+      "question": "Was gehört **nicht** zur **Zonula adhaerens**?",
+      "options": [
+        {
+          "text": "Claudine",
+          "correct": true
+        },
+        {
+          "text": "Aktinfilamente"
+        },
+        {
+          "text": "E-Cadherin"
+        },
+        {
+          "text": "Catenine"
+        },
+        {
+          "text": "Vinculin"
+        }
+      ],
+      "explanation": "Die Zonula adhaerens verbindet die Zellen über **Cadherine** (E-Cadherin im Epithel), die über **Catenine** und Vinculin/α-Actinin am **Aktin**-Ring verankert sind. Claudine gehören zur Tight Junction.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-adhaerens-filament",
+      "type": "single",
+      "question": "An welche Filamente sind die **Adhäsionskontakte** (Zonula adhaerens) intrazellulär gekoppelt?",
+      "options": [
+        {
+          "text": "An Aktinfilamente",
+          "correct": true
+        },
+        {
+          "text": "An Intermediärfilamente"
+        },
+        {
+          "text": "An Mikrotubuli"
+        },
+        {
+          "text": "An Keratinfilamente über Desmoplakin"
+        },
+        {
+          "text": "An Lamine"
+        }
+      ],
+      "explanation": "**Adhärens-Kontakte** (Zonula/Fascia adhaerens, fokale Kontakte) → Aktin. **Desmosomen und Hemidesmosomen** → Intermediärfilamente (Keratin, Desmin). Merkhilfe: „ad“ wie Aktin, „desmo“ wie Intermediär.",
+      "source": "Altfragen Zweittermin, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-verbindungsproteine",
+      "type": "single",
+      "question": "Womit sind die Proteine der Zellkontakte **intrazellulär** verbunden?",
+      "options": [
+        {
+          "text": "Mit dem Zytoskelett",
+          "correct": true
+        },
+        {
+          "text": "Mit dem Golgi-Apparat"
+        },
+        {
+          "text": "Mit dem endoplasmatischen Retikulum"
+        },
+        {
+          "text": "Mit den Mitochondrien"
+        },
+        {
+          "text": "Mit der Kernhülle"
+        }
+      ],
+      "explanation": "Adhäsionskontakte sind über Adapterproteine an Aktinfilamente, Desmosomen und Hemidesmosomen an Intermediärfilamente gekoppelt. So wird mechanische Kraft über viele Zellen verteilt.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-gap-junction",
+      "type": "single",
+      "question": "Aus welchen Proteinen bestehen **Gap Junctions** (Nexus)?",
+      "options": [
+        {
+          "text": "Connexine",
+          "correct": true
+        },
+        {
+          "text": "Cadherine"
+        },
+        {
+          "text": "Claudine"
+        },
+        {
+          "text": "Integrine"
+        },
+        {
+          "text": "Desmogleine"
+        }
+      ],
+      "explanation": "Sechs **Connexine** bilden ein Connexon (Halbkanal). Zwei Connexone benachbarter Zellen bilden einen Kanal, durch den Ionen und kleine Moleküle bis ca. 1 kDa direkt von Zelle zu Zelle gelangen.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-gap-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **Gap Junctions** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Sie sind ein rein mechanischer Zellkontakt",
+          "correct": true
+        },
+        {
+          "text": "Sie koppeln Zellen elektrisch"
+        },
+        {
+          "text": "Sie lassen kleine Moleküle wie cAMP und Ca^2+^ durch"
+        },
+        {
+          "text": "Sie kommen in Herzmuskel und glatter Muskulatur vor"
+        },
+        {
+          "text": "Sie bestehen aus Connexonen"
+        }
+      ],
+      "explanation": "Gap Junctions sind **kommunizierende** Kontakte, keine Haftkontakte. Mechanischen Zusammenhalt vermitteln Desmosomen und Adhärens-Kontakte.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-hemidesmosom",
+      "type": "single",
+      "question": "Welcher Zellkontakt verankert Epithelzellen an der **Basalmembran**?",
+      "options": [
+        {
+          "text": "Hemidesmosom",
+          "correct": true
+        },
+        {
+          "text": "Desmosom"
+        },
+        {
+          "text": "Zonula occludens"
+        },
+        {
+          "text": "Gap Junction"
+        },
+        {
+          "text": "Zonula adhaerens"
+        }
+      ],
+      "explanation": "Hemidesmosomen binden über **Integrin α6β4** und Kollagen XVII an Laminin der Basallamina, innen an Keratinfilamente. Desmosomen verbinden Zellen untereinander.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-basalmembran-aufbau",
+      "type": "single",
+      "question": "Welche Aussage zur **Basallamina** trifft zu?",
+      "options": [
+        {
+          "text": "Sie ist im Lichtmikroskop nicht sichtbar, man sieht sie nur im Elektronenmikroskop",
+          "correct": true
+        },
+        {
+          "text": "Sie besteht aus Basallamina und Lamina fibroreticularis",
+          "explain": "Das ist die Definition der Basalmembran, nicht der Basallamina."
+        },
+        {
+          "text": "Sie kommt ausschließlich bei Epithelzellen vor"
+        },
+        {
+          "text": "Sie fehlt bei Drüsenepithelien"
+        },
+        {
+          "text": "Sie ist eine Lipiddoppelschicht unter der Zelle"
+        }
+      ],
+      "explanation": "Die **Basallamina** (Lamina rara + Lamina densa, 50–150 nm) sieht man nur im EM. Zusammen mit der **Lamina fibroreticularis** bildet sie die **Basalmembran**, die man mit PAS- oder Silberfärbung im LM erkennt. Basallaminae haben auch Muskel-, Fett- und Schwann-Zellen.",
+      "source": "Altfragen 2022/23, 2023, 2025, Zweittermin"
+    },
+    {
+      "id": "af-drusen-sekretion",
+      "type": "single",
+      "question": "Welche Aussage zu **Drüsen** trifft zu?",
+      "options": [
+        {
+          "text": "Die Talgdrüse ist ein Beispiel für eine holokrine Drüse",
+          "correct": true
+        },
+        {
+          "text": "Holokrine Drüsen geben ihr Sekret durch Exozytose ab, ohne Zellbestandteile zu verlieren"
+        },
+        {
+          "text": "Merokrine Drüsen geben ganze Zellen als Sekret ab"
+        },
+        {
+          "text": "Endokrine Drüsen geben ihr Sekret über einen Ausführungsgang ab"
+        },
+        {
+          "text": "Becherzellen liegen extraepithelial"
+        }
+      ],
+      "explanation": "**Holokrin:** die ganze Zelle wird zum Sekret (Talgdrüse). **Merokrin (ekkrin):** Exozytose, Vesikel verschmelzen mit der Zellmembran. **Apokrin:** Abschnürung apikaler Zellteile (Milchdrüse, Duftdrüsen). Becherzellen sind **intraepitheliale** Drüsen.",
+      "source": "Altfragen 2023, 2024, Zweittermin"
+    },
+    {
+      "id": "af-endokrin-druese",
+      "type": "single",
+      "question": "Was kennzeichnet **endokrine Drüsen**?",
+      "options": [
+        {
+          "text": "Sie geben ihr Sekret (Hormone) ohne Ausführungsgang direkt ins Blut ab",
+          "correct": true
+        },
+        {
+          "text": "Sie geben ihr Sekret über einen Ausführungsgang auf eine Oberfläche ab"
+        },
+        {
+          "text": "Sie geben ihr Sekret durch Zerfall der ganzen Zelle ab"
+        },
+        {
+          "text": "Sie liegen immer einzeln im Epithel"
+        },
+        {
+          "text": "Sie bilden nur Schleim"
+        }
+      ],
+      "explanation": "Endokrine Drüsen (z. B. Schilddrüse, Nebenniere) haben **keinen Ausführungsgang**, sie liegen eng an fenestrierten Kapillaren. Exokrine Drüsen geben ihr Sekret über Gänge an äußere oder innere Oberflächen ab.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-mukoes",
+      "type": "single",
+      "question": "Woran erkennt man **muköse** Drüsenendstücke im HE-Schnitt?",
+      "options": [
+        {
+          "text": "Helles, kaum angefärbtes, wabiges Zytoplasma und abgeplattete Kerne am basalen Zellpol",
+          "correct": true
+        },
+        {
+          "text": "Stark gefärbtes, basophiles Zytoplasma und runde Kerne im basalen Drittel"
+        },
+        {
+          "text": "Enges Lumen und dunkel gefärbte Zymogengranula"
+        },
+        {
+          "text": "Eosinophiles Zytoplasma mit vielen Mitochondrien"
+        },
+        {
+          "text": "Mehrkernige Zellen ohne Lumen"
+        }
+      ],
+      "explanation": "**Mukös:** hell (Schleim wird bei der Einbettung herausgelöst), Kern **platt an die Basis gedrückt**, weites Lumen. **Serös:** dunkel (basophil durch raues ER, Zymogengranula), runder Kern im basalen Drittel, enges Lumen.",
+      "source": "Altfragen 2019/20, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-respiratorisch",
+      "type": "single",
+      "question": "Aus welchen Zellen besteht das **respiratorische Epithel** (Flimmerepithel der Atemwege)?",
+      "options": [
+        {
+          "text": "Zilientragende Zellen, Becherzellen und Basalzellen",
+          "correct": true
+        },
+        {
+          "text": "Verhornte Plattenepithelzellen, Melanozyten und Merkel-Zellen"
+        },
+        {
+          "text": "Schirmzellen, Intermediärzellen und Basalzellen"
+        },
+        {
+          "text": "Enterozyten mit Bürstensaum und Paneth-Zellen"
+        },
+        {
+          "text": "Alveolarzellen Typ I und Typ II"
+        }
+      ],
+      "explanation": "Mehrreihiges hochprismatisches Flimmerepithel: **Flimmerzellen** (Kinozilien), **Becherzellen** (Schleim), **Basalzellen** (Stammzellen), außerdem Bürstenzellen und neuroendokrine Zellen. Schirmzellen gehören zum Urothel.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-verhornt",
+      "type": "single",
+      "question": "Woraus besteht **verhorntes Plattenepithel** und wo findet man es?",
+      "options": [
+        {
+          "text": "Aus Stratum basale, spinosum, granulosum und corneum, es bildet die Epidermis der Haut",
+          "correct": true
+        },
+        {
+          "text": "Aus Stratum basale, spinosum und lucidum, es kleidet die Mundhöhle aus"
+        },
+        {
+          "text": "Aus Basalzellen, Intermediärzellen und Schirmzellen, es kleidet die Harnwege aus"
+        },
+        {
+          "text": "Aus einer Lage platter Zellen, es kleidet die Gefäße aus"
+        },
+        {
+          "text": "Aus Stratum basale und spinosum, es bedeckt die Hornhaut des Auges"
+        }
+      ],
+      "explanation": "Epidermis: **Stratum basale, spinosum, granulosum, (lucidum nur in der Leistenhaut) und corneum**. Mundhöhle, Ösophagus und Hornhaut tragen **unverhorntes** Plattenepithel, die Harnwege Urothel.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-unverhornt",
+      "type": "single",
+      "question": "Welche Aussage zum **mehrschichtigen unverhornten Plattenepithel** trifft zu?",
+      "options": [
+        {
+          "text": "Die basale Zelllage sitzt der Basalmembran auf, die Zellen werden zur Oberfläche hin flacher und behalten ihren Kern",
+          "correct": true
+        },
+        {
+          "text": "Alle Zellen sind rund und gleich groß"
+        },
+        {
+          "text": "Es ist nicht mit der Basalmembran verankert"
+        },
+        {
+          "text": "Es zeigt keine Polarität"
+        },
+        {
+          "text": "Die oberste Schicht besteht aus kernlosen Hornschuppen"
+        }
+      ],
+      "explanation": "Unverhorntes Plattenepithel (Mundhöhle, Ösophagus, Vagina, Kornea): basal kubische bis prismatische Zellen auf der Basalmembran, oben abgeflachte, **kernhaltige** Zellen. Kernlose Hornschuppen gibt es nur bei verhorntem Epithel.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-urothel",
+      "type": "single",
+      "question": "Welche Aussage zum **Urothel** trifft zu?",
+      "options": [
+        {
+          "text": "Die apikalen Deckzellen (Schirmzellen) können zwei Kerne haben und tragen Uroplakine in der apikalen Membran",
+          "correct": true
+        },
+        {
+          "text": "Es kommt vor allem in den Verdauungsorganen vor"
+        },
+        {
+          "text": "Es ist ein mehrschichtiges verhorntes Plattenepithel"
+        },
+        {
+          "text": "Seine oberste Schicht ist besonders durchlässig"
+        },
+        {
+          "text": "Es hat keine Basallamina"
+        }
+      ],
+      "explanation": "Urothel (Übergangsepithel) kleidet die **ableitenden Harnwege** aus. Die großen Schirmzellen sind oft zweikernig oder polyploid, ihre Membran mit **Uroplakin**-Plaques und Tight Junctions macht das Epithel **besonders dicht** (Harn-Blut-Schranke).",
+      "source": "Altfragen 2023, 2024, 2025, Zweittermin"
+    },
+    {
+      "id": "af-urothel-falsch",
+      "type": "single",
+      "question": "Welche Aussage zum **Urothel** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Die apikale Zellschicht ist in der Regel mehrkernig",
+          "correct": true
+        },
+        {
+          "text": "Es kleidet Nierenbecken, Ureter und Harnblase aus"
+        },
+        {
+          "text": "Es passt sich der Füllung der Blase an, die Zahl der sichtbaren Schichten ändert sich"
+        },
+        {
+          "text": "Die Deckzellen sind über Tight Junctions abgedichtet"
+        },
+        {
+          "text": "Die Deckzellen tragen Uroplakin-Plaques"
+        }
+      ],
+      "explanation": "Die Schirmzellen sind in der Regel **einkernig**, nur **manche** sind zwei- oder mehrkernig. „In der Regel mehrkernig“ ist deshalb falsch.",
+      "source": "Altfragen Zweittermin"
+    },
+    {
+      "id": "af-bgw-kein-bestandteil",
+      "type": "single",
+      "question": "Was ist **kein** Bestandteil des Bindegewebes?",
+      "options": [
+        {
+          "text": "Muskelzellen",
+          "correct": true
+        },
+        {
+          "text": "Mastzellen"
+        },
+        {
+          "text": "Wasser"
+        },
+        {
+          "text": "Retikuläre Fasern"
+        },
+        {
+          "text": "Glykosaminoglykane"
+        }
+      ],
+      "explanation": "Bindegewebe = **Zellen** (ortsständig: Fibroblasten, Fibrozyten, Adipozyten; frei: Mastzellen, Makrophagen, Lymphozyten …) + **Extrazellulärmatrix** (Fasern + Grundsubstanz aus Wasser, GAGs, Proteoglykanen, Adhäsionsproteinen). Muskelzellen bilden ein eigenes Gewebe.",
+      "source": "Altfragen 2022/23, Zweittermin, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-ezm-bestandteil",
+      "type": "single",
+      "question": "Was ist Bestandteil der **Extrazellulärmatrix**?",
+      "options": [
+        {
+          "text": "Adhäsionsproteine wie Fibronektin und Laminin",
+          "correct": true
+        },
+        {
+          "text": "Zilien"
+        },
+        {
+          "text": "Makrophagen"
+        },
+        {
+          "text": "Thiocyanat"
+        },
+        {
+          "text": "Wandernde Leukozyten"
+        }
+      ],
+      "explanation": "Die EZM besteht aus **Fasern** (kollagen, retikulär, elastisch) und **Grundsubstanz** (Wasser, GAGs, Proteoglykane, Adhäsionsproteine). Makrophagen und andere Zellen sind Bestandteile des Bindegewebes, aber nicht der Matrix.",
+      "source": "Altfragen 2024, Zweittermin"
+    },
+    {
+      "id": "af-bgw-falsch",
+      "type": "single",
+      "question": "Welche Aussage zum **Bindegewebe** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Im Bindegewebe ist immer viel freier Interzellularraum vorhanden",
+          "correct": true
+        },
+        {
+          "text": "Bindegewebe ist an der Regulation des Wasserhaushalts beteiligt"
+        },
+        {
+          "text": "Bindegewebe entsteht überwiegend aus dem Mesoderm (Mesenchym)"
+        },
+        {
+          "text": "Mesenchymzellen haben keine apikal-basale Polarität"
+        },
+        {
+          "text": "Retikuläre Fasern sind Teil der Extrazellulärmatrix"
+        }
+      ],
+      "explanation": "Wie viel Matrix und Raum zwischen den Zellen liegt, ist sehr unterschiedlich: lockeres Bindegewebe hat viel, **zellreiches** (z. B. retikuläres) oder **straffes** Bindegewebe wenig freien Raum.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-fibroblast-fibrozyt",
+      "type": "single",
+      "question": "Welche Aussage zu **Fibroblasten und Fibrozyten** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Beide Begriffe sind Synonyme für Zellen im exakt gleichen Funktionszustand",
+          "correct": true
+        },
+        {
+          "text": "Fibroblasten sind die aktive, synthetisierende Form"
+        },
+        {
+          "text": "Fibrozyten sind die ruhende Form mit wenig Zytoplasma"
+        },
+        {
+          "text": "Fibrozyten können wieder zu Fibroblasten aktiviert werden"
+        },
+        {
+          "text": "Fibroblasten bilden Kollagen und Grundsubstanz"
+        }
+      ],
+      "explanation": "Fibroblast und Fibrozyt sind **zwei umkehrbare Funktionszustände** derselben Zelle: aktiv (großer Kern, viel raues ER, basophil) und ruhend (schmaler, dunkler Kern).",
+      "source": "Altfragen Zweittermin"
+    },
+    {
+      "id": "af-mesenchym",
+      "type": "single",
+      "question": "Welche Aussage zu **Mesenchymzellen** trifft zu?",
+      "options": [
+        {
+          "text": "Sie sind fortsatzreich, beweglich und können sich u. a. zu Fibroblasten, Chondroblasten, Osteoblasten und Muskelzellen differenzieren",
+          "correct": true
+        },
+        {
+          "text": "Sie zeigen eine ausgeprägte apikal-basale Polarität"
+        },
+        {
+          "text": "Aus ihnen entstehen die Osteoklasten",
+          "explain": "Osteoklasten entstehen aus Monozyten (hämatopoetische Linie)."
+        },
+        {
+          "text": "Sie sind über Tight Junctions zu einem geschlossenen Verband verbunden"
+        },
+        {
+          "text": "Sie kommen nur im Erwachsenen vor"
+        }
+      ],
+      "explanation": "Mesenchym ist das embryonale Bindegewebe: sternförmige, motile, teilungsfreudige Zellen ohne Polarität in viel Grundsubstanz. **Osteoklasten** stammen nicht aus dem Mesenchym, sondern aus der Monozyten-Makrophagen-Linie des Knochenmarks.",
+      "source": "Altfragen Zweittermin, 2022/23"
+    },
+    {
+      "id": "af-osteoklast-herkunft",
+      "type": "single",
+      "question": "Welche Aussage trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Osteoklasten entwickeln sich aus Mesenchymzellen",
+          "correct": true
+        },
+        {
+          "text": "Chondroblasten bilden Kollagen Typ II"
+        },
+        {
+          "text": "Der Lipidtropfen univakuolärer Fettzellen ist nur von einer einfachen Phospholipidschicht umgeben"
+        },
+        {
+          "text": "Fibroblasten können sich zu Myofibroblasten umwandeln"
+        },
+        {
+          "text": "Mesenchymale Stammzellen können zu Adipozyten werden"
+        }
+      ],
+      "explanation": "Osteoklasten sind mehrkernige Riesenzellen aus der **Monozyten-Makrophagen-Linie** (Fusion von Vorläufern, gesteuert über RANKL und M-CSF). Fetttropfen sind von einer einfachen Phospholipidschicht (Monolayer) mit Perilipinen umgeben, nicht von einer Doppelmembran.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-kollagen-falsch",
+      "type": "single",
+      "question": "Welche Aussage zum **Kollagen** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Für die Kollagensynthese wird Vitamin A benötigt",
+          "correct": true
+        },
+        {
+          "text": "Für die Hydroxylierung von Prolin und Lysin wird Vitamin C benötigt"
+        },
+        {
+          "text": "Kollagenfasern sind wasserunlöslich"
+        },
+        {
+          "text": "Ein Kollagenmolekül besteht aus drei helikal gewundenen α-Ketten"
+        },
+        {
+          "text": "Kollagen Typ I ist das häufigste Kollagen des Körpers"
+        }
+      ],
+      "explanation": "Die Prolyl- und Lysylhydroxylasen brauchen **Vitamin C** (Ascorbat). Bei Mangel entsteht instabiles Kollagen: **Skorbut** (Zahnfleischbluten, schlechte Wundheilung).",
+      "source": "Altfragen 2019/20, Zweittermin"
+    },
+    {
+      "id": "af-skorbut",
+      "type": "single",
+      "question": "Welche Erkrankung entsteht durch **Vitamin-C-Mangel**?",
+      "options": [
+        {
+          "text": "Skorbut",
+          "correct": true
+        },
+        {
+          "text": "Morbus Crohn"
+        },
+        {
+          "text": "LHON (Lebersche hereditäre Optikusneuropathie)"
+        },
+        {
+          "text": "Rachitis"
+        },
+        {
+          "text": "Marfan-Syndrom"
+        }
+      ],
+      "explanation": "Ohne Vitamin C werden Prolin und Lysin im Prokollagen nicht hydroxyliert, die Tripelhelix ist instabil. Folge: Skorbut mit Blutungen und Wundheilungsstörungen. Rachitis: Vitamin-D-Mangel, Marfan: Fibrillin-Mutation.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-kollagen-synthese",
+      "type": "single",
+      "question": "Welche Aussage zur **Kollagensynthese** trifft zu?",
+      "options": [
+        {
+          "text": "Drei α-Ketten lagern sich im rauen ER zur Tripelhelix (Prokollagen) zusammen, erst extrazellulär entsteht durch Abspalten der Propeptide Tropokollagen",
+          "correct": true
+        },
+        {
+          "text": "Tropokollagen wird im Golgi-Apparat synthetisiert und als fertige Fibrille sezerniert"
+        },
+        {
+          "text": "Kollagen ist eine Doppelhelix aus zwei α-Ketten"
+        },
+        {
+          "text": "Kollagen wird vollständig in der Zelle zu Fasern zusammengesetzt"
+        },
+        {
+          "text": "Die Propeptide verbleiben am Molekül und vermitteln die Fibrillenbildung"
+        }
+      ],
+      "explanation": "Ablauf: Synthese der Pro-α-Ketten am rER → Hydroxylierung (Vit. C), Glykosylierung → **Tripelhelix (Prokollagen)** → Sekretion → Prokollagen-Peptidasen spalten die Propeptide ab → **Tropokollagen** → Selbstaggregation zu Fibrillen, Quervernetzung durch Lysyloxidase.",
+      "source": "Altfragen 2022/23, 2025"
+    },
+    {
+      "id": "af-retikulaer",
+      "type": "single",
+      "question": "Woraus bestehen **retikuläre Fasern**?",
+      "options": [
+        {
+          "text": "Aus Kollagen Typ III",
+          "correct": true
+        },
+        {
+          "text": "Aus Kollagen Typ I"
+        },
+        {
+          "text": "Aus Kollagen Typ II"
+        },
+        {
+          "text": "Aus Kollagen Typ IV"
+        },
+        {
+          "text": "Aus Elastin und Fibrillin"
+        }
+      ],
+      "explanation": "Retikuläre Fasern sind dünne, verzweigte Fasern aus **Kollagen Typ III**, sie lassen sich mit Silber darstellen (argyrophil). Sie bilden das Gerüst lymphatischer Organe, des Knochenmarks und der Leber. Typ IV bildet Netze in der Basallamina.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-ezm-falsch",
+      "type": "single",
+      "question": "Welche Aussage zur **Extrazellulärmatrix** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Je mehr kollagene Fasern ein Gewebe enthält, desto dehnbarer ist es",
+          "correct": true
+        },
+        {
+          "text": "Je mehr kollagene Fasern ein Gewebe enthält, desto zugfester ist es"
+        },
+        {
+          "text": "Je höher der Anteil elastischer Fasern, desto dehnbarer ist das Gewebe"
+        },
+        {
+          "text": "Glykosaminoglykane binden viel Wasser"
+        },
+        {
+          "text": "Proteoglykane bestehen aus einem Kernprotein mit GAG-Seitenketten"
+        }
+      ],
+      "explanation": "**Kollagenfasern** sind kaum dehnbar (ca. 5 %), aber sehr zugfest. **Elastische Fasern** lassen sich um bis zu 150 % dehnen.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-proteoglykan",
+      "type": "single",
+      "question": "Welche Aussage zu **Proteoglykanen und Glykosaminoglykanen** trifft zu?",
+      "options": [
+        {
+          "text": "Proteoglykane bestehen aus einem Kernprotein mit vielen kovalent gebundenen GAG-Seitenketten, die Wasser binden und so Druckfestigkeit (Turgor) erzeugen",
+          "correct": true
+        },
+        {
+          "text": "Proteoglykane sind Adhäsionsproteine wie Fibronektin"
+        },
+        {
+          "text": "GAGs sind ungeladene, hydrophobe Moleküle"
+        },
+        {
+          "text": "Proteoglykane bestehen überwiegend aus Protein und nur zu wenigen Prozent aus Zucker"
+        },
+        {
+          "text": "Hyaluronsäure ist immer an ein Kernprotein gebunden"
+        }
+      ],
+      "explanation": "GAGs (z. B. Chondroitinsulfat, Heparansulfat) sind stark **negativ geladen** und ziehen Wasser an, es entsteht ein visköses Gel. **Hyaluronsäure** ist das einzige GAG ohne Kernprotein und ohne Sulfatierung.",
+      "source": "Altfragen 2022/23, 2025"
+    },
+    {
+      "id": "af-fett-uni-pluri",
+      "type": "single",
+      "question": "Welche Aussage zu **Fettzellen** trifft zu?",
+      "options": [
+        {
+          "text": "Univakuoläre Fettzellen dienen unter anderem der Energiespeicherung",
+          "correct": true
+        },
+        {
+          "text": "Plurivakuoläre Fettzellen kommen nur bei Erwachsenen vor"
+        },
+        {
+          "text": "Plurivakuoläre Fettzellen werden hauptsächlich parasympathisch innerviert"
+        },
+        {
+          "text": "Plurivakuoläre Fettzellen haben keine Basallamina"
+        },
+        {
+          "text": "Der Kern univakuolärer Fettzellen liegt zentral in der Zelle"
+        }
+      ],
+      "explanation": "**Univakuolär (weiß):** ein großer Fetttropfen, Kern an den Rand gedrückt (Siegelringform), Energiespeicher, Wärmeisolation, Baufett, Hormone (Leptin). **Plurivakuolär (braun):** viele Tropfen, viele Mitochondrien, **sympathisch** innerviert, beim Säugling reichlich, beim Erwachsenen in Resten. Beide Fettzelltypen haben eine **Basallamina**.",
+      "source": "Altfragen 2023, 2024, 2025, Zweittermin"
+    },
+    {
+      "id": "af-braunes-fett",
+      "type": "single",
+      "question": "Welche Aussage zum **braunen (plurivakuolären) Fettgewebe** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Es kommt bei Erwachsenen nicht vor",
+          "correct": true
+        },
+        {
+          "text": "Es erzeugt zitterfrei Wärme über das Entkopplungsprotein UCP-1 (Thermogenin)"
+        },
+        {
+          "text": "Es ist reich an Mitochondrien"
+        },
+        {
+          "text": "Es wird sympathisch über β~3~-Rezeptoren aktiviert"
+        },
+        {
+          "text": "Es ist beim Neugeborenen besonders ausgeprägt"
+        }
+      ],
+      "explanation": "Auch Erwachsene besitzen braunes Fett, v. a. am Hals, supraklavikulär und paravertebral (nachweisbar z. B. im PET). Die braune Farbe stammt von den Cytochromen der vielen Mitochondrien.",
+      "source": "Altfragen 2019/20, Nebentermin 2018/19"
+    },
+    {
+      "id": "af-elastischer-knorpel",
+      "type": "single",
+      "question": "Welche Aussage zum **elastischen Knorpel** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Er bildet die Knorpelspangen der Trachea",
+          "correct": true
+        },
+        {
+          "text": "Er kommt in der Ohrmuschel vor"
+        },
+        {
+          "text": "Er kommt in der Epiglottis vor"
+        },
+        {
+          "text": "Er ist gut verformbar und kehrt in seine Form zurück"
+        },
+        {
+          "text": "Er enthält neben Kollagen Typ II ein Netz elastischer Fasern"
+        }
+      ],
+      "explanation": "Elastischer Knorpel: **Ohrmuschel, äußerer Gehörgang, Tuba auditiva, Epiglottis**, kleine Kehlkopfknorpel. Die Trachealspangen bestehen aus **hyalinem** Knorpel.",
+      "source": "Altfragen 2022/23, Nebentermin 2018/19"
+    },
+    {
+      "id": "af-faserknorpel",
+      "type": "single",
+      "question": "Wo kommt **Faserknorpel** vor?",
+      "options": [
+        {
+          "text": "In den Bandscheiben (Anulus fibrosus), der Symphyse und den Menisken",
+          "correct": true
+        },
+        {
+          "text": "In der Ohrmuschel und der Epiglottis"
+        },
+        {
+          "text": "In den Knorpelspangen der Trachea"
+        },
+        {
+          "text": "Auf den meisten Gelenkflächen"
+        },
+        {
+          "text": "In der Epiphysenfuge"
+        }
+      ],
+      "explanation": "Faserknorpel enthält viel **Kollagen Typ I** zwischen wenigen Chondrozyten und hält Druck- und Zugkräften stand: Bandscheiben, Symphyse, Menisken, Discus articularis, Sehnenansätze. Gelenkflächen und Epiphysenfugen: hyaliner Knorpel.",
+      "source": "Altfragen Nebentermin 2018/19"
+    },
+    {
+      "id": "af-osteon",
+      "type": "single",
+      "question": "Woraus besteht ein **Osteon**?",
+      "options": [
+        {
+          "text": "Aus konzentrischen Speziallamellen um einen zentralen Havers-Kanal mit Gefäßen, dazwischen Osteozyten in Lakunen",
+          "correct": true
+        },
+        {
+          "text": "Aus Generallamellen, die den ganzen Knochen umgeben"
+        },
+        {
+          "text": "Aus Knorpelzellen in Säulen"
+        },
+        {
+          "text": "Aus Knochendeckzellen, Saumzellen und Osteoklasten"
+        },
+        {
+          "text": "Aus Trabekeln des Geflechtknochens mit rotem Knochenmark"
+        }
+      ],
+      "explanation": "Osteon (Havers-System): **Havers-Kanal** (mit endostalen Saumzellen ausgekleidet, enthält Gefäße und Nerven), 4–20 **Speziallamellen**, **Osteozyten** in Lakunen, verbunden über Canaliculi. Volkmann-Kanäle verbinden Havers-Kanäle quer.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-periost",
+      "type": "single",
+      "question": "Welche Aussage zum **Periost** trifft zu?",
+      "options": [
+        {
+          "text": "Es ist über Sharpey-Fasern fest mit dem Knochen verbunden",
+          "correct": true
+        },
+        {
+          "text": "Es überzieht auch die Gelenkflächen"
+        },
+        {
+          "text": "Es enthält keine Gefäße und Nerven"
+        },
+        {
+          "text": "Es besteht aus hyalinem Knorpel"
+        },
+        {
+          "text": "Es ist nur beim Kind vorhanden"
+        }
+      ],
+      "explanation": "Periost: äußeres Stratum fibrosum (straffes Bindegewebe), inneres **Stratum osteogenicum** (Osteoprogenitorzellen, Osteoblasten). Es ist reich an Gefäßen, Lymphgefäßen und Nerven (sehr schmerzempfindlich) und fehlt an den knorpelüberzogenen Gelenkflächen.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-herz-regeneration",
+      "type": "single",
+      "question": "Warum kann sich **Herzmuskulatur** im Gegensatz zur Skelettmuskulatur kaum regenerieren?",
+      "options": [
+        {
+          "text": "Herzmuskulatur besitzt keine Satellitenzellen",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskelzellen haben keine Mitochondrien"
+        },
+        {
+          "text": "Herzmuskelzellen sind mehrkernige Synzytien"
+        },
+        {
+          "text": "Herzmuskulatur wird nicht durchblutet"
+        },
+        {
+          "text": "Herzmuskelzellen haben keinen Zellkern"
+        }
+      ],
+      "explanation": "**Satellitenzellen** sind die Stammzellen der Skelettmuskulatur (zwischen Sarkolemm und Basallamina). Der Herzmuskel hat keine, abgestorbene Herzmuskelzellen werden durch Narbengewebe ersetzt (Herzinfarkt).",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-myostatin",
+      "type": "single",
+      "question": "Welches Protein **hemmt das Wachstum** der Skelettmuskulatur?",
+      "options": [
+        {
+          "text": "Myostatin",
+          "correct": true
+        },
+        {
+          "text": "IGF-1"
+        },
+        {
+          "text": "Titin"
+        },
+        {
+          "text": "Dystrophin"
+        },
+        {
+          "text": "Desmin"
+        }
+      ],
+      "explanation": "Myostatin (GDF-8) ist ein negativer Regulator der Muskelmasse. Fehlt es (Mutation), entsteht übermäßige Muskulatur, z. B. beim Weiß-Blauen Belgier-Rind. IGF-1 fördert das Muskelwachstum.",
+      "source": "Altfragen Zweittermin"
+    },
+    {
+      "id": "af-glatte-anordnung",
+      "type": "single",
+      "question": "Wie sind die Myofilamente in der **glatten Muskulatur** angeordnet und welchen Vorteil hat das?",
+      "options": [
+        {
+          "text": "Netzartig ohne Sarkomere, an Verdichtungszonen (dense bodies) verankert, das ermöglicht eine stärkere Verkürzung",
+          "correct": true
+        },
+        {
+          "text": "In Sarkomeren hintereinander, das ermöglicht schnelle Kontraktionen"
+        },
+        {
+          "text": "Parallel zur Zellachse in Z-Scheiben verankert, das spart ATP"
+        },
+        {
+          "text": "Ringförmig um den Kern, das schützt den Kern bei Kontraktion"
+        },
+        {
+          "text": "Nur aus Aktin ohne Myosin, das ermöglicht Daueranspannung"
+        }
+      ],
+      "explanation": "Aktin ist an zytoplasmatischen **dense bodies** und membranständigen **Anheftungsplaques** (α-Actinin) verankert, Myosin liegt dazwischen. Ohne starres Sarkomerraster kann sich die Zelle stärker verkürzen. Zusätzlich hält sie ATP-sparend Dauertonus (Latch-Zustand).",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-glatte-anheftung",
+      "type": "single",
+      "question": "Welche Aussage zur **glatten Muskelzelle** trifft zu?",
+      "options": [
+        {
+          "text": "Ihre Aktinfilamente sind an Anheftungsplaques der Zellmembran und an dense bodies verankert",
+          "correct": true
+        },
+        {
+          "text": "Sie besitzt Z-Streifen wie die Skelettmuskelzelle"
+        },
+        {
+          "text": "Sie ist mehrkernig"
+        },
+        {
+          "text": "Jede Zelle wird einzeln von einer motorischen Endplatte innerviert"
+        },
+        {
+          "text": "Ihre Caveolae lassen Wasser in die Zelle"
+        }
+      ],
+      "explanation": "Glatte Muskelzellen sind spindelförmig und **einkernig** (Kern zentral), ohne Querstreifung. Viele sind über **Gap Junctions** gekoppelt (Single-Unit-Typ) und werden vegetativ über Varikositäten innerviert, nicht über Endplatten. Caveolae enthalten Ca^2+^-Pumpen und Signalproteine.",
+      "source": "Altfragen 2022/23, 2023, Zweittermin"
+    },
+    {
+      "id": "af-a-bande",
+      "type": "single",
+      "question": "In welcher Bande überlappen sich **Aktin- und Myosinfilamente**?",
+      "options": [
+        {
+          "text": "In der A-Bande (außerhalb der H-Zone)",
+          "correct": true
+        },
+        {
+          "text": "In der I-Bande"
+        },
+        {
+          "text": "In der H-Zone"
+        },
+        {
+          "text": "In der Z-Scheibe"
+        },
+        {
+          "text": "In der M-Linie"
+        }
+      ],
+      "explanation": "**A-Bande** = Länge der Myosinfilamente. Dort, wo Aktin hineinragt, überlappen beide, hier läuft der Querbrückenzyklus. **H-Zone:** nur Myosin. **I-Bande:** nur Aktin (+ Titin).",
+      "source": "Altfragen 2019/20, 2022/23"
+    },
+    {
+      "id": "af-muskel-falsch",
+      "type": "single",
+      "question": "Welche Aussage zur **Skelettmuskulatur** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Eine Triade besteht aus einem T-Tubulus und dem longitudinalen sarkoplasmatischen Retikulum",
+          "correct": true
+        },
+        {
+          "text": "In der H-Zone liegen nur Myosin-, keine Aktinfilamente"
+        },
+        {
+          "text": "Titin wirkt wie eine elastische Feder und ist für die Ruhespannung verantwortlich"
+        },
+        {
+          "text": "Bei passiver Dehnung werden H-Zone und I-Bande breiter"
+        },
+        {
+          "text": "Costamere verbinden die Z-Scheiben über Proteinkomplexe mit dem Sarkolemm"
+        }
+      ],
+      "explanation": "Eine **Triade** besteht aus einem T-Tubulus und den **zwei terminalen Zisternen** des SR auf beiden Seiten, nicht aus dem longitudinalen SR.",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-kontraktion",
+      "type": "single",
+      "question": "Was passiert bei der **Muskelkontraktion**?",
+      "options": [
+        {
+          "text": "Das Sarkomer verkürzt sich, Aktin- und Myosinfilamente behalten ihre Länge",
+          "correct": true
+        },
+        {
+          "text": "Die Aktinfilamente verkürzen sich"
+        },
+        {
+          "text": "Die Myosinfilamente verkürzen sich"
+        },
+        {
+          "text": "Die A-Bande wird schmaler"
+        },
+        {
+          "text": "Die Z-Scheiben entfernen sich voneinander"
+        }
+      ],
+      "explanation": "Gleitfilamenttheorie: Aktin gleitet an Myosin vorbei zur M-Linie. **I-Bande und H-Zone werden schmaler**, die **A-Bande bleibt gleich breit**, die Z-Scheiben rücken zusammen.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-atp-myosin",
+      "type": "single",
+      "question": "Was bewirkt die Bindung von **ATP an den Myosinkopf**?",
+      "options": [
+        {
+          "text": "Der Myosinkopf löst sich vom Aktinfilament",
+          "correct": true
+        },
+        {
+          "text": "Der Myosinkopf bindet fest an Aktin"
+        },
+        {
+          "text": "Der Kraftschlag wird ausgelöst"
+        },
+        {
+          "text": "Ca^2+^ strömt aus dem SR ins Zytosol"
+        },
+        {
+          "text": "Tropomyosin gibt die Bindungsstellen am Aktin frei"
+        }
+      ],
+      "explanation": "Querbrückenzyklus: **ATP-Bindung → Ablösung** vom Aktin → Hydrolyse spannt den Kopf → Bindung an Aktin → Freisetzung von P~i~ → **Kraftschlag** → ADP-Abgabe → Rigor-Zustand. Ohne ATP bleibt der Kopf fest gebunden (Totenstarre).",
+      "source": "Altfragen Zweittermin"
+    },
+    {
+      "id": "af-herz-vs-skelett",
+      "type": "single",
+      "question": "Was unterscheidet **Herzmuskelzellen** von **Skelettmuskelfasern**?",
+      "options": [
+        {
+          "text": "Herzmuskelzellen haben meist einen zentralen Kern, sind verzweigt und über Glanzstreifen verbunden",
+          "correct": true
+        },
+        {
+          "text": "Herzmuskelzellen sind vielkernige Synzytien mit randständigen Kernen"
+        },
+        {
+          "text": "Herzmuskelzellen haben keine Querstreifung"
+        },
+        {
+          "text": "Herzmuskelzellen besitzen Satellitenzellen und regenerieren gut"
+        },
+        {
+          "text": "Herzmuskelzellen haben keine T-Tubuli und kein SR"
+        }
+      ],
+      "explanation": "Herzmuskel: einzelne, verzweigte Zellen mit 1–2 **zentralen** Kernen, **Glanzstreifen** (Fascia adhaerens, Desmosomen, Nexus), quergestreift, T-Tubuli auf Höhe der Z-Scheibe (Diaden). Skelettmuskel: Synzytium mit vielen **randständigen** Kernen.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-glanzstreifen",
+      "type": "single",
+      "question": "Welche Kontakte enthalten die **Glanzstreifen** (Disci intercalares) des Herzmuskels?",
+      "options": [
+        {
+          "text": "Fasciae adhaerentes, Desmosomen und Gap Junctions (Nexus)",
+          "correct": true
+        },
+        {
+          "text": "Nur Gap Junctions"
+        },
+        {
+          "text": "Tight Junctions und Hemidesmosomen"
+        },
+        {
+          "text": "Nur Desmosomen"
+        },
+        {
+          "text": "Synapsen und motorische Endplatten"
+        }
+      ],
+      "explanation": "Im **transversalen** Abschnitt der treppenförmigen Glanzstreifen liegen Fasciae adhaerentes (Verankerung der Aktinfilamente) und Desmosomen (Desmin), im **longitudinalen** Abschnitt die Nexus für die elektrische Kopplung.",
+      "source": "Altfragen 2019/20, 2022/23, Zweittermin"
+    },
+    {
+      "id": "af-muskelspindel",
+      "type": "single",
+      "question": "Was gehört **nicht** zur **Muskelspindel**?",
+      "options": [
+        {
+          "text": "Axodendritische Synapsen",
+          "correct": true
+        },
+        {
+          "text": "Kernsackfasern"
+        },
+        {
+          "text": "Kernkettenfasern"
+        },
+        {
+          "text": "Intrafusale Muskelfasern"
+        },
+        {
+          "text": "Anulospiralige sensible Nervenendigungen"
+        }
+      ],
+      "explanation": "Die Muskelspindel enthält 3–10 **intrafusale Fasern** (Kernsack- und Kernkettenfasern) in einer Bindegewebskapsel, sensibel innerviert (Ia-Fasern, anulospiralig) und motorisch über **γ-Motoneurone** mit motorischen Endplatten. Axodendritische Synapsen gibt es im ZNS.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-propriozeption",
+      "type": "single",
+      "question": "Welche Aussage zu **Propriozeptoren** trifft zu?",
+      "options": [
+        {
+          "text": "Das Golgi-Sehnenorgan misst die Muskelspannung, die Muskelspindel die Länge bzw. Dehnung des Muskels",
+          "correct": true
+        },
+        {
+          "text": "Das Golgi-Sehnenorgan misst die Länge des Muskels"
+        },
+        {
+          "text": "In der Gelenkkapsel gibt es keine propriozeptiven Nervenendigungen"
+        },
+        {
+          "text": "Die Muskelspindel liegt in Serie am Muskel-Sehnen-Übergang"
+        },
+        {
+          "text": "An den neuromuskulären Endplatten sind die Axonendigungen frei, ohne Schwann-Zellen"
+        }
+      ],
+      "explanation": "**Muskelspindel:** parallel zu den Arbeitsfasern, misst Länge und Dehnungsgeschwindigkeit. **Golgi-Sehnenorgan:** in Serie am Muskel-Sehnen-Übergang, misst Spannung. Auch die **Gelenkkapsel** enthält Propriozeptoren (Ruffini-, Vater-Pacini-Körperchen). Die Endplatte ist von terminalen Schwann-Zellen bedeckt.",
+      "source": "Altfragen 2023, 2024, 2025, Zweittermin"
+    },
+    {
+      "id": "af-endplatte-schwann",
+      "type": "single",
+      "question": "Welche Aussage zum **peripheren Nervensystem** trifft zu?",
+      "options": [
+        {
+          "text": "An der neuromuskulären Endplatte bedecken (terminale) Schwann-Zellen die Axonendigungen",
+          "correct": true
+        },
+        {
+          "text": "Aktionspotenziale entstehen an den Ranvier-Schnürringen"
+        },
+        {
+          "text": "Am Axoninitialsegment werden niemals Synapsen gebildet"
+        },
+        {
+          "text": "In den Spinalganglien liegen sehr viele Synapsen"
+        },
+        {
+          "text": "Myelinisierte Axone im PNS werden von Oligodendrozyten umhüllt"
+        }
+      ],
+      "explanation": "Aktionspotenziale **entstehen** am **Axoninitialsegment** (hohe Dichte an Na^+^-Kanälen) und werden an den Schnürringen nur erneuert. Am Initialsegment gibt es axoaxonale (hemmende) Synapsen. Spinalganglien enthalten pseudounipolare Neurone **ohne** Synapsen. Im PNS myelinisieren Schwann-Zellen.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-pseudounipolar",
+      "type": "single",
+      "question": "Wo kommen **keine** pseudounipolaren Nervenzellen vor?",
+      "options": [
+        {
+          "text": "In den sympathischen Grenzstrangganglien",
+          "correct": true
+        },
+        {
+          "text": "In den Spinalganglien"
+        },
+        {
+          "text": "In den sensiblen Ganglien der Hirnnerven (z. B. Ganglion trigeminale)"
+        },
+        {
+          "text": "In den Hinterwurzelganglien der Lumbalnerven"
+        },
+        {
+          "text": "Im Ganglion geniculi des N. facialis"
+        }
+      ],
+      "explanation": "Pseudounipolare Neurone sind die **primär sensiblen** Neurone in Spinalganglien und sensiblen Hirnnervenganglien. **Vegetative** Ganglien (Grenzstrang, prävertebrale und intramurale Ganglien) enthalten **multipolare** Neurone mit Synapsen.",
+      "source": "Altfragen 2019/20 (rekonstruiert)"
+    },
+    {
+      "id": "af-astrozyten",
+      "type": "single",
+      "question": "Was machen **Astrozyten nicht**?",
+      "options": [
+        {
+          "text": "Sie bilden die Markscheiden im ZNS",
+          "correct": true
+        },
+        {
+          "text": "Sie regulieren das Ionenmilieu (K^+^-Pufferung)"
+        },
+        {
+          "text": "Sie nehmen Neurotransmitter wie Glutamat wieder auf"
+        },
+        {
+          "text": "Sie tragen mit ihren Endfüßchen zur Blut-Hirn-Schranke bei"
+        },
+        {
+          "text": "Sie bilden bei Verletzungen eine Glianarbe"
+        }
+      ],
+      "explanation": "Markscheiden bilden im ZNS die **Oligodendrozyten**, im PNS die Schwann-Zellen. Phagozytose ist die Hauptaufgabe der **Mikroglia**, Astrozyten können nur in begrenztem Umfang phagozytieren.",
+      "source": "Altfragen 2019/20 (rekonstruiert)"
+    },
+    {
+      "id": "af-synapse-symmetrie",
+      "type": "single",
+      "question": "Welche Aussage zu **Synapsen** trifft zu?",
+      "options": [
+        {
+          "text": "Bei inhibitorischen Synapsen (Gray Typ II) sind prä- und postsynaptische Membranverdichtung etwa gleich dick (symmetrisch)",
+          "correct": true
+        },
+        {
+          "text": "Der synaptische Spalt chemischer Synapsen ist 3–5 nm breit"
+        },
+        {
+          "text": "Chemische Synapsen leiten bidirektional"
+        },
+        {
+          "text": "Exzitatorische Synapsen haben überwiegend abgeflachte, ovale Vesikel"
+        },
+        {
+          "text": "Elektrische Synapsen leiten nur in eine Richtung"
+        }
+      ],
+      "explanation": "**Gray Typ I** (meist exzitatorisch): asymmetrisch (dicke postsynaptische Verdichtung), runde Vesikel. **Gray Typ II** (meist inhibitorisch): symmetrisch, ovale/abgeflachte Vesikel. Der chemische Spalt ist ca. 20–40 nm breit und unidirektional, elektrische Synapsen (Gap Junctions, 2–4 nm) leiten bidirektional.",
+      "source": "Altfragen 2022/23, 2023, 2024, 2025"
+    },
+    {
+      "id": "af-synapse-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **Synapsen** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Bei exzitatorischen Synapsen sind prä- und postsynaptische Membran gleich dick",
+          "correct": true
+        },
+        {
+          "text": "Exzitatorische Präsynapsen enthalten überwiegend runde Vesikel"
+        },
+        {
+          "text": "Chemische Synapsen leiten unidirektional"
+        },
+        {
+          "text": "Elektrische Synapsen leiten bidirektional"
+        },
+        {
+          "text": "Elektrische Synapsen bestehen aus Gap Junctions"
+        }
+      ],
+      "explanation": "Exzitatorische Synapsen (Gray Typ I) sind **asymmetrisch**: Die postsynaptische Verdichtung ist deutlich dicker als die präsynaptische.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-desmal-falsch",
+      "type": "single",
+      "question": "Ein HE-Bild zeigt die **desmale Ossifikation** im fetalen Schädeldach. Welche Aussage trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Die Bälkchen sind Knorpelbälkchen mit eingelagerten Osteozyten",
+          "correct": true
+        },
+        {
+          "text": "Zwischen den Bälkchen liegt lockeres, zellreiches Bindegewebe (Mesenchym)"
+        },
+        {
+          "text": "Auf den Bälkchen sitzt ein Saum aus Osteoblasten"
+        },
+        {
+          "text": "In den Bälkchen liegen eingemauerte Osteozyten"
+        },
+        {
+          "text": "Mehrkernige Osteoklasten liegen den Bälkchen an und bauen Knochen ab"
+        }
+      ],
+      "explanation": "Bei der **desmalen** Ossifikation entsteht Knochen **direkt aus Mesenchym**, ohne Knorpelvorstufe. Die Bälkchen sind deshalb **Knochenbälkchen** (Geflechtknochen). Knorpel tritt nur bei der chondralen Ossifikation auf.",
+      "source": "Altfragen 2023, 2024, Zweittermin (Bildfrage)"
+    },
+    {
+      "id": "af-osteoklast",
+      "type": "single",
+      "question": "Ein Bild der desmalen Ossifikation zeigt eine große, mehrkernige Zelle in einer Mulde an einem Knochenbälkchen. Welche Aussage trifft auf diese Zelle zu?",
+      "options": [
+        {
+          "text": "Sie baut Knochen ab, indem sie über ihren Faltensaum H^+^-Ionen und Enzyme wie Kathepsin K abgibt",
+          "correct": true
+        },
+        {
+          "text": "Sie ist ein Osteoblast und bildet Osteoid"
+        },
+        {
+          "text": "Sie ist ein Osteozyt, der in der Matrix eingemauert ist"
+        },
+        {
+          "text": "Sie bildet die anorganische Knochenmatrix aus Hydroxylapatit"
+        },
+        {
+          "text": "Sie stammt aus der mesenchymalen Linie wie die Fibroblasten"
+        }
+      ],
+      "explanation": "Osteoklasten liegen in **Howship-Lakunen**. Eine Protonenpumpe (V-ATPase) im Faltensaum (ruffled border) säuert den abgedichteten Raum an und löst das Mineral, **Kathepsin K** und MMPs bauen das Kollagen ab. Herkunft: Monozyten-Makrophagen-Linie.",
+      "source": "Altfragen 2025 (Bildfrage, rekonstruiert)"
+    },
+    {
+      "id": "af-knochenmatrix",
+      "type": "single",
+      "question": "Welche Aussage zur **Knochenmatrix** trifft zu?",
+      "options": [
+        {
+          "text": "Sie besteht zu etwa zwei Dritteln aus anorganischem Material (v. a. Hydroxylapatit) und zu etwa einem Drittel aus organischer Matrix, überwiegend Kollagen Typ I",
+          "correct": true
+        },
+        {
+          "text": "Sie besteht zu etwa 70 % aus Kollagen Typ II"
+        },
+        {
+          "text": "Sie besteht fast nur aus Proteoglykanen"
+        },
+        {
+          "text": "Ihr anorganischer Anteil ist vor allem Calciumcarbonat"
+        },
+        {
+          "text": "Sie enthält kein Wasser"
+        }
+      ],
+      "explanation": "Knochen: ca. 65–70 % **anorganisch** (Calciumphosphat als Hydroxylapatit), ca. 25 % **organisch** (davon rund 90 % Kollagen Typ I, dazu Osteocalcin, Osteonectin, Proteoglykane), Rest Wasser. Kollagen sorgt für Biegefestigkeit, das Mineral für Druckfestigkeit.",
+      "source": "Altfragen 2025 (rekonstruiert)"
+    },
+    {
+      "id": "af-costamere",
+      "type": "single",
+      "question": "Was sind **Costamere**?",
+      "options": [
+        {
+          "text": "Proteinkomplexe des Sarkolemms auf Höhe der Z-Scheiben, die die Myofibrillen (u. a. über Desmin) mit der Zellmembran und der Basallamina verbinden",
+          "correct": true
+        },
+        {
+          "text": "Abschnitte des Sarkomers zwischen zwei M-Linien"
+        },
+        {
+          "text": "Einstülpungen des Sarkolemms, die das Aktionspotenzial in die Tiefe leiten",
+          "explain": "Das sind die T-Tubuli."
+        },
+        {
+          "text": "Verdichtungszonen der glatten Muskelzelle, an denen Myosin verankert ist"
+        },
+        {
+          "text": "Kontaktstellen zwischen zwei Herzmuskelzellen im Glanzstreifen",
+          "explain": "Das sind die Glanzstreifen (Disci intercalares)."
+        }
+      ],
+      "explanation": "Costamere laufen ringförmig auf Höhe der Z-Scheiben um die Faser. Sie enthalten u. a. Vinculin, Talin, Integrine und den Dystrophin-Glykoprotein-Komplex und übertragen die Kontraktionskraft seitlich auf die Basallamina und das Bindegewebe.",
+      "source": "Altfragen 2024, 2025"
+    },
+    {
+      "id": "af-nissl",
+      "type": "single",
+      "question": "Was stellt die **Nissl-Färbung** (Kresylviolett) in Nervenzellen dar?",
+      "options": [
+        {
+          "text": "Das raue ER als Nissl-Schollen im Soma und in den Dendriten",
+          "correct": true
+        },
+        {
+          "text": "Die Myelinscheiden der Axone"
+        },
+        {
+          "text": "Die Neurofibrillen im Axon"
+        },
+        {
+          "text": "Elastische Fasern im Perineurium"
+        },
+        {
+          "text": "Kollagenfasern blau und Zellkerne rot"
+        }
+      ],
+      "explanation": "Nissl-Schollen sind Stapel von rauem ER und Ribosomen (basophil). Sie fehlen im **Axonhügel** und im Axon, daran unterscheidet man Axon und Dendrit. Myelin färbt z. B. Luxol-Fast-Blue (Klüver-Barrera), Kollagen blau und Kerne rot färbt Azan.",
+      "source": "Altfragen 2025 (Färbungszuordnung, rekonstruiert)"
+    }
+  ]
+}

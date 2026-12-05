@@ -1,0 +1,260 @@
+{
+  "chapter": "Altfragen",
+  "questions": [
+    {
+      "id": "af-bild-osteon",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Zuordnung stimmt?",
+      "image": "images/af-osteon.jpg",
+      "options": [
+        {
+          "text": "A: endostale Saumzellen, die den Havers-Kanal auskleiden",
+          "correct": true
+        },
+        {
+          "text": "B: Blutgefäß"
+        },
+        {
+          "text": "C: Axon"
+        },
+        {
+          "text": "D: Volkmann-Kanal"
+        },
+        {
+          "text": "Das Bild zeigt ein Osteon eines Geflechtknochens"
+        }
+      ],
+      "explanation": "**Präparat:** Lamellenknochen, Knochenschliff (Thionin-Pikrinsäure nach Schmorl), Osteon im Querschnitt.\n\n**Woran du es erkennst:** Gelbe Matrix mit konzentrischen Lamellen um einen zentralen Kanal, darin dunkle, linsenförmige Lakunen mit feinen, strahlenförmigen Canaliculi.\n\n**Woran du die markierten Strukturen erkennst:**\n**A Endostale Saumzellen:** Flache Zellen an der Wand des zentralen Havers-Kanals.\n**B und C Osteozyten:** Dunkle, linsenförmige Lakunen zwischen den Lamellen, nicht Blutgefäß oder Axon.\n**D Lamellen mit Canaliculi:** Feine Linien in der Matrix. Ein Volkmann-Kanal wäre ein breiter, quer oder schräg verlaufender Kanal, der Havers-Kanäle verbindet.\n\n**Hintergrund:** Konzentrische Speziallamellen um einen Havers-Kanal sind typisch für **Lamellenknochen**. Geflechtknochen hat ungeordnete Kollagenfasern und keine Osteone.",
+      "source": "Altfragen 2023, 2024, 2025 (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-epiphysenfuge",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Aussage zur Abbildung trifft **nicht** zu?",
+      "image": "images/af-epiphysenfuge.jpg",
+      "options": [
+        {
+          "text": "In Zone 5 findet desmale Ossifikation statt",
+          "correct": true
+        },
+        {
+          "text": "In Zone 1 liegt hyaliner Knorpel mit einzeln verteilten Chondrozyten"
+        },
+        {
+          "text": "In Zone 2 liegen die Chondrozyten in Säulen und teilen sich häufig"
+        },
+        {
+          "text": "In Zone 3 sind die Chondrozyten stark vergrößert und stoffwechselaktiv"
+        },
+        {
+          "text": "In Zone 4 verkalkt die Knorpelmatrix und die Chondrozyten gehen zugrunde"
+        }
+      ],
+      "explanation": "**Präparat:** Epiphysenfuge eines Röhrenknochens, chondrale (enchondrale) Ossifikation (Azan).\n\n**Woran du es erkennst:** Von oben nach unten ändert sich der Knorpel schrittweise: erst einzeln liegende Knorpelzellen, dann Zellsäulen, dann große, blasige Zellen, darunter Knochenbälkchen mit Mark.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Reservezone:** Ruhender hyaliner Knorpel.\n**2 Proliferationszone:** Abgeflachte Zellen in Säulen („Säulenknorpel“), hohe Mitoserate.\n**3 Hypertrophiezone:** Große, blasige Zellen („Blasenknorpel“).\n**4 Resorptions- bzw. Verkalkungszone:** Die Längssepten verkalken, die Chondrozyten sterben ab, Gefäße wachsen ein.\n**5 Ossifikationszone:** Osteoblasten lagern Knochen auf die verkalkten Knorpelreste.\n\n**Hintergrund:** In der Epiphysenfuge wird Knorpel durch Knochen ersetzt, das ist **chondrale** Ossifikation. **Desmale** Ossifikation (direkt aus Mesenchym) bildet Schädeldach, Gesichtsknochen und Klavikula.",
+      "source": "Altfragen 2023, 2024, Zweittermin (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-epiphysenfuge-funktion",
+      "type": "single",
+      "blind": true,
+      "question": "Wofür ist die abgebildete Struktur verantwortlich?",
+      "image": "images/af-epiphysenfuge.jpg",
+      "options": [
+        {
+          "text": "Für das Längenwachstum des Knochens",
+          "correct": true
+        },
+        {
+          "text": "Für das Dickenwachstum des Knochens",
+          "explain": "Das Dickenwachstum erfolgt appositionell vom Periost aus."
+        },
+        {
+          "text": "Für die Bildung der Deckknochen des Schädels"
+        },
+        {
+          "text": "Für die Blutbildung im Erwachsenen"
+        },
+        {
+          "text": "Für den Umbau von Lamellen- in Geflechtknochen"
+        }
+      ],
+      "explanation": "**Präparat:** Epiphysenfuge (Azan).\n\n**Woran du es erkennst:** Geordnete Zonen von ruhendem Knorpel über Säulenknorpel und Blasenknorpel bis zu Knochenbälkchen.\n\n**Hintergrund:** Die Epiphysenfuge sorgt für das **Längenwachstum** und verknöchert nach der Pubertät zur Linea epiphysialis. Das **Dickenwachstum** erfolgt perichondral bzw. periostal durch Osteoblasten des Periosts (appositionelles Wachstum).",
+      "source": "Altfragen 2023 (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-herz-em",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Zuordnung stimmt?",
+      "image": "images/af-herz-em.jpg",
+      "options": [
+        {
+          "text": "B: Myofibrille einer Herzmuskelzelle",
+          "correct": true
+        },
+        {
+          "text": "A: Glykogengranula einer Skelettmuskelzelle"
+        },
+        {
+          "text": "C: Z-Scheibe einer Skelettmuskelzelle"
+        },
+        {
+          "text": "D: T-Tubulus einer Skelettmuskelzelle"
+        },
+        {
+          "text": "E: Zellkern einer Skelettmuskelzelle"
+        }
+      ],
+      "explanation": "**Präparat:** Herzmuskulatur im Elektronenmikroskop, Längsschnitt.\n\n**Woran du es erkennst:** Quergestreifte Myofibrillen mit vielen Mitochondrien dazwischen, ein **zentral** liegender Kern und dunkle, treppenförmig verlaufende Zellgrenzen (Glanzstreifen).\n\n**Woran du die markierten Strukturen erkennst:**\n**A:** Dunkle Reihen zwischen den Myofibrillen, im Protokoll als **Mitochondrien** bestätigt.\n**B Myofibrille:** Längs verlaufendes, quergestreiftes Filamentbündel.\n**C Glanzstreifen:** Unregelmäßige, stufenförmige dunkle Linie quer durch die Faser.\n**E Zellkern:** Großer, ovaler, zentral gelegener Kern der Herzmuskelzelle.\n\n**Hintergrund:** Alle falschen Optionen nennen eine **Skelettmuskelzelle**. Das Bild zeigt aber Herzmuskel: zentraler Kern und Glanzstreifen. Skelettmuskelfasern haben viele **randständige** Kerne und keine Glanzstreifen.",
+      "source": "Altfragen 2023, 2024, Zweittermin (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-nerv-em",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Zuordnung trifft **nicht** zu?",
+      "image": "images/af-nerv-em.jpg",
+      "options": [
+        {
+          "text": "1: Kern eines Oligodendrozyten",
+          "correct": true
+        },
+        {
+          "text": "3: Kollagenfibrillen des Endoneuriums"
+        },
+        {
+          "text": "4: Fortsatz einer Perineuralzelle"
+        },
+        {
+          "text": "5: Kern einer Perineuralzelle"
+        },
+        {
+          "text": "X: Remak-Bündel (marklose Axone in einer Schwann-Zelle)"
+        }
+      ],
+      "explanation": "**Präparat:** Kleines peripheres Nervenfaserbündel im Elektronenmikroskop, Querschnitt.\n\n**Woran du es erkennst:** Innerhalb einer dünnen, mehrlagigen Zellhülle liegen Axone mit dunklem Myelinring neben Gruppen kleiner Axone ohne Ring, dazu große Zellkerne, die den Axonen anliegen.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Kern einer Schwann-Zelle:** Großer Kern mit dunklem Randchromatin, der direkt einem Axon anliegt.\n**3 Kollagenfibrillen des Endoneuriums:** Feld feiner Pünktchen zwischen den Nervenfasern.\n**4 Fortsatz einer Perineuralzelle:** Sehr dünnes Zytoplasmaband in der Hülle.\n**5 Kern einer Perineuralzelle:** Langer, dunkler Kern außen in der Hülle.\n**6 Perineuralscheide.**\n**X Remak-Bündel:** Mehrere kleine, marklose Axone in einer Schwann-Zelle.\n\n**Hintergrund:** Im **peripheren** Nervensystem myelinisieren **Schwann-Zellen**. Oligodendrozyten gibt es nur im ZNS.",
+      "source": "Altfragen 2023, 2024, 2025, Zweittermin (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-remak",
+      "type": "single",
+      "blind": true,
+      "question": "Was liegt im rot umrandeten Bereich?",
+      "image": "images/af-nerv-em-remak.jpg",
+      "options": [
+        {
+          "text": "Ein Remak-Bündel: mehrere marklose Axone, eingebettet in eine Schwann-Zelle",
+          "correct": true
+        },
+        {
+          "text": "Ein myelinisiertes Axon im Bereich eines Ranvier-Schnürrings"
+        },
+        {
+          "text": "Der Zellkern eines Oligodendrozyten"
+        },
+        {
+          "text": "Eine Perineuralzelle mit ihren Fortsätzen"
+        },
+        {
+          "text": "Kollagenfibrillen des Epineuriums"
+        }
+      ],
+      "explanation": "**Präparat:** Peripherer Nerv im Elektronenmikroskop, Querschnitt.\n\n**Woran du es erkennst:** Neben Axonen mit dickem, dunklem Myelinring liegen Gruppen kleiner, heller Axonanschnitte ohne Myelin.\n\n**Woran du die markierte Struktur erkennst:** Mehrere kleine, rundliche Axonanschnitte mit Mikrotubuli liegen gemeinsam in Einbuchtungen **einer** Schwann-Zelle, eine dunkle Myelinscheide fehlt.\n\n**Hintergrund:** Marklose (unmyelinisierte) Fasern sind dünne C-Fasern, z. B. postganglionär vegetativ oder für Schmerz und Temperatur. Eine Schwann-Zelle umhüllt dabei viele Axone, ohne Myelin zu wickeln.",
+      "source": "Altfragen 2024, 2025 (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-basallamina",
+      "type": "single",
+      "question": "Was trifft auf die mit Pfeilen markierte Struktur zu?",
+      "image": "images/af-basallamina-em.jpg",
+      "options": [
+        {
+          "text": "Sie ist im Lichtmikroskop nicht sichtbar",
+          "correct": true
+        },
+        {
+          "text": "Sie besteht aus Basallamina und Lamina fibroreticularis",
+          "explain": "Das ist die Basalmembran (Lichtmikroskopie), die Basallamina ist nur ein Teil davon."
+        },
+        {
+          "text": "Sie kommt nur bei Epithelzellen vor",
+          "explain": "Auch Muskel-, Fett- und Schwann-Zellen haben eine Basallamina."
+        },
+        {
+          "text": "Sie fehlt bei Drüsenepithelien"
+        },
+        {
+          "text": "Sie ist eine Lipiddoppelschicht"
+        }
+      ],
+      "explanation": "**Präparat:** Elektronenmikroskopische Aufnahme, Grenze zwischen Zellen und Bindegewebe.\n\n**Woran du es erkennst:** Entlang der Zelloberfläche zieht ein feiner, gleichmäßig grauer Saum, getrennt von der Zellmembran durch einen schmalen hellen Streifen.\n\n**Woran du die markierte Struktur erkennst:** Die **Basallamina**: helle Lamina rara direkt an der Membran, darunter die dunklere Lamina densa.\n\n**Hintergrund:** Die Basallamina ist nur 50–150 nm dick und deshalb **nur im EM** sichtbar. Basallamina + Lamina fibroreticularis = **Basalmembran** (im LM z. B. mit PAS darstellbar). Basallaminae umgeben auch Muskel-, Fett- und Schwann-Zellen.",
+      "source": "Altfragen 2023, 2024, 2025, Zweittermin (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-fusssohle",
+      "type": "single",
+      "blind": true,
+      "question": "Welche Zuordnung stimmt?",
+      "image": "images/af-fusssohle.jpg",
+      "options": [
+        {
+          "text": "Gelber Pfeil: mehrschichtiges verhorntes Plattenepithel",
+          "correct": true
+        },
+        {
+          "text": "Gelber Pfeil: einschichtiges hochprismatisches Epithel"
+        },
+        {
+          "text": "Brauner Pfeil: Gefäß, das von Mesothel ausgekleidet ist",
+          "explain": "Gefäße sind mit Endothel ausgekleidet, Mesothel bedeckt seröse Häute."
+        },
+        {
+          "text": "Oranger Pfeil: Talgdrüse"
+        },
+        {
+          "text": "Das Epithel ist ein Urothel mit Schirmzellen"
+        }
+      ],
+      "explanation": "**Präparat:** Fußsohle der Ratte, Semidünnschnitt (Toluidinblau).\n\n**Woran du es erkennst:** Oben ein sehr dickes, vielschichtiges, dunkles Epithel mit einer kompakten Hornschicht, darunter helleres Bindegewebe mit Gefäßen und einem Knäuel aus Drüsengängen.\n\n**Woran du die markierten Strukturen erkennst:**\n**Gelb: Epidermis**, mehrschichtiges verhorntes Plattenepithel.\n**Braun:** Kleines Gefäß, ausgekleidet von **Endothel**.\n**Orange:** Knäuel quer und schräg getroffener Gänge: **Schweißdrüsen**. Talgdrüsen gibt es an der unbehaarten Fußsohle nicht.\n\n**Hintergrund:** Gefäße sind von Endothel ausgekleidet, **Mesothel** bedeckt nur die serösen Höhlen (Pleura, Perikard, Peritoneum).",
+      "source": "Altfragen 2023, 2024, Zweittermin (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    },
+    {
+      "id": "af-bild-hals-knorpel",
+      "type": "single",
+      "blind": true,
+      "question": "Woraus besteht die mit 1 markierte, ringförmige Struktur?",
+      "image": "images/af-hals.jpg",
+      "marks": [
+        {
+          "n": 1,
+          "x": 12,
+          "y": 40,
+          "ax": 23,
+          "ay": 47
+        }
+      ],
+      "options": [
+        {
+          "text": "Aus hyalinem Knorpel, dessen Matrix vor allem Kollagen Typ II enthält",
+          "correct": true
+        },
+        {
+          "text": "Aus elastischem Knorpel mit vielen elastischen Fasern"
+        },
+        {
+          "text": "Aus Faserknorpel mit viel Kollagen Typ I"
+        },
+        {
+          "text": "Aus glatter Muskulatur"
+        },
+        {
+          "text": "Aus Geflechtknochen"
+        }
+      ],
+      "explanation": "**Präparat:** Halsquerschnitt, Semidünnschnitt (Methylenblau/Toluidinblau), mit Trachea und Ösophagus.\n\n**Woran du es erkennst:** In der Mitte ein großes, rundes Lumen, umgeben von einem dunkelblauen Ring. Oben ein Organ mit sternförmigem Lumen und dicker Wand, ringsum Anschnitte von Skelettmuskulatur.\n\n**Woran du die markierte Struktur erkennst:** Homogene, kräftig blaue Matrix mit rundlichen Zellen in Höfen: die **Knorpelspange** der Trachea.\n\n**Hintergrund:** Trachealknorpel ist **hyaliner Knorpel** (Kollagen Typ II, Proteoglykane wie Aggrecan). Elastischer Knorpel liegt z. B. in Ohrmuschel und Epiglottis, Faserknorpel in Bandscheiben und Symphyse.",
+      "source": "Altfragen 2025 (Prüfungsbild aus dem Gedächtnisprotokoll)"
+    }
+  ]
+}

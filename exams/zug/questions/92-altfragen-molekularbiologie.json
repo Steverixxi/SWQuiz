@@ -1,0 +1,1005 @@
+{
+  "chapter": "Altfragen",
+  "questions": [
+    {
+      "id": "af-gen-code-nicht",
+      "type": "single",
+      "question": "Was ist **keine** Eigenschaft des genetischen Codes?",
+      "options": [
+        {
+          "text": "Komplementär",
+          "correct": true
+        },
+        {
+          "text": "Degeneriert"
+        },
+        {
+          "text": "Universell"
+        },
+        {
+          "text": "Kommalos"
+        },
+        {
+          "text": "Nicht überlappend"
+        }
+      ],
+      "explanation": "Der genetische Code ist ein **Triplett-Code**, **degeneriert** (mehrere Codons pro Aminosäure), (nahezu) **universell**, **kommalos** und **nicht überlappend**. „Komplementär“ beschreibt die Basenpaarung, nicht den Code.",
+      "source": "Altfragen 2019/20, 2022/23"
+    },
+    {
+      "id": "af-transkription-paarung",
+      "type": "single",
+      "question": "Welche Base paart bei der **Transkription** mit Adenin im DNA-Matrizenstrang?",
+      "options": [
+        {
+          "text": "Uracil",
+          "correct": true
+        },
+        {
+          "text": "Thymin"
+        },
+        {
+          "text": "Cytosin"
+        },
+        {
+          "text": "Guanin"
+        },
+        {
+          "text": "Inosin"
+        }
+      ],
+      "explanation": "In der RNA ersetzt **Uracil** das Thymin. Bei der Transkription paart also A (DNA) mit U (RNA), T (DNA) mit A (RNA), G mit C.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-codierende-rna",
+      "type": "single",
+      "question": "Welche RNA ist **proteincodierend**?",
+      "options": [
+        {
+          "text": "mRNA",
+          "correct": true
+        },
+        {
+          "text": "tRNA"
+        },
+        {
+          "text": "rRNA"
+        },
+        {
+          "text": "snRNA"
+        },
+        {
+          "text": "lncRNA"
+        }
+      ],
+      "explanation": "Nur die **mRNA** trägt die Information für eine Aminosäuresequenz. tRNA, rRNA, snRNA, snoRNA, miRNA und lncRNA sind nicht-codierende RNAs mit eigener Funktion.",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-rna-proteinsynthese",
+      "type": "single",
+      "question": "Welche RNAs sind essenziell für die **Proteinsynthese am Ribosom**?",
+      "options": [
+        {
+          "text": "mRNA, tRNA und rRNA",
+          "correct": true
+        },
+        {
+          "text": "snRNA und snoRNA"
+        },
+        {
+          "text": "lncRNA und miRNA"
+        },
+        {
+          "text": "hnRNA und snRNA"
+        },
+        {
+          "text": "Nur mRNA"
+        }
+      ],
+      "explanation": "An der Translation sind beteiligt: **mRNA** (Matrize), **tRNA** (Adapter, bringt die Aminosäure) und **rRNA** (Gerüst und katalytisches Zentrum des Ribosoms).",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-rrna-haeufigste",
+      "type": "single",
+      "question": "Welche RNA kommt in der Zelle **am häufigsten** vor?",
+      "options": [
+        {
+          "text": "rRNA",
+          "correct": true
+        },
+        {
+          "text": "mRNA"
+        },
+        {
+          "text": "tRNA"
+        },
+        {
+          "text": "snRNA"
+        },
+        {
+          "text": "miRNA"
+        }
+      ],
+      "explanation": "rRNA macht etwa 80 % der gesamten RNA einer Zelle aus, sie ist dreidimensional gefaltet und bildet mit Proteinen die Ribosomen.",
+      "source": "Altfragen 2019/20, 2022/23"
+    },
+    {
+      "id": "af-spleissosom",
+      "type": "single",
+      "question": "Woraus besteht das **Spleißosom**?",
+      "options": [
+        {
+          "text": "Aus snRNA und Proteinen (snRNPs)",
+          "correct": true
+        },
+        {
+          "text": "Aus rRNA und Proteinen"
+        },
+        {
+          "text": "Aus tRNA und mRNA"
+        },
+        {
+          "text": "Aus mRNA und Histonen"
+        },
+        {
+          "text": "Aus miRNA und Argonaut-Proteinen"
+        }
+      ],
+      "explanation": "Das Spleißosom besteht aus fünf **snRNPs** (U1, U2, U4, U5, U6), also kleinen nukleären RNAs mit Proteinen. Es schneidet die Introns aus der prä-mRNA.",
+      "source": "Altfragen 2022/23, 2023"
+    },
+    {
+      "id": "af-trna",
+      "type": "single",
+      "question": "Welche Aussage zur **tRNA** trifft zu?",
+      "options": [
+        {
+          "text": "Sie trägt ein Anticodon, das mit dem Codon der mRNA paart, und am 3'-Ende die passende Aminosäure",
+          "correct": true
+        },
+        {
+          "text": "Sie besteht aus etwa 20 Nukleotiden"
+        },
+        {
+          "text": "Sie ist die Matrize für die Transkription"
+        },
+        {
+          "text": "Sie lädt sich ohne Enzym selbst mit der richtigen Aminosäure"
+        },
+        {
+          "text": "Sie ist die häufigste RNA der Zelle"
+        }
+      ],
+      "explanation": "Die tRNA (Transfer-RNA, ca. 70–90 Nukleotide, Kleeblattstruktur) ist der **Adapter** der Translation. Die **Aminoacyl-tRNA-Synthetase** belädt sie mit der passenden Aminosäure.",
+      "source": "Altfragen 2022/23, 2024"
+    },
+    {
+      "id": "af-rna-dna-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **RNA und DNA** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "RNA ist chemisch wesentlich stabiler als DNA",
+          "correct": true
+        },
+        {
+          "text": "DNA enthält Desoxyribose, RNA Ribose"
+        },
+        {
+          "text": "RNA wird schnell abgebaut und recycelt"
+        },
+        {
+          "text": "DNA dient als langlebige Speicherform der Erbinformation"
+        },
+        {
+          "text": "RNA enthält Uracil statt Thymin"
+        }
+      ],
+      "explanation": "Die 2'-OH-Gruppe der Ribose macht RNA **anfälliger für Hydrolyse**. DNA ist daher stabiler und eignet sich als Langzeitspeicher.",
+      "source": "Altfragen 2023, 2024 (Altfrage)"
+    },
+    {
+      "id": "af-rna-welt",
+      "type": "single",
+      "question": "Welche Argumente sprechen für eine frühe **RNA-Welt**? (1) RNA kann Information speichern. (2) RNA kann dreidimensionale, katalytisch aktive Strukturen bilden. (3) RNA ist stabiler als DNA. (4) RNA-Polymerase ist hitzebeständig. (5) RNA verwendet Thymin statt Uracil.",
+      "options": [
+        {
+          "text": "1 und 2",
+          "correct": true
+        },
+        {
+          "text": "1, 2 und 3"
+        },
+        {
+          "text": "3, 4 und 5"
+        },
+        {
+          "text": "1 und 5"
+        },
+        {
+          "text": "2, 4 und 5"
+        }
+      ],
+      "explanation": "RNA vereint **Informationsspeicher** (wie DNA) und **Katalyse** (Ribozyme, wie Proteine, z. B. die Peptidyltransferase im Ribosom). Aussage 3 und 5 sind falsch (RNA ist weniger stabil, sie verwendet Uracil).",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-nach-transkription",
+      "type": "single",
+      "question": "Was liegt bei einer eukaryotischen Zelle **direkt nach der Transkription** vor?",
+      "options": [
+        {
+          "text": "Doppelsträngige DNA und einzelsträngige RNA im Zellkern",
+          "correct": true
+        },
+        {
+          "text": "Doppelsträngige DNA und einzelsträngige RNA im Zytoplasma"
+        },
+        {
+          "text": "Einzelsträngige DNA und doppelsträngige RNA im Zellkern"
+        },
+        {
+          "text": "Ein DNA-RNA-Hybrid im Zytoplasma"
+        },
+        {
+          "text": "Zwei DNA-Doppelstränge im Zellkern"
+        }
+      ],
+      "explanation": "Die DNA schließt sich hinter der RNA-Polymerase wieder zur Doppelhelix. Die einzelsträngige prä-mRNA bleibt zunächst im **Kern**, wird dort prozessiert und erst danach exportiert.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-capping",
+      "type": "single",
+      "question": "Wo wird bei der Prozessierung die **Cap-Struktur** angehängt?",
+      "options": [
+        {
+          "text": "Am 5'-Ende der prä-mRNA",
+          "correct": true
+        },
+        {
+          "text": "Am 3'-Ende der prä-mRNA"
+        },
+        {
+          "text": "An jedem Exon"
+        },
+        {
+          "text": "An der Intron-Lariat-Struktur"
+        },
+        {
+          "text": "Am Anticodon der tRNA"
+        }
+      ],
+      "explanation": "Die 7-Methylguanosin-**Cap** sitzt am **5'-Ende** (Schutz vor Abbau, Kernexport, Translationsstart). Am **3'-Ende** wird der Poly-A-Schwanz angehängt.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-prozessierung-ort",
+      "type": "single",
+      "question": "Wo findet die Prozessierung der eukaryotischen prä-mRNA statt?",
+      "options": [
+        {
+          "text": "Im Zellkern",
+          "correct": true
+        },
+        {
+          "text": "Im Zytoplasma"
+        },
+        {
+          "text": "Am Ribosom"
+        },
+        {
+          "text": "Am rauen ER"
+        },
+        {
+          "text": "Im Golgi-Apparat"
+        }
+      ],
+      "explanation": "Capping, Spleißen und Polyadenylierung erfolgen **co-transkriptional im Kern**. Erst die reife mRNA wird durch die Kernporen exportiert.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-praemrna-export",
+      "type": "single",
+      "question": "Was muss die eukaryotische **prä-mRNA** durchlaufen, damit sie effektiv aus dem Kern exportiert wird?",
+      "options": [
+        {
+          "text": "5'-Capping, 3'-Polyadenylierung und Herausschneiden der Introns",
+          "correct": true
+        },
+        {
+          "text": "Nur das Herausschneiden der Exons"
+        },
+        {
+          "text": "Unverarbeiteter Export, im Zytoplasma wird sie dann prozessiert"
+        },
+        {
+          "text": "Anhängen der Cap an das 3'-Ende und Methylierung aller Cytosine"
+        },
+        {
+          "text": "Bildung einer Ringstruktur aus Poly-A und 5'-Cap im Kern"
+        }
+      ],
+      "explanation": "Nur reife mRNA (Cap, Poly-A, gespleißt, mit Exon-Junction-Complex) wird über Exportfaktoren durch die Kernpore gebracht. Unvollständig prozessierte RNA wird im Kern abgebaut.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-introns",
+      "type": "single",
+      "question": "Was gilt bei der eukaryotischen **Genexpression**?",
+      "options": [
+        {
+          "text": "Introns werden aus der prä-mRNA herausgeschnitten",
+          "correct": true
+        },
+        {
+          "text": "AUG ist das einzige Stoppcodon"
+        },
+        {
+          "text": "5'-UTR und 3'-UTR werden vor dem Export aus dem Kern entfernt"
+        },
+        {
+          "text": "Die kleine ribosomale Untereinheit bindet die mRNA schon im Kern"
+        },
+        {
+          "text": "Die tRNA bindet an der E-Stelle und gibt ihre Aminosäure an der P-Stelle ab"
+        }
+      ],
+      "explanation": "Introns werden durch das Spleißosom entfernt. AUG ist das **Start**codon (Stopp: UAA, UAG, UGA). Die UTRs bleiben Teil der reifen mRNA. Die Translation beginnt im Zytoplasma. Die beladene tRNA tritt an der **A-Stelle** ein, die leere verlässt das Ribosom über die E-Stelle.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-translation-ablauf",
+      "type": "single",
+      "question": "Welche Aussage zur **Translation** trifft zu?",
+      "options": [
+        {
+          "text": "Die kleine Untereinheit bindet mit der Initiator-tRNA (Methionin) am 5'-Cap und wandert in 5'→3'-Richtung zum ersten Startcodon",
+          "correct": true
+        },
+        {
+          "text": "Die beladene tRNA tritt an der E-Stelle ein und gibt die Aminosäure an der P-Stelle weiter"
+        },
+        {
+          "text": "Die Translation endet mithilfe von Release-Faktoren am Stoppcodon AUG"
+        },
+        {
+          "text": "Das Ribosom liest die mRNA in 3'→5'-Richtung"
+        },
+        {
+          "text": "Die tRNA muss vor jeder Benutzung gespleißt werden"
+        }
+      ],
+      "explanation": "Ablauf: Initiation (Scanning ab dem Cap bis AUG) → Elongation (Aminoacyl-tRNA an **A**, Peptidkette an **P**, leere tRNA verlässt das Ribosom über **E**) → Termination an UAA/UAG/UGA mit Release-Faktoren.",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-transkription-limit",
+      "type": "single",
+      "question": "Welche Aussage zur **Transkription** trifft zu?",
+      "options": [
+        {
+          "text": "Die Initiation ist der geschwindigkeitsbestimmende, am stärksten regulierte Schritt",
+          "correct": true
+        },
+        {
+          "text": "Alle Gene werden gleich stark transkribiert"
+        },
+        {
+          "text": "Die RNA-Polymerase II transkribiert die rRNA-Gene im Nukleolus"
+        },
+        {
+          "text": "Die Elongation benötigt einen Primer"
+        },
+        {
+          "text": "Bei Eukaryoten erkennt der Sigma-Faktor den Promotor"
+        }
+      ],
+      "explanation": "Die Häufigkeit, mit der Transkriptionskomplexe am Promotor starten, bestimmt vor allem die Expressionsstärke eines Gens. rRNA (außer 5S) transkribiert Pol I, mRNA Pol II. RNA-Polymerasen brauchen keinen Primer. Den **Sigma-Faktor** gibt es nur bei Prokaryoten.",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-sigma",
+      "type": "single",
+      "question": "Welche Aufgabe hat der **Sigma-Faktor** (z. B. σ^70^)?",
+      "options": [
+        {
+          "text": "Er erkennt bei Prokaryoten die Promotorsequenz und ermöglicht den Transkriptionsstart",
+          "correct": true
+        },
+        {
+          "text": "Er beendet bei Eukaryoten die Translation am Stoppcodon"
+        },
+        {
+          "text": "Er entwindet bei Eukaryoten die DNA als Helikase (TFIIH)"
+        },
+        {
+          "text": "Er hängt die 5'-Cap an"
+        },
+        {
+          "text": "Er ist die katalytische Untereinheit der eukaryotischen RNA-Polymerase II"
+        }
+      ],
+      "explanation": "Das prokaryotische RNA-Polymerase-Holoenzym besteht aus Core-Enzym + **σ-Faktor**. σ^70^ ist der Haushalts-Sigma-Faktor von *E. coli*. Er erkennt die −10- und −35-Region und löst sich nach dem Start ab.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-promotor",
+      "type": "single",
+      "question": "Wie heißt die Startsequenz, an der die RNA-Polymerase die Transkription eines Gens beginnt?",
+      "options": [
+        {
+          "text": "Promotor",
+          "correct": true
+        },
+        {
+          "text": "Enhancer"
+        },
+        {
+          "text": "Silencer"
+        },
+        {
+          "text": "Isolator (Insulator)"
+        },
+        {
+          "text": "Operator"
+        }
+      ],
+      "explanation": "Am **Promotor** (z. B. TATA-Box) binden allgemeine Transkriptionsfaktoren und die RNA-Polymerase. Enhancer verstärken, Silencer hemmen die Transkription, Isolatoren grenzen Bereiche voneinander ab.",
+      "source": "Altfragen Modulprüfung Grundbausteine 2018/19"
+    },
+    {
+      "id": "af-housekeeping",
+      "type": "single",
+      "question": "Wie heißen Gene, die in praktisch allen Zellen ständig exprimiert werden?",
+      "options": [
+        {
+          "text": "Housekeeping-Gene",
+          "correct": true
+        },
+        {
+          "text": "Homöobox-Gene"
+        },
+        {
+          "text": "Pseudogene"
+        },
+        {
+          "text": "Onkogene"
+        },
+        {
+          "text": "Imprinting-Gene"
+        }
+      ],
+      "explanation": "Housekeeping-Gene codieren Proteine für Grundfunktionen jeder Zelle (z. B. Glykolyse-Enzyme, Ribosomenproteine, β-Aktin, GAPDH). Sie dienen oft als Referenzgene bei Expressionsanalysen.",
+      "source": "Altfragen Modulprüfung Grundbausteine 2018/19"
+    },
+    {
+      "id": "af-epigenetik",
+      "type": "single",
+      "question": "Was beschreibt **Epigenetik**?",
+      "options": [
+        {
+          "text": "Vererbbare Veränderungen der Genexpression, ohne dass sich die DNA-Sequenz ändert",
+          "correct": true
+        },
+        {
+          "text": "Veränderungen der DNA-Sequenz durch Punktmutationen"
+        },
+        {
+          "text": "Die Lehre von den Mendelschen Regeln"
+        },
+        {
+          "text": "Die Übertragung von Genen zwischen Bakterien"
+        },
+        {
+          "text": "Den Abbau von mRNA im Zytoplasma ohne Einfluss auf die Expression"
+        }
+      ],
+      "explanation": "Epigenetische Mechanismen: **DNA-Methylierung** (CpG), **Histonmodifikationen** (Acetylierung, Methylierung) und nicht-codierende RNAs. Sie werden bei der Zellteilung an die Tochterzellen weitergegeben (zelluläres Gedächtnis).",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-bisulfit",
+      "type": "single",
+      "question": "Was passiert bei der **Bisulfitbehandlung** der DNA?",
+      "options": [
+        {
+          "text": "Unmethylierte Cytosine werden zu Uracil umgewandelt, 5-Methylcytosin bleibt unverändert",
+          "correct": true
+        },
+        {
+          "text": "Methylierte Cytosine werden zu Thymin umgewandelt, unmethylierte bleiben erhalten"
+        },
+        {
+          "text": "Guanin wird zu Cytosin umgewandelt"
+        },
+        {
+          "text": "Cytosin wird zu Guanin umgewandelt"
+        },
+        {
+          "text": "Alle Cytosine werden methyliert"
+        }
+      ],
+      "explanation": "Nach der Bisulfitbehandlung und PCR erscheint unmethyliertes C als **T**, methyliertes C bleibt **C**. So lässt sich das Methylierungsmuster durch Sequenzierung ablesen.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-ausdifferenziert",
+      "type": "single",
+      "question": "Was passiert **nicht**, wenn eine Zelle ausdifferenziert ist?",
+      "options": [
+        {
+          "text": "Sie verliert ihre zelluläre Identität bei jeder Teilung wieder",
+          "correct": true
+        },
+        {
+          "text": "Sie entwickelt eine stabile zelluläre Identität"
+        },
+        {
+          "text": "Ihr Methylierungsmuster wird gespeichert"
+        },
+        {
+          "text": "Ihr Genexpressionsmuster wird an Tochterzellen weitergegeben"
+        },
+        {
+          "text": "Viele ausdifferenzierte Zellen teilen sich nicht mehr"
+        }
+      ],
+      "explanation": "Differenzierung ist **epigenetisch** stabilisiert: Methylierungs- und Histonmuster werden bei der Teilung weitergegeben, so bleibt eine Leberzelle eine Leberzelle. Viele hoch differenzierte Zellen (Neurone, Herzmuskelzellen) teilen sich nicht mehr.",
+      "source": "Altfragen Modulprüfung Grundbausteine 2018/19 (umformuliert)"
+    },
+    {
+      "id": "af-photolyase",
+      "type": "single",
+      "question": "Besitzen **Menschen** eine Photolyase, die mithilfe von Licht UV-induzierte DNA-Schäden direkt repariert?",
+      "options": [
+        {
+          "text": "Nein, plazentale Säugetiere einschließlich des Menschen besitzen keine Photolyase",
+          "correct": true
+        },
+        {
+          "text": "Ja, wie alle Wirbeltiere"
+        },
+        {
+          "text": "Ja, wie manche Wirbeltiere"
+        },
+        {
+          "text": "Ja, glücklicherweise wie alle höher entwickelten Wirbeltiere"
+        },
+        {
+          "text": "Ja, wie Prokaryoten und Archaeen"
+        }
+      ],
+      "explanation": "Photolyasen kommen bei Bakterien, Archaeen, Pflanzen und manchen Tieren vor, **nicht** bei plazentalen Säugetieren. Der Mensch entfernt Thymin-Dimere über die **Nukleotid-Exzisionsreparatur** (Defekt: Xeroderma pigmentosum).",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-photolyase-cofaktor",
+      "type": "single",
+      "question": "Welche **Cofaktoren** nutzt die Photolyase zur Reparatur von UV-Schäden?",
+      "options": [
+        {
+          "text": "FAD und 5,10-Methenyltetrahydrofolat (MTHF)",
+          "correct": true
+        },
+        {
+          "text": "Biotin und Thiaminpyrophosphat"
+        },
+        {
+          "text": "NAD^+^ und Coenzym A"
+        },
+        {
+          "text": "Häm und Kupfer"
+        },
+        {
+          "text": "NADP^+^ und Liponsäure"
+        }
+      ],
+      "explanation": "MTHF (oder bei manchen Arten 8-HDF) wirkt als **Antennenpigment** und sammelt Licht, das reduzierte **FADH^−^** überträgt ein Elektron auf das Pyrimidindimer und spaltet es.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-mismatch",
+      "type": "single",
+      "question": "Welche Enzyme sind für die **Mismatch-Reparatur** notwendig?",
+      "options": [
+        {
+          "text": "Exonuklease, DNA-Polymerase und DNA-Ligase",
+          "correct": true
+        },
+        {
+          "text": "Helikase, DNA-Polymerase und Ligase"
+        },
+        {
+          "text": "Topoisomerase I und Ligase"
+        },
+        {
+          "text": "Photolyase und Glykosylase"
+        },
+        {
+          "text": "Exonuklease und Helikase ohne Polymerase"
+        }
+      ],
+      "explanation": "Bei der MMR erkennen MutS/MutL die Fehlpaarung, eine **Exonuklease** entfernt den Abschnitt des neuen Strangs, die **DNA-Polymerase** füllt die Lücke und die **Ligase** schließt den Strang.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-s-phase",
+      "type": "single",
+      "question": "Was passiert in der **S-Phase**?",
+      "options": [
+        {
+          "text": "Die DNA wird repliziert",
+          "correct": true
+        },
+        {
+          "text": "Die Chromosomen kondensieren"
+        },
+        {
+          "text": "Die Schwesterchromatiden werden getrennt"
+        },
+        {
+          "text": "Die Zelle teilt ihr Zytoplasma"
+        },
+        {
+          "text": "Die Zelle ruht und verlässt den Zellzyklus"
+        }
+      ],
+      "explanation": "Zellzyklus: G~1~ (Wachstum) → **S (DNA-Synthese)** → G~2~ (Vorbereitung auf die Mitose) → M (Mitose und Zytokinese). Ruhende Zellen befinden sich in G~0~.",
+      "source": "Altfragen 2019/20, Zweittermin"
+    },
+    {
+      "id": "af-zellzyklus-phasen",
+      "type": "single",
+      "question": "Was ist **keine** Phase des Zellzyklus?",
+      "options": [
+        {
+          "text": "G~3~",
+          "correct": true
+        },
+        {
+          "text": "G~0~"
+        },
+        {
+          "text": "G~1~"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "G~2~"
+        }
+      ],
+      "explanation": "Phasen: G~1~, S, G~2~, M. Zellen, die sich nicht mehr teilen, treten aus G~1~ in die Ruhephase **G~0~** aus. Eine G~3~-Phase gibt es nicht.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-zellzyklus-richtig",
+      "type": "single",
+      "question": "Welche Aussage zum **Zellzyklus** trifft zu?",
+      "options": [
+        {
+          "text": "Die G~1~-Phase ist die Hauptwachstumsphase nach der Teilung",
+          "correct": true
+        },
+        {
+          "text": "Die G~1~-Phase ist die Ruhephase"
+        },
+        {
+          "text": "In der G~2~-Phase kondensieren die Chromosomen"
+        },
+        {
+          "text": "Die S-Phase ist die Wachstumsphase"
+        },
+        {
+          "text": "In der G~1~-Phase wird die DNA verdoppelt"
+        }
+      ],
+      "explanation": "G~1~: Zellwachstum, Organellen- und Proteinsynthese. Die Ruhephase heißt **G~0~**. Die Chromosomen kondensieren erst in der **Prophase** der Mitose. In der S-Phase wird die DNA repliziert.",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-cdk-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **Cyclin-abhängigen Kinasen (CDKs)** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Ihre Konzentration schwankt periodisch im Verlauf des Zellzyklus",
+          "correct": true
+        },
+        {
+          "text": "Sie werden periodisch durch Bindung an Cycline aktiviert"
+        },
+        {
+          "text": "Sie phosphorylieren Zielproteine an Serin und Threonin"
+        },
+        {
+          "text": "Sie können durch CDK-Inhibitoren wie p21 gehemmt werden"
+        },
+        {
+          "text": "Sie sind nur im Komplex mit einem Cyclin aktiv"
+        }
+      ],
+      "explanation": "Die **CDK-Menge bleibt etwa konstant**, ihre Aktivität schwankt. Was schwankt, sind die **Cycline** (Synthese und Abbau durch Ubiquitinierung im Proteasom).",
+      "source": "Altfragen 2019/20, Zweittermin"
+    },
+    {
+      "id": "af-p53-p21",
+      "type": "single",
+      "question": "Wie verhindert **p53** nach einem DNA-Schaden den Eintritt in die S-Phase?",
+      "options": [
+        {
+          "text": "p53 steigert die Expression von p21, das als CDK-Inhibitor die G~1~/S-Cyclin-CDK-Komplexe hemmt",
+          "correct": true
+        },
+        {
+          "text": "p53 phosphoryliert direkt die DNA-Polymerase und hemmt sie"
+        },
+        {
+          "text": "p21 aktiviert p53, das dann die CDKs abbaut"
+        },
+        {
+          "text": "p53 bindet an Cyclin B und blockiert die Mitose"
+        },
+        {
+          "text": "p53 aktiviert mTOR und stoppt so das Zellwachstum"
+        }
+      ],
+      "explanation": "p53 ist ein **Transkriptionsfaktor** („Wächter des Genoms“). Bei DNA-Schaden wird er stabilisiert und induziert **p21 (Cip1)**, das Cyclin-E/A-CDK2 hemmt: G~1~-Arrest, Zeit für Reparatur, sonst Apoptose.",
+      "source": "Altfragen Zweittermin"
+    },
+    {
+      "id": "af-zellzyklus-regulator",
+      "type": "single",
+      "question": "Was ist **kein** Regulator des Zellzyklus?",
+      "options": [
+        {
+          "text": "Matrix-Metalloproteinase (MMP)",
+          "correct": true
+        },
+        {
+          "text": "p53"
+        },
+        {
+          "text": "p21"
+        },
+        {
+          "text": "p27 (Kip1)"
+        },
+        {
+          "text": "Cyclin D"
+        }
+      ],
+      "explanation": "p53, die CDK-Inhibitoren p21 und p27 sowie die Cycline regulieren den Zellzyklus. **MMPs** sind Enzyme, die die Extrazellulärmatrix abbauen (wichtig für Invasion und Metastasierung).",
+      "source": "Altfragen Haupttermin 2018/19 (rekonstruiert)"
+    },
+    {
+      "id": "af-s-cyclin",
+      "type": "single",
+      "question": "Welche Aufgabe haben die **S-Cycline** (Cyclin A, zusammen mit CDK2)?",
+      "options": [
+        {
+          "text": "Sie leiten die DNA-Replikation in der S-Phase ein",
+          "correct": true
+        },
+        {
+          "text": "Sie leiten die Mitose ein"
+        },
+        {
+          "text": "Sie führen die Zelle in die G~0~-Phase"
+        },
+        {
+          "text": "Sie trennen die Schwesterchromatiden in der Anaphase"
+        },
+        {
+          "text": "Sie steuern die Zytokinese"
+        }
+      ],
+      "explanation": "G~1~/S-Cyclin (Cyclin E) bringt die Zelle über den Restriktionspunkt, **S-Cyclin (Cyclin A)** mit CDK2 startet die Replikation, M-Cyclin (Cyclin B) mit CDK1 die Mitose.",
+      "source": "Altfragen 2022/23 (rekonstruiert)"
+    },
+    {
+      "id": "af-mtor",
+      "type": "single",
+      "question": "Welcher Signalweg gilt als **zentraler Regulator des Zellwachstums** und wird durch Rapamycin gehemmt?",
+      "options": [
+        {
+          "text": "mTOR",
+          "correct": true
+        },
+        {
+          "text": "JAK/STAT"
+        },
+        {
+          "text": "Wnt/β-Catenin"
+        },
+        {
+          "text": "Notch"
+        },
+        {
+          "text": "Hedgehog"
+        }
+      ],
+      "explanation": "mTOR (mechanistic Target of Rapamycin) integriert Nährstoff-, Energie- und Wachstumsfaktorsignale und steuert Proteinsynthese und Zellwachstum. **Rapamycin** (Sirolimus) hemmt mTORC1.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-rapamycin",
+      "type": "single",
+      "question": "Auf welcher Insel wurde **Rapamycin** entdeckt (daher der Name)?",
+      "options": [
+        {
+          "text": "Osterinsel (Rapa Nui)",
+          "correct": true
+        },
+        {
+          "text": "Bora Bora"
+        },
+        {
+          "text": "Tahiti"
+        },
+        {
+          "text": "Hawaii"
+        },
+        {
+          "text": "Galápagos"
+        }
+      ],
+      "explanation": "Rapamycin stammt aus dem Bakterium *Streptomyces hygroscopicus*, das in einer Bodenprobe von der **Osterinsel** (Rapa Nui) gefunden wurde.",
+      "source": "Altfragen Nebentermin 2018/19"
+    },
+    {
+      "id": "af-anaphase",
+      "type": "single",
+      "question": "Was geschieht in der **Anaphase** der Mitose?",
+      "options": [
+        {
+          "text": "Die Schwesterchromatiden werden getrennt und zu den Spindelpolen gezogen",
+          "correct": true
+        },
+        {
+          "text": "Die Chromosomen ordnen sich in der Äquatorialebene an"
+        },
+        {
+          "text": "Die Kernhülle zerfällt und die Chromosomen kondensieren"
+        },
+        {
+          "text": "Die homologen Chromosomen paaren sich"
+        },
+        {
+          "text": "Um die Chromosomen bilden sich neue Kernhüllen"
+        }
+      ],
+      "explanation": "Separase spaltet Cohesin, die Schwesterchromatiden wandern auseinander. Metaphase: Anordnung in der Äquatorialebene. Prophase/Prometaphase: Kondensation, Zerfall der Kernhülle. Telophase: neue Kernhüllen.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-meiose-falsch",
+      "type": "single",
+      "question": "Welche Aussage zur **Meiose** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "In der Anaphase I werden die Schwesterchromatiden getrennt",
+          "correct": true
+        },
+        {
+          "text": "Auf eine DNA-Replikation folgen zwei Zellteilungen"
+        },
+        {
+          "text": "Die entstehenden Zellen sind haploid"
+        },
+        {
+          "text": "Die Tochterzellen sind genetisch verschieden untereinander und von der Ausgangszelle"
+        },
+        {
+          "text": "In der Prophase I findet Crossing-over statt"
+        }
+      ],
+      "explanation": "In der **Anaphase I** werden die **homologen Chromosomen** getrennt (Reduktionsteilung). Die Schwesterchromatiden trennen sich erst in der **Anaphase II**.",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-gametogenese",
+      "type": "single",
+      "question": "Welche Aussage zur **Gametogenese** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Die Keimzellen beider Geschlechter teilen sich ein Leben lang mitotisch",
+          "correct": true
+        },
+        {
+          "text": "Bei der Spermatogenese entstehen aus einer Spermatozyte I vier haploide Spermatiden"
+        },
+        {
+          "text": "Bei der Oogenese entsteht aus einer Oozyte I eine Eizelle und Polkörperchen"
+        },
+        {
+          "text": "Oogonien vermehren sich nur vor der Geburt mitotisch"
+        },
+        {
+          "text": "Die erste meiotische Teilung der Oozyte ruht in der Prophase I bis kurz vor dem Eisprung"
+        }
+      ],
+      "explanation": "Nur **Spermatogonien** teilen sich ab der Pubertät lebenslang mitotisch. Oogonien vermehren sich nur in der Fetalzeit, nach der Geburt gibt es keine Neubildung von Oozyten.",
+      "source": "Altfragen 2019/20, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-mendel-1",
+      "type": "single",
+      "question": "Was besagt die **1. Mendelsche Regel** (Uniformitätsregel)?",
+      "options": [
+        {
+          "text": "Kreuzt man zwei reinerbige Individuen, die sich in einem Merkmal unterscheiden, sind alle Nachkommen der F~1~-Generation genotypisch und phänotypisch gleich",
+          "correct": true
+        },
+        {
+          "text": "In der F~2~-Generation spalten die Merkmale im Verhältnis 3:1 auf"
+        },
+        {
+          "text": "Verschiedene Merkmale werden unabhängig voneinander vererbt"
+        },
+        {
+          "text": "Die Allelfrequenzen in einer großen Population bleiben ohne Evolutionsfaktoren konstant"
+        },
+        {
+          "text": "Heterozygote prägen beide Merkmale nebeneinander aus"
+        }
+      ],
+      "explanation": "1. Regel: **Uniformität** der F~1~. 2. Regel: **Spaltung** in der F~2~ (3:1 bzw. 1:2:1). 3. Regel: **Unabhängigkeit** (Neukombination). Konstante Allelfrequenzen beschreibt das Hardy-Weinberg-Gesetz.",
+      "source": "Altfragen 2025, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-population",
+      "type": "single",
+      "question": "Was ist eine **Population** im Sinne der Populationsgenetik?",
+      "options": [
+        {
+          "text": "Eine Fortpflanzungsgemeinschaft von Individuen einer Art in einem Gebiet, die einen gemeinsamen Genpool teilt",
+          "correct": true
+        },
+        {
+          "text": "Alle Individuen einer Art weltweit, unabhängig davon, ob sie sich fortpflanzen können"
+        },
+        {
+          "text": "Alle Arten, die gemeinsam in einem Lebensraum leben"
+        },
+        {
+          "text": "Eine Gruppe genetisch identischer Klone"
+        },
+        {
+          "text": "Eine Gruppe von Individuen, deren Allele nicht nachverfolgt werden können"
+        }
+      ],
+      "explanation": "Population = Fortpflanzungsgemeinschaft mit gemeinsamem **Genpool**, zwischen der Genfluss besteht. Evolution ist die Änderung der Allelfrequenzen in diesem Genpool. Alle Arten eines Lebensraums bilden eine Lebensgemeinschaft (Biozönose).",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-humangenom",
+      "type": "single",
+      "question": "Welcher Name ist mit der Leitung des **Humangenomprojekts** verbunden?",
+      "options": [
+        {
+          "text": "Francis Collins",
+          "correct": true
+        },
+        {
+          "text": "Gregor Mendel"
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Kary Mullis"
+        },
+        {
+          "text": "Rosalind Franklin"
+        }
+      ],
+      "explanation": "Francis Collins leitete das öffentliche Humangenomprojekt (Abschluss 2003). Mullis erfand die PCR, Franklin lieferte das Röntgenbild der DNA, Mendel die Vererbungsregeln.",
+      "source": "Altfragen Modulprüfung Grundbausteine 2018/19"
+    }
+  ]
+}
