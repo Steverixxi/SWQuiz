@@ -1,0 +1,922 @@
+{
+  "chapter": "Altfragen",
+  "questions": [
+    {
+      "id": "af-leben-kein-kennzeichen",
+      "type": "single",
+      "question": "Was zählt **nicht** zu den Kennzeichen des Lebens?",
+      "options": [
+        {
+          "text": "Bewusstsein",
+          "correct": true
+        },
+        {
+          "text": "Reizbarkeit"
+        },
+        {
+          "text": "Stoffwechsel"
+        },
+        {
+          "text": "Fortpflanzung und Vermehrung"
+        },
+        {
+          "text": "Wachstum und Entwicklung"
+        }
+      ],
+      "explanation": "Kennzeichen des Lebens laut Skript: Reizbarkeit, Fortpflanzung und Vermehrung, Stoffwechsel, Wachstum und Entwicklung (dazu Bewegung, Vererbung, Evolution). **Bewusstsein** gehört nicht dazu, sonst wären Bakterien und Pflanzen nicht lebendig.",
+      "source": "Altfragen 2019/20, Zweittermin"
+    },
+    {
+      "id": "af-tierische-zelle",
+      "type": "single",
+      "question": "Welche Kombination beschreibt eine **tierische Zelle**?",
+      "options": [
+        {
+          "text": "Zellkern, 80S-Ribosomen, membranumhüllte Organellen",
+          "correct": true
+        },
+        {
+          "text": "Zellkern, 70S-Ribosomen, Zellwand aus Peptidoglykan",
+          "explain": "Das beschreibt ein Bakterium."
+        },
+        {
+          "text": "Kein Zellkern, 80S-Ribosomen, Mitochondrien"
+        },
+        {
+          "text": "Zellkern, 80S-Ribosomen, Zellwand und Chloroplasten"
+        },
+        {
+          "text": "Nukleoid, 70S-Ribosomen, keine Organellen",
+          "explain": "Zellwand und Chloroplasten: Pflanzenzelle."
+        }
+      ],
+      "explanation": "Eukaryotische tierische Zellen haben einen Zellkern, **80S-Ribosomen** im Zytoplasma und membranumhüllte Organellen. Zellwand und Chloroplasten gibt es bei Pflanzen, Nukleoid, 70S-Ribosomen und Peptidoglykan-Zellwand bei Bakterien.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-prokaryont-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **Prokaryonten** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Sie besitzen einen membranumhüllten Zellkern",
+          "correct": true
+        },
+        {
+          "text": "Ihre DNA liegt frei im Zytoplasma als Nukleoid"
+        },
+        {
+          "text": "Sie besitzen 70S-Ribosomen"
+        },
+        {
+          "text": "Sie können zusätzlich Plasmide enthalten"
+        },
+        {
+          "text": "Sie besitzen keine membranumhüllten Organellen wie Mitochondrien"
+        }
+      ],
+      "explanation": "Prokaryonten haben **keinen Zellkern** und keine membranumhüllten Organellen. Die DNA liegt als ringförmiges Bakterienchromosom (Nukleoid) im Zytoplasma, oft mit Plasmiden. Ribosomen (70S) besitzen sie, die sind aber keine membranumhüllten Organellen.",
+      "source": "Altfragen Zweittermin, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-zentrosom-membranlos",
+      "type": "single",
+      "question": "Welche Struktur einer eukaryotischen Zelle ist **nicht** von einer Membran umhüllt?",
+      "options": [
+        {
+          "text": "Zentrosom",
+          "correct": true
+        },
+        {
+          "text": "Lysosom"
+        },
+        {
+          "text": "Peroxisom"
+        },
+        {
+          "text": "Golgi-Apparat"
+        },
+        {
+          "text": "Mitochondrium"
+        }
+      ],
+      "explanation": "Das **Zentrosom** (MTOC mit zwei Zentriolen) ist ein membranloses Organell, ebenso Ribosomen, Proteasomen und der Nukleolus. Lysosomen, Peroxisomen, Golgi-Apparat und ER haben eine Membran, Mitochondrien und der Zellkern sogar zwei.",
+      "source": "Altfragen Zweittermin (rekonstruiert)"
+    },
+    {
+      "id": "af-nukleolus",
+      "type": "single",
+      "question": "Welche Aussage zum **Nukleolus** trifft zu?",
+      "options": [
+        {
+          "text": "Er hat keine eigene Membran, hier wird rRNA gebildet und die Ribosomen-Untereinheiten werden zusammengesetzt",
+          "correct": true
+        },
+        {
+          "text": "Er ist von einer Doppelmembran umgeben und enthält eigene DNA"
+        },
+        {
+          "text": "Er ist der Ort der Translation im Zellkern"
+        },
+        {
+          "text": "Er speichert Calcium für die Muskelkontraktion"
+        },
+        {
+          "text": "Er ist das größte Organell der Zelle",
+          "explain": "Das größte Organell ist der Zellkern."
+        }
+      ],
+      "explanation": "Der Nukleolus ist ein membranloser Bereich im Zellkern. Dort wird rRNA (durch RNA-Polymerase I) transkribiert und mit den importierten ribosomalen Proteinen zu den Vorstufen der Untereinheiten (prä-60S und prä-40S) zusammengebaut.",
+      "source": "Altfragen 2018/19, 2019/20"
+    },
+    {
+      "id": "af-ribosomen-entstehung",
+      "type": "single",
+      "question": "Wie entstehen **eukaryotische Ribosomen**?",
+      "options": [
+        {
+          "text": "Ribosomale Proteine werden in den Kern importiert, im Nukleolus mit rRNA zu prä-60S und prä-40S zusammengebaut und getrennt ins Zytoplasma exportiert",
+          "correct": true
+        },
+        {
+          "text": "Beide Untereinheiten werden im Kern zum fertigen 80S-Ribosom zusammengesetzt und dann exportiert"
+        },
+        {
+          "text": "Die Untereinheiten werden am rauen ER aus ribosomalen Proteinen und rRNA gebaut"
+        },
+        {
+          "text": "Die 50S- und 30S-Untereinheit werden im Zellkern gebildet und ins Zytoplasma exportiert",
+          "explain": "50S und 30S sind die Untereinheiten der prokaryotischen 70S-Ribosomen."
+        },
+        {
+          "text": "Ribosomen teilen sich wie Mitochondrien selbstständig im Zytoplasma"
+        }
+      ],
+      "explanation": "Ribosomale Proteine werden im Zytoplasma synthetisiert und in den Kern importiert. Im **Nukleolus** entstehen mit der rRNA die Vorstufen **prä-60S** und **prä-40S**. Sie werden getrennt exportiert und erst bei der Translation an der mRNA zum **80S-Ribosom** zusammengesetzt.",
+      "source": "Altfragen 2023, 2024, 2025"
+    },
+    {
+      "id": "af-ribosom-untereinheiten",
+      "type": "single",
+      "question": "Aus welchen Untereinheiten besteht das eukaryotische **80S-Ribosom**?",
+      "options": [
+        {
+          "text": "60S und 40S",
+          "correct": true
+        },
+        {
+          "text": "50S und 30S"
+        },
+        {
+          "text": "60S und 20S"
+        },
+        {
+          "text": "60S und 30S"
+        },
+        {
+          "text": "40S und 40S"
+        }
+      ],
+      "explanation": "Eukaryotisches Ribosom: **60S** (große) und **40S** (kleine Untereinheit) = 80S. Svedberg-Einheiten addieren sich nicht, deshalb ergibt 60S + 40S nicht 100S. Prokaryoten: 50S + 30S = 70S.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-ribosom-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **eukaryotischen Ribosomen** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Sie bestehen aus snRNA und Proteinen",
+          "correct": true
+        },
+        {
+          "text": "Sie bestehen aus einer großen (60S) und einer kleinen (40S) Untereinheit"
+        },
+        {
+          "text": "Sie enthalten insgesamt rund 80 ribosomale Proteine"
+        },
+        {
+          "text": "Sie enthalten vier verschiedene rRNAs (28S, 5,8S, 5S und 18S)"
+        },
+        {
+          "text": "Die kleine Untereinheit erkennt und bindet die mRNA"
+        }
+      ],
+      "explanation": "Ribosomen bestehen aus **rRNA** und Proteinen. **snRNA** und Proteine bilden das Spleißosom. Die große Untereinheit enthält 28S-, 5,8S- und 5S-rRNA, die kleine die 18S-rRNA.",
+      "source": "Altfragen 2022/23, 2024"
+    },
+    {
+      "id": "af-kleine-untereinheit",
+      "type": "single",
+      "question": "Welche Aufgabe hat die **kleine Untereinheit** des Ribosoms?",
+      "options": [
+        {
+          "text": "Sie bindet die mRNA und sucht das Startcodon",
+          "correct": true
+        },
+        {
+          "text": "Sie katalysiert die Bildung der Peptidbindung"
+        },
+        {
+          "text": "Sie verankert das Ribosom an der ER-Membran"
+        },
+        {
+          "text": "Sie entfernt die Introns aus der prä-mRNA"
+        },
+        {
+          "text": "Sie bindet den Release-Faktor am Stoppcodon und knüpft die Aminosäuren"
+        }
+      ],
+      "explanation": "Die kleine Untereinheit (40S) bindet mit der Initiator-tRNA am 5'-Cap der mRNA und wandert in 5'→3'-Richtung bis zum Startcodon AUG (mRNA-Erkennung). Die Peptidbindung knüpft die große Untereinheit (Peptidyltransferase, ein Ribozym).",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-core-glykosylierung",
+      "type": "single",
+      "question": "In welchem Organell findet die **Core-Glykosylierung** (N-Glykosylierung) von Proteinen statt?",
+      "options": [
+        {
+          "text": "Im rauen endoplasmatischen Retikulum",
+          "correct": true
+        },
+        {
+          "text": "Im Golgi-Apparat",
+          "explain": "Im Golgi-Apparat findet die periphere (terminale) Glykosylierung statt."
+        },
+        {
+          "text": "Im Zytosol an freien Ribosomen"
+        },
+        {
+          "text": "In den Lysosomen"
+        },
+        {
+          "text": "In den Peroxisomen"
+        }
+      ],
+      "explanation": "Im **rauen ER** wird ein vorgefertigtes Oligosaccharid co-translational auf Asparagin übertragen (Core-Glykosylierung). Im **Golgi-Apparat** folgt die periphere (terminale) Glykosylierung und O-Glykosylierung.",
+      "source": "Altfragen 2019/20, 2022/23"
+    },
+    {
+      "id": "af-periphere-glykosylierung",
+      "type": "single",
+      "question": "Wo findet die **periphere (terminale) Glykosylierung** statt?",
+      "options": [
+        {
+          "text": "Im Golgi-Apparat",
+          "correct": true
+        },
+        {
+          "text": "Im rauen ER"
+        },
+        {
+          "text": "Im glatten ER"
+        },
+        {
+          "text": "Im Zellkern"
+        },
+        {
+          "text": "In den Endosomen"
+        }
+      ],
+      "explanation": "Die im ER angehängten Zuckerketten werden im **Golgi-Apparat** von cis nach trans weiter verändert (Trimmen, Anhängen von Galaktose, Sialinsäure usw.).",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-cis-trans",
+      "type": "single",
+      "question": "Welches Organell besitzt eine **cis-** und eine **trans-Seite**?",
+      "options": [
+        {
+          "text": "Golgi-Apparat",
+          "correct": true
+        },
+        {
+          "text": "Raues endoplasmatisches Retikulum"
+        },
+        {
+          "text": "Mitochondrium"
+        },
+        {
+          "text": "Lysosom"
+        },
+        {
+          "text": "Zellkern"
+        }
+      ],
+      "explanation": "Der Golgi-Apparat ist polar aufgebaut: Die **cis-Seite** zeigt zum ER und nimmt Vesikel auf, die **trans-Seite** gibt Vesikel zur Zellmembran, zu Lysosomen oder zur Sekretion ab.",
+      "source": "Altfragen 2019/20, 2022/23"
+    },
+    {
+      "id": "af-golgi-falsch",
+      "type": "single",
+      "question": "Welche Aussage zum **Golgi-Apparat** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Er ist der größte intrazelluläre Ca^2+^-Speicher",
+          "correct": true
+        },
+        {
+          "text": "Auf der cis-Seite nimmt er Vesikel aus dem ER auf"
+        },
+        {
+          "text": "Auf der trans-Seite werden Vesikel für Exozytose und Lysosomen abgeschnürt"
+        },
+        {
+          "text": "In ihm werden Proteine modifiziert und sortiert"
+        },
+        {
+          "text": "Er ist ein Stapel abgeflachter, membranumhüllter Zisternen"
+        }
+      ],
+      "explanation": "Der größte intrazelluläre Calciumspeicher ist das **endoplasmatische Retikulum** (im Muskel das sarkoplasmatische Retikulum).",
+      "source": "Altfragen 2024"
+    },
+    {
+      "id": "af-er-funktion",
+      "type": "single",
+      "question": "Welche Aussage zum **endoplasmatischen Retikulum** trifft zu?",
+      "options": [
+        {
+          "text": "Das raue ER dient der Proteinsynthese, das glatte ER der Lipidsynthese, Entgiftung und Calciumspeicherung",
+          "correct": true
+        },
+        {
+          "text": "Das glatte ER trägt Ribosomen und ist der Hauptort der Proteinsynthese"
+        },
+        {
+          "text": "Ribosomen werden am ER durch RNA-Polymerase III hergestellt"
+        },
+        {
+          "text": "Das raue ER ist der Hauptort des Abbaus von Fettsäuren"
+        },
+        {
+          "text": "Das ER ist vom Golgi-Apparat durch eine Doppelmembran getrennt und hat keine Verbindung zur Kernhülle"
+        }
+      ],
+      "explanation": "**Raues ER:** Ribosomen auf der Oberfläche, Synthese von Membran- und Sekretproteinen. **Glattes ER:** Lipid- und Steroidsynthese, Entgiftung (Cytochrom P450), Ca^2+^-Speicher. Das ER-Lumen geht in den perinukleären Spalt der Kernhülle über.",
+      "source": "Altfragen 2022/23, 2025"
+    },
+    {
+      "id": "af-recycling",
+      "type": "single",
+      "question": "Welches Organell wird als „Recyclingfabrik“ der Zelle bezeichnet?",
+      "options": [
+        {
+          "text": "Lysosom",
+          "correct": true
+        },
+        {
+          "text": "Peroxisom",
+          "explain": "Das Peroxisom gilt als Entgiftungsapparat (H~2~O~2~, Katalase)."
+        },
+        {
+          "text": "Proteasom"
+        },
+        {
+          "text": "Golgi-Apparat"
+        },
+        {
+          "text": "Glattes ER"
+        }
+      ],
+      "explanation": "**Lysosomen** bauen mit sauren Hydrolasen zellfremdes (Endozytose) und zelleigenes Material (Autophagie) ab, die Bausteine werden wiederverwertet. Das **Peroxisom** ist der „Entgiftungsapparat“.",
+      "source": "Altfragen 2019/20, 2022/23"
+    },
+    {
+      "id": "af-entgiftung",
+      "type": "single",
+      "question": "Welches Organell gilt als „Entgiftungsapparat“ der Zelle, in dem H~2~O~2~ gebildet und durch Katalase abgebaut wird?",
+      "options": [
+        {
+          "text": "Peroxisom",
+          "correct": true
+        },
+        {
+          "text": "Lysosom"
+        },
+        {
+          "text": "Mitochondrium"
+        },
+        {
+          "text": "Raues ER"
+        },
+        {
+          "text": "Zentrosom"
+        }
+      ],
+      "explanation": "Peroxisomen oxidieren Substrate (z. B. sehr langkettige Fettsäuren, Ethanol) und bilden dabei H~2~O~2~, das die **Katalase** zu Wasser und Sauerstoff abbaut.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-lysosom-ph",
+      "type": "single",
+      "question": "Warum arbeiten die Enzyme der Lysosomen nur im **sauren pH**?",
+      "options": [
+        {
+          "text": "Schutz vor Selbstverdau: Gelangen die Enzyme ins neutrale Zytosol, sind sie kaum aktiv",
+          "correct": true
+        },
+        {
+          "text": "Weil Protonen als Cofaktor für die Peptidbindung gebraucht werden"
+        },
+        {
+          "text": "Weil der saure pH die Lysosomenmembran für Enzyme durchlässig macht"
+        },
+        {
+          "text": "Weil die Enzyme im Golgi-Apparat sonst nicht sortiert werden könnten"
+        },
+        {
+          "text": "Weil bei neutralem pH die Enzyme an Mannose-6-Phosphat-Rezeptoren gebunden bleiben"
+        }
+      ],
+      "explanation": "Die sauren Hydrolasen haben ihr Optimum bei pH ~5, den die V-ATPase im Lysosom aufrechterhält. Tritt Inhalt ins Zytosol (pH ~7,2) aus, sind die Enzyme weitgehend inaktiv, die Zelle verdaut sich nicht selbst.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-mito-falsch",
+      "type": "single",
+      "question": "Welche Aussage zu **Mitochondrien** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Sie sind das größte Organell der Zelle",
+          "correct": true
+        },
+        {
+          "text": "Sie sind semiautonom und besitzen eigene DNA und 70S-ähnliche Ribosomen"
+        },
+        {
+          "text": "Sie dienen auch als Calciumspeicher"
+        },
+        {
+          "text": "Sie sind am programmierten Zelltod (Apoptose) beteiligt"
+        },
+        {
+          "text": "Ihre Größe schwankt etwa zwischen 0,5 und 10 µm"
+        }
+      ],
+      "explanation": "Das größte Organell ist der **Zellkern**. Mitochondrien sind semiautonom (eigene ringförmige DNA, eigene Ribosomen), speichern Ca^2+^ und setzen bei der Apoptose Cytochrom c frei.",
+      "source": "Altfragen 2019/20, 2022/23, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-mito-dna",
+      "type": "single",
+      "question": "Welche Aussage zur **mitochondrialen DNA** trifft **nicht** zu?",
+      "options": [
+        {
+          "text": "Sie codiert sämtliche mitochondrialen Proteine",
+          "correct": true
+        },
+        {
+          "text": "Sie ist ringförmig"
+        },
+        {
+          "text": "Sie wird ausschließlich über die Mutter vererbt"
+        },
+        {
+          "text": "Sie codiert unter anderem einige Proteine der Atmungskette"
+        },
+        {
+          "text": "Sie liegt in mehreren Kopien pro Mitochondrium vor"
+        }
+      ],
+      "explanation": "Die mtDNA codiert nur 13 Proteine (Atmungskette) sowie rRNAs und tRNAs. Die meisten mitochondrialen Proteine sind im Zellkern codiert und werden importiert, deshalb sind Mitochondrien nur **semiautonom**.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-mito-richtig",
+      "type": "single",
+      "question": "Welche Aussage zu **Mitochondrien** trifft zu?",
+      "options": [
+        {
+          "text": "Sie sind semiautonom",
+          "correct": true
+        },
+        {
+          "text": "Sie sind vollständig autonom, alle ihre Proteine sind in der mtDNA codiert"
+        },
+        {
+          "text": "Sie sind von einer einfachen Membran umgeben"
+        },
+        {
+          "text": "Sie fehlen in Herzmuskelzellen"
+        },
+        {
+          "text": "Sie vermehren sich nur während der Mitose"
+        }
+      ],
+      "explanation": "Semiautonom: eigene DNA und Ribosomen, Teilung durch Spaltung, aber die meisten Proteine kommen aus dem Kern. Doppelmembran (innere mit Cristae). Herzmuskelzellen sind besonders reich an Mitochondrien.",
+      "source": "Altfragen Zweittermin"
+    },
+    {
+      "id": "af-sr-funktion",
+      "type": "single",
+      "question": "Welche Aufgabe hat das **sarkoplasmatische Retikulum**?",
+      "options": [
+        {
+          "text": "Speicherung und Freisetzung von Ca^2+^ für die Muskelkontraktion",
+          "correct": true
+        },
+        {
+          "text": "Synthese der Myosinfilamente"
+        },
+        {
+          "text": "Weiterleitung des Aktionspotenzials in die Tiefe der Faser",
+          "explain": "Das machen die T-Tubuli (Einstülpungen des Sarkolemms)."
+        },
+        {
+          "text": "Speicherung von Glykogen"
+        },
+        {
+          "text": "Verankerung der Aktinfilamente an der Z-Scheibe"
+        }
+      ],
+      "explanation": "Das SR ist das spezialisierte glatte ER der Muskelzelle. Es speichert Ca^2+^, setzt es bei Erregung über Ryanodin-Rezeptoren frei und pumpt es über SERCA zurück. Das Aktionspotenzial leiten die **T-Tubuli** in die Tiefe.",
+      "source": "Altfragen 2019/20"
+    },
+    {
+      "id": "af-progerie",
+      "type": "single",
+      "question": "Welches Protein ist beim **Hutchinson-Gilford-Progerie-Syndrom** verändert, und was sieht man in der Zelle?",
+      "options": [
+        {
+          "text": "Lamin A (nukleäres Lamin), deformierter Zellkern",
+          "correct": true
+        },
+        {
+          "text": "Keratin, Blasenbildung der Epidermis",
+          "explain": "Das ist die Epidermolysis bullosa simplex („Schmetterlingskrankheit“)."
+        },
+        {
+          "text": "Dystrophin, Zerfall der Muskelfasern"
+        },
+        {
+          "text": "Lamin A, deformierte Mitochondrien"
+        },
+        {
+          "text": "Tubulin, Störung der Mitosespindel"
+        }
+      ],
+      "explanation": "Eine Spontanmutation im **LMNA-Gen** erzeugt Progerin, ein fehlerhaftes Lamin A. Die Kernlamina wird instabil, der **Zellkern ist deformiert** (Ausstülpungen), die Patienten altern vorzeitig.",
+      "source": "Altfragen 2019/20, 2023, Zweittermin, Haupttermin 2018/19"
+    },
+    {
+      "id": "af-schmetterling",
+      "type": "single",
+      "question": "Welche Gruppe des Zytoskeletts ist bei der **Epidermolysis bullosa simplex** („Schmetterlingskinder“) betroffen?",
+      "options": [
+        {
+          "text": "Intermediärfilamente (Keratine)",
+          "correct": true
+        },
+        {
+          "text": "Mikrofilamente (Aktin)"
+        },
+        {
+          "text": "Mikrotubuli"
+        },
+        {
+          "text": "Nukleäres Lamin",
+          "explain": "Lamine sind zwar auch Intermediärfilamente, betroffen ist aber die Kernlamina, nicht die Haut (Progerie)."
+        },
+        {
+          "text": "Makrofilamente"
+        }
+      ],
+      "explanation": "Mutationen in den **Keratinen 5 und 14** der Basalzellen machen die Epidermis mechanisch instabil: Schon leichte Reibung führt zu Blasen. Keratine gehören zu den Intermediärfilamenten. „Makrofilamente“ gibt es nicht.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-keratin-familie",
+      "type": "single",
+      "question": "Zu welcher Familie gehören die **Keratine**?",
+      "options": [
+        {
+          "text": "Intermediärfilamente",
+          "correct": true
+        },
+        {
+          "text": "Mikrofilamente"
+        },
+        {
+          "text": "Mikrotubuli"
+        },
+        {
+          "text": "Motorproteine"
+        },
+        {
+          "text": "Makrofilamente"
+        }
+      ],
+      "explanation": "Keratine sind die Intermediärfilamente der **Epithelzellen**. Weitere Intermediärfilamente: Vimentin (mesenchymale Zellen), Desmin (Muskel), Neurofilamente (Neurone), GFAP (Astrozyten), Lamine (Zellkern).",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-epithel-if",
+      "type": "single",
+      "question": "Welches Intermediärfilament ist typisch für **Epithelgewebe**?",
+      "options": [
+        {
+          "text": "Keratin (Zytokeratin)",
+          "correct": true
+        },
+        {
+          "text": "Vimentin"
+        },
+        {
+          "text": "Desmin"
+        },
+        {
+          "text": "Neurofilament"
+        },
+        {
+          "text": "GFAP"
+        }
+      ],
+      "explanation": "Zytokeratine sind der Marker der Epithelien (auch in der Tumordiagnostik: Karzinome sind keratinpositiv). Vimentin: Mesenchym, Desmin: Muskel, GFAP: Astrozyten.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-if-aufbau",
+      "type": "single",
+      "question": "Wie sind **Intermediärfilamente** aufgebaut?",
+      "options": [
+        {
+          "text": "Zwei Monomere bilden ein Coiled-Coil-Dimer, zwei antiparallele Dimere ein unpolares Tetramer, daraus entsteht ohne Nukleotid-Hydrolyse ein etwa 10 nm dickes, apolares Filament",
+          "correct": true
+        },
+        {
+          "text": "Globuläre Monomere polymerisieren unter ATP-Hydrolyse zu einem polaren, etwa 7 nm dicken Filament",
+          "explain": "Das beschreibt Aktinfilamente."
+        },
+        {
+          "text": "Dimere lagern sich parallel zu polaren Tetrameren zusammen, das Filament hat ein Plus- und ein Minus-Ende"
+        },
+        {
+          "text": "13 Protofilamente bilden unter GTP-Hydrolyse ein 25 nm dickes, polares Röhrchen",
+          "explain": "Das beschreibt Mikrotubuli."
+        },
+        {
+          "text": "Die Monomere sind über kovalente Disulfidbrücken zu einem 10 nm dicken, polaren Filament verknüpft"
+        }
+      ],
+      "explanation": "Wegen der **antiparallelen** Anlagerung der Dimere sind Tetramer und Filament **unpolar**, deshalb gibt es keine Motorproteine für Intermediärfilamente. Der Zusammenhalt ist nicht kovalent. Durchmesser ~10 nm, zwischen Aktin (7 nm) und Mikrotubuli (25 nm).",
+      "source": "Altfragen 2025"
+    },
+    {
+      "id": "af-mt-aufbau",
+      "type": "single",
+      "question": "Woraus bestehen **Mikrotubuli**?",
+      "options": [
+        {
+          "text": "Aus 13 Protofilamenten aus α- und β-Tubulin-Dimeren",
+          "correct": true
+        },
+        {
+          "text": "Aus Tubulin und Kinesin"
+        },
+        {
+          "text": "Aus Aktin und Tubulin"
+        },
+        {
+          "text": "Aus Dynein"
+        },
+        {
+          "text": "Aus 13 Protofilamenten aus Aktin"
+        }
+      ],
+      "explanation": "Mikrotubuli sind Hohlzylinder (25 nm) aus **13 Protofilamenten**, die aus α/β-Tubulin-Heterodimeren bestehen. Kinesin und Dynein sind Motorproteine, die an Mikrotubuli entlanglaufen, aber keine Bausteine.",
+      "source": "Altfragen 2023, 2024"
+    },
+    {
+      "id": "af-mt-energie",
+      "type": "single",
+      "question": "Woher nehmen **Mikrotubuli** die Energie für ihr Wachstum?",
+      "options": [
+        {
+          "text": "Aus GTP, das an β-Tubulin gebunden ist",
+          "correct": true
+        },
+        {
+          "text": "Aus ATP, das an Aktin gebunden ist"
+        },
+        {
+          "text": "Aus der Hydrolyse von GTP vor dem Einbau",
+          "explain": "GTP wird erst nach dem Einbau hydrolysiert, die Hydrolyse liefert nicht die Energie für den Einbau."
+        },
+        {
+          "text": "Aus Ca^2+^-Einstrom am Zentrosom"
+        },
+        {
+          "text": "Aus der Hydrolyse von Wasser"
+        }
+      ],
+      "explanation": "Tubulin-Dimere mit gebundenem **GTP** lagern sich am Plus-Ende an. Die Hydrolyse zu GDP erfolgt **erst nach dem Einbau** und destabilisiert das Filament (dynamische Instabilität). Aktin nutzt dagegen ATP.",
+      "source": "Altfragen 2023, 2024 (Altfrage)"
+    },
+    {
+      "id": "af-geissel",
+      "type": "single",
+      "question": "Wie sind **Kinozilien und Geißeln** eukaryotischer Zellen im Inneren aufgebaut?",
+      "options": [
+        {
+          "text": "9 × 2 + 2 Mikrotubuli (Axonem)",
+          "correct": true
+        },
+        {
+          "text": "9 × 3 + 0 Mikrotubuli",
+          "explain": "So sind Zentriolen und Basalkörper aufgebaut."
+        },
+        {
+          "text": "Ein Bündel paralleler Aktinfilamente",
+          "explain": "Das ist der Aufbau von Mikrovilli und Stereozilien."
+        },
+        {
+          "text": "Ein Netz aus Intermediärfilamenten"
+        },
+        {
+          "text": "9 × 2 + 0 Mikrotubuli mit Dyneinarmen",
+          "explain": "9 × 2 + 0 findet man in Primärzilien und Kinozilien des Embryonalknotens, nicht in typischen Geißeln."
+        }
+      ],
+      "explanation": "Das Axonem besteht aus 9 peripheren Mikrotubuli-Dupletts und 2 zentralen Einzeltubuli, die Dyneinarme erzeugen die Schlagbewegung. **9 × 3 + 0** ist der Aufbau von Zentriolen und Basalkörpern, Aktinbündel liegen in Mikrovilli und Stereozilien.",
+      "source": "Altfragen 2023"
+    },
+    {
+      "id": "af-motorproteine",
+      "type": "single",
+      "question": "In welche Richtung transportieren die Motorproteine an **Mikrotubuli**?",
+      "options": [
+        {
+          "text": "Kinesin meist zum Plus-Ende, Dynein zum Minus-Ende",
+          "correct": true
+        },
+        {
+          "text": "Kinesin und Dynein beide zum Plus-Ende"
+        },
+        {
+          "text": "Kinesin und Dynein beide zum Minus-Ende"
+        },
+        {
+          "text": "Dynein zum Plus-Ende, Kinesin zum Minus-Ende"
+        },
+        {
+          "text": "Nur Dynein transportiert, Kinesin ist statisch"
+        }
+      ],
+      "explanation": "Merke: **Kinesin → Plus-Ende** (im Axon anterograd, vom Soma zur Synapse), **Dynein → Minus-Ende** (retrograd, zum Soma). Myosin ist der Motor an Aktinfilamenten.",
+      "source": "Altfragen Haupttermin 2018/19, 2025"
+    },
+    {
+      "id": "af-axon-transport",
+      "type": "single",
+      "question": "Welche Aussage zum **axonalen Transport** trifft zu?",
+      "options": [
+        {
+          "text": "Der retrograde Transport läuft mit Dynein vom Plus- zum Minus-Ende der Mikrotubuli",
+          "correct": true
+        },
+        {
+          "text": "Der retrograde Transport läuft vom Soma zur Axonendigung"
+        },
+        {
+          "text": "Der retrograde Transport erfolgt mit Kinesin"
+        },
+        {
+          "text": "Der schnelle Transport läuft entlang der Neurofilamente"
+        },
+        {
+          "text": "Der schnelle Transport läuft entlang der Mikrofilamente"
+        }
+      ],
+      "explanation": "Im Axon zeigen alle Mikrotubuli mit dem Plus-Ende zur Peripherie. **Anterograd** (Soma → Endigung): Kinesin. **Retrograd** (Endigung → Soma): Dynein, also Plus → Minus.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-aktin-bindet-nicht",
+      "type": "single",
+      "question": "Welches Protein bindet **nicht** an Aktin?",
+      "options": [
+        {
+          "text": "Fibronektin",
+          "correct": true
+        },
+        {
+          "text": "Thymosin",
+          "explain": "Thymosin β4 bindet G-Aktin und hält es in einem Speicher-Pool."
+        },
+        {
+          "text": "Myosin"
+        },
+        {
+          "text": "Profilin"
+        },
+        {
+          "text": "Tropomyosin"
+        }
+      ],
+      "explanation": "**Fibronektin** ist ein extrazelluläres Adhäsionsprotein, es bindet Integrine und Kollagen, aber nicht direkt an Aktin. Thymosin und Profilin binden G-Aktin, Myosin und Tropomyosin F-Aktin.",
+      "source": "Altfragen 2019/20, Zweittermin"
+    },
+    {
+      "id": "af-aktin-gift",
+      "type": "single",
+      "question": "Welche Substanz bindet an **Aktinfilamente**?",
+      "options": [
+        {
+          "text": "Phalloidin",
+          "correct": true
+        },
+        {
+          "text": "Colchicin"
+        },
+        {
+          "text": "Taxol (Paclitaxel)"
+        },
+        {
+          "text": "Vinblastin"
+        },
+        {
+          "text": "Nocodazol"
+        }
+      ],
+      "explanation": "**Phalloidin** (Knollenblätterpilz) stabilisiert F-Aktin und wird fluoreszenzmarkiert zum Anfärben von Aktin verwendet. Colchicin, Vinblastin und Nocodazol hemmen die Polymerisation von Mikrotubuli, Taxol stabilisiert sie.",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-mikrovilli",
+      "type": "single",
+      "question": "Woraus besteht das Gerüst der **Mikrovilli**?",
+      "options": [
+        {
+          "text": "Aus parallelen Aktinfilamenten",
+          "correct": true
+        },
+        {
+          "text": "Aus Mikrotubuli im 9 × 2 + 2-Muster"
+        },
+        {
+          "text": "Aus Keratinfilamenten"
+        },
+        {
+          "text": "Aus Mikrotubuli im 9 × 3-Muster"
+        },
+        {
+          "text": "Aus Spektrin und Dystrophin"
+        }
+      ],
+      "explanation": "Ein Mikrovillus enthält ein Bündel aus 20–30 parallelen **Aktinfilamenten** (quervernetzt durch Villin und Fimbrin), das im terminalen Netz verankert ist. Kinozilien enthalten Mikrotubuli.",
+      "source": "Altfragen 2022/23"
+    },
+    {
+      "id": "af-stereozilien",
+      "type": "single",
+      "question": "Welche Aussage zu **Stereozilien** trifft zu?",
+      "options": [
+        {
+          "text": "Es sind lange, aktinhaltige Mikrovilli an der apikalen Oberfläche, z. B. im Nebenhoden zur Resorption",
+          "correct": true
+        },
+        {
+          "text": "Es sind bewegliche Fortsätze mit Mikrotubuli im 9 × 2 + 2-Muster"
+        },
+        {
+          "text": "Sie liegen basal und apikal und enthalten Mikrotubuli"
+        },
+        {
+          "text": "Sie kommen nur im respiratorischen Epithel vor"
+        },
+        {
+          "text": "Sie sind basolaterale Einfaltungen mit vielen Mitochondrien",
+          "explain": "Das beschreibt das basale Labyrinth."
+        }
+      ],
+      "explanation": "Stereozilien sind trotz des Namens keine Zilien, sondern lange, unbewegliche Mikrovilli mit Aktingerüst (Nebenhoden, Ductus deferens, Haarzellen des Innenohrs).",
+      "source": "Altfragen Haupttermin 2018/19"
+    },
+    {
+      "id": "af-basales-labyrinth",
+      "type": "single",
+      "question": "Wozu dienen **basolaterale Einfaltungen** der Zellmembran (basales Labyrinth)?",
+      "options": [
+        {
+          "text": "Sie vergrößern die Oberfläche für Ionenpumpen, dazwischen liegen viele Mitochondrien für deren Energiebedarf",
+          "correct": true
+        },
+        {
+          "text": "Sie dienen der Phagozytose von Bakterien"
+        },
+        {
+          "text": "Sie verankern die Zelle über Hemidesmosomen an der Basalmembran"
+        },
+        {
+          "text": "Sie bilden die Schlussleisten zwischen benachbarten Zellen"
+        },
+        {
+          "text": "Sie sind Speicherorte für Glykogen"
+        }
+      ],
+      "explanation": "Das basale Labyrinth findet man in Zellen mit starkem Ionentransport (Nierentubuli, Streifenstücke der Speicheldrüsen). Die längs ausgerichteten Mitochondrien liefern ATP für die Na^+^/K^+^-ATPase.",
+      "source": "Altfragen Haupttermin 2018/19"
+    }
+  ]
+}
