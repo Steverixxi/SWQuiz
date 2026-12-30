@@ -26,11 +26,12 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 204" },
     { "id": "rnv-transkription-start", "type": "single", "question": "Was passiert laut Skript zu **Beginn der Transkription**?",
       "options": [
-        { "text": "Die RNA-Polymerase bindet an die DNA, ein kleiner Bereich der Doppelhelix wird geöffnet und entwunden", "correct": true },
-        { "text": "Ein RNA-Primer wird von der Primase synthetisiert" , "explain": "RNA-Polymerasen brauchen keinen Primer." },
-        { "text": "Die gesamte DNA des Chromosoms wird entwunden" },
-        { "text": "Das Ribosom bindet an die DNA" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 204–205" },
+        { "text": "Die RNA-Polymerase bindet und öffnet einen kleinen Bereich der DNA", "correct": true },
+        { "text": "Die Primase synthetisiert einen RNA-Primer am offenen DNA-Strang" , "explain": "RNA-Polymerasen brauchen keinen Primer." },
+        { "text": "Die Helicase entwindet die gesamte DNA des Chromosoms auf einmal" },
+        { "text": "Das Ribosom bindet und öffnet einen kleinen Bereich der DNA" }
+      ],
+      "explanation": "Genauer: Die RNA-Polymerase bindet an die DNA, ein kleiner Bereich der Doppelhelix wird geöffnet und entwunden.", "source": "VL-Skript ZUG Teil 1, S. 204–205" },
     { "id": "rnv-klassen-codierend", "type": "matching", "question": "Ordne die RNAs ihrer Klasse zu.",
       "pairs": [
         { "left": "mRNA", "right": "Codierend" },
@@ -44,24 +45,25 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 206" },
     { "id": "rnv-alle-noetig", "type": "single", "question": "Welche Aussage zu den Haupt-RNA-Klassen macht das Skript?",
       "options": [
-        { "text": "Alle Haupt-RNA-Klassen sind für die Proteinexpression notwendig", "correct": true },
+        { "text": "Alle Hauptklassen sind für die Proteinexpression nötig", "correct": true },
         { "text": "Nur die mRNA ist für die Proteinexpression nötig" },
-        { "text": "rRNA wird für die Translation nicht benötigt" },
-        { "text": "tRNA ist nur bei Prokaryonten nötig" }
+        { "text": "Die rRNA ist für die Proteinexpression verzichtbar" },
+        { "text": "Die tRNA ist nur bei Prokaryonten dafür nötig" }
       ], "source": "VL-Skript ZUG Teil 1, S. 207" },
     { "id": "rnv-prae-mrna", "type": "multiple", "question": "Was enthält die **prä-mRNA** (Primärtranskript im Zellkern)?",
       "options": [
         { "text": "Introns", "correct": true },
         { "text": "Exons", "correct": true },
-        { "text": "Untranslatierte Regionen (UTRs)", "correct": true },
-        { "text": "Bereits gebundene Aminosäuren" }
+        { "text": "Untranslatierte Regionen", "correct": true },
+        { "text": "Gebundene Aminosäuren" },
+        { "text": "Promotor" }
       ], "source": "VL-Skript ZUG Teil 1, S. 208" },
     { "id": "rnv-prok-introns", "type": "single", "question": "Was gilt laut Skript für Introns bei **Prokaryonten**?",
       "options": [
         { "text": "Kaum Introns, keine Spleißmaschinerie", "correct": true },
-        { "text": "Mehr Introns als bei Eukaryonten" },
-        { "text": "Introns werden im Zellkern gespleißt" },
-        { "text": "Introns werden durch snoRNAs entfernt" }
+        { "text": "Mehr Introns als bei den Eukaryonten" },
+        { "text": "Viele Introns, Spleißen im Zellkern" },
+        { "text": "Kaum Introns, Entfernung durch snoRNAs" }
       ], "source": "VL-Skript ZUG Teil 1, S. 208" },
     { "id": "rnv-cap-aufbau", "type": "single", "question": "Woraus besteht die **5′-Kappe** der mRNA?",
       "options": [
@@ -75,11 +77,11 @@
       "source": "VL-Skript ZUG Teil 1, S. 209–212" },
     { "id": "rnv-spleiss-signal", "type": "single", "question": "Wodurch wird die **Spleißmaschine** gesteuert?",
       "options": [
-        { "text": "Durch kurze Nukleotidbereiche nahe der Exons, die in allen Introns sehr ähnlich oder identisch sind", "correct": true },
-        { "text": "Durch die 5′-Kappe allein" },
-        { "text": "Durch Aminosäuren der wachsenden Peptidkette" },
-        { "text": "Durch die Telomerase" }
-      ], "explanation": "In den Konsensussequenzen steht R für A oder G, Y für C oder T, N für eine beliebige Base.", "source": "VL-Skript ZUG Teil 1, S. 210" },
+        { "text": "Durch kurze, sehr ähnliche Nukleotidbereiche an den Introngrenzen", "correct": true },
+        { "text": "Durch die 5′-Kappe, die alle Introns der prä-mRNA markiert" },
+        { "text": "Durch Aminosäuren der wachsenden Peptidkette am Ribosom" },
+        { "text": "Durch die Telomerase, die alle Exons der Reihe nach erkennt" }
+      ], "explanation": "In den Konsensussequenzen steht R für A oder G, Y für C oder T, N für eine beliebige Base. Genauer: Durch kurze Nukleotidbereiche nahe der Exons, die in allen Introns sehr ähnlich oder identisch sind.", "source": "VL-Skript ZUG Teil 1, S. 210" },
     { "id": "rnv-alt-spleissen", "type": "single", "question": "Welchen Anteil der Gene nennt **VL 13** für alternatives Spleißen?",
       "options": [
         { "text": "60 %", "correct": true },
@@ -116,11 +118,13 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 217" },
     { "id": "rnv-mirna-biomarker", "type": "multiple", "question": "Welche Aussagen zu **microRNAs** nennt das Skript zusätzlich?",
       "options": [
-        { "text": "Der miRNA-Protein-Komplex heißt RISC (RNA-induced silencing complex)", "correct": true },
+        { "text": "Der miRNA-Protein-Komplex heißt RISC", "correct": true },
         { "text": "Die miRNA leitet RISC an eine komplementäre mRNA-Stelle", "correct": true },
         { "text": "Ein Gen kann von mehreren miRNAs reguliert werden", "correct": true },
         { "text": "Sie sind vielversprechende Biomarker", "correct": true },
-        { "text": "Es sind beim Menschen nur ca. 10 verschiedene bekannt", "explain": "Über 1000 verschiedene sind beim Menschen bekannt." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 206, 218" }
+        { "text": "Beim Menschen sind nur ca. 10 verschiedene bekannt", "explain": "Über 1000 verschiedene sind beim Menschen bekannt." },
+        { "text": "Sie codieren für kurze Peptide im Zytoplasma" }
+      ],
+      "explanation": "Genauer: Der miRNA-Protein-Komplex heißt RISC (RNA-induced silencing complex).", "source": "VL-Skript ZUG Teil 1, S. 206, 218" }
   ]
 }

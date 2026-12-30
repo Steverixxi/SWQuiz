@@ -37,12 +37,14 @@
       "pairs": [ { "left": "A-Bande", "right": "Rot" }, { "left": "I-Bande", "right": "Hell" }, { "left": "Z-Streifen", "right": "Feine Linie in der I-Bande" } ], "source": "VL-Skript ZUG Teil 2, S. 61" },
     { "id": "muv-organellen", "type": "multiple", "question": "Welche Aussagen zu den Organellen der Skelettmuskelfaser stimmen?",
       "options": [
-        { "text": "Das glatte ER (sarkoplasmatisches Retikulum) ist hochentwickelt und speichert Ca^2+^.", "correct": true },
+        { "text": "Das glatte ER speichert Ca^2+^ und ist hochentwickelt.", "correct": true },
         { "text": "Das raue ER ist eher wenig entwickelt.", "correct": true },
-        { "text": "Mitochondrien vom Cristae-Typ liegen in Reihen parallel zu den Myofibrillen.", "correct": true },
+        { "text": "Mitochondrien liegen parallel zu den Myofibrillen.", "correct": true },
         { "text": "Myoglobin bindet O~2~ im Sarkoplasma.", "correct": true },
-        { "text": "Fetttropfen sind überall häufiger als Glykogen.", "explain": "Glykogen kommt überall vor, Fetttropfen seltener." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 61" },
+        { "text": "Fetttropfen sind überall häufiger als Glykogen.", "explain": "Glykogen kommt überall vor, Fetttropfen seltener." },
+        { "text": "Die Zellkerne liegen in Reihen in der Fasermitte." }
+      ],
+      "explanation": "Genauer: Mitochondrien vom Cristae-Typ liegen in Reihen parallel zu den Myofibrillen.", "source": "VL-Skript ZUG Teil 2, S. 61" },
     { "id": "muv-zytoskelett", "type": "matching", "question": "Ordne die Proteine der Skelettmuskelfaser ihrer Funktion zu.",
       "pairs": [
         { "left": "Dystrophin", "right": "Verbindet Aktin mit dem Sarkolemm" },
@@ -52,11 +54,11 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 61, 63" },
     { "id": "muv-costamere", "type": "single", "question": "Was sind **Costamere**?",
       "options": [
-        { "text": "Proteinreiche Abschnitte des Sarkolemms, die auf Höhe der Z-Scheiben ringförmig um die Faser laufen", "correct": true },
-        { "text": "Einstülpungen der Zellmembran in die Tiefe der Faser", "explain": "Das sind T-Tubuli." },
-        { "text": "Kontaktstrukturen zwischen Herzmuskelzellen" },
-        { "text": "Verdichtungszonen in glatten Muskelzellen" }
-      ], "explanation": "Dort wird die Membran durch Aktin, Spektrin und Dystrophin stabilisiert; Desminfilamente kommen dort vor.", "source": "VL-Skript ZUG Teil 2, S. 61" },
+        { "text": "Proteinreiche Abschnitte des Sarkolemms auf Höhe der Z-Scheiben", "correct": true },
+        { "text": "Schlauchförmige Einstülpungen des Sarkolemms in die Tiefe der Faser", "explain": "Das sind T-Tubuli." },
+        { "text": "Treppenförmige Kontaktstrukturen zwischen zwei Herzmuskelzellen" },
+        { "text": "Elektronendichte Verdichtungszonen im Zytoplasma glatter Muskelzellen" }
+      ], "explanation": "Dort wird die Membran durch Aktin, Spektrin und Dystrophin stabilisiert; Desminfilamente kommen dort vor. Genauer: Proteinreiche Abschnitte des Sarkolemms, die auf Höhe der Z-Scheiben ringförmig um die Faser laufen.", "source": "VL-Skript ZUG Teil 2, S. 61" },
     { "id": "muv-dystroglykan", "type": "order", "question": "Bringe die mechanische Verbindung von innen nach außen in die richtige Reihenfolge.",
       "items": [ "Aktin", "Dystrophin", "Dystroglykane/Sarkoglykane im Sarkolemm", "Laminin", "Lamina densa der Basallamina", "Kollagenfibrillen des Endomysiums" ], "source": "VL-Skript ZUG Teil 2, S. 63" },
     { "id": "muv-zlinie", "type": "matching", "question": "Ordne die Z-Linien-Proteine ihrer Funktion zu.",
@@ -66,11 +68,12 @@
       ], "explanation": "In der Z-Linie sind die Plus-Enden der Aktinfilamente zweier benachbarter Sarkomere verknüpft.", "source": "VL-Skript ZUG Teil 2, S. 64" },
     { "id": "muv-hzone-ck", "type": "single", "question": "Welches Enzym liegt in der H-Zone bzw. M-Linie, und wozu dient es?",
       "options": [
-        { "text": "Creatinkinase; Creatinphosphat ist eine schnell verfügbare ATP-Reserve", "correct": true },
-        { "text": "Ca^2+^-Mg^2+^-ATPase; pumpt Calcium zurück ins SR", "explain": "Die liegt in der Membran des SR." },
-        { "text": "Myosin-ATPase; spaltet ATP am Myosinkopf" },
-        { "text": "Glykogenphosphorylase" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 64, 67" },
+        { "text": "Creatinkinase; regeneriert rasch ATP", "correct": true },
+        { "text": "Calcium-ATPase; pumpt Calcium zurück", "explain": "Die liegt in der Membran des SR." },
+        { "text": "Myosin-ATPase; spaltet ATP am Kopf" },
+        { "text": "Phosphorylase; spaltet Glykogen" }
+      ],
+      "explanation": "Genauer: Creatinkinase; Creatinphosphat ist eine schnell verfügbare ATP-Reserve.", "source": "VL-Skript ZUG Teil 2, S. 64, 67" },
     { "id": "muv-filamentzahl", "type": "matching", "question": "Ordne die Filamente des Sarkomers zu.",
       "pairs": [
         { "left": "Dünne Filamente", "right": "ca. 2000/Sarkomer, 6 nm, Aktin mit Tropomyosin und Troponin" },
@@ -87,11 +90,12 @@
       ], "explanation": "Bei passiver Dehnung werden I-Bande und H-Streifen breiter.", "source": "VL-Skript ZUG Teil 2, S. 65" },
     { "id": "muv-triade", "type": "single", "question": "Woraus besteht eine **Triade** des Skelettmuskels, und wo liegt sie?",
       "options": [
-        { "text": "Ein T-Tubulus zwischen zwei Terminalzisternen des SR; an der Grenze zwischen A- und I-Bande", "correct": true },
-        { "text": "Drei T-Tubuli auf Höhe der Z-Linie" },
-        { "text": "Ein T-Tubulus und eine SR-Zisterne auf Höhe der Z-Linie", "explain": "Das ist die Dyade des Herzmuskels." },
-        { "text": "Drei Myofibrillen, die über Desmin verbunden sind" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 66" },
+        { "text": "Ein T-Tubulus und zwei Terminalzisternen, zwischen A- und I-Bande", "correct": true },
+        { "text": "Drei T-Tubuli ohne Terminalzisternen, auf Höhe der Z-Linie" },
+        { "text": "Ein T-Tubulus und eine Terminalzisterne, auf Höhe der Z-Linie", "explain": "Das ist die Dyade des Herzmuskels." },
+        { "text": "Zwei T-Tubuli und eine Terminalzisterne, auf Höhe der M-Linie" }
+      ],
+      "explanation": "Genauer: Ein T-Tubulus zwischen zwei Terminalzisternen des SR; an der Grenze zwischen A- und I-Bande.", "source": "VL-Skript ZUG Teil 2, S. 66" },
     { "id": "muv-emk", "type": "order", "question": "Bringe die **elektromechanische Kopplung** im Skelettmuskel in die richtige Reihenfolge.",
       "items": [ "Aktionspotential erreicht die Muskelfaser", "Erregung dringt über die T-Tubuli in die Tiefe", "Konformationsänderung von Dihydropyridin- und Ryanodinrezeptor", "Ca^2+^ strömt aus dem SR ins Zytosol", "Ca^2+^ bindet an Troponin C" ], "source": "VL-Skript ZUG Teil 2, S. 66–67" },
     { "id": "muv-querbruecke", "type": "order", "question": "Bringe den **Querbrückenzyklus** in die richtige Reihenfolge.",
@@ -105,11 +109,12 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 67" },
     { "id": "muv-relaxation", "type": "single", "question": "Was beendet die Kontraktionszyklen?",
       "options": [
-        { "text": "Die Ca^2+^-Mg^2+^-ATPase pumpt Ca^2+^ ins SR zurück; ohne Ca^2+^ bleiben die Köpfe in Ruhestellung", "correct": true },
-        { "text": "Das Fehlen von ATP", "explain": "Ohne ATP löst sich der Myosinkopf gerade nicht vom Aktin." },
-        { "text": "Die Spaltung von Titin" },
-        { "text": "Der Abbau von Troponin" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 67" },
+        { "text": "Der Rücktransport von Ca^2+^ in das sarkoplasmatische Retikulum", "correct": true },
+        { "text": "Das Fehlen von ATP an den Köpfen der Myosinfilamente", "explain": "Ohne ATP löst sich der Myosinkopf gerade nicht vom Aktin." },
+        { "text": "Die Spaltung von Titin zwischen Z-Linie und Myosin" },
+        { "text": "Der Abbau von Troponin an den dünnen Filamenten" }
+      ],
+      "explanation": "Genauer: Die Ca^2+^-Mg^2+^-ATPase pumpt Ca^2+^ ins SR zurück; ohne Ca^2+^ bleiben die Köpfe in Ruhestellung.", "source": "VL-Skript ZUG Teil 2, S. 67" },
     { "id": "muv-fasertypen", "type": "matching", "question": "Ordne die Muskelfasertypen zu.",
       "pairs": [
         { "left": "Typ-I-Fasern (S, rot)", "right": "Viele Mitochondrien und Myoglobin, ermüden langsam, Haltung" },
@@ -118,18 +123,22 @@
       ], "explanation": "Die Fasertypen sind grundsätzlich ineinander umwandelbar.", "source": "VL-Skript ZUG Teil 2, S. 68" },
     { "id": "muv-satellit", "type": "multiple", "question": "Welche Aussagen zu **Satellitenzellen** stimmen?",
       "options": [
-        { "text": "Liegen der Muskelfaser direkt an, innerhalb ihrer Basallamina", "correct": true },
-        { "text": "Ruhende Myoblasten mit Stammzellcharakter", "correct": true },
-        { "text": "Werden nach Trauma aktiviert, proliferieren und fusionieren mit Fasern oder bilden neue", "correct": true },
-        { "text": "Liegen außerhalb der Basallamina im Endomysium" }
-      ], "explanation": "Stark geschädigte Skelettmuskulatur wird meist durch Narbengewebe ersetzt.", "source": "VL-Skript ZUG Teil 2, S. 69" },
+        { "text": "Sie liegen innerhalb der Basallamina der Faser", "correct": true },
+        { "text": "Sie sind ruhende Myoblasten mit Stammzellcharakter", "correct": true },
+        { "text": "Sie werden nach einem Trauma aktiviert", "correct": true },
+        { "text": "Sie liegen außerhalb der Basallamina im Endomysium" },
+        { "text": "Sie bilden bei Verletzung die Myelinscheiden neu" }
+      ], "explanation": "Stark geschädigte Skelettmuskulatur wird meist durch Narbengewebe ersetzt. Genauer: Liegen der Muskelfaser direkt an, innerhalb ihrer Basallamina • Werden nach Trauma aktiviert, proliferieren und fusionieren mit Fasern oder bilden neue.", "source": "VL-Skript ZUG Teil 2, S. 69" },
     { "id": "muv-herz-kern", "type": "multiple", "question": "Welche Aussagen zum Kern und Zytoplasma der **Herzmuskelzelle** stimmen?",
       "options": [
-        { "text": "Bei Wachstum und Hypertrophie oft polyploid", "correct": true },
-        { "text": "An den Kernpolen myofilamentfreie Felder mit Organellen, Glykogen und Lipofuszin", "correct": true },
-        { "text": "Lipofuszin (braunes Abnutzungspigment) nimmt mit dem Alter zu", "correct": true },
-        { "text": "Mitochondrien können bis zu 8 µm lang sein", "correct": true }
-      ], "source": "VL-Skript ZUG Teil 2, S. 70–71" },
+        { "text": "Bei Hypertrophie ist er oft polyploid", "correct": true },
+        { "text": "An den Kernpolen liegen Felder ohne Myofilamente", "correct": true },
+        { "text": "Lipofuszin nimmt mit dem Alter zu", "correct": true },
+        { "text": "Mitochondrien können bis zu 8 µm lang sein", "correct": true },
+        { "text": "Jede Zelle besitzt Hunderte randständige Kerne" },
+        { "text": "Lipofuszin ist nur beim Neugeborenen vorhanden" }
+      ],
+      "explanation": "Genauer: An den Kernpolen myofilamentfreie Felder mit Organellen, Glykogen und Lipofuszin • Lipofuszin (braunes Abnutzungspigment) nimmt mit dem Alter zu.", "source": "VL-Skript ZUG Teil 2, S. 70–71" },
     { "id": "muv-glanzstreifen", "type": "matching", "question": "Ordne die Strukturen des **Glanzstreifens** ihrer Lage und Funktion zu.",
       "pairs": [
         { "left": "Fascia adhaerens", "right": "Transversal, verankert Aktin (entspricht einem Z-Streifen), Cadherine" },
@@ -148,21 +157,26 @@
       "items": [ "Sinusknoten (Keith-Flack)", "AV-Knoten (Aschoff-Tawara)", "His-Bündel", "Kammerschenkel (Tawara-Schenkel)", "Purkinje-Fasern" ], "source": "VL-Skript ZUG Teil 2, S. 73" },
     { "id": "muv-purkinje", "type": "multiple", "question": "Welche Merkmale haben **Purkinje-Myozyten**?",
       "options": [
-        { "text": "Kürzer und doppelt so dick wie normale Myozyten", "correct": true },
-        { "text": "Glykogenreich, arm an Myofibrillen (v. a. peripher)", "correct": true },
-        { "text": "Ohne Glanzstreifen, über Nexus und Desmosomen verbunden", "correct": true },
-        { "text": "Mehrkernige Synzytien mit randständigen Kernen" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 73" },
+        { "text": "Kürzer und dicker als normale Myozyten", "correct": true },
+        { "text": "Glykogenreich, arm an Myofibrillen", "correct": true },
+        { "text": "Ohne Glanzstreifen, über Nexus verbunden", "correct": true },
+        { "text": "Mehrkernige Synzytien mit Kernen am Rand" },
+        { "text": "Reich an Myofibrillen, arm an Glykogen" }
+      ],
+      "explanation": "Genauer: Kürzer und doppelt so dick wie normale Myozyten.", "source": "VL-Skript ZUG Teil 2, S. 73" },
     { "id": "muv-glatt-merkmale", "type": "multiple", "question": "Welche Aussagen zur **glatten Muskulatur** stimmen?",
       "options": [
         { "text": "Vom vegetativen Nervensystem innerviert", "correct": true },
         { "text": "Langsame Bewegungen, ermüdet aber nicht rasch", "correct": true },
-        { "text": "Kann ohne hohen Energieaufwand lange unter Spannung bleiben (Tonus)", "correct": true },
-        { "text": "Im kontrahierten Zustand ist der Kern korkenzieherartig verformt", "correct": true },
-        { "text": "Zeigt im H.E.-Präparat eine Querstreifung", "explain": "Ohne Querstreifung, einheitlich rot." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 75, 77" },
+        { "text": "Kann mit wenig Energie lange unter Spannung bleiben", "correct": true },
+        { "text": "Im kontrahierten Zustand korkenzieherartiger Kern", "correct": true },
+        { "text": "Im H.E.-Präparat deutliche Querstreifung", "explain": "Ohne Querstreifung, einheitlich rot." },
+        { "text": "Willkürlich über motorische Endplatten steuerbar" }
+      ],
+      "explanation": "Genauer: Kann ohne hohen Energieaufwand lange unter Spannung bleiben (Tonus).", "source": "VL-Skript ZUG Teil 2, S. 75, 77" },
     { "id": "muv-kaveolen", "type": "single", "question": "Was entspricht in der glatten Muskelzelle funktionell einem einfachen T-System?",
-      "options": [ { "text": "Kaveolen (O-förmige Einsenkungen der Zellmembran mit Ca^2+^-Pumpen)", "correct": true }, { "text": "Dense bodies" }, { "text": "Glanzstreifen" }, { "text": "Costamere" } ], "source": "VL-Skript ZUG Teil 2, S. 74" },
+      "options": [ { "text": "Kaveolen", "correct": true }, { "text": "Dense bodies" }, { "text": "Glanzstreifen" }, { "text": "Costamere" } ],
+      "explanation": "Genauer: Kaveolen (O-förmige Einsenkungen der Zellmembran mit Ca^2+^-Pumpen).", "source": "VL-Skript ZUG Teil 2, S. 74" },
     { "id": "muv-dense-body", "type": "matching", "question": "Ordne die Strukturen der glatten Muskelzelle zu.",
       "pairs": [
         { "left": "Verdichtungszone (dense body)", "right": "Entspricht einer Z-Linie, enthält α-Aktinin" },
@@ -186,10 +200,10 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 77" },
     { "id": "muv-varikositaeten", "type": "single", "question": "Wo setzen vegetative Axone ihren Transmitter an der glatten Muskulatur frei?",
       "options": [
-        { "text": "Weit präterminal in Varikositäten (einige Zehntausend pro Axon)", "correct": true },
-        { "text": "An einer motorischen Endplatte wie beim Skelettmuskel" },
-        { "text": "Nur am Axonende an einer einzigen Zelle" },
-        { "text": "Über Glanzstreifen" }
-      ], "explanation": "Sympathikus über Noradrenalin, Parasympathikus über Acetylcholin. Ein Axon kann viele Zellen innervieren.", "source": "VL-Skript ZUG Teil 2, S. 77" }
+        { "text": "Weit präterminal in Varikositäten", "correct": true },
+        { "text": "An motorischen Endplatten in Synapsenfalten" },
+        { "text": "Am Axonende an einer einzigen Zelle" },
+        { "text": "Am Glanzstreifen zwischen zwei Zellen" }
+      ], "explanation": "Sympathikus über Noradrenalin, Parasympathikus über Acetylcholin. Ein Axon kann viele Zellen innervieren. Genauer: Weit präterminal in Varikositäten (einige Zehntausend pro Axon).", "source": "VL-Skript ZUG Teil 2, S. 77" }
   ]
 }

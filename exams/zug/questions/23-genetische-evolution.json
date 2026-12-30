@@ -4,12 +4,12 @@
   "questions": [
     { "id": "evo-definition", "type": "single", "question": "Was ist **Evolution** populationsgenetisch betrachtet?",
       "options": [
-        { "text": "Die Änderung von Allelfrequenzen im Genpool einer Population über die Zeit", "correct": true },
-        { "text": "Die Veränderung eines Individuums im Laufe seines Lebens" },
-        { "text": "Die gezielte Verbesserung von Arten" },
-        { "text": "Die Zunahme der Chromosomenzahl" }
+        { "text": "Die Änderung von Allelfrequenzen in einer Population", "correct": true },
+        { "text": "Die Anpassung eines Individuums im Laufe des Lebens" },
+        { "text": "Die gezielte Verbesserung einer Art zu höheren Formen" },
+        { "text": "Die Zunahme der Chromosomenzahl in einer Population" }
       ],
-      "explanation": "Allgemein: Änderung erblicher Merkmale über Generationen. Individuen werden selektiert, Populationen evolvieren. Evolution besitzt kein vorgegebenes Ziel." },
+      "explanation": "Allgemein: Änderung erblicher Merkmale über Generationen. Individuen werden selektiert, Populationen evolvieren. Evolution besitzt kein vorgegebenes Ziel. Genauer: Die Änderung von Allelfrequenzen im Genpool einer Population über die Zeit." },
     { "id": "evo-ebenen", "type": "multiple", "question": "Welche Aussagen zur Evolution stimmen laut Vorlesung?",
       "options": [
         { "text": "Individuen werden selektiert, Populationen evolvieren", "correct": true },
@@ -27,11 +27,13 @@
       ] },
     { "id": "evo-spezies", "type": "multiple", "question": "Was sind die Kernmerkmale des **biologischen Artkonzepts**?",
       "options": [
-        { "text": "Individuen einer Art bilden eine natürliche Fortpflanzungsgemeinschaft", "correct": true },
-        { "text": "Reproduktive Isolation: Die Population ist von den Genpools anderer Arten getrennt", "correct": true },
-        { "text": "Der Nachwuchs muss selbst fortpflanzungsfähig (fruchtbar) sein", "correct": true },
-        { "text": "Äußerliche Ähnlichkeit genügt für die Artzugehörigkeit", "explain": "Auch äußerlich ähnliche Arten können reproduktiv isoliert sein." }
-      ] },
+        { "text": "Individuen bilden eine natürliche Fortpflanzungsgemeinschaft", "correct": true },
+        { "text": "Die Population ist von anderen Arten reproduktiv isoliert", "correct": true },
+        { "text": "Der Nachwuchs ist selbst fruchtbar", "correct": true },
+        { "text": "Äußere Ähnlichkeit genügt für die Zugehörigkeit", "explain": "Auch äußerlich ähnliche Arten können reproduktiv isoliert sein." },
+        { "text": "Alle Individuen besitzen ein identisches Genom" }
+      ],
+      "explanation": "Genauer: Reproduktive Isolation: Die Population ist von den Genpools anderer Arten getrennt • Der Nachwuchs muss selbst fortpflanzungsfähig (fruchtbar) sein." },
     { "id": "evo-artkonzepte", "type": "matching", "question": "Ordne die Artkonzepte zu.",
       "pairs": [
         { "left": "Biologisches Artkonzept", "right": "Fortpflanzungsgemeinschaft mit fruchtbaren Nachkommen" },
@@ -41,12 +43,12 @@
       "explanation": "Für ungeschlechtlich fortpflanzende Organismen (Bakterien) und Fossilien braucht es andere Konzepte als das biologische." },
     { "id": "evo-synthese", "type": "single", "question": "Was ist die **synthetische Evolutionstheorie**?",
       "options": [
-        { "text": "Die Verbindung von Darwins natürlicher Selektion mit den mendelschen Vererbungsregeln: Evolution als zeitliche Änderung der Allelhäufigkeiten", "correct": true },
-        { "text": "Die These, dass erworbene Eigenschaften vererbt werden" },
-        { "text": "Die künstliche Erzeugung biologischer Systeme" },
-        { "text": "Eine rein mathematische Theorie ohne biologische Grundlage" }
+        { "text": "Die Verbindung von Darwins Selektion mit Mendels Vererbungsregeln", "correct": true },
+        { "text": "Die Verbindung von Lamarcks Vererbung mit Darwins Selektion" },
+        { "text": "Die künstliche Erzeugung biologischer Systeme durch Selektion" },
+        { "text": "Die mathematische Beschreibung der Vererbung ohne Selektion" }
       ],
-      "explanation": "Entwickelt im 20. Jahrhundert, u. a. von Ernst Mayr und Theodosius Dobzhansky." },
+      "explanation": "Entwickelt im 20. Jahrhundert, u. a. von Ernst Mayr und Theodosius Dobzhansky. Genauer: Die Verbindung von Darwins natürlicher Selektion mit den mendelschen Vererbungsregeln: Evolution als zeitliche Änderung der Allelhäufigkeiten." },
     { "id": "evo-geschichte", "type": "matching", "question": "Ordne die Personen ihrem Beitrag zu.",
       "pairs": [
         { "left": "Charles Darwin", "right": "„The Origin of Species“ 1859: Theorie der natürlichen Selektion" },
@@ -57,9 +59,9 @@
     { "id": "evo-erweitert", "type": "single", "question": "Was berücksichtigt die **erweiterte synthetische Evolutionstheorie** zusätzlich?",
       "options": [
         { "text": "Epigenetische und entwicklungsbiologische Faktoren", "correct": true },
-        { "text": "Nur zufällige Mutationen" },
-        { "text": "Die Vererbung von Verhaltensweisen durch Lernen" },
-        { "text": "Ausschließlich geologische Prozesse" }
+        { "text": "Ausschließlich zufällige Mutationen der DNA" },
+        { "text": "Die Vererbung erlernter Verhaltensweisen über Gene" },
+        { "text": "Geologische und klimatische Prozesse allein" }
       ] },
     { "id": "evo-kraefte", "type": "matching", "question": "Ordne die vier Kräfte der Evolution ihrer Wirkung zu.",
       "pairs": [
@@ -77,20 +79,24 @@
       ] },
     { "id": "evo-variation", "type": "multiple", "question": "Woher kommt **genetische Variation**?",
       "options": [
-        { "text": "Mutation erzeugt neue DNA-Sequenzvarianten", "correct": true },
-        { "text": "Rekombination kombiniert vorhandene Allele neu", "correct": true },
-        { "text": "Segregation verteilt die Chromosomen bei der Meiose", "correct": true },
-        { "text": "Nur Keimbahnvarianten können an Nachkommen gelangen", "correct": true },
-        { "text": "Gezieltes Training der Eltern", "explain": "Erworbene Eigenschaften werden nicht genetisch vererbt (Lamarck widerlegt)." }
-      ] },
+        { "text": "Mutation erzeugt neue Sequenzvarianten", "correct": true },
+        { "text": "Rekombination kombiniert Allele neu", "correct": true },
+        { "text": "Segregation verteilt Chromosomen in der Meiose", "correct": true },
+        { "text": "Nur Keimbahnvarianten erreichen die Nachkommen", "correct": true },
+        { "text": "Training der Eltern erzeugt neue Allele", "explain": "Erworbene Eigenschaften werden nicht genetisch vererbt (Lamarck widerlegt)." },
+        { "text": "Mitose kombiniert Allele beider Eltern neu" }
+      ],
+      "explanation": "Genauer: Nur Keimbahnvarianten können an Nachkommen gelangen." },
     { "id": "evo-mutation-kontext", "type": "multiple", "question": "Welche Aussagen zur **Wirkung von Mutationen** stimmen?",
       "options": [
-        { "text": "Varianten können neutral, nachteilig oder vorteilhaft sein", "correct": true },
-        { "text": "Effekte betreffen die Proteinsequenz oder die Genregulation", "correct": true },
-        { "text": "Die Fitnesswirkung hängt auch von der Umwelt ab", "correct": true },
-        { "text": "„Genetisch verändert“ bedeutet nicht automatisch „krank“", "correct": true },
-        { "text": "Jede Mutation ist schädlich", "explain": "Viele Varianten sind neutral oder sogar vorteilhaft." }
-      ] },
+        { "text": "Sie können neutral, nachteilig oder vorteilhaft sein", "correct": true },
+        { "text": "Sie betreffen Proteinsequenz oder Genregulation", "correct": true },
+        { "text": "Ihre Wirkung auf die Fitness hängt von der Umwelt ab", "correct": true },
+        { "text": "Sie bedeuten nicht automatisch eine Krankheit", "correct": true },
+        { "text": "Sie sind für den Träger in jedem Fall schädlich", "explain": "Viele Varianten sind neutral oder sogar vorteilhaft." },
+        { "text": "Sie entstehen gezielt, wenn die Umwelt sie erfordert" }
+      ],
+      "explanation": "Genauer: „Genetisch verändert“ bedeutet nicht automatisch „krank“." },
     { "id": "evo-mendel1", "type": "matching", "question": "1. Mendelsche Regel (Uniformitätsregel): Ordne den Erbgang dem F~1~-Phänotyp zu.",
       "pairs": [
         { "left": "Dominant-rezessiv", "right": "F~1~ hat denselben Phänotyp wie ein Elternteil (rote × weiße Erbsen → rot)" },
@@ -99,49 +105,53 @@
       ] },
     { "id": "evo-mendel2", "type": "single", "question": "2. Mendelsche Regel (Spaltungsregel): Wie spaltet die F~2~-Generation beim **dominant-rezessiven** Erbgang auf?",
       "options": [
-        { "text": "3:1 – ein Viertel reinerbig rezessiv, drei Viertel mit dominanter Ausprägung (davon 1/4 reinerbig, 2/4 mischerbig)", "correct": true },
-        { "text": "1:1 – die Hälfte rezessiv" },
-        { "text": "Alle Nachkommen zeigen das dominante Merkmal" },
-        { "text": "1:2:1 im Phänotyp" }
+        { "text": "3:1 – drei Viertel dominant, ein Viertel rezessiv", "correct": true },
+        { "text": "1:1 – eine Hälfte dominant, eine Hälfte rezessiv" },
+        { "text": "4:0 – alle Nachkommen zeigen das dominante Merkmal" },
+        { "text": "1:2:1 – die Hälfte zeigt eine Mischform der Merkmale" }
       ],
-      "explanation": "Beim intermediären Erbgang spaltet die F~2~ phänotypisch 1:2:1 (z. B. rot : rosa : weiß)." },
+      "explanation": "Beim intermediären Erbgang spaltet die F~2~ phänotypisch 1:2:1 (z. B. rot : rosa : weiß). Genauer: 3:1 – ein Viertel reinerbig rezessiv, drei Viertel mit dominanter Ausprägung (davon 1/4 reinerbig, 2/4 mischerbig)." },
     { "id": "evo-mendel3", "type": "single", "question": "Was besagt die 3. Mendelsche Regel (**Unabhängigkeitsregel**)?",
       "options": [
-        { "text": "Merkmale auf unterschiedlichen Chromosomen werden unabhängig voneinander vererbt, sodass neue Kombinationen entstehen können", "correct": true },
-        { "text": "Alle Merkmale werden immer gemeinsam vererbt" },
-        { "text": "Die F~1~-Generation ist uniform" },
-        { "text": "Rezessive Merkmale verschwinden endgültig" }
-      ] },
+        { "text": "Merkmale auf verschiedenen Chromosomen werden unabhängig vererbt", "correct": true },
+        { "text": "Merkmale auf verschiedenen Chromosomen werden gemeinsam vererbt" },
+        { "text": "Kreuzung zweier reinerbiger Eltern ergibt eine uniforme F~1~-Generation" },
+        { "text": "Kreuzung der F~1~-Generation lässt rezessive Merkmale verschwinden" }
+      ],
+      "explanation": "Genauer: Merkmale auf unterschiedlichen Chromosomen werden unabhängig voneinander vererbt, sodass neue Kombinationen entstehen können." },
     { "id": "evo-radiation", "type": "single", "question": "Was ist eine **adaptive Radiation**?",
       "options": [
-        { "text": "Die Entwicklung einer Vielzahl spezialisierter Arten aus einer einzelnen, wenig spezialisierten Vorfahrenart", "correct": true },
-        { "text": "Die Anpassung an radioaktive Strahlung" },
-        { "text": "Die Rückkreuzung von Hybriden" },
-        { "text": "Das Aussterben spezialisierter Arten" }
+        { "text": "Die Entstehung vieler spezialisierter Arten aus einer Vorfahrenart", "correct": true },
+        { "text": "Die Anpassung vieler Arten an eine erhöhte radioaktive Strahlung" },
+        { "text": "Die Rückkreuzung vieler Hybriden mit einer ihrer Elternarten" },
+        { "text": "Das Aussterben vieler spezialisierter Arten in kurzer Zeit" }
       ],
-      "explanation": "Oft bei neuen oder veränderten Lebensräumen; bekanntestes Beispiel sind die Darwinfinken (unterschiedliche Schnabelformen und Nahrungsnischen)." },
+      "explanation": "Oft bei neuen oder veränderten Lebensräumen; bekanntestes Beispiel sind die Darwinfinken (unterschiedliche Schnabelformen und Nahrungsnischen). Genauer: Die Entwicklung einer Vielzahl spezialisierter Arten aus einer einzelnen, wenig spezialisierten Vorfahrenart." },
     { "id": "evo-population", "type": "single", "question": "Was ist eine **Population** im Sinne der Populationsgenetik?",
       "options": [
-        { "text": "Die Gesamtheit aller Individuen einer Art in einem bestimmten Raum, die über Generationen genetisch verbunden sind und einen gemeinsamen Genpool teilen", "correct": true },
-        { "text": "Alle Lebewesen eines Ökosystems" },
-        { "text": "Alle Arten einer Gattung" },
-        { "text": "Eine einzelne Familie" }
-      ] },
+        { "text": "Alle Individuen einer Art in einem Raum, die einen Genpool teilen", "correct": true },
+        { "text": "Alle Lebewesen verschiedener Arten, die ein Ökosystem teilen" },
+        { "text": "Alle Arten einer Gattung, die einen gemeinsamen Vorfahren teilen" },
+        { "text": "Alle Individuen einer Familie, die dieselben Großeltern teilen" }
+      ],
+      "explanation": "Genauer: Die Gesamtheit aller Individuen einer Art in einem bestimmten Raum, die über Generationen genetisch verbunden sind und einen gemeinsamen Genpool teilen." },
     { "id": "evo-genpool", "type": "multiple", "question": "Welche Aussagen zum **Genpool** stimmen?",
       "options": [
-        { "text": "Gesamtheit aller Gene und ihrer Varianten (Allele) in einer Population", "correct": true },
-        { "text": "Ein großer, polymorpher Genpool erhöht die Anpassungsfähigkeit", "correct": true },
-        { "text": "Monomorphe Populationen (nur ein Allel pro Gen) sind anfälliger für Inzuchtdepression", "correct": true },
-        { "text": "Mutationen vergrößern den Genpool, Selektion und Gendrift verkleinern ihn", "correct": true },
+        { "text": "Er umfasst alle Gene und Allele einer Population", "correct": true },
+        { "text": "Ein großer Genpool erhöht die Anpassungsfähigkeit", "correct": true },
+        { "text": "Monomorphe Populationen sind anfälliger für Inzuchtdepression", "correct": true },
+        { "text": "Mutationen vergrößern ihn, Selektion und Gendrift verkleinern ihn", "correct": true },
         { "text": "Im Hardy-Weinberg-Gleichgewicht bleibt er konstant", "correct": true },
-        { "text": "Der Genpool eines Individuums ändert sich durch Training", "explain": "Der Genpool ist eine Eigenschaft der Population, nicht des Individuums." }
-      ] },
+        { "text": "Er ändert sich bei einem Individuum durch Training", "explain": "Der Genpool ist eine Eigenschaft der Population, nicht des Individuums." },
+        { "text": "Er umfasst nur die Gene, die bei allen identisch sind" }
+      ],
+      "explanation": "Genauer: Gesamtheit aller Gene und ihrer Varianten (Allele) in einer Population • Monomorphe Populationen (nur ein Allel pro Gen) sind anfälliger für Inzuchtdepression." },
     { "id": "evo-hwg-formel", "type": "single", "question": "Wie lauten die Formeln des **Hardy-Weinberg-Gleichgewichts** für zwei Allele A und a mit den Frequenzen p und q?",
       "options": [
         { "text": "p + q = 1 und p^2^ + 2pq + q^2^ = 1", "correct": true },
-        { "text": "p − q = 1 und p^2^ − q^2^ = 1" },
-        { "text": "p × q = 1" },
-        { "text": "p + q = 2pq" }
+        { "text": "p − q = 1 und p^2^ − 2pq + q^2^ = 1" },
+        { "text": "p × q = 1 und p^2^ + pq + q^2^ = 1" },
+        { "text": "p + q = 2 und p^2^ + 2pq + q^2^ = 2" }
       ],
       "explanation": "p^2^ (AA), 2pq (Aa) und q^2^ (aa) sind die erwarteten Genotypfrequenzen." },
     { "id": "evo-hwg-voraussetzungen", "type": "multiple", "question": "Welche **Voraussetzungen** gelten für das Hardy-Weinberg-Gleichgewicht?",
@@ -150,8 +160,9 @@
         { "text": "Keine Mutation", "correct": true },
         { "text": "Keine Migration", "correct": true },
         { "text": "Sehr große Population", "correct": true },
-        { "text": "Zufallspaarung (Panmixie)", "correct": true },
-        { "text": "Kleine, isolierte Population", "explain": "In kleinen Populationen wirkt die Gendrift stark – das Gleichgewicht gilt dort nicht." }
+        { "text": "Zufallspaarung", "correct": true },
+        { "text": "Kleine Population", "explain": "In kleinen Populationen wirkt die Gendrift stark – das Gleichgewicht gilt dort nicht." },
+        { "text": "Starke Gendrift" }
       ] },
     { "id": "evo-hwg-rechnung", "type": "single", "question": "Eine autosomal-rezessive Erkrankung hat eine Häufigkeit von q^2^ = 1/10.000. Wie hoch ist ungefähr die **Trägerhäufigkeit** (2pq)?",
       "options": [
@@ -171,58 +182,66 @@
     { "id": "evo-resistenz", "type": "multiple", "question": "Warum ist die **Antibiotikaresistenz** ein Beispiel für Evolution?",
       "options": [
         { "text": "Bakterienpopulationen enthalten genetische Variation", "correct": true },
-        { "text": "Antibiotika begünstigen resistente gegenüber empfindlichen Zellen (Selektionsdruck)", "correct": true },
+        { "text": "Antibiotika begünstigen resistente Zellen", "correct": true },
         { "text": "Mutation und horizontaler Gentransfer liefern Resistenzfaktoren", "correct": true },
-        { "text": "Nicht der Mensch, sondern die Erregerpopulation wird resistent", "correct": true },
-        { "text": "Die Bakterien mutieren gezielt, weil sie das Antibiotikum wahrnehmen", "explain": "Mutationen entstehen spontan und ungerichtet – das zeigt das Luria-Delbrück-Experiment." }
-      ] },
+        { "text": "Die Erregerpopulation wird resistent, nicht der Mensch", "correct": true },
+        { "text": "Die Bakterien mutieren gezielt, sobald sie das Antibiotikum wahrnehmen", "explain": "Mutationen entstehen spontan und ungerichtet – das zeigt das Luria-Delbrück-Experiment." },
+        { "text": "Jedes einzelne Bakterium passt sich im Laufe seines Lebens an" }
+      ],
+      "explanation": "Genauer: Antibiotika begünstigen resistente gegenüber empfindlichen Zellen (Selektionsdruck)." },
     { "id": "evo-hwg-resistenz", "type": "single", "question": "Wie erklärt das **Hardy-Weinberg-Gesetz** die Antibiotikaresistenzentwicklung?",
       "options": [
-        { "text": "Als Abweichung vom Gleichgewicht durch Selektion: Unter Antibiotikaeinsatz sterben die sensiblen Genotypen (q^2^), resistente überleben und q steigt rapide", "correct": true },
-        { "text": "Das Gleichgewicht bleibt unter Antibiotika bestehen" },
-        { "text": "Antibiotika erhöhen die Mutationsrate direkt" },
-        { "text": "Resistenz entsteht nur durch Migration" }
-      ] },
+        { "text": "Als Abweichung vom Gleichgewicht durch Selektion resistenter Genotypen", "correct": true },
+        { "text": "Als Bestätigung des Gleichgewichts mit konstanten Allelfrequenzen" },
+        { "text": "Als Abweichung vom Gleichgewicht durch gezielt ausgelöste Mutationen" },
+        { "text": "Als Abweichung vom Gleichgewicht allein durch Zuwanderung von außen" }
+      ],
+      "explanation": "Genauer: Als Abweichung vom Gleichgewicht durch Selektion: Unter Antibiotikaeinsatz sterben die sensiblen Genotypen (q^2^), resistente überleben und q steigt rapide." },
     { "id": "evo-luria", "type": "single", "question": "Was bewies das **Luria-Delbrück-Experiment** (Fluktuationstest, 1943)?",
       "image": "images/evo-luria-delbrueck.jpg",
       "options": [
-        { "text": "Mutationen in Bakterien entstehen spontan und zufällig, unabhängig vom Selektionsdruck", "correct": true },
-        { "text": "Mutationen entstehen als gerichtete Reaktion auf die Umwelt" },
-        { "text": "Bakterien können keine Resistenzen entwickeln" },
-        { "text": "Phagen verursachen Mutationen" }
+        { "text": "Mutationen entstehen zufällig und unabhängig vom Selektionsdruck", "correct": true },
+        { "text": "Mutationen entstehen als gerichtete Reaktion auf den Selektionsdruck" },
+        { "text": "Mutationen führen bei Bakterien niemals zu einer Resistenz" },
+        { "text": "Mutationen entstehen erst durch die Infektion mit Phagen" }
       ],
       "explanation": "Mutationen entstehen zu verschiedenen Zeiten in einer Bakterienkultur, zufällig und ungerichtet (siehe Abbildung: je früher die Mutation, desto mehr mutierte Nachkommen). Die Hypothese adaptiver Mutationen wurde widerlegt." },
     { "id": "evo-luria-aufbau", "type": "multiple", "question": "Wie war das **Luria-Delbrück-Experiment** aufgebaut und was war das Ergebnis?",
       "options": [
-        { "text": "Parallele Kulturen von E. coli wachsen getrennt, dann Exposition mit Phagen T1 und Zählung resistenter Kolonien", "correct": true },
-        { "text": "Die parallelen Kulturen zeigen eine hohe Varianz der Resistentenzahl („Jackpots“)", "correct": true },
-        { "text": "Hohe Fluktuation (Varianz ≫ Mittelwert) passt zu spontanen Mutationen, eine Poisson-Verteilung (adaptive Mutation) wurde ausgeschlossen", "correct": true },
-        { "text": "Frühe Mutationen ergeben viele resistente Nachkommen, späte wenige", "correct": true },
-        { "text": "Alle Kulturen enthielten gleich viele resistente Kolonien", "explain": "Gerade die großen Unterschiede zwischen den Kulturen waren der Beweis für spontane Mutationen." }
-      ] },
+        { "text": "Getrennte E.-coli-Kulturen werden mit Phagen T1 konfrontiert", "correct": true },
+        { "text": "Die Zahl der Resistenten schwankt stark zwischen den Kulturen", "correct": true },
+        { "text": "Die hohe Varianz passt zu spontanen Mutationen", "correct": true },
+        { "text": "Frühe Mutationen ergeben viele resistente Nachkommen", "correct": true },
+        { "text": "Alle Kulturen enthalten gleich viele resistente Kolonien", "explain": "Gerade die großen Unterschiede zwischen den Kulturen waren der Beweis für spontane Mutationen." },
+        { "text": "Die Zahl der Resistenten folgt genau einer Poisson-Verteilung" }
+      ],
+      "explanation": "Genauer: Parallele Kulturen von E. coli wachsen getrennt, dann Exposition mit Phagen T1 und Zählung resistenter Kolonien • Die parallelen Kulturen zeigen eine hohe Varianz der Resistentenzahl („Jackpots“) • Hohe Fluktuation (Varianz ≫ Mittelwert) passt zu spontanen Mutationen, eine Poisson-Verteilung (adaptive Mutation) wurde ausgeschlossen • Frühe Mutationen ergeben viele resistente Nachkommen, späte wenige." },
     { "id": "evo-ames", "type": "multiple", "question": "Wie funktioniert der **Ames-Test**?",
       "options": [
-        { "text": "Bakterieller Rückmutationstest zur Detektion chemischer Mutagene", "correct": true },
-        { "text": "Auxotrophe Salmonella-typhimurium-Mutanten (his^−^) werden auf histidinfreiem Medium gezüchtet", "correct": true },
-        { "text": "Rückmutationen zu prototrophen Revertanten (Koloniebildung) deuten auf mutagenes Potenzial hin", "correct": true },
-        { "text": "Der S9-Mix (Leberextrakt) bildet den Stoffwechsel nach und aktiviert Pro-Mutagene", "correct": true },
-        { "text": "Gemessen wird das Wachstum menschlicher Zellen", "explain": "Der Test arbeitet mit Bakterien, korreliert aber mit Karzinogenität." }
+        { "text": "Er ist ein bakterieller Rückmutationstest auf Mutagene", "correct": true },
+        { "text": "Salmonellen ohne Histidinsynthese wachsen auf histidinfreiem Medium", "correct": true },
+        { "text": "Viele Revertanten deuten auf mutagenes Potenzial hin", "correct": true },
+        { "text": "Der S9-Mix aktiviert Pro-Mutagene", "correct": true },
+        { "text": "Er misst das Wachstum menschlicher Tumorzellen in Kultur", "explain": "Der Test arbeitet mit Bakterien, korreliert aber mit Karzinogenität." },
+        { "text": "Viele Kolonien beweisen, dass eine Substanz harmlos ist" }
       ],
-      "explanation": "Erhöhte Koloniezahl im Vergleich zur Kontrolle = mutagene Eigenschaften. International anerkanntes, kosteneffizientes Screening (OECD-Standard, z. B. ECHA/REACH)." },
+      "explanation": "Erhöhte Koloniezahl im Vergleich zur Kontrolle = mutagene Eigenschaften. International anerkanntes, kosteneffizientes Screening (OECD-Standard, z. B. ECHA/REACH). Genauer: Bakterieller Rückmutationstest zur Detektion chemischer Mutagene • Auxotrophe Salmonella-typhimurium-Mutanten (his^−^) werden auf histidinfreiem Medium gezüchtet • Rückmutationen zu prototrophen Revertanten (Koloniebildung) deuten auf mutagenes Potenzial hin • Der S9-Mix (Leberextrakt) bildet den Stoffwechsel nach und aktiviert Pro-Mutagene." },
     { "id": "evo-ames-s9", "type": "single", "question": "Wozu dient der **S9-Mix** (Rattenleberextrakt) im Ames-Test?",
       "options": [
-        { "text": "Er simuliert den Metabolismus und aktiviert Pro-Mutagene, die erst durch den Stoffwechsel mutagen werden", "correct": true },
-        { "text": "Er tötet nicht-resistente Bakterien ab" },
-        { "text": "Er liefert das fehlende Histidin" },
-        { "text": "Er färbt die Kolonien an" }
-      ] },
+        { "text": "Er simuliert den Metabolismus und aktiviert Pro-Mutagene", "correct": true },
+        { "text": "Er enthält Antibiotika und tötet empfindliche Bakterien ab" },
+        { "text": "Er liefert Histidin und ermöglicht allen Zellen das Wachstum" },
+        { "text": "Er enthält Farbstoffe und macht die Kolonien sichtbar" }
+      ],
+      "explanation": "Genauer: Er simuliert den Metabolismus und aktiviert Pro-Mutagene, die erst durch den Stoffwechsel mutagen werden." },
     { "id": "evo-ames-staemme", "type": "single", "question": "Welche Defekte haben die Ames-Teststämme zusätzlich, um die Sensitivität zu erhöhen?",
       "options": [
-        { "text": "uvrB (keine DNA-Reparatur) und rfa (durchlässige Zellwand)", "correct": true },
-        { "text": "lacZ-Deletion und Ampicillinresistenz" },
-        { "text": "Fehlende Ribosomen" },
-        { "text": "Defekte ATP-Synthase" }
-      ] },
+        { "text": "uvrB und rfa", "correct": true },
+        { "text": "lacZ und ampR" },
+        { "text": "recA und ompF" },
+        { "text": "atpA und gyrA" }
+      ],
+      "explanation": "Genauer: uvrB (keine DNA-Reparatur) und rfa (durchlässige Zellwand)." },
     { "id": "evo-monogen", "type": "matching", "question": "Ordne das Gen der monogenen Erkrankung bzw. dem Merkmal zu.",
       "pairs": [
         { "left": "CFTR", "right": "Mukoviszidose (zystische Fibrose)" },
@@ -234,20 +253,22 @@
       "explanation": "Monogen: ein einziges Gen ist maßgeblich für ein klar abgrenzbares Merkmal oder eine Erkrankung verantwortlich, typisch mit mendelscher Vererbung." },
     { "id": "evo-polygen", "type": "single", "question": "Welche Merkmale sind typischerweise **polygen** (viele Gene plus Umweltfaktoren)?",
       "options": [
-        { "text": "Körpergröße, Bluthochdruck, Diabetes Typ 2", "correct": true },
+        { "text": "Körpergröße und Bluthochdruck", "correct": true },
         { "text": "Mukoviszidose und Chorea Huntington" },
-        { "text": "Die AB0-Blutgruppen" },
-        { "text": "Hämophilie A" }
-      ] },
+        { "text": "Blutgruppen und Rhesusfaktor" },
+        { "text": "Hämophilie A und Sichelzellanämie" }
+      ],
+      "explanation": "Genauer: Körpergröße, Bluthochdruck, Diabetes Typ 2." },
     { "id": "evo-omim", "type": "multiple", "question": "Welche Aussagen zu **OMIM** (Online Mendelian Inheritance in Man) stimmen?",
       "options": [
-        { "text": "Frei zugängliche Online-Datenbank zu menschlichen Genen und genetischen Störungen", "correct": true },
-        { "text": "Wird täglich aktualisiert", "correct": true },
-        { "text": "Enthält Informationen zu mehr als 20.000 genetischen Erkrankungen (Erbgänge, Symptome, Molekulargenetik, Literatur)", "correct": true },
-        { "text": "Stellt den Zusammenhang zwischen Genotyp und Phänotyp her", "correct": true },
-        { "text": "Ist nur für zahlende Kliniken zugänglich", "explain": "OMIM ist frei verfügbar für Forschung, Ausbildung und klinische Praxis." }
+        { "text": "Es ist eine frei zugängliche Datenbank zu menschlichen Genen", "correct": true },
+        { "text": "Es wird täglich aktualisiert", "correct": true },
+        { "text": "Es enthält mehr als 20.000 genetische Erkrankungen", "correct": true },
+        { "text": "Es verknüpft Genotyp und Phänotyp", "correct": true },
+        { "text": "Es ist nur für zahlende Kliniken und Labore zugänglich", "explain": "OMIM ist frei verfügbar für Forschung, Ausbildung und klinische Praxis." },
+        { "text": "Es sammelt vor allem Genome von Bakterien und Viren" }
       ],
-      "explanation": "Ergänzende Datenbanken für mendelianisch vererbte Erkrankungen: Orphanet und GeneReviews." },
+      "explanation": "Ergänzende Datenbanken für mendelianisch vererbte Erkrankungen: Orphanet und GeneReviews. Genauer: Enthält Informationen zu mehr als 20.000 genetischen Erkrankungen (Erbgänge, Symptome, Molekulargenetik, Literatur) • Stellt den Zusammenhang zwischen Genotyp und Phänotyp her." },
     { "id": "evo-tumor", "type": "multiple", "question": "Warum sind **Tumoren** „Evolution im Körper“?",
       "options": [
         { "text": "Somatische Varianten erzeugen unterschiedliche Zellklone", "correct": true },

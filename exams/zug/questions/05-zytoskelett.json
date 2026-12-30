@@ -17,15 +17,17 @@
         { "text": "Es kommt ausschließlich in tierischen Zellen vor.", "explain": "Es ist in allen eukaryotischen Zellen vorhanden und kann auch in Prokaryoten vorkommen." } ],
       "explanation": "Was bei tierischen Zellen das Zytoskelett leistet, übernimmt bei Pflanzenzellen (zusätzlich) die Zellwand.", "source": "VL-Skript ZUG Teil 1, S. 52" },
     { "id": "zs-mtoc", "type": "single", "question": "Woraus wachsen Mikrotubuli heraus, im Gegensatz zu Intermediärfilamenten?",
-      "options": [ { "text": "Aus einem organisierenden Zentrum (MTOC), z. B. Zentrosom, Spindelpol oder Basalkörper", "correct": true },
-        { "text": "Aus der Kernlamina" }, { "text": "Aus Desmosomen" } ],
+      "options": [ { "text": "Aus einem organisierenden Zentrum wie dem Zentrosom", "correct": true },
+        { "text": "Aus der Kernlamina an der Innenseite der Kernhülle" }, { "text": "Aus den Plaques der Desmosomen am Zellkontakt" },
+        { "text": "Aus dem Zellkortex unter der Plasmamembran" } ],
       "explanation": "Interphase: Zentrosom. Teilungsphase: Spindelpol. Bewimperte Zelle: Basalkörper (Centriol), aus dem das ca. 200 nm dicke Axonema der Zilie wächst.", "source": "VL-Skript ZUG Teil 1, S. 54" },
     { "id": "zs-klinik", "type": "matching", "question": "Ordne die Mutation der Erkrankung zu.",
       "pairs": [ { "left": "Zytokeratin-Gene", "right": "Epidermolysis bullosa simplex" }, { "left": "Kollagen Typ VII", "right": "Epidermolysis bullosa dystrophica" }, { "left": "Neurofilament-Gene", "right": "Amyotrophe Lateralsklerose" } ],
       "explanation": "Klinikbeispiele des Skripts zu Intermediärfilamenten und ihrer Verankerung.", "source": "VL-Skript ZUG Teil 1, S. 53" },
     { "id": "zs-hilfsproteine", "type": "multiple", "question": "Welche der folgenden nennt das Skript als zytoskelett-assoziierte Hilfsproteine?",
       "options": [ { "text": "Dynein und Kinesin", "correct": true }, { "text": "Tropomyosin und Troponin", "correct": true }, { "text": "Spektrin und Ankyrin", "correct": true },
-        { "text": "Hämoglobin", "explain": "Hämoglobin ist ein Sauerstofftransportprotein." } ],
+        { "text": "Hämoglobin und Myoglobin", "explain": "Hämoglobin ist ein Sauerstofftransportprotein." },
+        { "text": "Albumin und Globulin" } ],
       "explanation": "Weitere genannte Hilfsproteine: Nexin, Plektin, Gelsolin, Formin.", "source": "VL-Skript ZUG Teil 1, S. 52" }
   ]
 }

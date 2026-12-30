@@ -4,10 +4,10 @@
   "questions": [
     { "id": "epv-definition", "type": "single", "question": "Wie definiert das Skript **Epithelgewebe**?",
       "options": [
-        { "text": "Grenzgewebe, das die inneren und äußeren Körperoberflächen gegen die Umgebung abgrenzt", "correct": true },
-        { "text": "Füllgewebe, das Organe zusammenhält und das Stroma bildet", "explain": "Das ist Bindegewebe (Stroma)." },
-        { "text": "Gewebe, das ausschließlich die äußere Körperoberfläche (Haut) bedeckt", "explain": "Auch Organe und Höhlungen, z. B. Schilddrüsenfollikel, werden von Epithel ausgekleidet." },
-        { "text": "Gefäßreiches Gewebe, das der Ernährung anderer Gewebe dient" }
+        { "text": "Grenzgewebe, das innere und äußere Oberflächen gegen die Umgebung abgrenzt", "correct": true },
+        { "text": "Füllgewebe, das Organe zusammenhält und deren Stroma bildet", "explain": "Das ist Bindegewebe (Stroma)." },
+        { "text": "Deckgewebe, das ausschließlich die äußere Körperoberfläche bedeckt", "explain": "Auch Organe und Höhlungen, z. B. Schilddrüsenfollikel, werden von Epithel ausgekleidet." },
+        { "text": "Nährgewebe, das mit vielen Gefäßen die Versorgung anderer Gewebe sichert" }
       ], "explanation": "Kleinste Baueinheit ist die Epithelzelle (mit organtypischen Spezialisierungen).", "source": "VL-Skript ZUG Teil 1, S. 81" },
     { "id": "epv-drei-typen", "type": "matching", "question": "Ordne die drei Epitheltypen ihrer Beschreibung zu.",
       "pairs": [
@@ -27,8 +27,8 @@
         { "text": "Geschmackszellen", "correct": true },
         { "text": "Geruchszellen", "correct": true },
         { "text": "Mechanorezeptoren der Haut", "correct": true },
-        { "text": "Becherzellen", "explain": "Becherzellen sind intraepitheliale Drüsenzellen." },
-        { "text": "Mesothelzellen" }
+        { "text": "Becherzellen des Darms", "explain": "Becherzellen sind intraepitheliale Drüsenzellen." },
+        { "text": "Mesothelzellen der Pleura" }
       ], "source": "VL-Skript ZUG Teil 1, S. 82" },
     { "id": "epv-bauplan", "type": "multiple", "question": "Welche Grundprinzipien gelten laut Skript in aller Regel für den **Bauplan** von Epithelien?",
       "options": [
@@ -51,15 +51,16 @@
       "options": [
         { "text": "Sie ist eine wesentliche Aufgabe aller Oberflächenepithelien", "correct": true },
         { "text": "Sie schützt vor Wasserverlust durch Verdunstung", "correct": true },
-        { "text": "Epithelien bauen Gewebeschranken auf, z. B. die Blut-Liquor-Schranke des äußeren Liquorraums", "correct": true },
-        { "text": "Sie betrifft nur Drüsenepithelien" }
+        { "text": "Epithelien bauen Gewebeschranken wie die Blut-Liquor-Schranke auf", "correct": true },
+        { "text": "Sie betrifft nur Drüsenepithelien, nicht Oberflächenepithelien" },
+        { "text": "Sie beruht auf der Zahl der Gap junctions zwischen den Zellen" }
       ], "source": "VL-Skript ZUG Teil 1, S. 83" },
     { "id": "epv-transport-wege", "type": "multiple", "question": "Auf welchen Wegen können Epithelien laut Skript **transportieren**?",
       "options": [
-        { "text": "Durch die Zelle (transzellulär)", "correct": true },
-        { "text": "Zwischen den Zellen (parazellulär)", "correct": true },
-        { "text": "Entlang der Oberfläche, z. B. durch Flimmerepithel", "correct": true },
-        { "text": "Über eigene Blutgefäße im Epithel" }
+        { "text": "Durch die Zelle", "correct": true },
+        { "text": "Zwischen den Zellen", "correct": true },
+        { "text": "Entlang der Oberfläche", "correct": true },
+        { "text": "Über Blutgefäße im Epithel" }
       ], "source": "VL-Skript ZUG Teil 1, S. 83" },
     { "id": "epv-apikal-follikel", "type": "single", "question": "Welche Seite einer Thyreozyte im Schilddrüsenfollikel ist der **apikale Pol**?",
       "options": [
@@ -105,12 +106,13 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 84" },
     { "id": "epv-fibroreticularis", "type": "multiple", "question": "Welche Aussagen zur **Lamina fibroreticularis** treffen zu?",
       "options": [
-        { "text": "Sie gehört bereits zum darunterliegenden Bindegewebe", "correct": true },
-        { "text": "Sie enthält verschiedene Kollagene (z. B. Typ III, VII) und Fibrillin", "correct": true },
-        { "text": "Sie ist wichtig für die mechanische Verbindung zwischen Bindegewebe und Epithel", "correct": true },
+        { "text": "Sie gehört bereits zum Bindegewebe", "correct": true },
+        { "text": "Sie enthält Kollagene wie Typ III und VII", "correct": true },
+        { "text": "Sie verbindet Bindegewebe und Epithel mechanisch", "correct": true },
         { "text": "Sie wird vom Epithel selbst gebildet", "explain": "Vom Epithel selbst gebildet wird die Basallamina." },
         { "text": "Sie ist nur elektronenmikroskopisch sichtbar", "explain": "Das gilt für die Basallamina. Basallamina + Lamina fibroreticularis = lichtmikroskopisch sichtbare Basalmembran." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 84" },
+      ],
+      "explanation": "Genauer: Sie enthält verschiedene Kollagene (z. B. Typ III, VII) und Fibrillin.", "source": "VL-Skript ZUG Teil 1, S. 84" },
     { "id": "epv-basallamina-bildung", "type": "single", "question": "Wer bildet die **Basallamina**?",
       "options": [
         { "text": "Das Epithelgewebe selbst", "correct": true },
@@ -120,11 +122,12 @@
       ], "explanation": "Sie ist ca. 50–150 nm dick und nur im Elektronenmikroskop erkennbar.", "source": "VL-Skript ZUG Teil 1, S. 84" },
     { "id": "epv-kinozilien-masse", "type": "single", "question": "Welche Maße haben **Kinozilien** laut Skript?",
       "options": [
-        { "text": "5 µm lang, 0,25 µm dick (Spermium: 50 µm)", "correct": true },
+        { "text": "5 µm lang, 0,25 µm dick", "correct": true },
         { "text": "1–2 µm lang, 0,08 µm dick", "explain": "Das sind Mikrovilli." },
-        { "text": "10 µm lang, passiv beweglich", "explain": "Das sind Stereozilien der Samenwege." },
-        { "text": "50–100 nm", "explain": "Das sind Caveolae." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 87" },
+        { "text": "10 µm lang, 0,08 µm dick", "explain": "So lang sind die Stereozilien der Samenwege." },
+        { "text": "20 µm lang, 1 µm dick", "explain": "So groß ist keine Kinozilie. Nur die Geißel des Spermiums ist mit 50 µm deutlich länger." }
+      ],
+      "explanation": "Genauer: 5 µm lang, 0,25 µm dick (Spermium: 50 µm).", "source": "VL-Skript ZUG Teil 1, S. 87" },
     { "id": "epv-kinozilien-vorkommen", "type": "multiple", "question": "Wo kommen **Kinozilien** vor?",
       "options": [
         { "text": "Flimmerepithel der Atemwege", "correct": true },
@@ -145,11 +148,12 @@
     { "id": "epv-stereozilien", "type": "multiple", "question": "Welche Aussagen zu **Stereozilien** treffen zu?",
       "options": [
         { "text": "Sie bestehen aus Aktinfilamentbündeln", "correct": true },
-        { "text": "Sie kommen im Ductus deferens, Ductus epididymidis und auf Haarzellen im Innenohr vor", "correct": true },
-        { "text": "In den Samenwegen sind sie ca. 10 µm lang und passiv beweglich", "correct": true },
+        { "text": "Sie kommen im Ductus deferens und Innenohr vor", "correct": true },
+        { "text": "In den Samenwegen sind sie passiv beweglich", "correct": true },
         { "text": "Im Innenohr sind sie steif, 4–8 µm lang", "correct": true },
-        { "text": "Sie enthalten Mikrotubuli im 9×2+2-Muster", "explain": "Das ist das Axonem der Kinozilien." }
-      ], "explanation": "Funktion in den Samenwegen unbekannt, vermutlich Resorption und Sekretion. Im Innenohr: Sinneszellen.", "source": "VL-Skript ZUG Teil 1, S. 87" },
+        { "text": "Sie enthalten Mikrotubuli im 9×2+2-Muster", "explain": "Das ist das Axonem der Kinozilien." },
+        { "text": "Sie bewegen Schleim durch aktiven Schlag" }
+      ], "explanation": "Funktion in den Samenwegen unbekannt, vermutlich Resorption und Sekretion. Im Innenohr: Sinneszellen. Genauer: Sie kommen im Ductus deferens, Ductus epididymidis und auf Haarzellen im Innenohr vor • In den Samenwegen sind sie ca. 10 µm lang und passiv beweglich.", "source": "VL-Skript ZUG Teil 1, S. 87" },
     { "id": "epv-mikroplicae", "type": "multiple", "question": "Welche Aussagen zu **Mikroplicae** treffen zu?",
       "options": [
         { "text": "Sie bestehen aus Aktinfilamentbündeln", "correct": true },
@@ -190,13 +194,13 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 88, 92" },
     { "id": "epv-mesothel", "type": "multiple", "question": "Welche Aussagen zum **Mesothel** treffen zu?",
       "options": [
-        { "text": "Es ist das einschichtige Plattenepithel der Körperhöhlen (Pleura, Peritoneum, Perikard)", "correct": true },
+        { "text": "Es ist das einschichtige Plattenepithel der Körperhöhlen", "correct": true },
         { "text": "Es hat keine Verbindung zur Körperoberfläche", "correct": true },
         { "text": "Die Zellen sind durch Tight Junctions fest verbunden", "correct": true },
         { "text": "Der apikale Zellpol trägt Mikrovilli", "correct": true },
         { "text": "Es trägt Kinozilien zum Transport von Schleim" },
         { "text": "Es kleidet Herz und Blutgefäße aus", "explain": "Das ist das Endothel." }
-      ], "explanation": "Funktion: trans- und parazellulärer Transport. Vorrangiges Intermediärfilament: Vimentin.", "source": "VL-Skript ZUG Teil 1, S. 88" },
+      ], "explanation": "Funktion: trans- und parazellulärer Transport. Vorrangiges Intermediärfilament: Vimentin. Genauer: Es ist das einschichtige Plattenepithel der Körperhöhlen (Pleura, Peritoneum, Perikard).", "source": "VL-Skript ZUG Teil 1, S. 88" },
     { "id": "epv-endothel-funktion", "type": "multiple", "question": "Welche Funktionen hat das **Endothel** laut Skript?",
       "options": [
         { "text": "Geregelter Gas- und Stoffaustausch", "correct": true },
@@ -208,11 +212,12 @@
       ], "explanation": "Außerdem: Regulation von Zellwachstum und Ausbildung mechanorezeptiver Strukturen.", "source": "VL-Skript ZUG Teil 1, S. 88" },
     { "id": "epv-endothel-kern", "type": "single", "question": "Woran erkennt man Endothel im Lichtmikroskop typischerweise?",
       "options": [
-        { "text": "Oft ist nur ein flacher Zellkern sichtbar, der dem Lumen zugewandt ist", "correct": true },
-        { "text": "An einem dichten Bürstensaum" },
-        { "text": "An mehrkernigen Deckzellen" },
-        { "text": "An längsovalen Kernen in mehreren Reihen" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 88, 90" },
+        { "text": "An flachen Kernen direkt am Lumen", "correct": true },
+        { "text": "An einem dichten Bürstensaum am Lumen" },
+        { "text": "An mehrkernigen Deckzellen am Lumen" },
+        { "text": "An ovalen Kernen in mehreren Reihen" }
+      ],
+      "explanation": "Genauer: Oft ist nur ein flacher Zellkern sichtbar, der dem Lumen zugewandt ist.", "source": "VL-Skript ZUG Teil 1, S. 88, 90" },
     { "id": "epv-caveolin", "type": "multiple", "question": "Welche Aussagen zu **Caveolin** und den Caveolae treffen zu?",
       "options": [
         { "text": "Caveolin ist ein integrales, mit Palmitinsäure modifiziertes Membranprotein", "correct": true },
@@ -230,11 +235,11 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 91" },
     { "id": "epv-prismatisch-zelltypen", "type": "single", "question": "Was gilt laut Skript für einschichtige prismatische Epithelien?",
       "options": [
-        { "text": "Oft kommen verschiedene Zelltypen vor, alle sitzen der Basalmembran auf und erreichen die Oberfläche", "correct": true },
+        { "text": "Alle Zellen erreichen Basalmembran und Oberfläche", "correct": true },
         { "text": "Nur die Basalzellen erreichen die Basalmembran", "explain": "Das gilt für mehrschichtiges Epithel." },
-        { "text": "Nicht alle Zellen erreichen die freie Oberfläche", "explain": "Das kennzeichnet mehrreihiges Epithel." },
-        { "text": "Sie haben keine Zellkontakte" }
-      ], "explanation": "Zellkontakte: Zonula occludens, Zonula adhaerens, Desmosomen und Nexus.", "source": "VL-Skript ZUG Teil 1, S. 92" },
+        { "text": "Nur ein Teil der Zellen erreicht die Oberfläche", "explain": "Das kennzeichnet mehrreihiges Epithel." },
+        { "text": "Alle Zellen sind gleich und ohne Zellkontakte" }
+      ], "explanation": "Zellkontakte: Zonula occludens, Zonula adhaerens, Desmosomen und Nexus. Genauer: Oft kommen verschiedene Zelltypen vor, alle sitzen der Basalmembran auf und erreichen die Oberfläche.", "source": "VL-Skript ZUG Teil 1, S. 92" },
     { "id": "epv-hochprismatisch-vorkommen", "type": "multiple", "question": "Wo kommt **einschichtiges hochprismatisches** Epithel vor?",
       "options": [
         { "text": "Magen", "correct": true },
@@ -251,53 +256,57 @@
       ], "distractors": ["Abgestorbene, kernlose Hornzellen"], "source": "VL-Skript ZUG Teil 1, S. 95" },
     { "id": "epv-mehrreihig-oberflaeche", "type": "multiple", "question": "Welche Aussagen zum **mehrreihigen Epithel** treffen zu?",
       "options": [
-        { "text": "Die Oberfläche kann glatt sein oder Kinozilien bzw. Stereozilien tragen", "correct": true },
-        { "text": "Es enthält häufig intraepitheliale Drüsenzellen (z. B. Becherzellen)", "correct": true },
+        { "text": "Die Oberfläche kann Kinozilien oder Stereozilien tragen", "correct": true },
+        { "text": "Es enthält häufig Drüsenzellen wie Becherzellen", "correct": true },
         { "text": "Es kommt im Nebenhodengang und als respiratorisches Epithel vor", "correct": true },
         { "text": "Es besteht aus mehreren Zellschichten, von denen nur die unterste die Basallamina berührt", "explain": "Alle Zellen berühren die Basallamina, deshalb ist es einschichtig." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 95" },
+      ],
+      "explanation": "Genauer: Die Oberfläche kann glatt sein oder Kinozilien bzw. Stereozilien tragen.", "source": "VL-Skript ZUG Teil 1, S. 95" },
     { "id": "epv-stockwerke", "type": "order", "question": "Bringe die drei Stockwerke eines mehrschichtigen Epithels in die Reihenfolge von basal nach apikal.",
       "items": [ "Basalzellschicht", "Intermediärschicht", "Superfizialschicht" ],
       "explanation": "Die Zellen wandern von basal nach superfizial und reifen dabei aus.", "source": "VL-Skript ZUG Teil 1, S. 97" },
     { "id": "epv-mehrschichtig-basal", "type": "single", "question": "Was kennzeichnet ein **mehrschichtiges** Epithel?",
       "options": [
-        { "text": "Nur die Basalzellen erreichen die Basalmembran, sie bilden die Proliferationszone", "correct": true },
-        { "text": "Alle Zellen berühren die Basallamina, aber nicht alle die Oberfläche", "explain": "Das ist mehrreihiges Epithel." },
-        { "text": "Alle Zellen erreichen sowohl Basalmembran als auch Oberfläche", "explain": "Das ist einschichtiges Epithel." },
-        { "text": "Es hat keine Basalmembran" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 97" },
+        { "text": "Nur die Basalzellen erreichen die Basalmembran", "correct": true },
+        { "text": "Alle Zellen berühren die Basalmembran, nicht alle die Oberfläche", "explain": "Das ist mehrreihiges Epithel." },
+        { "text": "Alle Zellen erreichen Basalmembran und Oberfläche", "explain": "Das ist einschichtiges Epithel." },
+        { "text": "Keine der Zellen berührt eine Basalmembran" }
+      ],
+      "explanation": "Genauer: Nur die Basalzellen erreichen die Basalmembran, sie bilden die Proliferationszone.", "source": "VL-Skript ZUG Teil 1, S. 97" },
     { "id": "epv-kern-reifung", "type": "single", "question": "Wie verändert sich der Zellkern im mehrschichtigen (unverhornten) Epithel von basal nach apikal?",
       "options": [
-        { "text": "Basal rundlich bis oval und euchromatinreich, apikal flacher, aber bis in die oberste lebende Schicht erkennbar", "correct": true },
-        { "text": "Basal flach, apikal rund und euchromatinreich" },
-        { "text": "Er bleibt in allen Schichten gleich" },
-        { "text": "Er verschwindet bereits in der Intermediärschicht" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 97" },
+        { "text": "Basal rundlich und euchromatinreich, apikal flacher", "correct": true },
+        { "text": "Basal flach und heterochromatinreich, apikal rundlich" },
+        { "text": "Basal wie apikal rundlich und euchromatinreich" },
+        { "text": "Basal rundlich, schon in der Intermediärschicht fehlend" }
+      ],
+      "explanation": "Genauer: Basal rundlich bis oval und euchromatinreich, apikal flacher, aber bis in die oberste lebende Schicht erkennbar.", "source": "VL-Skript ZUG Teil 1, S. 97" },
     { "id": "epv-mehrschichtig-prismatisch", "type": "multiple", "question": "Wo kommt **mehrschichtiges prismatisches** Epithel vor?",
       "options": [
         { "text": "Ausführungsgänge der Schweißdrüsen", "correct": true },
-        { "text": "Große Ausführungsgänge der Speicheldrüsen", "correct": true },
-        { "text": "Fornix conjunctivae und Corpus ciliare", "correct": true },
-        { "text": "Pars spongiosa der männlichen Urethra", "correct": true },
-        { "text": "Harnblase", "explain": "Urothel." },
-        { "text": "Cornea", "explain": "Mehrschichtig unverhorntes Plattenepithel." }
-      ], "explanation": "2–5 Zellschichten, Superfizialzellen kubisch bis zylindrisch.", "source": "VL-Skript ZUG Teil 1, S. 97" },
+        { "text": "Große Speicheldrüsengänge", "correct": true },
+        { "text": "Fornix conjunctivae", "correct": true },
+        { "text": "Pars spongiosa der Urethra", "correct": true },
+        { "text": "Harnblase und Ureter", "explain": "Urothel." },
+        { "text": "Vorderseite der Cornea", "explain": "Mehrschichtig unverhorntes Plattenepithel." }
+      ], "explanation": "2–5 Zellschichten, Superfizialzellen kubisch bis zylindrisch. Genauer: Fornix conjunctivae und Corpus ciliare.", "source": "VL-Skript ZUG Teil 1, S. 97" },
     { "id": "epv-verhornt", "type": "multiple", "question": "Welche Aussagen zum **verhornten Plattenepithel** treffen zu?",
       "options": [
-        { "text": "5–6 bis zu 20 Zellschichten", "correct": true },
-        { "text": "Zellen der obersten Schicht ohne Zellkern, da abgestorben (Hornhaut)", "correct": true },
-        { "text": "Zellen der Intermediärzone sind durch besonders viele Desmosomen verbunden", "correct": true },
-        { "text": "Basal sind die Zellen kubisch bis prismatisch, apikal abgeflacht", "correct": true },
-        { "text": "Alle Zellen in allen Schichten haben erkennbare Kerne", "explain": "Das gilt für das unverhornte Plattenepithel." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 97" },
+        { "text": "Es besitzt 5–6 bis zu 20 Zellschichten", "correct": true },
+        { "text": "Die Zellen der obersten Schicht haben keinen Zellkern", "correct": true },
+        { "text": "Die Intermediärzone enthält besonders viele Desmosomen", "correct": true },
+        { "text": "Basal sind die Zellen kubisch bis prismatisch", "correct": true },
+        { "text": "Die Zellen aller Schichten haben erkennbare Kerne", "explain": "Das gilt für das unverhornte Plattenepithel." }
+      ],
+      "explanation": "Genauer: Zellen der obersten Schicht ohne Zellkern, da abgestorben (Hornhaut) • Basal sind die Zellen kubisch bis prismatisch, apikal abgeflacht.", "source": "VL-Skript ZUG Teil 1, S. 97" },
     { "id": "epv-verhornt-vorkommen", "type": "multiple", "question": "Wo kommt laut Skript **verhorntes** Plattenepithel vor?",
       "options": [
         { "text": "Epidermis", "correct": true },
         { "text": "Nasenvorhof", "correct": true },
         { "text": "Meatus acusticus externus", "correct": true },
-        { "text": "Papillae filiformes der Zunge", "correct": true },
-        { "text": "Plica vocalis", "explain": "Unverhornt." },
-        { "text": "Vagina", "explain": "Unverhornt." }
+        { "text": "Papillae filiformes", "correct": true },
+        { "text": "Plica vocalis des Kehlkopfs", "explain": "Unverhornt." },
+        { "text": "Vagina und Portio", "explain": "Unverhornt." }
       ], "source": "VL-Skript ZUG Teil 1, S. 97" },
     { "id": "epv-pharynx", "type": "single", "question": "Welcher Abschnitt des Pharynx trägt laut Skript **kein** mehrschichtiges unverhorntes Plattenepithel?",
       "options": [
@@ -320,16 +329,16 @@
     { "id": "epv-urothel-barriere", "type": "multiple", "question": "Welche Strukturen nennt das Skript als wesentliche **Barriereeinrichtungen des Urothels** gegen zellschädigende Substanzen im Harn?",
       "options": [
         { "text": "Gut ausgebildete Zonula occludens mit vielen Leisten", "correct": true },
-        { "text": "Plattenförmige Areale der apikalen Membran mit verdickter äußerer Lamelle und Uroplakin", "correct": true },
+        { "text": "Areale der apikalen Membran mit Uroplakin", "correct": true },
         { "text": "Eine Hornschicht aus kernlosen Zellen", "explain": "Urothel ist nicht verhornt." },
-        { "text": "Ein dichter Kinozilienbesatz" }
-      ], "explanation": "Unter der apikalen Membran liegen diskusförmige Reservepartikel mit Plaques, die bei Dehnung in die Membran eingebaut werden.", "source": "VL-Skript ZUG Teil 1, S. 99" },
+        { "text": "Ein dichter Besatz mit Kinozilien und Schleim" }
+      ], "explanation": "Unter der apikalen Membran liegen diskusförmige Reservepartikel mit Plaques, die bei Dehnung in die Membran eingebaut werden. Genauer: Plattenförmige Areale der apikalen Membran mit verdickter äußerer Lamelle und Uroplakin.", "source": "VL-Skript ZUG Teil 1, S. 99" },
     { "id": "epv-urothel-reserve", "type": "single", "question": "Was geschieht mit den diskusförmigen Reservepartikeln unter der apikalen Membran des Urothels bei **Dehnung**?",
       "options": [
-        { "text": "Ihre Plaques werden in die apikale Membran eingelagert", "correct": true },
-        { "text": "Sie werden per Exozytose als Schleim abgegeben" },
-        { "text": "Sie werden lysosomal abgebaut" },
-        { "text": "Sie wandern in die Basalzellen" }
+        { "text": "Sie werden in die apikale Membran eingelagert", "correct": true },
+        { "text": "Sie werden als Schleim per Exozytose abgegeben" },
+        { "text": "Sie werden in Lysosomen der Deckzellen abgebaut" },
+        { "text": "Sie wandern in die Basalzellen und lösen Teilung aus" }
       ], "source": "VL-Skript ZUG Teil 1, S. 99" },
     { "id": "epv-urothel-vorkommen", "type": "multiple", "question": "Wo kommt **Urothel** vor?",
       "options": [
@@ -343,10 +352,11 @@
     { "id": "epv-exokrin", "type": "multiple", "question": "Welche Aussagen zu **exokrinen** Drüsen treffen zu?",
       "options": [
         { "text": "Sie entleeren ihr Sekret über einen Ausführungsgang", "correct": true },
-        { "text": "Sie können an innere Oberflächen abgeben (z. B. Speicheldrüsen in die Mundhöhle)", "correct": true },
-        { "text": "Sie können an äußere Oberflächen abgeben (z. B. Schweißdrüsen auf die Haut)", "correct": true },
+        { "text": "Sie können an innere Oberflächen abgeben", "correct": true },
+        { "text": "Sie können an äußere Oberflächen abgeben", "correct": true },
         { "text": "Sie geben Hormone direkt ins Blut ab", "explain": "Das sind endokrine Drüsen (z. B. Schilddrüse)." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 100" },
+      ],
+      "explanation": "Genauer: Sie können an innere Oberflächen abgeben (z. B. Speicheldrüsen in die Mundhöhle) • Sie können an äußere Oberflächen abgeben (z. B. Schweißdrüsen auf die Haut).", "source": "VL-Skript ZUG Teil 1, S. 100" },
     { "id": "epv-sekretion-mechanismus", "type": "matching", "question": "Ordne die Sekretionsmechanismen ihrem Ablauf zu.",
       "pairs": [
         { "left": "Merokrin / ekkrin", "right": "Sekretvesikel verschmelzen mit der apikalen Membran (Exozytose)" },
@@ -356,10 +366,11 @@
     { "id": "epv-intraepithelial", "type": "multiple", "question": "Welche Aussagen zur **Lage der Drüsenzellen** treffen zu?",
       "options": [
         { "text": "Becherzellen sind unizelluläre, intraepitheliale Drüsen", "correct": true },
-        { "text": "Im Extremfall besteht das gesamte Oberflächenepithel aus Drüsenzellen (z. B. Magen)", "correct": true },
-        { "text": "Extraepitheliale Drüsen wurden aus Platzmangel in tiefere Gewebsschichten verlagert", "correct": true },
+        { "text": "Im Magen besteht das gesamte Oberflächenepithel aus Drüsenzellen", "correct": true },
+        { "text": "Extraepitheliale Drüsen liegen in tieferen Gewebsschichten", "correct": true },
         { "text": "Intraepitheliale Drüsen besitzen immer einen langen Ausführungsgang" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 100" },
+      ],
+      "explanation": "Genauer: Extraepitheliale Drüsen wurden aus Platzmangel in tiefere Gewebsschichten verlagert.", "source": "VL-Skript ZUG Teil 1, S. 100" },
     { "id": "epv-endstuecke", "type": "matching", "question": "Ordne die Formen der Drüsenendstücke zu.",
       "pairs": [
         { "left": "Tubulär", "right": "Schlauchförmig" },
@@ -395,17 +406,18 @@
       ], "explanation": "Einschichtige Epithelien sind laut Skript immer Transportepithelien. „Sekretion“ bezeichnet außerdem die Sekretabgabe (Exozytose) einer Drüsenzelle.", "source": "VL-Skript ZUG Teil 1, S. 101" },
     { "id": "epv-aktiver-transport", "type": "single", "question": "Auf welcher Route sind **aktive Transporte** gegen einen Konzentrationsgradienten möglich?",
       "options": [
-        { "text": "Nur transzellulär, durch Transport-ATPasen (primär oder sekundär aktiv)", "correct": true },
-        { "text": "Nur parazellulär durch die Tight Junctions" },
+        { "text": "Nur transzellulär, durch Transport-ATPasen", "correct": true },
+        { "text": "Nur parazellulär, durch die Tight Junctions" },
         { "text": "Transzellulär und parazellulär gleichermaßen" },
-        { "text": "Nur durch Transzytose" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 101" },
+        { "text": "Nur vesikulär, durch reine Transzytose" }
+      ],
+      "explanation": "Genauer: Nur transzellulär, durch Transport-ATPasen (primär oder sekundär aktiv).", "source": "VL-Skript ZUG Teil 1, S. 101" },
     { "id": "epv-qualitaet-transzellulaer", "type": "single", "question": "Was ist entscheidend für die Qualität **transzellulärer** Transporte?",
       "options": [
-        { "text": "Die Membranproteine (Transporter) der apikalen und basolateralen Zellmembran", "correct": true },
-        { "text": "Der Transport durch das Zytosol", "explain": "Der Transport innerhalb der Zelle hat laut Skript keinen bestimmenden Einfluss." },
-        { "text": "Die Dicke der Basallamina" },
-        { "text": "Die Zahl der Strands der Tight Junction", "explain": "Das bestimmt den parazellulären Transport." }
+        { "text": "Die Transporter der apikalen und basolateralen Membran", "correct": true },
+        { "text": "Die Geschwindigkeit der Diffusion durch das Zytosol", "explain": "Der Transport innerhalb der Zelle hat laut Skript keinen bestimmenden Einfluss." },
+        { "text": "Die Dicke und Ladung der darunterliegenden Basallamina" },
+        { "text": "Die Zahl der Strands in den Tight Junctions", "explain": "Das bestimmt den parazellulären Transport." }
       ], "source": "VL-Skript ZUG Teil 1, S. 101" },
     { "id": "epv-tight-junction-strands", "type": "multiple", "question": "Was bestimmt laut Skript die möglichen Stoffübertritte auf dem **parazellulären** Weg?",
       "options": [

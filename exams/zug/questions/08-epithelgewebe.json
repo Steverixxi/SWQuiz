@@ -79,10 +79,10 @@
       "type": "single",
       "question": "Womit kann man die Basallamina (ca. 50–150 nm) sichtbar machen?",
       "options": [
-        { "text": "Nur im Elektronenmikroskop", "correct": true },
-        { "text": "Im Lichtmikroskop in jeder HE-Färbung" },
-        { "text": "Nur mit Polarisationsmikroskopie" },
-        { "text": "Gar nicht, sie ist eine rein funktionelle Grenze" }
+        { "text": "Mit dem Elektronenmikroskop", "correct": true },
+        { "text": "Mit dem Lichtmikroskop in der HE-Färbung" },
+        { "text": "Mit dem Polarisationsmikroskop" },
+        { "text": "Mit der Lupe am Paraffinschnitt" }
       ],
       "explanation": "Lichtmikroskopisch sieht man nur die **Basalmembran** (Basallamina + Lamina fibroreticularis)."
     },
@@ -139,22 +139,23 @@
       "type": "multiple",
       "question": "Wo kommt einschichtiges, mehrreihiges Epithel vor?",
       "options": [
-        { "text": "Respiratorisches Epithel der Atemwege", "correct": true },
+        { "text": "Respiratorisches Epithel", "correct": true },
         { "text": "Regio respiratoria der Nase", "correct": true },
-        { "text": "Nebenhodengang (Ductus epididymidis)", "correct": true },
-        { "text": "Ösophagus" },
-        { "text": "Harnblase" }
-      ]
+        { "text": "Nebenhodengang", "correct": true },
+        { "text": "Ösophagus und Mundhöhle" },
+        { "text": "Harnblase und Ureter" }
+      ],
+      "explanation": "Genauer: Nebenhodengang (Ductus epididymidis)."
     },
     {
       "id": "epi-plattenepithel-einschichtig",
       "type": "multiple",
       "question": "Welche Epithelien sind einschichtige Plattenepithelien?",
       "options": [
-        { "text": "Mesothel von Pleura, Peritoneum und Perikard", "correct": true },
-        { "text": "Endothel von Herz, Blut- und Lymphgefäßen", "correct": true },
+        { "text": "Mesothel von Pleura und Peritoneum", "correct": true },
+        { "text": "Endothel der Blut- und Lymphgefäße", "correct": true },
         { "text": "Epithel der Schilddrüsenfollikel", "explain": "Isoprismatisch (kubisch)." },
-        { "text": "Epidermis", "explain": "Mehrschichtig verhornt." }
+        { "text": "Epidermis der Haut mit Hornschicht", "explain": "Mehrschichtig verhornt." }
       ]
     },
     {
@@ -174,12 +175,13 @@
       "type": "multiple",
       "question": "Welche Aussagen zu Caveolae treffen zu?",
       "options": [
-        { "text": "Sie sind 50–100 nm große Einstülpungen der Zellmembran", "correct": true },
+        { "text": "Sie sind 50–100 nm große Membraneinstülpungen", "correct": true },
         { "text": "Sie werden von Caveolin eingehüllt", "correct": true },
-        { "text": "Sie können mit Hilfe von Dynamin abgeschnürt werden", "correct": true },
-        { "text": "Sie sind mit Clathrin verbunden", "explain": "Caveolae sind gerade nicht mit Clathrin verbunden." },
+        { "text": "Dynamin kann sie abschnüren", "correct": true },
+        { "text": "Sie sind außen mit einem Mantel aus Clathrin bedeckt", "explain": "Caveolae sind gerade nicht mit Clathrin verbunden." },
         { "text": "Ein Caveolin-3-Defekt führt zu Gliedergürteldystrophien", "correct": true }
-      ]
+      ],
+      "explanation": "Genauer: Sie sind 50–100 nm große Einstülpungen der Zellmembran • Sie können mit Hilfe von Dynamin abgeschnürt werden."
     },
     {
       "id": "epi-kubisch-vorkommen",
@@ -189,7 +191,7 @@
         { "text": "Kleine Gallengänge", "correct": true },
         { "text": "Schilddrüsenfollikel", "correct": true },
         { "text": "Sammelrohr der Niere", "correct": true },
-        { "text": "Magen" , "explain": "Hochprismatisch." },
+        { "text": "Oberfläche des Magens" , "explain": "Hochprismatisch." },
         { "text": "Gallenblase", "explain": "Hochprismatisch." }
       ]
     },
@@ -211,11 +213,12 @@
       "type": "single",
       "question": "Was unterscheidet die oberste Schicht des verhornten Plattenepithels vom unverhornten?",
       "options": [
-        { "text": "Die Zellen sind abgestorben und haben keinen Zellkern mehr", "correct": true },
+        { "text": "Die Zellen sind abgestorben und kernlos", "correct": true },
         { "text": "Die Zellen sind besonders hochprismatisch" },
-        { "text": "Die Zellen tragen Kinozilien" },
+        { "text": "Die Zellen tragen apikal Kinozilien" },
         { "text": "Die Zellen sind mehrkernige Deckzellen" }
-      ]
+      ],
+      "explanation": "Genauer: Die Zellen sind abgestorben und haben keinen Zellkern mehr."
     },
     {
       "id": "epi-urothel",
@@ -267,11 +270,12 @@
       "type": "single",
       "question": "Welche Struktur bestimmt vor allem die Qualität des parazellulären Transports durch ein Epithel?",
       "options": [
-        { "text": "Die Zonula occludens (Zahl der Strands und Art der Claudine)", "correct": true },
-        { "text": "Die Desmosomen" },
+        { "text": "Die Zonula occludens", "correct": true },
+        { "text": "Die Macula adhaerens" },
         { "text": "Die Basallamina" },
-        { "text": "Der Transport durch das Zytosol" }
-      ]
+        { "text": "Die Nexus" }
+      ],
+      "explanation": "Genauer: Die Zonula occludens (Zahl der Strands und Art der Claudine)."
     },
     {
       "id": "epi-bild-mehrschichtig",
@@ -307,10 +311,10 @@
       "question": "Um welchen Epitheltyp handelt es sich (Präparat: Trachea)?",
       "image": "images/trachea.jpg",
       "options": [
-        { "text": "Einschichtig mehrreihiges Epithel mit Kinozilien", "correct": true },
+        { "text": "Mehrreihiges Epithel mit Kinozilien", "correct": true },
         { "text": "Mehrschichtig unverhorntes Plattenepithel" },
         { "text": "Einschichtig isoprismatisches Epithel" },
-        { "text": "Urothel" }
+        { "text": "Übergangsepithel mit Deckzellen" }
       ],
       "source": "VL-Skript ZUG Teil 1, S. 95"
     },

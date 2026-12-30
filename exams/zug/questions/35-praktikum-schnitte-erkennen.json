@@ -45,11 +45,11 @@
       "image": "images/ds3-schilddruese-follikel.jpg",
       "options": [
         {
-          "text": "Kolloid (Speicherform des Sekrets)",
+          "text": "Kolloid",
           "correct": true
         },
         {
-          "text": "Schleim (Muzine)",
+          "text": "Schleim",
           "explain": "Schleim färbt sich in HE kaum an und wirkt hell und schaumig, nicht homogen rosa."
         },
         {
@@ -57,7 +57,7 @@
           "explain": "Gefäße wären von flachem Endothel ausgekleidet und enthielten Erythrozyten."
         },
         {
-          "text": "Herausgelöstes Fett",
+          "text": "Fett",
           "explain": "Fettvakuolen sind im Schnitt leer und ungefärbt."
         },
         {
@@ -80,7 +80,7 @@
       "image": "images/ds-schilddruese-epithel.jpg",
       "options": [
         {
-          "text": "Einschichtig isoprismatisches (kubisches) Epithel",
+          "text": "Einschichtig isoprismatisches Epithel",
           "correct": true
         },
         {
@@ -150,7 +150,7 @@
       "image": "images/ds3-duodenum-krypten-brunner.jpg",
       "options": [
         {
-          "text": "Brunner-Drüsen (muköse Drüsen der Submukosa)",
+          "text": "Brunner-Drüsen",
           "correct": true
         },
         {
@@ -162,7 +162,7 @@
           "explain": "Lymphfollikel sind dicht gepackte, dunkelviolette Zellhaufen ohne Drüsenlumina."
         },
         {
-          "text": "Univakuoläres Fettgewebe",
+          "text": "Fettgewebe",
           "explain": "Fettzellen sind große, völlig leere Waben mit randständigem Kern."
         },
         {
@@ -185,7 +185,7 @@
       "image": "images/ds-duodenum-epithel.jpg",
       "options": [
         {
-          "text": "Einschichtig hochprismatisches Epithel mit Becherzellen",
+          "text": "Einschichtig hochprismatisches Epithel",
           "correct": true
         },
         {
@@ -220,7 +220,7 @@
       "image": "images/ds-trachea-laengs-epithel.jpg",
       "options": [
         {
-          "text": "Einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel)",
+          "text": "Einschichtig mehrreihiges Flimmerepithel",
           "correct": true
         },
         {
@@ -339,7 +339,7 @@
       "image": "images/ds-ureter-urothel.jpg",
       "options": [
         {
-          "text": "Urothel (Übergangsepithel)",
+          "text": "Urothel",
           "correct": true
         },
         {
@@ -374,7 +374,7 @@
       "image": "images/ds3-blase-urothel.jpg",
       "options": [
         {
-          "text": "Urothel (Übergangsepithel)",
+          "text": "Urothel",
           "correct": true
         },
         {
@@ -703,19 +703,19 @@
       "image": "images/ds3-sehne-fasern.jpg",
       "options": [
         {
-          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "text": "Straffes parallelfaseriges Bindegewebe",
           "correct": true
         },
         {
-          "text": "Peripherer Nerv, längs",
+          "text": "Peripherer Nerv, längs getroffen",
           "explain": "Nervenfasern wirken schaumig (herausgelöstes Myelin) und enthalten viele längliche Schwann-Zell-Kerne. Hier liegen nur wenige, schmale Kerne zwischen kompakten Faserbündeln."
         },
         {
-          "text": "Glatte Muskulatur, längs",
+          "text": "Glatte Muskulatur, längs getroffen",
           "explain": "Glatte Muskelzellen haben je einen zentralen, zigarrenförmigen Kern und kräftig eosinophiles Zytoplasma, die Kerne stehen viel dichter."
         },
         {
-          "text": "Skelettmuskulatur, längs",
+          "text": "Skelettmuskulatur, längs getroffen",
           "explain": "Skelettmuskelfasern sind quergestreift und kräftig rosarot, mit vielen randständigen Kernen."
         },
         {
@@ -920,7 +920,7 @@
       "image": "images/ds3-fetaler-knorpel-gelenkspalt.jpg",
       "options": [
         {
-          "text": "Hyaliner Knorpel (fetal, sehr zellreich)",
+          "text": "Hyaliner Knorpel",
           "correct": true
         },
         {
@@ -1095,7 +1095,7 @@
       "image": "images/ds3-knochenschliff-osteone.jpg",
       "options": [
         {
-          "text": "Lamellenknochen (Substantia compacta mit Osteonen)",
+          "text": "Lamellenknochen",
           "correct": true
         },
         {
@@ -1165,7 +1165,7 @@
       "image": "images/ds-ossifikation-detail.jpg",
       "options": [
         {
-          "text": "Chondrale Ossifikation (Wachstumszone eines Röhrenknochens)",
+          "text": "Chondrale Ossifikation",
           "correct": true
         },
         {
@@ -1189,7 +1189,7 @@
           "explain": "Hier folgen geordnete Zonen aufeinander, bis Knochenbälkchen und Markraum entstehen."
         }
       ],
-      "explanation": "Von der blauen Knorpelepiphyse zum Markraum folgen geordnete Zonen: **Reservezone**, **Säulenknorpel** (Proliferation), **Blasenknorpel** (Hypertrophie) und **Ossifikationszone**. Das ist **chondrale Ossifikation**: Ein Modell aus hyalinem Knorpel wird abgebaut und durch Knochen ersetzt.",
+      "explanation": "Von der blauen Knorpelepiphyse zum Markraum folgen geordnete Zonen: **Reservezone**, **Säulenknorpel** (Proliferation), **Blasenknorpel** (Hypertrophie) und **Ossifikationszone**. Das ist **chondrale Ossifikation**: Ein Modell aus hyalinem Knorpel wird abgebaut und durch Knochen ersetzt. Genauer: Chondrale Ossifikation (Wachstumszone eines Röhrenknochens).",
       "source": "Digitaler Schnitt JKU 6 Röhrenknochen (Azan); VL-Skript ZUG Teil 1, S. 196–199"
     },
     {
@@ -1200,7 +1200,7 @@
       "image": "images/ds3-knochenbaelkchen-mark.jpg",
       "options": [
         {
-          "text": "Knochenbälkchen mit blutbildendem Knochenmark",
+          "text": "Knochenbälkchen mit Knochenmark",
           "correct": true
         },
         {
@@ -1216,11 +1216,11 @@
           "explain": "Muskelfasern wären lang, quergestreift und hätten randständige Kerne."
         },
         {
-          "text": "Lymphknoten",
+          "text": "Lymphknoten mit Rinde und Mark",
           "explain": "Im Lymphknoten fehlen die Bälkchen aus fester Matrix mit eingeschlossenen Zellen."
         },
         {
-          "text": "Milz",
+          "text": "Milz mit weißer und roter Pulpa",
           "explain": "In der Milz liegt kein Gerüst aus Matrixbälkchen mit eingemauerten Zellen."
         }
       ],
@@ -1655,7 +1655,7 @@
       "image": "images/ds3-lippe-muskel-nerven.jpg",
       "options": [
         {
-          "text": "Quer getroffene periphere Nerven (Faszikel)",
+          "text": "Quer getroffene Nervenfaszikel",
           "correct": true
         },
         {
@@ -1679,7 +1679,7 @@
           "explain": "Lymphfollikel bestehen aus dicht gepackten, dunklen Zellkernen."
         }
       ],
-      "explanation": "Jedes runde Bündel ist ein **Nervenfaszikel**: viele kleine, quer getroffene Nervenfasern (helle Punkte), zusammengefasst und scharf begrenzt durch das **Perineurium**. Sie liegen hier zwischen Skelettmuskelfasern der Lippe.",
+      "explanation": "Jedes runde Bündel ist ein **Nervenfaszikel**: viele kleine, quer getroffene Nervenfasern (helle Punkte), zusammengefasst und scharf begrenzt durch das **Perineurium**. Sie liegen hier zwischen Skelettmuskelfasern der Lippe. Genauer: Quer getroffene periphere Nerven (Faszikel).",
       "source": "Digitaler Schnitt JKU 60 Lippe (Azan); VL-Skript ZUG Teil 2, S. 133"
     },
     {
@@ -1760,7 +1760,7 @@
       "image": "images/ds3-rm-kb-vorderhorn.jpg",
       "options": [
         {
-          "text": "Rückenmark: graue Substanz mit multipolaren Neuronen, daneben weiße Substanz",
+          "text": "Rückenmark",
           "correct": true
         },
         {
@@ -1772,7 +1772,7 @@
           "explain": "In der Kleinhirnrinde liegen die Purkinje-Zellen in einer Reihe zwischen zwei Schichten."
         },
         {
-          "text": "Peripherer Nerv, quer",
+          "text": "Peripherer Nerv",
           "explain": "Ein peripherer Nerv enthält keine Nervenzellkörper."
         },
         {
@@ -1869,11 +1869,11 @@
       "image": "images/ds-rm-weisse-substanz.jpg",
       "options": [
         {
-          "text": "Weiße Substanz des ZNS, Fasern quer getroffen",
+          "text": "Weiße Substanz des ZNS, quer",
           "correct": true
         },
         {
-          "text": "Peripherer Nerv, quer",
+          "text": "Peripherer Nerv mit Faszikeln, quer",
           "explain": "Ein peripherer Nerv ist in Faszikel gegliedert, die von Perineurium und Epineurium umhüllt sind. Hier fehlen solche Bindegewebshüllen."
         },
         {
@@ -1885,7 +1885,7 @@
           "explain": "Muskelzellen sind gefüllte Profile, keine Ringe um ein helles Zentrum."
         },
         {
-          "text": "Graue Substanz",
+          "text": "Graue Substanz des ZNS, quer",
           "explain": "Graue Substanz enthält Nervenzellkörper und Neuropil und ist arm an Myelin."
         },
         {
@@ -1939,11 +1939,11 @@
       "image": "images/ds-kleinhirn-purkinje.jpg",
       "options": [
         {
-          "text": "Kleinhirnrinde mit Purkinje-Zellen",
+          "text": "Kleinhirnrinde",
           "correct": true
         },
         {
-          "text": "Graue Substanz des Rückenmarks",
+          "text": "Rückenmark",
           "explain": "Dort liegen die großen Neurone verstreut, nicht in einer einzigen Reihe an einer Schichtgrenze."
         },
         {
@@ -2009,11 +2009,11 @@
       "image": "images/ds-duodenum-uebersicht.jpg",
       "options": [
         {
-          "text": "Hämatoxylin-Eosin (HE)",
+          "text": "Hämatoxylin-Eosin",
           "correct": true
         },
         {
-          "text": "Azan",
+          "text": "Azan-Färbung",
           "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
         },
         {
@@ -2254,7 +2254,7 @@
       "image": "images/ds-rm-nissl-neuron.jpg",
       "options": [
         {
-          "text": "Nissl-Färbung (Kresylviolett)",
+          "text": "Nissl-Färbung",
           "correct": true
         },
         {
@@ -2262,11 +2262,11 @@
           "explain": "Klüver-Barrera färbt Myelin blau bis türkis und Nervenzellkörper violett. Sie wird für Nervengewebe verwendet."
         },
         {
-          "text": "Hämatoxylin-Eosin (HE)",
+          "text": "Hämatoxylin-Eosin",
           "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
         },
         {
-          "text": "Azan",
+          "text": "Azan-Färbung",
           "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
         },
         {
@@ -2324,7 +2324,7 @@
       "image": "images/ds-knochen-schliff-osteone.jpg",
       "options": [
         {
-          "text": "Knochenfärbung nach Schmorl",
+          "text": "Färbung nach Schmorl",
           "correct": true
         },
         {
@@ -2340,7 +2340,7 @@
           "explain": "Azan erkennt man an drei Farben: Kollagen und Knorpel blau, Kerne rot, Muskulatur und Erythrozyten rot bis orange."
         },
         {
-          "text": "Hämatoxylin-Eosin (HE)",
+          "text": "Hämatoxylin-Eosin",
           "explain": "HE zeigt nur zwei Farbtöne: Kerne blauviolett, Zytoplasma und Kollagen rosa. Kräftig blaues Bindegewebe oder schwarze Fasern gibt es nicht."
         },
         {
@@ -2394,31 +2394,31 @@
       "image": "images/ds-trachea-laengs-knorpel.jpg",
       "options": [
         {
-          "text": "Die sulfatierten Glykosaminoglykane der Matrix sind negativ geladen und binden Hämatoxylin (basophil)",
+          "text": "Negativ geladene Glykosaminoglykane binden Hämatoxylin",
           "correct": true
         },
         {
-          "text": "Die Matrix enthält viele Ribosomen",
+          "text": "Zahlreiche Ribosomen in der Matrix binden Hämatoxylin",
           "explain": "Ribosomen liegen im Zytoplasma, nicht in der extrazellulären Matrix."
         },
         {
-          "text": "Kollagen Typ II bindet Hämatoxylin",
+          "text": "Kollagenfasern vom Typ II binden Hämatoxylin",
           "explain": "Kollagen ist azidophil, es bindet Eosin."
         },
         {
-          "text": "Die Matrix ist verkalkt",
+          "text": "Kalkeinlagerungen der Matrix binden Hämatoxylin",
           "explain": "Verkalkung betrifft Kalkknorpel, nicht die normale Trachealspange."
         },
         {
-          "text": "Der Knorpel enthält besonders viele Zellkerne",
+          "text": "Besonders viele Zellkerne binden Hämatoxylin",
           "explain": "Die Färbung liegt in der zellfreien Matrix zwischen den Chondrozyten."
         },
         {
-          "text": "Elastische Fasern färben sich mit Hämatoxylin",
+          "text": "Elastische Fasern der Matrix binden Hämatoxylin",
           "explain": "Hyaliner Knorpel enthält keine elastischen Netze, und Elastin wird mit Spezialfärbungen dargestellt."
         }
       ],
-      "explanation": "Die Knorpelmatrix ist **basophil**, besonders um die Chondrozyten (Knorpelkapsel und Knorpelhof), wegen ihres hohen Gehalts an **Aggrecan**. Dessen negativ geladene Glykosaminoglykane binden den positiv geladenen Farbstoff Hämatoxylin.",
+      "explanation": "Die Knorpelmatrix ist **basophil**, besonders um die Chondrozyten (Knorpelkapsel und Knorpelhof), wegen ihres hohen Gehalts an **Aggrecan**. Dessen negativ geladene Glykosaminoglykane binden den positiv geladenen Farbstoff Hämatoxylin. Genauer: Die sulfatierten Glykosaminoglykane der Matrix sind negativ geladen und binden Hämatoxylin (basophil).",
       "source": "Digitaler Schnitt JKU 57 Trachea längs (HE); VL-Skript ZUG Teil 1, S. 182"
     },
     {
@@ -2429,23 +2429,23 @@
       "image": "images/ds3-trachea-knorpel-fett.jpg",
       "options": [
         {
-          "text": "Das Fett wird bei der Einbettung durch Lösungsmittel herausgelöst",
+          "text": "Das Fett wird bei der Einbettung herausgelöst",
           "correct": true
         },
         {
-          "text": "Fett bindet nur saure Farbstoffe",
+          "text": "Das Fett bindet ausschließlich saure Farbstoffe",
           "explain": "Lipide binden weder saure noch basische Routinefarbstoffe nennenswert, entscheidend ist aber, dass sie gar nicht mehr im Schnitt sind."
         },
         {
-          "text": "Die Zellen sind abgestorben",
+          "text": "Die Zellen sind vor der Fixierung abgestorben",
           "explain": "Die dünnen Zytoplasmasäume und Kerne sind erhalten."
         },
         {
-          "text": "Es handelt sich um Lufträume (Alveolen)",
+          "text": "Es handelt sich um luftgefüllte Alveolen",
           "explain": "Alveolen gehören zur Lunge. Hier liegen Fettzellen im Bindegewebe um die Knorpelspange."
         },
         {
-          "text": "Anilinblau färbt Fett weiß",
+          "text": "Der Farbstoff Anilinblau färbt Fett weiß",
           "explain": "Anilinblau färbt Kollagen blau, es gibt keinen weißen Farbstoff."
         },
         {

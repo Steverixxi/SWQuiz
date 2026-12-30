@@ -9,31 +9,34 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 94, 100" },
     { "id": "mev-bivalent", "type": "single", "question": "Was ist ein **Bivalent**?",
       "options": [
-        { "text": "Die 4-Chromatid-Struktur eines gepaarten homologen Chromosomenpaars in der Prophase I", "correct": true },
-        { "text": "Ein Chromosom mit zwei Centromeren" },
-        { "text": "Eine Zelle mit zwei Zellkernen" },
-        { "text": "Das Paar aus Eizelle und Polkörperchen" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 95" },
+        { "text": "Ein gepaartes homologes Chromosomenpaar aus vier Chromatiden", "correct": true },
+        { "text": "Ein einzelnes Chromosom mit zwei Centromeren und vier Armen" },
+        { "text": "Eine Zelle mit zwei Kernen nach fehlender Zytokinese" },
+        { "text": "Ein Paar aus Eizelle und Polkörperchen nach Meiose I" }
+      ],
+      "explanation": "Genauer: Die 4-Chromatid-Struktur eines gepaarten homologen Chromosomenpaars in der Prophase I.", "source": "VL-Skript ZUG Teil 2, S. 95" },
     { "id": "mev-synaptonemal", "type": "single", "question": "Welche Funktion hat der **synaptonemale Komplex**?",
       "options": [
-        { "text": "Er hält die homologen Chromosomen reißverschlussartig zusammen", "correct": true },
+        { "text": "Er hält die homologen Chromosomen zusammen", "correct": true },
         { "text": "Er verbindet das Centromer mit den Mikrotubuli", "explain": "Das ist das Kinetochor." },
-        { "text": "Er hält die Schwesterchromatiden am Centromer zusammen" },
-        { "text": "Er teilt das Zytoplasma" }
+        { "text": "Er hält die Schwesterchromatiden zusammen" },
+        { "text": "Er teilt das Zytoplasma mit einem Aktinring" }
       ], "source": "VL-Skript ZUG Teil 2, S. 95" },
     { "id": "mev-kinetochor-meiose1", "type": "single", "question": "Wie heften sich die Kinetochore in der **Meiose I** an den Spindelapparat?",
       "options": [
-        { "text": "Die Kinetochore beider Chromatiden eines Chromosoms heften sich an denselben Spindelpol", "correct": true },
-        { "text": "Die Kinetochore der Schwesterchromatiden heften sich an entgegengesetzte Pole", "explain": "So ist es in Mitose und Meiose II." },
-        { "text": "Es bilden sich in der Meiose I keine Kinetochore" },
-        { "text": "Nur ein Chromosom pro Paar heftet sich an" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 96, 99" },
+        { "text": "Beide Schwesterchromatiden sind mit demselben Spindelpol verbunden", "correct": true },
+        { "text": "Beide Schwesterchromatiden sind mit entgegengesetzten Polen verbunden", "explain": "So ist es in Mitose und Meiose II." },
+        { "text": "Nur eine der Schwesterchromatiden ist mit einem Spindelpol verbunden" },
+        { "text": "Keine der Schwesterchromatiden bildet in Meiose I ein Kinetochor" }
+      ],
+      "explanation": "Genauer: Die Kinetochore beider Chromatiden eines Chromosoms heften sich an denselben Spindelpol.", "source": "VL-Skript ZUG Teil 2, S. 96, 99" },
     { "id": "mev-telophase1", "type": "multiple", "question": "Welche Aussagen zum Zustand **nach der Telophase I** treffen zu?",
       "options": [
-        { "text": "Jede Zelle hat einen einfachen Chromosomensatz (23 Chromosomen)", "correct": true },
+        { "text": "Jede Zelle hat 23 Chromosomen", "correct": true },
         { "text": "Die Chromosomen bestehen noch aus 2 Chromatiden", "correct": true },
         { "text": "Es sind zwei haploide Zellen entstanden", "correct": true },
-        { "text": "Die Zellen sind diploid mit 46 einchromatidigen Chromosomen" }
+        { "text": "Jede Zelle hat 46 einchromatidige Chromosomen" },
+        { "text": "Es sind vier haploide Zellen entstanden" }
       ], "source": "VL-Skript ZUG Teil 2, S. 97" },
     { "id": "mev-telophase2", "type": "multiple", "question": "Was passiert in der **Telophase II**?",
       "options": [
@@ -75,15 +78,16 @@
       ], "explanation": "Die Folge ist eine abweichende Chromosomenzahl (Aneuploidie).", "source": "VL-Skript ZUG Teil 2, S. 103" },
     { "id": "mev-urkeimzellen", "type": "single", "question": "Wann beginnt die **Gametogenese** laut Skript?",
       "options": [
-        { "text": "Schon sehr früh in der Embryonalentwicklung, Urkeimzellen wandern in die Gonadenanlagen ein", "correct": true },
-        { "text": "Erst mit der Pubertät in beiden Geschlechtern" },
-        { "text": "Erst bei der Befruchtung" },
-        { "text": "Im Erwachsenenalter nach Hormonstimulation" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 101" },
+        { "text": "Schon sehr früh in der Embryonalentwicklung", "correct": true },
+        { "text": "Erst mit Beginn der Pubertät in beiden Geschlechtern" },
+        { "text": "Erst bei der Befruchtung der reifen Eizelle" },
+        { "text": "Erst im Erwachsenenalter nach Hormonstimulation" }
+      ],
+      "explanation": "Genauer: Schon sehr früh in der Embryonalentwicklung, Urkeimzellen wandern in die Gonadenanlagen ein.", "source": "VL-Skript ZUG Teil 2, S. 101" },
     { "id": "mev-centromer", "type": "single", "question": "Was hält die Schwesterchromatiden in der **Anaphase I** zusammen, sodass sie gemeinsam zum selben Pol wandern?",
       "options": [
-        { "text": "Die Verbindung an den Centromeren", "correct": true },
-        { "text": "Die Chiasmata", "explain": "Die Chiasmata werden in der Anaphase I aufgelöst." },
+        { "text": "Die Verbindung am Centromer", "correct": true },
+        { "text": "Die Chiasmata der Homologen", "explain": "Die Chiasmata werden in der Anaphase I aufgelöst." },
         { "text": "Der synaptonemale Komplex" },
         { "text": "Gap junctions" }
       ], "source": "VL-Skript ZUG Teil 2, S. 97" }

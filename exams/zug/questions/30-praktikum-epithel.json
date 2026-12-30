@@ -148,7 +148,7 @@
       "image": "images/ds-maus-mesothel.jpg",
       "options": [
         {
-          "text": "Einschichtiges Plattenepithel (Mesothel)",
+          "text": "Einschichtiges Plattenepithel",
           "correct": true
         },
         {
@@ -158,7 +158,7 @@
           "text": "Mehrschichtig unverhorntes Plattenepithel"
         },
         {
-          "text": "Urothel"
+          "text": "Mehrreihiges Flimmerepithel"
         }
       ],
       "explanation": "**Präparat:** Oberfläche der Leber zur Bauchhöhle, junge Maus (JKU 2, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine Organoberfläche grenzt an einen leeren Raum, die Körperhöhle. Die Grenze bildet **eine einzige Lage extrem flacher Zellen**: Man sieht nur eine dünne Linie mit einzelnen abgeflachten Kernen. Das ist einschichtiges Plattenepithel, an den serösen Höhlen heißt es Mesothel.\n\n**Hintergrund:** Mesothel: einschichtiges Plattenepithel der Körperhöhlen ohne Verbindung zur Körperoberfläche, Zellen durch Tight Junctions verbunden, apikal Mikrovilli.",
@@ -354,7 +354,7 @@
       "image": "images/ds-schilddruese-epithel.jpg",
       "options": [
         {
-          "text": "Einschichtig isoprismatisches (kubisches) Epithel",
+          "text": "Einschichtig isoprismatisches Epithel",
           "correct": true
         },
         {
@@ -366,7 +366,7 @@
           "explain": "Hochprismatisch: Zellen deutlich höher als breit, längsovale Kerne."
         },
         {
-          "text": "Mehrschichtiges Epithel"
+          "text": "Mehrschichtig prismatisches Epithel"
         }
       ],
       "explanation": "**Präparat:** Schilddrüse (JKU 40, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Viele runde bis polygonale Hohlräume (**Follikel**) unterschiedlicher Größe. Jeder ist von einem einschichtigen Epithel umgeben und mit homogenem, rosa **Kolloid** gefüllt. Dazwischen liegen schmale Bindegewebssepten mit Gefäßen, Ausführungsgänge fehlen (endokrine Drüse). Kolloidgefüllte Follikel sind das Kennzeichen der Schilddrüse.\n\n**Hintergrund:** Laut Skript kommt isoprismatisches Epithel u. a. in Schilddrüsenfollikeln, kleinen Gallengängen und im Sammelrohr der Niere vor.",
@@ -380,17 +380,17 @@
       "image": "images/ds-schilddruese-follikel.jpg",
       "options": [
         {
-          "text": "Kolloid (Speicherform des Sekrets im Follikellumen)",
+          "text": "Kolloid mit gespeichertem Sekret",
           "correct": true
         },
         {
-          "text": "Schleim (Muzine) aus Becherzellen"
+          "text": "Schleim aus Becherzellen"
         },
         {
-          "text": "Blutplasma"
+          "text": "Blutplasma mit Fibrin"
         },
         {
-          "text": "Fett (herausgelöst)",
+          "text": "Fett aus Adipozyten",
           "explain": "Fettzellen erscheinen im HE-Schnitt leer, weil das Fett herausgelöst wird."
         }
       ],
@@ -532,7 +532,7 @@
       "image": "images/ds-duodenum-epithel.jpg",
       "options": [
         {
-          "text": "Einschichtig hochprismatisches Epithel (Zylinderepithel)",
+          "text": "Einschichtig hochprismatisches Epithel",
           "correct": true
         },
         {
@@ -563,13 +563,13 @@
           "correct": true
         },
         {
-          "text": "Extraepitheliale, zusammengesetzte Drüse"
+          "text": "Extraepitheliale, multizelluläre exokrine Drüse"
         },
         {
-          "text": "Endokrine Drüse ohne Ausführungsgang"
+          "text": "Intraepitheliale, unizelluläre endokrine Drüse"
         },
         {
-          "text": "Holokrine Drüse"
+          "text": "Extraepitheliale, multizelluläre holokrine Drüse"
         }
       ],
       "explanation": "**Präparat:** Duodenum, Zotten (JKU 68, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Fingerförmige Zotten, überzogen von **einer Lage hoher, schlanker Zellen** mit längsovalen Kernen in einer Reihe: einschichtig hochprismatisches Epithel. Dazwischen liegen helle, rundliche **Becherzellen**. Das Innere der Zotte ist zellreiches Bindegewebe. Dieses Bild ist typisch für die Darmschleimhaut.\n\n**Hintergrund:** Intraepithelial: Drüsenzellen liegen zwischen den Zellen eines Oberflächenepithels. Becherzellen sind das Beispiel für unizelluläre Drüsen.",
@@ -584,17 +584,17 @@
       "image": "images/ds-duodenum-schleimhaut.jpg",
       "options": [
         {
-          "text": "Mukös (zähflüssig, schleimig, enthält Muzine)",
+          "text": "Mukös",
           "correct": true
         },
         {
-          "text": "Serös (dünnflüssig, eiweißreich)"
+          "text": "Serös"
         },
         {
-          "text": "Gemischt seromukös"
+          "text": "Seromukös"
         },
         {
-          "text": "Holokrin (ganze Zelle wird zum Sekret)"
+          "text": "Holokrin"
         }
       ],
       "explanation": "**Präparat:** Duodenum (JKU 68, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Darmwand mit fingerförmigen **Zotten** zum Lumen und einschichtig hochprismatischem Epithel mit hellen **Becherzellen**. Den Abschnitt verrät die Submukosa: Nur im **Duodenum** liegen dort dicke Pakete heller, muköser **Brunner-Drüsen**.\n\n**Hintergrund:** Mukös: zähflüssig, enthält Muzine, weites Lumen. Beispiele laut Skript: Brunner-Drüsen im Duodenum, Ösophagus.",
@@ -750,17 +750,17 @@
       "image": "images/ds-trachea-epithel.jpg",
       "options": [
         {
-          "text": "Einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel)",
+          "text": "Mehrreihiges hochprismatisches Flimmerepithel",
           "correct": true
         },
         {
           "text": "Mehrschichtiges hochprismatisches Epithel"
         },
         {
-          "text": "Mehrschichtig unverhorntes Plattenepithel"
+          "text": "Mehrschichtiges unverhorntes Plattenepithel"
         },
         {
-          "text": "Einschichtig hochprismatisches Epithel mit Bürstensaum"
+          "text": "Einschichtiges hochprismatisches Epithel mit Bürstensaum"
         }
       ],
       "explanation": "**Präparat:** Trachea, Schleimhaut (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein hohes Epithel, dessen Kerne in **mehreren Höhen** liegen, mit einem feinen Saum aus **Kinozilien** auf der Oberfläche: einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel). Zusammen mit hyalinem Knorpel in der Wand spricht das für die Trachea.\n\n**Hintergrund:** Die Kerne liegen scheinbar in mehreren Reihen. Die oberste Kernreihe gehört zu den Hauptzellen, die bis an die Oberfläche reichen, die unterste zu den Basalzellen (Regeneration).",
@@ -775,20 +775,20 @@
       "image": "images/ds-trachea-epithel.jpg",
       "options": [
         {
-          "text": "Kinozilien, aktiv beweglich, Mikrotubuli im 9×2+2-Muster",
+          "text": "Kinozilien, aktiv beweglich, mit Mikrotubuli",
           "correct": true
         },
         {
-          "text": "Mikrovilli, unbeweglich, Aktinfilamente"
+          "text": "Mikrovilli, unbeweglich, mit Aktinfilamenten"
         },
         {
-          "text": "Stereozilien, lange Aktinfilamentbündel"
+          "text": "Stereozilien, unbeweglich, mit Aktinfilamenten"
         },
         {
-          "text": "Primäre Zilien, 9+0-Muster"
+          "text": "Primäre Zilien, unbeweglich, mit Mikrotubuli"
         }
       ],
-      "explanation": "**Präparat:** Trachea, Schleimhaut (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein hohes Epithel, dessen Kerne in **mehreren Höhen** liegen, mit einem feinen Saum aus **Kinozilien** auf der Oberfläche: einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel). Zusammen mit hyalinem Knorpel in der Wand spricht das für die Trachea.\n\n**Hintergrund:** Kinozilien kommen laut Skript im Flimmerepithel der Atemwege, in der Tuba uterina, den Ductuli efferentes und im Ependym vor.",
+      "explanation": "**Präparat:** Trachea, Schleimhaut (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein hohes Epithel, dessen Kerne in **mehreren Höhen** liegen, mit einem feinen Saum aus **Kinozilien** auf der Oberfläche: einschichtig mehrreihiges Flimmerepithel (respiratorisches Epithel). Zusammen mit hyalinem Knorpel in der Wand spricht das für die Trachea.\n\n**Hintergrund:** Kinozilien kommen laut Skript im Flimmerepithel der Atemwege, in der Tuba uterina, den Ductuli efferentes und im Ependym vor.\n\nGenauer: Kinozilien, aktiv beweglich, Mikrotubuli im 9×2+2-Muster.",
       "source": "VL-Skript ZUG Teil 1, S. 87"
     },
     {
@@ -922,13 +922,13 @@
           "correct": true
         },
         {
-          "text": "Alle Zellen, wie beim mehrreihigen Epithel"
+          "text": "Alle Zellen des Epithels"
         },
         {
           "text": "Nur die Superfizialzellen"
         },
         {
-          "text": "Keine, das Epithel liegt frei auf dem Muskel"
+          "text": "Basal- und Intermediärzellen"
         }
       ],
       "explanation": "**Präparat:** Ösophagus, Epithel (JKU 65, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Viele Zelllagen übereinander. Unten stehen kleine, dicht gepackte Zellen mit dunklen Kernen (Basalzellschicht), darüber werden die Zellen größer und heller (Intermediärschicht), zur Oberfläche hin immer flacher (Superfizialschicht). Dieses Abflachen nach oben kennzeichnet mehrschichtiges Plattenepithel.\n\n**Hintergrund:** Die Basalzellen bilden die Proliferationszone. Gliederung: Basalzellschicht, Intermediärschicht, Superfizialschicht.",
@@ -1026,7 +1026,7 @@
       "image": "images/ds-ureter-urothel.jpg",
       "options": [
         {
-          "text": "Urothel (Übergangsepithel)",
+          "text": "Urothel",
           "correct": true
         },
         {
@@ -1037,7 +1037,7 @@
           "text": "Einschichtig mehrreihiges Epithel"
         },
         {
-          "text": "Mehrschichtiges prismatisches Epithel"
+          "text": "Mehrschichtig prismatisches Epithel"
         }
       ],
       "explanation": "**Präparat:** Ureter, Schleimhaut (JKU 79, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein mehrschichtiges Epithel, dessen oberste Zellen **nicht abflachen**: An der Oberfläche liegen große, gewölbte **Deckzellen**. Das unterscheidet Urothel vom mehrschichtigen Plattenepithel. Die Zellen wirken hell, die Zellgrenzen sind gut zu sehen.\n\n**Hintergrund:** Urothel kleidet Nierenbecken, Ureter, Harnblase und den proximalen Teil der Urethra aus.",
@@ -1051,20 +1051,20 @@
       "image": "images/ds-ureter-uebersicht.jpg",
       "options": [
         {
-          "text": "Der Ureter ist ungedehnt; Urothel ist im ungedehnten Zustand deutlich höher als im gedehnten",
+          "text": "Das Organ ist ungedehnt, dann ist dieses Epithel besonders hoch",
           "correct": true
         },
         {
-          "text": "Das Urothel ist verhornt und deshalb verdickt"
+          "text": "Das Epithel ist verhornt, die Hornschicht verdickt es zusätzlich"
         },
         {
-          "text": "Es handelt sich um einen Tumor"
+          "text": "Das Epithel wuchert als Tumor und engt das Lumen von innen ein"
         },
         {
-          "text": "Das Urothel ist immer gleich hoch, das ist ein Schnittartefakt"
+          "text": "Das Organ ist stark gedehnt, dann ist dieses Epithel besonders hoch"
         }
       ],
-      "explanation": "**Präparat:** Ureter, Querschnitt (JKU 79, Azan), Übersicht.\n\n**Woran du es erkennst:** Ein kleines Rohr mit **sternförmigem Lumen**, weil die Schleimhaut im ungedehnten Zustand in Falten liegt. Innen ein dickes, helles Epithel, darum eine Wand aus Muskulatur und blauem Bindegewebe, außen Fettgewebe. Urothel plus sternförmiges Lumen in einem kleinen Rohr: Ureter.\n\n**Hintergrund:** Urothel ist sehr dehnungsfähig und passt sich dem Füllungszustand an. Bei Dehnung werden Reserve-Plaques (diskusförmige Vesikel) in die apikale Membran eingebaut.",
+      "explanation": "**Präparat:** Ureter, Querschnitt (JKU 79, Azan), Übersicht.\n\n**Woran du es erkennst:** Ein kleines Rohr mit **sternförmigem Lumen**, weil die Schleimhaut im ungedehnten Zustand in Falten liegt. Innen ein dickes, helles Epithel, darum eine Wand aus Muskulatur und blauem Bindegewebe, außen Fettgewebe. Urothel plus sternförmiges Lumen in einem kleinen Rohr: Ureter.\n\n**Hintergrund:** Urothel ist sehr dehnungsfähig und passt sich dem Füllungszustand an. Bei Dehnung werden Reserve-Plaques (diskusförmige Vesikel) in die apikale Membran eingebaut.\n\nGenauer: Der Ureter ist ungedehnt; Urothel ist im ungedehnten Zustand deutlich höher als im gedehnten.",
       "source": "VL-Skript ZUG Teil 1, S. 99"
     },
     {
@@ -1075,22 +1075,22 @@
       "image": "images/ds-ureter-urothel.jpg",
       "options": [
         {
-          "text": "Gut ausgebildete Zonula occludens mit vielen Leisten",
+          "text": "Gut ausgebildete Zonula occludens",
           "correct": true
         },
         {
-          "text": "Plattenförmige Areale der apikalen Membran mit Uroplakin",
+          "text": "Apikale Membranareale mit Uroplakin",
           "correct": true
         },
         {
-          "text": "Eine Hornschicht aus abgestorbenen Zellen",
+          "text": "Hornschicht aus abgestorbenen Zellen",
           "explain": "Urothel ist nicht verhornt."
         },
         {
-          "text": "Ein dichter Bürstensaum aus Mikrovilli"
+          "text": "Dichter Bürstensaum aus Mikrovilli"
         }
       ],
-      "explanation": "**Präparat:** Ureter, Schleimhaut (JKU 79, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein mehrschichtiges Epithel, dessen oberste Zellen **nicht abflachen**: An der Oberfläche liegen große, gewölbte **Deckzellen**. Das unterscheidet Urothel vom mehrschichtigen Plattenepithel. Die Zellen wirken hell, die Zellgrenzen sind gut zu sehen.",
+      "explanation": "**Präparat:** Ureter, Schleimhaut (JKU 79, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein mehrschichtiges Epithel, dessen oberste Zellen **nicht abflachen**: An der Oberfläche liegen große, gewölbte **Deckzellen**. Das unterscheidet Urothel vom mehrschichtigen Plattenepithel. Die Zellen wirken hell, die Zellgrenzen sind gut zu sehen.\n\nGenauer: Gut ausgebildete Zonula occludens mit vielen Leisten.",
       "source": "VL-Skript ZUG Teil 1, S. 99"
     },
     {
@@ -1199,13 +1199,13 @@
           "correct": true
         },
         {
-          "text": "Einschichtiges Plattenepithel"
+          "text": "Einschichtig unverhorntes Plattenepithel"
         },
         {
-          "text": "Mehrschichtiges prismatisches Epithel"
+          "text": "Mehrschichtig hochprismatisches Epithel"
         },
         {
-          "text": "Urothel"
+          "text": "Mehrschichtiges Übergangsepithel mit Deckzellen"
         }
       ],
       "explanation": "**Präparat:** Lippe, Epithel (JKU 60, Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Ein dickes Epithel aus vielen Zelllagen, an der Basis tief mit dem blauen Bindegewebe verzahnt (Bindegewebspapillen). Unten kleine, dicht stehende Basalzellen, zur Oberfläche hin immer flachere Zellen: mehrschichtiges Plattenepithel.\n\n**Hintergrund:** Laut Skript kommt unverhorntes Plattenepithel u. a. in der **Mundhöhle** vor. Zur Kontrolle: Unverhornt bedeutet, dass alle Zellen in allen Schichten erkennbare Kerne haben.",

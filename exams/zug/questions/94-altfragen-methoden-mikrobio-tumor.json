@@ -7,23 +7,23 @@
       "question": "Warum werden Zellen und Gewebe für histologische Präparate **fixiert**?",
       "options": [
         {
-          "text": "Damit Struktur und Zusammensetzung erhalten bleiben und Autolyse und Fäulnis verhindert werden",
+          "text": "Damit die Struktur erhalten bleibt und keine Autolyse eintritt",
           "correct": true
         },
         {
-          "text": "Damit die Zellen weiterleben und sich teilen können"
+          "text": "Damit die Zellen weiterleben und sich noch teilen können"
         },
         {
           "text": "Damit sich die Präparate leichter mit Trypanblau anfärben"
         },
         {
-          "text": "Damit die Lipide vollständig erhalten bleiben"
+          "text": "Damit die Lipide beim Einbetten vollständig erhalten bleiben"
         },
         {
-          "text": "Damit die Präparate durchsichtig werden"
+          "text": "Damit die Präparate für das Mikroskop durchsichtig werden"
         }
       ],
-      "explanation": "Fixierung (z. B. Formalin, Glutaraldehyd) vernetzt bzw. denaturiert Proteine, stoppt enzymatischen Selbstverdau (Autolyse) und bakteriellen Abbau und erhält die Struktur möglichst lebensnah.",
+      "explanation": "Fixierung (z. B. Formalin, Glutaraldehyd) vernetzt bzw. denaturiert Proteine, stoppt enzymatischen Selbstverdau (Autolyse) und bakteriellen Abbau und erhält die Struktur möglichst lebensnah. Genauer: Damit Struktur und Zusammensetzung erhalten bleiben und Autolyse und Fäulnis verhindert werden.",
       "source": "Altfragen 2019/20"
     },
     {
@@ -32,23 +32,23 @@
       "question": "Welche Aussage zur **Färbung** histologischer Präparate trifft zu?",
       "options": [
         {
-          "text": "Saure Farbstoffe wie Eosin werden von positiv geladenen (basischen) Strukturen gebunden, diese nennt man azidophil",
+          "text": "Saure Farbstoffe wie Eosin binden an basische Strukturen",
           "correct": true
         },
         {
-          "text": "Basophile Strukturen erscheinen im HE-Schnitt hellrot bis rosa"
+          "text": "Basophile Strukturen erscheinen im HE-Schnitt rosa"
         },
         {
-          "text": "Azidophile Strukturen erscheinen im HE-Schnitt dunkelblau bis lila"
+          "text": "Azidophile Strukturen erscheinen im HE-Schnitt dunkelblau"
         },
         {
-          "text": "Lipidreiche Strukturen erscheinen im Elektronenmikroskop nach Osmierung hell"
+          "text": "Lipidreiche Strukturen erscheinen im EM nach Osmierung hell"
         },
         {
-          "text": "Hämatoxylin färbt vor allem das Zytoplasma und Kollagen rot"
+          "text": "Hämatoxylin färbt vor allem Zytoplasma und Kollagen rot"
         }
       ],
-      "explanation": "**Basophil** (bindet basische Farbstoffe wie Hämatoxylin): Zellkerne, raues ER, Ribosomen (Nukleinsäuren) → blau-violett. **Azidophil/eosinophil** (bindet saure Farbstoffe wie Eosin): Zytoplasmaproteine, Kollagen, Hämoglobin → rot/rosa. Osmiumtetroxid bindet Lipide, sie erscheinen im EM **dunkel**.",
+      "explanation": "**Basophil** (bindet basische Farbstoffe wie Hämatoxylin): Zellkerne, raues ER, Ribosomen (Nukleinsäuren) → blau-violett. **Azidophil/eosinophil** (bindet saure Farbstoffe wie Eosin): Zytoplasmaproteine, Kollagen, Hämoglobin → rot/rosa. Osmiumtetroxid bindet Lipide, sie erscheinen im EM **dunkel**. Genauer: Saure Farbstoffe wie Eosin werden von positiv geladenen (basischen) Strukturen gebunden, diese nennt man azidophil.",
       "source": "Altfragen 2025"
     },
     {
@@ -57,23 +57,23 @@
       "question": "Welche Aussage zur **Trypanblau-Färbung** trifft zu?",
       "options": [
         {
-          "text": "Es färben sich nur tote Zellen an, weil Trypanblau nur durch geschädigte Membranen eindringt",
+          "text": "Es färben sich nur tote Zellen mit defekter Membran an",
           "correct": true
         },
         {
-          "text": "Es färben sich nur lebende Zellen an"
+          "text": "Es färben sich nur lebende Zellen mit intakter Membran an"
         },
         {
-          "text": "Lebende und tote Zellen färben sich gleich stark an"
+          "text": "Es färben sich lebende und tote Zellen gleich stark an"
         },
         {
-          "text": "Trypanblau färbt spezifisch die DNA im Zellkern"
+          "text": "Es färbt sich spezifisch die DNA im Zellkern an"
         },
         {
-          "text": "Trypanblau wird aktiv von lebenden Zellen aufgenommen und ausgeschieden"
+          "text": "Es wird von lebenden Zellen aktiv aufgenommen"
         }
       ],
-      "explanation": "Trypanblau ist eine **Ausschlussfärbung**: Intakte Membranen lassen den Farbstoff nicht durch, lebende Zellen bleiben hell. In toten Zellen bindet Trypanblau an Zellproteine. Mit der Neubauer-Kammer bestimmt man so die Vitalität.",
+      "explanation": "Trypanblau ist eine **Ausschlussfärbung**: Intakte Membranen lassen den Farbstoff nicht durch, lebende Zellen bleiben hell. In toten Zellen bindet Trypanblau an Zellproteine. Mit der Neubauer-Kammer bestimmt man so die Vitalität. Genauer: Es färben sich nur tote Zellen an, weil Trypanblau nur durch geschädigte Membranen eindringt.",
       "source": "Altfragen 2019/20, 2022/23, 2024, Zweittermin"
     },
     {
@@ -108,23 +108,23 @@
       "question": "Was ist ein **Organoid**?",
       "options": [
         {
-          "text": "Eine dreidimensionale, aus Stammzellen gezüchtete Mini-Organstruktur, die Aufbau und Funktion eines Organs teilweise nachbildet",
+          "text": "Eine aus Stammzellen gezüchtete dreidimensionale Mini-Organstruktur",
           "correct": true
         },
         {
-          "text": "Ein membranumhülltes Organell der Zelle"
+          "text": "Ein von einer Doppelmembran umhülltes Organell einer Stammzelle"
         },
         {
-          "text": "Eine zweidimensionale Monolayer-Kultur einer Zelllinie"
+          "text": "Eine zweidimensionale Monolayer-Kultur aus einer einzigen Zelllinie"
         },
         {
           "text": "Ein tierisches Organ, das für Transplantationen gezüchtet wird"
         },
         {
-          "text": "Ein Bakterium, das in einer Wirtszelle lebt"
+          "text": "Ein Bakterium, das dauerhaft in einer Wirtszelle lebt"
         }
       ],
-      "explanation": "Organoide entstehen aus pluripotenten oder adulten Stammzellen in einer 3D-Matrix (z. B. Matrigel). Sie dienen als Krankheitsmodelle und zum Testen von Medikamenten.",
+      "explanation": "Organoide entstehen aus pluripotenten oder adulten Stammzellen in einer 3D-Matrix (z. B. Matrigel). Sie dienen als Krankheitsmodelle und zum Testen von Medikamenten. Genauer: Eine dreidimensionale, aus Stammzellen gezüchtete Mini-Organstruktur, die Aufbau und Funktion eines Organs teilweise nachbildet.",
       "source": "Altfragen 2019/20"
     },
     {
@@ -133,23 +133,23 @@
       "question": "Was kennzeichnet die **indirekte Immunhistochemie**?",
       "options": [
         {
-          "text": "Ein unmarkierter Primärantikörper bindet das Antigen, ein markierter Sekundärantikörper bindet den Primärantikörper und verstärkt das Signal",
+          "text": "Ein markierter Sekundärantikörper bindet den Primärantikörper",
           "correct": true
         },
         {
-          "text": "Ein markierter Primärantikörper bindet direkt an das Antigen"
+          "text": "Ein markierter Primärantikörper bindet direkt das Antigen"
         },
         {
-          "text": "Das Antigen wird mit einem Farbstoff direkt angefärbt, ganz ohne Antikörper"
+          "text": "Ein Farbstoff bindet das Antigen ganz ohne Antikörper"
         },
         {
-          "text": "Ein Sekundärantikörper bindet direkt an das Antigen im Gewebe"
+          "text": "Ein markierter Sekundärantikörper bindet direkt das Antigen"
         },
         {
-          "text": "Das Gewebe wird mit radioaktiv markierter DNA hybridisiert"
+          "text": "Eine radioaktiv markierte DNA-Sonde bindet das Antigen"
         }
       ],
-      "explanation": "Bei der indirekten Methode binden mehrere markierte Sekundärantikörper (gegen das Fc-Teil der Spezies des Primärantikörpers) an jeden Primärantikörper: **Signalverstärkung** und flexibler Einsatz. Die direkte Methode nutzt einen markierten Primärantikörper.",
+      "explanation": "Bei der indirekten Methode binden mehrere markierte Sekundärantikörper (gegen das Fc-Teil der Spezies des Primärantikörpers) an jeden Primärantikörper: **Signalverstärkung** und flexibler Einsatz. Die direkte Methode nutzt einen markierten Primärantikörper. Genauer: Ein unmarkierter Primärantikörper bindet das Antigen, ein markierter Sekundärantikörper bindet den Primärantikörper und verstärkt das Signal.",
       "source": "Altfragen 2019/20, Nebentermin 2018/19 (rekonstruiert)"
     },
     {
@@ -383,14 +383,14 @@
       "question": "Was isoliert man als **PBMC**?",
       "options": [
         {
-          "text": "Einkernige Zellen des peripheren Blutes (Lymphozyten und Monozyten)",
+          "text": "Lymphozyten und Monozyten",
           "correct": true
         },
         {
-          "text": "Kernlose Blutzellen (Erythrozyten und Thrombozyten)"
+          "text": "Erythrozyten und Thrombozyten"
         },
         {
-          "text": "Granulozyten mit segmentiertem Kern"
+          "text": "Neutrophile und eosinophile Granulozyten"
         },
         {
           "text": "Viren aus dem Blutplasma"
@@ -399,7 +399,7 @@
           "text": "Bakterien aus Blutkulturen"
         }
       ],
-      "explanation": "PBMC = **P**eripheral **B**lood **M**ononuclear **C**ells, gewonnen z. B. über Ficoll-Dichtegradienten. Erythrozyten und Granulozyten sedimentieren dabei nach unten.",
+      "explanation": "PBMC = **P**eripheral **B**lood **M**ononuclear **C**ells, gewonnen z. B. über Ficoll-Dichtegradienten. Erythrozyten und Granulozyten sedimentieren dabei nach unten. Genauer: Einkernige Zellen des peripheren Blutes (Lymphozyten und Monozyten).",
       "source": "Altfragen Nebentermin 2018/19"
     },
     {
@@ -433,7 +433,7 @@
       "question": "Wo werden **Hemmhöfe** abgelesen?",
       "options": [
         {
-          "text": "Beim Antibiogramm (Agardiffusionstest)",
+          "text": "Beim Antibiogramm",
           "correct": true
         },
         {
@@ -458,23 +458,23 @@
       "question": "Was unterscheidet **gramnegative** von grampositiven Bakterien?",
       "options": [
         {
-          "text": "Gramnegative Bakterien besitzen eine dünne Mureinschicht und eine zusätzliche äußere Membran mit Lipopolysaccharid",
+          "text": "Sie besitzen eine dünne Mureinschicht und eine äußere Membran",
           "correct": true
         },
         {
-          "text": "Gramnegative Bakterien besitzen eine dicke Mureinschicht ohne äußere Membran"
+          "text": "Sie besitzen eine dicke Mureinschicht ohne äußere Membran"
         },
         {
-          "text": "Gramnegative Bakterien haben einen Zellkern"
+          "text": "Sie besitzen einen Zellkern mit einer doppelten Kernhülle"
         },
         {
-          "text": "Gramnegative Bakterien besitzen keine Zellwand"
+          "text": "Sie besitzen weder eine Mureinschicht noch eine Zellwand"
         },
         {
-          "text": "Gramnegative Bakterien färben sich bei der Gramfärbung dunkelblau-violett"
+          "text": "Sie färben sich bei der Gramfärbung dunkelblau-violett"
         }
       ],
-      "explanation": "**Grampositiv:** dicke Mureinschicht, behält den Kristallviolett-Iod-Komplex → blau-violett. **Gramnegativ:** dünne Mureinschicht + äußere Membran mit **LPS** (Endotoxin) → wird entfärbt, mit Safranin rot gegengefärbt.",
+      "explanation": "**Grampositiv:** dicke Mureinschicht, behält den Kristallviolett-Iod-Komplex → blau-violett. **Gramnegativ:** dünne Mureinschicht + äußere Membran mit **LPS** (Endotoxin) → wird entfärbt, mit Safranin rot gegengefärbt. Genauer: Gramnegative Bakterien besitzen eine dünne Mureinschicht und eine zusätzliche äußere Membran mit Lipopolysaccharid.",
       "source": "Altfragen 2019/20"
     },
     {
@@ -533,20 +533,20 @@
       "question": "Wie werden neu gebildete Viren aus der Wirtszelle **freigesetzt**?",
       "options": [
         {
-          "text": "Durch Knospung (Budding) bei behüllten Viren oder durch Lyse der Wirtszelle",
+          "text": "Durch Knospung oder Lyse der Wirtszelle",
           "correct": true
         },
         {
-          "text": "Durch Mitose der Wirtszelle"
+          "text": "Durch Mitose oder Meiose der Wirtszelle"
         },
         {
-          "text": "Durch Meiose der Wirtszelle"
+          "text": "Durch Zytokinese und Teilung der Wirtszelle"
         },
         {
           "text": "Durch Konjugation mit benachbarten Zellen"
         },
         {
-          "text": "Durch Phagozytose in Nachbarzellen"
+          "text": "Durch Phagozytose der ganzen Wirtszelle"
         }
       ],
       "explanation": "Behüllte Viren (z. B. HIV, Influenza) knospen an der Zellmembran und nehmen dabei ein Stück Membran als Hülle mit. Unbehüllte Viren werden meist durch **Lyse** freigesetzt.",
@@ -583,23 +583,23 @@
       "question": "Was verursacht den **Leukozytenadhäsionsdefekt** (LAD)?",
       "options": [
         {
-          "text": "Ein angeborener Defekt der Adhäsionsmoleküle, die Leukozyten zum Andocken ans Endothel brauchen, z. B. fehlende β~2~-Integrine (LAD I) oder Selektin-Liganden (LAD II)",
+          "text": "Ein angeborener Defekt der Adhäsionsmoleküle",
           "correct": true
         },
         {
-          "text": "Ein Überschuss an Selektinen"
+          "text": "Ein Überschuss an Selektinen auf dem Endothel"
         },
         {
-          "text": "Ein Überschuss an Integrinen"
+          "text": "Ein Überschuss an Integrinen auf Leukozyten"
         },
         {
-          "text": "Eine Mutation der Cadherin-Gene"
+          "text": "Eine angeborene Mutation der Cadherin-Gene"
         },
         {
-          "text": "Eine übermäßige Auswanderung von Leukozyten ins Gewebe"
+          "text": "Eine übermäßige Auswanderung von Leukozyten"
         }
       ],
-      "explanation": "Bei LAD können Leukozyten nicht am Endothel rollen bzw. fest haften und nicht ins Gewebe auswandern: schwere bakterielle Infektionen ohne Eiter, sehr hohe Leukozytenzahl im Blut. LAD I: CD18 (β~2~-Integrin) fehlt, LAD II: Fucosylierung der Selektin-Liganden gestört.",
+      "explanation": "Bei LAD können Leukozyten nicht am Endothel rollen bzw. fest haften und nicht ins Gewebe auswandern: schwere bakterielle Infektionen ohne Eiter, sehr hohe Leukozytenzahl im Blut. LAD I: CD18 (β~2~-Integrin) fehlt, LAD II: Fucosylierung der Selektin-Liganden gestört. Genauer: Ein angeborener Defekt der Adhäsionsmoleküle, die Leukozyten zum Andocken ans Endothel brauchen, z. B. fehlende β~2~-Integrine (LAD I) oder Selektin-Liganden (LAD II).",
       "source": "Altfragen 2025"
     },
     {
@@ -608,7 +608,7 @@
       "question": "Was versteht man unter der **Dignität** eines Tumors?",
       "options": [
         {
-          "text": "Sein biologisches Verhalten im Gesamtorganismus, also ob er gutartig oder bösartig ist",
+          "text": "Die Einordnung als gutartig oder bösartig",
           "correct": true
         },
         {
@@ -618,13 +618,13 @@
           "text": "Die Zahl der Metastasen zum Zeitpunkt der Diagnose"
         },
         {
-          "text": "Die Angabe, ob der Tumor aus epithelialem oder mesenchymalem Gewebe stammt"
+          "text": "Die Herkunft aus epithelialem oder mesenchymalem Gewebe"
         },
         {
-          "text": "Den Differenzierungsgrad der Tumorzellen (Grading)"
+          "text": "Der Differenzierungsgrad der einzelnen Tumorzellen"
         }
       ],
-      "explanation": "Dignität = „Wertigkeit“: **benigne**, **semimaligne** (lokal destruierend, kaum Metastasen) oder **maligne**. Mutationen pro Megabase = Tumormutationslast, Herkunftsgewebe = Histogenese, Differenzierungsgrad = Grading.",
+      "explanation": "Dignität = „Wertigkeit“: **benigne**, **semimaligne** (lokal destruierend, kaum Metastasen) oder **maligne**. Mutationen pro Megabase = Tumormutationslast, Herkunftsgewebe = Histogenese, Differenzierungsgrad = Grading. Genauer: Sein biologisches Verhalten im Gesamtorganismus, also ob er gutartig oder bösartig ist.",
       "source": "Altfragen 2023, 2025 (Altfrage)"
     },
     {
@@ -633,23 +633,23 @@
       "question": "Was ist eine **Fistel**?",
       "options": [
         {
-          "text": "Eine nicht natürliche, röhrenförmige Verbindung zwischen zwei Hohlorganen oder zwischen einem Organ und der Körperoberfläche",
+          "text": "Eine nicht natürliche, röhrenförmige Verbindung zwischen Hohlorganen",
           "correct": true
         },
         {
-          "text": "Ein ausgedehnter Gewebeuntergang durch Abschnürung der Blutzufuhr"
+          "text": "Ein ausgedehnter Gewebeuntergang durch abgeschnürte Blutzufuhr"
         },
         {
-          "text": "Ein Rückstau von Gallenflüssigkeit"
+          "text": "Ein Rückstau von Gallenflüssigkeit in die Leber"
         },
         {
           "text": "Ein Darmverschluss durch einen von außen drückenden Tumor"
         },
         {
-          "text": "Eine sackförmige Ausstülpung der Darmwand"
+          "text": "Eine sackförmige Ausstülpung der Darmwand nach außen"
         }
       ],
-      "explanation": "Fisteln entstehen z. B. bei Morbus Crohn, durch Tumoren oder nach Operationen. Gewebeuntergang durch fehlende Durchblutung = Infarkt/Nekrose, Ausstülpung = Divertikel, Darmverschluss = Ileus.",
+      "explanation": "Fisteln entstehen z. B. bei Morbus Crohn, durch Tumoren oder nach Operationen. Gewebeuntergang durch fehlende Durchblutung = Infarkt/Nekrose, Ausstülpung = Divertikel, Darmverschluss = Ileus. Genauer: Eine nicht natürliche, röhrenförmige Verbindung zwischen zwei Hohlorganen oder zwischen einem Organ und der Körperoberfläche.",
       "source": "Altfragen 2023, 2025 (Altfrage)"
     },
     {
@@ -658,23 +658,23 @@
       "question": "Was versteht man unter **Kachexie**?",
       "options": [
         {
-          "text": "Einen krankheitsbedingten starken Gewichtsverlust mit Abbau von Muskel- und Fettgewebe, z. B. bei Tumorerkrankungen",
+          "text": "Einen krankheitsbedingten Abbau von Muskel- und Fettgewebe",
           "correct": true
         },
         {
-          "text": "Die Verdrängung von Gewebe durch einen Tumor, die zur Nekrose führt"
+          "text": "Eine tumorbedingte Verdrängung von Gewebe mit Nekrose"
         },
         {
           "text": "Eine chronische Entzündung der Magenschleimhaut"
         },
         {
-          "text": "Eine Essstörung mit absichtlicher Nahrungsverweigerung (Anorexia nervosa)"
+          "text": "Eine Essstörung mit absichtlicher Nahrungsverweigerung"
         },
         {
-          "text": "Einen Rückstau von Gallenflüssigkeit in die Leber"
+          "text": "Einen krankheitsbedingten Rückstau von Gallenflüssigkeit"
         }
       ],
-      "explanation": "Tumorkachexie entsteht durch Entzündungsmediatoren (z. B. TNF-α, IL-6) und einen veränderten Stoffwechsel, nicht nur durch zu wenig Nahrung.",
+      "explanation": "Tumorkachexie entsteht durch Entzündungsmediatoren (z. B. TNF-α, IL-6) und einen veränderten Stoffwechsel, nicht nur durch zu wenig Nahrung. Genauer: Einen krankheitsbedingten starken Gewichtsverlust mit Abbau von Muskel- und Fettgewebe, z. B. bei Tumorerkrankungen.",
       "source": "Altfragen 2023"
     },
     {
@@ -708,23 +708,23 @@
       "question": "Welche Aussage zur **epithelial-mesenchymalen Transition (EMT)** trifft zu?",
       "options": [
         {
-          "text": "Epithelzellen verlieren ihre Zell-Zell-Kontakte und Polarität und werden beweglich, z. B. bei Embryonalentwicklung, Wundheilung und Metastasierung",
+          "text": "Epithelzellen verlieren ihre Polarität und werden beweglich",
           "correct": true
         },
         {
-          "text": "EMT kommt bei Krebszellen nicht vor"
+          "text": "Bei Krebszellen kommt eine EMT grundsätzlich nicht vor"
         },
         {
-          "text": "EMT wird bei einer Chemotherapie als Zeichen des Therapieerfolgs gewertet"
+          "text": "Eine EMT gilt bei der Chemotherapie als Zeichen des Erfolgs"
         },
         {
-          "text": "Bei der EMT steigt die Expression von E-Cadherin"
+          "text": "Die Expression von E-Cadherin steigt bei der EMT an"
         },
         {
-          "text": "Bei der EMT wandeln sich Fibroblasten durch Telomerase in Epithel um"
+          "text": "Fibroblasten wandeln sich durch Telomerase in Epithel um"
         }
       ],
-      "explanation": "Bei der EMT wird **E-Cadherin herunterreguliert** (Verlust der Adhärens-Kontakte), mesenchymale Marker wie Vimentin und N-Cadherin steigen. Tumorzellen nutzen die EMT für Invasion und Metastasierung.",
+      "explanation": "Bei der EMT wird **E-Cadherin herunterreguliert** (Verlust der Adhärens-Kontakte), mesenchymale Marker wie Vimentin und N-Cadherin steigen. Tumorzellen nutzen die EMT für Invasion und Metastasierung. Genauer: Epithelzellen verlieren ihre Zell-Zell-Kontakte und Polarität und werden beweglich, z. B. bei Embryonalentwicklung, Wundheilung und Metastasierung.",
       "source": "Altfragen 2019/20, 2025"
     },
     {
@@ -758,7 +758,7 @@
       "question": "Was führt **nicht** zu einem erhöhten Krebsrisiko?",
       "options": [
         {
-          "text": "Eine akute bakterielle Bindehautentzündung durch Staphylokokken oder Streptokokken",
+          "text": "Eine akute bakterielle Bindehautentzündung",
           "correct": true
         },
         {
@@ -768,10 +768,10 @@
           "text": "Eine chronische Refluxösophagitis"
         },
         {
-          "text": "Eine Infektion mit humanen Papillomviren (HPV 16/18)"
+          "text": "Eine Infektion mit humanen Papillomviren"
         },
         {
-          "text": "Eine Infektion mit dem Epstein-Barr-Virus (Pfeiffersches Drüsenfieber)"
+          "text": "Eine Infektion mit dem Epstein-Barr-Virus"
         }
       ],
       "explanation": "Krebsfördernd sind vor allem **chronische** Entzündungen und onkogene Erreger: *H. pylori* (Magenkarzinom, MALT-Lymphom), Reflux (Barrett-Ösophagus → Adenokarzinom), HPV (Zervixkarzinom), EBV (Burkitt-Lymphom, Nasopharynxkarzinom). Eine **akute**, ausheilende Konjunktivitis erhöht das Risiko nicht.",
@@ -808,7 +808,7 @@
       "question": "Was ist ein **Primärtumor**?",
       "options": [
         {
-          "text": "Der Tumor am Ort seiner Entstehung, von dem Metastasen ausgehen können",
+          "text": "Der Tumor am Ort seiner Entstehung",
           "correct": true
         },
         {
@@ -818,13 +818,13 @@
           "text": "Ein gutartiger Tumor, der nie metastasiert"
         },
         {
-          "text": "Ein Tumor, der aus mehreren Geweben gleichzeitig entsteht"
+          "text": "Ein Tumor aus mehreren Geweben zugleich"
         },
         {
-          "text": "Der Tumor, der bei einem Patienten zuerst behandelt werden muss"
+          "text": "Der Tumor, der zuerst behandelt werden muss"
         }
       ],
-      "explanation": "Primärtumor = Ursprungstumor. **Metastasen** (Tochtergeschwülste) entstehen durch Verschleppung von Tumorzellen über Lymphe, Blut oder Körperhöhlen und tragen die Eigenschaften des Primärtumors.",
+      "explanation": "Primärtumor = Ursprungstumor. **Metastasen** (Tochtergeschwülste) entstehen durch Verschleppung von Tumorzellen über Lymphe, Blut oder Körperhöhlen und tragen die Eigenschaften des Primärtumors. Genauer: Der Tumor am Ort seiner Entstehung, von dem Metastasen ausgehen können.",
       "source": "Altfragen Nebentermin 2018/19, 2019/20 (rekonstruiert)"
     },
     {
@@ -833,20 +833,20 @@
       "question": "Ein Bild zeigt eine gestielte Vorwölbung der Dickdarmschleimhaut ins Lumen (**Darmpolyp**, Adenom). Welche Aussage trifft zu?",
       "options": [
         {
-          "text": "Kolorektale Adenome sind Vorläufer des Kolonkarzinoms (Adenom-Karzinom-Sequenz) und werden bei der Koloskopie entfernt",
+          "text": "Adenome sind Vorläufer des Kolonkarzinoms und werden entfernt",
           "correct": true
         },
         {
-          "text": "Darmpolypen sind immer bösartig und metastasieren früh"
+          "text": "Adenome sind immer bösartig und metastasieren sehr früh"
         },
         {
-          "text": "Darmpolypen entstehen aus der glatten Muskulatur der Darmwand"
+          "text": "Adenome entstehen aus der glatten Muskulatur der Darmwand"
         },
         {
-          "text": "Darmpolypen sind Fisteln zwischen Darm und Haut"
+          "text": "Adenome sind Verbindungen zwischen Darm und Haut"
         },
         {
-          "text": "Darmpolypen bilden sich nach einiger Zeit immer von selbst zurück"
+          "text": "Adenome bilden sich nach einiger Zeit immer von selbst zurück"
         }
       ],
       "explanation": "Bei der **Adenom-Karzinom-Sequenz** sammeln Epithelzellen schrittweise Mutationen an (z. B. APC, KRAS, p53). Deshalb entfernt man Adenome bei der Vorsorge-Koloskopie.",
@@ -858,20 +858,20 @@
       "question": "Was ist **Apoptose**?",
       "options": [
         {
-          "text": "Ein programmierter, kontrollierter Zelltod ohne Entzündungsreaktion",
+          "text": "Ein kontrollierter Zelltod ohne Entzündungsreaktion",
           "correct": true
         },
         {
           "text": "Ein unkontrollierter Zelltod mit Schwellung der Zelle"
         },
         {
-          "text": "Der Abbau zelleigener Bestandteile durch Autophagosomen"
+          "text": "Ein Abbau zelleigener Bestandteile durch Autophagosomen"
         },
         {
-          "text": "Eine Zellteilung mit ungleichen Tochterzellen"
+          "text": "Eine Zellteilung mit zwei ungleichen Tochterzellen"
         },
         {
-          "text": "Der Zelltod durch Erfrieren des Gewebes"
+          "text": "Ein Zelltod durch das Erfrieren des Gewebes"
         }
       ],
       "explanation": "Apoptose: Schrumpfung, Chromatinkondensation, DNA-Fragmentierung, Bläschenbildung (Blebbing), Zerfall in **Apoptosekörperchen**, die Makrophagen phagozytieren, ohne Entzündung.",
@@ -908,23 +908,23 @@
       "question": "Was passiert bei der **Nekrose**?",
       "options": [
         {
-          "text": "Unkontrollierter Zelltod: Die Zelle schwillt an, die Membran reißt und der Inhalt löst eine Entzündung aus",
+          "text": "Die Zelle schwillt an, reißt und löst eine Entzündung aus",
           "correct": true
         },
         {
-          "text": "Die Zelle schrumpft und zerfällt geordnet in Apoptosekörperchen"
+          "text": "Die Zelle schrumpft und zerfällt in Apoptosekörperchen"
         },
         {
-          "text": "Der Zelltod wird über Caspasen kontrolliert und ist energieabhängig"
+          "text": "Die Zelle stirbt energieabhängig und durch Caspasen gesteuert"
         },
         {
           "text": "Die Zelle baut ihre eigenen Organellen in Autophagosomen ab"
         },
         {
-          "text": "Die Zelle teilt sich unkontrolliert"
+          "text": "Die Zelle teilt sich unkontrolliert und verdrängt ihre Nachbarn"
         }
       ],
-      "explanation": "Nekrose entsteht durch äußere Schädigung (Ischämie, Toxine, Hitze): Energiemangel → Ionenpumpen versagen → Wassereinstrom, **Schwellung**, Ruptur, **Entzündung**.",
+      "explanation": "Nekrose entsteht durch äußere Schädigung (Ischämie, Toxine, Hitze): Energiemangel → Ionenpumpen versagen → Wassereinstrom, **Schwellung**, Ruptur, **Entzündung**. Genauer: Unkontrollierter Zelltod: Die Zelle schwillt an, die Membran reißt und der Inhalt löst eine Entzündung aus.",
       "source": "Altfragen 2022/23"
     },
     {
@@ -958,7 +958,7 @@
       "question": "Welche Aussage zur **Autophagie** trifft **nicht** zu?",
       "options": [
         {
-          "text": "Sie findet nur statt, wenn die Zelle hungert",
+          "text": "Sie findet nur in hungernden Zellen statt",
           "correct": true
         },
         {
@@ -983,23 +983,23 @@
       "question": "Was definiert eine **Stammzelle**?",
       "options": [
         {
-          "text": "Eine relativ undifferenzierte Zelle, die sich selbst erneuern kann und bei ihrer Teilung auch differenzierte Zellen hervorbringt",
+          "text": "Eine Zelle, die sich selbst erneuert und differenzierte Zellen bildet",
           "correct": true
         },
         {
-          "text": "Eine voll ausdifferenzierte Zelle, die sich nicht mehr teilt"
+          "text": "Eine Zelle, die voll ausdifferenziert ist und sich nicht mehr teilt"
         },
         {
           "text": "Eine Zelle, die sich unbegrenzt teilt, aber nie differenziert"
         },
         {
-          "text": "Eine Zelle, die nur im Embryo vorkommt"
+          "text": "Eine Zelle, die nur im Embryo vorkommt und nach der Geburt fehlt"
         },
         {
-          "text": "Eine Tumorzelle mit hoher Telomeraseaktivität"
+          "text": "Eine Tumorzelle, die eine besonders hohe Telomeraseaktivität hat"
         }
       ],
-      "explanation": "Stammzellen: **Selbsterneuerung** + **Differenzierungspotenzial**. Sie leben in **Stammzellnischen**, die ihre Teilung und Differenzierung steuern. Adulte Stammzellen gibt es z. B. im Knochenmark, Darmkrypten und Basalschicht der Epidermis.",
+      "explanation": "Stammzellen: **Selbsterneuerung** + **Differenzierungspotenzial**. Sie leben in **Stammzellnischen**, die ihre Teilung und Differenzierung steuern. Adulte Stammzellen gibt es z. B. im Knochenmark, Darmkrypten und Basalschicht der Epidermis. Genauer: Eine relativ undifferenzierte Zelle, die sich selbst erneuern kann und bei ihrer Teilung auch differenzierte Zellen hervorbringt.",
       "source": "Altfragen 2022/23, 2025"
     },
     {
@@ -1008,20 +1008,20 @@
       "question": "Was ist eine **asymmetrische Zellteilung**?",
       "options": [
         {
-          "text": "Aus einer Stammzelle entstehen eine Stammzelle und eine Zelle, die sich differenziert",
+          "text": "Es entstehen eine Stammzelle und eine sich differenzierende Zelle",
           "correct": true
         },
         {
-          "text": "Aus einer Zelle entstehen zwei identische Stammzellen"
+          "text": "Es entstehen zwei identische Stammzellen aus einer Stammzelle"
         },
         {
-          "text": "Aus einer Zelle entstehen zwei differenzierte Tochterzellen"
+          "text": "Es entstehen zwei differenzierte Tochterzellen aus einer Stammzelle"
         },
         {
-          "text": "Eine Zelle teilt sich ohne vorherige DNA-Replikation"
+          "text": "Es entstehen zwei Zellen ohne vorherige Verdopplung der DNA"
         },
         {
-          "text": "Eine Tumorzelle teilt sich in zwei ungleich große Zellen"
+          "text": "Es entstehen zwei ungleich große Zellen aus einer Tumorzelle"
         }
       ],
       "explanation": "Die asymmetrische Teilung hält den Stammzellpool konstant und liefert gleichzeitig Nachschub an differenzierten Zellen. Störungen der symmetrischen Teilung (zu viele Stammzellen) können zu Tumoren führen, Störungen der asymmetrischen zu Gewebeschäden.",

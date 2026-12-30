@@ -14,30 +14,35 @@
         { "text": "Andere Neurone", "correct": true },
         { "text": "Gliazellen", "correct": true },
         { "text": "Blutgefäße", "correct": true },
-        { "text": "Zellen der EZM bzw. Bindegewebe (im PNS)", "correct": true }
-      ], "explanation": "Daraus ergeben sich funktionelle Wechselwirkungen.", "source": "VL-Skript ZUG Teil 2, S. 113" },
+        { "text": "Bindegewebe im PNS", "correct": true },
+        { "text": "Flimmerepithel der Atemwege" },
+        { "text": "Lumen des Magens" }
+      ], "explanation": "Daraus ergeben sich funktionelle Wechselwirkungen. Genauer: Zellen der EZM bzw. Bindegewebe (im PNS).", "source": "VL-Skript ZUG Teil 2, S. 113" },
     { "id": "ngv-soma-funktion", "type": "single", "question": "Wie bezeichnet das Skript die Funktion des **Somas (Perikaryon)**?",
       "options": [
         { "text": "Metabolische Zentrale und Verrechnungsstation", "correct": true },
-        { "text": "Effektorischer, fortleitender Fortsatz" },
-        { "text": "Ort der Myelinbildung" },
-        { "text": "Reine Speicherstruktur ohne Stoffwechsel" }
+        { "text": "Effektorischer Fortsatz und Fortleitungsstrecke" },
+        { "text": "Ort der Myelinbildung und elektrischen Isolation" },
+        { "text": "Reine Speicherstruktur ohne eigenen Stoffwechsel" }
       ], "source": "VL-Skript ZUG Teil 2, S. 113" },
     { "id": "ngv-neuron-organellen", "type": "multiple", "question": "Welche Merkmale hat ein **typisches Neuron** laut Skript?",
       "options": [
-        { "text": "Deutlicher euchromatinreicher Kern, der stark gelappt sein kann", "correct": true },
-        { "text": "Reichlich Mitochondrien, auch in Dendriten und Axon", "correct": true },
+        { "text": "Deutlicher euchromatinreicher Kern", "correct": true },
+        { "text": "Reichlich Mitochondrien, auch im Axon", "correct": true },
         { "text": "Zahlreiche kleinere Golgi-Apparate", "correct": true },
-        { "text": "Viel rER im Soma (Nissl-Schollen) und reichlich glattes ER, auch in Dendriten und Dornen", "correct": true },
-        { "text": "Viel rER im Axon", "explain": "Im Axon fehlt rER, das ist ein wichtiges Unterscheidungskriterium." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 113" },
+        { "text": "Viel rER im Soma und reichlich glattes ER", "correct": true },
+        { "text": "Viel rER im gesamten Verlauf des Axons", "explain": "Im Axon fehlt rER, das ist ein wichtiges Unterscheidungskriterium." },
+        { "text": "Kleiner, dichter Kern ohne Nukleolus" }
+      ],
+      "explanation": "Genauer: Deutlicher euchromatinreicher Kern, der stark gelappt sein kann • Reichlich Mitochondrien, auch in Dendriten und Axon • Viel rER im Soma (Nissl-Schollen) und reichlich glattes ER, auch in Dendriten und Dornen.", "source": "VL-Skript ZUG Teil 2, S. 113" },
     { "id": "ngv-dendrit-funktion", "type": "multiple", "question": "Welche Aufgaben haben **Dendriten**?",
       "options": [
-        { "text": "Sie nehmen Erregungen anderer Zellen auf und leiten sie zum Soma", "correct": true },
-        { "text": "Sie vergrößern die Oberfläche, damit mehr Synapsen Platz haben", "correct": true },
-        { "text": "Sie leiten Erregung vom Soma weg zur Zielzelle", "explain": "Das ist die Aufgabe des Axons." },
-        { "text": "Sie bilden Myelin" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 113" },
+        { "text": "Sie nehmen Erregungen auf und leiten sie zum Soma", "correct": true },
+        { "text": "Sie bieten durch ihre Oberfläche Platz für Synapsen", "correct": true },
+        { "text": "Sie leiten Erregungen vom Soma weg zur Zielzelle", "explain": "Das ist die Aufgabe des Axons." },
+        { "text": "Sie bilden die Myelinscheide um benachbarte Axone" }
+      ],
+      "explanation": "Genauer: Sie nehmen Erregungen anderer Zellen auf und leiten sie zum Soma • Sie vergrößern die Oberfläche, damit mehr Synapsen Platz haben.", "source": "VL-Skript ZUG Teil 2, S. 113" },
     { "id": "ngv-golgi-typ-merkmale", "type": "multiple", "question": "Welche Merkmale haben **Golgi-Typ-II-Neurone** (Interneurone)?",
       "options": [
         { "text": "Kleines Soma", "correct": true },
@@ -47,11 +52,12 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 115" },
     { "id": "ngv-aktin-neuron", "type": "single", "question": "Welche Rolle haben **Aktinfilamente** im Neuron laut Skript?",
       "options": [
-        { "text": "Sie bilden unter der Plasmamembran der gesamten Zelle ein Stützgerüst (Formgebung)", "correct": true },
+        { "text": "Sie bilden unter der Plasmamembran ein Stützgerüst", "correct": true },
         { "text": "Sie sind die Schienen des schnellen axonalen Transports" , "explain": "Das sind Mikrotubuli (Kinesin, Dynein)." },
-        { "text": "Sie bilden die Myelinscheide" },
-        { "text": "Sie kommen im Neuron nicht vor" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 116" },
+        { "text": "Sie bilden zwischen den Lamellen die Myelinscheide" },
+        { "text": "Sie kommen nur in Gliazellen und nicht im Neuron vor" }
+      ],
+      "explanation": "Genauer: Sie bilden unter der Plasmamembran der gesamten Zelle ein Stützgerüst (Formgebung).", "source": "VL-Skript ZUG Teil 2, S. 116" },
     { "id": "ngv-axon-proteinsynthese", "type": "single", "question": "Wo findet im Axon laut Skript **ausnahmsweise** Proteinbiosynthese statt?",
       "options": [
         { "text": "Im Wachstumskegel", "correct": true },
@@ -67,11 +73,12 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 116" },
     { "id": "ngv-synapse-def", "type": "single", "question": "Wie definiert das Skript eine **Synapse**?",
       "options": [
-        { "text": "Kontaktstelle zwischen zwei Neuronen oder zwischen Neuron und Effektorzelle, die der Reizübertragung dient", "correct": true },
-        { "text": "Jede Kontaktstelle zwischen zwei Gliazellen" },
-        { "text": "Der Übergang vom Soma zum Axon" },
-        { "text": "Der Ranvier-Schnürring" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 120" },
+        { "text": "Kontaktstelle zur Reizübertragung zwischen Neuron und Folgezelle", "correct": true },
+        { "text": "Kontaktstelle zum Stoffaustausch zwischen zwei Gliazellen" },
+        { "text": "Übergangsstelle am Soma, an der das Axon entspringt" },
+        { "text": "Unterbrechung der Myelinscheide zwischen zwei Internodien" }
+      ],
+      "explanation": "Genauer: Kontaktstelle zwischen zwei Neuronen oder zwischen Neuron und Effektorzelle, die der Reizübertragung dient.", "source": "VL-Skript ZUG Teil 2, S. 120" },
     { "id": "ngv-synapse-abstand", "type": "matching", "question": "Ordne die Abstände zwischen den Zellen zu.",
       "pairs": [
         { "left": "Elektrische Synapse", "right": "Ca. 3,5 nm" },
@@ -97,7 +104,8 @@
         { "text": "Dopaminerg, serotonerg", "correct": true },
         { "text": "Glutamaterg, GABAerg", "correct": true },
         { "text": "Peptiderg", "correct": true },
-        { "text": "Connexinerg" }
+        { "text": "Connexinerg, claudinerg" },
+        { "text": "Myelinerg" }
       ], "source": "VL-Skript ZUG Teil 2, S. 120" },
     { "id": "ngv-exzitatorisch-em", "type": "single", "question": "Im EM-Bild siehst du eine axodendritische Synapse mit **runden** Vesikeln und einer **postsynaptischen Verdichtung, die breiter ist** als die präsynaptische. Was liegt vor?",
       "options": [
@@ -108,11 +116,13 @@
       ], "explanation": "Postsynaptisch entsteht eine Depolarisation.", "source": "VL-Skript ZUG Teil 2, S. 121" },
     { "id": "ngv-gliotransmitter", "type": "multiple", "question": "Welche Aussagen zu **Gliotransmittern** treffen laut Skript zu?",
       "options": [
-        { "text": "Starke synaptische Aktivität erhöht das intrazelluläre Ca^2+^ in Astrozyten", "correct": true },
-        { "text": "Astrozyten setzen dann neuromodulierende Substanzen wie ATP frei", "correct": true },
-        { "text": "Diese können entferntere Synapsen dämpfen (laterale Hemmung)", "correct": true },
-        { "text": "Gliotransmitter werden von Oligodendrozyten in die Myelinscheide abgegeben" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 122" },
+        { "text": "Synaptische Aktivität erhöht das Ca^2+^ in Astrozyten", "correct": true },
+        { "text": "Astrozyten setzen Substanzen wie ATP frei", "correct": true },
+        { "text": "Sie können entferntere Synapsen dämpfen", "correct": true },
+        { "text": "Oligodendrozyten geben sie in die Myelinscheide ab" },
+        { "text": "Sie werden nur von Neuronen gebildet und gespeichert" }
+      ],
+      "explanation": "Genauer: Starke synaptische Aktivität erhöht das intrazelluläre Ca^2+^ in Astrozyten • Astrozyten setzen dann neuromodulierende Substanzen wie ATP frei • Diese können entferntere Synapsen dämpfen (laterale Hemmung).", "source": "VL-Skript ZUG Teil 2, S. 122" },
     { "id": "ngv-aktive-zone", "type": "matching", "question": "Ordne die Orte an der chemischen Synapse zu.",
       "pairs": [
         { "left": "Aktive Zone (präsynaptische Verdichtung)", "right": "Ort der Exozytose der Transmittervesikel" },
@@ -122,16 +132,17 @@
     { "id": "ngv-transmitter-ende", "type": "multiple", "question": "Wodurch wird die **Transmitterwirkung beendet**?",
       "options": [
         { "text": "Rücktransport in die Präsynapse", "correct": true },
-        { "text": "Enzymatischer Verdau im synaptischen Spalt", "correct": true },
-        { "text": "Aufnahme durch Astrozyten (z. B. Glutamat)", "correct": true },
-        { "text": "Diffusion durch Gap junctions in die Postsynapse" }
+        { "text": "Enzymatischer Verdau im Spalt", "correct": true },
+        { "text": "Aufnahme durch Astrozyten", "correct": true },
+        { "text": "Diffusion durch Gap junctions in die Postsynapse" },
+        { "text": "Einbau in die Myelinscheide des Axons" }
       ], "source": "VL-Skript ZUG Teil 2, S. 122, 123" },
     { "id": "ngv-astro-bindegewebe", "type": "single", "question": "Warum wird Astrozyten klassisch eine **mechanische Stützfunktion** zugeschrieben?",
       "options": [
         { "text": "Weil das ZNS kein faseriges Bindegewebe besitzt", "correct": true },
-        { "text": "Weil Astrozyten Kollagen Typ I bilden" },
-        { "text": "Weil Astrozyten Myelin bilden" },
-        { "text": "Weil sie die größten Zellen des ZNS sind" }
+        { "text": "Weil sie im ZNS Kollagen Typ I bilden und abgeben" },
+        { "text": "Weil sie um die Axone des ZNS Myelin bilden" },
+        { "text": "Weil sie die einzigen Zellen mit Zytoskelett sind" }
       ], "explanation": "Astrozyten sind die häufigste Gliazelle im ZNS.", "source": "VL-Skript ZUG Teil 2, S. 123" },
     { "id": "ngv-ependym-kontakte", "type": "multiple", "question": "Welche Aussagen zu **Ependymzellen** treffen laut Skript zu?",
       "options": [
@@ -143,35 +154,40 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 124" },
     { "id": "ngv-mikroglia-herkunft", "type": "single", "question": "Woher stammen **Mikrogliazellen** embryologisch?",
       "options": [
-        { "text": "Aus dem Monozyten-Makrophagen-System des Knochenmarks, Einwanderung schon in der Fetalperiode", "correct": true },
-        { "text": "Aus der Neuralleiste" , "explain": "Aus der Neuralleiste stammen laut Skript die Perizyten bzw. myokontraktilen Zellen." },
-        { "text": "Aus dem Ependym" },
-        { "text": "Aus dem Entoderm" }
-      ], "explanation": "Mikroglia machen ca. 10 % der Gliazellen des ZNS aus.", "source": "VL-Skript ZUG Teil 2, S. 126" },
+        { "text": "Aus dem Monozyten-Makrophagen-System", "correct": true },
+        { "text": "Aus Zellen der embryonalen Neuralleiste" , "explain": "Aus der Neuralleiste stammen laut Skript die Perizyten bzw. myokontraktilen Zellen." },
+        { "text": "Aus Ependymzellen der Hirnventrikel" },
+        { "text": "Aus Zellen des embryonalen Entoderms" }
+      ], "explanation": "Mikroglia machen ca. 10 % der Gliazellen des ZNS aus. Genauer: Aus dem Monozyten-Makrophagen-System des Knochenmarks, Einwanderung schon in der Fetalperiode.", "source": "VL-Skript ZUG Teil 2, S. 126" },
     { "id": "ngv-mikroglia-funktion", "type": "multiple", "question": "Welche Funktionen haben **aktivierte Mikrogliazellen**?",
       "options": [
         { "text": "Amöboide Bewegung", "correct": true },
-        { "text": "Phagozytose von Zellfragmenten und Fremdkörpern", "correct": true },
+        { "text": "Phagozytose von Zellfragmenten", "correct": true },
         { "text": "Antigenpräsentation", "correct": true },
-        { "text": "Eliminierung apoptotischer Neurone und Gliazellen in der Embryonalentwicklung", "correct": true },
-        { "text": "Bildung der Myelinscheide" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 126" },
+        { "text": "Eliminierung apoptotischer Neurone", "correct": true },
+        { "text": "Bildung der Myelinscheide im ZNS" },
+        { "text": "Auskleidung der Liquorräume" }
+      ],
+      "explanation": "Genauer: Eliminierung apoptotischer Neurone und Gliazellen in der Embryonalentwicklung.", "source": "VL-Skript ZUG Teil 2, S. 126" },
     { "id": "ngv-nvu-bestandteile", "type": "multiple", "question": "Welche Aussagen zur **neurovaskulären Einheit** treffen laut Skript zu?",
       "options": [
-        { "text": "Sie besteht aus Endothelzellen, Perizyten, Myozyten, Gliazellen und Neuronen", "correct": true },
-        { "text": "Astrozytenendfüße bilden selbst keine dichte Barriere, induzieren aber die Zonulae occludentes der Endothelzellen", "correct": true },
-        { "text": "Dendriten und Axonendigungen von Interneuronen erreichen die Endothelzellen und regulieren die Gefäßweite", "correct": true },
+        { "text": "Sie besteht u. a. aus Endothelzellen, Perizyten und Neuronen", "correct": true },
+        { "text": "Astrozyten induzieren die Zonulae occludentes des Endothels", "correct": true },
+        { "text": "Interneurone erreichen die Gefäße und regulieren ihre Weite", "correct": true },
         { "text": "Die Perizyten stammen aus der Neuralleiste", "correct": true },
-        { "text": "Die Gefäße des ZNS sind ein reines stromales Versorgungssystem", "explain": "Sie gelten als genuiner Bestandteil des Nervengewebes." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 127" },
+        { "text": "Die Gefäße des ZNS sind ein rein stromales Versorgungssystem", "explain": "Sie gelten als genuiner Bestandteil des Nervengewebes." },
+        { "text": "Die Perizyten stammen aus dem Entoderm des Darmrohrs" }
+      ],
+      "explanation": "Genauer: Sie besteht aus Endothelzellen, Perizyten, Myozyten, Gliazellen und Neuronen • Astrozytenendfüße bilden selbst keine dichte Barriere, induzieren aber die Zonulae occludentes der Endothelzellen • Dendriten und Axonendigungen von Interneuronen erreichen die Endothelzellen und regulieren die Gefäßweite.", "source": "VL-Skript ZUG Teil 2, S. 127" },
     { "id": "ngv-myelin-proteine", "type": "multiple", "question": "Welche **myelinspezifischen Proteine** nennt das Skript?",
       "options": [
-        { "text": "Basisches Myelinprotein (MBP)", "correct": true },
-        { "text": "Proteolipid-Protein (PLP/DM20)", "correct": true },
-        { "text": "Myelin-assoziiertes Glykoprotein (MAG)", "correct": true },
-        { "text": "Connexin-32 und CNP", "correct": true },
-        { "text": "Desmoglein-3" }
-      ], "explanation": "Myelin: ca. 70 % Lipide, bis 30 % Proteine. Spezifische Proteine unterscheiden ZNS- von PNS-Myelin.", "source": "VL-Skript ZUG Teil 2, S. 128" },
+        { "text": "Basisches Myelinprotein", "correct": true },
+        { "text": "Proteolipid-Protein", "correct": true },
+        { "text": "Myelin-assoziiertes Glykoprotein", "correct": true },
+        { "text": "Connexin-32", "correct": true },
+        { "text": "Desmoglein-3 und Desmocollin" },
+        { "text": "Kollagen Typ II" }
+      ], "explanation": "Myelin: ca. 70 % Lipide, bis 30 % Proteine. Spezifische Proteine unterscheiden ZNS- von PNS-Myelin. Genauer: Proteolipid-Protein (PLP/DM20).", "source": "VL-Skript ZUG Teil 2, S. 128" },
     { "id": "ngv-cholesterin", "type": "single", "question": "Welche Lipidkomponente ist laut Skript **unverzichtbar**, damit die Isolationsschicht eines Nervs aufgebaut oder repariert werden kann?",
       "options": [
         { "text": "Cholesterin", "correct": true },
@@ -181,11 +197,12 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 128" },
     { "id": "ngv-nervenfaser-def", "type": "single", "question": "Wie definiert das Skript eine **Nervenfaser**?",
       "options": [
-        { "text": "Axon plus begleitende Gliazelle (mit oder ohne Myelin)", "correct": true },
-        { "text": "Nur das myelinisierte Axon" },
-        { "text": "Ein Bündel von Axonen mit Perineurium" },
-        { "text": "Der Dendrit eines pseudounipolaren Neurons" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 128" },
+        { "text": "Ein Axon mit seiner begleitenden Gliazelle", "correct": true },
+        { "text": "Ein myelinisiertes Axon ohne die Gliazelle" },
+        { "text": "Ein Bündel von Axonen mit seinem Perineurium" },
+        { "text": "Ein Dendrit mit seinen Dornen und Synapsen" }
+      ],
+      "explanation": "Genauer: Axon plus begleitende Gliazelle (mit oder ohne Myelin).", "source": "VL-Skript ZUG Teil 2, S. 128" },
     { "id": "ngv-mesaxon", "type": "matching", "question": "Ordne die Mesaxone zu.",
       "pairs": [
         { "left": "Äußeres Mesaxon (Mesaxon externum)", "right": "Übergang der Myelinwicklung in die Außenmembran der Zelle" },
@@ -194,10 +211,11 @@
     { "id": "ngv-marklos", "type": "multiple", "question": "Welche Aussagen zu **marklosen** Nervenfasern treffen laut Skript zu?",
       "options": [
         { "text": "Auch sie sind von Gliazellen umgeben", "correct": true },
-        { "text": "Im PNS werden sie von Schwannzellen ummantelt (nicht-kompaktes Myelin, Remak-Bündel)", "correct": true },
-        { "text": "Sie haben gar keine Hüllzellen", "explain": "Laut Skript sind alle Axone von Hüllzellen umgeben." },
-        { "text": "Sie bilden kompaktes Myelin" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 129" },
+        { "text": "Im PNS werden sie von Schwannzellen ummantelt", "correct": true },
+        { "text": "Sie liegen ohne jede Hüllzelle frei im Gewebe", "explain": "Laut Skript sind alle Axone von Hüllzellen umgeben." },
+        { "text": "Sie besitzen eine Hülle aus kompaktem Myelin" }
+      ],
+      "explanation": "Genauer: Im PNS werden sie von Schwannzellen ummantelt (nicht-kompaktes Myelin, Remak-Bündel).", "source": "VL-Skript ZUG Teil 2, S. 129" },
     { "id": "ngv-nodal-paranodal", "type": "matching", "question": "Ordne die Regionen der myelinisierten Faser zu.",
       "pairs": [
         { "left": "Internodium", "right": "Abschnitt zwischen 2 Nodien, entspricht einer Schwann-Zelle bzw. einem Oligodendrozytenfortsatz" },
@@ -207,11 +225,13 @@
     { "id": "ngv-sli-ort", "type": "multiple", "question": "Welche Aussagen zu **Schmidt-Lantermann-Inzisuren** treffen zu?",
       "options": [
         { "text": "Sie kommen nur im PNS vor", "correct": true },
-        { "text": "Es sind segmentierte Zytoplasmaräume der Schwann-Zellen quer zur Faserrichtung", "correct": true },
-        { "text": "Gap junctions verbinden die Zytoplasmaräume (funktionelle „Kurzschlüsse“)", "correct": true },
-        { "text": "Sie verkürzen die Versorgungswege bis 1000-fach", "correct": true },
-        { "text": "Sie kommen im ZNS-Myelin der Oligodendrozyten vor" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 128, 130" },
+        { "text": "Es sind Zytoplasmaräume der Schwann-Zellen", "correct": true },
+        { "text": "Gap junctions verbinden die Zytoplasmaräume", "correct": true },
+        { "text": "Sie verkürzen die Versorgungswege", "correct": true },
+        { "text": "Sie kommen auch im Myelin der Oligodendrozyten vor" },
+        { "text": "Sie sind mit Na^+^-Kanälen dicht besetzt" }
+      ],
+      "explanation": "Genauer: Es sind segmentierte Zytoplasmaräume der Schwann-Zellen quer zur Faserrichtung • Gap junctions verbinden die Zytoplasmaräume (funktionelle „Kurzschlüsse“) • Sie verkürzen die Versorgungswege bis 1000-fach.", "source": "VL-Skript ZUG Teil 2, S. 128, 130" },
     { "id": "ngv-meningen", "type": "matching", "question": "Ordne die Hüllen des peripheren Nervs ihrer Entsprechung an den Meningen zu.",
       "pairs": [
         { "left": "Epineurium", "right": "Dura mater" },
@@ -220,17 +240,19 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 133" },
     { "id": "ngv-epineurium", "type": "multiple", "question": "Welche Aussagen zum **Epineurium** treffen laut Skript zu?",
       "options": [
-        { "text": "Es umgibt größere Nerven und fasst mehrere Bündel zusammen", "correct": true },
+        { "text": "Es fasst mehrere Faserbündel zusammen", "correct": true },
         { "text": "Es enthält Fettzellen und größere Blutgefäße", "correct": true },
-        { "text": "Es besteht aus straffem kollagenem Bindegewebe mit elastischen Fasern", "correct": true },
-        { "text": "Es besteht aus retikulärem Bindegewebe", "explain": "Das ist das Endoneurium." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 134" },
+        { "text": "Es besteht aus straffem kollagenem Bindegewebe", "correct": true },
+        { "text": "Es besteht aus retikulärem Bindegewebe", "explain": "Das ist das Endoneurium." },
+        { "text": "Es umgibt jede einzelne Nervenfaser" }
+      ],
+      "explanation": "Genauer: Es umgibt größere Nerven und fasst mehrere Bündel zusammen.", "source": "VL-Skript ZUG Teil 2, S. 134" },
     { "id": "ngv-blut-nerven-schranke", "type": "single", "question": "Was bildet laut Skript die **Blut-Nerven-Schranke**?",
       "options": [
-        { "text": "Das Endothel der Kapillaren im Endoneurium", "correct": true },
-        { "text": "Die Astrozytenendfüße" },
-        { "text": "Das Epineurium" },
-        { "text": "Die Schmidt-Lantermann-Inzisuren" }
+        { "text": "Das Endothel im Endoneurium", "correct": true },
+        { "text": "Die Endfüße der Astrozyten" },
+        { "text": "Das Fettgewebe im Epineurium" },
+        { "text": "Die Inzisuren im Myelin" }
       ], "source": "VL-Skript ZUG Teil 2, S. 134" },
     { "id": "ngv-perineurium-teile", "type": "single", "question": "Welcher Teil des Perineuriums bildet die **Perineuralscheide**?",
       "options": [
@@ -248,12 +270,14 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 137" },
     { "id": "ngv-endplatte-details", "type": "multiple", "question": "Welche Details zur **neuromuskulären Endplatte** nennt das Skript?",
       "options": [
-        { "text": "Die Axonendigung wird von einer Schwann-Zelle ohne Markscheide bedeckt", "correct": true },
-        { "text": "Im synaptischen Spalt liegt eine gemeinsame Basallamina von Muskelzelle und Schwann-Zellen", "correct": true },
-        { "text": "Die postsynaptische Membran ist stark gefaltet und enthält bis zu 10.000 nikotinische AChR", "correct": true },
-        { "text": "Nikotinische AChR sind ionotrope Rezeptoren (Rezeptor und Ionenkanal zugleich)", "correct": true },
-        { "text": "Der Transmitter ist Noradrenalin" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 137" },
+        { "text": "Die Axonendigung wird von einer Schwann-Zelle bedeckt", "correct": true },
+        { "text": "Im synaptischen Spalt liegt eine Basallamina", "correct": true },
+        { "text": "Die postsynaptische Membran ist stark gefaltet", "correct": true },
+        { "text": "Nikotinische AChR sind ionotrope Rezeptoren", "correct": true },
+        { "text": "Der Transmitter der Endplatte ist Noradrenalin" },
+        { "text": "Der Rezeptor der Endplatte ist G-Protein-gekoppelt" }
+      ],
+      "explanation": "Genauer: Im synaptischen Spalt liegt eine gemeinsame Basallamina von Muskelzelle und Schwann-Zellen • Die postsynaptische Membran ist stark gefaltet und enthält bis zu 10.000 nikotinische AChR • Nikotinische AChR sind ionotrope Rezeptoren (Rezeptor und Ionenkanal zugleich).", "source": "VL-Skript ZUG Teil 2, S. 137" },
     { "id": "ngv-viszeromotorisch-ziele", "type": "multiple", "question": "Welche Zielzellen werden von **viszeromotorischen** (postganglionären, marklosen autonomen) Fasern innerviert?",
       "options": [
         { "text": "Glatte Muskulatur", "correct": true },
@@ -270,11 +294,11 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 139" },
     { "id": "ngv-spindel-aequator", "type": "single", "question": "Warum ist der **Äquator** der intrafusalen Muskelfasern nicht kontraktil?",
       "options": [
-        { "text": "Dort fehlen die Myofibrillen, sie liegen nur an den Enden", "correct": true },
-        { "text": "Dort fehlt die Innervation" },
-        { "text": "Dort liegen keine Zellkerne" },
+        { "text": "Dort fehlen die Myofibrillen", "correct": true },
+        { "text": "Dort fehlt jede Innervation" },
+        { "text": "Dort fehlen die Zellkerne" },
         { "text": "Dort ist die Kapsel verkalkt" }
-      ], "explanation": "Adäquater Reiz ist die Dehnung dieser äquatorialen Abschnitte.", "source": "VL-Skript ZUG Teil 2, S. 139" },
+      ], "explanation": "Adäquater Reiz ist die Dehnung dieser äquatorialen Abschnitte. Genauer: Dort fehlen die Myofibrillen, sie liegen nur an den Enden.", "source": "VL-Skript ZUG Teil 2, S. 139" },
     { "id": "ngv-spindel-vs-sehne", "type": "matching", "question": "Ordne die Merkmale Muskelspindel oder Golgi-Sehnenorgan zu.",
       "pairs": [
         { "left": "Muskelspindel", "right": "Parallel zu den Skelettmuskelzellen, misst Länge, afferent und efferent innerviert" },
@@ -282,11 +306,13 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 139–140" },
     { "id": "ngv-sehnenorgan-aufbau", "type": "multiple", "question": "Welche Aussagen zum Aufbau des **Golgi-Sehnenorgans** treffen laut Skript zu?",
       "options": [
-        { "text": "Es liegt am Übergang von Skelettmuskulatur zu Sehne oder Aponeurose", "correct": true },
-        { "text": "Es enthält schlanke Kollagenfaserbündel, die mit sensorischen Nervenendigungen verknüpft sind", "correct": true },
-        { "text": "Myelinisierte afferente Axone verlieren im Inneren ihre Markscheide und verzweigen sich", "correct": true },
-        { "text": "Es enthält intrafusale Muskelfasern", "explain": "Intrafusale Fasern gibt es in der Muskelspindel." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 140" },
+        { "text": "Es liegt am Übergang vom Muskel zur Sehne", "correct": true },
+        { "text": "Es enthält schlanke Kollagenfaserbündel mit Nervenendigungen", "correct": true },
+        { "text": "Afferente Axone verlieren im Inneren ihre Markscheide", "correct": true },
+        { "text": "Es enthält intrafusale Muskelfasern mit motorischer Innervation", "explain": "Intrafusale Fasern gibt es in der Muskelspindel." },
+        { "text": "Es liegt im Muskelbauch parallel zu den Arbeitsfasern" }
+      ],
+      "explanation": "Genauer: Es liegt am Übergang von Skelettmuskulatur zu Sehne oder Aponeurose • Es enthält schlanke Kollagenfaserbündel, die mit sensorischen Nervenendigungen verknüpft sind • Myelinisierte afferente Axone verlieren im Inneren ihre Markscheide und verzweigen sich.", "source": "VL-Skript ZUG Teil 2, S. 140" },
     { "id": "ngv-spinalganglion-zellen", "type": "matching", "question": "Ordne die Zellen im Spinalganglion zu.",
       "pairs": [
         { "left": "A-Zellen", "right": "Mechanorezeptiv, ca. 80 %" },
@@ -295,10 +321,10 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 141" },
     { "id": "ngv-pseudounipolar-axon", "type": "single", "question": "Warum wird der periphere Fortsatz eines pseudounipolaren Neurons trotz Leitungsrichtung zum Soma als **(dendritisches) Axon** bezeichnet?",
       "options": [
-        { "text": "Wegen gemeinsamer Eigenschaften mit Axonen", "correct": true },
-        { "text": "Weil er rER enthält" },
-        { "text": "Weil er Synapsen im Ganglion bildet" },
-        { "text": "Weil er nicht myelinisiert ist" }
+        { "text": "Weil er gemeinsame Eigenschaften mit Axonen hat", "correct": true },
+        { "text": "Weil er wie ein Axon reichlich raues ER enthält" },
+        { "text": "Weil er wie ein Axon Synapsen im Ganglion bildet" },
+        { "text": "Weil er wie ein Axon niemals myelinisiert ist" }
       ], "explanation": "Primär sensorische Neurone im Spinalganglion haben keine Synapsen.", "source": "VL-Skript ZUG Teil 2, S. 141" },
     { "id": "ngv-ganglien-vergleich", "type": "matching", "question": "Ordne die Merkmale der Ganglienart zu.",
       "pairs": [

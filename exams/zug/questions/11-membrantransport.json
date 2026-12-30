@@ -12,14 +12,16 @@
     { "id": "mt-passiv-beispiele", "type": "multiple", "question": "Was gehört laut Skript zum **passiven** Transport?",
       "options": [ { "text": "Diffusion", "correct": true }, { "text": "Kanäle", "correct": true }, { "text": "Passive Transporter wie GLUT1", "correct": true }, { "text": "Na^+^/K^+^-ATPase", "explain": "Eine ATP-getriebene Pumpe, also aktiv." } ], "source": "VL-Skript ZUG Teil 1, S. 135, 139" },
     { "id": "mt-elektrochem", "type": "single", "question": "Woraus setzt sich ein **elektrochemischer Gradient** zusammen?",
-      "options": [ { "text": "Aus Konzentrationsgradient und elektrischem Gradient (Membranpotential)", "correct": true }, { "text": "Nur aus dem Konzentrationsgradienten" }, { "text": "Aus osmotischem und hydrostatischem Gradienten", "explain": "Das ist die Triebkraft für Wasser durch Aquaporine." }, { "text": "Aus ATP und ADP" } ], "source": "VL-Skript ZUG Teil 1, S. 137" },
+      "options": [ { "text": "Aus Konzentrationsgradient und elektrischem Gradient", "correct": true }, { "text": "Aus Konzentrationsgradient und Temperaturgradient" }, { "text": "Aus osmotischem und hydrostatischem Gradienten", "explain": "Das ist die Triebkraft für Wasser durch Aquaporine." }, { "text": "Aus dem Verhältnis von ATP zu ADP und Phosphat" } ], "source": "VL-Skript ZUG Teil 1, S. 137" },
     { "id": "mt-membranpotential", "type": "multiple", "question": "Welche Aussagen zum **Membranpotential** stimmen?",
       "options": [
-        { "text": "Es ist die elektrische Spannung zwischen Extrazellulärraum und Cytoplasma.", "correct": true },
+        { "text": "Es ist die Spannung zwischen Extrazellulärraum und Cytoplasma.", "correct": true },
         { "text": "Im Ruhepotential gibt es keinen effektiven Ionenfluss.", "correct": true },
-        { "text": "Trigger verändern die Durchlässigkeit für bestimmte Ionen und damit das Potential.", "correct": true },
-        { "text": "Es entsteht ausschließlich durch Wasserbewegung.", "explain": "Es entsteht durch ungleich verteilte Ladungsträger (Ionen)." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 137–138" },
+        { "text": "Trigger verändern die Durchlässigkeit für bestimmte Ionen.", "correct": true },
+        { "text": "Es entsteht ausschließlich durch die Bewegung von Wasser.", "explain": "Es entsteht durch ungleich verteilte Ladungsträger (Ionen)." },
+        { "text": "Es ist in Ruhe auf der Innenseite der Membran positiv." }
+      ],
+      "explanation": "Genauer: Trigger verändern die Durchlässigkeit für bestimmte Ionen und damit das Potential.", "source": "VL-Skript ZUG Teil 1, S. 137–138" },
     { "id": "mt-transporter-mech", "type": "order", "question": "Bringe den Mechanismus eines **Transporters** in die richtige Reihenfolge.",
       "items": [ "Bindung eines spezifischen Substrats", "Reversible Konformationsänderung", "Freilassung des Substrats auf der Gegenseite" ], "source": "VL-Skript ZUG Teil 1, S. 139" },
     { "id": "mt-sym-anti", "type": "matching", "question": "Ordne die gekoppelten Transporter zu.",
@@ -29,11 +31,13 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 139" },
     { "id": "mt-energiequellen", "type": "multiple", "question": "Welche Energiequellen nutzen **aktive Transporter** laut Skript?",
       "options": [
-        { "text": "Konzentrationsgradient eines Partnermoleküls (gekoppelter Transport)", "correct": true },
+        { "text": "Konzentrationsgradient eines Partnermoleküls", "correct": true },
         { "text": "Hydrolyse von ATP zu ADP", "correct": true },
-        { "text": "Licht (Photonen) – kommt beim Menschen aber nicht vor", "correct": true },
-        { "text": "Wärme aus dem Inkubator" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 139" },
+        { "text": "Licht in Form von Photonen", "correct": true },
+        { "text": "Wärme aus der Umgebung der Zelle" },
+        { "text": "Hydrolyse von Phospholipiden der Membran" }
+      ],
+      "explanation": "Genauer: Licht (Photonen) – kommt beim Menschen aber nicht vor.", "source": "VL-Skript ZUG Teil 1, S. 139" },
     { "id": "mt-nak-pumpe", "type": "single", "question": "Was transportiert die **Na^+^/K^+^-Pumpe** pro verbrauchtem ATP?",
       "options": [ { "text": "3 Na^+^ aus der Zelle und 2 K^+^ in die Zelle", "correct": true }, { "text": "2 Na^+^ in die Zelle und 3 K^+^ aus der Zelle" }, { "text": "3 K^+^ aus der Zelle und 2 Na^+^ in die Zelle" }, { "text": "1 Na^+^ und 1 K^+^ in die Zelle" } ],
       "explanation": "Beide Ionen werden gegen ihren Gradienten gepumpt. Die Pumpe erzeugt den Na^+^/K^+^-Gradienten in allen tierischen Zellen.", "source": "VL-Skript ZUG Teil 1, S. 140" },
@@ -46,7 +50,13 @@
         { "left": "ABC-Transporter", "right": "Bindung von 2 ATP, transportiert Peptide, Lipide, Wirkstoffe" }
       ], "source": "VL-Skript ZUG Teil 1, S. 140–141" },
     { "id": "mt-v-typ", "type": "multiple", "question": "Wo kommen laut Skript **V-Typ-Pumpen** vor?",
-      "options": [ { "text": "Lysosomen und Endosomen", "correct": true }, { "text": "Golgi-Apparat", "correct": true }, { "text": "Synaptische Vesikel", "correct": true }, { "text": "Osteoklasten", "correct": true } ],
+      "options": [ { "text": "Lysosomen und Endosomen", "correct": true }, { "text": "Golgi-Apparat", "correct": true }, { "text": "Synaptische Vesikel", "correct": true }, { "text": "Osteoklasten", "correct": true },
+      {
+        "text": "Ribosomen und Proteasomen"
+      },
+      {
+        "text": "Nukleolus"
+      } ],
       "explanation": "V-Typ-Pumpen pumpen Protonen aus dem Cytosol in Organellen oder über die Plasmamembran.", "source": "VL-Skript ZUG Teil 1, S. 140" },
     { "id": "mt-abc-beispiele", "type": "matching", "question": "Ordne die ABC-Transporter ihrer Bedeutung zu.",
       "pairs": [
@@ -71,11 +81,11 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 141" },
     { "id": "mt-cftr", "type": "single", "question": "Warum entsteht bei der **Zystischen Fibrose** zähes Sekret?",
       "options": [
-        { "text": "Der mutierte CFTR-Kanal transportiert weniger Cl^-^/HCO~3~^-^ aus den Zellen, daher strömt weniger Wasser nach", "correct": true },
-        { "text": "Aquaporine leiten zu viel Wasser" },
-        { "text": "Die Na^+^/K^+^-Pumpe arbeitet doppelt so schnell" },
-        { "text": "Gap Junctions sind dauerhaft geöffnet" }
-      ], "explanation": "Das zähflüssige Sekret der submukösen Drüsen hemmt die Selbstreinigung, es kommt zu chronischen Atemwegsinfektionen.", "source": "VL-Skript ZUG Teil 1, S. 142" },
+        { "text": "Der Kanal transportiert zu wenig Cl^-^ hinaus, Wasser strömt schlechter nach", "correct": true },
+        { "text": "Aquaporine leiten zu viel Wasser hinaus, der Schleim quillt dadurch auf" },
+        { "text": "Die Na^+^/K^+^-Pumpe arbeitet zu schnell, Wasser strömt in die Zellen" },
+        { "text": "Gap Junctions sind dauerhaft offen, Schleim tritt zwischen den Zellen aus" }
+      ], "explanation": "Das zähflüssige Sekret der submukösen Drüsen hemmt die Selbstreinigung, es kommt zu chronischen Atemwegsinfektionen. Genauer: Der mutierte CFTR-Kanal transportiert weniger Cl^-^/HCO~3~^-^ aus den Zellen, daher strömt weniger Wasser nach.", "source": "VL-Skript ZUG Teil 1, S. 142" },
     { "id": "mt-kanalopathien", "type": "matching", "question": "Ordne die Kanalopathie dem betroffenen Gen bzw. System zu.",
       "pairs": [
         { "left": "Zystische Fibrose", "right": "CFTR (Atemwege)" },
@@ -84,40 +94,52 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 142" },
     { "id": "mt-dravet", "type": "single", "question": "Was ist laut Skript die Ursache der Epilepsie beim **Dravet-Syndrom**?",
       "options": [
-        { "text": "Defekt im Natriumkanal SCN1A; gestörte Erregung von Interneuronen im Hippocampus führt zur Über-Synchronisierung", "correct": true },
-        { "text": "Defekt im Chloridkanal CFTR" },
-        { "text": "Autoantikörper gegen nikotinische Acetylcholin-Rezeptoren", "explain": "Das ist die Myasthenia gravis." },
-        { "text": "Fehlende Aquaporine im Gehirn" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 142" },
+        { "text": "Defekt im Natriumkanal SCN1A mit gestörter Erregung von Interneuronen", "correct": true },
+        { "text": "Defekt im Chloridkanal CFTR mit gestörter Hemmung von Pyramidenzellen" },
+        { "text": "Autoantikörper gegen nikotinische Acetylcholin-Rezeptoren der Neurone", "explain": "Das ist die Myasthenia gravis." },
+        { "text": "Fehlende Aquaporine im Gehirn mit Anschwellung der Gliazellen" }
+      ],
+      "explanation": "Genauer: Defekt im Natriumkanal SCN1A; gestörte Erregung von Interneuronen im Hippocampus führt zur Über-Synchronisierung.", "source": "VL-Skript ZUG Teil 1, S. 142" },
     { "id": "mt-selektionsfilter", "type": "single", "question": "Wie selektiert ein **Ionenkanal** ein bestimmtes Ion?",
       "options": [
-        { "text": "Die Hydrathülle wird durch lokale Bindungen an das Kanalprotein ersetzt; nur für das passende Ion ist das energetisch günstig", "correct": true },
-        { "text": "Nur über die Größe; die Hydrathülle bleibt erhalten" },
-        { "text": "Durch ATP-Hydrolyse für jedes Ion" },
-        { "text": "Durch Bindung an Clathrin" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 143" },
+        { "text": "Das Ion tauscht seine Hydrathülle gegen passende Bindungen im Kanal", "correct": true },
+        { "text": "Das Ion behält seine Hydrathülle und wird nur nach Größe sortiert" },
+        { "text": "Das Ion wird durch Hydrolyse von ATP einzeln durch die Pore gepumpt" },
+        { "text": "Das Ion bindet an Clathrin und wird mit einem Vesikel aufgenommen" }
+      ],
+      "explanation": "Genauer: Die Hydrathülle wird durch lokale Bindungen an das Kanalprotein ersetzt; nur für das passende Ion ist das energetisch günstig.", "source": "VL-Skript ZUG Teil 1, S. 143" },
     { "id": "mt-aquaporin-npa", "type": "single", "question": "Warum können **Protonen** nicht durch Aquaporine wandern?",
       "options": [
-        { "text": "Zwei Asparagine (NPA-Motiv) binden das Sauerstoffatom des Wassers und unterbrechen so die Wasserstoffbrücken-Kette", "correct": true },
-        { "text": "Protonen sind zu groß für die Pore" },
-        { "text": "Aquaporine sind aktive Pumpen, die Protonen zurückpumpen" },
-        { "text": "Protonen haben eine zu dicke Hydrathülle" }
-      ], "explanation": "Protonen könnten sonst extrem schnell über Wassermolekül-Ketten wandern (pH-Ausgleich).", "source": "VL-Skript ZUG Teil 1, S. 143" },
+        { "text": "Zwei Asparagine unterbrechen die Kette der Wasserstoffbrücken", "correct": true },
+        { "text": "Zwei Asparagine verengen die Pore, Protonen sind dafür zu groß" },
+        { "text": "Aquaporine pumpen eingetretene Protonen aktiv wieder zurück" },
+        { "text": "Protonen tragen eine zu dicke Hydrathülle für die enge Pore" }
+      ], "explanation": "Protonen könnten sonst extrem schnell über Wassermolekül-Ketten wandern (pH-Ausgleich). Genauer: Zwei Asparagine (NPA-Motiv) binden das Sauerstoffatom des Wassers und unterbrechen so die Wasserstoffbrücken-Kette.", "source": "VL-Skript ZUG Teil 1, S. 143" },
     { "id": "mt-gapjunction", "type": "multiple", "question": "Welche Aussagen zu **Gap Junctions** stimmen?",
       "options": [
-        { "text": "Sie bestehen aus Connexin, 6 Untereinheiten pro Membran.", "correct": true },
+        { "text": "Sie bestehen aus 6 Connexinen pro Membran.", "correct": true },
         { "text": "Zwei Halbkanäle müssen aufeinandertreffen.", "correct": true },
-        { "text": "Sie leiten unspezifisch und ungerichtet, z. B. Strom, IP~3~, Ca^2+^, ATP.", "correct": true },
-        { "text": "Sie leiten nur Wasser.", "explain": "Das tun Aquaporine." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 144" },
+        { "text": "Sie leiten unspezifisch und ungerichtet.", "correct": true },
+        { "text": "Sie leiten nur Wasser und keine Ionen.", "explain": "Das tun Aquaporine." },
+        { "text": "Sie bestehen aus Claudinen und Occludin." }
+      ],
+      "explanation": "Genauer: Sie leiten unspezifisch und ungerichtet, z. B. Strom, IP~3~, Ca^2+^, ATP.", "source": "VL-Skript ZUG Teil 1, S. 144" },
     { "id": "mt-gap-beispiele", "type": "multiple", "question": "Wofür sind Gap Junctions laut Skript wichtig?",
       "options": [
-        { "text": "Elektrische Kopplung der Herzmuskelzellen für eine gleichmäßige Kontraktion", "correct": true },
-        { "text": "Nährstoffversorgung und Signalübertragung in der Augenlinse statt Gefäßen und Nerven", "correct": true },
-        { "text": "Abdichtung des Interzellularraums", "explain": "Das leisten Tight Junctions." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 144" },
+        { "text": "Elektrische Kopplung der Herzmuskelzellen", "correct": true },
+        { "text": "Nährstoffversorgung in der Augenlinse", "correct": true },
+        { "text": "Abdichtung des Interzellularraums", "explain": "Das leisten Tight Junctions." },
+        { "text": "Verankerung an der Basallamina" }
+      ],
+      "explanation": "Genauer: Elektrische Kopplung der Herzmuskelzellen für eine gleichmäßige Kontraktion • Nährstoffversorgung und Signalübertragung in der Augenlinse statt Gefäßen und Nerven.", "source": "VL-Skript ZUG Teil 1, S. 144" },
     { "id": "mt-kanal-stimuli", "type": "multiple", "question": "Welche Stimuli können Ionenkanäle öffnen oder schließen?",
-      "options": [ { "text": "Elektrische Spannung (Membranpotential)", "correct": true }, { "text": "Bindung von Liganden", "correct": true }, { "text": "Verstreichen einer Zeitspanne (z. B. Refraktärzeit)", "correct": true }, { "text": "Mechanischer Druck und Temperatur", "correct": true } ], "source": "VL-Skript ZUG Teil 1, S. 145" },
+      "options": [ { "text": "Elektrische Spannung", "correct": true }, { "text": "Bindung von Liganden", "correct": true }, { "text": "Verstreichen einer Zeitspanne", "correct": true }, { "text": "Mechanischer Druck und Temperatur", "correct": true },
+      {
+        "text": "Spleißen der mRNA des Kanals"
+      },
+      {
+        "text": "Hydrolyse von ATP für jedes Ion"
+      } ], "source": "VL-Skript ZUG Teil 1, S. 145" },
     { "id": "mt-kanal-zustaende", "type": "matching", "question": "Ordne die Zustände eines Ionenkanals zu.",
       "pairs": [
         { "left": "Offen", "right": "Lässt spezifische Ionen passieren" },
@@ -127,25 +149,27 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 145" },
     { "id": "mt-leckkanal", "type": "single", "question": "Welche Rolle spielen **K^+^-Leckkanäle** für das Ruhemembranpotential?",
       "options": [
-        { "text": "Permanent offen, konstanter passiver K^+^-Ausstrom, bis der elektrische Gradient ihn stoppt", "correct": true },
-        { "text": "Sie pumpen K^+^ unter ATP-Verbrauch in die Zelle" },
-        { "text": "Sie öffnen sich nur bei −40 mV" },
-        { "text": "Sie leiten Na^+^ in die Zelle" }
-      ], "explanation": "Zusammen mit der Na^+^/K^+^-Pumpe erzeugen und regulieren sie das Ruhemembranpotential.", "source": "VL-Skript ZUG Teil 1, S. 146" },
+        { "text": "Sie sind dauernd offen und lassen K^+^ passiv ausströmen", "correct": true },
+        { "text": "Sie pumpen K^+^ unter Verbrauch von ATP in die Zelle" },
+        { "text": "Sie öffnen erst ab −40 mV und lassen K^+^ einströmen" },
+        { "text": "Sie sind dauernd offen und lassen Na^+^ passiv einströmen" }
+      ], "explanation": "Zusammen mit der Na^+^/K^+^-Pumpe erzeugen und regulieren sie das Ruhemembranpotential. Genauer: Permanent offen, konstanter passiver K^+^-Ausstrom, bis der elektrische Gradient ihn stoppt.", "source": "VL-Skript ZUG Teil 1, S. 146" },
     { "id": "mt-glukose-darm", "type": "single", "question": "Wie wird Glukose laut Skript aus dem Darm in die Zelle aufgenommen?",
       "options": [
-        { "text": "Na^+^-gekoppelter Symport in die Zelle, angetrieben vom Na^+^-Gradienten der Na^+^/K^+^-Pumpe", "correct": true },
-        { "text": "Durch Aquaporine" },
-        { "text": "Durch eine V-Typ-Pumpe" },
-        { "text": "Durch Phagozytose" }
-      ], "explanation": "Auf der Gegenseite verlässt die Glukose die Zelle über einen passiven Transporter. Mehrere Mechanismen arbeiten in Reihe.", "source": "VL-Skript ZUG Teil 1, S. 146" },
+        { "text": "Durch einen Symport, angetrieben vom Na^+^-Gradienten", "correct": true },
+        { "text": "Durch Aquaporine, angetrieben vom osmotischen Gradienten" },
+        { "text": "Durch eine V-Typ-Pumpe, angetrieben von der ATP-Spaltung" },
+        { "text": "Durch Phagozytose, angetrieben vom Aktinzytoskelett" }
+      ], "explanation": "Auf der Gegenseite verlässt die Glukose die Zelle über einen passiven Transporter. Mehrere Mechanismen arbeiten in Reihe. Genauer: Na^+^-gekoppelter Symport in die Zelle, angetrieben vom Na^+^-Gradienten der Na^+^/K^+^-Pumpe.", "source": "VL-Skript ZUG Teil 1, S. 146" },
     { "id": "mt-vesikel-funktion", "type": "multiple", "question": "Welche Funktionen haben intrazelluläre Vesikel laut Skript?",
       "options": [
         { "text": "Transport zwischen Organellen", "correct": true },
-        { "text": "Lagerung löslicher Signalmoleküle (Neurotransmitter, Hormone, Insulin)", "correct": true },
-        { "text": "Lagerung inaktiver Membranproteine (Rezeptoren, Kanäle)", "correct": true },
-        { "text": "Ihr Innenraum entspricht dem Cytosol.", "explain": "Der Innenraum entspricht dem Extrazellulärraum („invertierte Zelle“)." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 147" },
+        { "text": "Lagerung löslicher Signalmoleküle", "correct": true },
+        { "text": "Lagerung inaktiver Membranproteine", "correct": true },
+        { "text": "Synthese von ATP für die Exozytose", "explain": "ATP entsteht vor allem in den Mitochondrien, nicht in Vesikeln. Der Innenraum der Vesikel entspricht dem Extrazellulärraum („invertierte Zelle“)." },
+        { "text": "Speicherung der mitochondrialen DNA" }
+      ],
+      "explanation": "Genauer: Lagerung löslicher Signalmoleküle (Neurotransmitter, Hormone, Insulin) • Lagerung inaktiver Membranproteine (Rezeptoren, Kanäle).", "source": "VL-Skript ZUG Teil 1, S. 147" },
     { "id": "mt-snare-proteine", "type": "matching", "question": "Ordne die SNARE-Proteine zu.",
       "pairs": [
         { "left": "Synaptobrevin", "right": "V-SNARE (am Vesikel)" },
@@ -172,9 +196,9 @@
       ], "explanation": "Manche Transmitter (z. B. Acetylcholin, Dopamin) wirken je nach Rezeptor erregend oder hemmend.", "source": "VL-Skript ZUG Teil 1, S. 150" },
     { "id": "mt-aktionspotential", "type": "multiple", "question": "Welche Aussagen zum **Aktionspotential** stimmen laut Skript?",
       "options": [
-        { "text": "Ab einem Schwellenpotential von ca. −40 mV öffnen spannungsabhängige Na^+^-Kanäle.", "correct": true },
+        { "text": "Ab ca. −40 mV öffnen spannungsabhängige Na^+^-Kanäle.", "correct": true },
         { "text": "Das Membranpotential kehrt sich auf ca. +40 mV um.", "correct": true },
-        { "text": "Nach < 2 ms inaktivieren die Na^+^-Kanäle und K^+^-Kanäle öffnen (Repolarisation).", "correct": true },
+        { "text": "Nach < 2 ms inaktivieren die Na^+^-Kanäle.", "correct": true },
         { "text": "Die Refraktärzeit begrenzt die Feuerfrequenz.", "correct": true },
         { "text": "Inhibitorische Transmitter lösen das Aktionspotential aus.", "explain": "Sie stabilisieren das Ruhepotential oder hyperpolarisieren." }
       ], "source": "VL-Skript ZUG Teil 1, S. 150" },
@@ -192,10 +216,10 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 151" },
     { "id": "mt-myasthenie", "type": "single", "question": "Was ist die Ursache der **Myasthenia gravis**?",
       "options": [
-        { "text": "Autoantikörper blockieren nikotinische Acetylcholin-Rezeptoren der Skelettmuskulatur", "correct": true },
-        { "text": "Mutation im CFTR-Gen" },
-        { "text": "Vergiftung mit Muscarin" },
-        { "text": "Mutation im Natriumkanal SCN1A" }
-      ], "explanation": "Folge ist eine Muskelschwäche.", "source": "VL-Skript ZUG Teil 1, S. 151" }
+        { "text": "Autoantikörper gegen nikotinische Acetylcholin-Rezeptoren", "correct": true },
+        { "text": "Mutation des Chloridkanals CFTR in der Muskulatur" },
+        { "text": "Vergiftung muskarinischer Acetylcholin-Rezeptoren" },
+        { "text": "Mutation des Natriumkanals SCN1A in Interneuronen" }
+      ], "explanation": "Folge ist eine Muskelschwäche. Genauer: Autoantikörper blockieren nikotinische Acetylcholin-Rezeptoren der Skelettmuskulatur.", "source": "VL-Skript ZUG Teil 1, S. 151" }
   ]
 }

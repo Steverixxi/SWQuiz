@@ -28,18 +28,20 @@
     { "id": "zsv-eigenschaften", "type": "multiple", "question": "Welche Aussagen zum **Zytoskelett** treffen laut VL 5 zu?",
       "options": [
         { "text": "Es ist sozusagen „Knochen und Muskel“ in einem", "correct": true },
-        { "text": "Es folgt einer filamentösen, verzweigten, netzartigen Architektur", "correct": true },
+        { "text": "Es hat eine filamentöse, verzweigte, netzartige Architektur", "correct": true },
         { "text": "Es kann auch in prokaryotischen Zellen vorkommen", "correct": true },
-        { "text": "Es ermöglicht Bewegungen der Zellen, innerhalb der Zellen und manchmal außerhalb", "correct": true },
-        { "text": "Es ist eine starre, unveränderliche Struktur", "explain": "Es ist äußerst dynamisch und wird ständig neu organisiert." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 52" },
+        { "text": "Es ermöglicht Bewegungen der Zellen und in den Zellen", "correct": true },
+        { "text": "Es ist eine starre Struktur, die sich nach der Teilung nicht ändert", "explain": "Es ist äußerst dynamisch und wird ständig neu organisiert." }
+      ],
+      "explanation": "Genauer: Es ermöglicht Bewegungen der Zellen, innerhalb der Zellen und manchmal außerhalb.", "source": "VL-Skript ZUG Teil 1, S. 52" },
     { "id": "zsv-diagnostik", "type": "single", "question": "Wofür wird das Zytoskelett laut Skript im **wissenschaftlichen bzw. klinischen Kontext** genutzt?",
       "options": [
-        { "text": "Visualisierung, Morphologie, Histologie und Diagnostik, speziell Tumordiagnostik", "correct": true },
-        { "text": "Als Antibiotikum" },
-        { "text": "Zur Blutgruppenbestimmung" },
-        { "text": "Zur Sequenzierung von DNA" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 52" },
+        { "text": "Für Histologie und Tumordiagnostik", "correct": true },
+        { "text": "Für antibiotische Therapien" },
+        { "text": "Für Blutgruppenbestimmungen" },
+        { "text": "Für DNA-Sequenzierungen" }
+      ],
+      "explanation": "Genauer: Visualisierung, Morphologie, Histologie und Diagnostik, speziell Tumordiagnostik.", "source": "VL-Skript ZUG Teil 1, S. 52" },
     { "id": "zsv-mtoc-orte", "type": "matching", "question": "Ordne die MTOC-Formen dem Zellzustand zu.",
       "pairs": [
         { "left": "Zentrosom", "right": "Zelle in der Interphase" },
@@ -51,7 +53,7 @@
         { "text": "Ca. 200 nm", "correct": true },
         { "text": "Ca. 20 nm", "explain": "Das ist der Durchmesser eines einzelnen Mikrotubulus." },
         { "text": "Ca. 2 µm" },
-        { "text": "Ca. 5 nm" }
+        { "text": "Ca. 25 nm" }
       ], "source": "VL-Skript ZUG Teil 1, S. 54" },
     { "id": "zsv-ebs", "type": "single", "question": "Eine Patientin hat nach geringer Reibung Blasen in der Epidermis. Welche Mutation passt laut VL 5 zur **Epidermolysis bullosa simplex**?",
       "options": [

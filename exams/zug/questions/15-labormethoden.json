@@ -8,18 +8,18 @@
       "question": "Worauf beruht die Trennung bei der **Chromatographie**?",
       "options": [
         {
-          "text": "Unterschiedliche Verteilung der Stoffe zwischen einer stationären und einer mobilen Phase",
+          "text": "Unterschiedliche Verteilung zwischen stationärer und mobiler Phase",
           "correct": true
         },
         {
-          "text": "Unterschiedliche Wanderung im elektrischen Feld",
+          "text": "Unterschiedliche Wanderung der Moleküle im elektrischen Feld",
           "explain": "Das ist die Elektrophorese."
         },
         {
-          "text": "Bindung von Antikörpern an Antigene"
+          "text": "Unterschiedliche Bindung von Antikörpern an fixierte Antigene"
         },
         {
-          "text": "Unterschiedliche Fluoreszenz einzelner Zellen"
+          "text": "Unterschiedliche Fluoreszenz einzelner Zellen im Laserstrahl"
         }
       ],
       "explanation": "Die Stoffe haften unterschiedlich stark an der stationären Phase oder lösen sich verschieden gut in der mobilen Phase und wandern daher unterschiedlich schnell.",
@@ -55,11 +55,11 @@
       "question": "Welche medizinischen Anwendungen der Chromatographie werden genannt?",
       "options": [
         {
-          "text": "Nachweis von Hormonen, Vitaminen und Metaboliten",
+          "text": "Nachweis von Hormonen und Vitaminen",
           "correct": true
         },
         {
-          "text": "Nachweis von Drogen und Giften (Toxikologie, Rechtsmedizin)",
+          "text": "Nachweis von Drogen und Giften",
           "correct": true
         },
         {
@@ -69,8 +69,15 @@
         {
           "text": "Neugeborenen-Screening auf Stoffwechselstörungen",
           "correct": true
+        },
+        {
+          "text": "Zählung lebender Zellen in einer Suspension"
+        },
+        {
+          "text": "Sterilisation hitzeempfindlicher Medikamente"
         }
       ],
+      "explanation": "Genauer: Nachweis von Drogen und Giften (Toxikologie, Rechtsmedizin).",
       "source": "VL 15 Labormethoden, Folie 6"
     },
     {
@@ -119,17 +126,17 @@
       "question": "Welche Moleküle werden bei der **Gelfiltration** länger in der Säule zurückgehalten?",
       "options": [
         {
-          "text": "Kleine Moleküle, weil sie in die Poren der Kügelchen einwandern",
+          "text": "Kleine Moleküle, weil sie in die Poren einwandern",
           "correct": true
         },
         {
           "text": "Große Moleküle, weil sie an den Kügelchen kleben"
         },
         {
-          "text": "Positiv geladene Moleküle"
+          "text": "Geladene Moleküle, weil sie an das Gel binden"
         },
         {
-          "text": "Enzyme mit passendem Substrat"
+          "text": "Enzyme, weil sie ihr Substrat im Gel finden"
         }
       ],
       "source": "VL 15 Labormethoden, Folie 10"
@@ -140,17 +147,17 @@
       "question": "Wie werden die Zielsubstanzen bei der Affinitätschromatographie **eluiert**?",
       "options": [
         {
-          "text": "Durch Änderung der Bedingungen wie pH-Wert oder Ionenkonzentration",
+          "text": "Durch Änderung von pH-Wert oder Ionenkonzentration",
           "correct": true
         },
         {
-          "text": "Durch Erhitzen auf 121 °C"
+          "text": "Durch Erhitzen der Säule auf 121 °C unter Druck"
         },
         {
-          "text": "Durch UV-Licht"
+          "text": "Durch Bestrahlung der Säule mit UV-Licht"
         },
         {
-          "text": "Durch Zugabe von SDS"
+          "text": "Durch Denaturierung mit SDS und Elektrophorese"
         }
       ],
       "source": "VL 15 Labormethoden, Folie 9"
@@ -200,7 +207,7 @@
           "correct": true
         },
         {
-          "text": "Diagnose von Infektionen, z. B. HIV oder Borrelien (Antikörper im Blut)",
+          "text": "Diagnose von Infektionen, z. B. HIV",
           "correct": true
         },
         {
@@ -208,9 +215,10 @@
           "correct": true
         },
         {
-          "text": "Sterilisation von Lösungen"
+          "text": "Sterilisation von Lösungen, z. B. Medien"
         }
       ],
+      "explanation": "Genauer: Diagnose von Infektionen, z. B. HIV oder Borrelien (Antikörper im Blut).",
       "source": "VL 15 Labormethoden, Folie 11"
     },
     {
@@ -219,19 +227,20 @@
       "question": "Warum fällt DNA bei Zugabe von Ethanol/Isopropanol aus?",
       "options": [
         {
-          "text": "Das wenig polare Milieu verringert ihre Löslichkeit; sie fällt als weißer Schleier aus",
+          "text": "Das wenig polare Milieu verringert ihre Löslichkeit",
           "correct": true
         },
         {
-          "text": "Alkohol spaltet die DNA in Nukleotide"
+          "text": "Der Alkohol spaltet die DNA in einzelne Nukleotide"
         },
         {
-          "text": "Alkohol lädt die DNA positiv auf"
+          "text": "Der Alkohol lädt das DNA-Rückgrat positiv auf"
         },
         {
-          "text": "Alkohol denaturiert die Histone zu SDS"
+          "text": "Der Alkohol denaturiert die Histone um die DNA"
         }
       ],
+      "explanation": "Genauer: Das wenig polare Milieu verringert ihre Löslichkeit; sie fällt als weißer Schleier aus.",
       "source": "VL 15 Labormethoden, Folie 13"
     },
     {
@@ -254,6 +263,12 @@
         {
           "text": "Größe der Moleküle",
           "correct": true
+        },
+        {
+          "text": "Schmelzpunkt der Moleküle"
+        },
+        {
+          "text": "Farbe des Ladepuffers"
         }
       ],
       "explanation": "Gele bestehen z. B. aus Agarose oder Polyacrylamid und wirken wie ein molekulares Sieb.",
@@ -265,7 +280,7 @@
       "question": "Warum gibt man **SDS** zu Proteinproben vor der Elektrophorese?",
       "options": [
         {
-          "text": "Es denaturiert die Proteine (Auffaltung unter Erhalt der Aminosäurereihenfolge).",
+          "text": "Es denaturiert die Proteine.",
           "correct": true
         },
         {
@@ -273,15 +288,18 @@
           "correct": true
         },
         {
-          "text": "So erfolgt die Trennung nach Molekülgröße.",
+          "text": "So erfolgt die Trennung nach der Molekülgröße.",
           "correct": true
         },
         {
-          "text": "Es verleiht eine positive Ladung, sodass Proteine zum Minuspol wandern.",
+          "text": "Es verleiht eine einheitliche positive Ladung.",
           "explain": "Die negativ geladenen Moleküle wandern zum positiven Pol."
+        },
+        {
+          "text": "Es spaltet die Peptidbindungen der Proteine."
         }
       ],
-      "explanation": "SDS ist ein anionisches Tensid. Ohne SDS stören Faltung und pH-abhängige Ladung die Trennung.",
+      "explanation": "SDS ist ein anionisches Tensid. Ohne SDS stören Faltung und pH-abhängige Ladung die Trennung. Genauer: Es denaturiert die Proteine (Auffaltung unter Erhalt der Aminosäurereihenfolge).",
       "source": "VL 15 Labormethoden, Folien 15–16, 46"
     },
     {
@@ -294,13 +312,13 @@
           "correct": true
         },
         {
-          "text": "Zum negativen Pol; große Moleküle wandern weiter"
+          "text": "Zum negativen Pol; große Moleküle wandern weiter als kleine"
         },
         {
-          "text": "Zum positiven Pol; große Moleküle wandern weiter"
+          "text": "Zum positiven Pol; große Moleküle wandern weiter als kleine"
         },
         {
-          "text": "Sie bleiben in den Geltaschen"
+          "text": "Zum negativen Pol; kleine Moleküle wandern weiter als große"
         }
       ],
       "source": "VL 15 Labormethoden, Folie 16"
@@ -335,20 +353,21 @@
       "question": "Wie funktioniert der **Kapillar-Blot**?",
       "options": [
         {
-          "text": "Kapillarkräfte saugen Flüssigkeit vom Reservoir zum saugfähigen Material, die Probe bleibt in der Membran hängen",
+          "text": "Kapillarkräfte saugen Flüssigkeit durch das Gel, die Probe bleibt in der Membran",
           "correct": true
         },
         {
-          "text": "Ein elektrisches Feld zieht die Probe auf die Membran",
+          "text": "Ein elektrisches Feld zieht die Probe aus dem Gel, sie bleibt in der Membran",
           "explain": "Das ist der Elektro-Blot."
         },
         {
-          "text": "Die Probe wird mit Druck durch eine Säule gepresst"
+          "text": "Hoher Druck presst die Probe durch eine Säule, sie bleibt an den Kügelchen"
         },
         {
-          "text": "Die Probe wird durch UV-Licht fixiert"
+          "text": "UV-Licht löst die Probe aus dem Gel, sie fällt durch Schwerkraft auf die Membran"
         }
       ],
+      "explanation": "Genauer: Kapillarkräfte saugen Flüssigkeit vom Reservoir zum saugfähigen Material, die Probe bleibt in der Membran hängen.",
       "source": "VL 15 Labormethoden, Folien 17–18"
     },
     {
@@ -369,7 +388,7 @@
       "question": "Warum detektiert man nicht direkt im Gel?",
       "options": [
         {
-          "text": "Aufkonzentration vom 3D-Gel auf eine 2D-Fläche",
+          "text": "Aufkonzentration auf eine 2D-Fläche",
           "correct": true
         },
         {
@@ -381,7 +400,10 @@
           "correct": true
         },
         {
-          "text": "Das Gel ist radioaktiv"
+          "text": "Radioaktivität des reinen Gels"
+        },
+        {
+          "text": "Vervielfältigung der Moleküle auf der Membran"
         }
       ],
       "source": "VL 15 Labormethoden, Folie 21"
@@ -392,21 +414,25 @@
       "question": "Welche Aussagen zu **Antikörpern (Immunglobulinen)** stimmen?",
       "options": [
         {
-          "text": "Werden von Plasmazellen (differenzierte B-Zellen) gebildet",
+          "text": "Sie werden von Plasmazellen gebildet",
           "correct": true
         },
         {
-          "text": "Bestehen aus 2 identischen schweren und 2 identischen leichten Ketten",
+          "text": "Sie bestehen aus 2 schweren und 2 leichten Ketten",
           "correct": true
         },
         {
-          "text": "Haben konstante und variable Domänen",
+          "text": "Sie haben konstante und variable Domänen",
           "correct": true
         },
         {
-          "text": "Werden von T-Helferzellen sezerniert"
+          "text": "Sie werden von T-Helferzellen sezerniert"
+        },
+        {
+          "text": "Sie bestehen aus 4 identischen Ketten"
         }
       ],
+      "explanation": "Genauer: Werden von Plasmazellen (differenzierte B-Zellen) gebildet.",
       "source": "VL 15 Labormethoden, Folie 23"
     },
     {
@@ -451,20 +477,20 @@
       "question": "Was gilt für den **CD4/CD8-Quotienten** bei HIV?",
       "options": [
         {
-          "text": "Normal etwa > 1, bei HIV erniedrigt; dient zur Verlaufskontrolle",
+          "text": "Normal etwa > 1, bei HIV erniedrigt",
           "correct": true
         },
         {
-          "text": "Normal < 0,1, bei HIV erhöht"
+          "text": "Normal etwa < 0,1, bei HIV erhöht"
         },
         {
-          "text": "Er ist bei HIV unverändert"
+          "text": "Normal etwa > 1, bei HIV erhöht"
         },
         {
-          "text": "Er wird nur bei bakteriellen Infektionen bestimmt"
+          "text": "Normal etwa > 1, bei HIV unverändert"
         }
       ],
-      "explanation": "HIV bindet CD4 und einen Chemokinrezeptor auf T-Helferzellen.",
+      "explanation": "HIV bindet CD4 und einen Chemokinrezeptor auf T-Helferzellen. Genauer: Normal etwa > 1, bei HIV erniedrigt; dient zur Verlaufskontrolle.",
       "source": "VL 15 Labormethoden, Folie 26"
     },
     {
@@ -493,13 +519,13 @@
           "correct": true
         },
         {
-          "text": "Im Menschen hergestellt, gegen Mausantigene gerichtet"
+          "text": "Im Menschen hergestellt, gegen Antigene der Maus gerichtet"
         },
         {
-          "text": "Aus Mäusen und Menschen gemischt"
+          "text": "In Mäusen hergestellt, gegen andere Mausantikörper gerichtet"
         },
         {
-          "text": "Gegen Mäuse und Menschen gleichermaßen gerichtet"
+          "text": "In Zellkultur gemischt, gegen Maus und Mensch gerichtet"
         }
       ],
       "explanation": "Zuerst die Wirtsspezies (Host), dann die Zielspezies (Target). Human anti-mouse wäre im Menschen hergestellt; solche Antikörper kann man eher nicht kaufen.",
@@ -524,17 +550,17 @@
       "question": "Was wird mit einem **ELISA** gemessen?",
       "options": [
         {
-          "text": "Antigene oder Antikörper einer Probe über eine enzymatische Farbreaktion",
+          "text": "Antigene oder Antikörper über eine enzymatische Farbreaktion",
           "correct": true
         },
         {
-          "text": "Die Größe von DNA-Fragmenten"
+          "text": "DNA-Fragmente über ihre Laufstrecke im elektrischen Feld"
         },
         {
-          "text": "Die Zahl lebender Zellen in einer Zählkammer"
+          "text": "Lebende Zellen über ihre Zahl in einer Zählkammer"
         },
         {
-          "text": "Die Retentionszeit eines Hormons"
+          "text": "Hormone über ihre Retentionszeit in einer Säule"
         }
       ],
       "explanation": "Enzyme-linked immunosorbent assay: Bindung spezifischer Antikörper an Antigene (Schlüssel-Schloss-Prinzip).",
@@ -570,7 +596,7 @@
       "question": "Wofür steht **FACS**?",
       "options": [
         {
-          "text": "Fluorescence activated cell sorting (Durchflusszytometrie)",
+          "text": "Fluorescence activated cell sorting",
           "correct": true
         },
         {
@@ -608,23 +634,26 @@
       "question": "Welche Aussagen zu **70 % Alkohol** als Desinfektionsmittel stimmen?",
       "options": [
         {
-          "text": "Der Wasseranteil ermöglicht das Eindringen durch die Zellwand, dann Denaturierung der Proteine.",
+          "text": "Der Wasseranteil ermöglicht das Eindringen durch die Zellwand.",
           "correct": true
         },
         {
-          "text": "Wirkt gegen alle Bakterien und Hefen.",
+          "text": "Er wirkt gegen alle Bakterien und Hefen.",
           "correct": true
         },
         {
-          "text": "Wirkt nicht gegen Bakteriensporen.",
+          "text": "Er wirkt nicht gegen Bakteriensporen.",
           "correct": true
         },
         {
-          "text": "100 % Alkohol wirkt noch besser.",
+          "text": "Er wirkt schwächer als reiner Alkohol mit 100 %.",
           "explain": "Reiner Alkohol ist wirkungslos: Er fällt die äußeren Proteine aus und wird nicht aufgenommen."
+        },
+        {
+          "text": "Er zerstört Bakteriensporen innerhalb weniger Sekunden."
         }
       ],
-      "explanation": "Grobe Verschmutzung reduziert die Wirkung stark: erst reinigen, dann desinfizieren.",
+      "explanation": "Grobe Verschmutzung reduziert die Wirkung stark: erst reinigen, dann desinfizieren. Genauer: Der Wasseranteil ermöglicht das Eindringen durch die Zellwand, dann Denaturierung der Proteine.",
       "source": "VL 15 Labormethoden, Folie 40"
     },
     {
@@ -633,19 +662,22 @@
       "question": "Welche Mittel nennen die Folien zur **chemischen Sterilisation**?",
       "options": [
         {
-          "text": "Ethylenoxid, Formaldehyd, H~2~O~2~, Ozon (Gase)",
+          "text": "Gase wie Ethylenoxid und Formaldehyd",
           "correct": true
         },
         {
-          "text": "Peressigsäure, Glutaraldehyd (Flüssigkeiten)",
+          "text": "Flüssigkeiten wie Peressigsäure",
           "correct": true
         },
         {
-          "text": "70 % Ethanol",
+          "text": "Alkohole wie 70 % Ethanol",
           "explain": "Das ist ein Desinfektionsmittel, keine Sterilisation."
+        },
+        {
+          "text": "Seifen und milde Tenside"
         }
       ],
-      "explanation": "Besonders für thermolabile Materialien, z. B. künstliche Herzklappen.",
+      "explanation": "Besonders für thermolabile Materialien, z. B. künstliche Herzklappen. Genauer: Ethylenoxid, Formaldehyd, H~2~O~2~, Ozon (Gase).",
       "source": "VL 15 Labormethoden, Folie 41"
     },
     {
@@ -699,19 +731,19 @@
       "question": "Mit welchen Standardbedingungen arbeitet ein **Autoklav**?",
       "options": [
         {
-          "text": "121 °C bei 2 bar für 20 min (feuchte Hitze)",
+          "text": "121 °C bei 2 bar für 20 min",
           "correct": true
         },
         {
-          "text": "180–250 °C für 30 min",
+          "text": "180–250 °C bei 1 bar für 30 min",
           "explain": "Das ist trockene Hitze, z. B. für Glas und Metall."
         },
         {
-          "text": "60–90 °C kurzzeitig",
+          "text": "60–90 °C bei 1 bar für 1 min",
           "explain": "Das ist Pasteurisieren."
         },
         {
-          "text": "37 °C bei 5 % CO~2~"
+          "text": "37 °C bei 5 % CO~2~ für 24 h"
         }
       ],
       "explanation": "Vorteil feuchter Hitze: Bakteriensporen quellen und werden weniger temperaturresistent.",
@@ -743,18 +775,25 @@
           "correct": true
         },
         {
-          "text": "Hohe Eindringtiefe, auch in der Endverpackung auf Paletten",
+          "text": "Sie hat eine hohe Eindringtiefe",
           "correct": true
         },
         {
-          "text": "Rückstandsfrei, ohne nennenswerte Erwärmung",
+          "text": "Sie ist rückstandsfrei ohne Erwärmung",
           "correct": true
         },
         {
-          "text": "Empfindliche Materialien können verspröden oder sich verfärben",
+          "text": "Empfindliche Materialien können verspröden",
           "correct": true
+        },
+        {
+          "text": "Sie wirkt nur an der Oberfläche der Verpackung"
+        },
+        {
+          "text": "Sie erhitzt das Material auf über 121 °C"
         }
       ],
+      "explanation": "Genauer: Hohe Eindringtiefe, auch in der Endverpackung auf Paletten.",
       "source": "VL 15 Labormethoden, Folie 45"
     },
     {
@@ -763,19 +802,20 @@
       "question": "Wofür eignet sich **UV-Strahlung** (260 nm)?",
       "options": [
         {
-          "text": "Oberflächendesinfektion; sie wird von Nukleinsäuren absorbiert",
+          "text": "Desinfektion von Oberflächen, z. B. der Werkbank",
           "correct": true
         },
         {
           "text": "Sterilisation verschlossener Flaschen mit Inhalt"
         },
         {
-          "text": "Sterilisation durch Proteindenaturierung im Inneren dicker Materialien"
+          "text": "Sterilisation dicker Materialien bis ins Innere"
         },
         {
-          "text": "Abtötung von Prionen"
+          "text": "Abtötung von Prionen auf Operationsbesteck"
         }
       ],
+      "explanation": "Genauer: Oberflächendesinfektion; sie wird von Nukleinsäuren absorbiert.",
       "source": "VL 15 Labormethoden, Folien 45–46"
     }
   ]

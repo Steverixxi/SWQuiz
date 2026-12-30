@@ -198,6 +198,11 @@ Markdown-Dateien in `notes/` erscheinen im Thema unter „Lernunterlagen“. Die
 - Fakten nur aus den Unterlagen des Studierenden, Quelle in `source` angeben.
 - Eine Frage prüft einen Gedanken. Lieber mehrere kurze Fragen.
 - Falsche Optionen plausibel machen, `explain` nutzen, um Verwechslungen zu klären.
+- **Die richtige Option darf nicht durch ihre Form auffallen.** Alle Optionen haben
+  gleiche Länge, gleichen Satzbau und gleich viele Details. Die richtige ist nicht
+  regelmäßig die längste und nicht die einzige mit Klammer, Beispiel oder Zahl.
+  Zusatzdetails gehören in die `explanation`. Bei `multiple` gibt es immer auch
+  falsche Optionen, und keine davon ist absurd.
 - Bei Bildern nie den Antworttext im Bild lassen (Beschriftungen wegschneiden).
 - IDs mit Kapitelpräfix vergeben (`epi-…`, `bgw-…`), nie wiederverwenden.
 

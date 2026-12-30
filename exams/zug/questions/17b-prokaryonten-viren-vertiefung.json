@@ -19,11 +19,12 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 10" },
     { "id": "pvv-riesenbakterium", "type": "single", "question": "Welches Beispiel für ein **Riesenbakterium** nennt das Skript?",
       "options": [
-        { "text": "Das Schwefelbakterium Thiomargarita namibiensis, ca. 750 µm, Meeresboden", "correct": true },
-        { "text": "Escherichia coli, ca. 2 mm" },
-        { "text": "Treponema pallidum, ca. 1 cm" },
-        { "text": "Mykoplasmen, ca. 500 µm" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 10" },
+        { "text": "Thiomargarita namibiensis, ca. 750 µm", "correct": true },
+        { "text": "Escherichia coli, ca. 200 µm" },
+        { "text": "Treponema pallidum, ca. 900 µm" },
+        { "text": "Mycoplasma genitalium, ca. 500 µm" }
+      ],
+      "explanation": "Genauer: Das Schwefelbakterium Thiomargarita namibiensis, ca. 750 µm, Meeresboden.", "source": "VL-Skript ZUG Teil 2, S. 10" },
     { "id": "pvv-formen", "type": "matching", "question": "Ordne die Bakterienformen ihrer Größe bzw. ihrem Merkmal zu.",
       "pairs": [
         { "left": "Kokken", "right": "< 0,5 µm, arttypische Zellverbände (kein Mehrzeller)" },
@@ -33,11 +34,11 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 9, 19" },
     { "id": "pvv-flagelle-zahlen", "type": "single", "question": "Wie schnell rotieren bakterielle Flagellen laut Skript maximal?",
       "options": [
-        { "text": "Bis 100 Umdrehungen/s, das entspricht ca. 60 Zelllängen/s", "correct": true },
-        { "text": "Ca. 1 Umdrehung pro Minute" },
+        { "text": "Bis 100 Umdrehungen/s", "correct": true },
+        { "text": "Bis 1 Umdrehung/s" },
         { "text": "Bis 10.000 Umdrehungen/s" },
-        { "text": "Flagellen rotieren nicht, sie schlagen peitschenartig" }
-      ], "explanation": "„Schiffsschraubenprinzip“: Basalkörper, Haken und Filament.", "source": "VL-Skript ZUG Teil 2, S. 11" },
+        { "text": "Bis 5 Umdrehungen/s" }
+      ], "explanation": "„Schiffsschraubenprinzip“: Basalkörper, Haken und Filament. Genauer: Bis 100 Umdrehungen/s, das entspricht ca. 60 Zelllängen/s.", "source": "VL-Skript ZUG Teil 2, S. 11" },
     { "id": "pvv-fimbrien-pili", "type": "matching", "question": "Ordne die Merkmale Fimbrien oder Pili zu.",
       "pairs": [
         { "left": "Fimbrien", "right": "2–5 µm, bis zu mehreren Tausend, Anheftung an Oberflächen" },
@@ -46,33 +47,38 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 11" },
     { "id": "pvv-twitching", "type": "single", "question": "Wie funktioniert die **Twitching motility**?",
       "options": [
-        { "text": "Ein Pol-Pilus haftet an einer Oberfläche, seine Depolymerisation zieht die Zelle nach vorne", "correct": true },
-        { "text": "Die Flagelle rotiert wie eine Schiffsschraube" },
-        { "text": "Die Zelle kontrahiert Aktin-Myosin-Bündel" },
-        { "text": "Die Zelle gleitet auf einem Schleimfilm aus LPS" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 11" },
+        { "text": "Ein haftender Pilus verkürzt sich und zieht die Zelle vor", "correct": true },
+        { "text": "Eine rotierende Flagelle schiebt die Zelle nach vorne" },
+        { "text": "Aktin und Myosin kontrahieren und ziehen die Zelle vor" },
+        { "text": "Ein Schleimfilm aus LPS lässt die Zelle nach vorne gleiten" }
+      ],
+      "explanation": "Genauer: Ein Pol-Pilus haftet an einer Oberfläche, seine Depolymerisation zieht die Zelle nach vorne.", "source": "VL-Skript ZUG Teil 2, S. 11" },
     { "id": "pvv-nukleoid-zahlen", "type": "multiple", "question": "Welche Zahlen bzw. Fakten zum **Nukleoid** nennt das Skript?",
       "options": [
         { "text": "Es füllt ca. 50 % des Zelllumens aus", "correct": true },
-        { "text": "Seine Größe liegt zwischen 500 und 10.000 kbp", "correct": true },
-        { "text": "Hoch angepasste Spezialisten haben meist ein kleines Genom", "correct": true },
-        { "text": "Seine Form ändert sich abhängig von der Genexpression", "correct": true },
-        { "text": "Es ist von einer Kernhülle umgeben" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 12" },
+        { "text": "Es umfasst 500 bis 10.000 kbp", "correct": true },
+        { "text": "Spezialisten haben meist ein kleines Genom", "correct": true },
+        { "text": "Seine Form hängt von der Genexpression ab", "correct": true },
+        { "text": "Es ist von einer doppelten Kernhülle umgeben" },
+        { "text": "Es füllt weniger als 1 % des Zelllumens aus" }
+      ],
+      "explanation": "Genauer: Seine Größe liegt zwischen 500 und 10.000 kbp • Hoch angepasste Spezialisten haben meist ein kleines Genom • Seine Form ändert sich abhängig von der Genexpression.", "source": "VL-Skript ZUG Teil 2, S. 12" },
     { "id": "pvv-mykoplasmen", "type": "single", "question": "Warum können **Mykoplasmen** ohne Zellwand überleben?",
       "options": [
-        { "text": "Ihr Lebensraum innerhalb eines Wirtes bietet eine isotone Umgebung", "correct": true },
-        { "text": "Sie haben eine besonders dicke äußere Membran aus LPS" },
-        { "text": "Sie haben keinen Turgordruck, weil ihr Zytoplasma leer ist" },
-        { "text": "Sie bilden ständig Endosporen" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 14" },
+        { "text": "Sie leben im Wirt in einer isotonen Umgebung", "correct": true },
+        { "text": "Sie haben eine besonders dicke Membran aus LPS" },
+        { "text": "Sie haben kein Zytoplasma und keinen Turgordruck" },
+        { "text": "Sie leben als Endosporen und nehmen kein Wasser auf" }
+      ],
+      "explanation": "Genauer: Ihr Lebensraum innerhalb eines Wirtes bietet eine isotone Umgebung.", "source": "VL-Skript ZUG Teil 2, S. 14" },
     { "id": "pvv-transpeptidase", "type": "single", "question": "Welches Enzym ist die spezifische Angriffsstelle der **β-Lactam-Antibiotika**?",
       "options": [
-        { "text": "Die Transpeptidase, die das Murein quervernetzt", "correct": true },
-        { "text": "Die bakterielle RNA-Polymerase" },
+        { "text": "Die Transpeptidase", "correct": true },
+        { "text": "Die RNA-Polymerase" },
         { "text": "Die Reverse Transkriptase" },
         { "text": "Die β-Lactamase", "explain": "β-Lactamasen sind bakterielle Resistenzenzyme, die das Antibiotikum abbauen." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 14" },
+      ],
+      "explanation": "Genauer: Die Transpeptidase, die das Murein quervernetzt.", "source": "VL-Skript ZUG Teil 2, S. 14" },
     { "id": "pvv-gram-anteil", "type": "matching", "question": "Ordne den Mureinanteil der Bakterienhülle zu.",
       "pairs": [
         { "left": "Grampositiv", "right": "Bis 25 Schichten, bis zu 50 % der Trockenmasse, Teichonsäure" },
@@ -80,17 +86,17 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 14" },
     { "id": "pvv-gram-prinzip", "type": "single", "question": "Warum bleiben **grampositive** Bakterien nach dem Waschen mit Ethanol gefärbt?",
       "options": [
-        { "text": "Der Farbstoff-Iod-Komplex lagert sich in der dicken Mureinschicht ab und wird vom Alkohol nicht ausgewaschen", "correct": true },
-        { "text": "Ihre äußere Membran hält den Farbstoff zurück", "explain": "Eine äußere Membran haben gramnegative Bakterien." },
-        { "text": "Sie nehmen Fuchsin stärker auf" },
-        { "text": "Sie besitzen keine Zellwand" }
-      ], "explanation": "Klinikbeispiel im Skript: Liquoruntersuchung bei Verdacht auf Meningitis.", "source": "VL-Skript ZUG Teil 2, S. 15" },
+        { "text": "Der Farbstoff bleibt in der dicken Mureinschicht hängen", "correct": true },
+        { "text": "Der Farbstoff bleibt hinter der äußeren Membran hängen", "explain": "Eine äußere Membran haben gramnegative Bakterien." },
+        { "text": "Der Farbstoff wird durch Fuchsin in der Zelle fixiert" },
+        { "text": "Der Farbstoff dringt ohne Zellwand direkt in die DNA ein" }
+      ], "explanation": "Klinikbeispiel im Skript: Liquoruntersuchung bei Verdacht auf Meningitis. Genauer: Der Farbstoff-Iod-Komplex lagert sich in der dicken Mureinschicht ab und wird vom Alkohol nicht ausgewaschen.", "source": "VL-Skript ZUG Teil 2, S. 15" },
     { "id": "pvv-lps-mensch", "type": "single", "question": "Wie empfindlich ist der **Mensch** laut Skript gegenüber LPS im Vergleich zur Maus?",
       "options": [
         { "text": "Etwa 1000-mal empfindlicher", "correct": true },
         { "text": "Etwa 10-mal weniger empfindlich" },
         { "text": "Gleich empfindlich" },
-        { "text": "Menschen reagieren nicht auf LPS" }
+        { "text": "Etwa 1000-mal weniger empfindlich" }
       ], "source": "VL-Skript ZUG Teil 2, S. 16" },
     { "id": "pvv-zytokine", "type": "multiple", "question": "Welche Zytokine setzen Makrophagen beim **Endotoxinschock** laut Skript frei?",
       "options": [
@@ -102,26 +108,29 @@
       ], "explanation": "Zusätzlich wird CD14 freigesetzt. Leukozytenadhäsion führt zu Vasodilatation.", "source": "VL-Skript ZUG Teil 2, S. 16" },
     { "id": "pvv-endospore-bau", "type": "multiple", "question": "Welche Merkmale haben **Endosporen** laut Skript?",
       "options": [
-        { "text": "Eine Zelle bildet genau eine Spore, keine Vermehrung", "correct": true },
-        { "text": "Sporenrinde (Cortex) und Sporenhülle umgeben eine Kopie des Genoms", "correct": true },
-        { "text": "Geringer Wasseranteil (10–30 %)", "correct": true },
-        { "text": "Bildung bei Nährstoffmangel, z. B. bei Bacillus und Clostridium", "correct": true },
-        { "text": "Sie dienen der schnellen Vermehrung" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 17" },
+        { "text": "Eine Zelle bildet genau eine Spore", "correct": true },
+        { "text": "Rinde und Hülle umgeben eine Genomkopie", "correct": true },
+        { "text": "Ihr Wasseranteil ist gering", "correct": true },
+        { "text": "Sie entstehen bei Nährstoffmangel", "correct": true },
+        { "text": "Sie dienen der schnellen Vermehrung" },
+        { "text": "Ihr Stoffwechsel ist besonders aktiv" }
+      ],
+      "explanation": "Genauer: Eine Zelle bildet genau eine Spore, keine Vermehrung • Sporenrinde (Cortex) und Sporenhülle umgeben eine Kopie des Genoms • Geringer Wasseranteil (10–30 %) • Bildung bei Nährstoffmangel, z. B. bei Bacillus und Clostridium.", "source": "VL-Skript ZUG Teil 2, S. 17" },
     { "id": "pvv-archaea-zellwand", "type": "multiple", "question": "Wie unterscheidet sich die **Zellwand der Archaebakterien** von der der Eubakterien?",
       "options": [
         { "text": "Pseudopeptidoglykan statt Peptidoglykan", "correct": true },
-        { "text": "N-Acetyltalosaminuronsäure statt N-Acetylmuraminsäure", "correct": true },
-        { "text": "Die Peptide der Quervernetzung enthalten keine D-Aminosäuren", "correct": true },
-        { "text": "Sie besteht aus Cellulose" }
+        { "text": "Keine N-Acetylmuraminsäure", "correct": true },
+        { "text": "Quervernetzung ohne D-Aminosäuren", "correct": true },
+        { "text": "Cellulose statt Peptidoglykan" },
+        { "text": "Chitin wie in der Zellwand der Pilze" }
       ], "source": "VL-Skript ZUG Teil 2, S. 18" },
     { "id": "pvv-archaea-eukaryot", "type": "multiple", "question": "Welche Gemeinsamkeiten von **Archaebakterien mit Eukaryonten** nennt das Skript?",
       "options": [
-        { "text": "Die RNA-Polymerase ist der eukaryotischen ähnlicher", "correct": true },
-        { "text": "Die Proteinsynthese beginnt mit Methionin (Eubakterien: N-Formylmethionin)", "correct": true },
-        { "text": "Sie besitzen einen Zellkern" },
-        { "text": "Sie haben 80S-Ribosomen mit Antibiotika-Empfindlichkeit" }
-      ], "explanation": "Die Ribosomen der Archaebakterien sind unempfindlich gegenüber Hemmstoffen wie Antibiotika.", "source": "VL-Skript ZUG Teil 2, S. 18" },
+        { "text": "Ihre RNA-Polymerase ist der eukaryotischen ähnlich", "correct": true },
+        { "text": "Ihre Proteinsynthese beginnt mit Methionin", "correct": true },
+        { "text": "Ihre DNA liegt in einem Zellkern mit Kernhülle" },
+        { "text": "Ihre Ribosomen haben ebenfalls die Größe 80S" }
+      ], "explanation": "Die Ribosomen der Archaebakterien sind unempfindlich gegenüber Hemmstoffen wie Antibiotika. Genauer: Die Proteinsynthese beginnt mit Methionin (Eubakterien: N-Formylmethionin).", "source": "VL-Skript ZUG Teil 2, S. 18" },
     { "id": "pvv-archaea-typen", "type": "matching", "question": "Ordne die extremophilen Archaebakterien ihrem Standort bzw. Stoffwechsel zu.",
       "pairs": [
         { "left": "Hyperthermophile", "right": "Heiße Quellen" },
@@ -137,18 +146,20 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 18" },
     { "id": "pvv-toxo-epidemio", "type": "multiple", "question": "Welche epidemiologischen Fakten zur **Toxoplasmose** nennt das Skript?",
       "options": [
-        { "text": "Jeder zweite Mensch ist Träger, die Seroprävalenz steigt um ca. 1 % pro Lebensjahr", "correct": true },
-        { "text": "45–70 % der Katzen besitzen Immunität, 1–2 % sind aktuelle Träger", "correct": true },
-        { "text": "80–90 % der Infektionen verlaufen symptomlos, Zysten persistieren lebenslang", "correct": true },
-        { "text": "Seit 1975 Screening im Mutter-Kind-Pass, pränatale Infektionen sanken von 20–35 auf 1–2 pro 10.000", "correct": true },
-        { "text": "Der Erreger ist ein Bakterium", "explain": "Toxoplasma gondii ist ein protozoischer Parasit (eukaryotischer Einzeller)." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 19" },
+        { "text": "Etwa jeder zweite Mensch ist Träger", "correct": true },
+        { "text": "1–2 % der Katzen sind aktuelle Träger", "correct": true },
+        { "text": "80–90 % der Infektionen verlaufen symptomlos", "correct": true },
+        { "text": "Seit 1975 gibt es ein Screening im Mutter-Kind-Pass", "correct": true },
+        { "text": "Der Erreger ist ein gramnegatives Bakterium", "explain": "Toxoplasma gondii ist ein protozoischer Parasit (eukaryotischer Einzeller)." },
+        { "text": "Zysten werden nach wenigen Wochen vollständig abgebaut" }
+      ],
+      "explanation": "Genauer: Jeder zweite Mensch ist Träger, die Seroprävalenz steigt um ca. 1 % pro Lebensjahr • 45–70 % der Katzen besitzen Immunität, 1–2 % sind aktuelle Träger • 80–90 % der Infektionen verlaufen symptomlos, Zysten persistieren lebenslang • Seit 1975 Screening im Mutter-Kind-Pass, pränatale Infektionen sanken von 20–35 auf 1–2 pro 10.000.", "source": "VL-Skript ZUG Teil 2, S. 19" },
     { "id": "pvv-toxo-verhalten", "type": "single", "question": "Welche **Verhaltensänderung** durch Toxoplasma bei Nagetieren nennt das Skript?",
       "options": [
-        { "text": "Sie verlieren die Scheu vor Katzengeruch und den Fluchtreflex", "correct": true },
-        { "text": "Sie werden nachtblind" },
-        { "text": "Sie meiden Wasser" },
-        { "text": "Sie fressen kein Fleisch mehr" }
+        { "text": "Sie verlieren die Scheu vor Katzengeruch", "correct": true },
+        { "text": "Sie verlieren das Sehvermögen bei Nacht" },
+        { "text": "Sie meiden das Wasser und trinken weniger" },
+        { "text": "Sie meiden die Artgenossen im eigenen Bau" }
       ], "explanation": "Beim Menschen nennt das Skript erhöhte Risikobereitschaft.", "source": "VL-Skript ZUG Teil 2, S. 19" },
     { "id": "pvv-viren-einteilung", "type": "multiple", "question": "Nach welchen Kriterien werden **Viren** laut Skript unterschieden?",
       "options": [
@@ -156,16 +167,21 @@
         { "text": "Einzel- oder doppelsträngige Nukleinsäure", "correct": true },
         { "text": "Größe und Kapsidstruktur", "correct": true },
         { "text": "Behüllt oder unbehüllt", "correct": true },
-        { "text": "Wirt (Tiere, Pflanzen, Pilze, Prokaryonten)", "correct": true }
-      ], "source": "VL-Skript ZUG Teil 2, S. 21" },
+        { "text": "Art des Wirts", "correct": true },
+        { "text": "Färbung nach Gram" },
+        { "text": "Form der Ribosomen" }
+      ],
+      "explanation": "Genauer: Wirt (Tiere, Pflanzen, Pilze, Prokaryonten).", "source": "VL-Skript ZUG Teil 2, S. 21" },
     { "id": "pvv-hiv-rezeptor", "type": "multiple", "question": "Welche Aussagen zur **HIV-Infektion** treffen laut Skript zu?",
       "options": [
-        { "text": "Sie benötigt den CD4-Rezeptor und den Zytokinrezeptor CCR5", "correct": true },
-        { "text": "AIDS tritt ca. 9–11 Jahre nach Infektion auf (< 200 CD4^+^-Zellen/µl)", "correct": true },
-        { "text": "Übertragung durch Blut, Ejakulat, Vaginalsekret, in der Schwangerschaft bzw. Geburt und durch Muttermilch", "correct": true },
-        { "text": "HIV gehört zu den Retroviren, Gattung Lentiviren", "correct": true },
-        { "text": "HIV ist ein unbehülltes DNA-Virus" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 22–23" },
+        { "text": "Das Virus benötigt den CD4-Rezeptor und CCR5", "correct": true },
+        { "text": "AIDS tritt ca. 9–11 Jahre nach Infektion auf", "correct": true },
+        { "text": "Die Übertragung ist auch durch Muttermilch möglich", "correct": true },
+        { "text": "HIV gehört zu den Retroviren", "correct": true },
+        { "text": "HIV ist ein unbehülltes doppelsträngiges DNA-Virus" },
+        { "text": "Die Übertragung erfolgt meist durch Tröpfchen in der Luft" }
+      ],
+      "explanation": "Genauer: AIDS tritt ca. 9–11 Jahre nach Infektion auf (< 200 CD4^+^-Zellen/µl) • Übertragung durch Blut, Ejakulat, Vaginalsekret, in der Schwangerschaft bzw. Geburt und durch Muttermilch • HIV gehört zu den Retroviren, Gattung Lentiviren.", "source": "VL-Skript ZUG Teil 2, S. 22–23" },
     { "id": "pvv-hiv-phasen", "type": "matching", "question": "Ordne die Phasen der HIV-Infektion zu.",
       "pairs": [
         { "left": "Akute Phase", "right": "Fortlaufende Zerstörung der CD4^+^-Helferzellen" },
@@ -174,28 +190,34 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 23" },
     { "id": "pvv-crispr-verbreitung", "type": "multiple", "question": "Welche Fakten zu **CRISPR-Cas** als Abwehrsystem nennt das Skript?",
       "options": [
-        { "text": "Etwa 50 % der Bakterienarten und fast alle Archaeen besitzen es", "correct": true },
-        { "text": "Virale DNA wird zwischen Palindrom-Sequenzen (Repeats) als Spacer eingebaut", "correct": true },
-        { "text": "Die Gesamtheit der Spacer ist das Gedächtnis aller Infektionen", "correct": true },
-        { "text": "Der CRISPR-Cas-Komplex erkennt das PAM-Motiv und schneidet passende virale DNA", "correct": true },
-        { "text": "Es kommt nur in Eukaryonten vor" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 24" },
+        { "text": "Etwa 50 % der Bakterienarten besitzen es", "correct": true },
+        { "text": "Virale DNA wird als Spacer zwischen Repeats eingebaut", "correct": true },
+        { "text": "Die Spacer sind das Gedächtnis der Infektionen", "correct": true },
+        { "text": "Der Komplex erkennt das PAM-Motiv", "correct": true },
+        { "text": "Es kommt als Abwehrsystem nur in Eukaryonten vor" },
+        { "text": "Die Repeats codieren für Antikörper gegen Phagen" }
+      ],
+      "explanation": "Genauer: Etwa 50 % der Bakterienarten und fast alle Archaeen besitzen es • Virale DNA wird zwischen Palindrom-Sequenzen (Repeats) als Spacer eingebaut • Die Gesamtheit der Spacer ist das Gedächtnis aller Infektionen • Der CRISPR-Cas-Komplex erkennt das PAM-Motiv und schneidet passende virale DNA.", "source": "VL-Skript ZUG Teil 2, S. 24" },
     { "id": "pvv-viroid-details", "type": "multiple", "question": "Welche Aussagen zu **Viroiden** treffen laut Skript zu?",
       "options": [
-        { "text": "Kurze, zirkuläre ssRNA ohne Hülle, kodiert keine Proteine", "correct": true },
-        { "text": "Kleinste bekannte Krankheitserreger (ca. 50 nm)", "correct": true },
-        { "text": "Durch Haarnadelstruktur sehr resistent gegen RNasen und Hitze", "correct": true },
-        { "text": "Pflanzenpathogen, z. B. Kartoffelspindelknollen-Viroid (Nachweis per Northern Blot)", "correct": true },
-        { "text": "Häufige Erreger beim Menschen" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 25" },
+        { "text": "Sie bestehen aus kurzer, zirkulärer ssRNA", "correct": true },
+        { "text": "Sie sind die kleinsten bekannten Krankheitserreger", "correct": true },
+        { "text": "Sie sind sehr resistent gegen RNasen und Hitze", "correct": true },
+        { "text": "Sie befallen Pflanzen, z. B. Kartoffeln", "correct": true },
+        { "text": "Sie sind häufige Erreger beim Menschen" },
+        { "text": "Sie besitzen eine Hülle aus Kapsidproteinen" }
+      ],
+      "explanation": "Genauer: Kurze, zirkuläre ssRNA ohne Hülle, kodiert keine Proteine • Kleinste bekannte Krankheitserreger (ca. 50 nm) • Pflanzenpathogen, z. B. Kartoffelspindelknollen-Viroid (Nachweis per Northern Blot).", "source": "VL-Skript ZUG Teil 2, S. 25" },
     { "id": "pvv-wirkort", "type": "multiple", "question": "An welchen **Wirkorten** setzen Antibiotika laut Skript an?",
       "options": [
-        { "text": "Proteinsynthese am Ribosom", "correct": true },
-        { "text": "Zellwandsynthese (Murein)", "correct": true },
+        { "text": "Proteinsynthese", "correct": true },
+        { "text": "Zellwandsynthese", "correct": true },
         { "text": "DNA-Replikation", "correct": true },
         { "text": "Stoffwechselprozesse", "correct": true },
-        { "text": "Virale Kapside" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 26" },
+        { "text": "Aufbau viraler Kapside" },
+        { "text": "Spleißen der mRNA" }
+      ],
+      "explanation": "Genauer: Proteinsynthese am Ribosom.", "source": "VL-Skript ZUG Teil 2, S. 26" },
     { "id": "pvv-resistenz-weitere", "type": "matching", "question": "Ordne weitere Resistenzmechanismen ihrem Beispiel zu.",
       "pairs": [
         { "left": "Reduzierte Aufnahme", "right": "Säurefeste Zellwand der Mykobakterien" },
@@ -207,9 +229,11 @@
       "options": [
         { "text": "10–14 Jahre vom Labor bis zur Vermarktung", "correct": true },
         { "text": "Von ca. 10.000 Wirkstoffen wird 1 zugelassen", "correct": true },
-        { "text": "Patentlaufzeit 20 Jahre, davon ca. 7 Jahre Zeit, um Geld zu verdienen", "correct": true },
-        { "text": "Entwicklung dauert ca. 6 Monate" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 27" },
+        { "text": "Nach der Zulassung bleiben ca. 7 Jahre Patentschutz", "correct": true },
+        { "text": "6–12 Monate vom Labor bis zur Vermarktung" },
+        { "text": "Von ca. 10 Wirkstoffen wird 1 zugelassen" }
+      ],
+      "explanation": "Genauer: Patentlaufzeit 20 Jahre, davon ca. 7 Jahre Zeit, um Geld zu verdienen.", "source": "VL-Skript ZUG Teil 2, S. 27" },
     { "id": "pvv-bronchitis", "type": "single", "question": "Welcher Anteil der Bronchitiden ist laut Skript **bakteriell**?",
       "options": [
         { "text": "Nur ca. 5 %", "correct": true },

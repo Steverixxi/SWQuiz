@@ -11,10 +11,10 @@
       ], "explanation": "Ein physikalisches Trennverfahren: Stoffgemische werden durch unterschiedliche Verteilung zwischen stationärer und mobiler Phase aufgetrennt.", "source": "Folien Labormethoden, S. 4" },
     { "id": "labv-retention", "type": "single", "question": "Was ist die **Retentionszeit**?",
       "options": [
-        { "text": "Die Zeit, die ein Molekül zum Durchwandern der Säule benötigt", "correct": true },
-        { "text": "Die Zeit bis zur vollständigen Sterilisation im Autoklaven" },
-        { "text": "Die Laufzeit eines Gels bis zum Blotten" },
-        { "text": "Die Inkubationszeit beim ELISA" }
+        { "text": "Die Zeit, in der ein Molekül die Säule durchwandert", "correct": true },
+        { "text": "Die Zeit, in der ein Autoklav vollständig sterilisiert" },
+        { "text": "Die Zeit, in der ein Gel vor dem Blotten läuft" },
+        { "text": "Die Zeit, in der ein Antikörper im ELISA bindet" }
       ], "explanation": "Sie ergibt sich aus den Wechselwirkungen des Moleküls mit der Matrix.", "source": "Folien Labormethoden, S. 5" },
     { "id": "labv-gc-hplc", "type": "matching", "question": "Ordne das Chromatographieverfahren seiner Besonderheit zu.",
       "pairs": [
@@ -24,11 +24,12 @@
       ], "source": "Folien Labormethoden, S. 8" },
     { "id": "labv-gelfiltration-wann", "type": "single", "question": "Wann greift man laut Folien zur **Gelfiltrations-Chromatographie**?",
       "options": [
-        { "text": "Wenn das Zielmolekül weder spezifisch an ein Substrat bindet noch besondere Ladungseigenschaften hat", "correct": true },
-        { "text": "Wenn das Zielmolekül stark geladen ist", "explain": "Dann eignet sich die Ionenaustauschchromatographie." },
-        { "text": "Wenn das Zielmolekül ein Enzym mit bekanntem Substrat ist", "explain": "Dann eignet sich die Affinitätschromatographie." },
-        { "text": "Nur bei flüchtigen Substanzen", "explain": "Das ist das Einsatzgebiet der Gaschromatographie." }
-      ], "source": "Folien Labormethoden, S. 9–10" },
+        { "text": "Wenn das Zielmolekül weder spezifisch bindet noch besonders geladen ist", "correct": true },
+        { "text": "Wenn das Zielmolekül bei passendem pH-Wert besonders stark geladen ist", "explain": "Dann eignet sich die Ionenaustauschchromatographie." },
+        { "text": "Wenn das Zielmolekül ein Enzym ist, das spezifisch sein Substrat bindet", "explain": "Dann eignet sich die Affinitätschromatographie." },
+        { "text": "Wenn das Zielmolekül flüchtig ist und unzersetzt verdampft werden kann", "explain": "Das ist das Einsatzgebiet der Gaschromatographie." }
+      ],
+      "explanation": "Genauer: Wenn das Zielmolekül weder spezifisch an ein Substrat bindet noch besondere Ladungseigenschaften hat.", "source": "Folien Labormethoden, S. 9–10" },
     { "id": "labv-eastern", "type": "single", "question": "Wofür steht der **Eastern Blot** laut Folien?",
       "options": [
         { "text": "Untersuchung posttranslationaler Modifikationen", "correct": true },
@@ -39,38 +40,40 @@
     { "id": "labv-western-falsch", "type": "single", "question": "Richtig oder falsch: „Western Blot wird in der DNA-Analytik verwendet, z. B. um Genmutationen zu detektieren.“",
       "options": [
         { "text": "Falsch: Western Blot untersucht Proteine.", "correct": true },
-        { "text": "Richtig", "explain": "DNA wird im Southern Blot untersucht (heute eher PCR)." }
+        { "text": "Richtig: Western Blot untersucht DNA.", "explain": "DNA wird im Southern Blot untersucht (heute eher PCR)." },
+        { "text": "Falsch: Western Blot untersucht mRNA." }
       ], "source": "Folien Labormethoden, S. 11, 46" },
     { "id": "labv-isolationskit", "type": "order", "question": "Bringe die Nukleinsäure-Isolation mit einem **Isolations-Kit** in die richtige Reihenfolge.",
       "items": ["DNA/RNA bindet an eine Membran", "Restliche Bestandteile werden in mehreren Waschschritten ausgewaschen", "Reine DNA/RNA wird von der Membran eluiert"],
       "source": "Folien Labormethoden, S. 13" },
     { "id": "labv-protein-probleme", "type": "multiple", "question": "Welche **Probleme** bei der Auftrennung von Proteinen nennen die Folien?",
       "options": [
-        { "text": "Proteine liegen gefaltet vor (α-Helix, β-Faltblatt), dadurch unterschiedliche Formen und Größen.", "correct": true },
+        { "text": "Proteine liegen gefaltet und in verschiedenen Formen vor.", "correct": true },
         { "text": "Ihre Ladung ist pH-abhängig.", "correct": true },
-        { "text": "Proteine sind grundsätzlich ungeladen." },
-        { "text": "Proteine lassen sich nicht in Gele laden." }
-      ], "explanation": "Lösung: SDS und Denaturierung, die Aminosäurereihenfolge bleibt erhalten, das Protein erhält eine einheitliche negative Ladung.", "source": "Folien Labormethoden, S. 15" },
+        { "text": "Proteine sind bei jedem pH-Wert grundsätzlich ungeladen." },
+        { "text": "Proteine sind zu klein, um von einem Gel gehalten zu werden." }
+      ], "explanation": "Lösung: SDS und Denaturierung, die Aminosäurereihenfolge bleibt erhalten, das Protein erhält eine einheitliche negative Ladung. Genauer: Proteine liegen gefaltet vor (α-Helix, β-Faltblatt), dadurch unterschiedliche Formen und Größen.", "source": "Folien Labormethoden, S. 15" },
     { "id": "labv-housekeeping", "type": "single", "question": "Wozu dient beim Western Blot die Bande eines **Housekeeping-Gens**?",
       "options": [
-        { "text": "Als Ladekontrolle, um die Proteinmengen der Proben vergleichen zu können", "correct": true },
-        { "text": "Zur Sterilitätskontrolle" },
-        { "text": "Als Größenstandard für DNA" },
-        { "text": "Um posttranslationale Modifikationen zu messen" }
-      ], "explanation": "Housekeeping-Gene werden in allen Zellen relativ konstant exprimiert.", "source": "Folien Labormethoden, S. 20" },
+        { "text": "Als Ladekontrolle für den Vergleich der Proteinmengen", "correct": true },
+        { "text": "Als Sterilitätskontrolle für die verwendeten Puffer" },
+        { "text": "Als Größenstandard für die Bestimmung der Fragmentlänge" },
+        { "text": "Als Nachweis für posttranslationale Modifikationen" }
+      ], "explanation": "Housekeeping-Gene werden in allen Zellen relativ konstant exprimiert. Genauer: Als Ladekontrolle, um die Proteinmengen der Proben vergleichen zu können.", "source": "Folien Labormethoden, S. 20" },
     { "id": "labv-ig-aufbau", "type": "multiple", "question": "Wie sind **Immunglobuline** laut Folien aufgebaut?",
       "options": [
-        { "text": "2 identische schwere Ketten (h-chain)", "correct": true },
-        { "text": "2 identische leichte Ketten (l-chain)", "correct": true },
-        { "text": "Konstante Domäne (c-Region) und variable Domäne (v-Region)", "correct": true },
-        { "text": "4 verschiedene schwere Ketten" }
+        { "text": "2 identische schwere Ketten", "correct": true },
+        { "text": "2 identische leichte Ketten", "correct": true },
+        { "text": "Konstante und variable Domänen", "correct": true },
+        { "text": "4 verschiedene schwere Ketten" },
+        { "text": "Nur konstante Domänen" }
       ], "explanation": "Sie werden von Plasmazellen (differenzierten B-Zellen) gebildet.", "source": "Folien Labormethoden, S. 23" },
     { "id": "labv-hiv-eintritt", "type": "single", "question": "Wie dringt **HIV** laut Folien in T-Helferzellen ein?",
       "options": [
-        { "text": "Es bindet CD4 und einen Chemokinrezeptor auf der Zelloberfläche.", "correct": true },
-        { "text": "Es bindet CD8 auf zytotoxischen T-Zellen." },
-        { "text": "Es bindet ausschließlich CD3." },
-        { "text": "Durch Gap Junctions" }
+        { "text": "Es bindet CD4 und einen Chemokinrezeptor.", "correct": true },
+        { "text": "Es bindet CD8 und einen T-Zell-Rezeptor." },
+        { "text": "Es bindet CD3 und ein Integrin." },
+        { "text": "Es tritt durch Gap Junctions ein." }
       ], "explanation": "CD4^+^ (T-Helfer) und CD8^+^ (zytotoxisch) kommen jeweils in Kombination mit CD3^+^ vor.", "source": "Folien Labormethoden, S. 26" },
     { "id": "labv-nicht-kaufbar", "type": "single", "question": "Welchen Antikörper kann man laut Folien **eher nicht kaufen**?",
       "options": [
@@ -81,16 +84,18 @@
       ], "explanation": "Die erste Spezies ist die Wirtsspezies, in der der Antikörper hergestellt wird. Menschen werden nicht zur Antikörperproduktion immunisiert.", "source": "Folien Labormethoden, S. 28" },
     { "id": "labv-human-anti-mouse", "type": "single", "question": "Richtig oder falsch: „Human anti-mouse-Antikörper sind in Mäusen hergestellt und gegen menschliche Antigene gerichtet.“",
       "options": [
-        { "text": "Falsch: Sie stammen aus dem Menschen und richten sich gegen Maus-Antigene.", "correct": true },
-        { "text": "Richtig", "explain": "Das beschreibt Mouse anti-human." }
+        { "text": "Falsch: Sie stammen aus dem Menschen, Ziel sind Maus-Antigene.", "correct": true },
+        { "text": "Richtig: Sie stammen aus der Maus, Ziel sind menschliche Antigene.", "explain": "Das beschreibt Mouse anti-human." },
+        { "text": "Falsch: Sie stammen aus der Maus, Ziel sind Maus-Antigene." }
       ], "source": "Folien Labormethoden, S. 28, 46" },
     { "id": "labv-desinfektion-faktor", "type": "single", "question": "Um welchen Faktor verringert eine **Desinfektion** laut Folien mindestens die Keimzahl?",
       "options": [
-        { "text": "10^−5^ (z. B. 1 Mio. KBE auf 10 KBE)", "correct": true },
-        { "text": "Vollständige Inaktivierung aller Mikroorganismen und Sporen", "explain": "Das ist Sterilisation." },
-        { "text": "Faktor 2" },
-        { "text": "10^−1^" }
-      ], "source": "Folien Labormethoden, S. 38" },
+        { "text": "Um den Faktor 10^−5^", "correct": true },
+        { "text": "Um den Faktor 10^−10^", "explain": "So stark muss eine Desinfektion nicht wirken, das geht schon in Richtung Sterilisation." },
+        { "text": "Um den Faktor 10^−2^" },
+        { "text": "Um den Faktor 10^−1^" }
+      ],
+      "explanation": "Genauer: 10^−5^ (z. B. 1 Mio. KBE auf 10 KBE).", "source": "Folien Labormethoden, S. 38" },
     { "id": "labv-prionen", "type": "single", "question": "Welche Ausnahme nennen die Folien bei der Definition der **Sterilisation**?",
       "options": [
         { "text": "Prionen", "correct": true },
@@ -104,17 +109,18 @@
     { "id": "labv-pasteur", "type": "single", "question": "Was versteht man unter **Pasteurisieren**?",
       "options": [
         { "text": "Kurzzeitiges Erhitzen auf 60–90 °C", "correct": true },
-        { "text": "121 °C bei 2 bar für 20 min", "explain": "Das ist Autoklavieren." },
-        { "text": "180–250 °C für 30 min", "explain": "Das ist trockene Hitze." },
-        { "text": "Bestrahlung mit UV bei 260 nm" }
+        { "text": "Erhitzen auf 121 °C bei 2 bar für 20 min", "explain": "Das ist Autoklavieren." },
+        { "text": "Trockenes Erhitzen auf 180–250 °C", "explain": "Das ist trockene Hitze." },
+        { "text": "Bestrahlen mit UV-Licht bei 260 nm" }
       ], "source": "Folien Labormethoden, S. 43" },
     { "id": "labv-feucht-vorteil", "type": "single", "question": "Warum ist **feuchte Hitze** (Autoklav) wirksamer gegen Bakteriensporen?",
       "options": [
-        { "text": "Feuchtigkeit lässt die Sporen quellen, sie werden weniger temperaturresistent.", "correct": true },
-        { "text": "Weil Wasser die Sporen chemisch oxidiert" },
-        { "text": "Weil der Autoklav heißer ist als trockene Hitze", "explain": "Trockene Hitze arbeitet mit 180–250 °C, also heißer." },
-        { "text": "Weil Sporen Wasser nicht aufnehmen" }
-      ], "source": "Folien Labormethoden, S. 44" },
+        { "text": "Weil die Sporen quellen und temperaturempfindlicher werden", "correct": true },
+        { "text": "Weil das Wasser die Sporen chemisch oxidiert und auflöst" },
+        { "text": "Weil der Autoklav heißer wird als jede trockene Hitze", "explain": "Trockene Hitze arbeitet mit 180–250 °C, also heißer." },
+        { "text": "Weil die Sporen kein Wasser aufnehmen und austrocknen" }
+      ],
+      "explanation": "Genauer: Feuchtigkeit lässt die Sporen quellen, sie werden weniger temperaturresistent.", "source": "Folien Labormethoden, S. 44" },
     { "id": "labv-strahlen-alternativen", "type": "multiple", "question": "Welche Verfahren der **Strahlensterilisation** nennen die Folien?",
       "options": [
         { "text": "Gamma-Sterilisation", "correct": true },
@@ -124,8 +130,9 @@
       ], "explanation": "Gamma-Strahlung bildet Hydroxylradikale, die die DNA zerstören. Nachteil: empfindliche Materialien können verspröden oder sich verfärben.", "source": "Folien Labormethoden, S. 45" },
     { "id": "labv-uv-flasche", "type": "single", "question": "Richtig oder falsch: „UV-Bestrahlung ist eine geeignete **Sterilisationsmethode** für eine geschlossene Flasche.“",
       "options": [
-        { "text": "Falsch: UV (260 nm) wirkt nur zur Oberflächendesinfektion.", "correct": true },
-        { "text": "Richtig", "explain": "UV wird von Nukleinsäuren absorbiert, dringt aber nicht in das Innere ein." }
+        { "text": "Falsch: UV wirkt nur an Oberflächen.", "correct": true },
+        { "text": "Richtig: UV dringt bis ins Innere ein.", "explain": "UV wird von Nukleinsäuren absorbiert, dringt aber nicht in das Innere ein." },
+        { "text": "Falsch: UV wirkt nur gegen Viren." }
       ], "source": "Folien Labormethoden, S. 45–46" }
   ]
 }

@@ -277,17 +277,17 @@
       "question": "Haben Neurone im ZNS eine Basalmembran?",
       "options": [
         {
-          "text": "Nein",
+          "text": "Nein, keine Neurone",
           "correct": true
         },
         {
-          "text": "Ja, jedes Neuron hat eine eigene"
+          "text": "Ja, alle Neurone"
         },
         {
-          "text": "Ja, aber nur myelinisierte Neurone"
+          "text": "Ja, nur myelinisierte Neurone"
         },
         {
-          "text": "Nur am Axonhügel"
+          "text": "Ja, nur am Axonhügel"
         }
       ],
       "explanation": "**Nein.** Neurone im ZNS haben keine Basalmembran.",
@@ -299,7 +299,7 @@
       "question": "Was wird in der EM-Aufnahme eines Neurons als Neuropil bezeichnet?",
       "options": [
         {
-          "text": "Die Umgebungsstrukturen des einzelnen Neurons",
+          "text": "Die Umgebungsstrukturen des Neurons",
           "correct": true
         },
         {
@@ -307,10 +307,10 @@
           "explain": "Das ist das Perikaryon."
         },
         {
-          "text": "Die Myelinscheiden"
+          "text": "Die Myelinscheiden der Axone"
         },
         {
-          "text": "Der Zellkern mit Nukleolus"
+          "text": "Der Zellkern mit dem Nukleolus"
         }
       ],
       "explanation": "Die Umgebungsstrukturen des einzelnen Neurons im Zentrum werden als **Neuropil** bezeichnet: ein dichtes Geflecht aus Axonen, Dendriten und glialen Fortsätzen.",
@@ -322,7 +322,7 @@
       "question": "Wie können Dendriten von Axonen im EM eindeutig unterschieden werden?",
       "options": [
         {
-          "text": "Nur Axone können eine Myelinscheide tragen, Dendriten sind nicht myelinisiert",
+          "text": "Nur Axone können eine Myelinscheide tragen",
           "correct": true
         },
         {
@@ -330,11 +330,11 @@
           "explain": "Genau umgekehrt."
         },
         {
-          "text": "Axone enthalten Nissl-Schollen, Dendriten nicht",
+          "text": "Nur Axone enthalten Nissl-Schollen",
           "explain": "Nissl-Schollen (rER) kommen in Dendriten vor, nicht im Axon."
         },
         {
-          "text": "Dendriten enthalten keine Mitochondrien"
+          "text": "Nur Axone enthalten Mitochondrien"
         }
       ],
       "explanation": "**Nur Axone** können eine Myelinscheide tragen, Dendriten sind nicht myelinisiert.",
@@ -406,7 +406,7 @@
       "question": "Welche Struktur im EM-Bild kommt nur in Axonen vor und hilft, den Axonursprung zu erkennen?",
       "options": [
         {
-          "text": "Faszikulierte (gebündelte) Mikrotubuli",
+          "text": "Gebündelte Mikrotubuli",
           "correct": true
         },
         {
@@ -414,7 +414,7 @@
           "explain": "rER fehlt im Axon, es kommt im Soma und in Dendriten vor."
         },
         {
-          "text": "Mitochondrien",
+          "text": "Längliche Mitochondrien",
           "explain": "Mitochondrien gibt es in allen Zellabschnitten."
         },
         {
@@ -430,17 +430,17 @@
       "question": "Wo entspringt das Axon in der EM-Aufnahme „Neuron mit Axonursprung“?",
       "options": [
         {
-          "text": "An einem Dendriten, in dem noch rER sichtbar ist",
+          "text": "An einem Dendriten mit rER",
           "correct": true
         },
         {
-          "text": "Direkt am Zellkern"
+          "text": "Direkt an der Kernhülle"
         },
         {
           "text": "An einem anderen Axon"
         },
         {
-          "text": "An einer Synapse"
+          "text": "An einer Synapse am Soma"
         }
       ],
       "explanation": "Die Grenze zwischen Axon, Dendrit und Soma ist im Skript in Cyan eingezeichnet. In diesem Fall liegt der **Axonabgang an einem Dendriten**, in dem rER sichtbar ist. Meistens entspringt das Axon am Axonhügel des Somas.",
@@ -1266,7 +1266,7 @@
       "question": "Warum sind im silbergefärbten Präparat eines vegetativen Ganglions keine Mantelzellen sichtbar?",
       "options": [
         {
-          "text": "Die Silberfärbung färbt die Kerne nicht deutlich; Mantelzellen kommen aber vor",
+          "text": "Die Silberfärbung stellt ihre Kerne nicht deutlich dar",
           "correct": true
         },
         {
@@ -1274,11 +1274,11 @@
           "explain": "Sie kommen vor, sind nur nicht dargestellt."
         },
         {
-          "text": "Mantelzellen gibt es nur im ZNS",
+          "text": "Mantelzellen kommen nur im ZNS vor",
           "explain": "Mantelzellen (Satellitenzellen) gehören zum PNS."
         },
         {
-          "text": "Sie wurden bei der Präparation ausgewaschen"
+          "text": "Sie wurden bei der Präparation aus dem Gewebe ausgewaschen"
         }
       ],
       "explanation": "In der Silberfärbung werden die Kerne nicht deutlich gefärbt, daher sind Mantelzellen nicht zu sehen. **Sie kommen aber vor!**",
@@ -1290,7 +1290,7 @@
       "question": "Könnte man im silbergefärbten Präparat eines vegetativen Ganglions den Axonabgang am Soma eindeutig bestimmen?",
       "options": [
         {
-          "text": "Nein, die Silberfärbung erlaubt keine Abgrenzung des rER",
+          "text": "Nein, das rER ist nicht abgrenzbar",
           "correct": true
         },
         {
@@ -1300,7 +1300,7 @@
           "text": "Ja, am Axonhügel fehlt die Silberimprägnation"
         },
         {
-          "text": "Nein, weil multipolare Neurone kein Axon haben"
+          "text": "Nein, multipolare Neurone haben kein Axon"
         }
       ],
       "explanation": "**Nein.** Die Silberfärbung erlaubt keine Abgrenzung des rER. Den Axonhügel erkennt man sonst daran, dass ihm das rER (Nissl-Schollen) fehlt.",
@@ -1443,17 +1443,17 @@
       "question": "Wie unterscheiden sich axo-axonische von axo-somatischen Synapsen funktionell?",
       "options": [
         {
-          "text": "Axo-axonische Synapsen sind in der Regel inhibitorisch",
+          "text": "Axo-axonische Synapsen sind meist inhibitorisch",
           "correct": true
         },
         {
-          "text": "Axo-axonische Synapsen sind immer exzitatorisch"
+          "text": "Axo-axonische Synapsen sind meist exzitatorisch"
         },
         {
-          "text": "Axo-axonische Synapsen sind elektrische Synapsen"
+          "text": "Axo-axonische Synapsen sind meist elektrisch"
         },
         {
-          "text": "Es gibt keinen funktionellen Unterschied"
+          "text": "Axo-axonische Synapsen leiten meist bidirektional"
         }
       ],
       "explanation": "Axo-axonische Synapsen sind in der Regel **inhibitorisch**.",
@@ -1525,15 +1525,15 @@
       "question": "Warum ist axonaler Transport für Neurone unverzichtbar?",
       "options": [
         {
-          "text": "Im reifen Axon findet keine Proteinbiosynthese statt, alles muss transportiert werden",
+          "text": "Im reifen Axon findet keine Proteinbiosynthese statt",
           "correct": true
         },
         {
-          "text": "Im Axon gibt es keine Mitochondrien, ATP muss geliefert werden",
+          "text": "Im Axon gibt es keine Mitochondrien zur ATP-Bildung",
           "explain": "Axone enthalten Mitochondrien."
         },
         {
-          "text": "Aktionspotentiale werden durch Transportvesikel weitergeleitet"
+          "text": "Transportvesikel leiten die Aktionspotentiale weiter"
         },
         {
           "text": "Myelin muss ständig vom Soma nachgeliefert werden",
@@ -1578,7 +1578,7 @@
           "correct": true
         },
         {
-          "text": "Regulation der Extrazellulärflüssigkeit (vor allem K^+^)",
+          "text": "Regulation der Extrazellulärflüssigkeit",
           "correct": true
         },
         {
@@ -1595,6 +1595,9 @@
         },
         {
           "text": "Generierung von Aktionspotentialen"
+        },
+        {
+          "text": "Kontraktion der Blutgefäßwände über Sarkomere"
         }
       ],
       "explanation": "Mechanische Stützfunktion, Regulation der Extrazellulärflüssigkeit (vor allem K^+^), Steuerung der neuronalen Migration, Sezernierung von Wachstumsfaktoren, Bildung der Blut-Hirn-Schranke usw.",
@@ -1639,7 +1642,7 @@
       "question": "Wie bilden sich die Myelinscheiden im ZNS?",
       "options": [
         {
-          "text": "Ein Oligodendrozyt umwickelt mit je einem Fortsatz ein Internodium, an bis zu 50 Axonen",
+          "text": "Ein Oligodendrozyt umwickelt mit seinen Fortsätzen viele Internodien",
           "correct": true
         },
         {
@@ -1647,13 +1650,13 @@
           "explain": "So entsteht Myelin im PNS."
         },
         {
-          "text": "Ein Astrozyt umwickelt ein ganzes Axon"
+          "text": "Ein Astrozyt umwickelt mit seinen Fortsätzen ein ganzes Axon"
         },
         {
           "text": "Ein Oligodendrozyt wickelt sich als Ganzes um genau ein Internodium"
         }
       ],
-      "explanation": "**ZNS:** Ein Oligodendrozyt umwickelt mit einem Fortsatz ein Internodium (von bis zu 50 Axonen).",
+      "explanation": "**ZNS:** Ein Oligodendrozyt umwickelt mit einem Fortsatz ein Internodium (von bis zu 50 Axonen). Genauer: Ein Oligodendrozyt umwickelt mit je einem Fortsatz ein Internodium, an bis zu 50 Axonen.",
       "source": "Übungen zu VL + KS 4 Nervengewebe (mit Lösungen), Übungsaufgaben Gliazellen"
     },
     {
@@ -1686,17 +1689,17 @@
       "question": "Warum erscheint Myelin im EM-Bild oft schwarz?",
       "options": [
         {
-          "text": "Osmiumtetroxid reagiert mit dem stark lipidhaltigen Myelin zu einem schwarzen Ausfallprodukt",
+          "text": "Seine Lipide reagieren mit Osmiumtetroxid",
           "correct": true
         },
         {
-          "text": "Myelin enthält besonders viele Ribosomen"
+          "text": "Seine vielen Ribosomen binden Uranylacetat"
         },
         {
-          "text": "Myelin wird mit Silber imprägniert"
+          "text": "Seine Kollagenfibrillen werden mit Silber imprägniert"
         },
         {
-          "text": "Myelin ist besonders proteinreich und bindet Hämatoxylin"
+          "text": "Seine Proteine binden besonders viel Hämatoxylin"
         }
       ],
       "explanation": "Die Osmiumtetroxid-Fixierung reagiert mit dem stark lipidhaltigen Myelin durch ein schwarzes Ausfallprodukt. **Myelin ist osmiophil.**",
@@ -1731,11 +1734,11 @@
       "question": "Was ist ein gemischter Nerv?",
       "options": [
         {
-          "text": "Ein Nerv aus myelinisierten (markhaltigen) und nicht-myelinisierten (marklosen) Fasern",
+          "text": "Ein Nerv aus markhaltigen und marklosen Fasern",
           "correct": true
         },
         {
-          "text": "Ein Nerv mit Axonen und Dendriten"
+          "text": "Ein Nerv aus Axonen und Dendriten"
         },
         {
           "text": "Ein Nerv, der Arterien und Venen enthält"
@@ -1814,14 +1817,14 @@
           "correct": true
         },
         {
-          "text": "Das Perineurium bildet ihre äußere Schicht",
+          "text": "Am Perineurium als äußerer Schicht",
           "correct": true
         },
         {
-          "text": "Am Epineurium"
+          "text": "Am Epineurium mit seinem Fettgewebe"
         },
         {
-          "text": "An den Ranvier-Schnürringen"
+          "text": "An den Ranvier-Schnürringen der Axone"
         }
       ],
       "explanation": "Die **Blut-Nerven-Schranke** bildet sich am Endothel der Kapillaren im Endoneurium. Das Perineurium bildet die äußere Schicht der Blut-Nerven-Schranke.",
@@ -1833,14 +1836,14 @@
       "question": "Woran erkennst du im LM-Präparat einen Ranvier-Schnürring?",
       "options": [
         {
-          "text": "An den ballonartigen Auftreibungen des Myelins, zwischen denen das Axon als durchgehende Linie sichtbar bleibt",
+          "text": "An den Auftreibungen des Myelins beiderseits einer Lücke",
           "correct": true
         },
         {
           "text": "An einem besonders dunklen Querband über dem Axon"
         },
         {
-          "text": "An einer Verdickung des Axons"
+          "text": "An einer spindelförmigen Verdickung des Axons selbst"
         },
         {
           "text": "An einem Schwann-Zell-Kern genau über der Einschnürung"

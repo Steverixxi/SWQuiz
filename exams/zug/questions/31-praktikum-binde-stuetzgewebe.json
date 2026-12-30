@@ -10,7 +10,7 @@
       "image": "images/ds-sehne-uebersicht.jpg",
       "options": [
         {
-          "text": "Straffes parallelfaseriges Bindegewebe (Sehne)",
+          "text": "Straffes parallelfaseriges Bindegewebe",
           "correct": true
         },
         {
@@ -18,7 +18,7 @@
           "explain": "Geflechtartig (z. B. Kornea) laufen die Faserbündel in verschiedene Richtungen, hier verlaufen alle parallel."
         },
         {
-          "text": "Lockeres Bindegewebe",
+          "text": "Lockeres kollagenes Bindegewebe",
           "explain": "Lockeres BGW ist zellreich, hat viel Grundsubstanz und ein weiträumiges Maschenwerk. Hier liegen dicht gepackte, parallele Faserbündel mit wenigen Zellen."
         },
         {
@@ -183,15 +183,15 @@
       "image": "images/ds-sehne-detail.jpg",
       "options": [
         {
-          "text": "Als gewellte Faserbündel, die parallel laufen, ohne sich zu verzweigen",
+          "text": "Als gewellte, unverzweigte Faserbündel, die parallel laufen",
           "correct": true
         },
         {
-          "text": "Als feine, verzweigte Fasern, die ein elastisches Netz bilden",
+          "text": "Als feine, verzweigte Fasern, die ein Netz bilden",
           "explain": "Verzweigte Netze bilden elastische und retikuläre Fasern, nicht kollagene."
         },
         {
-          "text": "Als amorphe, kontrastlose Masse",
+          "text": "Als amorphe, kontrastlose Masse zwischen den Zellen",
           "explain": "So erscheint die Grundsubstanz im LM."
         },
         {
@@ -372,15 +372,15 @@
       "image": "images/ds-hyaliner-knorpel.jpg",
       "options": [
         {
-          "text": "Weil die Fasern einen ähnlichen Brechungsindex wie die Grundsubstanz haben",
+          "text": "Weil ihr Brechungsindex dem der Grundsubstanz ähnelt",
           "correct": true
         },
         {
-          "text": "Weil hyaliner Knorpel kein Kollagen enthält",
+          "text": "Weil hyaliner Knorpel kein Kollagen, sondern Elastin enthält",
           "explain": "Etwa 60 % der organischen Matrix ist Kollagen, v. a. Typ II."
         },
         {
-          "text": "Weil HE Kollagen nicht anfärbt",
+          "text": "Weil die HE-Färbung Kollagen grundsätzlich nicht anfärbt",
           "explain": "Im Sehnenpräparat sind Kollagenfasern in HE gut sichtbar."
         },
         {
@@ -399,19 +399,19 @@
       "image": "images/ds-hyaliner-knorpel.jpg",
       "options": [
         {
-          "text": "Als Schrumpfungsartefakt, denn im lebenden Knorpel gibt es keinen Spaltraum zwischen Zelle und Matrix",
+          "text": "Als Artefakt, die Zellen sind bei der Präparation geschrumpft",
           "correct": true
         },
         {
-          "text": "Als flüssigkeitsgefüllter Raum für die Diffusion, wie im Knochen",
+          "text": "Als flüssigkeitsgefüllter Raum für die Diffusion von Nährstoffen",
           "explain": "Den gibt es zwischen Osteozytenfortsatz und Canaliculus-Wand, nicht im Knorpel."
         },
         {
-          "text": "Als Knorpelkapsel",
+          "text": "Als Knorpelkapsel aus Matrix, die sich nicht anfärben lässt",
           "explain": "Die Knorpelkapsel ist die schmale, stark basophile perizelluläre Matrix, kein heller Spalt."
         }
       ],
-      "explanation": "**Präparat:** Hyaliner Knorpel einer Trachealspange (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine glasig-homogene, violette (basophile) Matrix **ohne sichtbare Fasern**. Die Zellen liegen in Knorpelhöhlen, oft zu mehreren dicht beieinander (**isogene Gruppen**). Direkt um die Zellen ist die Matrix am dunkelsten. Gefäße fehlen. Das ist hyaliner Knorpel, hier eine Knorpelspange der Trachea.\n\n**Hintergrund:** Chondrozyten liegen in Knorpelzellhöhlen, **zwischen Zelle und Matrix gibt es keinen Spaltraum**. Der helle Spalt entsteht, wenn die Zellen bei der Fixierung schrumpfen.",
+      "explanation": "**Präparat:** Hyaliner Knorpel einer Trachealspange (JKU 57, HE), starke Vergrößerung.\n\n**Woran du es erkennst:** Eine glasig-homogene, violette (basophile) Matrix **ohne sichtbare Fasern**. Die Zellen liegen in Knorpelhöhlen, oft zu mehreren dicht beieinander (**isogene Gruppen**). Direkt um die Zellen ist die Matrix am dunkelsten. Gefäße fehlen. Das ist hyaliner Knorpel, hier eine Knorpelspange der Trachea.\n\n**Hintergrund:** Chondrozyten liegen in Knorpelzellhöhlen, **zwischen Zelle und Matrix gibt es keinen Spaltraum**. Der helle Spalt entsteht, wenn die Zellen bei der Fixierung schrumpfen.\n\nGenauer: Als Schrumpfungsartefakt, denn im lebenden Knorpel gibt es keinen Spaltraum zwischen Zelle und Matrix.",
       "source": "VL-Skript ZUG Teil 1, S. 182"
     },
     {
@@ -497,7 +497,7 @@
       "image": "images/ds-trachea-laengs-knorpel.jpg",
       "options": [
         {
-          "text": "Durch Diffusion durch die Matrix, der Knorpel ist (fast) gefäßfrei",
+          "text": "Durch Diffusion durch die Matrix",
           "correct": true
         },
         {
@@ -590,7 +590,7 @@
       "image": "images/ds-ohr-lupe.jpg",
       "options": [
         {
-          "text": "Ohrmuschel (Auricula)",
+          "text": "Ohrmuschel",
           "correct": true
         },
         {
@@ -752,19 +752,19 @@
       "image": "images/ds-ohr-uebersicht.jpg",
       "options": [
         {
-          "text": "Starke mechanische Verformungen und Vibrationsbeanspruchung",
+          "text": "Starke Verformung und Vibration",
           "correct": true
         },
         {
-          "text": "Kombinierte Druck-, Zug- und Scherbeanspruchung",
+          "text": "Kombinierte Druck- und Scherkräfte",
           "explain": "Das ist die Funktion des Faserknorpels (z. B. Menisken, Symphyse)."
         },
         {
-          "text": "Gleitfläche in Gelenken",
+          "text": "Reibungsarme Gleitfläche in Gelenken",
           "explain": "Gelenkflächen tragen meist hyalinen Knorpel."
         },
         {
-          "text": "Speicherung von Calcium",
+          "text": "Speicherung und Abgabe von Calcium",
           "explain": "Das ist eine Funktion des Knochens."
         }
       ],
@@ -779,7 +779,7 @@
       "image": "images/ds-ohr-lupe.jpg",
       "options": [
         {
-          "text": "Auricula (Ohrmuschel)",
+          "text": "Auricula",
           "correct": true
         },
         {
@@ -795,7 +795,7 @@
           "correct": true
         },
         {
-          "text": "Menisken",
+          "text": "Menisken des Kniegelenks",
           "explain": "Menisken bestehen aus Faserknorpel."
         },
         {
@@ -814,7 +814,7 @@
       "image": "images/ds-ohr-knorpel.jpg",
       "options": [
         {
-          "text": "Er regeneriert kaum und wird evtl. durch eine bindegewebige Narbe verschlossen.",
+          "text": "Er wird durch eine bindegewebige Narbe verschlossen.",
           "correct": true
         },
         {
@@ -822,7 +822,7 @@
           "explain": "Hyaliner und elastischer Knorpel können laut Skript nicht regenerieren."
         },
         {
-          "text": "Er wird durch Knochen ersetzt.",
+          "text": "Er wird durch neu gebildeten Knochen ersetzt.",
           "explain": "Das ist keine normale Defektheilung des elastischen Knorpels."
         }
       ],
@@ -864,7 +864,7 @@
       "image": "images/ds-faserknorpel-lupe.jpg",
       "options": [
         {
-          "text": "Meniskus des Kniegelenks",
+          "text": "Meniskus",
           "correct": true
         },
         {
@@ -998,11 +998,11 @@
           "correct": true
         },
         {
-          "text": "Starke Verformung und Vibration",
+          "text": "Starke Verformung, Biegung und Vibration",
           "explain": "Dafür ist elastischer Knorpel geeignet."
         },
         {
-          "text": "Nur reine Zugbelastung",
+          "text": "Reine Zugbelastung in einer einzigen Richtung",
           "explain": "Reine Zugbelastung trägt straffes parallelfaseriges BGW, z. B. die Sehne."
         }
       ],
@@ -1017,7 +1017,7 @@
       "image": "images/ds-faserknorpel-fasern.jpg",
       "options": [
         {
-          "text": "Innere Anteile des Anulus fibrosus",
+          "text": "Innerer Anulus fibrosus",
           "correct": true
         },
         {
@@ -1025,19 +1025,19 @@
           "correct": true
         },
         {
-          "text": "Menisci und Disci von Gelenken",
+          "text": "Menisci und Disci",
           "correct": true
         },
         {
-          "text": "Bereich der Sehnenansätze am Knochen",
+          "text": "Sehnenansätze am Knochen",
           "correct": true
         },
         {
-          "text": "Nucleus pulposus",
+          "text": "Nucleus pulposus der Bandscheibe",
           "explain": "Der Nucleus pulposus enthält Kollagen Typ II und ist kein Faserknorpel im Sinne des Skripts."
         },
         {
-          "text": "Epiglottis",
+          "text": "Epiglottis des Kehlkopfs",
           "explain": "Die Epiglottis ist elastischer Knorpel."
         }
       ],
@@ -1276,7 +1276,7 @@
       "image": "images/ds-ossifikation-uebersicht.jpg",
       "options": [
         {
-          "text": "Chondrale Ossifikation (Ersatzknochenbildung)",
+          "text": "Chondrale Ossifikation",
           "correct": true
         },
         {
@@ -1284,8 +1284,11 @@
           "explain": "Desmal entstehen Knochen direkt aus Mesenchym, ohne Knorpelmodell, z. B. Schädeldach und Schlüsselbeinschaft."
         },
         {
-          "text": "Umbau von Faserknorpel in Knochen",
+          "text": "Ossifikation aus Faserknorpel",
           "explain": "Das Modell ist hyaliner Knorpel, nicht Faserknorpel."
+        },
+        {
+          "text": "Heterotope Ossifikation im Muskel"
         }
       ],
       "explanation": "**Präparat:** Fötaler Röhrenknochen am Gelenk (Azan), Übersicht.\n\n**Woran du es erkennst:** Hier wird ein Knorpelmodell durch Knochen ersetzt (**chondrale Ossifikation**). Am Gelenkende liegt noch blauer hyaliner Knorpel. Zum Schaft hin ordnen sich die Knorpelzellen zu Säulen, werden dann blasig groß und gehen zugrunde. Dahinter folgen dunkel gefärbte Knochenbälkchen und ein Markraum voller Blutzellen. Diese Abfolge von Zonen gibt es nur an der Wachstumszone eines Röhrenknochens.\n\n**Hintergrund:** Bei der **chondralen Ossifikation** entsteht aus Mesenchym zuerst ein Modell aus **hyalinem Knorpel**, das dann abgebaut und durch Knochen ersetzt wird. So entstehen die meisten Knochen des Körpers.",
@@ -1300,7 +1303,7 @@
       "image": "images/ds-ossifikation-zonen.jpg",
       "options": [
         {
-          "text": "Weil sich die Zellen hauptsächlich in der Längsachse teilen",
+          "text": "Weil sie sich hauptsächlich in der Längsachse teilen",
           "correct": true
         },
         {
@@ -1362,19 +1365,19 @@
       "image": "images/ds-ossifikation-zonen.jpg",
       "options": [
         {
-          "text": "Osteoblasten aus dem Perichondrium der Diaphyse bilden Geflechtknochen.",
+          "text": "Osteoblasten aus dem Perichondrium bilden Geflechtknochen.",
           "correct": true
         },
         {
-          "text": "Der Knorpel der Diaphyse verkalkt und wird direkt zu Knochen.",
+          "text": "Verkalkter Knorpel der Diaphyse wird direkt zu Knochen.",
           "explain": "Knorpel wird nicht direkt zu Knochen, er wird abgebaut und ersetzt."
         },
         {
-          "text": "Osteozyten aus der Markhöhle wandern nach außen.",
+          "text": "Osteozyten aus der Markhöhle wandern an die Oberfläche.",
           "explain": "Osteozyten sind eingemauert und wandern nicht."
         },
         {
-          "text": "Sie entsteht erst nach der Geburt aus Lamellenknochen.",
+          "text": "Osteoblasten bilden nach der Geburt Lamellenknochen.",
           "explain": "Sie entsteht ab der 7. Embryonalwoche, zunächst als Geflechtknochen."
         }
       ],
@@ -1389,19 +1392,19 @@
       "image": "images/ds-ossifikation-uebersicht.jpg",
       "options": [
         {
-          "text": "Knorpelzellen im Zentrum vergrößern sich, die Grundsubstanz verkalkt.",
+          "text": "Knorpelzellen im Zentrum vergrößern sich.",
           "correct": true
         },
         {
-          "text": "Blutgefäße wachsen ein, angelockt durch VEGF aus den Knorpelzellen.",
+          "text": "Blutgefäße wachsen ein, angelockt durch VEGF.",
           "correct": true
         },
         {
-          "text": "Eingewanderte Mesenchymzellen werden zu Osteoblasten und Osteoklasten.",
+          "text": "Eingewanderte Mesenchymzellen werden zu Osteoblasten.",
           "correct": true
         },
         {
-          "text": "In den freien Räumen siedelt sich rotes Knochenmark an.",
+          "text": "In den freien Räumen entsteht rotes Knochenmark.",
           "correct": true
         },
         {
@@ -1425,7 +1428,7 @@
       "image": "images/ds-ossifikation-zonen.jpg",
       "options": [
         {
-          "text": "Ein gefäßführender Knorpelkanal",
+          "text": "Ein Knorpelkanal",
           "correct": true
         },
         {
@@ -1452,19 +1455,19 @@
       "image": "images/ds-ossifikation-detail.jpg",
       "options": [
         {
-          "text": "Sie sorgt durch Teilung der Knorpelzellen für das Längenwachstum und verknöchert gegen Ende der Pubertät zur Linea epiphysealis.",
+          "text": "Sie sorgt für Längenwachstum und verknöchert gegen Ende der Pubertät.",
           "correct": true
         },
         {
-          "text": "Sie sorgt für das Dickenwachstum des Knochens.",
+          "text": "Sie sorgt für Dickenwachstum und verknöchert gegen Ende der Pubertät.",
           "explain": "Das Dickenwachstum erfolgt durch Abbau innen und Anbau außen (Periost)."
         },
         {
-          "text": "Sie bleibt lebenslang aktiv.",
+          "text": "Sie sorgt für Längenwachstum und bleibt dafür lebenslang aktiv.",
           "explain": "Sie ist etwa 16–20 Jahre aktiv."
         },
         {
-          "text": "Sie besteht aus Faserknorpel.",
+          "text": "Sie besteht aus Faserknorpel und verknöchert schon vor der Geburt.",
           "explain": "Die Wachstumszone besteht aus hyalinem Knorpel."
         }
       ],

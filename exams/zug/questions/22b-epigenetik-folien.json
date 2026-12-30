@@ -10,12 +10,12 @@
       ] },
     { "id": "epf-lamarck", "type": "single", "question": "Welcher historische Vorläufer-Gedanke der Epigenetik stammt von **Jean-Baptiste de Lamarck**?",
       "options": [
-        { "text": "Gewohnheiten verursachen somatische Modifikationen, die an die nächste Generation vererbt werden", "correct": true },
-        { "text": "Merkmale werden diskret von den Eltern vererbt" },
-        { "text": "Arten entstehen durch natürliche Selektion" },
-        { "text": "Die DNA ist Träger der Erbinformation" }
+        { "text": "Gewohnheiten führen zu Modifikationen, die vererbt werden", "correct": true },
+        { "text": "Merkmale werden als getrennte Einheiten von den Eltern vererbt" },
+        { "text": "Arten entstehen durch natürliche Selektion der Angepassten" },
+        { "text": "Desoxyribonukleinsäure ist der Träger der Erbinformation" }
       ],
-      "explanation": "Ein weiterer früher Vertreter dieser Richtung war Paul Kammerer (1880–1926)." },
+      "explanation": "Ein weiterer früher Vertreter dieser Richtung war Paul Kammerer (1880–1926). Genauer: Gewohnheiten verursachen somatische Modifikationen, die an die nächste Generation vererbt werden." },
     { "id": "epf-folgen-mechanismen", "type": "matching", "question": "Ordne die funktionelle Folge der Epigenetik ihrem Mechanismus bzw. ihrer Beschreibung zu.",
       "pairs": [
         { "left": "X-Chromosom-Inaktivierung bei Frauen", "right": "Lange interferierende nicht-codierende RNA (lincRNA)" },
@@ -30,28 +30,30 @@
       ] },
     { "id": "epf-overkalix", "type": "single", "question": "Was zeigte die **Överkalix-Studie** zur Ernährungslage des paternalen Großvaters?",
       "options": [
-        { "text": "Eine gute Ernährungslage hatte einen negativen, eine schlechte einen positiven Einfluss auf die Überlebensrate der Nachkommen", "correct": true },
-        { "text": "Eine gute Ernährungslage verlängerte das Leben der Enkel" },
-        { "text": "Die Ernährung hatte keinen messbaren Effekt" },
-        { "text": "Nur die mütterliche Linie zeigte Effekte" }
+        { "text": "Gute Ernährung wirkte negativ, schlechte positiv auf das Überleben der Enkel", "correct": true },
+        { "text": "Gute Ernährung wirkte positiv, schlechte negativ auf das Überleben der Enkel" },
+        { "text": "Gute und schlechte Ernährung hatten keinen Effekt auf das Überleben der Enkel" },
+        { "text": "Nur die Ernährung der Großmutter wirkte sich auf das Überleben der Enkel aus" }
       ],
-      "explanation": "99 Kinder (geboren 1905) wurden zurückverfolgt; die Geburtsdaten der Vorfahren wurden mit der Erntestatistik korreliert, entscheidend war die „slow growth period“ (Vorpubertät)." },
+      "explanation": "99 Kinder (geboren 1905) wurden zurückverfolgt; die Geburtsdaten der Vorfahren wurden mit der Erntestatistik korreliert, entscheidend war die „slow growth period“ (Vorpubertät). Genauer: Eine gute Ernährungslage hatte einen negativen, eine schlechte einen positiven Einfluss auf die Überlebensrate der Nachkommen." },
     { "id": "epf-5mc-hotspot", "type": "single", "question": "Warum ist die DNA-Methylierung ein **Hotspot für Mutationen**?",
       "options": [
-        { "text": "Spontane Desaminierung von 5-Methylcytosin erzeugt Thymin – aus CG wird TG", "correct": true },
-        { "text": "Methylgruppen brechen den DNA-Strang" },
-        { "text": "Methylierte DNA kann nicht repliziert werden" },
-        { "text": "Methylierung verhindert jede Reparatur" }
+        { "text": "5-Methylcytosin wird spontan zu Thymin desaminiert", "correct": true },
+        { "text": "5-Methylcytosin bricht spontan das Zucker-Phosphat-Rückgrat" },
+        { "text": "5-Methylcytosin verhindert die Replikation der DNA" },
+        { "text": "5-Methylcytosin blockiert jede Form der DNA-Reparatur" }
       ],
-      "explanation": "Unmethyliertes Cytosin desaminiert zu Uracil, das als Fremdbase erkannt wird. 5-Methylcytosin desaminiert dagegen zu Thymin, einer normalen DNA-Base." },
+      "explanation": "Unmethyliertes Cytosin desaminiert zu Uracil, das als Fremdbase erkannt wird. 5-Methylcytosin desaminiert dagegen zu Thymin, einer normalen DNA-Base. Genauer: Spontane Desaminierung von 5-Methylcytosin erzeugt Thymin – aus CG wird TG." },
     { "id": "epf-cpg", "type": "multiple", "question": "Welche Aussagen zu **CpG-Inseln** stimmen?",
       "options": [
-        { "text": "CpG-Inseln sind etwa 200–500 bp lang", "correct": true },
+        { "text": "Sie sind etwa 200–500 bp lang", "correct": true },
         { "text": "Sie sind oft dauerhaft nicht methyliert", "correct": true },
-        { "text": "Das CpG-Dinukleotid kommt im Genom seltener vor als erwartet (CG-Suppression)", "correct": true },
-        { "text": "Beobachtet werden 0,5–1 % statt der erwarteten 6 %", "correct": true },
-        { "text": "CpG-Inseln sind immer vollständig methyliert", "explain": "Gerade das Gegenteil: CpG-Inseln bleiben oft unmethyliert." }
-      ] },
+        { "text": "CpG kommt im Genom seltener vor als erwartet", "correct": true },
+        { "text": "Beobachtet werden 0,5–1 % statt 6 %", "correct": true },
+        { "text": "Sie sind in allen Zellen vollständig methyliert", "explain": "Gerade das Gegenteil: CpG-Inseln bleiben oft unmethyliert." },
+        { "text": "Sie liegen überwiegend in den Telomeren" }
+      ],
+      "explanation": "Genauer: Das CpG-Dinukleotid kommt im Genom seltener vor als erwartet (CG-Suppression)." },
     { "id": "epf-methyltransferasen", "type": "matching", "question": "Ordne die Enzyme der DNA-Methylierung zu.",
       "pairs": [
         { "left": "DNMT1", "right": "Erhaltungsmethylierung: bindet an die Replikationsgabel und methyliert die neue DNA während der Synthese („maintenance“)" },
@@ -65,28 +67,31 @@
       ] },
     { "id": "epf-rett", "type": "multiple", "question": "Welche Aussagen zum **Rett-Syndrom** stimmen?",
       "options": [
-        { "text": "Bei ca. 80 % der Betroffenen liegt eine Mutation im MeCP2-Gen vor (MBD-Proteingruppe)", "correct": true },
-        { "text": "Das Gen liegt im q28-Bereich des X-Chromosoms", "correct": true },
-        { "text": "Es betrifft hauptsächlich Mädchen, Häufigkeit ca. 1 : 10.000–20.000 Neugeborene", "correct": true },
-        { "text": "Erste Anzeichen (Bewegungs-Koordinationsstörungen, Sprachentwicklung, geistige Behinderung) treten meist erst im zweiten Lebensjahr auf", "correct": true },
-        { "text": "MeCP2 wird besonders stark in Neuronen exprimiert, weniger in Gliazellen", "correct": true },
-        { "text": "Es wird durch ein Bakterium verursacht", "explain": "Es ist eine genetische Erkrankung, 1966 vom österreichischen Kinderarzt Andreas Rett beschrieben." }
-      ] },
+        { "text": "Meist liegt eine Mutation im MeCP2-Gen vor", "correct": true },
+        { "text": "Das Gen liegt auf dem X-Chromosom", "correct": true },
+        { "text": "Es betrifft hauptsächlich Mädchen", "correct": true },
+        { "text": "Erste Anzeichen treten meist im zweiten Lebensjahr auf", "correct": true },
+        { "text": "MeCP2 wird besonders stark in Neuronen exprimiert", "correct": true },
+        { "text": "Es wird durch ein Bakterium verursacht", "explain": "Es ist eine genetische Erkrankung, 1966 vom österreichischen Kinderarzt Andreas Rett beschrieben." },
+        { "text": "Es betrifft hauptsächlich Männer ab 60 Jahren" }
+      ],
+      "explanation": "Genauer: Bei ca. 80 % der Betroffenen liegt eine Mutation im MeCP2-Gen vor (MBD-Proteingruppe) • Das Gen liegt im q28-Bereich des X-Chromosoms • Es betrifft hauptsächlich Mädchen, Häufigkeit ca. 1 : 10.000–20.000 Neugeborene • Erste Anzeichen (Bewegungs-Koordinationsstörungen, Sprachentwicklung, geistige Behinderung) treten meist erst im zweiten Lebensjahr auf • MeCP2 wird besonders stark in Neuronen exprimiert, weniger in Gliazellen." },
     { "id": "epf-imprinting-def", "type": "single", "question": "Was bedeutet **genomische Prägung** (genomic imprinting)?",
       "options": [
-        { "text": "Eine Genkopie wird strikt elternabhängig epigenetisch stillgelegt – für einige Gene immer die väterliche, für andere immer die mütterliche", "correct": true },
-        { "text": "Beide Allele eines Gens werden abgeschaltet" },
-        { "text": "Die DNA-Sequenz des elterlichen Allels wird verändert" },
-        { "text": "Zufällige Inaktivierung eines der beiden Allele" }
+        { "text": "Eine Genkopie wird strikt elternabhängig epigenetisch stillgelegt", "correct": true },
+        { "text": "Beide Genkopien werden elternunabhängig epigenetisch stillgelegt" },
+        { "text": "Eine Genkopie wird durch Änderung der DNA-Sequenz stillgelegt" },
+        { "text": "Eine Genkopie wird zufällig und elternunabhängig stillgelegt" }
       ],
-      "explanation": "Bis heute wurden ca. 80–100 geprägte Gene identifiziert; sie liegen in wenigen Gen-Clustern im Genom." },
+      "explanation": "Bis heute wurden ca. 80–100 geprägte Gene identifiziert; sie liegen in wenigen Gen-Clustern im Genom. Genauer: Eine Genkopie wird strikt elternabhängig epigenetisch stillgelegt – für einige Gene immer die väterliche, für andere immer die mütterliche." },
     { "id": "epf-imprinting-keimbahn", "type": "single", "question": "Worin unterscheidet sich das **Imprinting** von der X-Chromosom-Inaktivierung?",
       "options": [
-        { "text": "Die genomische Prägung ist bereits in der Keimbahn bestimmt, die X-Inaktivierung entsteht erst im Verlauf der Differenzierung des Embryos", "correct": true },
-        { "text": "Das Imprinting betrifft nur Frauen" },
-        { "text": "Die X-Inaktivierung verändert die DNA-Sequenz" },
-        { "text": "Es gibt keinen Unterschied" }
-      ] },
+        { "text": "Imprinting ist in der Keimbahn bestimmt, X-Inaktivierung entsteht erst im Embryo", "correct": true },
+        { "text": "Imprinting entsteht erst im Embryo, X-Inaktivierung ist in der Keimbahn bestimmt" },
+        { "text": "Imprinting verändert nur die Histone, X-Inaktivierung verändert die DNA-Sequenz" },
+        { "text": "Imprinting betrifft nur Frauen, X-Inaktivierung betrifft beide Geschlechter" }
+      ],
+      "explanation": "Genauer: Die genomische Prägung ist bereits in der Keimbahn bestimmt, die X-Inaktivierung entsteht erst im Verlauf der Differenzierung des Embryos." },
     { "id": "epf-igf2-h19", "type": "matching", "question": "Ordne die Komponenten der **IGF2/H19-Regulation** zu.",
       "pairs": [
         { "left": "IGF2", "right": "Nur vom väterlichen Chromosom transkribiert; insulinähnlicher Wachstumsfaktor" },
@@ -105,32 +110,36 @@
       "items": ["DNA-Doppelhelix (2 nm)", "Nukleosomen („11-nm-Faser“)", "30-nm-Chromatinfaser", "Chromatinschleifen (300 nm)", "Kondensierte Faser (700 nm)", "Metaphase-Chromosom (1400 nm)"] },
     { "id": "epf-nukleosom", "type": "single", "question": "Wie ist ein **Nukleosom** aufgebaut?",
       "options": [
-        { "text": "Ca. 150 bp DNA, 1,7-fach um einen Kern aus einem (H3-H4)~2~-Tetramer und zwei H2A-H2B-Dimeren gewickelt", "correct": true },
-        { "text": "DNA um ein Oktamer aus acht H1-Histonen" },
-        { "text": "RNA um einen Proteinkern aus Lamin" },
-        { "text": "Reine Proteinstruktur ohne DNA" }
-      ] },
+        { "text": "Ca. 150 bp DNA um ein Oktamer aus H2A, H2B, H3 und H4", "correct": true },
+        { "text": "Ca. 150 bp DNA um ein Oktamer aus acht H1-Histonen" },
+        { "text": "Ca. 50 bp RNA um einen Proteinkern aus Lamin A und C" },
+        { "text": "Ca. 1000 bp DNA um ein Tetramer aus H1, H2A, H3 und H4" }
+      ],
+      "explanation": "Genauer: Ca. 150 bp DNA, 1,7-fach um einen Kern aus einem (H3-H4)~2~-Tetramer und zwei H2A-H2B-Dimeren gewickelt." },
     { "id": "epf-territorien", "type": "single", "question": "Was sind **Chromosomenterritorien**?",
       "options": [
-        { "text": "Jedes Chromosom besetzt sein eigenes, abgegrenztes Territorium innerhalb des Zellkerns", "correct": true },
-        { "text": "Bereiche, in denen sich alle Chromosomen frei mischen" },
-        { "text": "Regionen auf einem Chromosom mit vielen Genen" },
-        { "text": "Die Anordnung der Chromosomen in der Metaphasenplatte" }
-      ] },
+        { "text": "Abgegrenzte Bereiche des Kerns, je einer pro Chromosom", "correct": true },
+        { "text": "Gemeinsame Bereiche des Kerns, in denen sich alle mischen" },
+        { "text": "Genreiche Bereiche innerhalb eines einzelnen Chromosoms" },
+        { "text": "Feste Plätze der Chromosomen in der Metaphasenplatte" }
+      ],
+      "explanation": "Genauer: Jedes Chromosom besetzt sein eigenes, abgegrenztes Territorium innerhalb des Zellkerns." },
     { "id": "epf-philadelphia", "type": "multiple", "question": "Welche Aussagen zum **Philadelphia-Chromosom** stimmen?",
       "options": [
-        { "text": "Es ist das kleinere Produkt einer Translokation zwischen den Chromosomen 9 und 22", "correct": true },
+        { "text": "Es entsteht durch eine Translokation zwischen 9 und 22", "correct": true },
         { "text": "Die Bruchstelle auf Chromosom 9 liegt im ABL-Gen", "correct": true },
-        { "text": "Das entstehende anormale Protein löst eine chronische myeloische Leukämie (CML) aus", "correct": true },
-        { "text": "Die relativ große Häufigkeit deutet darauf hin, dass die Chromosomen 9 und 22 benachbarte Territorien im Zellkern besetzen", "correct": true },
-        { "text": "Es entsteht durch eine Punktmutation", "explain": "Es entsteht durch falsche Reparatur von Strangbrüchen (Translokation), nicht durch eine Punktmutation." }
-      ] },
+        { "text": "Das veränderte Protein löst eine chronische myeloische Leukämie aus", "correct": true },
+        { "text": "Chromosom 9 und 22 besetzen vermutlich benachbarte Territorien", "correct": true },
+        { "text": "Es entsteht durch eine Punktmutation im ABL-Gen auf Chromosom 9", "explain": "Es entsteht durch falsche Reparatur von Strangbrüchen (Translokation), nicht durch eine Punktmutation." },
+        { "text": "Es ist die Ursache des Rett-Syndroms bei Mädchen" }
+      ],
+      "explanation": "Genauer: Es ist das kleinere Produkt einer Translokation zwischen den Chromosomen 9 und 22 • Das entstehende anormale Protein löst eine chronische myeloische Leukämie (CML) aus • Die relativ große Häufigkeit deutet darauf hin, dass die Chromosomen 9 und 22 benachbarte Territorien im Zellkern besetzen." },
     { "id": "epf-histoncode-zahlen", "type": "single", "question": "Wie viele verschiedene **Histon-Modifikationsvarianten** kennt man zurzeit, und wie viele reichen zur funktionellen Kartierung des Genoms?",
       "options": [
-        { "text": "Ca. 140 Varianten; die Kartierung von 7–8 Modifikationen reicht für die funktionelle Einteilung", "correct": true },
-        { "text": "Genau 4 Varianten, alle werden benötigt" },
-        { "text": "Über 10.000 Varianten, 100 werden kartiert" },
-        { "text": "Nur 2: Acetylierung und Methylierung" }
+        { "text": "Ca. 140 Varianten, 7–8 reichen für die Kartierung", "correct": true },
+        { "text": "Ca. 4 Varianten, alle 4 sind für die Kartierung nötig" },
+        { "text": "Ca. 10.000 Varianten, 100 reichen für die Kartierung" },
+        { "text": "Ca. 20 Varianten, 2 reichen für die Kartierung" }
       ],
       "explanation": "Funktionell unterscheidet man Chromatin öffnende und Chromatin verschließende Modifikationen." },
     { "id": "epf-histon-enzyme", "type": "matching", "question": "Ordne die histonmodifizierenden Enzyme zu.",
@@ -146,10 +155,12 @@
     { "id": "epf-acetylierung", "type": "multiple", "question": "Welche Aussagen zur **Histon-Acetylierung** stimmen?",
       "options": [
         { "text": "Sie findet ausschließlich an Lysinen statt", "correct": true },
-        { "text": "Sie wirkt aktivierend und findet sich häufig um die Transkriptionsstartstelle exprimierter Gene", "correct": true },
-        { "text": "Sie lockert die Chromatinstruktur auf, die DNA wird leichter zugänglich", "correct": true },
-        { "text": "Sie wirkt immer reprimierend", "explain": "Acetylierung wirkt aktivierend; repressiv ist z. B. H3K27me." }
-      ] },
+        { "text": "Sie wirkt aktivierend auf die Transkription", "correct": true },
+        { "text": "Sie lockert die Chromatinstruktur auf", "correct": true },
+        { "text": "Sie wirkt immer reprimierend auf die Transkription", "explain": "Acetylierung wirkt aktivierend; repressiv ist z. B. H3K27me." },
+        { "text": "Sie findet ausschließlich an Cytosinen der DNA statt" }
+      ],
+      "explanation": "Genauer: Sie wirkt aktivierend und findet sich häufig um die Transkriptionsstartstelle exprimierter Gene • Sie lockert die Chromatinstruktur auf, die DNA wird leichter zugänglich." },
     { "id": "epf-h3k", "type": "matching", "question": "Ordne die Histon-Methylierungen ihrer Wirkung zu.",
       "pairs": [
         { "left": "H3K4me", "right": "Aktivierend, am Transkriptionsstart" },
@@ -157,18 +168,22 @@
       ] },
     { "id": "epf-histon-dynamik", "type": "multiple", "question": "Welche Aussagen zum **Histoncode** stimmen?",
       "options": [
-        { "text": "Histonmodifikationen werden von spezifischen Proteinen erkannt und gebunden", "correct": true },
-        { "text": "Diese Proteine rekrutieren weitere Aktivatoren oder Repressoren", "correct": true },
-        { "text": "Histonmodifikationen sind dynamisch und können schnell wieder gelöscht werden", "correct": true },
-        { "text": "Histonmodifikationen sind irreversibel", "explain": "Sie sind dynamisch – antagonisierende Enzyme (z. B. HDACs) entfernen sie wieder." }
-      ] },
+        { "text": "Sie werden von spezifischen Proteinen erkannt", "correct": true },
+        { "text": "Erkennende Proteine rekrutieren Aktivatoren oder Repressoren", "correct": true },
+        { "text": "Sie sind dynamisch und können schnell gelöscht werden", "correct": true },
+        { "text": "Sie sind irreversibel und bleiben ein Leben lang bestehen", "explain": "Sie sind dynamisch – antagonisierende Enzyme (z. B. HDACs) entfernen sie wieder." },
+        { "text": "Sie verändern die Basenfolge der umwickelten DNA" }
+      ],
+      "explanation": "Genauer: Diese Proteine rekrutieren weitere Aktivatoren oder Repressoren." },
     { "id": "epf-ncrna", "type": "multiple", "question": "Welche Aussagen zu **nicht-codierender RNA** in der Epigenetik stimmen?",
       "options": [
-        { "text": "Nicht-codierende RNA stellt den Großteil der zellulären RNA dar", "correct": true },
+        { "text": "Sie stellt den Großteil der zellulären RNA dar", "correct": true },
         { "text": "Sie kann die Proteinsynthese verhindern", "correct": true },
-        { "text": "Sie kann durch Rekrutierung Chromatin-modifizierender Komplexe die Chromatinstruktur verändern und zur Genregulation beitragen", "correct": true },
-        { "text": "Sie wird immer in Protein übersetzt", "explain": "Nicht-codierende RNA wird gerade nicht translatiert." }
-      ] },
+        { "text": "Sie kann die Chromatinstruktur verändern", "correct": true },
+        { "text": "Sie wird am Ribosom in Proteine übersetzt", "explain": "Nicht-codierende RNA wird gerade nicht translatiert." },
+        { "text": "Sie kommt nur in Bakterien und Archaeen vor" }
+      ],
+      "explanation": "Genauer: Sie kann durch Rekrutierung Chromatin-modifizierender Komplexe die Chromatinstruktur verändern und zur Genregulation beitragen." },
     { "id": "epf-rddm", "type": "matching", "question": "RNA-vermittelte DNA-Methylierung: Ordne die Komponenten dem Organismus zu.",
       "pairs": [
         { "left": "Pflanzen (RdDM)", "right": "Dicer-ähnliches Enzym DCL3, Ago-Komplex, Methyltransferasen DRM und Met1" },
@@ -182,20 +197,23 @@
       ] },
     { "id": "epf-biomedizin", "type": "multiple", "question": "Wo hat die Epigenetik Einzug in die **angewandte Biomedizin** gehalten?",
       "options": [
-        { "text": "Entwicklung natürlicher und Herstellung künstlicher Stammzellen", "correct": true },
-        { "text": "Personenbezogene Biomarker, z. B. für differentielle Krebsdiagnostik und Früherkennung", "correct": true },
+        { "text": "Herstellung künstlicher Stammzellen", "correct": true },
+        { "text": "Biomarker für Krebsdiagnostik und Früherkennung", "correct": true },
         { "text": "Entwicklung neuartiger epigenetischer Wirkstoffe", "correct": true },
-        { "text": "Direkte Korrektur von Punktmutationen", "explain": "Das wäre Gentherapie/Genom-Editierung, keine Epigenetik." }
-      ] },
+        { "text": "Direkte Korrektur von Punktmutationen im Genom", "explain": "Das wäre Gentherapie/Genom-Editierung, keine Epigenetik." },
+        { "text": "Austausch ganzer Chromosomen in Keimzellen" }
+      ],
+      "explanation": "Genauer: Personenbezogene Biomarker, z. B. für differentielle Krebsdiagnostik und Früherkennung." },
     { "id": "epf-take-home", "type": "multiple", "question": "Welche Take-home-Messages der Epigenetik-Vorlesung stimmen?",
       "options": [
-        { "text": "Unbestritten ist, dass epigenetische Veränderungen (Epiallele) an Tochterzellen weitergegeben werden", "correct": true },
-        { "text": "Bei der Krebsentstehung wird ein Krebsgen oft nicht mutiert, sondern nur epigenetisch stillgelegt", "correct": true },
-        { "text": "Umweltbedingungen (Ernährung, Stress, Infektionen) können epigenetische Veränderungen auslösen", "correct": true },
-        { "text": "Bei Erwachsenen mit posttraumatischer Belastungsstörung (PTSD) zeigen mehrere Stressgene ein verändertes DNA-Methylierungsmuster", "correct": true },
-        { "text": "Die meiotische Vererbung an Nachkommen ist beim Menschen nicht nachgewiesen", "correct": true },
-        { "text": "Erworbene epigenetische Muster werden beim Menschen sicher über viele Generationen vererbt", "explain": "Gerade das ist nicht nachgewiesen – in Keimbahn und frühem Embryo wird weitgehend umprogrammiert." }
-      ] },
+        { "text": "Epiallele werden an Tochterzellen weitergegeben", "correct": true },
+        { "text": "Krebsgene werden oft nur epigenetisch stillgelegt", "correct": true },
+        { "text": "Umweltbedingungen können epigenetische Veränderungen auslösen", "correct": true },
+        { "text": "Bei PTSD ist die DNA-Methylierung mehrerer Stressgene verändert", "correct": true },
+        { "text": "Die meiotische Vererbung ist beim Menschen nicht nachgewiesen", "correct": true },
+        { "text": "Erworbene Muster werden beim Menschen sicher über viele Generationen vererbt", "explain": "Gerade das ist nicht nachgewiesen – in Keimbahn und frühem Embryo wird weitgehend umprogrammiert." }
+      ],
+      "explanation": "Genauer: Bei der Krebsentstehung wird ein Krebsgen oft nicht mutiert, sondern nur epigenetisch stillgelegt • Umweltbedingungen (Ernährung, Stress, Infektionen) können epigenetische Veränderungen auslösen • Bei Erwachsenen mit posttraumatischer Belastungsstörung (PTSD) zeigen mehrere Stressgene ein verändertes DNA-Methylierungsmuster." },
     { "id": "epf-vererbung-frage", "type": "flashcard",
       "front": "„Kann erworbene Information vererbt werden?“ – Wie lautet die differenzierte Antwort der Vorlesung?",
       "back": "**Ja, aber nicht nur** – und mit Einschränkungen: Epiallele werden mitotisch stabil an **Tochterzellen** weitergegeben, und Umwelt kann epigenetische Muster verändern. Eine Vererbung erworbener Modifikationen **über Generationen** ist beim Menschen aber nur stark eingeschränkt möglich (Reprogrammierung in Keimzellen und frühem Embryo); die meiotische Vererbung ist nicht nachgewiesen." },

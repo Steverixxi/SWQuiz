@@ -154,22 +154,22 @@
       "question": "Mit welcher Spezialfärbung wird die Elastica interna einer Arterie als elastische Schicht deutlich?",
       "options": [
         {
-          "text": "Elastika-Färbung mit Resorcinfuchsin",
+          "text": "Resorcinfuchsin-Färbung",
           "correct": true
         },
         {
-          "text": "Hämatoxylin-Eosin (HE)",
+          "text": "Hämatoxylin-Eosin-Färbung",
           "explain": "HE ist eine Übersichtsfärbung, elastische Fasern heben sich darin kaum ab."
         },
         {
-          "text": "Toluidinblau am Semidünnschnitt"
+          "text": "Toluidinblau-Färbung"
         },
         {
-          "text": "Versilberung",
+          "text": "Versilberung nach Golgi",
           "explain": "Versilberungen stellen z. B. Nervenzellen oder retikuläre Fasern dar."
         },
         {
-          "text": "Thionin-Pikrinsäure",
+          "text": "Thionin-Pikrinsäure-Färbung",
           "explain": "Das ist eine Knochenfärbung."
         }
       ],
@@ -327,22 +327,22 @@
       ],
       "options": [
         {
-          "text": "Zigarrenförmiger Nukleus, die Zelle liegt außen um das Endothel",
+          "text": "Zigarrenförmiger Nukleus außerhalb des Endothels",
           "correct": true
         },
         {
-          "text": "Sie grenzt direkt an das Lumen",
+          "text": "Flacher Nukleus mit direktem Kontakt zum Lumen",
           "explain": "Direkt am Lumen liegen die Endothelzellen."
         },
         {
-          "text": "Sie trägt Kinozilien"
+          "text": "Runder Nukleus unter einem Saum aus Kinozilien"
         },
         {
-          "text": "Sie ist mehrkernig mit randständigen Kernen",
+          "text": "Viele randständige Nuklei in einer langen Faser",
           "explain": "Das ist ein Merkmal der Skelettmuskelfaser."
         }
       ],
-      "explanation": "Die glatte Muskelzelle der Arteriole umgibt das Endothel ringförmig. Die Übungslösung hebt den **zigarrenförmigen Nukleus** hervor.",
+      "explanation": "Die glatte Muskelzelle der Arteriole umgibt das Endothel ringförmig. Die Übungslösung hebt den **zigarrenförmigen Nukleus** hervor. Genauer: Zigarrenförmiger Nukleus, die Zelle liegt außen um das Endothel.",
       "source": "Übungen zu VL + KS 1 Epithelgewebe (mit Lösungen), EM 36"
     },
     {
@@ -362,11 +362,11 @@
       ],
       "options": [
         {
-          "text": "Diskontinuierliches Endothel mit Diaphragmen",
+          "text": "Diskontinuierliches Endothel",
           "correct": true
         },
         {
-          "text": "Kontinuierliches, lückenloses Endothel",
+          "text": "Kontinuierliches Endothel",
           "explain": "An den markierten Stellen ist die Endothelschicht unterbrochen."
         },
         {
@@ -639,19 +639,19 @@
       "question": "Im einschichtigen hochprismatischen Epithel des Duodenums scheinen stellenweise mehrere Kernreihen übereinander zu liegen. Warum?",
       "options": [
         {
-          "text": "Das Präparat ist dick, tiefer liegende Kernreihen scheinen durch",
+          "text": "Das Präparat ist dick, tiefere Kernreihen scheinen durch",
           "correct": true
         },
         {
-          "text": "Das Epithel ist dort mehrschichtig",
+          "text": "Das Epithel wird an diesen Stellen mehrschichtig",
           "explain": "Das Epithel des Duodenums ist überall einschichtig."
         },
         {
-          "text": "Dort liegen Basalzellen unter den Enterozyten",
+          "text": "Basalzellen liegen dort unter den Enterozyten",
           "explain": "Das wäre das Bauprinzip eines mehrreihigen Epithels wie in der Trachea."
         },
         {
-          "text": "Die Enterozyten sind mehrkernig"
+          "text": "Die Enterozyten besitzen dort mehrere Zellkerne"
         }
       ],
       "explanation": "Grund ist die **Dicke des Präparats**: Die nachfolgenden Kernreihen „scheinen durch“. Das Epithel bleibt einschichtig.",
@@ -663,19 +663,19 @@
       "question": "Was erkennst du lichtmikroskopisch von den Oberflächendifferenzierungen des Duodenalepithels?",
       "options": [
         {
-          "text": "Nur einen Saum am Apex der Zellen",
+          "text": "Einen Saum am Apex der Zellen",
           "correct": true
         },
         {
-          "text": "Einzelne Mikrovilli",
+          "text": "Einzelne Mikrovilli mit ihrem Aktin",
           "explain": "Mikrovilli sind zu klein, um im Lichtmikroskop einzeln aufgelöst zu werden."
         },
         {
-          "text": "Einzelne Kinozilien mit Basalkörperchen",
+          "text": "Einzelne Kinozilien mit Kinetosom",
           "explain": "Das Darmepithel hat keine Kinozilien."
         },
         {
-          "text": "Gar nichts"
+          "text": "Lange, verzweigte Stereozilien"
         }
       ],
       "explanation": "Nur als **„Saum“** auf dem Apex der Zellen. Im Lichtmikroskop sind Oberflächenvergrößerungen wie Mikrovilli oder Kinozilien nicht aufzulösen, da sie zu klein sind.",
@@ -689,11 +689,11 @@
       "image": "images/ps-klausur-duodenum.jpg",
       "options": [
         {
-          "text": "E kennzeichnet eine intraepitheliale Drüsenzelle mit Kontakt zur Basalmembran",
+          "text": "E kennzeichnet eine intraepitheliale Drüsenzelle",
           "correct": true
         },
         {
-          "text": "A kennzeichnet Flimmerepithel, welches typisch für den Darm ist",
+          "text": "A kennzeichnet ein für den Darm typisches Flimmerepithel",
           "explain": "Der Darm hat einen Bürstensaum aus Mikrovilli, kein Flimmerepithel."
         },
         {
@@ -704,7 +704,7 @@
           "explain": "Die Enterozyten sind hochprismatisch, also höher als breit."
         },
         {
-          "text": "D: Der Kasten kennzeichnet mehrschichtiges Epithel",
+          "text": "D kennzeichnet ein mehrschichtiges Epithel",
           "explain": "Das Epithel des Duodenums ist einschichtig."
         }
       ],
@@ -783,18 +783,18 @@
       ],
       "options": [
         {
-          "text": "Der Kern wurde in dieser Schnittebene nicht getroffen",
+          "text": "Er wurde in dieser Ebene nicht getroffen",
           "correct": true
         },
         {
-          "text": "Becherzellen haben keinen Kern"
+          "text": "Er fehlt in Becherzellen grundsätzlich"
         },
         {
-          "text": "Der Kern wurde mit dem Sekret ausgestoßen",
+          "text": "Er wurde mit dem Sekret ausgestoßen",
           "explain": "Becherzellen sezernieren merokrin, die Zelle bleibt erhalten."
         },
         {
-          "text": "Der Kern ist vom Sekret verdeckt"
+          "text": "Er wird vom Sekret vollständig verdeckt"
         }
       ],
       "explanation": "Die Zelle erscheint „ohne“ Kern, da dieser **nicht in dieser Schnittebene** getroffen wurde.",
@@ -923,14 +923,14 @@
           "correct": true
         },
         {
-          "text": "Flimmerepithel trägt Mikrovilli, der Bürstensaum Kinozilien",
+          "text": "Flimmerepithel trägt Mikrovilli, der Bürstensaum besteht aus Kinozilien",
           "explain": "Genau umgekehrt."
         },
         {
-          "text": "Beide tragen Kinozilien, im Duodenum sind sie nur kürzer"
+          "text": "Beide tragen Kinozilien, im Bürstensaum sind sie nur deutlich kürzer"
         },
         {
-          "text": "Flimmerepithel trägt Stereozilien",
+          "text": "Flimmerepithel trägt Stereozilien, der Bürstensaum besteht aus Kinozilien",
           "explain": "Stereozilien sind besonders große Mikrovilli, z. B. im Innenohr."
         }
       ],
@@ -1070,7 +1070,7 @@
       "image": "images/ps-speicheldruese-uebersicht.jpg",
       "options": [
         {
-          "text": "Mehrschichtiges prismatisches Epithel (2–3 Schichten kubischer Zellen)",
+          "text": "Mehrschichtiges prismatisches Epithel",
           "correct": true
         },
         {
@@ -1153,19 +1153,19 @@
       "question": "Wie unterscheidet sich unverhorntes von verhorntem Plattenepithel?",
       "options": [
         {
-          "text": "Unverhorntes trägt Zellkerne bis in die oberste Schicht und hat keine Hornhaut",
+          "text": "Unverhorntes trägt Zellkerne bis in die oberste Schicht, verhorntes nicht",
           "correct": true
         },
         {
-          "text": "Unverhorntes ist einschichtig, verhorntes mehrschichtig",
+          "text": "Unverhorntes ist einschichtig aufgebaut, verhorntes dagegen mehrschichtig",
           "explain": "Beide sind mehrschichtig."
         },
         {
-          "text": "Unverhorntes hat keine Basalzellschicht",
+          "text": "Unverhorntes hat keine Basalzellschicht, verhorntes erneuert sich daraus",
           "explain": "Beide erneuern sich aus der Basalzellschicht."
         },
         {
-          "text": "Im unverhornten ist die oberste Zellschicht tot und kernlos",
+          "text": "Unverhorntes ist in der obersten Schicht kernlos, verhorntes dagegen nicht",
           "explain": "Das trifft auf das verhornte Epithel zu."
         }
       ],
@@ -1180,7 +1180,7 @@
       "image": "images/ps-erkennen-urothel.jpg",
       "options": [
         {
-          "text": "Urothel (Übergangsepithel, mehrschichtig)",
+          "text": "Urothel",
           "correct": true
         },
         {
@@ -1478,7 +1478,7 @@
       "question": "Haben alle Epithelien eine Basalmembran?",
       "options": [
         {
-          "text": "Ja",
+          "text": "Ja, alle Epithelien",
           "correct": true
         },
         {
@@ -1545,7 +1545,7 @@
           "correct": true
         },
         {
-          "text": "Es dient als Mikrotubuli-organisierendes Zentrum (MTOC) dem Wachstum der Zilie",
+          "text": "Es dient als MTOC dem Wachstum der Zilie",
           "correct": true
         },
         {
@@ -1553,7 +1553,7 @@
           "correct": true
         },
         {
-          "text": "Es besteht aus 27 Mikrotubuli in Tripletts (9×3)",
+          "text": "Es besteht aus 27 Mikrotubuli in Tripletts",
           "correct": true
         },
         {
@@ -1561,7 +1561,7 @@
           "explain": "Das ist das Muster der Zilie selbst."
         },
         {
-          "text": "Es besteht aus Aktinfilamenten"
+          "text": "Es besteht aus gebündelten Aktinfilamenten"
         }
       ],
       "explanation": "Das Kinetosom dient der intrazellulären Verankerung und als MTOC dem Wachstum der Zilien. Es handelt sich um Zentriolen, die durch andere Proteine modifiziert sind, mit zylindrischer Grundform. Sie bestehen aus **27 Mikrotubuli in Tripletts (9×3)** und unterscheiden sich dadurch von den Zilien (9×2+2).",
@@ -1579,6 +1579,9 @@
         {
           "text": "Falsch, es sind spezialisierte Kinozilien",
           "explain": "Stereozilien enthalten Aktin, keine Mikrotubuli."
+        },
+        {
+          "text": "Falsch, es sind basolaterale Einfaltungen"
         }
       ],
       "explanation": "**Richtig.** Man bezeichnet sie auch als Stereovilli, da sie aus Mikrovilli (Aktin), nicht aus Mikrotubuli aufgebaut sind.",
@@ -1641,22 +1644,22 @@
       "question": "Wodurch zeichnet sich Urothel besonders aus?",
       "options": [
         {
-          "text": "Apikale Zellschicht aus Deckzellen, die oft mehrkernig sind",
+          "text": "Deckzellen, die oft mehrkernig sind",
           "correct": true
         },
         {
-          "text": "Plattenförmige Areale der apikalen Plasmamembran mit verdickter äußerer Lamelle",
+          "text": "Plattenförmige Areale der apikalen Membran",
           "correct": true
         },
         {
-          "text": "Integrale Membranproteine (Uroplakin) in der apikalen Membran",
+          "text": "Uroplakin in der apikalen Membran",
           "correct": true
         },
         {
           "text": "Kinozilien auf den Deckzellen"
         },
         {
-          "text": "Eine kernlose Hornschicht"
+          "text": "Kernlose Hornschicht über den Deckzellen"
         }
       ],
       "explanation": "Typische apikale Zellschicht mit **Deckzellen** (oft mehrkernig). Plattenförmige Areale der apikalen Plasmamembran, hier ist die äußere Lamelle der Plasmamembran verdickt und enthält integrale Membranproteine (**Uroplakin**).",
@@ -1668,19 +1671,19 @@
       "question": "Ist Epithel durchblutet, und wie werden die Zellen versorgt?",
       "options": [
         {
-          "text": "In der Regel nicht; Versorgung durch Zelltransport und Diffusion",
+          "text": "In der Regel nicht; Versorgung durch Diffusion",
           "correct": true
         },
         {
-          "text": "Ja, über eigene Kapillaren zwischen den Epithelzellen",
+          "text": "Ja; Versorgung über Kapillaren zwischen den Zellen",
           "explain": "Nur wenige Ausnahmen sind durchblutet."
         },
         {
-          "text": "Nein; Versorgung ausschließlich über Lymphgefäße im Epithel",
+          "text": "In der Regel nicht; Versorgung über Lymphgefäße",
           "explain": "Epithelien enthalten auch keine Lymphgefäße."
         },
         {
-          "text": "Ja, aber nur mehrschichtige Epithelien"
+          "text": "Ja; aber nur in mehrschichtigen Epithelien"
         }
       ],
       "explanation": "**In der Regel nicht.** Versorgung durch Zelltransport und Diffusion. Wenige Ausnahmen: z. B. Epithel des Ziliarkörpers im Auge, Stria vascularis im Innenohr.",
@@ -1692,15 +1695,15 @@
       "question": "Welche Epithelien sind als Ausnahme durchblutet?",
       "options": [
         {
-          "text": "Epithel des Ziliarkörpers im Auge",
+          "text": "Epithel des Ziliarkörpers",
           "correct": true
         },
         {
-          "text": "Stria vascularis im Innenohr",
+          "text": "Stria vascularis",
           "correct": true
         },
         {
-          "text": "Epidermis der Haut"
+          "text": "Epidermis der Leistenhaut"
         },
         {
           "text": "Urothel der Harnblase"

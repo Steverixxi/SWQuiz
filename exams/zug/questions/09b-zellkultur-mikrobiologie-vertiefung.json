@@ -4,27 +4,31 @@
   "questions": [
     { "id": "zkv-definition", "type": "single", "question": "Wie definiert das Skript **Zellkultur**?",
       "options": [
-        { "text": "Kultivierung tierischer oder pflanzlicher Zellen in einem Nährmedium außerhalb eines Organismus (in vitro) unter kontrollierten Bedingungen", "correct": true },
-        { "text": "Untersuchung von Zellen ausschließlich im lebenden Organismus (in vivo)", "explain": "Zellkultur ist gerade in vitro." },
-        { "text": "Anzucht von Bakterien auf Agarplatten", "explain": "Das ist Bakterienkultivierung." },
-        { "text": "Fixierung und Färbung von Gewebeschnitten", "explain": "Das ist Histologie." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 104" },
+        { "text": "Kultivierung tierischer oder pflanzlicher Zellen in einem Nährmedium außerhalb des Organismus", "correct": true },
+        { "text": "Untersuchung tierischer oder pflanzlicher Zellen ausschließlich im lebenden Organismus", "explain": "Zellkultur ist gerade in vitro." },
+        { "text": "Anzucht von Bakterien und Pilzen auf festen oder in flüssigen Nährböden im Brutschrank", "explain": "Das ist Bakterienkultivierung." },
+        { "text": "Fixierung, Schneiden und Färben von tierischem oder pflanzlichem Gewebe für das Mikroskop", "explain": "Das ist Histologie." }
+      ],
+      "explanation": "Genauer: Kultivierung tierischer oder pflanzlicher Zellen in einem Nährmedium außerhalb eines Organismus (in vitro) unter kontrollierten Bedingungen.", "source": "VL-Skript ZUG Teil 1, S. 104" },
     { "id": "zkv-anwendung", "type": "multiple", "question": "Welche **Anwendungsgebiete** der Zellkultur nennt das Skript?",
       "options": [
-        { "text": "Testsysteme für neue Substanzen (Effekt, Wirkprinzip, Toxizität)", "correct": true },
-        { "text": "Untersuchung von Stoffwechsel, Wachstum und zellulären Prozessen", "correct": true },
+        { "text": "Testsysteme für neue Substanzen", "correct": true },
+        { "text": "Untersuchung von Stoffwechsel und Wachstum", "correct": true },
         { "text": "Nachweis von Virusinfektionen", "correct": true },
-        { "text": "Herstellung biotechnischer Produkte: Antikörper, Impfstoffe, Enzyme", "correct": true },
-        { "text": "Ersatz jeder klinischen Studie am Menschen", "explain": "Zellkulturen sind Modelle, keine vollständige Ersatzmethode." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 104" },
+        { "text": "Herstellung von Antikörpern, Impfstoffen und Enzymen", "correct": true },
+        { "text": "Vollständiger Ersatz klinischer Studien am Menschen", "explain": "Zellkulturen sind Modelle, keine vollständige Ersatzmethode." }
+      ],
+      "explanation": "Genauer: Testsysteme für neue Substanzen (Effekt, Wirkprinzip, Toxizität) • Untersuchung von Stoffwechsel, Wachstum und zellulären Prozessen • Herstellung biotechnischer Produkte: Antikörper, Impfstoffe, Enzyme.", "source": "VL-Skript ZUG Teil 1, S. 104" },
     { "id": "zkv-primaer-nachteile", "type": "multiple", "question": "Welche **Nachteile** von Primärkulturen nennt das Skript?",
       "options": [
-        { "text": "Begrenzte Teilungsrate (~15)", "correct": true },
+        { "text": "Begrenzte Teilungsrate", "correct": true },
         { "text": "Kontaktinhibition", "correct": true },
-        { "text": "Sehr sensibel, teils komplexe Isolation, teure Reagenzien und Medien", "correct": true },
-        { "text": "Ethik- bzw. Tierversuchsantrag nötig, eingeschränkte Reproduzierbarkeit", "correct": true },
-        { "text": "Künstliche Veränderungen durch Immortalisierung", "explain": "Gerade das fehlt bei Primärkulturen; es ist ein Nachteil der Zelllinien." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 104" },
+        { "text": "Sehr sensibel, teils komplexe Isolation", "correct": true },
+        { "text": "Ethik- bzw. Tierversuchsantrag nötig", "correct": true },
+        { "text": "Künstliche Veränderungen durch Immortalisierung", "explain": "Gerade das fehlt bei Primärkulturen; es ist ein Nachteil der Zelllinien." },
+        { "text": "Häufig Aneuploidien und Chromosomenaberrationen" }
+      ],
+      "explanation": "Genauer: Sehr sensibel, teils komplexe Isolation, teure Reagenzien und Medien • Ethik- bzw. Tierversuchsantrag nötig, eingeschränkte Reproduzierbarkeit.", "source": "VL-Skript ZUG Teil 1, S. 104" },
     { "id": "zkv-primaer-zelllinie", "type": "matching", "question": "Ordne die Eigenschaft der Kulturform zu.",
       "pairs": [
         { "left": "Primärkultur", "right": "Behält physiologische Eigenschaften, ~15 Teilungen" },
@@ -33,11 +37,12 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 104–106" },
     { "id": "zkv-immortalisierung", "type": "single", "question": "Wie entsteht laut Skript eine **Zelllinie**?",
       "options": [
-        { "text": "Zellen einer Gewebeart werden z. B. durch ein Virus immortalisiert, der Zellzyklus wird dereguliert.", "correct": true },
-        { "text": "Durch wiederholtes Einfrieren bei −196 °C", "explain": "Kryokonservierung dient der Lagerung." },
-        { "text": "Durch enzymatischen Verdau mit Collagenase", "explain": "Damit werden Zellen isoliert (Primärkultur)." },
-        { "text": "Durch Zugabe von Phenolrot" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 104" },
+        { "text": "Zellen werden z. B. durch ein Virus immortalisiert.", "correct": true },
+        { "text": "Zellen werden wiederholt bei −196 °C eingefroren.", "explain": "Kryokonservierung dient der Lagerung." },
+        { "text": "Zellen werden enzymatisch mit Collagenase verdaut.", "explain": "Damit werden Zellen isoliert (Primärkultur)." },
+        { "text": "Zellen werden dauerhaft mit Phenolrot kultiviert." }
+      ],
+      "explanation": "Genauer: Zellen einer Gewebeart werden z. B. durch ein Virus immortalisiert, der Zellzyklus wird dereguliert.", "source": "VL-Skript ZUG Teil 1, S. 104" },
     { "id": "zkv-mrc5-a549", "type": "matching", "question": "Ordne die im Skript gezeigten humanen Zellen ihrer Herkunft zu.",
       "pairs": [
         { "left": "MRC-5", "right": "Lungenfibroblasten" },
@@ -45,18 +50,20 @@
       ], "distractors": ["Zervixkarzinom"], "source": "VL-Skript ZUG Teil 1, S. 104" },
     { "id": "zkv-zelllinie-vorteile", "type": "multiple", "question": "Welche **Vorteile** von Zelllinien nennt das Skript?",
       "options": [
-        { "text": "Unbegrenzte Teilungsrate (> 300)", "correct": true },
+        { "text": "Unbegrenzte Teilungsrate", "correct": true },
         { "text": "Unabhängiger von Wachstumsfaktoren und Serum", "correct": true },
-        { "text": "Schnelle, leichte, kostengünstige Kultivierung; reproduzierbar", "correct": true },
-        { "text": "Geeignet für Hochdurchsatz-Screenings von Medikamenten und Toxizität", "correct": true },
-        { "text": "Immer normale Chromosomenzahl", "explain": "Zelllinien zeigen oft Chromosomenaberrationen und Aneuploidien." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 105" },
+        { "text": "Schnelle, leichte, kostengünstige Kultivierung", "correct": true },
+        { "text": "Geeignet für Hochdurchsatz-Screenings", "correct": true },
+        { "text": "Immer normale Chromosomenzahl ohne Aberrationen", "explain": "Zelllinien zeigen oft Chromosomenaberrationen und Aneuploidien." },
+        { "text": "Physiologisches Verhalten wie im Ursprungsgewebe" }
+      ],
+      "explanation": "Genauer: Geeignet für Hochdurchsatz-Screenings von Medikamenten und Toxizität.", "source": "VL-Skript ZUG Teil 1, S. 105" },
     { "id": "zkv-isolation-pruefen", "type": "single", "question": "Was betont das Skript nach der Zellisolation als **WICHTIG**?",
       "options": [
         { "text": "Die Überprüfung der Zellen", "correct": true },
-        { "text": "Sofortiges Einfrieren bei −80 °C", "explain": "Über −70 °C verlieren Zellen sogar schnell an Vitalität." },
-        { "text": "Zugabe von Antibiotika in hoher Dosis" },
-        { "text": "Kultur bei Raumtemperatur" }
+        { "text": "Das Einfrieren der Zellen", "explain": "Über −70 °C verlieren Zellen sogar schnell an Vitalität." },
+        { "text": "Die Zugabe von Antibiotika" },
+        { "text": "Die Kultur bei 25 °C" }
       ], "source": "VL-Skript ZUG Teil 1, S. 105" },
     { "id": "zkv-adhaerent-beispiele", "type": "multiple", "question": "Welche Zellen wachsen laut Skript **adhärent**?",
       "options": [
@@ -70,23 +77,29 @@
       "options": [
         { "text": "Teuer und zeitintensiv", "correct": true },
         { "text": "Keine einfache Handhabung", "correct": true },
-        { "text": "Geringe Reproduzierbarkeit (Patienten, Variabilität der Stammzellen)", "correct": true },
-        { "text": "Verlust der Tumorheterogenität", "explain": "Erhalt der Tumorheterogenität ist ein Vorteil." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 106" },
+        { "text": "Geringe Reproduzierbarkeit", "correct": true },
+        { "text": "Verlust der Tumorheterogenität", "explain": "Erhalt der Tumorheterogenität ist ein Vorteil." },
+        { "text": "Zellen können nur einschichtig wachsen" }
+      ],
+      "explanation": "Genauer: Geringe Reproduzierbarkeit (Patienten, Variabilität der Stammzellen).", "source": "VL-Skript ZUG Teil 1, S. 106" },
     { "id": "zkv-3d-formen", "type": "multiple", "question": "Welche Formen der 3D-Zellkultur zeigt das Skript?",
       "options": [
         { "text": "Spheroide", "correct": true },
-        { "text": "Organoide (z. B. Gehirn-Organoid mit Blutgefäßen)", "correct": true },
+        { "text": "Organoide", "correct": true },
         { "text": "Organ-on-a-chip", "correct": true },
-        { "text": "Suspensionskultur von Lymphozyten", "explain": "Das ist eine nicht adhärente 2D-Kultur." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 107" },
+        { "text": "Suspensionskultur von Lymphozyten", "explain": "Das ist eine nicht adhärente 2D-Kultur." },
+        { "text": "Adhärenter Monolayer" }
+      ],
+      "explanation": "Genauer: Organoide (z. B. Gehirn-Organoid mit Blutgefäßen).", "source": "VL-Skript ZUG Teil 1, S. 107" },
     { "id": "zkv-gefaesse", "type": "multiple", "question": "Was gilt laut Skript für **Zellkulturgefäße**?",
       "options": [
-        { "text": "Unbehandelt oder beschichtet (z. B. Gelatine, Kollagen)", "correct": true },
-        { "text": "Verschiedene Größen von 175 cm^2^ bis 0,02 cm^2^", "correct": true },
-        { "text": "Beispiele: Petrischale, Multiwell-Platten, Zellkulturflaschen", "correct": true },
-        { "text": "Sie dürfen nie beschichtet sein." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 108" },
+        { "text": "Sie sind unbehandelt oder z. B. mit Kollagen beschichtet.", "correct": true },
+        { "text": "Es gibt sie von 0,02 cm^2^ bis 175 cm^2^.", "correct": true },
+        { "text": "Beispiele sind Petrischalen und Multiwell-Platten.", "correct": true },
+        { "text": "Sie dürfen für adhärente Zellen nie beschichtet sein." },
+        { "text": "Sie müssen luftdicht ohne Gasaustausch verschlossen sein." }
+      ],
+      "explanation": "Genauer: Verschiedene Größen von 175 cm^2^ bis 0,02 cm^2^.", "source": "VL-Skript ZUG Teil 1, S. 108" },
     { "id": "zkv-inkubator-feuchte", "type": "single", "question": "Welche **Luftfeuchtigkeit** gibt das Skript für die Zellkultur an?",
       "options": [
         { "text": "95 %", "correct": true },
@@ -103,11 +116,12 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 109" },
     { "id": "zkv-bsl1-beispiele", "type": "multiple", "question": "Welche Beispiele nennt das Skript für **Stufe 1**?",
       "options": [
-        { "text": "Bäckerhefe (Saccharomyces cerevisiae)", "correct": true },
+        { "text": "Bäckerhefe", "correct": true },
         { "text": "Lactobacillen der Joghurtherstellung", "correct": true },
-        { "text": "Escherichia coli", "explain": "E. coli wird im Skript bei Stufe 2 genannt." },
+        { "text": "Escherichia coli im Darm", "explain": "E. coli wird im Skript bei Stufe 2 genannt." },
         { "text": "Candida albicans", "explain": "Stufe 2." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 109" },
+      ],
+      "explanation": "Genauer: Bäckerhefe (Saccharomyces cerevisiae).", "source": "VL-Skript ZUG Teil 1, S. 109" },
     { "id": "zkv-bsl2-beispiele", "type": "matching", "question": "Ordne die Beispiele für **Stufe 2** ihrer Erregergruppe zu.",
       "pairs": [
         { "left": "Bakterien", "right": "Clostridien, Streptokokken, Salmonellen, E. coli" },
@@ -119,25 +133,27 @@
       "options": [
         { "text": "Mycobacterium tuberculosis", "correct": true },
         { "text": "Bacillus anthracis, Yersinia pestis", "correct": true },
-        { "text": "HIV-1 und HIV-2, Hepatitis-C-Virus", "correct": true },
-        { "text": "Influenza-A-Virus H5N1 (Vogelgrippe)", "correct": true },
-        { "text": "Ebola- und Marburg-Virus", "explain": "Stufe 4." }
+        { "text": "HIV-1, HIV-2, Hepatitis-C-Virus", "correct": true },
+        { "text": "Influenza-A-Virus H5N1", "correct": true },
+        { "text": "Ebola-Virus, Marburg-Virus", "explain": "Stufe 4." }
       ], "source": "VL-Skript ZUG Teil 1, S. 109" },
     { "id": "zkv-bsl4-nur-viren", "type": "single", "question": "Welche Erregergruppe findet sich laut Skript in **Stufe 4**?",
       "options": [
-        { "text": "Ausschließlich Viren (z. B. Ebola, Lassa, Marburg, Variola)", "correct": true },
+        { "text": "Ausschließlich Viren", "correct": true },
         { "text": "Bakterien und Pilze", "explain": "Diese nennt das Skript in Stufe 2 und 3." },
-        { "text": "Nur Parasiten" },
-        { "text": "Bäckerhefe", "explain": "Stufe 1." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 109" },
+        { "text": "Nur tierische Parasiten" },
+        { "text": "Ausschließlich Hefen", "explain": "Stufe 1." }
+      ],
+      "explanation": "Genauer: Ausschließlich Viren (z. B. Ebola, Lassa, Marburg, Variola).", "source": "VL-Skript ZUG Teil 1, S. 109" },
     { "id": "zkv-steril-regeln", "type": "multiple", "question": "Was gehört laut Skript zum **sterilen Arbeiten**?",
       "options": [
-        { "text": "Flüssigkeiten steril filtrieren (sofern nicht steril gekauft) und aliquotieren", "correct": true },
+        { "text": "Flüssigkeiten steril filtrieren und aliquotieren", "correct": true },
         { "text": "Nicht über offene Schalen oder Flaschen hantieren", "correct": true },
-        { "text": "Alles vor Einbringen in die Werkbank auf Sterilität prüfen, Geräte und Flaschen desinfizieren", "correct": true },
-        { "text": "Vor jedem Arbeitsschritt Zellen und Medium auf Kontaminationen kontrollieren", "correct": true },
-        { "text": "Gefäße offen lassen, damit Gas austauschen kann", "explain": "Alles immer sofort wieder verschließen." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 110–111" },
+        { "text": "Geräte und Flaschen vor der Werkbank desinfizieren", "correct": true },
+        { "text": "Zellen und Medium vor jedem Schritt auf Kontamination prüfen", "correct": true },
+        { "text": "Gefäße während der Arbeit offen lassen, damit Gas austauscht", "explain": "Alles immer sofort wieder verschließen." }
+      ],
+      "explanation": "Genauer: Flüssigkeiten steril filtrieren (sofern nicht steril gekauft) und aliquotieren • Alles vor Einbringen in die Werkbank auf Sterilität prüfen, Geräte und Flaschen desinfizieren.", "source": "VL-Skript ZUG Teil 1, S. 110–111" },
     { "id": "zkv-kontam-ursachen", "type": "multiple", "question": "Welche Ursachen für **Kontaminationen** nennt das Skript?",
       "options": [
         { "text": "Berührung der Pipettenspitze mit Flasche, Labormantel oder Oberflächen", "correct": true },
@@ -155,10 +171,10 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 111" },
     { "id": "zkv-bakt-kontam", "type": "multiple", "question": "Woran erkennt man laut Skript eine **bakterielle** Kontamination der Zellkultur?",
       "options": [
-        { "text": "Sehr kleine runde oder stäbchenförmige Strukturen mit Eigenbewegung", "correct": true },
+        { "text": "Sehr kleine runde oder stäbchenförmige Strukturen", "correct": true },
         { "text": "Trübes, meist gelbliches Medium", "correct": true },
         { "text": "Absinken des pH-Werts im Medium", "correct": true },
-        { "text": "Lange, fädige Hyphen", "explain": "Typisch für Pilze." },
+        { "text": "Lange, fädige und verzweigte Hyphen", "explain": "Typisch für Pilze." },
         { "text": "Keine pH-Änderung, Bildung von Riesenzellen", "explain": "Typisch für Viren." }
       ], "source": "VL-Skript ZUG Teil 1, S. 112–113" },
     { "id": "zkv-myco-zahlen", "type": "matching", "question": "Ordne die Häufigkeit eines **Mycoplasmen**-Befalls laut Skript zu.",
@@ -170,10 +186,10 @@
     { "id": "zkv-myco-nachweis", "type": "multiple", "question": "Wie werden **Mycoplasmen** laut Skript nachgewiesen?",
       "options": [
         { "text": "Durch PCR", "correct": true },
-        { "text": "Durch Hoechst- oder DAPI-Färbung (Inkubation 2–3 Wochen)", "correct": true },
-        { "text": "Im Durchlichtmikroskop an ihrer Zellwand", "explain": "Sie sind im Durchlichtmikroskop nicht sichtbar und haben keine Zellwand." },
+        { "text": "Durch Hoechst- oder DAPI-Färbung", "correct": true },
+        { "text": "Durch das Bild ihrer Zellwand im Durchlichtmikroskop", "explain": "Sie sind im Durchlichtmikroskop nicht sichtbar und haben keine Zellwand." },
         { "text": "Durch Sterilfiltration", "explain": "Mycoplasmen können Sterilfilter passieren." }
-      ], "explanation": "Jede neue Zelllinie sollte getestet werden.", "source": "VL-Skript ZUG Teil 1, S. 112" },
+      ], "explanation": "Jede neue Zelllinie sollte getestet werden. Genauer: Durch Hoechst- oder DAPI-Färbung (Inkubation 2–3 Wochen).", "source": "VL-Skript ZUG Teil 1, S. 112" },
     { "id": "zkv-myco-forschung", "type": "multiple", "question": "Welche Auswirkungen auf die **Forschung** haben Mycoplasmen-Kontaminationen laut Skript?",
       "options": [
         { "text": "Validität", "correct": true },
@@ -184,23 +200,27 @@
     { "id": "zkv-pilze-quelle", "type": "multiple", "question": "Welche Quellen und Merkmale nennt das Skript für **Pilz- und Hefe**-Kontaminationen?",
       "options": [
         { "text": "Wasserbäder zum Erwärmen der Medien", "correct": true },
-        { "text": "Verkeimte Raumluft, z. B. offenes Fenster im Sommer", "correct": true },
-        { "text": "Lange fädige Hyphen; Hefezellen klein, rund, oval", "correct": true },
-        { "text": "Übertragung über Rinderserum", "explain": "Das nennt das Skript für Pestiviren." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 112" },
+        { "text": "Verkeimte Raumluft, z. B. offenes Fenster", "correct": true },
+        { "text": "Lange fädige Hyphen oder kleine runde Hefezellen", "correct": true },
+        { "text": "Übertragung über ungetestetes Rinderserum", "explain": "Das nennt das Skript für Pestiviren." },
+        { "text": "Bildung von Riesenzellen ohne Trübung des Mediums" }
+      ],
+      "explanation": "Genauer: Verkeimte Raumluft, z. B. offenes Fenster im Sommer • Lange fädige Hyphen; Hefezellen klein, rund, oval.", "source": "VL-Skript ZUG Teil 1, S. 112" },
     { "id": "zkv-kreuzkontam-anteil", "type": "single", "question": "Wie hoch ist laut Skript der Anteil „falscher Zellen“ durch **Kreuzkontamination** weltweit?",
       "options": [
-        { "text": "Bis zu 20 % aller Zellkulturen", "correct": true },
+        { "text": "Bis zu 20 %", "correct": true },
         { "text": "Unter 1 %" },
-        { "text": "60–90 %", "explain": "Das ist der Mycoplasmen-Befall bei Zelllinien." },
-        { "text": "100 %" }
-      ], "explanation": "Davon sind laut ICLAC 2016 24 % HeLa-Zellen.", "source": "VL-Skript ZUG Teil 1, S. 113" },
+        { "text": "60 bis 90 %", "explain": "Das ist der Mycoplasmen-Befall bei Zelllinien." },
+        { "text": "Nahezu 100 %" }
+      ], "explanation": "Davon sind laut ICLAC 2016 24 % HeLa-Zellen. Genauer: Bis zu 20 % aller Zellkulturen.", "source": "VL-Skript ZUG Teil 1, S. 113" },
     { "id": "zkv-material", "type": "multiple", "question": "Welche **Untersuchungsmaterialien** nennt das Skript für die bakterielle Diagnostik?",
       "options": [
         { "text": "Blut, Urin, Stuhl", "correct": true },
         { "text": "Abstriche von Haut, Wunden, Rachen oder Genitalbereich", "correct": true },
         { "text": "Sekrete (z. B. Sputum) und Liquor", "correct": true },
-        { "text": "Gewebe, Punktate oder Spülungen", "correct": true }
+        { "text": "Gewebe, Punktate oder Spülungen", "correct": true },
+        { "text": "Verpackte sterile Tupfer" },
+        { "text": "Fixierte Paraffinschnitte" }
       ], "explanation": "Voraussetzung ist immer die sterile Verarbeitung der Proben.", "source": "VL-Skript ZUG Teil 1, S. 115" },
     { "id": "zkv-morphologie", "type": "matching", "question": "Ordne das morphologische Kriterium der Bakteriendiagnostik seinen Beispielen zu.",
       "pairs": [
@@ -223,11 +243,12 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 115" },
     { "id": "zkv-maldi", "type": "single", "question": "Was wird bei der **MALDI-TOF**-Massenspektrometrie zur Bakterienidentifikation charakterisiert?",
       "options": [
-        { "text": "Speziesspezifische ribosomale Proteinprofile, abgeglichen mit großen Datenbanken", "correct": true },
-        { "text": "Die Hämolysefähigkeit auf Blutagar" },
-        { "text": "Sequenzen von PCR-Produkten", "explain": "Das ist der genetische Ansatz (Sequenzierung)." },
-        { "text": "Antikörper im Patientenserum", "explain": "Das ist Serologie." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 115" },
+        { "text": "Speziesspezifische ribosomale Proteinprofile", "correct": true },
+        { "text": "Hämolysefähigkeit der Kolonien auf Blutagar" },
+        { "text": "Speziesspezifische Sequenzen von PCR-Produkten", "explain": "Das ist der genetische Ansatz (Sequenzierung)." },
+        { "text": "Erregerspezifische Antikörper im Patientenserum", "explain": "Das ist Serologie." }
+      ],
+      "explanation": "Genauer: Speziesspezifische ribosomale Proteinprofile, abgeglichen mit großen Datenbanken.", "source": "VL-Skript ZUG Teil 1, S. 115" },
     { "id": "zkv-medien-fluessig-fest", "type": "matching", "question": "Ordne die Eigenschaft der Medienform zu.",
       "pairs": [
         { "left": "Flüssigmedium", "right": "Kein Geliermittel, Anreicherung, Titerverfahren" },
@@ -243,24 +264,25 @@
     { "id": "zkv-lactobacillus-45", "type": "single", "question": "Welche Bakterien vermehren sich laut Skript noch bei **45 °C**?",
       "options": [
         { "text": "Einige Lactobacillus-Stämme", "correct": true },
-        { "text": "Listerien", "explain": "Listerien und Yersinien wachsen noch bei 4–7 °C." },
-        { "text": "Mycoplasmen" },
-        { "text": "Legionellen", "explain": "Legionellen werden als langsam wachsend genannt." }
+        { "text": "Listerien und Yersinien", "explain": "Listerien und Yersinien wachsen noch bei 4–7 °C." },
+        { "text": "Einige Mycoplasma-Stämme" },
+        { "text": "Alle Legionella-Arten", "explain": "Legionellen werden als langsam wachsend genannt." }
       ], "source": "VL-Skript ZUG Teil 1, S. 116" },
     { "id": "zkv-ausplattieren", "type": "single", "question": "Womit und wozu werden Bakterien **ausplattiert**?",
       "options": [
-        { "text": "Mit Drigalskispatel oder Glasperlen, u. a. zur Bestimmung der Lebendzellzahl", "correct": true },
-        { "text": "Mit der Impföse zur Vereinzelung", "explain": "Das ist der Bakterienausstrich." },
-        { "text": "Mit Filterpapierplättchen zur Resistenzprüfung", "explain": "Das ist der Agardiffusionstest." },
-        { "text": "Mit Phenolrot zur pH-Messung" }
+        { "text": "Mit dem Drigalskispatel, um die Lebendzellzahl zu bestimmen", "correct": true },
+        { "text": "Mit der Impföse, um Bakterien zu Einzelkolonien zu vereinzeln", "explain": "Das ist der Bakterienausstrich." },
+        { "text": "Mit Filterpapierplättchen, um die Resistenz zu prüfen", "explain": "Das ist der Agardiffusionstest." },
+        { "text": "Mit Phenolrot, um den pH-Wert des Nährbodens zu messen" }
       ], "source": "VL-Skript ZUG Teil 1, S. 117" },
     { "id": "zkv-reinkultur", "type": "single", "question": "Warum ist die Isolation einzelner Bakterienzellen (**Reinkultur**) notwendig?",
       "options": [
-        { "text": "Zur korrekten Erregeridentifikation (Klone der ursprünglichen Zelle)", "correct": true },
-        { "text": "Um die Generationszeit zu verlängern" },
-        { "text": "Um Mycoplasmen sichtbar zu machen" },
-        { "text": "Damit Antibiotika besser diffundieren" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 117" },
+        { "text": "Damit der Erreger korrekt identifiziert wird", "correct": true },
+        { "text": "Damit sich die Generationszeit verlängert" },
+        { "text": "Damit Mycoplasmen im Lichtmikroskop sichtbar werden" },
+        { "text": "Damit Antibiotika besser in den Agar diffundieren" }
+      ],
+      "explanation": "Genauer: Zur korrekten Erregeridentifikation (Klone der ursprünglichen Zelle).", "source": "VL-Skript ZUG Teil 1, S. 117" },
     { "id": "zkv-selektiv-hemmstoffe", "type": "multiple", "question": "Welche **Hemmstoffe** nennt das Skript für Selektivmedien?",
       "options": [
         { "text": "Antibiotika", "correct": true },
@@ -318,7 +340,7 @@
       "options": [
         { "text": "Escherichia coli", "correct": true },
         { "text": "Klebsiella", "correct": true },
-        { "text": "Salmonella, Shigella", "correct": true },
+        { "text": "Salmonella", "correct": true },
         { "text": "Pseudomonas", "explain": "Oxidase-positiv." },
         { "text": "Neisseria", "explain": "Oxidase-positiv." }
       ], "source": "VL-Skript ZUG Teil 1, S. 124" },
@@ -327,17 +349,18 @@
       "source": "VL-Skript ZUG Teil 1, S. 124" },
     { "id": "zkv-hemmhof-deutung", "type": "single", "question": "Was bedeutet ein **Hemmhof** um ein Antibiotika-Plättchen im Agardiffusionstest?",
       "options": [
-        { "text": "Der Bakterienstamm ist gegenüber diesem Antibiotikum empfindlich (sensitiv).", "correct": true },
-        { "text": "Der Stamm ist resistent.", "explain": "Bei Resistenz wächst der Kolonierasen bis an das Plättchen heran." },
-        { "text": "Der Stamm bildet Hämolysine." },
-        { "text": "Der Stamm fluoresziert unter UV-Licht." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 124" },
+        { "text": "Der Stamm ist gegenüber dem Antibiotikum empfindlich.", "correct": true },
+        { "text": "Der Stamm ist gegenüber dem Antibiotikum resistent.", "explain": "Bei Resistenz wächst der Kolonierasen bis an das Plättchen heran." },
+        { "text": "Der Stamm bildet Hämolysine gegen das Antibiotikum." },
+        { "text": "Der Stamm fluoresziert in Gegenwart des Antibiotikums." }
+      ],
+      "explanation": "Genauer: Der Bakterienstamm ist gegenüber diesem Antibiotikum empfindlich (sensitiv).", "source": "VL-Skript ZUG Teil 1, S. 124" },
     { "id": "zkv-pyoverdin-funktion", "type": "single", "question": "Welche Funktion hat **Pyoverdin** für die Bakterien?",
       "options": [
-        { "text": "Es bindet Eisen und unterstützt die Eisenaufnahme.", "correct": true },
-        { "text": "Es lysiert Erythrozyten.", "explain": "Das leisten Hämolysine." },
-        { "text": "Es baut Mannitol ab." },
-        { "text": "Es ist der pH-Indikator im Nährboden." }
+        { "text": "Es bindet Eisen und hilft bei dessen Aufnahme.", "correct": true },
+        { "text": "Es lysiert Erythrozyten und setzt Hämoglobin frei.", "explain": "Das leisten Hämolysine." },
+        { "text": "Es baut Mannitol ab und senkt den pH-Wert." },
+        { "text": "Es zeigt als Indikator den pH-Wert im Nährboden." }
       ], "explanation": "Das wasserlösliche Pigment fluoresziert unter UV-Licht grün (z. B. Pseudomonas fluorescens, P. putida, teils P. aeruginosa).", "source": "VL-Skript ZUG Teil 1, S. 125" }
   ]
 }

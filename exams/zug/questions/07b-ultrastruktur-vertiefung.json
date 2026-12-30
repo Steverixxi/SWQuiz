@@ -11,10 +11,10 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 66" },
     { "id": "usv-abbe", "type": "single", "question": "Wie ergibt sich das **Abbe-Limit** der Lichtmikroskopie laut Skript?",
       "options": [
-        { "text": "Halbe Wellenlänge des blauen Lichts, ca. 200 nm (Diffraktionsgrenze)", "correct": true },
+        { "text": "Halbe Wellenlänge des blauen Lichts, ca. 200 nm", "correct": true },
         { "text": "Doppelte Wellenlänge des roten Lichts, ca. 1,4 µm" },
-        { "text": "Durchmesser eines Atoms, ca. 0,1 nm" },
-        { "text": "Durchmesser eines Erythrozyten" }
+        { "text": "Durchmesser eines Wasserstoffatoms, ca. 0,1 nm" },
+        { "text": "Durchmesser eines Erythrozyten, ca. 7,5 µm" }
       ], "explanation": "Strukturen darunter erfordern Nanoskopie oder Elektronenmikroskopie.", "source": "VL-Skript ZUG Teil 1, S. 66" },
     { "id": "usv-faerben-kontrast", "type": "matching", "question": "Dünne Schnitte sind kontrastlos. Ordne zu, wie sie sichtbar gemacht werden.",
       "pairs": [
@@ -26,9 +26,9 @@
         { "text": "Mitochondrien", "correct": true },
         { "text": "Peroxisomen", "correct": true },
         { "text": "Golgi-Apparat", "correct": true },
-        { "text": "Lysosomales Kompartiment", "correct": true },
+        { "text": "Lysosomen", "correct": true },
         { "text": "Proteasomen", "explain": "Durch keine Membran vom Zytosol getrennt." },
-        { "text": "Zentrosom", "explain": "Durch keine Membran vom Zytosol getrennt." }
+        { "text": "Zentrosomen", "explain": "Durch keine Membran vom Zytosol getrennt." }
       ], "source": "VL-Skript ZUG Teil 1, S. 70" },
     { "id": "usv-kern-huelle", "type": "multiple", "question": "Welche Aussagen zum Aufbau des **Nukleus** treffen laut VL 7 zu?",
       "options": [
@@ -46,10 +46,10 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 71" },
     { "id": "usv-kern-morphologie", "type": "single", "question": "Wovon hängt die **Morphologie des Nukleus** laut Skript u. a. ab?",
       "options": [
-        { "text": "Von der Morphologie und dem Funktionszustand der Zelle", "correct": true },
-        { "text": "Nur vom Alter des Organismus" },
-        { "text": "Ausschließlich von der Färbemethode" },
-        { "text": "Sie ist in allen Zellen gleich" }
+        { "text": "Von Form und Funktionszustand der Zelle", "correct": true },
+        { "text": "Vom Alter und Geschlecht des Organismus" },
+        { "text": "Von der Färbemethode und Schnittdicke" },
+        { "text": "Von nichts, sie ist in allen Zellen gleich" }
       ], "explanation": "Beispiel im Skript: der Kern einer antikörperproduzierenden Plasmazelle.", "source": "VL-Skript ZUG Teil 1, S. 71–72" },
     { "id": "usv-mito-membranen", "type": "matching", "question": "Ordne die Kompartimente des Mitochondriums ihrer Eigenschaft zu.",
       "pairs": [
@@ -64,27 +64,32 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 73, 77" },
     { "id": "usv-mito-peroxi-gemeinsam", "type": "single", "question": "Welche Funktion teilen sich laut VL 7 **Mitochondrien und Peroxisomen**?",
       "options": [
-        { "text": "Vermittlung der angeborenen Immunantwort nach viraler Infektion, Induktion von Interferonen", "correct": true },
-        { "text": "Produktion von Gallensäuren" },
-        { "text": "Oxidative Phosphorylierung" },
-        { "text": "Abbau von Phytansäure" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 73, 77" },
+        { "text": "Angeborene Immunantwort nach viraler Infektion", "correct": true },
+        { "text": "Produktion von Gallensäuren in der Leber" },
+        { "text": "Bildung von ATP über die Atmungskette" },
+        { "text": "Abbau von Phytansäure aus der Nahrung" }
+      ],
+      "explanation": "Genauer: Vermittlung der angeborenen Immunantwort nach viraler Infektion, Induktion von Interferonen.", "source": "VL-Skript ZUG Teil 1, S. 73, 77" },
     { "id": "usv-mito-apoptose", "type": "multiple", "question": "Welche Funktionen der **Mitochondrien** nennt VL 7?",
       "options": [
-        { "text": "Einleitung des regulierten Zelltods (Apoptose)", "correct": true },
+        { "text": "Einleitung der Apoptose", "correct": true },
         { "text": "Beteiligung an der Harnstoffsynthese", "correct": true },
         { "text": "Beteiligung an der Synthese von Steroidhormonen", "correct": true },
         { "text": "Calciumspeicher", "correct": true },
-        { "text": "Produktion von Gallensäuren", "explain": "Peroxisomen (in der Leber)." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 73" },
+        { "text": "Produktion von Gallensäuren in der Leber", "explain": "Peroxisomen (in der Leber)." },
+        { "text": "Abbau von Phytansäure und D-Aminosäuren" }
+      ],
+      "explanation": "Genauer: Einleitung des regulierten Zelltods (Apoptose).", "source": "VL-Skript ZUG Teil 1, S. 73" },
     { "id": "usv-ger-funktion", "type": "multiple", "question": "Welche Funktionen des **glatten ER** nennt VL 7?",
       "options": [
         { "text": "Calciumspeicher", "correct": true },
-        { "text": "Lipidsynthese (Membranlipide, Cholesterin, Steroide)", "correct": true },
+        { "text": "Synthese von Membranlipiden und Steroiden", "correct": true },
         { "text": "Detoxifikation körperfremder Metaboliten", "correct": true },
         { "text": "Beteiligung am Glucosestoffwechsel", "correct": true },
-        { "text": "Beginnende posttranslationale Modifikation sekretorischer Proteine", "explain": "Raues ER." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 75" },
+        { "text": "Beginnende Modifikation sekretorischer Proteine", "explain": "Raues ER." },
+        { "text": "Sortierung lysosomaler Proteine mit M6P" }
+      ],
+      "explanation": "Genauer: Lipidsynthese (Membranlipide, Cholesterin, Steroide).", "source": "VL-Skript ZUG Teil 1, S. 75" },
     { "id": "usv-er-morphologie", "type": "matching", "question": "Ordne die ER-Formen ihrer Morphologie im EM zu.",
       "pairs": [
         { "left": "Raues ER", "right": "Mit Ribosomen besetzt, oft in Stapeln" },
@@ -92,51 +97,56 @@
       ], "explanation": "Das ER steht in Kontinuität mit der äußeren Kernmembran. Raues und glattes ER bilden ein luminales Kontinuum.", "source": "VL-Skript ZUG Teil 1, S. 75" },
     { "id": "usv-ribosom-anlagerung", "type": "single", "question": "Wann lagern sich Ribosomen laut Skript an das ER an?",
       "options": [
-        { "text": "Erst wenn sie ER-Proteine synthetisieren und das SRP den herausragenden N-Terminus erkennt", "correct": true },
-        { "text": "Immer, alle Ribosomen sind dauerhaft ER-gebunden" },
-        { "text": "Nur während der Mitose" },
-        { "text": "Wenn der C-Terminus des Proteins fertig ist" }
-      ], "explanation": "Das SRP bindet einen SRP-Rezeptor auf dem ER.", "source": "VL-Skript ZUG Teil 1, S. 75" },
+        { "text": "Wenn das SRP den N-Terminus eines ER-Proteins erkennt", "correct": true },
+        { "text": "Gleich nach ihrem Zusammenbau, sie bleiben dauerhaft gebunden" },
+        { "text": "Wenn sich die Kernhülle während der Mitose auflöst" },
+        { "text": "Wenn der C-Terminus eines ER-Proteins fertig ist" }
+      ], "explanation": "Das SRP bindet einen SRP-Rezeptor auf dem ER. Genauer: Erst wenn sie ER-Proteine synthetisieren und das SRP den herausragenden N-Terminus erkennt.", "source": "VL-Skript ZUG Teil 1, S. 75" },
     { "id": "usv-golgi-regionen", "type": "order", "question": "In welcher Reihenfolge durchlaufen Vesikel aus dem ER die Regionen des Golgi-Apparats?",
       "items": [ "cis", "medial", "trans" ],
       "explanation": "Die Regionen haben unterschiedliche Enzymausstattung.", "source": "VL-Skript ZUG Teil 1, S. 76" },
     { "id": "usv-kdel", "type": "single", "question": "Wozu dient die **KDEL-Sequenz**?",
       "options": [
-        { "text": "Mittransportierte ER-Proteine werden erkannt und zum ER zurücktransportiert (retrograd)", "correct": true },
-        { "text": "Proteine werden in die Lysosomen gelenkt", "explain": "Das leistet Mannose-6-Phosphat." },
-        { "text": "Proteine werden in den Zellkern importiert" },
-        { "text": "Proteine werden für das Proteasom markiert" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 76" },
+        { "text": "Sie bringt entwichene ER-Proteine zum ER zurück", "correct": true },
+        { "text": "Sie lenkt saure Hydrolasen in die Lysosomen", "explain": "Das leistet Mannose-6-Phosphat." },
+        { "text": "Sie bringt Proteine mit Importin in den Zellkern" },
+        { "text": "Sie markiert defekte Proteine für das Proteasom" }
+      ],
+      "explanation": "Genauer: Mittransportierte ER-Proteine werden erkannt und zum ER zurücktransportiert (retrograd).", "source": "VL-Skript ZUG Teil 1, S. 76" },
     { "id": "usv-postleitzahl", "type": "single", "question": "Was meint das Skript mit der „**Postleitzahl**“ im Golgi-Apparat?",
       "options": [
-        { "text": "Modifikationen wie Mannose-6-Phosphat, die als Signal den Bestimmungsort festlegen", "correct": true },
-        { "text": "Die Zahl der Zisternen" },
-        { "text": "Die Nummer des Chromosoms, das das Protein kodiert" },
-        { "text": "Die Größe des Transportvesikels" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 76" },
+        { "text": "Modifikationen wie M6P, die den Bestimmungsort festlegen", "correct": true },
+        { "text": "Zahl der Zisternen, die ein Protein durchlaufen muss" },
+        { "text": "Nummer des Chromosoms, auf dem das Gen des Proteins liegt" },
+        { "text": "Größe des Vesikels, in dem das Protein transportiert wird" }
+      ],
+      "explanation": "Genauer: Modifikationen wie Mannose-6-Phosphat, die als Signal den Bestimmungsort festlegen.", "source": "VL-Skript ZUG Teil 1, S. 76" },
     { "id": "usv-golgi-modifikation", "type": "multiple", "question": "Welche Modifikationen nennt VL 7 für den **Golgi-Apparat**?",
       "options": [
         { "text": "Glykosylierung", "correct": true },
         { "text": "Phosphorylierung", "correct": true },
         { "text": "Lipidierung", "correct": true },
-        { "text": "Spleißen", "explain": "RNA-Prozessierung im Zellkern." }
+        { "text": "Spleißen der prä-mRNA", "explain": "RNA-Prozessierung im Zellkern." },
+        { "text": "Polyadenylierung" }
       ], "explanation": "Weitere Funktionen: Verpackung in Transportvesikel, Beteiligung an der Lysosomenbildung.", "source": "VL-Skript ZUG Teil 1, S. 76" },
     { "id": "usv-peroxisom-aufbau", "type": "multiple", "question": "Welche Aussagen zum Aufbau der **Peroxisomen** treffen laut VL 7 zu?",
       "options": [
-        { "text": "Homogene, granuläre Matrix, umgeben von einer einfachen Biomembran", "correct": true },
-        { "text": "Zuweilen kristalline Einschlüsse, z. B. Uratoxidase in der Rattenleber", "correct": true },
-        { "text": "Entstehung durch Elongation und Teilung oder de novo aus spezialisiertem ER", "correct": true },
-        { "text": "Matrixproteine werden im Zytosol gebildet und über Shuttle-Rezeptoren importiert", "correct": true },
-        { "text": "Sie besitzen eine eigene DNA", "explain": "Eigene DNA haben Mitochondrien." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 77" },
+        { "text": "Homogene, granuläre Matrix mit einfacher Biomembran", "correct": true },
+        { "text": "Zuweilen kristalline Einschlüsse", "correct": true },
+        { "text": "Entstehung durch Teilung oder de novo aus dem ER", "correct": true },
+        { "text": "Matrixproteine werden im Zytosol gebildet und importiert", "correct": true },
+        { "text": "Eigene ringförmige DNA und eigene Ribosomen", "explain": "Eigene DNA haben Mitochondrien." }
+      ],
+      "explanation": "Genauer: Zuweilen kristalline Einschlüsse, z. B. Uratoxidase in der Rattenleber • Entstehung durch Elongation und Teilung oder de novo aus spezialisiertem ER • Matrixproteine werden im Zytosol gebildet und über Shuttle-Rezeptoren importiert.", "source": "VL-Skript ZUG Teil 1, S. 77" },
     { "id": "usv-peroxisom-funktion", "type": "multiple", "question": "Welche **Funktionen der Peroxisomen** nennt VL 7?",
       "options": [
         { "text": "Abbau von Phytansäure", "correct": true },
         { "text": "Beteiligung am Purinabbau", "correct": true },
-        { "text": "Produktion von Gallensäuren (Leber)", "correct": true },
-        { "text": "Abbau von D-Aminosäuren (Neuromodulatoren)", "correct": true },
+        { "text": "Produktion von Gallensäuren", "correct": true },
+        { "text": "Abbau von D-Aminosäuren", "correct": true },
         { "text": "Abbau von H~2~O~2~ durch Katalase", "correct": true },
-        { "text": "Oxidative Phosphorylierung", "explain": "Mitochondrien." }
+        { "text": "Oxidative Phosphorylierung", "explain": "Mitochondrien." },
+        { "text": "Zusammenbau von Ribosomen-Untereinheiten" }
       ], "source": "VL-Skript ZUG Teil 1, S. 77" },
     { "id": "usv-lysosom-matrix", "type": "matching", "question": "Ordne die Lysosomen ihrem EM-Bild zu.",
       "pairs": [
@@ -146,40 +156,43 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 78" },
     { "id": "usv-lysosom-recycling", "type": "single", "question": "Was geschieht laut Skript mit den Bausteinen (z. B. Aminosäuren), die im Lysosom frei werden?",
       "options": [
-        { "text": "Sie entweichen mit Hilfe von Transportern aus dem Lysosom (Recycling)", "correct": true },
-        { "text": "Sie bleiben dauerhaft im Lysosom" },
-        { "text": "Sie werden per Exozytose ausgeschieden" },
-        { "text": "Sie werden in Peroxisomen umgelagert" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 78" },
+        { "text": "Sie verlassen das Lysosom über Transporter und werden wiederverwertet", "correct": true },
+        { "text": "Sie bleiben dauerhaft im Lysosom und bilden dort das Alterspigment" },
+        { "text": "Sie werden mit dem Lysosom per Exozytose aus der Zelle ausgeschieden" },
+        { "text": "Sie werden in Vesikeln zu Peroxisomen gebracht und dort oxidiert" }
+      ],
+      "explanation": "Genauer: Sie entweichen mit Hilfe von Transportern aus dem Lysosom (Recycling).", "source": "VL-Skript ZUG Teil 1, S. 78" },
     { "id": "usv-endosom-funktion", "type": "single", "question": "Welche Funktion haben **Endosomen** laut VL 7?",
       "options": [
-        { "text": "Sortierung endozytierter Substanzen und Trennung von ihren Rezeptoren (Recycling)", "correct": true },
-        { "text": "Abbau praktisch aller Moleküle", "explain": "Das ist Aufgabe der Lysosomen." },
-        { "text": "Speicherung von Triglyceriden" },
-        { "text": "Synthese von Plasmalogenen" }
-      ], "explanation": "Das Skript zeigt frühe Endosomen im proximalen Nierentubulus.", "source": "VL-Skript ZUG Teil 1, S. 78" },
+        { "text": "Sortierung endozytierter Stoffe und Recycling der Rezeptoren", "correct": true },
+        { "text": "Vollständiger Abbau aller Moleküle mit sauren Hydrolasen", "explain": "Das ist Aufgabe der Lysosomen." },
+        { "text": "Speicherung von Triglyceriden und fettlöslichen Vitaminen" },
+        { "text": "Synthese von Plasmalogenen und Abbau von Phytansäure" }
+      ], "explanation": "Das Skript zeigt frühe Endosomen im proximalen Nierentubulus. Genauer: Sortierung endozytierter Substanzen und Trennung von ihren Rezeptoren (Recycling).", "source": "VL-Skript ZUG Teil 1, S. 78" },
     { "id": "usv-lipidtropfen-bau", "type": "single", "question": "Wodurch unterscheiden sich **Lipidtropfen** von klassischen Organellen?",
       "options": [
-        { "text": "Sie sind nur von einer einzelnen Phospholipidschicht (Monolayer) umgeben", "correct": true },
-        { "text": "Sie haben eine Doppelmembran wie Mitochondrien" },
-        { "text": "Sie haben gar keine Hülle" },
-        { "text": "Sie sind von Clathrin umgeben" }
-      ], "explanation": "Sie sind eigentlich Lipidmizellen. Perilipine in der Oberfläche regulieren den Lipidabbau.", "source": "VL-Skript ZUG Teil 1, S. 79" },
+        { "text": "Sie haben nur eine einzelne Phospholipidschicht", "correct": true },
+        { "text": "Sie haben eine Doppelmembran mit eigenen Poren" },
+        { "text": "Sie haben keinerlei Hülle aus Lipiden oder Proteinen" },
+        { "text": "Sie haben eine Lipiddoppelschicht mit Clathrinmantel" }
+      ], "explanation": "Sie sind eigentlich Lipidmizellen. Perilipine in der Oberfläche regulieren den Lipidabbau. Genauer: Sie sind nur von einer einzelnen Phospholipidschicht (Monolayer) umgeben.", "source": "VL-Skript ZUG Teil 1, S. 79" },
     { "id": "usv-lipidtropfen-entstehung", "type": "single", "question": "Wie entstehen **Lipidtropfen**?",
       "options": [
-        { "text": "Neutrallipide lagern sich im ER zwischen die beiden Schichten der Lipiddoppelschicht ein, dann wird eine Lipidmizelle abgeschnürt", "correct": true },
-        { "text": "Durch Knospung aus dem trans-Golgi-Netzwerk" },
-        { "text": "Durch Endozytose von Lipoproteinen" },
-        { "text": "Durch Teilung von Peroxisomen" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 79" },
+        { "text": "Neutrallipide sammeln sich in der ER-Membran und schnüren sich ab", "correct": true },
+        { "text": "Neutrallipide sammeln sich im trans-Golgi und knospen als Vesikel" },
+        { "text": "Lipoproteine werden endozytiert und verschmelzen im Zytosol" },
+        { "text": "Peroxisomen teilen sich und füllen sich mit Triglyceriden" }
+      ],
+      "explanation": "Genauer: Neutrallipide lagern sich im ER zwischen die beiden Schichten der Lipiddoppelschicht ein, dann wird eine Lipidmizelle abgeschnürt.", "source": "VL-Skript ZUG Teil 1, S. 79" },
     { "id": "usv-lipidtropfen-funktion", "type": "multiple", "question": "Welche **Funktionen der Lipidtropfen** nennt das Skript?",
       "options": [
         { "text": "Speicherung von Triglyceriden", "correct": true },
-        { "text": "Speicherung von Cholesterin als Cholesterinester", "correct": true },
-        { "text": "Speicherung lipidlöslicher Vitamine und Eicosanoide", "correct": true },
-        { "text": "Stresspuffer in ER- und oxidativen Stress-Signalwegen", "correct": true },
+        { "text": "Speicherung von Cholesterinestern", "correct": true },
+        { "text": "Speicherung lipidlöslicher Vitamine", "correct": true },
+        { "text": "Puffer in Stress-Signalwegen", "correct": true },
         { "text": "Sensoren für Hungerstress", "correct": true },
-        { "text": "Speicherung von Ca^2+^" }
+        { "text": "Speicherung von Ca^2+^-Ionen" },
+        { "text": "Synthese von Membranproteinen" }
       ], "source": "VL-Skript ZUG Teil 1, S. 79" },
     { "id": "usv-organell-identifizieren", "type": "matching", "question": "Woran erkennst du das Organell im EM-Bild? Ordne zu.",
       "pairs": [
