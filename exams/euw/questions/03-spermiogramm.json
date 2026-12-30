@@ -112,20 +112,20 @@
    "question": "Warum sind Männer mit Kartagener-Syndrom oft unfruchtbar?",
    "options": [
     {
-     "text": "Die Dyneinarme im Axonem fehlen, Spermien sind unbeweglich",
+     "text": "Dyneinarme fehlen, Spermien sind unbeweglich",
      "correct": true
     },
     {
-     "text": "Das Akrosom fehlt"
+     "text": "Das Akrosom fehlt, Spermien binden nicht"
     },
     {
-     "text": "Das SRY-Gen fehlt"
+     "text": "Das SRY-Gen fehlt, die Hoden sind nicht angelegt"
     },
     {
-     "text": "Es werden keine Spermatogonien gebildet"
+     "text": "Spermatogonien fehlen, das Ejakulat ist leer"
     }
    ],
-   "explanation": "Dieselbe Störung betrifft Flimmerhaare (Atemwegsinfekte) und die Rechts-links-Achse (Situs inversus). Der Fallbericht auf S. 16: Theophyllin half nicht, mit **ICSI und Ionophor** kam es zur Geburt gesunder Zwillinge.",
+   "explanation": "**Genau:** Die Dyneinarme im Axonem fehlen, Spermien sind unbeweglich.\n\nDieselbe Störung betrifft Flimmerhaare (Atemwegsinfekte) und die Rechts-links-Achse (Situs inversus). Der Fallbericht auf S. 16: Theophyllin half nicht, mit **ICSI und Ionophor** kam es zur Geburt gesunder Zwillinge.",
    "source": "Folien Prof. Ebner, S. 9, 16"
   },
   {
@@ -436,20 +436,20 @@
    "question": "Warum sollte man ein Spermiogramm wiederholen, bevor man Unfruchtbarkeit annimmt?",
    "options": [
     {
-     "text": "Die Werte schwanken von Woche zu Woche stark",
+     "text": "Die Werte schwanken von Woche zu Woche",
      "correct": true
     },
     {
-     "text": "Das Labor darf nur ein Mal messen"
+     "text": "Die erste Probe ist immer verunreinigt"
     },
     {
-     "text": "Spermien reifen erst im Reagenzglas"
+     "text": "Spermien reifen erst im Reagenzglas nach"
     },
     {
-     "text": "Die Morphologie ist immer normal"
+     "text": "Die Morphologie ist beim ersten Mal nie beurteilbar"
     }
    ],
-   "explanation": "Die Folie zeigt bei einem Mann Schwankungen etwa zwischen 0 und über 70 Mio./ml. Zudem dauert die Bildung rund 80 Tage: Ein Fieber wirkt erst Wochen später.",
+   "explanation": "**Genau:** Die Werte schwanken von Woche zu Woche stark.\n\nDie Folie zeigt bei einem Mann Schwankungen etwa zwischen 0 und über 70 Mio./ml. Zudem dauert die Bildung rund 80 Tage: Ein Fieber wirkt erst Wochen später.",
    "source": "Folien Prof. Ebner, S. 12"
   },
   {
@@ -480,6 +480,12 @@
     {
      "text": "Kryokonservierung",
      "explain": "Lagerung, keine Auswahl."
+    },
+    {
+     "text": "Assisted Hatching"
+    },
+    {
+     "text": "Trophektoderm-Biopsie"
     }
    ],
    "source": "Folien Prof. Ebner, S. 13"
@@ -522,11 +528,11 @@
      "text": "Es aktiviert die Phosphodiesterase, cAMP sinkt"
     },
     {
-     "text": "Es löst Calciumwellen in der Eizelle aus",
+     "text": "Es öffnet Calciumkanäle, ATP wird verbraucht",
      "explain": "Das machen Ionophore."
     },
     {
-     "text": "Es ersetzt Protamine"
+     "text": "Es blockiert die Adenylatzyklase, cAMP sinkt"
     }
    ],
    "explanation": "cAMP kann man auf zwei Wegen anreichern: **Bildung fördern** (Forskolin aktiviert die Adenylatzyklase) oder **Abbau hemmen** (PDE-Inhibitoren wie Theophyllin).",
@@ -558,20 +564,20 @@
    "question": "Was zeigte die Studie mit aufgetauten Hodenspermien (TESE) und Theophyllin?",
    "options": [
     {
-     "text": "Höhere Befruchtungs- und Schwangerschaftsrate, kürzere Suchzeit",
+     "text": "Mehr Befruchtungen, kürzere Suchzeit",
      "correct": true
     },
     {
      "text": "Keine Unterschiede bei Befruchtung und Suchzeit"
     },
     {
-     "text": "Mehr Fehlbildungen und eine niedrigere Schwangerschaftsrate"
+     "text": "Mehr Fehlbildungen, weniger Schwangerschaften"
     },
     {
-     "text": "Niedrigere Befruchtungsrate"
+     "text": "Weniger Befruchtungen, längere Suchzeit"
     }
    ],
-   "explanation": "Befruchtung (2PN) 79,9 % gegenüber 63,3 %, klinische Schwangerschaft 53,9 % gegenüber 23,8 %, 4,6 statt 8,0 Minuten Suchzeit pro Spermium.",
+   "explanation": "**Genau:** Höhere Befruchtungs- und Schwangerschaftsrate, kürzere Suchzeit.\n\nBefruchtung (2PN) 79,9 % gegenüber 63,3 %, klinische Schwangerschaft 53,9 % gegenüber 23,8 %, 4,6 statt 8,0 Minuten Suchzeit pro Spermium.",
    "source": "Folien Prof. Ebner, S. 15"
   },
   {
@@ -580,20 +586,21 @@
    "question": "Bei welchem Fall führte Theophyllin zur Geburt eines gesunden Kindes?",
    "options": [
     {
-     "text": "Retrograde Ejakulation mit absoluter Asthenozoospermie",
+     "text": "Retrograde Ejakulation, unbewegliche Spermien",
      "correct": true
     },
     {
      "text": "Azoospermie ohne nachweisbares Hodengewebe"
     },
     {
-     "text": "Fehlendes SRY"
+     "text": "Azoospermie, fehlendes SRY-Gen im Karyotyp"
     },
     {
-     "text": "Fehlendes PLCζ"
+     "text": "Globozoospermie, fehlendes PLCζ im Spermienkopf"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 16"
+   "source": "Folien Prof. Ebner, S. 16",
+   "explanation": "**Genau:** Retrograde Ejakulation mit absoluter Asthenozoospermie."
   },
   {
    "id": "spm-tese",

@@ -65,7 +65,10 @@
      "correct": true
     },
     {
-     "text": "Welche Blutgruppe hat die Hebamme?"
+     "text": "Welche Blutgruppen haben die Großeltern?"
+    },
+    {
+     "text": "Welche Berufe hatten die Eltern?"
     }
    ],
    "source": "Stammbaum und Familienanamnese, S. 5"
@@ -100,23 +103,24 @@
    "question": "Welche Frage ist professionell formuliert?",
    "options": [
     {
-     "text": "„Gibt es in Ihrer Familie Erkrankungen, die mehrere Personen betreffen?“",
+     "text": "„Gibt es in Ihrer Familie ähnliche Erkrankungen?“",
      "correct": true
     },
     {
-     "text": "„Ihre Familie ist doch sicher gesund, oder gibt es da ein Problem?“",
+     "text": "„Ihre Familie ist doch sicher gesund, oder?“",
      "explain": "Suggestiv."
     },
     {
-     "text": "„Haben Sie Erbkrankheiten?“",
+     "text": "„Haben Sie in der Familie Erbkrankheiten?“",
      "explain": "Zu ungenau."
     },
     {
-     "text": "„Sind Ihre Eltern etwa verwandt?“",
+     "text": "„Sind Ihre Eltern etwa miteinander verwandt?“",
      "explain": "Wertend."
     }
    ],
-   "source": "Stammbaum und Familienanamnese, S. 6"
+   "source": "Stammbaum und Familienanamnese, S. 6",
+   "explanation": "**Genau:** „Gibt es in Ihrer Familie Erkrankungen, die mehrere Personen betreffen?“."
   },
   {
    "id": "stb-mendel",
@@ -154,7 +158,7 @@
      "text": "Hälfte GG, Hälfte gg"
     },
     {
-     "text": "Alle gg"
+     "text": "Hälfte Gg, Hälfte gg"
     }
    ],
    "source": "Stammbaum und Familienanamnese, S. 8"
@@ -185,13 +189,13 @@
      "correct": true
     },
     {
-     "text": "Die Gene liegen eng benachbart"
+     "text": "Die Gene liegen eng benachbart auf einem Chromosom"
     },
     {
      "text": "Beide Eltern sind reinerbig rezessiv"
     },
     {
-     "text": "Es liegt nur ein Gen vor"
+     "text": "Beide Merkmale hängen von einem Gen ab"
     }
    ],
    "source": "Stammbaum und Familienanamnese, S. 10–12"
@@ -223,7 +227,7 @@
    "question": "Wie wahrscheinlich ist der Genotyp GgRr in der F2?",
    "options": [
     {
-     "text": "4/16 = 1/4",
+     "text": "4/16",
      "correct": true
     },
     {
@@ -237,7 +241,7 @@
      "text": "2/16"
     }
    ],
-   "explanation": "Unabhängig heißt multiplizieren: Gg ist ½, Rr ist ½, also ½ × ½ = **¼**.",
+   "explanation": "**Genau:** 4/16 = 1/4.\n\nUnabhängig heißt multiplizieren: Gg ist ½, Rr ist ½, also ½ × ½ = **¼**.",
    "source": "Stammbaum und Familienanamnese, S. 11"
   },
   {
@@ -268,20 +272,21 @@
    "question": "Was bedeutet Kopplung?",
    "options": [
     {
-     "text": "Eng benachbarte Gene auf einem Chromosom werden meist gemeinsam vererbt",
+     "text": "Benachbarte Gene werden meist gemeinsam vererbt",
      "correct": true
     },
     {
-     "text": "Zwei Chromosomen verschmelzen am Zentromer und bleiben verbunden"
+     "text": "Zwei Chromosomen verschmelzen am Zentromer"
     },
     {
-     "text": "Zwei Allele sind gleichzeitig sichtbar"
+     "text": "Zwei Allele sind gleichzeitig im Phänotyp sichtbar"
     },
     {
      "text": "Zwei Krankheiten treten zufällig zusammen auf"
     }
    ],
-   "source": "Stammbaum und Familienanamnese, S. 12"
+   "source": "Stammbaum und Familienanamnese, S. 12",
+   "explanation": "**Genau:** Eng benachbarte Gene auf einem Chromosom werden meist gemeinsam vererbt."
   },
   {
    "id": "stb-cross",
@@ -331,20 +336,21 @@
    "question": "Wie nennt man das Quadrat, mit dem man Kreuzungen berechnet?",
    "options": [
     {
-     "text": "Punnett-Quadrat (Kombinationsquadrat)",
+     "text": "Kombinationsquadrat",
      "correct": true
     },
     {
      "text": "Karyogramm"
     },
     {
-     "text": "Hellin-Tafel (Mehrlingsregel)"
+     "text": "Hellin-Tafel"
     },
     {
-     "text": "Hardy-Diagramm"
+     "text": "Hardy-Weinberg-Tafel"
     }
    ],
-   "source": "Stammbaum und Familienanamnese, S. 8–11"
+   "source": "Stammbaum und Familienanamnese, S. 8–11",
+   "explanation": "**Genau:** Punnett-Quadrat (Kombinationsquadrat)."
   },
   {
    "id": "stb-symbole-bild-1",
@@ -495,6 +501,9 @@
     },
     {
      "text": "Männer immer oberhalb der Frauen zeichnen"
+    },
+    {
+     "text": "Jüngstes Geschwister links"
     }
    ],
    "source": "Stammbaum und Familienanamnese, S. 14"
@@ -696,7 +705,7 @@
    "question": "Welcher Erbgang passt am besten zu diesem Stammbaum?",
    "options": [
     {
-     "text": "Y-chromosomal (holandrisch)",
+     "text": "Y-chromosomal",
      "correct": true
     },
     {
@@ -713,7 +722,7 @@
     }
    ],
    "image": "images/gen-ped-y.jpg",
-   "explanation": "**Vater an alle Söhne**, keine Tochter betroffen.",
+   "explanation": "**Genau:** Y-chromosomal (holandrisch).\n\n**Vater an alle Söhne**, keine Tochter betroffen.",
    "source": "Stammbaum und Familienanamnese, S. 21"
   },
   {
@@ -794,10 +803,10 @@
      "text": "Alle Söhne betroffen, keine Tochter Trägerin"
     },
     {
-     "text": "Hälfte der Töchter betroffen"
+     "text": "Hälfte der Töchter Trägerinnen, Hälfte der Söhne betroffen"
     },
     {
-     "text": "Hälfte der Söhne betroffen"
+     "text": "Alle Töchter betroffen, alle Söhne Überträger"
     }
    ],
    "source": "Stammbaum und Familienanamnese, S. 19"
@@ -848,6 +857,9 @@
     {
      "text": "Alle Mitochondriopathien liegen auf der mtDNA",
      "explain": "Die meisten sind kerngenetisch bedingt."
+    },
+    {
+     "text": "Betroffene Väter vererben sie an alle Töchter"
     }
    ],
    "source": "Stammbaum und Familienanamnese, S. 20"
@@ -858,7 +870,7 @@
    "question": "Was bedeutet Heteroplasmie?",
    "options": [
     {
-     "text": "Mischung normaler und mutierter mtDNA in einer Zelle",
+     "text": "Mischung normaler und mutierter mtDNA",
      "correct": true
     },
     {
@@ -874,7 +886,8 @@
      "explain": "Heterodisomie."
     }
    ],
-   "source": "Stammbaum und Familienanamnese, S. 20"
+   "source": "Stammbaum und Familienanamnese, S. 20",
+   "explanation": "**Genau:** Mischung normaler und mutierter mtDNA in einer Zelle."
   },
   {
    "id": "stb-mito-bsp",
@@ -957,7 +970,7 @@
    "question": "Was gilt bei unauffälligem Stammbaum?",
    "options": [
     {
-     "text": "Eine genetische Ursache ist nicht ausgeschlossen",
+     "text": "Eine genetische Ursache bleibt möglich",
      "correct": true
     },
     {
@@ -967,10 +980,11 @@
      "text": "Es liegt sicher eine De-novo-Mutation vor"
     },
     {
-     "text": "Ein Gentest ist sinnlos"
+     "text": "Ein Gentest ist nicht sinnvoll"
     }
    ],
-   "source": "Stammbaum und Familienanamnese, S. 24"
+   "source": "Stammbaum und Familienanamnese, S. 24",
+   "explanation": "**Genau:** Eine genetische Ursache ist nicht ausgeschlossen."
   },
   {
    "id": "stb-glossar",

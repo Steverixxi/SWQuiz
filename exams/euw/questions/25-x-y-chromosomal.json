@@ -162,7 +162,10 @@
      "correct": true
     },
     {
-     "text": "Sie enthalten das SRY-Gen"
+     "text": "Sie enthalten das SRY-Gen und die AZF-Region"
+    },
+    {
+     "text": "Sie liegen am Zentromer von X und Y"
     }
    ],
    "source": "X- und Y-chromosomaler Erbgang, S. 5"
@@ -193,20 +196,20 @@
    "question": "Warum kann eine SHOX-Variante vom Vater auf den Sohn übergehen?",
    "options": [
     {
-     "text": "SHOX liegt in der PAR auch auf dem Y",
+     "text": "SHOX liegt auch auf dem Y",
      "correct": true
     },
     {
      "text": "SHOX liegt nur auf dem X"
     },
     {
-     "text": "SHOX ist ein Autosomen-Gen"
+     "text": "SHOX liegt auf Chromosom 21"
     },
     {
      "text": "Der Sohn erbt beide X vom Vater"
     }
    ],
-   "explanation": "Die Ausnahme von der Regel „kein Vater-Sohn-Weg“.",
+   "explanation": "**Genau:** SHOX liegt in der PAR auch auf dem Y.\n\nDie Ausnahme von der Regel „kein Vater-Sohn-Weg“.",
    "source": "X- und Y-chromosomaler Erbgang, S. 6"
   },
   {
@@ -219,7 +222,7 @@
      "correct": true
     },
     {
-     "text": "Achondroplasie"
+     "text": "Silver-Russell-Syndrom"
     },
     {
      "text": "Marfan-Syndrom"
@@ -251,21 +254,21 @@
    "question": "Was zeigt der Pfeil bzw. die dunkle Struktur in diesen Kernen?",
    "options": [
     {
-     "text": "Barr-Körperchen, das inaktive X",
+     "text": "Das inaktive X-Chromosom",
      "correct": true
     },
     {
-     "text": "Nukleolus"
+     "text": "Den Nukleolus mit rRNA-Genen"
     },
     {
-     "text": "Philadelphia-Chromosom"
+     "text": "Das Philadelphia-Chromosom"
     },
     {
-     "text": "Mitochondrien"
+     "text": "Angelagerte Mitochondrien"
     }
    ],
    "image": "images/gen-barr.jpg",
-   "explanation": "Zahl der Barr-Körperchen = Zahl der X-Chromosomen minus 1.",
+   "explanation": "**Genau:** Barr-Körperchen, das inaktive X.\n\nZahl der Barr-Körperchen = Zahl der X-Chromosomen minus 1.",
    "source": "X- und Y-chromosomaler Erbgang, S. 7"
   },
   {
@@ -295,20 +298,21 @@
    "question": "Warum sind Frauen für X-Gene ein Mosaik?",
    "options": [
     {
-     "text": "In jeder frühen Zelle wird zufällig ein X stillgelegt und das bleibt in den Tochterzellen",
+     "text": "In jeder Zelle wird zufällig ein X stillgelegt",
      "correct": true
     },
     {
-     "text": "Sie haben zwei Zygoten"
+     "text": "Sie entstehen aus zwei verschmolzenen Zygoten"
     },
     {
-     "text": "Ihre X-Chromosomen verschmelzen"
+     "text": "Ihre beiden X-Chromosomen tauschen sich laufend aus"
     },
     {
-     "text": "In jeder Zelle geht das väterliche X bei der ersten Teilung verloren"
+     "text": "In jeder Zelle geht das väterliche X verloren"
     }
    ],
-   "source": "X- und Y-chromosomaler Erbgang, S. 7"
+   "source": "X- und Y-chromosomaler Erbgang, S. 7",
+   "explanation": "**Genau:** In jeder frühen Zelle wird zufällig ein X stillgelegt und das bleibt in den Tochterzellen."
   },
   {
    "id": "xy-15",
@@ -341,10 +345,10 @@
      "correct": true
     },
     {
-     "text": "Das X trägt keine Gene"
+     "text": "Das X trägt fast keine Gene"
     },
     {
-     "text": "Das Y gleicht den Verlust aus"
+     "text": "Das Y gleicht jeden Verlust aus"
     },
     {
      "text": "Sie betreffen nur Keimzellen"
@@ -362,13 +366,13 @@
      "correct": true
     },
     {
-     "text": "Fehlende Penetranz"
+     "text": "Unvollständige Penetranz des DMD-Gens"
     },
     {
-     "text": "Imprinting"
+     "text": "Maternales Imprinting"
     },
     {
-     "text": "Heteroplasmie"
+     "text": "Heteroplasmie der Muskelzellen"
     }
    ],
    "source": "X- und Y-chromosomaler Erbgang, S. 7"
@@ -396,6 +400,9 @@
     },
     {
      "text": "Alle Söhne eines betroffenen Vaters sind betroffen"
+    },
+    {
+     "text": "Überträgerinnen haben niemals Symptome"
     }
    ],
    "source": "X- und Y-chromosomaler Erbgang, S. 10"
@@ -443,7 +450,7 @@
    "question": "Nur Männer sind betroffen, verbunden über gesunde Frauen. Was ist am wahrscheinlichsten?",
    "options": [
     {
-     "text": "X-chromosomal-rezessiv",
+     "text": "X-chromosomal",
      "correct": true
     },
     {
@@ -457,7 +464,7 @@
     }
    ],
    "image": "images/gen-ped-x.jpg",
-   "explanation": "Bei AR müssten **mehrere eingeheiratete** Personen zufällig Überträger sein (1/50 × 1/50 = 1 : 2.500). Das ist viel unwahrscheinlicher.",
+   "explanation": "**Genau:** X-chromosomal-rezessiv.\n\nBei AR müssten **mehrere eingeheiratete** Personen zufällig Überträger sein (1/50 × 1/50 = 1 : 2.500). Das ist viel unwahrscheinlicher.",
    "source": "X- und Y-chromosomaler Erbgang, S. 10, 12"
   },
   {
@@ -466,20 +473,21 @@
    "question": "Warum sagt man heute meist nur „X-chromosomal“ statt XR oder XD?",
    "options": [
     {
-     "text": "Frauen können je nach X-Inaktivierung gesund bis betroffen sein",
+     "text": "Frauen können gesund bis betroffen sein",
      "correct": true
     },
     {
      "text": "Auf dem X liegen ausschließlich rezessive Gene"
     },
     {
-     "text": "Männer haben zwei X"
+     "text": "Männer haben zwei Kopien der meisten X-Gene"
     },
     {
-     "text": "Der Erbgang ist unbekannt"
+     "text": "Der Erbgang ist noch nicht geklärt"
     }
    ],
-   "source": "X- und Y-chromosomaler Erbgang, S. 10"
+   "source": "X- und Y-chromosomaler Erbgang, S. 10",
+   "explanation": "**Genau:** Frauen können je nach X-Inaktivierung gesund bis betroffen sein."
   },
   {
    "id": "dmd-steck",
@@ -533,6 +541,12 @@
     {
      "text": "Spontanblutungen in Gelenke",
      "explain": "Hämophilie."
+    },
+    {
+     "text": "Erste Symptome nach dem 40. Lebensjahr"
+    },
+    {
+     "text": "Luxation der Augenlinse"
     }
    ],
    "source": "X- und Y-chromosomaler Erbgang, S. 14"
@@ -543,20 +557,21 @@
    "question": "Was ist das Gowers-Zeichen?",
    "options": [
     {
-     "text": "Das Kind klettert beim Aufstehen mit den Händen an den Beinen hoch",
+     "text": "Aufstehen mit Abstützen an den Beinen",
      "correct": true
     },
     {
-     "text": "Der Daumen überragt bei geschlossener Faust den Handrand"
+     "text": "Der Daumen überragt bei Faustschluss den Handrand"
     },
     {
-     "text": "Die Pupille leuchtet weiß"
+     "text": "Die Pupille leuchtet weiß statt rot"
     },
     {
-     "text": "Die Wade ist verkürzt"
+     "text": "Gehen auf den Zehenspitzen mit steifen Knien"
     }
    ],
-   "source": "X- und Y-chromosomaler Erbgang, S. 14"
+   "source": "X- und Y-chromosomaler Erbgang, S. 14",
+   "explanation": "**Genau:** Das Kind klettert beim Aufstehen mit den Händen an den Beinen hoch."
   },
   {
    "id": "dmd-raster",
@@ -587,10 +602,10 @@
      "text": "Becker, Leseraster erhalten"
     },
     {
-     "text": "Keine, Exon 50 ist unwichtig"
+     "text": "Becker, Leseraster verschoben"
     },
     {
-     "text": "Spinale Muskelatrophie"
+     "text": "Duchenne, Leseraster erhalten"
     }
    ],
    "image": "images/gen-dmd-50.jpg",
@@ -609,10 +624,10 @@
      "text": "Duchenne, Leseraster verschoben"
     },
     {
-     "text": "Hämophilie A"
+     "text": "Becker, Leseraster verschoben"
     },
     {
-     "text": "Keine Folgen für das Protein"
+     "text": "Duchenne, Leseraster erhalten"
     }
    ],
    "image": "images/gen-dmd-4547.jpg",
@@ -668,7 +683,7 @@
      "text": "Regelmäßige Augenkontrollen"
     },
     {
-     "text": "Keine"
+     "text": "Keine besonderen Kontrollen"
     },
     {
      "text": "Jährliche Darmspiegelung"
@@ -722,13 +737,13 @@
      "correct": true
     },
     {
-     "text": "Deletion von Exon 50"
+     "text": "Deletion von Exon 50 in DMD"
     },
     {
-     "text": "CGG-Expansion"
+     "text": "CGG-Expansion in FMR1"
     },
     {
-     "text": "Punktmutation in F9"
+     "text": "Punktmutation im F9-Gen"
     }
    ],
    "source": "X- und Y-chromosomaler Erbgang, S. 16"
@@ -760,20 +775,20 @@
    "question": "Wie wirkt Emicizumab?",
    "options": [
     {
-     "text": "Antikörper verbindet Faktor IXa und X und ersetzt die Brücke von Faktor VIII",
+     "text": "Der Antikörper verbindet Faktor IXa und X",
      "correct": true
     },
     {
-     "text": "Gentherapie bringt ein intaktes F8-Gen in die Leberzellen"
+     "text": "Gentherapie bringt ein intaktes F8-Gen in die Leber"
     },
     {
-     "text": "Hemmt Faktor X"
+     "text": "Der Antikörper hemmt Faktor Xa"
     },
     {
-     "text": "Verstärkt den Abbau von Fibrin"
+     "text": "Das Medikament verstärkt den Abbau von Fibrin"
     }
    ],
-   "explanation": "Darum wirkt es **nur bei Hämophilie A**.",
+   "explanation": "**Genau:** Antikörper verbindet Faktor IXa und X und ersetzt die Brücke von Faktor VIII.\n\nDarum wirkt es **nur bei Hämophilie A**.",
    "source": "X- und Y-chromosomaler Erbgang, S. 16"
   },
   {
@@ -810,13 +825,13 @@
      "correct": true
     },
     {
-     "text": "Das Protein wird zu lang"
+     "text": "Ein frühes Stoppcodon beendet die Translation"
     },
     {
-     "text": "Das Gen ist deletiert"
+     "text": "Das Gen ist vollständig deletiert"
     },
     {
-     "text": "Es entsteht ein Polyglutamin-Abschnitt",
+     "text": "Ein Polyglutamin-Abschnitt lässt es verklumpen",
      "explain": "Huntington."
     }
    ],
@@ -877,10 +892,10 @@
      "correct": true
     },
     {
-     "text": "Wadenpseudohypertrophie"
+     "text": "Pseudohypertrophie der Waden"
     },
     {
-     "text": "Rachitis"
+     "text": "Rachitis mit O-Beinen"
     }
    ],
    "source": "X- und Y-chromosomaler Erbgang, S. 17"
@@ -973,20 +988,20 @@
    "question": "Warum sind fast nur Mädchen vom Rett-Syndrom betroffen?",
    "options": [
     {
-     "text": "Jungen ohne zweites X sind meist so schwer betroffen, dass sie nicht überleben",
+     "text": "Betroffene Jungen überleben meist nicht",
      "correct": true
     },
     {
-     "text": "Das Gen liegt auf dem Y"
+     "text": "Das Gen liegt auf dem Y-Chromosom"
     },
     {
-     "text": "Das Gen liegt auf dem X und Jungen haben dort zwei gesunde Kopien"
+     "text": "Jungen haben zwei gesunde Kopien des Gens"
     },
     {
-     "text": "Mädchen haben kein MECP2"
+     "text": "Mädchen haben kein MECP2-Gen"
     }
    ],
-   "explanation": "Über 99 % entstehen neu. Häufigkeit ca. 1 : 10.000. Die Begründung ist zum Verständnis ergänzt.",
+   "explanation": "**Genau:** Jungen ohne zweites X sind meist so schwer betroffen, dass sie nicht überleben.\n\nÜber 99 % entstehen neu. Häufigkeit ca. 1 : 10.000. Die Begründung ist zum Verständnis ergänzt.",
    "source": "X- und Y-chromosomaler Erbgang, S. 18 (ergänzt)"
   },
   {
@@ -1021,10 +1036,10 @@
      "correct": true
     },
     {
-     "text": "Rett-Syndrom"
+     "text": "X-chromosomale Hypophosphatämie"
     },
     {
-     "text": "Duchenne"
+     "text": "Duchenne-Muskeldystrophie"
     },
     {
      "text": "Hämophilie A"
@@ -1054,20 +1069,21 @@
    "question": "Wie entsteht ein 46,XX-Mann?",
    "options": [
     {
-     "text": "SRY gelangt durch fehlerhaftes Crossing-over beim Vater auf das X",
+     "text": "SRY gelangt beim Vater auf das X",
      "correct": true
     },
     {
-     "text": "Das Y-Chromosom geht in der Eizelle der Mutter verloren"
+     "text": "Das Y geht in der Eizelle der Mutter verloren"
     },
     {
      "text": "Zwei Spermien befruchten eine Eizelle"
     },
     {
-     "text": "X-Inaktivierung beider X"
+     "text": "Beide X-Chromosomen werden inaktiviert"
     }
    ],
-   "source": "X- und Y-chromosomaler Erbgang, S. 20"
+   "source": "X- und Y-chromosomaler Erbgang, S. 20",
+   "explanation": "**Genau:** SRY gelangt durch fehlerhaftes Crossing-over beim Vater auf das X."
   },
   {
    "id": "y-azf",
@@ -1079,7 +1095,7 @@
      "correct": true
     },
     {
-     "text": "Kleinwuchs"
+     "text": "Kleinwuchs mit Madelung-Deformität"
     },
     {
      "text": "Weiblichen Phänotyp"
@@ -1104,10 +1120,10 @@
      "text": "Alle Töchter erben die Deletion, kein Sohn"
     },
     {
-     "text": "50 % der Söhne erben sie"
+     "text": "Die Hälfte der Söhne erbt sie, keine Tochter"
     },
     {
-     "text": "Kein Kind erbt sie"
+     "text": "Kein Kind erbt sie, denn sie ist somatisch"
     }
    ],
    "source": "X- und Y-chromosomaler Erbgang, S. 20"

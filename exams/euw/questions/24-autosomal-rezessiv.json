@@ -32,13 +32,13 @@
      "correct": true
     },
     {
-     "text": "Das defekte Allel wird repariert"
+     "text": "Das defekte Allel wird in der Zelle repariert"
     },
     {
      "text": "Das gesunde Allel arbeitet doppelt so schnell"
     },
     {
-     "text": "Das defekte Allel wird nicht vererbt"
+     "text": "Das defekte Allel wird stets methyliert"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 4"
@@ -57,10 +57,10 @@
      "explain": "Eher dominant."
     },
     {
-     "text": "Wachstumsfaktor-Rezeptoren mit Funktionsgewinn"
+     "text": "Rezeptoren mit Funktionsgewinn"
     },
     {
-     "text": "Histone"
+     "text": "Histone und Protamine"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 4"
@@ -132,6 +132,12 @@
     },
     {
      "text": "Betroffene in jeder Generation"
+    },
+    {
+     "text": "Weitergabe nur über die Mutter"
+    },
+    {
+     "text": "Fast nur Männer betroffen"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 6"
@@ -166,20 +172,21 @@
    "question": "Warum erhöht Blutsverwandtschaft das Risiko rezessiver Krankheiten?",
    "options": [
     {
-     "text": "Beide können dasselbe seltene Allel von einem gemeinsamen Vorfahren geerbt haben",
+     "text": "Beide können dasselbe seltene Allel geerbt haben",
      "correct": true
     },
     {
-     "text": "Blutsverwandte haben in ihren Keimzellen deutlich mehr Neumutationen"
+     "text": "Blutsverwandte haben deutlich mehr Neumutationen"
     },
     {
-     "text": "Dominante Allele werden rezessiv"
+     "text": "Dominante Allele werden bei Verwandten rezessiv"
     },
     {
-     "text": "Die Meiose verläuft fehlerhaft"
+     "text": "Die Meiose verläuft häufiger fehlerhaft"
     }
    ],
-   "source": "Autosomal-rezessiver Erbgang, S. 7"
+   "source": "Autosomal-rezessiver Erbgang, S. 7",
+   "explanation": "**Genau:** Beide können dasselbe seltene Allel von einem gemeinsamen Vorfahren geerbt haben."
   },
   {
    "id": "ar-heterog",
@@ -207,11 +214,11 @@
    "question": "Zwei gehörlose Eltern mit rezessiver Schwerhörigkeit haben nur hörende Kinder. Warum?",
    "options": [
     {
-     "text": "Verschiedene Gene sind betroffen (Lokusheterogenität)",
+     "text": "Verschiedene Gene sind betroffen",
      "correct": true
     },
     {
-     "text": "Die Kinder haben eine Neumutation"
+     "text": "Alle Kinder haben eine Neumutation"
     },
     {
      "text": "Beide haben dieselbe homozygote Variante"
@@ -220,7 +227,7 @@
      "text": "Schwerhörigkeit ist nicht erblich"
     }
    ],
-   "explanation": "Die Kinder sind für **beide** Gene nur heterozygot: AaBb.",
+   "explanation": "**Genau:** Verschiedene Gene sind betroffen (Lokusheterogenität).\n\nDie Kinder sind für **beide** Gene nur heterozygot: AaBb.",
    "source": "Autosomal-rezessiver Erbgang, S. 8"
   },
   {
@@ -267,6 +274,12 @@
     },
     {
      "text": "Reduzierte Penetranz beim Kind"
+    },
+    {
+     "text": "Kodominanz der beiden Allele"
+    },
+    {
+     "text": "Heteroplasmie"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 9"
@@ -277,11 +290,11 @@
    "question": "Warum kann eine uniparentale Isodisomie eine rezessive Krankheit auslösen?",
    "options": [
     {
-     "text": "Beide Kopien stammen vom selben Chromosom des Träger-Elternteils",
+     "text": "Beide Kopien stammen vom selben Chromosom",
      "correct": true
     },
     {
-     "text": "Ein Chromosom fehlt ganz"
+     "text": "Ein Chromosom des Paares fehlt vollständig"
     },
     {
      "text": "Das Gen liegt in drei Kopien vor und wird überaktiv"
@@ -290,7 +303,8 @@
      "text": "Das Gen wird vom Y-Chromosom abgelesen"
     }
    ],
-   "source": "Autosomal-rezessiver Erbgang, S. 9"
+   "source": "Autosomal-rezessiver Erbgang, S. 9",
+   "explanation": "**Genau:** Beide Kopien stammen vom selben Chromosom des Träger-Elternteils."
   },
   {
    "id": "hw-aussage",
@@ -298,11 +312,11 @@
    "question": "Was besagt das Hardy-Weinberg-Gleichgewicht?",
    "options": [
     {
-     "text": "Allel- und Genotyphäufigkeiten bleiben in einer idealen Bevölkerung gleich",
+     "text": "Allelhäufigkeiten bleiben gleich",
      "correct": true
     },
     {
-     "text": "Dominante Allele werden in jeder Generation etwas häufiger"
+     "text": "Dominante Allele werden häufiger"
     },
     {
      "text": "Rezessive Allele verschwinden"
@@ -311,7 +325,8 @@
      "text": "Alle Genotypen sind gleich häufig"
     }
    ],
-   "source": "Autosomal-rezessiver Erbgang, S. 11"
+   "source": "Autosomal-rezessiver Erbgang, S. 11",
+   "explanation": "**Genau:** Allel- und Genotyphäufigkeiten bleiben in einer idealen Bevölkerung gleich."
   },
   {
    "id": "hw-vor",
@@ -340,6 +355,12 @@
     },
     {
      "text": "Kleine, isolierte Population"
+    },
+    {
+     "text": "Partnerwahl nach Phänotyp"
+    },
+    {
+     "text": "Vorteil für Heterozygote"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 11"
@@ -374,13 +395,13 @@
      "correct": true
     },
     {
-     "text": "Weil jeder Mensch zwei Zellen hat"
+     "text": "Das Allel q ist doppelt so häufig wie p"
     },
     {
-     "text": "Weil p und q gleich groß sind"
+     "text": "p und q sind im Gleichgewicht gleich groß"
     },
     {
-     "text": "Weil Träger doppelt erkranken"
+     "text": "Überträger haben doppelt so viele Kinder"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 12"
@@ -556,6 +577,12 @@
     },
     {
      "text": "Linse des Auges"
+    },
+    {
+     "text": "Milz"
+    },
+    {
+     "text": "Schilddrüse"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 15"
@@ -617,10 +644,10 @@
      "text": "Frameshift durch eine einzelne Base"
     },
     {
-     "text": "Nonsense-Mutation"
+     "text": "Nonsense-Mutation mit frühem Stopp"
     },
     {
-     "text": "Repeat-Expansion"
+     "text": "Expansion eines Tripletts"
     }
    ],
    "explanation": "Phenylalanin 508 fehlt. Das Protein **faltet falsch** und erreicht die Zellmembran kaum.",
@@ -687,6 +714,12 @@
     {
      "text": "Phenylalaninarme Diät",
      "explain": "PKU."
+    },
+    {
+     "text": "Faktor-VIII-Ersatz"
+    },
+    {
+     "text": "Kupferbinder"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 16"
@@ -720,14 +753,14 @@
    "question": "Warum haben unbehandelte PKU-Betroffene oft helle Haut und Haare?",
    "options": [
     {
-     "text": "Wenig Tyrosin, daher wenig Melanin",
+     "text": "Es fehlt Tyrosin für die Melaninbildung",
      "correct": true
     },
     {
-     "text": "Zu viel Melanin wird abgebaut"
+     "text": "Melanin wird in der Haut zu schnell abgebaut"
     },
     {
-     "text": "Das Tyrosinase-Gen ist defekt"
+     "text": "Das Tyrosinase-Gen ist zusätzlich defekt"
     },
     {
      "text": "Die Haut ist schlecht durchblutet"
@@ -762,6 +795,12 @@
     },
     {
      "text": "Aortenaneurysma"
+    },
+    {
+     "text": "Luxation der Augenlinse"
+    },
+    {
+     "text": "Zystennieren"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 17"
@@ -824,7 +863,7 @@
      "text": "Keine Diät in der Schwangerschaft"
     },
     {
-     "text": "Eine Schwangerschaft ist unmöglich"
+     "text": "Tyrosinarme Diät ab der Konzeption"
     }
    ],
    "explanation": "**Maternale PKU:** Hohes Phenylalanin der Mutter schädigt das Kind, auch wenn dieses selbst gesund ist.",
@@ -836,20 +875,21 @@
    "question": "Wie wird PKU entdeckt?",
    "options": [
     {
-     "text": "Fersenblut auf der Trockenblutkarte im Neugeborenen-Screening",
+     "text": "Fersenblut im Neugeborenen-Screening",
      "correct": true
     },
     {
-     "text": "Ultraschall in der 12. Woche"
+     "text": "Ultraschall in der 12. Schwangerschaftswoche"
     },
     {
-     "text": "Schweißtest an der Haut des Unterarms in der ersten Lebenswoche"
+     "text": "Schweißtest in der ersten Lebenswoche"
     },
     {
-     "text": "Karyogramm"
+     "text": "Karyogramm aus Nabelschnurblut"
     }
    ],
-   "source": "Autosomal-rezessiver Erbgang, S. 17"
+   "source": "Autosomal-rezessiver Erbgang, S. 17",
+   "explanation": "**Genau:** Fersenblut auf der Trockenblutkarte im Neugeborenen-Screening."
   },
   {
    "id": "alb-typen",
@@ -877,7 +917,7 @@
    "question": "Welches Gen ist bei okulokutanem Albinismus typisch betroffen?",
    "options": [
     {
-     "text": "TYR (Tyrosinase)",
+     "text": "TYR",
      "correct": true
     },
     {
@@ -890,7 +930,7 @@
      "text": "FBN1"
     }
    ],
-   "explanation": "8 Formen mit verschiedenen Genen (TYR, OCA2, TYRP1, SLC45A2 …) = **Lokusheterogenität**.",
+   "explanation": "**Genau:** TYR (Tyrosinase).\n\n8 Formen mit verschiedenen Genen (TYR, OCA2, TYRP1, SLC45A2 …) = **Lokusheterogenität**.",
    "source": "Autosomal-rezessiver Erbgang, S. 18"
   },
   {
@@ -984,20 +1024,20 @@
    "question": "Warum liefert SMN2 nur wenig funktionelles Protein?",
    "options": [
     {
-     "text": "Ein C→T in Exon 7 stört das Spleißen, Exon 7 fehlt meist",
+     "text": "Durch gestörtes Spleißen fehlt meist Exon 7",
      "correct": true
     },
     {
-     "text": "SMN2 hat ein Stoppcodon am Anfang"
+     "text": "Ein Stoppcodon am Anfang bricht die Translation ab"
     },
     {
-     "text": "SMN2 ist methyliert und wird deshalb gar nicht abgelesen"
+     "text": "Der Promotor ist methyliert, es entsteht keine mRNA"
     },
     {
-     "text": "SMN2 liegt auf dem Y-Chromosom"
+     "text": "Das Gen liegt auf dem inaktiven X"
     }
    ],
-   "explanation": "Ca. **90 %** ohne Exon 7 (instabil), ca. **10 %** funktionell.",
+   "explanation": "**Genau:** Ein C→T in Exon 7 stört das Spleißen, Exon 7 fehlt meist.\n\nCa. **90 %** ohne Exon 7 (instabil), ca. **10 %** funktionell.",
    "source": "Autosomal-rezessiver Erbgang, S. 20"
   },
   {
@@ -1042,7 +1082,7 @@
    "question": "Was erfasst das SMA-Neugeborenen-Screening in Österreich (seit 2021)?",
    "options": [
     {
-     "text": "Homozygote SMN1-Deletion per PCR",
+     "text": "Die homozygote SMN1-Deletion",
      "correct": true
     },
     {
@@ -1052,7 +1092,7 @@
      "text": "Die Zahl der Motoneurone"
     },
     {
-     "text": "Den CK-Wert"
+     "text": "Die Kreatinkinase im Blut"
     }
    ],
    "source": "Autosomal-rezessiver Erbgang, S. 19"
@@ -1079,20 +1119,20 @@
    "question": "Warum ist die frühe Diagnose bei SMA so wichtig?",
    "options": [
     {
-     "text": "Vor Symptombeginn behandelte Kinder erreichen oft normale Meilensteine",
+     "text": "Früh behandelte Kinder entwickeln sich oft normal",
      "correct": true
     },
     {
-     "text": "Später wirkt nur noch die Diät"
+     "text": "Später ist die Deletion im Blut nicht mehr nachweisbar"
     },
     {
-     "text": "Die Krankheit ist ansteckend"
+     "text": "Nach dem 1. Lebensmonat geht das SMN2-Gen verloren"
     },
     {
-     "text": "Nach Symptombeginn ist die Gentherapie grundsätzlich verboten"
+     "text": "Nach Symptombeginn wirkt keine Therapie mehr"
     }
    ],
-   "explanation": "Untergegangene **Motoneurone** kommen nicht zurück.",
+   "explanation": "**Genau:** Vor Symptombeginn behandelte Kinder erreichen oft normale Meilensteine.\n\nUntergegangene **Motoneurone** kommen nicht zurück.",
    "source": "Autosomal-rezessiver Erbgang, S. 19–20"
   },
   {
@@ -1101,20 +1141,21 @@
    "question": "Was ist Pseudodominanz?",
    "options": [
     {
-     "text": "Eine AR-Krankheit tritt in aufeinanderfolgenden Generationen auf",
+     "text": "Eine AR-Krankheit tritt in mehreren Generationen auf",
      "correct": true
     },
     {
-     "text": "Eine AD-Krankheit überspringt eine Generation"
+     "text": "Eine AD-Krankheit überspringt eine ganze Generation"
     },
     {
-     "text": "Homozygote sind schwerer krank"
+     "text": "Homozygote sind schwerer krank als Heterozygote"
     },
     {
-     "text": "Beide Allele sind sichtbar"
+     "text": "Beide Allele sind gleichzeitig sichtbar"
     }
    ],
-   "source": "Autosomal-rezessiver Erbgang, S. 21"
+   "source": "Autosomal-rezessiver Erbgang, S. 21",
+   "explanation": "**Genau:** Eine AR-Krankheit tritt in aufeinanderfolgenden Generationen auf."
   },
   {
    "id": "pse-risiko",
@@ -1143,7 +1184,7 @@
    "question": "Was begünstigt Pseudodominanz?",
    "options": [
     {
-     "text": "Blutsverwandtschaft und Gründereffekt",
+     "text": "Blutsverwandtschaft",
      "correct": true
     },
     {
@@ -1156,7 +1197,7 @@
      "text": "Große, gemischte Population"
     }
    ],
-   "explanation": "**Gründereffekt:** hohe Allelfrequenz, weil eine Population von wenigen Vorfahren abstammt.",
+   "explanation": "**Genau:** Blutsverwandtschaft und Gründereffekt.\n\n**Gründereffekt:** hohe Allelfrequenz, weil eine Population von wenigen Vorfahren abstammt.",
    "source": "Autosomal-rezessiver Erbgang, S. 21–22"
   }
  ]

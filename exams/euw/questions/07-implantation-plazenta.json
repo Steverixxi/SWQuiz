@@ -122,7 +122,7 @@
      "text": "Mehrschichtiges Epithel mit Basalmembran"
     },
     {
-     "text": "Gewebe aus abgestorbenen Zellen"
+     "text": "Einschichtiger Verband polarisierter Zellen"
     }
    ],
    "explanation": "Der Synzytiotrophoblast teilt sich selbst nicht. Er wächst, weil laufend Zellen des Zytotrophoblasten mit ihm **verschmelzen**.",
@@ -152,6 +152,12 @@
     {
      "text": "FSH und LH",
      "explain": "Diese stammen aus der Hypophyse."
+    },
+    {
+     "text": "Surfactant"
+    },
+    {
+     "text": "Alpha-Fetoprotein"
     }
    ],
    "explanation": "Enzyme lösen das Gewebe auf, **Fas-Ligand** und **TNF** lösen Apoptose der mütterlichen Zellen aus.",
@@ -185,7 +191,7 @@
    "question": "Wie hilft hCG, die Schwangerschaft zu erhalten?",
    "options": [
     {
-     "text": "Es fördert die Bildung von Östrogen und Progesteron",
+     "text": "Es fördert Östrogen und Progesteron",
      "correct": true
     },
     {
@@ -198,7 +204,8 @@
      "text": "Es löst die Zona pellucida auf"
     }
    ],
-   "source": "Skript Embryologie, S. 80"
+   "source": "Skript Embryologie, S. 80",
+   "explanation": "**Genau:** Es fördert die Bildung von Östrogen und Progesteron."
   },
   {
    "id": "imp-t6-bild-1",
@@ -544,14 +551,14 @@
      "correct": true
     },
     {
-     "text": "In der ventralen Wand der Zervix"
+     "text": "In der ventralen Wand der Zervix uteri"
     },
     {
      "text": "In der Ampulle des Eileiters",
      "explain": "Das ist der häufigste ektope Ort."
     },
     {
-     "text": "Am inneren Muttermund"
+     "text": "In der Nähe des inneren Muttermunds"
     }
    ],
    "source": "Skript Embryologie, S. 61"
@@ -566,13 +573,13 @@
      "correct": true
     },
     {
-     "text": "Spontane Wanderung in den Uterus in der 12. Woche"
+     "text": "Ruptur des Eileiters erst im letzten Trimenon"
     },
     {
-     "text": "Verwachsung mit der Harnblase"
+     "text": "Verwachsung der Plazenta mit der Harnblase"
     },
     {
-     "text": "Bildung eines Siamesischen Zwillings"
+     "text": "Wanderung des Keims in den Uterus in der 12. Woche"
     }
    ],
    "explanation": "Der Eileiter muss laut Skript als Ganzes entfernt werden.",
@@ -591,10 +598,10 @@
      "text": "Meist normale Schwangerschaft bis zum Termin"
     },
     {
-     "text": "Immer Ruptur in der 4. Woche"
+     "text": "Immer Ruptur in der 4. Woche, danach Schock"
     },
     {
-     "text": "Verschmelzung mit dem Eileiter"
+     "text": "Verschmelzung der Plazenta mit dem Eileiter"
     }
    ],
    "explanation": "Die Blutungen lassen sich dann laut Skript nur durch **Hysterektomie** stillen.",
@@ -768,7 +775,7 @@
    "question": "Wie entsteht der Hypoblast?",
    "options": [
     {
-     "text": "Durch Abspaltung (Delamination) vom Embryoblasten",
+     "text": "Durch Delamination vom Embryoblasten",
      "correct": true
     },
     {
@@ -776,13 +783,13 @@
      "explain": "So entstehen Mesoderm und Endoderm."
     },
     {
-     "text": "Aus dem Zytotrophoblasten"
+     "text": "Durch Teilung des Zytotrophoblasten"
     },
     {
-     "text": "Aus der Dezidua"
+     "text": "Durch Umwandlung von Deziduazellen"
     }
    ],
-   "explanation": "Er entsteht an der Seite, die der **Blastozystenhöhle** zugewandt ist. Zwischen Epi- und Hypoblast bildet sich eine **Basalmembran**.",
+   "explanation": "**Genau:** Durch Abspaltung (Delamination) vom Embryoblasten.\n\nEr entsteht an der Seite, die der **Blastozystenhöhle** zugewandt ist. Zwischen Epi- und Hypoblast bildet sich eine **Basalmembran**.",
    "source": "Skript Embryologie, S. 62"
   },
   {
@@ -854,14 +861,14 @@
      "correct": true
     },
     {
-     "text": "Durch den Primitivstreifen",
+     "text": "Durch die Bildung des Primitivstreifens",
      "explain": "Dieser legt kranial-kaudal fest."
     },
     {
-     "text": "Durch die Einnistungsstelle im Uterus"
+     "text": "Durch die Lage der Einnistungsstelle im Uterus"
     },
     {
-     "text": "Durch die Schwerkraft"
+     "text": "Durch das Schlüpfen aus der Zona pellucida"
     }
    ],
    "explanation": "Der Epiblast erhält eine apikobasale Ausrichtung. Sie entspricht der späteren **dorsoventralen Körperachse**.",
@@ -893,7 +900,7 @@
    "question": "Woraus besteht die deziduale Reaktion?",
    "options": [
     {
-     "text": "Apoptose der Deziduazellen und Tight Junctions im Bindegewebe",
+     "text": "Apoptose der Deziduazellen und Tight Junctions",
      "correct": true
     },
     {
@@ -903,10 +910,11 @@
      "text": "Bildung von Antikörpern gegen den Trophoblasten"
     },
     {
-     "text": "Vermehrung der Uterusmuskulatur"
+     "text": "Vermehrung der glatten Uterusmuskulatur"
     }
    ],
-   "source": "Skript Embryologie, S. 67"
+   "source": "Skript Embryologie, S. 67",
+   "explanation": "**Genau:** Apoptose der Deziduazellen und Tight Junctions im Bindegewebe."
   },
   {
    "id": "dez-speicher",
@@ -936,20 +944,20 @@
    "question": "Wozu bilden weitere Bindegewebsschichten Tight Junctions?",
    "options": [
     {
-     "text": "Sie grenzen die Implantationsstelle ab und schaffen einen immunologisch geschützten Raum",
+     "text": "Sie schaffen einen immunologisch geschützten Raum",
      "correct": true
     },
     {
-     "text": "Sie verankern die Zotten in der Muskulatur und halten die Plazenta fest"
+     "text": "Sie halten die Zotten in der Muskulatur fest"
     },
     {
      "text": "Sie verhindern die Bildung von Lakunen"
     },
     {
-     "text": "Sie leiten Nervensignale weiter"
+     "text": "Sie leiten Signale an den Trophoblasten weiter"
     }
    ],
-   "explanation": "Der Keim ist genetisch zur Hälfte fremd. Der **immunologisch privilegierte Raum** schützt ihn vor der Abwehr der Mutter.",
+   "explanation": "**Genau:** Sie grenzen die Implantationsstelle ab und schaffen einen immunologisch geschützten Raum.\n\nDer Keim ist genetisch zur Hälfte fremd. Der **immunologisch privilegierte Raum** schützt ihn vor der Abwehr der Mutter.",
    "source": "Skript Embryologie, S. 67"
   },
   {
@@ -1058,7 +1066,7 @@
    "question": "Womit wird der Keim vor Anschluss an das mütterliche Blut ernährt?",
    "options": [
     {
-     "text": "Mit Sekret der Uterusdrüsen und Nährstoffen der Deziduazellen",
+     "text": "Mit Drüsensekret und Stoffen der Deziduazellen",
      "correct": true
     },
     {
@@ -1066,13 +1074,14 @@
      "explain": "Beim Menschen enthält er keinen Dotter."
     },
     {
-     "text": "Mit Fruchtwasser"
+     "text": "Mit Fruchtwasser aus der Amnionhöhle"
     },
     {
      "text": "Mit fetalem Blut aus der Plazenta"
     }
    ],
-   "source": "Skript Embryologie, S. 67–68, 78"
+   "source": "Skript Embryologie, S. 67–68, 78",
+   "explanation": "**Genau:** Mit Sekret der Uterusdrüsen und Nährstoffen der Deziduazellen."
   },
   {
    "id": "imp-tag10",
@@ -1102,22 +1111,23 @@
    "question": "Wo entsteht die Amnionhöhle?",
    "options": [
     {
-     "text": "Als Spalt zwischen Embryoblast und polarem Trophoblast",
+     "text": "Zwischen Embryoblast und polarem Trophoblast",
      "correct": true
     },
     {
-     "text": "Zwischen Hypoblast und Zytotrophoblast"
+     "text": "Zwischen Hypoblast und muralem Zytotrophoblast"
     },
     {
-     "text": "Im extraembryonalen Mesoderm",
+     "text": "Mitten im extraembryonalen Mesoderm",
      "explain": "Dort entsteht die Chorionhöhle."
     },
     {
-     "text": "Im Synzytiotrophoblasten",
+     "text": "In den Lakunen des Synzytiotrophoblasten",
      "explain": "Dort entstehen die Lakunen."
     }
    ],
-   "source": "Skript Embryologie, S. 69"
+   "source": "Skript Embryologie, S. 69",
+   "explanation": "**Genau:** Als Spalt zwischen Embryoblast und polarem Trophoblast."
   },
   {
    "id": "amn-blasten",
@@ -1147,20 +1157,20 @@
    "question": "Was ist die Heuser-Membran?",
    "options": [
     {
-     "text": "Epithel vom Rand des Hypoblasten, das die Blastozystenhöhle auskleidet",
+     "text": "Zellschicht, die die Blastozystenhöhle auskleidet",
      "correct": true
     },
     {
-     "text": "Die Grenze zwischen Zyto- und Synzytiotrophoblast"
+     "text": "Grenze zwischen Zyto- und Synzytiotrophoblast"
     },
     {
-     "text": "Die innere Schicht des Amnions"
+     "text": "Innere Zellschicht der Amnionhöhle"
     },
     {
-     "text": "Die Verbindung von Amnion und Chorion"
+     "text": "Verbindung von Amnion und Chorion"
     }
    ],
-   "explanation": "Sie kleidet den neu entstandenen **primären Dottersack** aus (Dottersackepithel).",
+   "explanation": "**Genau:** Epithel vom Rand des Hypoblasten, das die Blastozystenhöhle auskleidet.\n\nSie kleidet den neu entstandenen **primären Dottersack** aus (Dottersackepithel).",
    "source": "Skript Embryologie, S. 70"
   },
   {
@@ -1185,7 +1195,7 @@
    "question": "Wo liegt die Chorionhöhle?",
    "options": [
     {
-     "text": "Zwischen Chorion und viszeralem extraembryonalem Mesoderm",
+     "text": "Zwischen Chorion und Dottersack mit Amnion",
      "correct": true
     },
     {
@@ -1198,7 +1208,7 @@
      "text": "Zwischen Synzytio- und Zytotrophoblast"
     }
    ],
-   "explanation": "Gleichbedeutend: **extraembryonales Zölom**. Die Höhle entsteht aus zusammenfließenden Lücken im extraembryonalen Mesoderm.",
+   "explanation": "**Genau:** Zwischen Chorion und viszeralem extraembryonalem Mesoderm.\n\nGleichbedeutend: **extraembryonales Zölom**. Die Höhle entsteht aus zusammenfließenden Lücken im extraembryonalen Mesoderm.",
    "source": "Skript Embryologie, S. 72"
   },
   {
@@ -1234,20 +1244,21 @@
    "question": "Wozu bildet das Chorion Zotten?",
    "options": [
     {
-     "text": "Für den Gasaustausch zwischen fetalem und mütterlichem Blut",
+     "text": "Für den Gasaustausch mit dem mütterlichen Blut",
      "correct": true
     },
     {
-     "text": "Zur Bildung von Urkeimzellen"
+     "text": "Für die Bildung der ersten Urkeimzellen"
     },
     {
-     "text": "Zur Produktion von Fruchtwasser"
+     "text": "Für die Produktion von Fruchtwasser"
     },
     {
-     "text": "Zur Verankerung des Dottersacks in der Uteruswand"
+     "text": "Für die Verankerung des Dottersacks in der Uteruswand"
     }
    ],
-   "source": "Skript Embryologie, S. 72"
+   "source": "Skript Embryologie, S. 72",
+   "explanation": "**Genau:** Für den Gasaustausch zwischen fetalem und mütterlichem Blut."
   },
   {
    "id": "cho-bild-1",
@@ -1676,20 +1687,20 @@
    "question": "Wie entsteht der sekundäre Dottersack?",
    "options": [
     {
-     "text": "Der primäre Dottersack schnürt sich ein, der verbleibende Teil ist der sekundäre",
+     "text": "Der primäre Dottersack schnürt sich ein",
      "correct": true
     },
     {
-     "text": "Das Amnion stülpt sich nach ventral aus und schnürt sich ab"
+     "text": "Das Amnion schnürt sich nach ventral ab"
     },
     {
-     "text": "Zwei Lakunen des Synzytiotrophoblasten verschmelzen miteinander"
+     "text": "Zwei Lakunen verschmelzen miteinander"
     },
     {
-     "text": "Aus dem Synzytiotrophoblasten"
+     "text": "Der Synzytiotrophoblast bildet einen neuen Hohlraum"
     }
    ],
-   "explanation": "Der abgeschnürte Rest verkümmert oder bildet eine **Exozölomzyste**. Zeitpunkt: **Tag 13**.",
+   "explanation": "**Genau:** Der primäre Dottersack schnürt sich ein, der verbleibende Teil ist der sekundäre.\n\nDer abgeschnürte Rest verkümmert oder bildet eine **Exozölomzyste**. Zeitpunkt: **Tag 13**.",
    "source": "Skript Embryologie, S. 78"
   },
   {
@@ -1890,20 +1901,21 @@
    "question": "Woraus besteht die Wand der Tertiärzotte?",
    "options": [
     {
-     "text": "Synzytiotrophoblast und vereinzelte Zytotrophoblastzellen",
+     "text": "Synzytiotrophoblast, vereinzelt Zytotrophoblast",
      "correct": true
     },
     {
      "text": "Durchgehend mehrschichtiger Zytotrophoblast"
     },
     {
-     "text": "Deziduazellen"
+     "text": "Deziduazellen, innen mütterliches Endothel"
     },
     {
-     "text": "Amnionepithel"
+     "text": "Amnionepithel und Dottersackepithel"
     }
    ],
-   "source": "Skript Embryologie, S. 82"
+   "source": "Skript Embryologie, S. 82",
+   "explanation": "**Genau:** Synzytiotrophoblast und vereinzelte Zytotrophoblastzellen."
   },
   {
    "id": "zot-aeste",
@@ -2684,20 +2696,21 @@
    "question": "Aus welchen beiden Geweben besteht die Plazenta?",
    "options": [
     {
-     "text": "Chorion (Kind) und Decidua basalis (Mutter)",
+     "text": "Chorion und Decidua basalis",
      "correct": true
     },
     {
-     "text": "Amnion (Kind) und Myometrium (Mutter)"
+     "text": "Amnion und Myometrium"
     },
     {
-     "text": "Dottersack (Kind) und Zervix (Mutter)"
+     "text": "Dottersack und Decidua capsularis"
     },
     {
-     "text": "Hypoblast (Kind) und Eileiter (Mutter)"
+     "text": "Hypoblast und Eileiter"
     }
    ],
-   "source": "Skript Embryologie, S. 52, 82–85"
+   "source": "Skript Embryologie, S. 52, 82–85",
+   "explanation": "**Genau:** Chorion (Kind) und Decidua basalis (Mutter)."
   }
  ]
 }

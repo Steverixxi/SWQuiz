@@ -8,20 +8,21 @@
    "question": "Warum bleibt die Zytogenetik trotz moderner Sequenzierung wichtig?",
    "options": [
     {
-     "text": "Sie erlaubt die genetische Analyse einzelner Zellen",
+     "text": "Sie kann einzelne Zellen beurteilen",
      "correct": true
     },
     {
      "text": "Sie findet Punktmutationen am besten"
     },
     {
-     "text": "Sie braucht keine Zellen"
+     "text": "Sie kommt ohne Zellen aus"
     },
     {
      "text": "Sie ist die einzige Methode für RNA"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 3"
+   "source": "Grundlagen der Zytogenetik, S. 3",
+   "explanation": "**Genau:** Sie erlaubt die genetische Analyse einzelner Zellen."
   },
   {
    "id": "zy-gezielt",
@@ -99,10 +100,10 @@
      "text": "Mit den gereinigten Proteinen virulenter Stämme"
     },
     {
-     "text": "Mit den Polysacchariden"
+     "text": "Mit den Polysacchariden der Kapsel"
     },
     {
-     "text": "Mit den Lipiden"
+     "text": "Mit den Lipiden der Zellmembran"
     }
    ],
    "image": "images/zyt-avery.jpg",
@@ -114,15 +115,15 @@
    "question": "Wozu dient Phytohämagglutinin (PHA)?",
    "options": [
     {
-     "text": "Es regt Lymphozyten des Bluts zur Mitose an",
+     "text": "Es regt Lymphozyten zur Mitose an",
      "correct": true
     },
     {
-     "text": "Es stoppt die Mitose der Lymphozyten in der Metaphase",
+     "text": "Es stoppt die Mitose in der Metaphase",
      "explain": "Colchicin."
     },
     {
-     "text": "Es färbt Banden",
+     "text": "Es färbt AT-reiche Banden an",
      "explain": "Giemsa."
     },
     {
@@ -130,7 +131,7 @@
      "explain": "Hypotone KCl-Lösung."
     }
    ],
-   "explanation": "PHA ist ein Protein aus **Bohnen**, das an Zelloberflächen bindet. Blutlymphozyten teilen sich sonst nicht.",
+   "explanation": "**Genau:** Es regt Lymphozyten des Bluts zur Mitose an.\n\nPHA ist ein Protein aus **Bohnen**, das an Zelloberflächen bindet. Blutlymphozyten teilen sich sonst nicht.",
    "source": "Grundlagen der Zytogenetik, S. 9, 29"
   },
   {
@@ -139,20 +140,20 @@
    "question": "Warum war die Bandierung ein Meilenstein?",
    "options": [
     {
-     "text": "Erst damit lassen sich strukturelle Aberrationen gut untersuchen",
+     "text": "Strukturelle Aberrationen wurden gut erkennbar",
      "correct": true
     },
     {
-     "text": "Erst damit wurden Chromosomen im Mikroskop überhaupt sichtbar"
+     "text": "Chromosomen wurden erstmals überhaupt sichtbar"
     },
     {
-     "text": "Sie zeigte die DNA-Sequenz"
+     "text": "Die DNA-Sequenz wurde direkt ablesbar"
     },
     {
-     "text": "Sie ersetzte das Mikroskop"
+     "text": "Zellkulturen wurden damit überflüssig"
     }
    ],
-   "explanation": "Quinacrin wurde zuvor zur **Malariaprophylaxe** eingesetzt.",
+   "explanation": "**Genau:** Erst damit lassen sich strukturelle Aberrationen gut untersuchen.\n\nQuinacrin wurde zuvor zur **Malariaprophylaxe** eingesetzt.",
    "source": "Grundlagen der Zytogenetik, S. 11"
   },
   {
@@ -189,7 +190,7 @@
    "question": "Aus wie vielen DNA-Molekülen besteht ein (Ein-Chromatid-)Chromosom?",
    "options": [
     {
-     "text": "Aus einem einzigen",
+     "text": "Aus einem",
      "correct": true
     },
     {
@@ -203,7 +204,8 @@
      "explain": "So viele Histone hat ein Nukleosom."
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 14"
+   "source": "Grundlagen der Zytogenetik, S. 14",
+   "explanation": "**Genau:** Aus einem einzigen."
   },
   {
    "id": "zy-chromatin-zus",
@@ -218,10 +220,10 @@
      "text": "Ca. 90 % DNA und 10 % Lipide"
     },
     {
-     "text": "Nur aus DNA"
+     "text": "Ca. 10 % DNA und 90 % Proteine"
     },
     {
-     "text": "Ca. 10 % DNA und 90 % RNA"
+     "text": "Ca. 50 % DNA und 50 % RNA"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 14"
@@ -360,6 +362,12 @@
     {
      "text": "H1",
      "explain": "Linker-Histon."
+    },
+    {
+     "text": "Protamin"
+    },
+    {
+     "text": "Kohäsin"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 16"
@@ -394,13 +402,13 @@
      "correct": true
     },
     {
-     "text": "Immer schwere Fehlbildungen"
+     "text": "Meist schwere Fehlbildungen"
     },
     {
-     "text": "Sicher eine Leukämie"
+     "text": "Hinweis auf eine Leukämie"
     },
     {
-     "text": "Unfruchtbarkeit"
+     "text": "Sichere Unfruchtbarkeit"
     }
    ],
    "explanation": "Es enthält kaum Gene.",
@@ -518,8 +526,10 @@
      "correct": true
     },
     {
-     "text": "Sie sind der Ansatz der Spindel",
-     "explain": "Zentromer."
+     "text": "Sie bestehen aus α-Satelliten-DNA"
+    },
+    {
+     "text": "Sie sind der Ansatz der Mitosespindel am Chromosom"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 19"
@@ -530,20 +540,20 @@
    "question": "Woraus bestehen Zentromere?",
    "options": [
     {
-     "text": "α-Satelliten-DNA, 171 bp, ca. 10.000-fach wiederholt",
+     "text": "α-Satelliten-DNA",
      "correct": true
     },
     {
-     "text": "TTAGGG-Wiederholungen, 6 bp, ca. 1.000-fach"
+     "text": "TTAGGG-Wiederholungen"
     },
     {
      "text": "CpG-Inseln"
     },
     {
-     "text": "Ribosomalen Genen"
+     "text": "Ribosomale Gene"
     }
    ],
-   "explanation": "Sie unterscheiden sich zwischen den Chromosomen. Deshalb gibt es chromosomenspezifische **Zentromer-FISH-Sonden**.",
+   "explanation": "**Genau:** α-Satelliten-DNA, 171 bp, ca. 10.000-fach wiederholt.\n\nSie unterscheiden sich zwischen den Chromosomen. Deshalb gibt es chromosomenspezifische **Zentromer-FISH-Sonden**.",
    "source": "Grundlagen der Zytogenetik, S. 20"
   },
   {
@@ -552,7 +562,7 @@
    "question": "Was ist das Kinetochor?",
    "options": [
     {
-     "text": "Proteinkomplex am Zentromer, der Mikrotubuli bindet",
+     "text": "Proteinkomplex am Zentromer",
      "correct": true
     },
     {
@@ -566,7 +576,7 @@
      "text": "Enzym zur Verlängerung der Telomere"
     }
    ],
-   "explanation": "Über **80 Proteine**. Aufgaben: Bindung an Zentromer-DNA, Bindung und Bewegung an Mikrotubuli, Steuerung des Zellzyklus.",
+   "explanation": "**Genau:** Proteinkomplex am Zentromer, der Mikrotubuli bindet.\n\nÜber **80 Proteine**. Aufgaben: Bindung an Zentromer-DNA, Bindung und Bewegung an Mikrotubuli, Steuerung des Zellzyklus.",
    "source": "Grundlagen der Zytogenetik, S. 21"
   },
   {
@@ -888,11 +898,11 @@
    "question": "Wann findet die X-Inaktivierung statt?",
    "options": [
     {
-     "text": "Frühe Embryogenese, bis zum 100-Zell-Stadium",
+     "text": "In der frühen Embryogenese",
      "correct": true
     },
     {
-     "text": "Späte Fetalperiode, kurz vor der Geburt"
+     "text": "In der späten Fetalperiode"
     },
     {
      "text": "In der Pubertät"
@@ -901,7 +911,8 @@
      "text": "Bei der Befruchtung"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 26"
+   "source": "Grundlagen der Zytogenetik, S. 26",
+   "explanation": "**Genau:** Frühe Embryogenese, bis zum 100-Zell-Stadium."
   },
   {
    "id": "zy-proben",
@@ -965,20 +976,21 @@
    "question": "Welche Falle droht bei der Chorionzottenbiopsie?",
    "options": [
     {
-     "text": "Plazentamosaik, der Befund gilt nicht unbedingt für das Kind",
+     "text": "Ein Plazentamosaik kann täuschen",
      "correct": true
     },
     {
      "text": "Es werden nur mütterliche Zellen gewonnen"
     },
     {
-     "text": "Trisomien sind nicht erkennbar"
+     "text": "Trisomien sind grundsätzlich nicht erkennbar"
     },
     {
      "text": "Das Ergebnis dauert immer 3 Monate"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 28"
+   "source": "Grundlagen der Zytogenetik, S. 28",
+   "explanation": "**Genau:** Plazentamosaik, der Befund gilt nicht unbedingt für das Kind."
   },
   {
    "id": "zy-fw",
@@ -986,20 +998,20 @@
    "question": "Woraus bestehen die Zellen im Fruchtwasser laut Vorlesung überwiegend?",
    "options": [
     {
-     "text": "Zu ca. 70 % aus Trophoblastzellen",
+     "text": "Trophoblastzellen",
      "correct": true
     },
     {
-     "text": "Zu ca. 70 % aus Fibroblasten"
+     "text": "Fibroblasten"
     },
     {
-     "text": "Zu ca. 70 % aus Blutzellen"
+     "text": "Blutzellen"
     },
     {
-     "text": "Zu ca. 70 % aus Epithelzellen"
+     "text": "Epithelzellen der Haut"
     }
    ],
-   "explanation": "Dazu ca. 20 % Epithelzellen und 10 % Fibroblasten.",
+   "explanation": "**Genau:** Zu ca. 70 % aus Trophoblastzellen.\n\nDazu ca. 20 % Epithelzellen und 10 % Fibroblasten.",
    "source": "Grundlagen der Zytogenetik, S. 28"
   },
   {
@@ -1052,20 +1064,21 @@
    "question": "Warum untersucht man Chromosomen in der Metaphase?",
    "options": [
     {
-     "text": "Sie sind maximal kondensiert und einzeln sichtbar",
+     "text": "Sie sind dann maximal kondensiert",
      "correct": true
     },
     {
-     "text": "Die DNA wird gerade repliziert"
+     "text": "Ihre DNA wird dann gerade repliziert"
     },
     {
-     "text": "Gene werden besonders aktiv abgelesen"
+     "text": "Ihre Gene werden dann besonders aktiv abgelesen"
     },
     {
-     "text": "Die Kernhülle ist besonders dick"
+     "text": "Die Kernhülle schützt sie dann"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 29"
+   "source": "Grundlagen der Zytogenetik, S. 29",
+   "explanation": "**Genau:** Sie sind maximal kondensiert und einzeln sichtbar."
   },
   {
    "id": "zy-dauer",
@@ -1175,21 +1188,21 @@
    "question": "Welche Färbetechnik ist hier zu sehen?",
    "options": [
     {
-     "text": "G-Bandierung (GTG)",
+     "text": "G-Bandierung",
      "correct": true
     },
     {
-     "text": "Q-Bandierung (QFQ)"
+     "text": "Q-Bandierung"
     },
     {
-     "text": "C-Bandierung (Zentromere)"
+     "text": "C-Bandierung"
     },
     {
      "text": "Multicolor-FISH"
     }
    ],
    "image": "images/zyt-gtg.jpg",
-   "explanation": "Schwarz-weißes Streifenmuster, dauerhaft und automatisierbar.",
+   "explanation": "**Genau:** G-Bandierung (GTG).\n\nSchwarz-weißes Streifenmuster, dauerhaft und automatisierbar.",
    "source": "Grundlagen der Zytogenetik, S. 34"
   },
   {
@@ -1198,21 +1211,21 @@
    "question": "Welche Färbetechnik ist hier zu sehen?",
    "options": [
     {
-     "text": "Q-Bandierung (QFQ)",
+     "text": "Q-Bandierung",
      "correct": true
     },
     {
-     "text": "G-Bandierung (GTG)"
+     "text": "G-Bandierung"
     },
     {
-     "text": "C-Bandierung (Zentromere)"
+     "text": "C-Bandierung"
     },
     {
      "text": "Multicolor-FISH"
     }
    ],
    "image": "images/zyt-qfq.jpg",
-   "explanation": "Fluoreszierende Banden. Schnell, bleicht aber aus.",
+   "explanation": "**Genau:** Q-Bandierung (QFQ).\n\nFluoreszierende Banden. Schnell, bleicht aber aus.",
    "source": "Grundlagen der Zytogenetik, S. 35"
   },
   {
@@ -1221,21 +1234,21 @@
    "question": "Welche Färbetechnik ist hier zu sehen?",
    "options": [
     {
-     "text": "C-Bandierung (Zentromere)",
+     "text": "C-Bandierung",
      "correct": true
     },
     {
-     "text": "G-Bandierung (GTG)"
+     "text": "G-Bandierung"
     },
     {
-     "text": "Q-Bandierung (QFQ)"
+     "text": "Q-Bandierung"
     },
     {
      "text": "Multicolor-FISH"
     }
    ],
    "image": "images/zyt-cband.jpg",
-   "explanation": "Nur die Zentromerregionen sind stark gefärbt.",
+   "explanation": "**Genau:** C-Bandierung (Zentromere).\n\nNur die Zentromerregionen sind stark gefärbt.",
    "source": "Grundlagen der Zytogenetik, S. 36"
   },
   {
@@ -1273,20 +1286,21 @@
    "question": "Warum wertet man bei Tumoren auch Metaphasen schlechter Qualität aus?",
    "options": [
     {
-     "text": "Die krankhafte Zelllinie hat oft schlechte Chromosomenqualität",
+     "text": "Die krankhafte Zelllinie hat oft schlechte Qualität",
      "correct": true
     },
     {
-     "text": "Metaphasen guter Qualität sind bei Tumoren immer Artefakte"
+     "text": "Metaphasen guter Qualität sind meist Artefakte"
     },
     {
-     "text": "Die Software findet nur schlechte"
+     "text": "Die Software erkennt nur unscharfe Chromosomen"
     },
     {
-     "text": "Es spart Reagenzien"
+     "text": "Schlechte Metaphasen stammen von gesunden Zellen"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 39"
+   "source": "Grundlagen der Zytogenetik, S. 39",
+   "explanation": "**Genau:** Die krankhafte Zelllinie hat oft schlechte Chromosomenqualität."
   },
   {
    "id": "zy-keine-meta",
@@ -1294,7 +1308,7 @@
    "question": "Es gibt keine Metaphasen. Welche Methode ist trotzdem möglich?",
    "options": [
     {
-     "text": "FISH an Interphasekernen",
+     "text": "Interphase-FISH",
      "correct": true
     },
     {
@@ -1307,7 +1321,8 @@
      "text": "Multicolor-FISH"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 38, 64"
+   "source": "Grundlagen der Zytogenetik, S. 38, 64",
+   "explanation": "**Genau:** FISH an Interphasekernen."
   },
   {
    "id": "zy-tiere",
@@ -1406,13 +1421,13 @@
      "correct": true
     },
     {
-     "text": "1, 2 und 3"
+     "text": "1, 2, 3, 16 und 19"
     },
     {
-     "text": "16, 17 und 18"
+     "text": "6, 7, 8, 9 und 10"
     },
     {
-     "text": "X und Y"
+     "text": "16, 17, 18, 19 und 20"
     }
    ],
    "explanation": "Ihre Satelliten enthalten Gene für **ribosomale RNA** (Nucleolar Organizer Region, NOR). Nur diese Chromosomen bilden Robertson-Translokationen.",
@@ -1623,11 +1638,11 @@
    "question": "Was geschieht mit Körperzellen, deren Telomere zu kurz geworden sind?",
    "options": [
     {
-     "text": "Sie teilen sich nicht mehr (Seneszenz)",
+     "text": "Sie teilen sich nicht mehr",
      "correct": true
     },
     {
-     "text": "Sie werden automatisch zu Keimzellen"
+     "text": "Sie werden zu Keimzellen"
     },
     {
      "text": "Sie bilden neue Zentromere"
@@ -1636,7 +1651,8 @@
      "text": "Sie verdoppeln ihr Genom"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 19"
+   "source": "Grundlagen der Zytogenetik, S. 19",
+   "explanation": "**Genau:** Sie teilen sich nicht mehr (Seneszenz)."
   },
   {
    "id": "zy-tubulin",
@@ -1644,7 +1660,7 @@
    "question": "Woraus bestehen die Fasern der Teilungsspindel?",
    "options": [
     {
-     "text": "Aus Tubulin (Mikrotubuli)",
+     "text": "Aus Tubulin",
      "correct": true
     },
     {
@@ -1657,7 +1673,8 @@
      "text": "Aus Histonen"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 24"
+   "source": "Grundlagen der Zytogenetik, S. 24",
+   "explanation": "**Genau:** Aus Tubulin (Mikrotubuli)."
   }
  ]
 }

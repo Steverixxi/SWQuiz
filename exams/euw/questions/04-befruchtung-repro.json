@@ -188,13 +188,13 @@
      "correct": true
     },
     {
-     "text": "Er teilt sich in vier"
+     "text": "Er teilt sich noch einmal"
     },
     {
-     "text": "Er wird zum Vorkern"
+     "text": "Er wird zum zweiten Vorkern"
     },
     {
-     "text": "Er verschmilzt mit dem Spermium"
+     "text": "Er verschmilzt mit der Eizelle"
     }
    ],
    "explanation": "Folge für die Praxis: Eizellen müssen zeitnah befruchtet werden. Nach dem Eisprung ist das Zeitfenster kurz.",
@@ -221,7 +221,7 @@
    "question": "Was geschieht bei der Kapazitation?",
    "options": [
     {
-     "text": "Bestandteile des Samenplasmas wie Cholesterin werden von der Oberfläche entfernt",
+     "text": "Cholesterin und Samenplasma werden von der Oberfläche entfernt",
      "correct": true
     },
     {
@@ -232,10 +232,10 @@
      "text": "Der Spermienkopf dekondensiert und bildet den Vorkern"
     },
     {
-     "text": "Das Spermium verliert den Schwanz"
+     "text": "Das Spermium verliert Schwanz und Mitochondrien"
     }
    ],
-   "explanation": "Sie läuft im weiblichen Genitaltrakt ab. Erst danach kann das Spermium die Akrosomreaktion durchführen.",
+   "explanation": "**Genau:** Bestandteile des Samenplasmas wie Cholesterin werden von der Oberfläche entfernt.\n\nSie läuft im weiblichen Genitaltrakt ab. Erst danach kann das Spermium die Akrosomreaktion durchführen.",
    "source": "Folien Prof. Ebner, S. 28"
   },
   {
@@ -285,13 +285,13 @@
      "correct": true
     },
     {
-     "text": "Am Cumulus oophorus"
+     "text": "Am Kumulus oophorus der Eizelle"
     },
     {
      "text": "Im perivitellinen Spalt"
     },
     {
-     "text": "Am Polkörper"
+     "text": "Am ersten Polkörper"
     }
    ],
    "source": "Folien Prof. Ebner, S. 28"
@@ -345,7 +345,7 @@
    "question": "Was verhindert das Eindringen weiterer Spermien (Polyspermieblock)?",
    "options": [
     {
-     "text": "Exozytose der kortikalen Granula, Veränderung der Zona pellucida",
+     "text": "Exozytose der kortikalen Granula",
      "correct": true
     },
     {
@@ -358,7 +358,7 @@
      "text": "Ausschüttung von hCG"
     }
    ],
-   "explanation": "Die Granula verändern die vitelline Membran und **inaktivieren die Rezeptoren** der Zona pellucida (Zonahärtung).",
+   "explanation": "**Genau:** Exozytose der kortikalen Granula, Veränderung der Zona pellucida.\n\nDie Granula verändern die vitelline Membran und **inaktivieren die Rezeptoren** der Zona pellucida (Zonahärtung).",
    "source": "Folien Prof. Ebner, S. 29"
   },
   {
@@ -374,10 +374,10 @@
      "text": "Monosomie X durch Verlust eines Chromosoms"
     },
     {
-     "text": "Haploider Embryo"
+     "text": "Haploidie durch Verlust des mütterlichen Vorkerns"
     },
     {
-     "text": "Eineiige Zwillinge"
+     "text": "Eineiige Zwillinge durch zwei Vorkerne"
     }
    ],
    "source": "Folien Prof. Ebner, S. 29 (Verständnis)"
@@ -584,6 +584,12 @@
     {
      "text": "Gehalt an GDF-9",
      "explain": "Faktor der Eizelle."
+    },
+    {
+     "text": "Dicke der Zona pellucida"
+    },
+    {
+     "text": "Zahl der kortikalen Granula"
     }
    ],
    "source": "Folien Prof. Ebner, S. 31"
@@ -594,20 +600,21 @@
    "question": "Welche Struktur für die erste Teilung bringt das Spermium mit?",
    "options": [
     {
-     "text": "Zentrosom (Zentriol)",
+     "text": "Das Zentrosom",
      "correct": true
     },
     {
-     "text": "Zona pellucida"
+     "text": "Die Zona pellucida"
     },
     {
-     "text": "Den Großteil der Mitochondrien"
+     "text": "Die meisten Mitochondrien"
     },
     {
-     "text": "Kortikale Granula"
+     "text": "Die kortikalen Granula"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 31"
+   "source": "Folien Prof. Ebner, S. 31",
+   "explanation": "**Genau:** Zentrosom (Zentriol)."
   },
   {
    "id": "bef-yoon",
@@ -615,17 +622,17 @@
    "question": "Wie unterscheiden sich Spermien von Männern mit schlechter Befruchtungsrate in der Studie von Yoon?",
    "options": [
     {
-     "text": "Sie lösen keine oder nur wenige Calciumoszillationen aus",
+     "text": "Sie lösen keine oder wenige Calciumoszillationen aus",
      "correct": true
     },
     {
-     "text": "Sie bewegen sich zu schnell"
+     "text": "Sie lösen zu starke Calciumoszillationen aus"
     },
     {
      "text": "Sie enthalten zu viel PLC zeta und aktivieren zu früh"
     },
     {
-     "text": "Sie haben zwei Köpfe"
+     "text": "Sie durchdringen die Zona, tragen aber kein Zentrosom"
     }
    ],
    "source": "Folien Prof. Ebner, S. 32"
@@ -656,8 +663,13 @@
      "correct": true
     },
     {
-     "text": "Theophyllin",
-     "explain": "Steigert die Beweglichkeit der Spermien."
+     "text": "Zugabe von Theophyllin"
+    },
+    {
+     "text": "Verdau mit Hyaluronidase"
+    },
+    {
+     "text": "Schlitzen der Zona pellucida"
     }
    ],
    "explanation": "Altfrage 2026: Theophyllin gehört **nicht** zur Eizellaktivierung.",
@@ -690,11 +702,11 @@
    "question": "Was brachte die Anwendung eines Ionophors bei schwerer männlicher Infertilität?",
    "options": [
     {
-     "text": "Höhere Befruchtungs- und Geburtenrate",
+     "text": "Mehr Befruchtungen und Geburten",
      "correct": true
     },
     {
-     "text": "Keine Änderung"
+     "text": "Keine Änderung der Geburtenrate"
     },
     {
      "text": "Mehr Fehlbefruchtungen und Aborte"
@@ -703,7 +715,7 @@
      "text": "Weniger Blastozysten"
     }
    ],
-   "explanation": "Befruchtungsrate 56,9 % statt 34,7 % im Vorzyklus.",
+   "explanation": "**Genau:** Höhere Befruchtungs- und Geburtenrate.\n\nBefruchtungsrate 56,9 % statt 34,7 % im Vorzyklus.",
    "source": "Folien Prof. Ebner, S. 37"
   },
   {
@@ -712,7 +724,7 @@
    "question": "Was geschieht bei der ICSI?",
    "options": [
     {
-     "text": "Ein Spermium wird direkt in das Zytoplasma der Eizelle injiziert",
+     "text": "Ein Spermium wird in das Ooplasma injiziert",
      "correct": true
     },
     {
@@ -720,14 +732,14 @@
      "explain": "Klassische IVF."
     },
     {
-     "text": "Spermien werden in den Uterus gespült",
+     "text": "Aufbereitete Spermien werden in den Uterus gespült",
      "explain": "Insemination."
     },
     {
      "text": "Ein Embryo wird eingefroren"
     }
    ],
-   "explanation": "Die ICSI umgeht Cumulus, Zona pellucida und Oolemma. Die **Aktivierung** der Eizelle muss trotzdem stattfinden.",
+   "explanation": "**Genau:** Ein Spermium wird direkt in das Zytoplasma der Eizelle injiziert.\n\nDie ICSI umgeht Cumulus, Zona pellucida und Oolemma. Die **Aktivierung** der Eizelle muss trotzdem stattfinden.",
    "source": "Folien Prof. Ebner, S. 34, 36"
   },
   {
@@ -736,11 +748,11 @@
    "question": "Welches Prinzip hat die modifizierte ICSI nach Tesarik?",
    "options": [
     {
-     "text": "Mehrfaches Ansaugen von Zytoplasma bringt Calcium in die Eizelle",
+     "text": "Ansaugen von Zytoplasma bringt Calcium in die Eizelle",
      "correct": true
     },
     {
-     "text": "Das Spermium wird erwärmt"
+     "text": "Das Spermium wird vor der Injektion erwärmt"
     },
     {
      "text": "Die Zona wird vor der Injektion mit Säure entfernt"
@@ -749,7 +761,8 @@
      "text": "Zwei Spermien werden gleichzeitig in die Eizelle injiziert"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 33–34"
+   "source": "Folien Prof. Ebner, S. 33–34",
+   "explanation": "**Genau:** Mehrfaches Ansaugen von Zytoplasma bringt Calcium in die Eizelle."
   },
   {
    "id": "bef-mtdna",
@@ -757,20 +770,20 @@
    "question": "Wie unterschied sich die mtDNA-Menge befruchteter und nicht befruchteter Eizellen?",
    "options": [
     {
-     "text": "Befruchtete hatten mehr Kopien (209.000 gegenüber 152.000)",
+     "text": "Befruchtete hatten mehr Kopien",
      "correct": true
     },
     {
-     "text": "Befruchtete hatten weniger Kopien (152.000 gegenüber 209.000)"
+     "text": "Befruchtete hatten weniger Kopien"
     },
     {
-     "text": "Beide hatten gleich viele"
+     "text": "Beide hatten gleich viele Kopien"
     },
     {
-     "text": "Nur unbefruchtete enthielten mtDNA"
+     "text": "Befruchtete enthielten nur väterliche Kopien"
     }
    ],
-   "explanation": "Mitochondrien liefern ATP für die Befruchtung. Aktive Mitochondrien liegen vor allem in der Peripherie der Eizelle. Deshalb saugt man bei der **mICSI** gezielt peripheres Zytoplasma an.",
+   "explanation": "**Genau:** Befruchtete hatten mehr Kopien (209.000 gegenüber 152.000).\n\nMitochondrien liefern ATP für die Befruchtung. Aktive Mitochondrien liegen vor allem in der Peripherie der Eizelle. Deshalb saugt man bei der **mICSI** gezielt peripheres Zytoplasma an.",
    "source": "Folien Prof. Ebner, S. 35–36"
   },
   {
@@ -922,8 +935,13 @@
      "correct": true
     },
     {
-     "text": "Kompaktierung",
-     "explain": "Erst ab dem 8-Zell-Stadium."
+     "text": "Kompaktierung der Blastomeren"
+    },
+    {
+     "text": "Struktur des Trophektoderms"
+    },
+    {
+     "text": "Grad der Expansion"
     }
    ],
    "source": "Folien Prof. Ebner, S. 39"
@@ -956,6 +974,12 @@
     {
      "text": "Expansionsgrad",
      "explain": "Kriterium der Blastozyste."
+    },
+    {
+     "text": "Muster der Nukleolen"
+    },
+    {
+     "text": "Struktur des Trophektoderms"
     }
    ],
    "source": "Folien Prof. Ebner, S. 40"
@@ -987,6 +1011,12 @@
     },
     {
      "text": "Lage der Vorkerne"
+    },
+    {
+     "text": "Zytoplasmatischer Halo"
+    },
+    {
+     "text": "Muster der Nukleolen"
     }
    ],
    "source": "Folien Prof. Ebner, S. 41"
@@ -1001,13 +1031,13 @@
      "correct": true
     },
     {
-     "text": "Schöne Embryonen sind immer gesund"
+     "text": "Gutes Aussehen schließt eine Trisomie weitgehend aus"
     },
     {
-     "text": "Trisomie 21 erkennt man an der Zona"
+     "text": "Trisomie 21 erkennt man an der Form der Zona"
     },
     {
-     "text": "Morphologie ist ein genetischer Test"
+     "text": "Morphologie und Gentest sind gleichwertig"
     }
    ],
    "source": "Folien Prof. Ebner, S. 42"
@@ -1018,7 +1048,7 @@
    "question": "Wozu dient Kryokonservierung?",
    "options": [
     {
-     "text": "Eizellen, Spermien oder Embryonen für später einfrieren",
+     "text": "Keimzellen oder Embryonen für später lagern",
      "correct": true
     },
     {
@@ -1028,10 +1058,11 @@
      "text": "Embryonen vor dem Transfer auf Trisomien testen"
     },
     {
-     "text": "Den Eisprung auslösen"
+     "text": "Den Eisprung hinauszögern"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 43"
+   "source": "Folien Prof. Ebner, S. 43",
+   "explanation": "**Genau:** Eizellen, Spermien oder Embryonen für später einfrieren."
   },
   {
    "id": "bef-geschl-kryo",
@@ -1046,10 +1077,10 @@
      "text": "Sie bildet neue Vorkerne"
     },
     {
-     "text": "Sie verliert den Embryoblasten"
+     "text": "Sie nimmt keine Flüssigkeit auf"
     },
     {
-     "text": "Sie wird zur Morula"
+     "text": "Sie gibt den 2. Polkörper ab"
     }
    ],
    "source": "Folien Prof. Ebner, S. 43 (ergänzt)"
@@ -1081,20 +1112,21 @@
    "question": "Welcher Bereich ist an Tag 9 noch nicht vom Synzytiotrophoblasten bedeckt?",
    "options": [
     {
-     "text": "Kleiner Bereich am abembryonalen Pol, von Fibrin verschlossen",
+     "text": "Kleiner Bereich am abembryonalen Pol",
      "correct": true
     },
     {
-     "text": "Kleiner Bereich am embryonalen Pol über dem Embryoblasten"
+     "text": "Kleiner Bereich am embryonalen Pol"
     },
     {
-     "text": "Der gesamte Zytotrophoblast"
+     "text": "Der gesamte seitliche Zytotrophoblast"
     },
     {
-     "text": "Die Keimscheibe"
+     "text": "Der Bereich direkt über der Keimscheibe"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 45"
+   "source": "Folien Prof. Ebner, S. 45",
+   "explanation": "**Genau:** Kleiner Bereich am abembryonalen Pol, von Fibrin verschlossen."
   },
   {
    "id": "bef-w2-tage",
@@ -1151,20 +1183,20 @@
    "question": "Woraus entsteht die Chorionhöhle laut Prof. Ebner?",
    "options": [
     {
-     "text": "Das extraembryonale Retikulum wird durch Flüssigkeit ersetzt, Mesoderm liegt außen und innen an",
+     "text": "Flüssigkeit ersetzt das extraembryonale Retikulum",
      "correct": true
     },
     {
-     "text": "Die Amnionhöhle teilt sich und der hintere Teil umwächst den ganzen Keim"
+     "text": "Die Amnionhöhle teilt sich in zwei Räume"
     },
     {
-     "text": "Der Dottersack verschmilzt mit den Lakunen des Synzytiotrophoblasten"
+     "text": "Der Dottersack verschmilzt mit den Lakunen"
     },
     {
-     "text": "Der Zytotrophoblast wird aufgelöst"
+     "text": "Der Zytotrophoblast löst sich in der Mitte auf"
     }
    ],
-   "explanation": "Zwei Membranen aus extraembryonalem Mesoderm legen sich an **Heuser-Membran** und **Zytotrophoblast**. Dazwischen bleibt die Chorionhöhle.",
+   "explanation": "**Genau:** Das extraembryonale Retikulum wird durch Flüssigkeit ersetzt, Mesoderm liegt außen und innen an.\n\nZwei Membranen aus extraembryonalem Mesoderm legen sich an **Heuser-Membran** und **Zytotrophoblast**. Dazwischen bleibt die Chorionhöhle.",
    "source": "Folien Prof. Ebner, S. 48–49"
   },
   {
@@ -1173,20 +1205,21 @@
    "question": "Was ist die Exozölomzyste?",
    "options": [
     {
-     "text": "Rest des verkümmerten primären Dottersacks",
+     "text": "Rest des primären Dottersacks",
      "correct": true
     },
     {
      "text": "Vorläufer der Allantois im Haftstiel"
     },
     {
-     "text": "Teil der Amnionhöhle"
+     "text": "Abgeschnürter Teil der Amnionhöhle"
     },
     {
-     "text": "Erste Lakune"
+     "text": "Erste Lakune im Synzytiotrophoblasten"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 49"
+   "source": "Folien Prof. Ebner, S. 49",
+   "explanation": "**Genau:** Rest des verkümmerten primären Dottersacks."
   },
   {
    "id": "bef-w2-wachstum",
@@ -1194,7 +1227,7 @@
    "question": "Warum entstehen um Tag 12 Spalträume zwischen Trophoblast und Dottersack?",
    "options": [
     {
-     "text": "Der Zytotrophoblast wächst schneller als Dottersack und Amnionhöhle",
+     "text": "Der Zytotrophoblast wächst schneller als der Dottersack",
      "correct": true
     },
     {
@@ -1204,10 +1237,11 @@
      "text": "Mütterliches Blut dringt zwischen beide Schichten ein"
     },
     {
-     "text": "Der Epiblast löst sich auf"
+     "text": "Der Epiblast löst sich vom Hypoblasten ab"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 48"
+   "source": "Folien Prof. Ebner, S. 48",
+   "explanation": "**Genau:** Der Zytotrophoblast wächst schneller als Dottersack und Amnionhöhle."
   },
   {
    "id": "bef-morphkrit1",
@@ -1233,6 +1267,12 @@
     {
      "text": "Struktur der inneren Zellmasse",
      "explain": "Erst bei der Blastozyste."
+    },
+    {
+     "text": "Fragmentierung der Blastomeren"
+    },
+    {
+     "text": "Schlüpfstelle in der Zona"
     }
    ],
    "source": "Folien Prof. Ebner, S. 39"
@@ -1261,6 +1301,12 @@
     {
      "text": "Expansionsgrad der Höhle",
      "explain": "Erst bei der Blastozyste."
+    },
+    {
+     "text": "Lage der Vorkerne"
+    },
+    {
+     "text": "Struktur des Trophektoderms"
     }
    ],
    "source": "Folien Prof. Ebner, S. 40"
@@ -1287,8 +1333,13 @@
      "correct": true
     },
     {
-     "text": "Lage der Vorkerne",
-     "explain": "Tag 1."
+     "text": "Lage der Vorkerne zueinander"
+    },
+    {
+     "text": "Muster der Nukleolen"
+    },
+    {
+     "text": "Zytoplasmatischer Halo"
     }
    ],
    "source": "Folien Prof. Ebner, S. 41"

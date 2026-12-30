@@ -81,13 +81,13 @@
      "correct": true
     },
     {
-     "text": "Das Risiko ist gleich wie bei Einlingen"
+     "text": "Das fetale Risiko entspricht dem bei Einlingen"
     },
     {
      "text": "Nur das Risiko der Mutter ist erhöht"
     },
     {
-     "text": "Fehlbildungen kommen nicht vor"
+     "text": "Fehlbildungen sind seltener als bei Einlingen"
     }
    ],
    "source": "Skript Embryologie, S. 170"
@@ -210,20 +210,20 @@
    "question": "Wann teilt sich der Keim bei monozygoten Zwillingen in der Regel?",
    "options": [
     {
-     "text": "Im Blastozystenstadium, Ende der 1. Woche",
+     "text": "Im Blastozystenstadium",
      "correct": true
     },
     {
-     "text": "Im 2-Zell-Stadium, am 1. bis 2. Tag"
+     "text": "Im 2-Zell-Stadium"
     },
     {
-     "text": "In der 3. Woche"
+     "text": "Während der Gastrulation"
     },
     {
      "text": "Vor der Befruchtung"
     }
    ],
-   "explanation": "Geteilt wird der **Embryoblast**. Der Trophoblast bleibt gemeinsam, daher ein Chorion und eine Plazenta.",
+   "explanation": "**Genau:** Im Blastozystenstadium, Ende der 1. Woche.\n\nGeteilt wird der **Embryoblast**. Der Trophoblast bleibt gemeinsam, daher ein Chorion und eine Plazenta.",
    "source": "Skript Embryologie, S. 172"
   },
   {
@@ -274,14 +274,14 @@
    "question": "Wie kann ein zweieiiger Zwilling Erythrozyten zweier Blutgruppen haben?",
    "options": [
     {
-     "text": "Durch Gefäßanastomosen in verwachsenen Plazenten",
+     "text": "Durch Anastomosen in verwachsenen Plazenten",
      "correct": true
     },
     {
-     "text": "Durch Bluttransfusion der Mutter"
+     "text": "Durch eine Bluttransfusion der Mutter"
     },
     {
-     "text": "Durch zwei Spermien pro Eizelle"
+     "text": "Durch Befruchtung einer Eizelle mit zwei Spermien"
     },
     {
      "text": "Durch Mosaik nach Nondisjunction"
@@ -296,11 +296,11 @@
    "question": "Bei welchen Zwillingen tritt die feto-fetale Transfusion auf?",
    "options": [
     {
-     "text": "Bei monochorialen, diamnialen eineiigen Zwillingen",
+     "text": "Bei monochorialen, eineiigen Zwillingen",
      "correct": true
     },
     {
-     "text": "Bei dichorialen zweieiigen Zwillingen"
+     "text": "Bei dichorialen, zweieiigen Zwillingen"
     },
     {
      "text": "Bei allen Zwillingen gleich häufig"
@@ -309,7 +309,8 @@
      "text": "Nur bei siamesischen Zwillingen"
     }
    ],
-   "source": "Skript Embryologie, S. 174"
+   "source": "Skript Embryologie, S. 174",
+   "explanation": "**Genau:** Bei monochorialen, diamnialen eineiigen Zwillingen."
   },
   {
    "id": "zwi-ttts-zahl",
@@ -387,7 +388,7 @@
      "text": "An einer Infektion"
     },
     {
-     "text": "An Sauerstoffmangel durch Nabelschnurumschlingung"
+     "text": "An einer Hirnfehlbildung"
     }
    ],
    "source": "Skript Embryologie, S. 174"
@@ -398,17 +399,17 @@
    "question": "Wie stellt man die Eiigkeit sicher fest?",
    "options": [
     {
-     "text": "Mit molekularbiologischen Methoden",
+     "text": "Mit molekularbiologischen Tests",
      "correct": true
     },
     {
-     "text": "Am gleichen Geschlecht"
+     "text": "Am Geschlecht der beiden Kinder"
     },
     {
      "text": "An der Zahl der Plazenten"
     },
     {
-     "text": "Am Geburtsgewicht"
+     "text": "Am Vergleich der Geburtsgewichte"
     }
    ],
    "explanation": "Wichtig ist das zum Beispiel für **Gewebe- und Organtransplantationen**.",
@@ -420,20 +421,21 @@
    "question": "Wie entstehen siamesische Zwillinge?",
    "options": [
     {
-     "text": "Durch unvollständige Teilung der Keimscheibe oder Verschmelzung benachbarter Keimscheiben",
+     "text": "Durch unvollständige Teilung der Keimscheibe",
      "correct": true
     },
     {
      "text": "Durch Befruchtung einer Eizelle mit zwei Spermien"
     },
     {
-     "text": "Durch Teilung im 2-Zell-Stadium"
+     "text": "Durch vollständige Teilung im 2-Zell-Stadium"
     },
     {
-     "text": "Durch Verwachsung zweier getrennter Plazenten und ihrer Eihäute"
+     "text": "Durch Verwachsung zweier getrennter Plazenten"
     }
    ],
-   "source": "Skript Embryologie, S. 176"
+   "source": "Skript Embryologie, S. 176",
+   "explanation": "**Genau:** Durch unvollständige Teilung der Keimscheibe oder Verschmelzung benachbarter Keimscheiben."
   },
   {
    "id": "zwi-siam-name",
@@ -465,20 +467,21 @@
    "question": "Wie häufig sind siamesische Zwillinge?",
    "options": [
     {
-     "text": "1 : 50.000 bis 100.000 Geburten",
+     "text": "1 : 50.000 bis 100.000",
      "correct": true
     },
     {
-     "text": "1 : 500 bis 1.000 Geburten"
+     "text": "1 : 500 bis 1.000"
     },
     {
-     "text": "1 : 5.000 Geburten"
+     "text": "1 : 5.000 bis 10.000"
     },
     {
-     "text": "1 : 5 Millionen Geburten"
+     "text": "1 : 5 bis 10 Millionen"
     }
    ],
-   "source": "Skript Embryologie, S. 176"
+   "source": "Skript Embryologie, S. 176",
+   "explanation": "**Genau:** 1 : 50.000 bis 100.000 Geburten."
   },
   {
    "id": "zwi-parasit",
@@ -486,20 +489,21 @@
    "question": "Was ist eine asymmetrische (parasitäre) Doppelfehlbildung?",
    "options": [
     {
-     "text": "Ein unvollständiger Zwilling hängt an einem sonst normal entwickelten",
+     "text": "Ein unvollständiger Zwilling hängt am anderen",
      "correct": true
     },
     {
      "text": "Zwei gleich große Zwillinge sind am Brustkorb verwachsen"
     },
     {
-     "text": "Ein Zwilling erhält zu viel Blut"
+     "text": "Ein Zwilling erhält über Anastomosen zu viel Blut"
     },
     {
-     "text": "Ein Fetus mit Gewebe der Mutter"
+     "text": "Ein Fetus enthält Gewebe der Mutter"
     }
    ],
-   "source": "Skript Embryologie, S. 177"
+   "source": "Skript Embryologie, S. 177",
+   "explanation": "**Genau:** Ein unvollständiger Zwilling hängt an einem sonst normal entwickelten."
   },
   {
    "id": "zwi-di1-bild-1",
@@ -704,7 +708,7 @@
    "question": "Die Gefäße einer Zwillingsplazenta wurden mit Farbstoff gefüllt. Was lässt sich so darstellen?",
    "options": [
     {
-     "text": "Anastomosen zwischen den Kreisläufen",
+     "text": "Anastomosen der Kreisläufe",
      "correct": true
     },
     {
@@ -714,11 +718,12 @@
      "text": "Das Geschlecht der Zwillinge"
     },
     {
-     "text": "Die Reife der Lunge"
+     "text": "Die Reife der fetalen Lunge"
     }
    ],
    "image": "images/zwi-plazenta-foto.jpg",
-   "source": "Skript Embryologie, S. 173"
+   "source": "Skript Embryologie, S. 173",
+   "explanation": "**Genau:** Anastomosen zwischen den Kreisläufen."
   }
  ]
 }

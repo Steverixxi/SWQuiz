@@ -8,7 +8,7 @@
    "question": "Was bezeichnet der Begriff Syngamie?",
    "options": [
     {
-     "text": "Verschmelzung des männlichen und weiblichen Vorkerns",
+     "text": "Verschmelzung der beiden Vorkerne",
      "correct": true
     },
     {
@@ -21,7 +21,8 @@
      "text": "Teilung der Zygote in zwei Zellen"
     }
    ],
-   "source": "Skript Embryologie, S. 44"
+   "source": "Skript Embryologie, S. 44",
+   "explanation": "**Genau:** Verschmelzung des männlichen und weiblichen Vorkerns."
   },
   {
    "id": "fur-vorkern-dna",
@@ -29,7 +30,7 @@
    "question": "Wann verdoppeln die Vorkerne ihre DNA?",
    "options": [
     {
-     "text": "Getrennt voneinander, bevor sich ihre Kernmembranen auflösen",
+     "text": "Bevor sich ihre Kernmembranen auflösen",
      "correct": true
     },
     {
@@ -42,7 +43,7 @@
      "text": "Erst im 2-Zell-Stadium"
     }
    ],
-   "explanation": "Beide Vorkerne replizieren selbstständig. Dann lösen sich die Membranen auf und die Chromosomen ordnen sich an der ersten Teilungsspindel an.",
+   "explanation": "**Genau:** Getrennt voneinander, bevor sich ihre Kernmembranen auflösen.\n\nBeide Vorkerne replizieren selbstständig. Dann lösen sich die Membranen auf und die Chromosomen ordnen sich an der ersten Teilungsspindel an.",
    "source": "Skript Embryologie, S. 44"
   },
   {
@@ -51,11 +52,11 @@
    "question": "Was ist die Zygote?",
    "options": [
     {
-     "text": "Die erste diploide Zelle mit dem Erbgut beider Eltern",
+     "text": "Die erste diploide Zelle",
      "correct": true
     },
     {
-     "text": "Die unbefruchtete Eizelle in Metaphase II"
+     "text": "Die Eizelle in Metaphase II"
     },
     {
      "text": "Der Zellhaufen aus 16 Blastomeren",
@@ -66,7 +67,7 @@
      "explain": "Das ist die Blastozyste."
     }
    ],
-   "explanation": "Sie ist **totipotent**: Aus ihr kann ein vollständiger Organismus entstehen.",
+   "explanation": "**Genau:** Die erste diploide Zelle mit dem Erbgut beider Eltern.\n\nSie ist **totipotent**: Aus ihr kann ein vollständiger Organismus entstehen.",
    "source": "Skript Embryologie, S. 44"
   },
   {
@@ -231,11 +232,11 @@
    "question": "Was sind Furchungsteilungen?",
    "options": [
     {
-     "text": "Mitosen der Zygote, bei denen die Zellen immer kleiner werden",
+     "text": "Mitosen, bei denen die Zellen kleiner werden",
      "correct": true
     },
     {
-     "text": "Meiosen der Zygote"
+     "text": "Meiosen, bei denen die Zellen haploid werden"
     },
     {
      "text": "Mitosen, bei denen der Keim laufend größer wird"
@@ -244,7 +245,7 @@
      "text": "Teilungen, bei denen die Zellkerne ungeteilt bleiben"
     }
    ],
-   "explanation": "Die **Zona pellucida** hält die Größe konstant. Das Zytoplasma der großen Eizelle wird nur aufgeteilt, es gibt kein Zellwachstum zwischen den Teilungen.",
+   "explanation": "**Genau:** Mitosen der Zygote, bei denen die Zellen immer kleiner werden.\n\nDie **Zona pellucida** hält die Größe konstant. Das Zytoplasma der großen Eizelle wird nur aufgeteilt, es gibt kein Zellwachstum zwischen den Teilungen.",
    "source": "Skript Embryologie, S. 46"
   },
   {
@@ -257,13 +258,13 @@
      "correct": true
     },
     {
-     "text": "Etwa 6 Stunden nach der Befruchtung"
+     "text": "Etwa 4–6 Stunden nach der Befruchtung"
     },
     {
-     "text": "Etwa 3 Tage nach der Befruchtung"
+     "text": "Etwa 3–4 Tage nach der Befruchtung"
     },
     {
-     "text": "Erst nach der Implantation"
+     "text": "Direkt nach der Implantation"
     }
    ],
    "source": "Skript Embryologie, S. 46"
@@ -389,11 +390,11 @@
    "question": "Woher kommt der Name Morula?",
    "options": [
     {
-     "text": "Vom Aussehen einer Maulbeere (morus)",
+     "text": "Vom Aussehen einer Maulbeere",
      "correct": true
     },
     {
-     "text": "Vom Forscher Moro"
+     "text": "Vom Forscher Moro, der sie entdeckte"
     },
     {
      "text": "Von der Form einer Münze"
@@ -402,7 +403,8 @@
      "text": "Vom lateinischen Wort für Hülle"
     }
    ],
-   "source": "Skript Embryologie, S. 46"
+   "source": "Skript Embryologie, S. 46",
+   "explanation": "**Genau:** Vom Aussehen einer Maulbeere (morus)."
   },
   {
    "id": "fur-epf",
@@ -410,7 +412,7 @@
    "question": "Was ist der Early Pregnancy Factor?",
    "options": [
     {
-     "text": "Ein immunsuppressives Protein der Blastomeren",
+     "text": "Ein immunsuppressives Protein",
      "correct": true
     },
     {
@@ -423,7 +425,7 @@
      "text": "Ein Antikörper der Mutter gegen den Keim"
     }
    ],
-   "explanation": "Er ist schon **24–28 Stunden** nach der Befruchtung im Serum der Mutter nachweisbar, also lange vor hCG. Als Test ist er aber nicht standardisiert und aufwendig.",
+   "explanation": "**Genau:** Ein immunsuppressives Protein der Blastomeren.\n\nEr ist schon **24–28 Stunden** nach der Befruchtung im Serum der Mutter nachweisbar, also lange vor hCG. Als Test ist er aber nicht standardisiert und aufwendig.",
    "source": "Skript Embryologie, S. 47"
   },
   {
@@ -432,21 +434,22 @@
    "question": "Wann ist der Early Pregnancy Factor im Serum der Mutter nachweisbar?",
    "options": [
     {
-     "text": "24–28 Stunden nach der Befruchtung",
+     "text": "Nach 24–28 Stunden",
      "correct": true
     },
     {
-     "text": "6–7 Tage nach der Befruchtung"
+     "text": "Nach 6–7 Tagen"
     },
     {
-     "text": "Ab der 2. Woche",
+     "text": "Nach 2–3 Wochen",
      "explain": "Ab dann wird hCG messbar."
     },
     {
-     "text": "14 Tage nach der Befruchtung"
+     "text": "Nach 8–9 Wochen"
     }
    ],
-   "source": "Skript Embryologie, S. 47"
+   "source": "Skript Embryologie, S. 47",
+   "explanation": "**Genau:** 24–28 Stunden nach der Befruchtung."
   },
   {
    "id": "fur-weg-bild-1",
@@ -793,11 +796,11 @@
      "explain": "Dieser entsteht aus dem Trophoblasten."
     },
     {
-     "text": "Die Dezidua",
+     "text": "Der mütterliche Teil der Plazenta",
      "explain": "Das ist mütterliches Gewebe."
     },
     {
-     "text": "Nur das Nervensystem"
+     "text": "Der Synzytiotrophoblast"
     }
    ],
    "source": "Skript Embryologie, S. 50, 52"
@@ -1120,11 +1123,11 @@
    "question": "Wie werden die Trophoblastzellen bei der Gewinnung embryonaler Stammzellen entfernt?",
    "options": [
     {
-     "text": "Durch eine antikörperaktivierte Komplementreaktion",
+     "text": "Durch eine Komplementreaktion",
      "correct": true
     },
     {
-     "text": "Durch Kälteschock"
+     "text": "Durch wiederholten Kälteschock"
     },
     {
      "text": "Durch Zugabe von Wachstumsfaktoren",
@@ -1134,7 +1137,7 @@
      "text": "Durch Auflösung mit Trypsin"
     }
    ],
-   "explanation": "Die Embryoblastzellen bleiben erhalten. Die Abbildung zeigt als Alternative die Zerstörung mit **Laserstrahlen**.",
+   "explanation": "**Genau:** Durch eine antikörperaktivierte Komplementreaktion.\n\nDie Embryoblastzellen bleiben erhalten. Die Abbildung zeigt als Alternative die Zerstörung mit **Laserstrahlen**.",
    "source": "Skript Embryologie, S. 54"
   },
   {
@@ -1266,10 +1269,10 @@
      "explain": "Das ist der NIPT."
     },
     {
-     "text": "Fruchtwasserzellen"
+     "text": "Zellen aus dem Fruchtwasser"
     },
     {
-     "text": "Das Blut aus der Nabelschnur"
+     "text": "Blut aus der Nabelschnur"
     }
    ],
    "explanation": "Entnommen wird laut Skript eine **Blastomere aus dem 4- oder 8-Zell-Stadium**, zum Beispiel zur Geschlechtsbestimmung bei X- oder Y-chromosomalen Erkrankungen.",
@@ -1337,10 +1340,10 @@
      "correct": true
     },
     {
-     "text": "Wunsch nach einem bestimmten Geschlecht"
+     "text": "Wunsch nach einem Kind mit einem bestimmten Geschlecht"
     },
     {
-     "text": "Alter der Mutter über 35 allein"
+     "text": "Alter der Mutter über 35 Jahren ohne weiteren Grund"
     }
    ],
    "source": "Skript Embryologie, S. 55"
@@ -1351,7 +1354,7 @@
    "question": "Worauf beruht der nicht-invasive Pränataltest (NIPT)?",
    "options": [
     {
-     "text": "Auf fetalen DNA-Fragmenten im mütterlichen Blut",
+     "text": "Auf fetaler DNA im mütterlichen Blut",
      "correct": true
     },
     {
@@ -1363,10 +1366,11 @@
      "explain": "Chorionzottenbiopsie."
     },
     {
-     "text": "Auf dem hCG-Wert im Urin"
+     "text": "Auf dem hCG-Wert im Urin der Mutter"
     }
    ],
-   "source": "Skript Embryologie, S. 56"
+   "source": "Skript Embryologie, S. 56",
+   "explanation": "**Genau:** Auf fetalen DNA-Fragmenten im mütterlichen Blut."
   },
   {
    "id": "nipt-zeit",

@@ -30,6 +30,12 @@
     {
      "text": "Nebennierenrinde",
      "explain": "Mesoderm."
+    },
+    {
+     "text": "Gehirn und Rückenmark"
+    },
+    {
+     "text": "Glatte Muskulatur der Darmwand"
     }
    ],
    "explanation": "Dazu kommt das **Binde- und Stützgewebe des Kopfs**. Weil die Neuralleiste so vieles bildet, nennt man sie oft das „vierte Keimblatt“.",
@@ -41,7 +47,7 @@
    "question": "Woher stammen die Neuralleistenzellen?",
    "options": [
     {
-     "text": "Vom Rand der Neuralfalten (Neuroektoderm)",
+     "text": "Vom Rand der Neuralfalten",
      "correct": true
     },
     {
@@ -54,7 +60,7 @@
      "text": "Aus der Chorda dorsalis"
     }
    ],
-   "explanation": "Epithelzellen der Neuralleisten lösen sich und **wandern in das Mesoderm** ein.",
+   "explanation": "**Genau:** Vom Rand der Neuralfalten (Neuroektoderm).\n\nEpithelzellen der Neuralleisten lösen sich und **wandern in das Mesoderm** ein.",
    "source": "Skript Embryologie, S. 116, 124"
   },
   {
@@ -127,20 +133,21 @@
    "question": "Was geschieht mit den Somiten 38 und 39?",
    "options": [
     {
-     "text": "Sie werden zurückgebildet oder in die Steißwirbel aufgenommen",
+     "text": "Sie bilden sich zurück oder gehen ins Steißbein ein",
      "correct": true
     },
     {
      "text": "Sie bilden den ersten Halswirbel und das Hinterhaupt"
     },
     {
-     "text": "Sie bilden die Nieren"
+     "text": "Sie wandern nach lateral und bilden die Nieren"
     },
     {
-     "text": "Sie werden zur Allantois"
+     "text": "Sie werden in den Haftstiel aufgenommen"
     }
    ],
-   "source": "Skript Embryologie, S. 117"
+   "source": "Skript Embryologie, S. 117",
+   "explanation": "**Genau:** Sie werden zurückgebildet oder in die Steißwirbel aufgenommen."
   },
   {
    "id": "som-name",
@@ -518,10 +525,10 @@
      "correct": true
     },
     {
-     "text": "Störung der Zona pellucida"
+     "text": "Störung der Bildung von Kollagen Typ I"
     },
     {
-     "text": "Störung der Kollagenbildung"
+     "text": "Störung der Zona pellucida"
     },
     {
      "text": "Störung der Hämatopoese"
@@ -536,20 +543,20 @@
    "question": "Wo und wann beginnt die Bildung der Blutgefäße?",
    "options": [
     {
-     "text": "Anfang der 3. Woche im extraembryonalen Mesoderm",
+     "text": "Anfang der 3. Woche, extraembryonal",
      "correct": true
     },
     {
-     "text": "Anfang der 5. Woche in der Leber"
+     "text": "Anfang der 5. Woche, in der Leber"
     },
     {
-     "text": "Ende der 1. Woche in der Blastozyste"
+     "text": "Ende der 1. Woche, in der Blastozyste"
     },
     {
-     "text": "In der 8. Woche im Knochenmark"
+     "text": "In der 8. Woche, im Knochenmark"
     }
    ],
-   "explanation": "Genauer: im Mesoderm von **Dottersack** und **Haftstiel**. Zwei Tage später entstehen Gefäße auch im Embryo (Splanchno- und Somatopleura).",
+   "explanation": "**Genau:** Anfang der 3. Woche im extraembryonalen Mesoderm.\n\nGenauer: im Mesoderm von **Dottersack** und **Haftstiel**. Zwei Tage später entstehen Gefäße auch im Embryo (Splanchno- und Somatopleura).",
    "source": "Skript Embryologie, S. 120"
   },
   {
@@ -558,7 +565,7 @@
    "question": "Warum muss der menschliche Embryo so früh Blutgefäße bilden?",
    "options": [
     {
-     "text": "Der Dottersack enthält keinen nährstoffreichen Dotter",
+     "text": "Der Dottersack enthält keinen Dotter",
      "correct": true
     },
     {
@@ -571,7 +578,8 @@
      "text": "Der Synzytiotrophoblast bildet sich zurück"
     }
    ],
-   "source": "Skript Embryologie, S. 120"
+   "source": "Skript Embryologie, S. 120",
+   "explanation": "**Genau:** Der Dottersack enthält keinen nährstoffreichen Dotter."
   },
   {
    "id": "gef-mechanismen",
@@ -609,20 +617,21 @@
    "question": "Aus welchen Zellen entstehen die ersten Blutzellen?",
    "options": [
     {
-     "text": "Hämangioblasten im Mesoderm von Dottersack und Allantois",
+     "text": "Hämangioblasten im Mesoderm",
      "correct": true
     },
     {
-     "text": "Hepatoblasten im Endoderm der frühen Leberanlage"
+     "text": "Hepatoblasten in der Leberanlage"
     },
     {
-     "text": "Neuralleistenzellen"
+     "text": "Neuralleistenzellen im Dottersack"
     },
     {
      "text": "Zellen des Synzytiotrophoblasten"
     }
    ],
-   "source": "Skript Embryologie, S. 122"
+   "source": "Skript Embryologie, S. 122",
+   "explanation": "**Genau:** Hämangioblasten im Mesoderm von Dottersack und Allantois."
   },
   {
    "id": "gef-haemato",
@@ -651,7 +660,7 @@
    "question": "Wozu differenziert sich das Mesenchym um die entstehenden Gefäße?",
    "options": [
     {
-     "text": "Perizyten, glatte Muskelzellen und Bindegewebszellen",
+     "text": "Perizyten und glatte Muskelzellen",
      "correct": true
     },
     {
@@ -659,13 +668,14 @@
      "explain": "Diese entstehen aus der Wand der Blutinseln."
     },
     {
-     "text": "Erythrozyten"
+     "text": "Erythrozyten und Thrombozyten"
     },
     {
-     "text": "Neurone"
+     "text": "Neurone und Gliazellen"
     }
    ],
-   "source": "Skript Embryologie, S. 122"
+   "source": "Skript Embryologie, S. 122",
+   "explanation": "**Genau:** Perizyten, glatte Muskelzellen und Bindegewebszellen."
   },
   {
    "id": "gef-insel-bild-1",
@@ -837,20 +847,21 @@
    "question": "Wo liegt die kardiogene Platte?",
    "options": [
     {
-     "text": "Anterior und lateral im vorderen Drittel der Keimscheibe, in der Splanchnopleura",
+     "text": "Im vorderen Drittel der Splanchnopleura",
      "correct": true
     },
     {
-     "text": "Kaudal des Primitivstreifens im paraxialen Mesoderm"
+     "text": "Im paraxialen Mesoderm neben der Chorda"
     },
     {
-     "text": "Im Trophoblasten"
+     "text": "Im Trophoblasten am embryonalen Pol"
     },
     {
      "text": "In der Somatopleura am Übergang zum Haftstiel"
     }
    ],
-   "source": "Skript Embryologie, S. 122"
+   "source": "Skript Embryologie, S. 122",
+   "explanation": "**Genau:** Anterior und lateral im vorderen Drittel der Keimscheibe, in der Splanchnopleura."
   },
   {
    "id": "hrz-tubulaer",
@@ -858,20 +869,20 @@
    "question": "Wie entsteht das tubuläre Herz?",
    "options": [
     {
-     "text": "Zwei Endokardschläuche verschmelzen in der anterioren Mittellinie",
+     "text": "Zwei Endokardschläuche verschmelzen in der Mittellinie",
      "correct": true
     },
     {
      "text": "Ein Endokardschlauch teilt sich der Länge nach in zwei Hälften"
     },
     {
-     "text": "Durch Aussprossung aus der Aorta"
+     "text": "Die beiden dorsalen Aorten verschmelzen im Brustraum"
     },
     {
-     "text": "Aus der Chorda dorsalis"
+     "text": "Eine Ausstülpung des Vorderdarms umgibt sich mit Muskulatur"
     }
    ],
-   "explanation": "Ort: anterior der **Oropharyngealmembran**. Zeit: 3. Woche.",
+   "explanation": "**Genau:** Zwei Endokardschläuche verschmelzen in der anterioren Mittellinie.\n\nOrt: anterior der **Oropharyngealmembran**. Zeit: 3. Woche.",
    "source": "Skript Embryologie, S. 123"
   },
   {
@@ -897,7 +908,7 @@
    "question": "Wann beginnt das Herz zu schlagen?",
    "options": [
     {
-     "text": "Ende der 3. Woche (Tag 21–22)",
+     "text": "Ende der 3. Woche",
      "correct": true
     },
     {
@@ -910,7 +921,7 @@
      "text": "Ende der 8. Woche"
     }
    ],
-   "explanation": "Die Zeittafel des Skripts nennt **Tag 22**, der Text „Ende der 3. Woche“. Das Herz ist das erste arbeitende Organ.",
+   "explanation": "**Genau:** Ende der 3. Woche (Tag 21–22).\n\nDie Zeittafel des Skripts nennt **Tag 22**, der Text „Ende der 3. Woche“. Das Herz ist das erste arbeitende Organ.",
    "source": "Skript Embryologie, S. 19, 123"
   },
   {
@@ -969,6 +980,12 @@
     {
      "text": "Milz",
      "explain": "Mesoderm."
+    },
+    {
+     "text": "Epithel der Harnblase"
+    },
+    {
+     "text": "Glatte Muskulatur des Darms"
     }
    ],
    "source": "Skript Embryologie, S. 124"
@@ -1001,6 +1018,12 @@
     {
      "text": "Schilddrüse",
      "explain": "Endoderm."
+    },
+    {
+     "text": "Nebennierenmark"
+    },
+    {
+     "text": "Epithel von Leber und Pankreas"
     }
    ],
    "source": "Skript Embryologie, S. 124"
@@ -1033,6 +1056,12 @@
     {
      "text": "Milz",
      "explain": "Mesoderm, obwohl sie im Bauchraum liegt."
+    },
+    {
+     "text": "Nebennierenrinde"
+    },
+    {
+     "text": "Epidermis mit Haaren und Nägeln"
     }
    ],
    "source": "Skript Embryologie, S. 124"
@@ -1152,6 +1181,9 @@
     {
      "text": "Thymus",
      "explain": "Endoderm."
+    },
+    {
+     "text": "Nebennierenrinde"
     }
    ],
    "source": "Skript Embryologie, S. 124"
@@ -1180,6 +1212,12 @@
     {
      "text": "Nebennierenrinde",
      "explain": "Mesoderm."
+    },
+    {
+     "text": "Epithel der Trachea"
+    },
+    {
+     "text": "Skelettmuskulatur der Gliedmaßen"
     }
    ],
    "source": "Skript Embryologie, S. 124"
@@ -1206,8 +1244,13 @@
      "correct": true
     },
     {
-     "text": "Nieren",
-     "explain": "Mesoderm."
+     "text": "Nieren und Harnleiter"
+    },
+    {
+     "text": "Nebennierenmark"
+    },
+    {
+     "text": "Skelettmuskulatur des Rumpfs"
     }
    ],
    "source": "Skript Embryologie, S. 124"

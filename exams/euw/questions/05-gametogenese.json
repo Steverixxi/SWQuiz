@@ -133,7 +133,7 @@
    "question": "Was versteht man unter der Keimbahn?",
    "options": [
     {
-     "text": "Die Zelllinie von der Zygote über die Urkeimzellen zu den Gameten",
+     "text": "Die Zelllinie von der Zygote zu den Gameten",
      "correct": true
     },
     {
@@ -146,7 +146,7 @@
      "text": "Die Linie von der Zygote zu allen Körperzellen"
     }
    ],
-   "explanation": "Nur Zellen der Keimbahn geben Erbgut an die nächste Generation weiter. Somatische Zellen sterben mit dem Organismus. Darum sind **Keimbahnmutationen** vererbbar, somatische nicht.",
+   "explanation": "**Genau:** Die Zelllinie von der Zygote über die Urkeimzellen zu den Gameten.\n\nNur Zellen der Keimbahn geben Erbgut an die nächste Generation weiter. Somatische Zellen sterben mit dem Organismus. Darum sind **Keimbahnmutationen** vererbbar, somatische nicht.",
    "source": "Skript Embryologie, S. 29"
   },
   {
@@ -180,10 +180,10 @@
      "correct": true
     },
     {
-     "text": "Aus dem Hypoblast"
+     "text": "Aus dem Hypoblast am kranialen Pol"
     },
     {
-     "text": "Aus dem Trophoblast"
+     "text": "Aus dem polaren Trophoblast"
     },
     {
      "text": "Aus dem Epithel der Genitalleiste",
@@ -224,11 +224,11 @@
    "question": "Was bewirken BLIMP-1, SOX17 und TFAP2C in den Urkeimzellen?",
    "options": [
     {
-     "text": "Sie unterdrücken die Expression somatischer Gene",
+     "text": "Sie unterdrücken somatische Gene",
      "correct": true
     },
     {
-     "text": "Sie lösen die Meiose aus"
+     "text": "Sie lösen die erste Reifeteilung aus"
     },
     {
      "text": "Sie lenken die Wanderung zur Genitalleiste"
@@ -237,7 +237,7 @@
      "text": "Sie aktivieren den Zelltod"
     }
    ],
-   "explanation": "Damit bleiben die Zellen Keimzellen und werden nicht zu Körperzellen. BLIMP-1 heißt auch PRDM-1.",
+   "explanation": "**Genau:** Sie unterdrücken die Expression somatischer Gene.\n\nDamit bleiben die Zellen Keimzellen und werden nicht zu Körperzellen. BLIMP-1 heißt auch PRDM-1.",
    "source": "Skript Embryologie, S. 30"
   },
   {
@@ -274,7 +274,7 @@
    "question": "Wohin wandern die Urkeimzellen in der 3. Woche?",
    "options": [
     {
-     "text": "In die Wand des Dottersacks nahe der Allantois",
+     "text": "In die Wand des Dottersacks",
      "correct": true
     },
     {
@@ -282,13 +282,13 @@
      "explain": "Dort kommen sie erst ab der 5. Woche an."
     },
     {
-     "text": "In die Amnionhöhle"
+     "text": "In das Epithel der Amnionhöhle"
     },
     {
      "text": "In die Chorionzotten"
     }
    ],
-   "explanation": "Sie liegen dann im **extraembryonalen Mesoderm**, also außerhalb des Embryos. So sind sie vor somatischen Induktionsfaktoren geschützt, während im Embryo die Gastrulation läuft: Sie werden buchstäblich „beiseite gelegt“.",
+   "explanation": "**Genau:** In die Wand des Dottersacks nahe der Allantois.\n\nSie liegen dann im **extraembryonalen Mesoderm**, also außerhalb des Embryos. So sind sie vor somatischen Induktionsfaktoren geschützt, während im Embryo die Gastrulation läuft: Sie werden buchstäblich „beiseite gelegt“.",
    "source": "Skript Embryologie, S. 30"
   },
   {
@@ -297,20 +297,21 @@
    "question": "Warum ist es günstig, dass die Urkeimzellen zeitweise außerhalb des Embryos liegen?",
    "options": [
     {
-     "text": "Sie sind dort vor somatischen Induktionsfaktoren geschützt",
+     "text": "Schutz vor somatischen Induktionsfaktoren",
      "correct": true
     },
     {
-     "text": "Sie erhalten dort mehr Sauerstoff"
+     "text": "Bessere Versorgung mit Sauerstoff"
     },
     {
-     "text": "Sie können dort die Meiose vollständig abschließen"
+     "text": "Abschluss der ersten Reifeteilung"
     },
     {
-     "text": "Sie bilden dort die ersten Blutzellen"
+     "text": "Beteiligung an der Bildung der Blutzellen"
     }
    ],
-   "source": "Skript Embryologie, S. 30"
+   "source": "Skript Embryologie, S. 30",
+   "explanation": "**Genau:** Sie sind dort vor somatischen Induktionsfaktoren geschützt."
   },
   {
    "id": "pgc-woche46",
@@ -376,21 +377,21 @@
    "question": "Welche Aufgabe hat SCF (KITLG) während der Wanderung?",
    "options": [
     {
-     "text": "Erhält Motilität und Lebensfähigkeit der Urkeimzellen",
+     "text": "Erhält Motilität und Lebensfähigkeit der Zellen",
      "correct": true
     },
     {
-     "text": "Lockt die Urkeimzellen zur Genitalleiste",
+     "text": "Lockt die Zellen gezielt zur Genitalleiste",
      "explain": "Das macht SDF-1."
     },
     {
-     "text": "Löst die erste Reifeteilung aus"
+     "text": "Löst die erste Reifeteilung der Zellen aus"
     },
     {
-     "text": "Unterdrückt somatische Gene"
+     "text": "Unterdrückt somatische Gene in den Zellen"
     }
    ],
-   "explanation": "SCF ist ein **parakriner** Faktor aus den Zellen, die die wandernden Urkeimzellen umgeben.",
+   "explanation": "**Genau:** Erhält Motilität und Lebensfähigkeit der Urkeimzellen.\n\nSCF ist ein **parakriner** Faktor aus den Zellen, die die wandernden Urkeimzellen umgeben.",
    "source": "Skript Embryologie, S. 31"
   },
   {
@@ -611,10 +612,10 @@
      "correct": true
     },
     {
-     "text": "Nur das Fehlen von Testosteron"
+     "text": "Das Fehlen von Testosteron und AMH allein"
     },
     {
-     "text": "SOX9 und Fgf9"
+     "text": "SOX9 und Fgf9 aus der Gonadenanlage"
     },
     {
      "text": "AMH aus den Sertoli-Zellen"
@@ -769,7 +770,7 @@
    "question": "Was entsteht aus einer Zelle durch die Meiose?",
    "options": [
     {
-     "text": "Vier haploide, genetisch unterschiedliche Zellen",
+     "text": "Vier haploide, verschiedene Zellen",
      "correct": true
     },
     {
@@ -777,13 +778,13 @@
      "explain": "Das ist das Ergebnis der Mitose."
     },
     {
-     "text": "Vier diploide Zellen"
+     "text": "Vier diploide, verschiedene Zellen"
     },
     {
      "text": "Zwei haploide, identische Zellen"
     }
    ],
-   "explanation": "Genetische Vielfalt entsteht durch **Crossing-over** in der Prophase I und durch die zufällige Verteilung der homologen Chromosomen.",
+   "explanation": "**Genau:** Vier haploide, genetisch unterschiedliche Zellen.\n\nGenetische Vielfalt entsteht durch **Crossing-over** in der Prophase I und durch die zufällige Verteilung der homologen Chromosomen.",
    "source": "Skript Embryologie, S. 33"
   },
   {
@@ -839,7 +840,7 @@
    "question": "Bis wann vermehren sich die weiblichen Keimzellen durch Mitose?",
    "options": [
     {
-     "text": "Bis maximal zur 24. SSW",
+     "text": "Bis zur 24. SSW",
      "correct": true
     },
     {
@@ -853,7 +854,7 @@
      "explain": "Zu dieser Zeit beginnt schon die erste Meiose."
     }
    ],
-   "explanation": "Danach proliferieren weibliche Keimzellen **nie wieder**. Der Vorrat an Eizellen steht vor der Geburt fest.",
+   "explanation": "**Genau:** Bis maximal zur 24. SSW.\n\nDanach proliferieren weibliche Keimzellen **nie wieder**. Der Vorrat an Eizellen steht vor der Geburt fest.",
    "source": "Skript Embryologie, S. 34"
   },
   {
@@ -862,11 +863,11 @@
    "question": "Wann beginnt die erste meiotische Teilung der weiblichen Keimzellen?",
    "options": [
     {
-     "text": "Etwa in der 8. Embryonalwoche",
+     "text": "In der 8. Embryonalwoche",
      "correct": true
     },
     {
-     "text": "Bei der Geburt"
+     "text": "In den Wochen nach der Geburt"
     },
     {
      "text": "Zu Beginn der Pubertät",
@@ -1258,13 +1259,13 @@
      "correct": true
     },
     {
-     "text": "Es ernährt die Oozyte"
+     "text": "Es versorgt die Oozyte mit Nährstoffen"
     },
     {
-     "text": "Es ist die Eintrittsstelle des Spermiums"
+     "text": "Es markiert die Eintrittsstelle des Spermiums"
     },
     {
-     "text": "Es bildet die Zona pellucida"
+     "text": "Es bildet die Glykoproteine der Zona pellucida"
     }
    ],
    "explanation": "Durch die **ungleiche Teilung** behält eine Eizelle fast das ganze Zytoplasma mit mRNA, Mitochondrien und Nährstoffen.",
@@ -1532,20 +1533,20 @@
    "question": "Was ist der Unterschied zwischen Spermatogenese und Spermiogenese?",
    "options": [
     {
-     "text": "Spermiogenese ist nur die Umformung der Spermatide zum Spermium",
+     "text": "Spermiogenese ist nur die Umformung der Spermatide",
      "correct": true
     },
     {
-     "text": "Spermiogenese umfasst nur die Meiose"
+     "text": "Spermiogenese umfasst nur die beiden Reifeteilungen"
     },
     {
-     "text": "Spermatogenese findet im Nebenhoden statt, Spermiogenese im Hoden"
+     "text": "Spermatogenese läuft im Nebenhoden, Spermiogenese im Hoden"
     },
     {
-     "text": "Es gibt keinen, beide Begriffe sind gleichbedeutend"
+     "text": "Spermiogenese ist die Vermehrung der Spermatogonien"
     }
    ],
-   "explanation": "**Spermatogenese:** Spermatogonie Typ B bis Spermatide (mit Meiose).\n**Spermiogenese:** kugelige Spermatide bis Spermium mit Kopf und Schwanz, ohne Teilung.",
+   "explanation": "**Genau:** Spermiogenese ist nur die Umformung der Spermatide zum Spermium.\n\n**Spermatogenese:** Spermatogonie Typ B bis Spermatide (mit Meiose).\n**Spermiogenese:** kugelige Spermatide bis Spermium mit Kopf und Schwanz, ohne Teilung.",
    "source": "Skript Embryologie, S. 38"
   },
   {
@@ -1576,22 +1577,23 @@
    "question": "Was machen die Sertoli-Zellen?",
    "options": [
     {
-     "text": "Bilden die Blut-Hoden-Schranke und lenken die Keimzellentwicklung unter FSH",
+     "text": "Bilden die Blut-Hoden-Schranke unter FSH",
      "correct": true
     },
     {
-     "text": "Bilden Testosteron unter LH und geben es an das Blut ab",
+     "text": "Bilden Testosteron unter LH",
      "explain": "Das machen Leydig-Zellen."
     },
     {
-     "text": "Speichern reife Spermien",
+     "text": "Speichern reife Spermien bis zur Ejakulation",
      "explain": "Das macht der Nebenhoden."
     },
     {
-     "text": "Teilen sich zu Spermatogonien"
+     "text": "Teilen sich mitotisch zu Spermatogonien"
     }
    ],
-   "source": "Skript Embryologie, S. 38"
+   "source": "Skript Embryologie, S. 38",
+   "explanation": "**Genau:** Bilden die Blut-Hoden-Schranke und lenken die Keimzellentwicklung unter FSH."
   },
   {
    "id": "spg-leydig",
@@ -2057,7 +2059,7 @@
      "correct": true
     },
     {
-     "text": "Sie lösen die Zona pellucida auf",
+     "text": "Sie liefern Enzyme zum Auflösen der Zona pellucida",
      "explain": "Das macht das Akrosom."
     },
     {
@@ -2065,7 +2067,7 @@
      "explain": "Dieses stammt von der Eizelle."
     },
     {
-     "text": "Sie ersetzen den Zellkern"
+     "text": "Sie liefern Calcium für die Eizellaktivierung"
     }
    ],
    "source": "Skript Embryologie, S. 40"

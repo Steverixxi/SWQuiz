@@ -72,13 +72,13 @@
      "correct": true
     },
     {
-     "text": "Hypoblast"
+     "text": "Haftstiel"
     },
     {
-     "text": "Somiten"
+     "text": "Somitenpaare"
     },
     {
-     "text": "Allantois"
+     "text": "Allantoisgang"
     }
    ],
    "explanation": "Die Chorda (bzw. Chordaplatte) sendet Signale an das darüberliegende Ektoderm. Dieses wird medial zu **Neuroektoderm**, lateral zu **Oberflächenektoderm**. Das Prinzip der Induktion entdeckten Spemann und Mangold.",
@@ -106,11 +106,11 @@
    "question": "Was ist die Chordaplatte?",
    "options": [
     {
-     "text": "Nach kranial eingewanderte Zellen, die flach unter dem Ektoderm liegen",
+     "text": "Zellen, die flach unter dem Ektoderm liegen",
      "correct": true
     },
     {
-     "text": "Verdickung des Ektoderms am Rand der Neuralrinne"
+     "text": "Zellen, die den Neuroporus anterior verschließen"
     },
     {
      "text": "Seitlicher Teil des Mesoderms"
@@ -119,7 +119,8 @@
      "text": "Kontakt von Ektoderm und Endoderm am kaudalen Ende"
     }
    ],
-   "source": "Skript Embryologie, S. 101"
+   "source": "Skript Embryologie, S. 101",
+   "explanation": "**Genau:** Nach kranial eingewanderte Zellen, die flach unter dem Ektoderm liegen."
   },
   {
    "id": "neu-platte-bild-1",
@@ -227,20 +228,20 @@
    "question": "Was entsteht aus dem prächordalen Mesoderm laut Skript?",
    "options": [
     {
-     "text": "Zwischenhirn und Mesenchym der Augenanlagen",
+     "text": "Zwischenhirn und Mesenchym der Augen",
      "correct": true
     },
     {
      "text": "Harnblase und Urachus im Haftstiel"
     },
     {
-     "text": "Nuclei pulposi"
+     "text": "Nuclei pulposi der Bandscheiben"
     },
     {
-     "text": "Nebennierenmark"
+     "text": "Nebennierenmark und Ganglien"
     }
    ],
-   "explanation": "Es sind die ersten mesenchymähnlichen Zellen, die mit dem Chordafortsatz verbunden bleiben. Genau genommen **induziert** das prächordale Mesoderm das Vorderhirn (Dienzephalon) und liefert Mesenchym. Merke für die Prüfung die Formulierung des Skripts.",
+   "explanation": "**Genau:** Zwischenhirn und Mesenchym der Augenanlagen.\n\nEs sind die ersten mesenchymähnlichen Zellen, die mit dem Chordafortsatz verbunden bleiben. Genau genommen **induziert** das prächordale Mesoderm das Vorderhirn (Dienzephalon) und liefert Mesenchym. Merke für die Prüfung die Formulierung des Skripts.",
    "source": "Skript Embryologie, S. 102"
   },
   {
@@ -293,20 +294,21 @@
    "question": "Was ist die Allantois?",
    "options": [
     {
-     "text": "Aussackung des Dottersackepithels in den Haftstiel",
+     "text": "Aussackung des Dottersacks in den Haftstiel",
      "correct": true
     },
     {
      "text": "Aussackung des Amnions in die Chorionhöhle"
     },
     {
-     "text": "Rest des Primitivstreifens"
+     "text": "Rest des Primitivstreifens am Steiß"
     },
     {
      "text": "Ausstülpung des Vorderdarms"
     }
    ],
-   "source": "Skript Embryologie, S. 104"
+   "source": "Skript Embryologie, S. 104",
+   "explanation": "**Genau:** Aussackung des Dottersackepithels in den Haftstiel."
   },
   {
    "id": "all-aufgabe",
@@ -314,20 +316,21 @@
    "question": "Welche Aufgabe hat die Allantois?",
    "options": [
     {
-     "text": "Sie stabilisiert den Haftstiel und bereitet die Gefäßverbindung zur Plazenta vor",
+     "text": "Sie stabilisiert den Haftstiel",
      "correct": true
     },
     {
-     "text": "Sie bildet Fruchtwasser und speichert Harnstoff wie beim Vogel"
+     "text": "Sie speichert Harnstoff wie beim Vogel"
     },
     {
      "text": "Sie induziert die Neuralplatte"
     },
     {
-     "text": "Sie speichert Dotter"
+     "text": "Sie speichert Dotter für die ersten Wochen"
     }
    ],
-   "source": "Skript Embryologie, S. 104"
+   "source": "Skript Embryologie, S. 104",
+   "explanation": "**Genau:** Sie stabilisiert den Haftstiel und bereitet die Gefäßverbindung zur Plazenta vor."
   },
   {
    "id": "all-urachus",
@@ -339,14 +342,14 @@
      "correct": true
     },
     {
-     "text": "Ductus arteriosus zwischen Aorta und Lunge"
+     "text": "A. umbilicalis in der Plica umbilicalis medialis"
     },
     {
-     "text": "Ductus omphaloentericus",
+     "text": "Meckel-Divertikel am unteren Dünndarm",
      "explain": "Das ist der Dottersackgang."
     },
     {
-     "text": "Ureter"
+     "text": "Ligamentum teres hepatis an der Leber"
     }
    ],
    "explanation": "Der Urachus verbindet den Apex der **Harnblase** mit dem **Nabel**.",
@@ -379,7 +382,7 @@
    "question": "Was geschieht an Tag 18 mit der Chordaplatte?",
    "options": [
     {
-     "text": "Sie wölbt sich nach ventral vor und die Chorda dorsalis entsteht",
+     "text": "Sie wölbt sich vor und wird zur Chorda dorsalis",
      "correct": true
     },
     {
@@ -392,7 +395,8 @@
      "text": "Sie schließt sich dorsal zum Neuralrohr"
     }
    ],
-   "source": "Skript Embryologie, S. 105"
+   "source": "Skript Embryologie, S. 105",
+   "explanation": "**Genau:** Sie wölbt sich nach ventral vor und die Chorda dorsalis entsteht."
   },
   {
    "id": "cho-reste",
@@ -400,21 +404,22 @@
    "question": "Wo findet man beim Erwachsenen Reste der Chorda dorsalis?",
    "options": [
     {
-     "text": "Im Nucleus pulposus der Bandscheiben",
+     "text": "Im Nucleus pulposus",
      "correct": true
     },
     {
-     "text": "Im Rückenmark"
+     "text": "Im Zentralkanal des Rückenmarks"
     },
     {
      "text": "Im Anulus fibrosus",
      "explain": "Er entsteht aus dem Sklerotom."
     },
     {
-     "text": "Im Steißbein als Endknospe"
+     "text": "In den Spinalganglien"
     }
    ],
-   "source": "Skript Embryologie, S. 106"
+   "source": "Skript Embryologie, S. 106",
+   "explanation": "**Genau:** Im Nucleus pulposus der Bandscheiben."
   },
   {
    "id": "cho-laengs-bild-1",
@@ -938,21 +943,22 @@
    "question": "Bis wohin reicht das Rohr der primären Neurulation nach kaudal?",
    "options": [
     {
-     "text": "Bis auf Höhe der späteren Lendenwirbelsäule",
+     "text": "Bis zur späteren Lendenwirbelsäule",
      "correct": true
     },
     {
-     "text": "Bis auf Höhe der Halswirbelsäule"
+     "text": "Bis zur späteren Halswirbelsäule"
     },
     {
      "text": "Bis auf Höhe des 5. Brustwirbels"
     },
     {
-     "text": "Bis zur Steißbeinspitze",
+     "text": "Bis zur Spitze des späteren Steißbeins",
      "explain": "Der Rest entsteht durch sekundäre Neurulation."
     }
    ],
-   "source": "Skript Embryologie, S. 107"
+   "source": "Skript Embryologie, S. 107",
+   "explanation": "**Genau:** Bis auf Höhe der späteren Lendenwirbelsäule."
   },
   {
    "id": "neu-rohr-bild-1",
@@ -1227,13 +1233,13 @@
      "correct": true
     },
     {
-     "text": "Weil sie die Implantation auslöst"
+     "text": "Weil sie die Implantation an Tag 6 auslöst"
     },
     {
-     "text": "Weil sie nur im 3. Trimenon wirkt"
+     "text": "Weil sie nach der 4. Woche nicht mehr resorbiert wird"
     },
     {
-     "text": "Weil sie nur bei Beginn vor der Ovulation resorbiert wird"
+     "text": "Weil sie die Zellteilung der Zygote startet"
     }
    ],
    "explanation": "Zu diesem Zeitpunkt wissen viele Frauen noch nichts von der Schwangerschaft. Allgemeinwissen, ergänzt zur Folie über Neuralrohrdefekte.",
@@ -1249,13 +1255,13 @@
      "correct": true
     },
     {
-     "text": "Vor Bildung der Neuralplatte"
+     "text": "Vor der ersten Anlage der Neuralplatte"
     },
     {
-     "text": "Gleichzeitig mit der Gastrulation"
+     "text": "Gleichzeitig mit Beginn der Gastrulation"
     },
     {
-     "text": "Nach der 8. Woche"
+     "text": "Nach Abschluss der gesamten Organogenese"
     }
    ],
    "source": "Skript Embryologie, S. 112"
@@ -1282,7 +1288,13 @@
      "correct": true
     },
     {
-     "text": "Allantois"
+     "text": "Wand der Allantois"
+    },
+    {
+     "text": "Septum transversum"
+    },
+    {
+     "text": "Epithel des Dottergangs"
     }
    ],
    "source": "Skript Embryologie, S. 112"
@@ -1293,21 +1305,22 @@
    "question": "Wie entsteht das Neuralrohr bei der sekundären Neurulation?",
    "options": [
     {
-     "text": "Aus einem soliden Zellstrang, der sich aushöhlt",
+     "text": "Ein solider Zellstrang höhlt sich aus",
      "correct": true
     },
     {
-     "text": "Durch Auffaltung zweier Neuralfalten",
+     "text": "Zwei Neuralfalten falten sich auf",
      "explain": "Das ist die primäre Neurulation."
     },
     {
-     "text": "Durch Verschmelzung von Somiten"
+     "text": "Mehrere Somiten verschmelzen miteinander"
     },
     {
-     "text": "Durch Einstülpung der Allantois"
+     "text": "Die Allantois stülpt sich ein"
     }
    ],
-   "source": "Skript Embryologie, S. 100, 112"
+   "source": "Skript Embryologie, S. 100, 112",
+   "explanation": "**Genau:** Aus einem soliden Zellstrang, der sich aushöhlt."
   },
   {
    "id": "neu-endknospe-bild-1",

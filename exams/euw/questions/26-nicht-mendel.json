@@ -94,10 +94,10 @@
      "text": "Das Risiko ist genau 0 %, weil die Eltern gesund sind"
     },
     {
-     "text": "Das Risiko ist 25 %"
+     "text": "Das Wiederholungsrisiko beträgt 25 % wie bei rezessiven"
     },
     {
-     "text": "Das Risiko ist 50 %"
+     "text": "Das Wiederholungsrisiko beträgt 50 % wie bei dominanten"
     }
    ],
    "explanation": "Ein **Keimzellmosaik** lässt sich im Blut der Eltern oft nicht nachweisen.",
@@ -109,21 +109,22 @@
    "question": "Was ist genomisches Imprinting?",
    "options": [
     {
-     "text": "Die Aktivität eines Gens hängt davon ab, ob es von Mutter oder Vater stammt",
+     "text": "Die Genaktivität hängt vom vererbenden Elternteil ab",
      "correct": true
     },
     {
-     "text": "Ein Gen mutiert bei jeder Weitergabe"
+     "text": "Ein Gen mutiert bei jeder Weitergabe an die Kinder"
     },
     {
-     "text": "Ein X-Chromosom wird in jeder Zelle zufällig und dauerhaft stillgelegt",
+     "text": "Ein X-Chromosom wird zufällig und dauerhaft stillgelegt",
      "explain": "X-Inaktivierung."
     },
     {
-     "text": "Zwei Gene werden gemeinsam vererbt"
+     "text": "Zwei benachbarte Gene werden gemeinsam vererbt"
     }
    ],
-   "source": "Nicht-Mendelsche Genetik, S. 7"
+   "source": "Nicht-Mendelsche Genetik, S. 7",
+   "explanation": "**Genau:** Die Aktivität eines Gens hängt davon ab, ob es von Mutter oder Vater stammt."
   },
   {
    "id": "imp-zahl",
@@ -160,10 +161,10 @@
      "text": "B, weil es dominant ist"
     },
     {
-     "text": "Eine Mischform"
+     "text": "Mischform, weil beide Allele wirken"
     },
     {
-     "text": "Beide gleichzeitig"
+     "text": "Beide Merkmale nebeneinander, weil kodominant"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 7"
@@ -186,20 +187,21 @@
    "question": "Warum gehen Imprints nach der Befruchtung nicht verloren?",
    "options": [
     {
-     "text": "Imprinting-Regionen sind vor der genomweiten Demethylierung geschützt",
+     "text": "Sie sind vor der Demethylierung geschützt",
      "correct": true
     },
     {
-     "text": "Es gibt nach der Befruchtung keine Demethylierung"
+     "text": "Nach der Befruchtung gibt es keine Demethylierung"
     },
     {
-     "text": "Sie werden sofort neu gesetzt"
+     "text": "Sie werden von der Plazenta sofort neu gesetzt"
     },
     {
-     "text": "Sie liegen auf der mtDNA"
+     "text": "Sie liegen auf der mitochondrialen DNA"
     }
    ],
-   "source": "Nicht-Mendelsche Genetik, S. 8"
+   "source": "Nicht-Mendelsche Genetik, S. 8",
+   "explanation": "**Genau:** Imprinting-Regionen sind vor der genomweiten Demethylierung geschützt."
   },
   {
    "id": "imp-fehler",
@@ -336,7 +338,7 @@
      "explain": "Ca. 1 %."
     },
     {
-     "text": "Angelman-Syndrom",
+     "text": "Beckwith-Wiedemann-Syndrom",
      "explain": "Ca. 4 %."
     },
     {
@@ -473,7 +475,7 @@
      "correct": true
     },
     {
-     "text": "Karyotyp"
+     "text": "Karyotyp aus Blut"
     },
     {
      "text": "Standard-Exom"
@@ -514,14 +516,14 @@
      "correct": true
     },
     {
-     "text": "Antiepileptika als Standard",
+     "text": "Antiepileptika und Schlaftherapie",
      "explain": "Angelman."
     },
     {
-     "text": "Enzymersatz"
+     "text": "Enzymersatz und Physiotherapie"
     },
     {
-     "text": "Folsäure"
+     "text": "Folsäure und Vitamin D"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 13"
@@ -582,6 +584,12 @@
     {
      "text": "Kleinwuchs",
      "explain": "Silver-Russell."
+    },
+    {
+     "text": "Dreieckiges Gesicht"
+    },
+    {
+     "text": "Hyperphagie ab dem Kleinkindalter"
     }
    ],
    "explanation": "**Tumorscreening** wegen Wilms-Tumor und Hepatoblastom.",
@@ -693,20 +701,20 @@
    "question": "Welche Folge hat die CAG-Verlängerung im Huntingtin?",
    "options": [
     {
-     "text": "Zu langer Polyglutamin-Abschnitt, das Protein verklumpt",
+     "text": "Das Protein verklumpt",
      "correct": true
     },
     {
-     "text": "Das Gen geht vollständig verloren"
+     "text": "Das Protein fehlt vollständig"
     },
     {
-     "text": "Das Gen wird methyliert und es entsteht kein Protein"
+     "text": "Das Gen wird methyliert"
     },
     {
      "text": "Das Leseraster verschiebt sich"
     }
    ],
-   "explanation": "CAG = Glutamin. Geschädigt wird vor allem das **Striatum**.",
+   "explanation": "**Genau:** Zu langer Polyglutamin-Abschnitt, das Protein verklumpt.\n\nCAG = Glutamin. Geschädigt wird vor allem das **Striatum**.",
    "source": "Nicht-Mendelsche Genetik, S. 17"
   },
   {
@@ -732,6 +740,12 @@
     },
     {
      "text": "Muskelschwund der Waden"
+    },
+    {
+     "text": "Nachtblindheit"
+    },
+    {
+     "text": "Angiokeratome"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 18"
@@ -749,10 +763,10 @@
      "text": "Pflicht für alle Verwandten"
     },
     {
-     "text": "Nur nach Symptombeginn erlaubt"
+     "text": "Erst nach Symptombeginn erlaubt"
     },
     {
-     "text": "Er wird mit einem Karyotyp durchgeführt"
+     "text": "Bei Kindern so früh wie möglich"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 18"
@@ -812,20 +826,20 @@
    "question": "Warum sind Geschwister mit derselben mtDNA-Variante unterschiedlich stark betroffen?",
    "options": [
     {
-     "text": "Zufällige Verteilung und Flaschenhals in der Eizelle",
+     "text": "Zufällige Verteilung der mtDNA in die Eizellen",
      "correct": true
     },
     {
-     "text": "Verschiedene Väter"
+     "text": "Verschiedene mtDNA der beiden Väter"
     },
     {
      "text": "Zufällige X-Inaktivierung in den Muskelzellen"
     },
     {
-     "text": "Imprinting"
+     "text": "Imprinting der mtDNA in der Eizelle"
     }
    ],
-   "explanation": "Symptome treten erst ab einem **Schwellenwert** mutierter mtDNA auf.",
+   "explanation": "**Genau:** Zufällige Verteilung und Flaschenhals in der Eizelle.\n\nSymptome treten erst ab einem **Schwellenwert** mutierter mtDNA auf.",
    "source": "Nicht-Mendelsche Genetik, S. 21"
   },
   {
@@ -838,13 +852,13 @@
      "correct": true
     },
     {
-     "text": "50 %"
+     "text": "Genau 25 %"
     },
     {
-     "text": "25 %"
+     "text": "Etwa 50 %"
     },
     {
-     "text": "100 %"
+     "text": "Fast 100 %"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 21"
@@ -925,20 +939,21 @@
    "question": "Was geschieht bei der Mitochondrienspende (Vorkerntransfer)?",
    "options": [
     {
-     "text": "Die Vorkerne der Eltern kommen in eine entkernte Spender-Eizelle",
+     "text": "Vorkerne kommen in eine entkernte Spender-Eizelle",
      "correct": true
     },
     {
      "text": "Mitochondrien werden ins Blut des Kindes gespritzt"
     },
     {
-     "text": "Die mtDNA wird mit CRISPR repariert"
+     "text": "Die mtDNA wird in der Eizelle mit CRISPR repariert"
     },
     {
      "text": "Spermien bringen gesunde Mitochondrien mit"
     }
    ],
-   "source": "Nicht-Mendelsche Genetik, S. 22"
+   "source": "Nicht-Mendelsche Genetik, S. 22",
+   "explanation": "**Genau:** Die Vorkerne der Eltern kommen in eine entkernte Spender-Eizelle."
   },
   {
    "id": "th-bild",
@@ -967,20 +982,20 @@
    "question": "Was gilt für Tumorsuppressorgene?",
    "options": [
     {
-     "text": "In der Zelle rezessiv, in der Familie dominant vererbte Veranlagung",
+     "text": "In der Zelle rezessiv, in der Familie dominant",
      "correct": true
     },
     {
      "text": "In der Zelle dominant, in der Familie rezessiv"
     },
     {
-     "text": "Sie fördern die Zellteilung"
+     "text": "In der Zelle und in der Familie dominant"
     },
     {
-     "text": "Ein Treffer genügt immer"
+     "text": "In der Zelle und in der Familie rezessiv"
     }
    ],
-   "explanation": "Sie sind die **Bremsen** der Zellteilung. Erst wenn beide Kopien ausfallen, entsteht der Tumor (Verlust der Heterozygotie).",
+   "explanation": "**Genau:** In der Zelle rezessiv, in der Familie dominant vererbte Veranlagung.\n\nSie sind die **Bremsen** der Zellteilung. Erst wenn beide Kopien ausfallen, entsteht der Tumor (Verlust der Heterozygotie).",
    "source": "Nicht-Mendelsche Genetik, S. 24"
   },
   {
@@ -1068,7 +1083,7 @@
      "text": "Lisch-Knötchen, Kontrolle in einem Jahr"
     },
     {
-     "text": "Normaler Rotreflex, nichts"
+     "text": "Normaler Rotreflex, keine Kontrolle nötig"
     }
    ],
    "image": "images/gen-leukokorie.jpg",
@@ -1088,10 +1103,10 @@
      "text": "25 %, Penetranz 100 %"
     },
     {
-     "text": "5 %, Penetranz 50 %"
+     "text": "50 %, Penetranz ca. 10 %"
     },
     {
-     "text": "0 %"
+     "text": "25 %, Penetranz ca. 50 %"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 25"
@@ -1171,20 +1186,20 @@
    "question": "Worauf beruht das Wiederholungsrisiko bei multifaktoriellen Krankheiten?",
    "options": [
     {
-     "text": "Auf Erfahrungswerten, bei Verwandten 1. Grades meist wenige Prozent",
+     "text": "Auf Erfahrungswerten aus Familienstudien",
      "correct": true
     },
     {
-     "text": "Auf den Mendel-Regeln, bei Verwandten 1. Grades immer 25 %"
+     "text": "Auf den Mendel-Regeln mit festen 25 %"
     },
     {
-     "text": "Immer 50 %"
+     "text": "Auf der Penetranz eines einzelnen Gens"
     },
     {
      "text": "Auf der Zahl der Chromosomen"
     }
    ],
-   "explanation": "Es steigt mit der **Zahl** der Erkrankten und der **Schwere**.",
+   "explanation": "**Genau:** Auf Erfahrungswerten, bei Verwandten 1. Grades meist wenige Prozent.\n\nEs steigt mit der **Zahl** der Erkrankten und der **Schwere**.",
    "source": "Nicht-Mendelsche Genetik, S. 27"
   },
   {
@@ -1230,20 +1245,21 @@
    "question": "Warum erkranken Verwandte bei multifaktoriellen Krankheiten häufiger?",
    "options": [
     {
-     "text": "Ihre Kurve der Anfälligkeit ist nach rechts verschoben",
+     "text": "Sie tragen im Schnitt mehr Risikofaktoren",
      "correct": true
     },
     {
-     "text": "Ihre Schwelle fehlt"
+     "text": "Ihre Schwelle für die Krankheit fehlt vollständig"
     },
     {
-     "text": "Sie haben ein Chromosom zu viel"
+     "text": "Sie haben häufig ein Chromosom zu viel"
     },
     {
      "text": "Sie tragen immer dieselbe Einzelmutation"
     }
    ],
-   "source": "Nicht-Mendelsche Genetik, S. 29"
+   "source": "Nicht-Mendelsche Genetik, S. 29",
+   "explanation": "**Genau:** Ihre Kurve der Anfälligkeit ist nach rechts verschoben."
   },
   {
    "id": "car-pylorus",
@@ -1335,6 +1351,12 @@
     },
     {
      "text": "Weißer Pupillenreflex"
+    },
+    {
+     "text": "Galliges Erbrechen am ersten Lebenstag"
+    },
+    {
+     "text": "Heilung durch Pankreasenzyme"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 30"
@@ -1345,17 +1367,17 @@
    "question": "Welche Untersuchung der Hüfte ist in Österreich Teil des Mutter-Kind-Passes?",
    "options": [
     {
-     "text": "Hüftsonografie nach Graf",
+     "text": "Sonografie nach Graf",
      "correct": true
     },
     {
      "text": "Röntgen nach Silence"
     },
     {
-     "text": "MRT"
+     "text": "MRT der Hüfte"
     },
     {
-     "text": "Szintigrafie"
+     "text": "Szintigrafie des Skeletts"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 31"
@@ -1384,6 +1406,9 @@
     {
      "text": "Beginn nach dem positiven Test reicht immer aus",
      "explain": "Das Neuralrohr ist dann oft schon geschlossen."
+    },
+    {
+     "text": "4 mg täglich für alle Frauen"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 32"
@@ -1566,13 +1591,13 @@
      "correct": true
     },
     {
-     "text": "Immer Gen aus, wie bei DNA"
+     "text": "Immer aus, wie bei der DNA"
     },
     {
-     "text": "Immer Gen an"
+     "text": "Immer an, wie bei Acetylierung"
     },
     {
-     "text": "Keine"
+     "text": "Keine Wirkung auf die Genaktivität"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 35–36"
@@ -1590,10 +1615,10 @@
      "text": "Verschiedenes Aussehen durch Neumutationen im Fell-Gen"
     },
     {
-     "text": "Mendelsche Aufspaltung 3 : 1"
+     "text": "Aufspaltung der Fellfarbe nach Mendel im Verhältnis 3 : 1"
     },
     {
-     "text": "Mitochondriale Vererbung"
+     "text": "Vererbung der Fellfarbe über die Mitochondrien"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 34"
@@ -1631,10 +1656,10 @@
      "text": "Mutierte Tumorsuppressorgene durch gesunde ersetzen"
     },
     {
-     "text": "Die DNA-Sequenz reparieren"
+     "text": "Mutierte DNA-Sequenzen direkt reparieren"
     },
     {
-     "text": "Telomere verlängern"
+     "text": "Telomere der Zellen wieder verlängern"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 37"
@@ -1669,17 +1694,17 @@
    "question": "Wie viel des Genoms kodiert für Proteine?",
    "options": [
     {
-     "text": "Ca. 1,5 %",
+     "text": "1,5 %",
      "correct": true
     },
     {
-     "text": "Ca. 15 %"
+     "text": "15 %"
     },
     {
-     "text": "Ca. 50 %"
+     "text": "50 %"
     },
     {
-     "text": "Ca. 98 %"
+     "text": "98 %"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 38"
@@ -1708,6 +1733,9 @@
     {
      "text": "Valproat ist Mittel der Wahl",
      "explain": "Kontraindiziert."
+    },
+    {
+     "text": "Weitergabe über Mutter und Vater zu je 50 %"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 43"
@@ -1743,13 +1771,13 @@
      "correct": true
     },
     {
-     "text": "Die Krankheit verschwindet"
+     "text": "Es entsteht ein MELAS-Syndrom"
     },
     {
-     "text": "Es entsteht LHON"
+     "text": "Es entsteht eine LHON"
     },
     {
-     "text": "Die Variante wird auf Söhne vererbt"
+     "text": "Die Symptome werden milder"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 45"
@@ -1919,10 +1947,10 @@
      "text": "Immer maternal, denn POLG liegt in der mtDNA"
     },
     {
-     "text": "Nur über das Y-Chromosom"
+     "text": "Paternal, denn POLG kommt mit dem Spermium"
     },
     {
-     "text": "Gar nicht, sie sind immer erworben"
+     "text": "Gar nicht, denn sie sind immer erworben"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 22"
@@ -1940,10 +1968,10 @@
      "text": "Niereninsuffizienz im Kindesalter"
     },
     {
-     "text": "Rezidivierende Pneumothoraces"
+     "text": "Wiederholte Pneumothoraces"
     },
     {
-     "text": "Leukokorie"
+     "text": "Hautkrebs und Lichtempfindlichkeit"
     }
    ],
    "source": "Nicht-Mendelsche Genetik, S. 18"

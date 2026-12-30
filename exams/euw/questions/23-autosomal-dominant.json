@@ -58,7 +58,7 @@
      "text": "Das Gen liegt auf der mtDNA"
     },
     {
-     "text": "Das Gen wirkt nur bei Männern"
+     "text": "Das Gen liegt auf dem Y-Chromosom"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 5"
@@ -233,17 +233,17 @@
    "question": "Warum ist das LDL bei Familiärer Hypercholesterinämie erhöht?",
    "options": [
     {
-     "text": "Zu wenige LDL-Rezeptoren entfernen LDL aus dem Blut",
+     "text": "Zu wenige Rezeptoren entfernen LDL aus dem Blut",
      "correct": true
     },
     {
      "text": "Der Darm nimmt durch einen Gendefekt zu viel Fett auf"
     },
     {
-     "text": "Die Leber bildet kein HDL"
+     "text": "Die Leber wandelt HDL vermehrt in LDL um"
     },
     {
-     "text": "Die Niere scheidet kein LDL aus"
+     "text": "Die Niere scheidet zu wenig LDL aus"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 10"
@@ -280,7 +280,7 @@
      "text": "Marfan-Syndrom"
     },
     {
-     "text": "Osteogenesis imperfecta"
+     "text": "Osteogenesis imperfecta Typ I"
     }
    ],
    "image": "images/gen-arcus.jpg",
@@ -293,7 +293,7 @@
    "question": "Welcher Befund ist hier zu sehen?",
    "options": [
     {
-     "text": "Xanthome (Fettablagerungen)",
+     "text": "Xanthome",
      "correct": true
     },
     {
@@ -307,7 +307,7 @@
     }
    ],
    "image": "images/gen-xanthom.jpg",
-   "explanation": "Typische Orte sind Sehnen an Ellenbogen, Knien, Knöcheln und Händen.",
+   "explanation": "**Genau:** Xanthome (Fettablagerungen).\n\nTypische Orte sind Sehnen an Ellenbogen, Knien, Knöcheln und Händen.",
    "source": "Autosomal-dominanter Erbgang, S. 10"
   },
   {
@@ -316,14 +316,14 @@
    "question": "Welche Folge droht unbehandelt bei heterozygoter FH?",
    "options": [
     {
-     "text": "Herzinfarkt oft vor dem 50.–60. Lebensjahr",
+     "text": "Herzinfarkt oft vor dem 60. Lebensjahr",
      "correct": true
     },
     {
-     "text": "Nierenversagen mit 20 Jahren"
+     "text": "Nierenversagen oft vor dem 20. Lebensjahr"
     },
     {
-     "text": "Erblindung im Kindesalter"
+     "text": "Erblindung im frühen Kindesalter"
     },
     {
      "text": "Keine, das LDL normalisiert sich"
@@ -374,17 +374,17 @@
    "question": "Ab welchem Alter gibt man Kindern mit FH meist Statine?",
    "options": [
     {
-     "text": "Ab ca. 8–10 Jahren",
+     "text": "Ab ca. 8 Jahren",
      "correct": true
     },
     {
      "text": "Ab der Geburt"
     },
     {
-     "text": "Ab 18 Jahren"
+     "text": "Ab ca. 18 Jahren"
     },
     {
-     "text": "Ab 40 Jahren"
+     "text": "Ab ca. 40 Jahren"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 11"
@@ -395,20 +395,20 @@
    "question": "Was ist Kaskadenscreening?",
    "options": [
     {
-     "text": "Testung aller Verwandten 1. Grades einer betroffenen Person",
+     "text": "Testung der Verwandten einer betroffenen Person",
      "correct": true
     },
     {
-     "text": "Testung aller Neugeborenen eines Landes auf eine Krankheit"
+     "text": "Testung aller Neugeborenen auf eine Krankheit"
     },
     {
-     "text": "Wiederholte Tests derselben Person"
+     "text": "Wiederholte Testung derselben Person"
     },
     {
-     "text": "Test nur bei Schwangeren"
+     "text": "Testung vieler Gene in einem Schritt"
     }
    ],
-   "explanation": "Jede:r Verwandte 1. Grades hat ein 50-%-Risiko. Früh behandelte Kinder haben eine fast normale Lebenserwartung.",
+   "explanation": "**Genau:** Testung aller Verwandten 1. Grades einer betroffenen Person.\n\nJede:r Verwandte 1. Grades hat ein 50-%-Risiko. Früh behandelte Kinder haben eine fast normale Lebenserwartung.",
    "source": "Autosomal-dominanter Erbgang, S. 11"
   },
   {
@@ -424,10 +424,10 @@
      "text": "Einseitiges Nierenzellkarzinom mit Einblutungen"
     },
     {
-     "text": "Hufeisenniere"
+     "text": "Hufeisenniere mit gestautem Nierenbecken"
     },
     {
-     "text": "Akute Pyelonephritis"
+     "text": "Akute Pyelonephritis mit Abszessen"
     }
    ],
    "image": "images/gen-adpkd.jpg",
@@ -472,20 +472,20 @@
    "question": "An welche Gefäßkomplikation muss man bei ADPKD denken?",
    "options": [
     {
-     "text": "Intrakranielle Aneurysmen (ca. 10 %)",
+     "text": "Intrakranielle Aneurysmen",
      "correct": true
     },
     {
-     "text": "Tiefe Beinvenenthrombose"
+     "text": "Tiefe Beinvenenthrombosen"
     },
     {
      "text": "Koarktation der Aorta"
     },
     {
-     "text": "Varizen"
+     "text": "Ösophagusvarizen"
     }
    ],
-   "explanation": "Bei Familienanamnese für Aneurysmen oder Subarachnoidalblutung: **MRA-Screening**.",
+   "explanation": "**Genau:** Intrakranielle Aneurysmen (ca. 10 %).\n\nBei Familienanamnese für Aneurysmen oder Subarachnoidalblutung: **MRA-Screening**.",
    "source": "Autosomal-dominanter Erbgang, S. 12"
   },
   {
@@ -583,20 +583,20 @@
    "question": "Warum entstehen Zysten nur an einzelnen Stellen, obwohl alle Zellen die Variante tragen?",
    "options": [
     {
-     "text": "Es braucht einen zweiten, somatischen Treffer in der Zelle",
+     "text": "Es braucht einen zweiten, somatischen Treffer",
      "correct": true
     },
     {
-     "text": "Nur manche Zellen haben einen Kern"
+     "text": "Nur manche Tubuluszellen haben einen Zellkern"
     },
     {
-     "text": "Die Variante wird in anderen Zellen repariert"
+     "text": "In den übrigen Zellen wird die Variante repariert"
     },
     {
-     "text": "Zysten entstehen nur bei Infekten"
+     "text": "Zysten entstehen nur nach Harnwegsinfekten"
     }
    ],
-   "explanation": "Auf Ebene der Familie dominant, auf Ebene der **Zelle** rezessiv. Dasselbe Prinzip gilt für Tumorsuppressorgene (Two-Hit, VL 7).",
+   "explanation": "**Genau:** Es braucht einen zweiten, somatischen Treffer in der Zelle.\n\nAuf Ebene der Familie dominant, auf Ebene der **Zelle** rezessiv. Dasselbe Prinzip gilt für Tumorsuppressorgene (Two-Hit, VL 7).",
    "source": "Autosomal-dominanter Erbgang, S. 13"
   },
   {
@@ -650,20 +650,21 @@
    "question": "Was ist die Haupttodesursache beim Marfan-Syndrom?",
    "options": [
     {
-     "text": "Dissektion oder Ruptur der Aorta",
+     "text": "Aortendissektion",
      "correct": true
     },
     {
-     "text": "Nierenversagen durch Zysten"
+     "text": "Nierenversagen"
     },
     {
-     "text": "Hirntumor"
+     "text": "Subarachnoidalblutung"
     },
     {
      "text": "Atemversagen"
     }
    ],
-   "source": "Autosomal-dominanter Erbgang, S. 14"
+   "source": "Autosomal-dominanter Erbgang, S. 14",
+   "explanation": "**Genau:** Dissektion oder Ruptur der Aorta."
   },
   {
    "id": "mar-linse",
@@ -675,13 +676,13 @@
      "correct": true
     },
     {
-     "text": "Katarakt, Trisomie 21"
+     "text": "Linsentrübung, Trisomie 21"
     },
     {
      "text": "Leukokorie, Retinoblastom"
     },
     {
-     "text": "Lisch-Knötchen, NF1"
+     "text": "Lisch-Knötchen, Neurofibromatose"
     }
    ],
    "image": "images/gen-linse.jpg",
@@ -748,7 +749,10 @@
      "correct": true
     },
     {
-     "text": "Nur große Körpergröße"
+     "text": "Große Körpergröße und Trichterbrust"
+    },
+    {
+     "text": "Systemischer Score ≥ 7 ohne weiteres Zeichen"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 14"
@@ -827,10 +831,10 @@
      "text": "Ab 3,0 cm, bei Risikofaktoren ab 2,5 cm"
     },
     {
-     "text": "Ab 7,0 cm"
+     "text": "Ab 7,0 cm, bei Risikofaktoren ab 6,5 cm"
     },
     {
-     "text": "Nur bei Dissektion"
+     "text": "Erst nach einer Dissektion, unabhängig vom Durchmesser"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 16"
@@ -859,6 +863,9 @@
     {
      "text": "Regelmäßiger Kraftsport mit Pressatmung",
      "explain": "Meiden, belastet die Aorta."
+    },
+    {
+     "text": "Kontrolle der Aorta erst bei Beschwerden"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 16"
@@ -919,10 +926,10 @@
      "correct": true
     },
     {
-     "text": "Linsenluxation"
+     "text": "Luxation der Augenlinse"
     },
     {
-     "text": "Aortendissektion"
+     "text": "Dissektion der Aorta ascendens"
     },
     {
      "text": "Hirnaneurysma"
@@ -1000,22 +1007,23 @@
    "question": "Was bedeutet Semidominanz?",
    "options": [
     {
-     "text": "Homozygote sind deutlich schwerer betroffen als Heterozygote",
+     "text": "Homozygote sind schwerer betroffen als Heterozygote",
      "correct": true
     },
     {
-     "text": "Homo- und Heterozygote sind gleich betroffen",
+     "text": "Homo- und Heterozygote sind genau gleich betroffen",
      "explain": "Komplette Dominanz."
     },
     {
-     "text": "Beide Allele sind sichtbar",
+     "text": "Beide Allele sind nebeneinander sichtbar",
      "explain": "Kodominanz."
     },
     {
      "text": "Nur jede zweite Generation ist betroffen"
     }
    ],
-   "source": "Autosomal-dominanter Erbgang, S. 18, 24"
+   "source": "Autosomal-dominanter Erbgang, S. 18, 24",
+   "explanation": "**Genau:** Homozygote sind deutlich schwerer betroffen als Heterozygote."
   },
   {
    "id": "ach-vosoritid",
@@ -1023,20 +1031,20 @@
    "question": "Wie wirkt Vosoritid?",
    "options": [
     {
-     "text": "CNP-Analogon, bremst die überaktive FGFR3-Signalkaskade",
+     "text": "CNP-Analogon, bremst die FGFR3-Signalkaskade",
      "correct": true
     },
     {
-     "text": "Ersetzt das FGFR3-Gen"
+     "text": "FGFR3-Antikörper, verstärkt die Signalkaskade"
     },
     {
-     "text": "PCSK9-Antikörper, senkt das LDL in den Wachstumsfugen"
+     "text": "PCSK9-Antikörper, senkt das LDL im Blut"
     },
     {
-     "text": "Verstärkt FGFR3"
+     "text": "Gentherapie, ersetzt das FGFR3-Gen"
     }
    ],
-   "explanation": "EU-Zulassung **2021**, heute ab **4 Monaten**, tägliche Injektion.",
+   "explanation": "**Genau:** CNP-Analogon, bremst die überaktive FGFR3-Signalkaskade.\n\nEU-Zulassung **2021**, heute ab **4 Monaten**, tägliche Injektion.",
    "source": "Autosomal-dominanter Erbgang, S. 19"
   },
   {
@@ -1098,10 +1106,10 @@
      "correct": true
     },
     {
-     "text": "Arcus lipoides"
+     "text": "Arcus lipoides der Hornhaut"
     },
     {
-     "text": "Lisch-Knötchen"
+     "text": "Lisch-Knötchen der Iris"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 21–22"
@@ -1205,10 +1213,10 @@
      "text": "0 dominant, A und B beide rezessiv gegenüber 0"
     },
     {
-     "text": "A dominant über B und 0"
+     "text": "A dominant über B, B dominant über 0"
     },
     {
-     "text": "Alle drei kodominant"
+     "text": "Alle drei Allele kodominant zueinander"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 24"
@@ -1223,7 +1231,7 @@
      "correct": true
     },
     {
-     "text": "Nur AB"
+     "text": "Nur AB und 0"
     },
     {
      "text": "Nur A und B"
@@ -1310,6 +1318,12 @@
     },
     {
      "text": "Schilddrüse"
+    },
+    {
+     "text": "Nebenniere"
+    },
+    {
+     "text": "Harnblase"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 12"
@@ -1337,6 +1351,12 @@
     },
     {
      "text": "Statin als Ursachentherapie"
+    },
+    {
+     "text": "Dauerhaft NSAR gegen Flankenschmerz"
+    },
+    {
+     "text": "Enzymersatztherapie"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 12"
@@ -1363,7 +1383,10 @@
      "correct": true
     },
     {
-     "text": "Strikte Bettruhe"
+     "text": "Strikte Bettruhe bis zum Ende des Wachstums"
+    },
+    {
+     "text": "Regelmäßiges schweres Krafttraining für die Aortenwand"
     }
    ],
    "source": "Autosomal-dominanter Erbgang, S. 16"
@@ -1374,11 +1397,11 @@
    "question": "Warum braucht eine Frau mit Marfan-Syndrom bei Kinderwunsch eine besondere Beratung?",
    "options": [
     {
-     "text": "Die Schwangerschaft belastet die Aorta, das Kind erbt die Anlage zu 50 %",
+     "text": "Die Schwangerschaft belastet die Aorta",
      "correct": true
     },
     {
-     "text": "Marfan führt immer zu Unfruchtbarkeit bei Frauen"
+     "text": "Marfan führt bei Frauen immer zu Unfruchtbarkeit"
     },
     {
      "text": "Die Anlage wird nur auf Söhne vererbt"
@@ -1387,7 +1410,8 @@
      "text": "Alle Kinder erkranken sicher"
     }
    ],
-   "source": "Autosomal-dominanter Erbgang, S. 16"
+   "source": "Autosomal-dominanter Erbgang, S. 16",
+   "explanation": "**Genau:** Die Schwangerschaft belastet die Aorta, das Kind erbt die Anlage zu 50 %."
   },
   {
    "id": "ach-betreuung",

@@ -8,22 +8,22 @@
    "question": "Womit befasst sich die Embryologie laut Skript?",
    "options": [
     {
-     "text": "Mit der vorgeburtlichen Entwicklung von der Befruchtung bis zur Geburt",
+     "text": "Mit der Entwicklung von der Befruchtung bis zur Geburt",
      "correct": true
     },
     {
-     "text": "Nur mit den ersten acht Wochen nach der Befruchtung",
+     "text": "Mit den ersten acht Wochen nach der Befruchtung",
      "explain": "Das ist nur die Embryonalperiode. Auch die Fetalperiode gehört zur Embryologie."
     },
     {
-     "text": "Mit der Entwicklung vom Eisprung bis zum Ende des ersten Lebensjahrs"
+     "text": "Mit der Entwicklung vom Eisprung bis zum 1. Geburtstag"
     },
     {
-     "text": "Nur mit der Entstehung von Fehlbildungen",
+     "text": "Mit der Entstehung und Behandlung von Fehlbildungen",
      "explain": "Das ist die Teratologie."
     }
    ],
-   "explanation": "Embryologie = Wissenschaft von der vorgeburtlichen Entwicklung der Lebewesen, beginnend mit der Befruchtung der Eizelle bis zur Geburt.",
+   "explanation": "**Genau:** Mit der vorgeburtlichen Entwicklung von der Befruchtung bis zur Geburt.\n\nEmbryologie = Wissenschaft von der vorgeburtlichen Entwicklung der Lebewesen, beginnend mit der Befruchtung der Eizelle bis zur Geburt.",
    "source": "Skript Embryologie, S. 6"
   },
   {
@@ -56,7 +56,7 @@
    "question": "Was kennzeichnet die Fetalperiode?",
    "options": [
     {
-     "text": "Wachstum und Differenzierung bereits angelegter Gewebe und Organe",
+     "text": "Wachstum und Differenzierung angelegter Organe",
      "correct": true
     },
     {
@@ -64,7 +64,7 @@
      "explain": "Das ist die Embryonalperiode."
     },
     {
-     "text": "Einteilung in 23 Carnegie-Stadien",
+     "text": "Einteilung der Entwicklung in 23 Carnegie-Stadien",
      "explain": "Die Carnegie-Stadien enden mit der Embryonalperiode."
     },
     {
@@ -72,7 +72,7 @@
      "explain": "Das passiert in der 3. Woche."
     }
    ],
-   "explanation": "Merke: Embryonalperiode = **anlegen**, Fetalperiode = **wachsen und reifen**. Deshalb ist die Embryonalperiode besonders empfindlich für große Fehlbildungen.",
+   "explanation": "**Genau:** Wachstum und Differenzierung bereits angelegter Gewebe und Organe.\n\nMerke: Embryonalperiode = **anlegen**, Fetalperiode = **wachsen und reifen**. Deshalb ist die Embryonalperiode besonders empfindlich für große Fehlbildungen.",
    "source": "Skript Embryologie, S. 17"
   },
   {
@@ -300,15 +300,15 @@
    "question": "Woraus entsteht der Embryo nach griechischer Vorstellung (460–377 v. Chr.)?",
    "options": [
     {
-     "text": "Aus Menstruationsblut, das durch Sperma aktiviert wird",
+     "text": "Aus Menstruationsblut, aktiviert durch Sperma",
      "correct": true
     },
     {
-     "text": "Aus einer eiähnlichen Substanz im Uterus",
+     "text": "Aus einer eiähnlichen Substanz im Uterus der Frau",
      "explain": "Das war Harveys Idee."
     },
     {
-     "text": "Aus „Globuli“",
+     "text": "Aus „Globuli“, die in der Uteruswand liegen",
      "explain": "Das war Wolffs Idee."
     },
     {
@@ -316,7 +316,7 @@
      "explain": "Das war Ham."
     }
    ],
-   "explanation": "Beschrieben wurde eine formlose Masse, ein „unvollständig ausgestalteter Samen mit einer nährenden Seele und sämtlichen Körperteilen“.",
+   "explanation": "**Genau:** Aus Menstruationsblut, das durch Sperma aktiviert wird.\n\nBeschrieben wurde eine formlose Masse, ein „unvollständig ausgestalteter Samen mit einer nährenden Seele und sämtlichen Körperteilen“.",
    "source": "Skript Embryologie, S. 8"
   },
   {
@@ -392,7 +392,7 @@
      "text": "Leonardo da Vinci"
     },
     {
-     "text": "Galen"
+     "text": "Hieronymus Fabricius"
     },
     {
      "text": "William Harvey"
@@ -410,13 +410,13 @@
      "correct": true
     },
     {
-     "text": "Entdeckung des Spermiums"
+     "text": "Entdeckung der Spermien im Mikroskop"
     },
     {
-     "text": "Beschreibung der Keimblätter"
+     "text": "Beschreibung der drei Keimblätter"
     },
     {
-     "text": "Entdeckung der Säugetier-Oozyte"
+     "text": "Entdeckung der Säugetier-Oozyte im Ovar"
     }
    ],
    "source": "Skript Embryologie, S. 10"
@@ -520,21 +520,21 @@
    "question": "Welche Strukturen tragen den Namen von Wolff (1759)?",
    "options": [
     {
-     "text": "Urniere (Wolff-Körper) und primärer Harnleiter (Wolff-Gang)",
+     "text": "Urniere und primärer Harnleiter",
      "correct": true
     },
     {
-     "text": "Nachniere (Metanephros) und Ureterknospe"
+     "text": "Nachniere und Ureterknospe"
     },
     {
      "text": "Uterus und Eileiter",
      "explain": "Diese entstehen aus dem Müller-Gang."
     },
     {
-     "text": "Primitivknoten (Hensen) und Primitivgrube"
+     "text": "Primitivknoten und Primitivgrube"
     }
    ],
-   "explanation": "Wolff ließ den Embryo aus „Globuli“ entstehen, fand in unbefruchteten Eiern keine Embryonen und entwickelte den Begriff der **Keimblätter**.",
+   "explanation": "**Genau:** Urniere (Wolff-Körper) und primärer Harnleiter (Wolff-Gang).\n\nWolff ließ den Embryo aus „Globuli“ entstehen, fand in unbefruchteten Eiern keine Embryonen und entwickelte den Begriff der **Keimblätter**.",
    "source": "Skript Embryologie, S. 12"
   },
   {
@@ -543,7 +543,7 @@
    "question": "Was zeigte Spallanzani 1775?",
    "options": [
     {
-     "text": "Ei und Spermium sind beide für die Entwicklung nötig",
+     "text": "Ei und Spermium sind beide nötig",
      "correct": true
     },
     {
@@ -556,7 +556,8 @@
      "text": "Säugetiere haben keine Eizellen"
     }
    ],
-   "source": "Skript Embryologie, S. 12"
+   "source": "Skript Embryologie, S. 12",
+   "explanation": "**Genau:** Ei und Spermium sind beide für die Entwicklung nötig."
   },
   {
    "id": "ein-pander",
@@ -620,12 +621,13 @@
      "correct": true
     },
     {
-     "text": "Er entdeckte die Chromosomen",
-     "explain": "Flemming, 1878."
+     "text": "Er bewies, dass Keimzellen haploid sind"
     },
     {
-     "text": "Er formulierte die Regeln der Vererbung",
-     "explain": "Mendel, 1865."
+     "text": "Er beobachtete als Erster Spermien im Mikroskop"
+    },
+    {
+     "text": "Spezifische Merkmale erscheinen vor allgemeinen Merkmalen"
     }
    ],
    "source": "Skript Embryologie, S. 13"
@@ -636,11 +638,11 @@
    "question": "Was besagt die Zelltheorie von Schleiden und Schwann (1839)?",
    "options": [
     {
-     "text": "Der gesamte Körper besteht aus Zellen und Zellprodukten",
+     "text": "Der Körper besteht aus Zellen und Zellprodukten",
      "correct": true
     },
     {
-     "text": "Jede Zelle enthält 46 Chromosomen"
+     "text": "Jede Körperzelle enthält 46 Chromosomen"
     },
     {
      "text": "Zellen entstehen spontan aus Körperflüssigkeit"
@@ -649,7 +651,7 @@
      "text": "Jede Zelle enthält einen Miniaturkörper"
     }
    ],
-   "explanation": "Folge für die Embryologie: Der Embryo geht aus **einer einzelnen Zelle** hervor, die viele Teilungen durchläuft.",
+   "explanation": "**Genau:** Der gesamte Körper besteht aus Zellen und Zellprodukten.\n\nFolge für die Embryologie: Der Embryo geht aus **einer einzelnen Zelle** hervor, die viele Teilungen durchläuft.",
    "source": "Skript Embryologie, S. 14"
   },
   {
@@ -658,11 +660,11 @@
    "question": "Wodurch wurde Wilhelm His (1831–1904) bekannt?",
    "options": [
     {
-     "text": "Bessere Gewebeaufbereitung und Rekonstruktionsmodelle",
+     "text": "Neue Gewebeaufbereitung, Rekonstruktionsmodelle",
      "correct": true
     },
     {
-     "text": "Entdeckung des Organisators und der Induktion"
+     "text": "Entdeckung des Organisators, Versuche an Amphibien"
     },
     {
      "text": "Chromosomentheorie der Vererbung"
@@ -671,7 +673,8 @@
      "text": "Entdeckung der Trisomie 21"
     }
    ],
-   "source": "Skript Embryologie, S. 14"
+   "source": "Skript Embryologie, S. 14",
+   "explanation": "**Genau:** Bessere Gewebeaufbereitung und Rekonstruktionsmodelle."
   },
   {
    "id": "ein-spemann",
@@ -744,7 +747,7 @@
    "question": "Was zeigten Tjio und Levan 1956?",
    "options": [
     {
-     "text": "Normale menschliche Körperzellen haben 46 Chromosomen",
+     "text": "Der Mensch hat 46 Chromosomen",
      "correct": true
     },
     {
@@ -760,7 +763,8 @@
      "explain": "Avery, 1944."
     }
    ],
-   "source": "Skript Embryologie, S. 15"
+   "source": "Skript Embryologie, S. 15",
+   "explanation": "**Genau:** Normale menschliche Körperzellen haben 46 Chromosomen."
   },
   {
    "id": "ein-lejeune",
@@ -878,6 +882,12 @@
     {
      "text": "Präformationstheorie",
      "explain": "Historische Idee."
+    },
+    {
+     "text": "Suche nach dem Homunkulus im Spermium"
+    },
+    {
+     "text": "Entstehung des Keims aus Menstruationsblut"
     }
    ],
    "source": "Skript Embryologie, S. 16"

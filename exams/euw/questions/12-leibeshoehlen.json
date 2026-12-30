@@ -8,7 +8,7 @@
    "question": "Was ist eine Leibeshöhle?",
    "options": [
     {
-     "text": "Raum in der Leibeswand, der die inneren Organe enthält",
+     "text": "Raum, der die inneren Organe enthält",
      "correct": true
     },
     {
@@ -18,10 +18,10 @@
      "text": "Raum zwischen Uterus und Chorion"
     },
     {
-     "text": "Raum im Neuralrohr"
+     "text": "Flüssigkeitsraum im Neuralrohr"
     }
    ],
-   "explanation": "Zwischen Leibeswand und Organen liegt entweder **Bindegewebe** oder ein **Verschiebespalt** mit dünnem Flüssigkeitsfilm.",
+   "explanation": "**Genau:** Raum in der Leibeswand, der die inneren Organe enthält.\n\nZwischen Leibeswand und Organen liegt entweder **Bindegewebe** oder ein **Verschiebespalt** mit dünnem Flüssigkeitsfilm.",
    "source": "Skript Embryologie, S. 153"
   },
   {
@@ -62,20 +62,20 @@
    "question": "Was ist die erste Anlage des intraembryonalen Zöloms?",
    "options": [
     {
-     "text": "Hufeisenförmige Pleuroperikardhöhle im kranialen Teil der Keimscheibe",
+     "text": "Pleuroperikardhöhle im kranialen Teil der Keimscheibe",
      "correct": true
     },
     {
-     "text": "Hufeisenförmige Peritonealhöhle am kaudalen Ende der Keimscheibe"
+     "text": "Peritonealhöhle am kaudalen Ende der Keimscheibe"
     },
     {
      "text": "Nabelzölom im Haftstiel um den Dottergang"
     },
     {
-     "text": "Recessus costodiaphragmaticus"
+     "text": "Recessus costodiaphragmaticus im Brustraum"
     }
    ],
-   "explanation": "Zeitpunkt: **Ende der 3. Woche**. Erst Anfang der 4. Woche folgt der kaudale Spalt für die Peritonealhöhle.",
+   "explanation": "**Genau:** Hufeisenförmige Pleuroperikardhöhle im kranialen Teil der Keimscheibe.\n\nZeitpunkt: **Ende der 3. Woche**. Erst Anfang der 4. Woche folgt der kaudale Spalt für die Peritonealhöhle.",
    "source": "Skript Embryologie, S. 154"
   },
   {
@@ -109,10 +109,10 @@
      "correct": true
     },
     {
-     "text": "Pleurahöhle und Trachea"
+     "text": "Pleurahöhle und Lumen der Trachea"
     },
     {
-     "text": "Perikardhöhle und Dottersack"
+     "text": "Perikardhöhle und Lumen des Dottersacks"
     },
     {
      "text": "Peritonealhöhle und Amnionhöhle"
@@ -131,7 +131,7 @@
      "correct": true
     },
     {
-     "text": "Nabelzölom"
+     "text": "Ductus omphaloentericus"
     },
     {
      "text": "Septum transversum"
@@ -219,6 +219,9 @@
     },
     {
      "text": "Amnionhöhle"
+    },
+    {
+     "text": "Lumen des Dottersacks"
     }
    ],
    "source": "Skript Embryologie, S. 160"
@@ -233,10 +236,10 @@
      "correct": true
     },
     {
-     "text": "Mit der Amnionhöhle"
+     "text": "Mit der Pleuroperikardhöhle"
     },
     {
-     "text": "Mit der Pleurahöhle"
+     "text": "Mit der Amnionhöhle"
     },
     {
      "text": "Mit dem Lumen des Darms"
@@ -273,7 +276,7 @@
    "question": "Was ist die erste quere Scheidewand im Embryo und wo liegt sie nach der Abfaltung?",
    "options": [
     {
-     "text": "Septum transversum, zwischen Perikardhöhle und Ductus omphaloentericus",
+     "text": "Septum transversum, kranial des Dottergangs",
      "correct": true
     },
     {
@@ -283,10 +286,11 @@
      "text": "Kloakenmembran, zwischen Darm und Blase"
     },
     {
-     "text": "Membrana pleuropericardiaca, zwischen Herz und Lunge"
+     "text": "Pleuroperikardmembran, zwischen Herz und Lunge"
     }
    ],
-   "source": "Skript Embryologie, S. 158"
+   "source": "Skript Embryologie, S. 158",
+   "explanation": "**Genau:** Septum transversum, zwischen Perikardhöhle und Ductus omphaloentericus."
   },
   {
    "id": "lbh-ventr-meso",
@@ -294,20 +298,20 @@
    "question": "Wodurch entsteht das ventrale Mesenterium?",
    "options": [
     {
-     "text": "Durch die Leberentwicklung im Septum transversum",
+     "text": "Durch die Entwicklung der Leber",
      "correct": true
     },
     {
      "text": "Durch die Wanderung der Milz"
     },
     {
-     "text": "Durch die Drehung des Darms"
+     "text": "Durch die Drehung der Nabelschleife"
     },
     {
      "text": "Durch die Rückbildung des Dottersacks"
     }
    ],
-   "explanation": "Es enthält später die **V. umbilicalis** und verbindet Magen und oberes Duodenum mit der vorderen Bauchwand.",
+   "explanation": "**Genau:** Durch die Leberentwicklung im Septum transversum.\n\nEs enthält später die **V. umbilicalis** und verbindet Magen und oberes Duodenum mit der vorderen Bauchwand.",
    "source": "Skript Embryologie, S. 158, 161"
   },
   {
@@ -371,7 +375,10 @@
      "correct": true
     },
     {
-     "text": "Pharynx"
+     "text": "Pharynx mit Schlundtaschen"
+    },
+    {
+     "text": "Mundbucht"
     }
    ],
    "source": "Skript Embryologie, S. 158"
@@ -386,13 +393,13 @@
      "correct": true
     },
     {
-     "text": "Nur Lymphe"
+     "text": "Harnleiter und Urachus"
     },
     {
      "text": "Muskelstränge zum Zwerchfell"
     },
     {
-     "text": "Der Ductus pleuropericardiacus"
+     "text": "Bronchialknospen und Trachea"
     }
    ],
    "source": "Skript Embryologie, S. 161"
@@ -483,7 +490,7 @@
    "question": "Bis wann bleibt der Ductus pleuroperitonealis offen?",
    "options": [
     {
-     "text": "Bis zum Ende des 2. Entwicklungsmonats",
+     "text": "Bis zum Ende des 2. Monats",
      "correct": true
     },
     {
@@ -496,7 +503,7 @@
      "text": "Bis zur Geburt"
     }
    ],
-   "explanation": "Bleibt er (meist links) offen, entsteht eine **angeborene Zwerchfellhernie**: Darm liegt im Brustraum und hemmt das Lungenwachstum.",
+   "explanation": "**Genau:** Bis zum Ende des 2. Entwicklungsmonats.\n\nBleibt er (meist links) offen, entsteht eine **angeborene Zwerchfellhernie**: Darm liegt im Brustraum und hemmt das Lungenwachstum.",
    "source": "Skript Embryologie, S. 165, 168"
   },
   {
@@ -1694,7 +1701,7 @@
    "question": "Woraus entstehen die Zwerchfellschenkel?",
    "options": [
     {
-     "text": "Dorsales Mesenterium des Ösophagus",
+     "text": "Dorsales Mesenterium",
      "correct": true
     },
     {
@@ -1707,7 +1714,8 @@
      "text": "Pleuroperikardmembran"
     }
    ],
-   "source": "Skript Embryologie, S. 166"
+   "source": "Skript Embryologie, S. 166",
+   "explanation": "**Genau:** Dorsales Mesenterium des Ösophagus."
   },
   {
    "id": "zwe-phrenicus",
@@ -1715,11 +1723,11 @@
    "question": "Warum wird das Zwerchfell von Halssegmenten (N. phrenicus) innerviert?",
    "options": [
     {
-     "text": "Seine Anlage liegt ursprünglich im Halsbereich und verlagert sich nach kaudal",
+     "text": "Seine Anlage liegt ursprünglich im Halsbereich",
      "correct": true
     },
     {
-     "text": "Der Nerv wächst erst nach der Geburt vom Hals in das Zwerchfell ein"
+     "text": "Der Nerv wächst erst nach der Geburt in das Zwerchfell ein"
     },
     {
      "text": "Der Plexus brachialis bildet sich zurück"
@@ -1728,7 +1736,7 @@
      "text": "Die Halswirbel wandern nach kaudal"
     }
    ],
-   "explanation": "Durch das schnelle Wachstum des Rückens verschiebt sich das Zwerchfell nach kaudal. Der Nerv (**C3–C5**) wächst mit und wird lang.",
+   "explanation": "**Genau:** Seine Anlage liegt ursprünglich im Halsbereich und verlagert sich nach kaudal.\n\nDurch das schnelle Wachstum des Rückens verschiebt sich das Zwerchfell nach kaudal. Der Nerv (**C3–C5**) wächst mit und wird lang.",
    "source": "Skript Embryologie, S. 167"
   },
   {
@@ -1741,13 +1749,13 @@
      "correct": true
     },
     {
-     "text": "Nur motorisch"
+     "text": "Motorisch und vegetativ"
     },
     {
      "text": "Nur sensibel"
     },
     {
-     "text": "Nur vegetativ"
+     "text": "Nur motorisch"
     }
    ],
    "source": "Skript Embryologie, S. 167"
@@ -1770,10 +1778,10 @@
      "correct": true
     },
     {
-     "text": "Aus der Neuralleiste"
+     "text": "Aus der Neuralleiste des Halses"
     },
     {
-     "text": "Aus dem Endoderm"
+     "text": "Aus dem Endoderm des Vorderdarms"
     }
    ],
    "source": "Skript Embryologie, S. 167"
@@ -2277,20 +2285,20 @@
    "question": "Was unterscheidet die Eventration von der Zwerchfellhernie?",
    "options": [
     {
-     "text": "Das Zwerchfell ist geschlossen, aber muskelschwach und wölbt sich hoch",
+     "text": "Das Zwerchfell ist geschlossen, aber schwach",
      "correct": true
     },
     {
-     "text": "Das Zwerchfell fehlt ganz"
+     "text": "Das Zwerchfell fehlt auf beiden Seiten vollständig"
     },
     {
-     "text": "Nur bei der Eventration liegt Darm im Brustraum neben der Lunge"
+     "text": "Der Darm liegt frei in der Pleurahöhle, aber ohne Folgen"
     },
     {
-     "text": "Die Eventration betrifft das Herz"
+     "text": "Bei der Eventration ist das Herz betroffen"
     }
    ],
-   "explanation": "**Hernie:** Loch im Zwerchfell, meist links hinten, Eingeweide treten in die Pleurahöhle.\n**Eventration:** Kein Loch, aber fehlende Muskulatur einer Hälfte.",
+   "explanation": "**Genau:** Das Zwerchfell ist geschlossen, aber muskelschwach und wölbt sich hoch.\n\n**Hernie:** Loch im Zwerchfell, meist links hinten, Eingeweide treten in die Pleurahöhle.\n**Eventration:** Kein Loch, aber fehlende Muskulatur einer Hälfte.",
    "source": "Skript Embryologie, S. 168"
   }
  ]

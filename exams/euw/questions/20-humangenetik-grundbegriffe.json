@@ -157,7 +157,7 @@
    "question": "Welche Bedeutung haben ATG und TAA?",
    "options": [
     {
-     "text": "Start (Methionin) und Stopp",
+     "text": "Start und Stopp",
      "correct": true
     },
     {
@@ -167,10 +167,11 @@
      "text": "Beide Stopp"
     },
     {
-     "text": "Alanin und Tryptophan"
+     "text": "Beide Start"
     }
    ],
-   "source": "Grundbegriffe der Humangenetik, S. 6"
+   "source": "Grundbegriffe der Humangenetik, S. 6",
+   "explanation": "**Genau:** Start (Methionin) und Stopp."
   },
   {
    "id": "hg-gen-epi",
@@ -214,8 +215,10 @@
      "explain": "Ändert die Sequenz."
     },
     {
-     "text": "Deletion",
-     "explain": "Ändert die Sequenz."
+     "text": "Deletion eines Exons"
+    },
+    {
+     "text": "Trisomie"
     }
    ],
    "source": "Grundbegriffe der Humangenetik, S. 7"
@@ -226,20 +229,21 @@
    "question": "Was kennzeichnet Epigenetik?",
    "options": [
     {
-     "text": "Vererbbare Änderung der Genaktivität ohne Änderung der Sequenz",
+     "text": "Änderung der Genaktivität ohne Änderung der Sequenz",
      "correct": true
     },
     {
-     "text": "Vererbbare Änderung der Basenabfolge in regulatorischen Genabschnitten"
+     "text": "Änderung der Basenabfolge in regulatorischen Abschnitten"
     },
     {
-     "text": "Verlust ganzer Chromosomen"
+     "text": "Verlust oder Zugewinn ganzer Chromosomen"
     },
     {
-     "text": "Nur Umweltschäden an Proteinen"
+     "text": "Schädigung von Proteinen durch die Umwelt"
     }
    ],
-   "source": "Grundbegriffe der Humangenetik, S. 7"
+   "source": "Grundbegriffe der Humangenetik, S. 7",
+   "explanation": "**Genau:** Vererbbare Änderung der Genaktivität ohne Änderung der Sequenz."
   },
   {
    "id": "hg-geschichte",
@@ -267,13 +271,13 @@
      "correct": true
     },
     {
-     "text": "Translation-zu-Transkription"
+     "text": "Translation-zu-Transkription, umgekehrter Informationsfluss"
     },
     {
      "text": "Trisomie-zu-Triploidie, Übergang einer Aberration"
     },
     {
-     "text": "Zwei-Treffer-Hypothese"
+     "text": "Two-to-Tumor, zwei Treffer bis zum Krebs"
     }
    ],
    "source": "Grundbegriffe der Humangenetik, S. 8"
@@ -312,7 +316,7 @@
      "text": "Ein Paar homologer Chromosomen"
     },
     {
-     "text": "Der Ansatz der Spindelfasern"
+     "text": "Ansatzstelle der Spindelfasern am Zentromer"
     },
     {
      "text": "Eine Base mit Zucker und Phosphat",
@@ -588,7 +592,7 @@
      "text": "Ihr zweites X ist inaktiviert"
     },
     {
-     "text": "Ihr Y trägt dieselben Gene doppelt"
+     "text": "Ihr Y trägt dieselben Gene"
     },
     {
      "text": "Sie erben beide X vom Vater"
@@ -602,7 +606,7 @@
    "question": "Was bedeutet kodominant?",
    "options": [
     {
-     "text": "Beide Allele sind im Phänotyp sichtbar",
+     "text": "Beide Allele sind sichtbar",
      "correct": true
     },
     {
@@ -616,7 +620,7 @@
      "text": "Kein Allel wird abgelesen"
     }
    ],
-   "explanation": "Beispiel: Blutgruppe **AB**.",
+   "explanation": "**Genau:** Beide Allele sind im Phänotyp sichtbar.\n\nBeispiel: Blutgruppe **AB**.",
    "source": "Grundbegriffe der Humangenetik, S. 14"
   },
   {
@@ -625,20 +629,20 @@
    "question": "Was zeigt die Phenylketonurie über Genotyp und Phänotyp?",
    "options": [
     {
-     "text": "Bei gleichem Genotyp bestimmt die Umwelt (Diät) den Phänotyp mit",
+     "text": "Die Umwelt bestimmt den Phänotyp mit",
      "correct": true
     },
     {
      "text": "Der Genotyp allein bestimmt den Phänotyp"
     },
     {
-     "text": "Die Diät repariert das PAH-Gen in den Leberzellen"
+     "text": "Die Diät repariert das PAH-Gen in der Leber"
     },
     {
-     "text": "Die Krankheit ist nicht genetisch"
+     "text": "Der Phänotyp verändert den Genotyp"
     }
    ],
-   "explanation": "Zwei defekte **PAH**-Allele. Ohne Diät: schwere Hirnschädigung. Mit Diät ab Geburt: normale Entwicklung.",
+   "explanation": "**Genau:** Bei gleichem Genotyp bestimmt die Umwelt (Diät) den Phänotyp mit.\n\nZwei defekte **PAH**-Allele. Ohne Diät: schwere Hirnschädigung. Mit Diät ab Geburt: normale Entwicklung.",
    "source": "Grundbegriffe der Humangenetik, S. 15"
   },
   {
@@ -679,20 +683,21 @@
    "question": "Warum kann ein dominanter Erbgang scheinbar eine Generation überspringen?",
    "options": [
     {
-     "text": "Reduzierte Penetranz: Träger:innen bleiben gesund, geben die Anlage aber weiter",
+     "text": "Träger bleiben gesund, vererben die Anlage aber",
      "correct": true
     },
     {
      "text": "Dominante Allele werden in jeder zweiten Generation rezessiv"
     },
     {
-     "text": "Das Allel geht in einer Generation verloren und entsteht dann neu"
+     "text": "Das Allel geht verloren, entsteht danach aber neu"
     },
     {
-     "text": "Weil nur Frauen die Anlage vererben"
+     "text": "Nur Frauen vererben die Anlage weiter"
     }
    ],
-   "source": "Grundbegriffe der Humangenetik, S. 16"
+   "source": "Grundbegriffe der Humangenetik, S. 16",
+   "explanation": "**Genau:** Reduzierte Penetranz: Träger:innen bleiben gesund, geben die Anlage aber weiter."
   },
   {
    "id": "hg-nf1-stufen",
@@ -720,14 +725,14 @@
    "question": "Welche Begriffe treffen auf NF1 zu?",
    "options": [
     {
-     "text": "Penetranz ca. 100 %, Expressivität sehr variabel",
+     "text": "Penetranz vollständig, Expressivität variabel",
      "correct": true
     },
     {
-     "text": "Penetranz ca. 50 %, Expressivität konstant"
+     "text": "Penetranz unvollständig, Expressivität konstant"
     },
     {
-     "text": "Penetranz ca. 10 %, Expressivität variabel"
+     "text": "Penetranz gering, Expressivität variabel"
     },
     {
      "text": "Penetranz und Expressivität konstant"
@@ -808,12 +813,13 @@
      "correct": true
     },
     {
-     "text": "Linsenluxation",
-     "explain": "Marfan."
+     "text": "Luxation der Augenlinse"
     },
     {
-     "text": "Xanthome",
-     "explain": "Familiäre Hypercholesterinämie."
+     "text": "Xanthome an den Sehnen"
+    },
+    {
+     "text": "Blaugraue Skleren"
     }
    ],
    "source": "Grundbegriffe der Humangenetik, S. 17"
@@ -840,8 +846,10 @@
      "correct": true
     },
     {
-     "text": "Nur autosomal-dominant",
-     "explain": "AD, AR und X-chromosomal möglich."
+     "text": "Vererbung ausschließlich autosomal-dominant"
+    },
+    {
+     "text": "Beginnt mit dem Verlust des zentralen Sehens"
     }
    ],
    "source": "Grundbegriffe der Humangenetik, S. 18"
@@ -978,11 +986,11 @@
    "question": "Was ist eine trunkierende Mutation?",
    "options": [
     {
-     "text": "Sie führt zu einem verkürzten Genprodukt",
+     "text": "Sie verkürzt das Genprodukt",
      "correct": true
     },
     {
-     "text": "Sie verlängert das Protein"
+     "text": "Sie verlängert das Genprodukt"
     },
     {
      "text": "Sie tauscht nur eine Aminosäure"
@@ -991,7 +999,7 @@
      "text": "Sie verändert das Protein nicht"
     }
    ],
-   "explanation": "Typisch sind **Nonsense** und **Frameshift**.",
+   "explanation": "**Genau:** Sie führt zu einem verkürzten Genprodukt.\n\nTypisch sind **Nonsense** und **Frameshift**.",
    "source": "Grundbegriffe der Humangenetik, S. 21"
   },
   {
@@ -1010,7 +1018,7 @@
      "text": "Sie erzeugt ein Stoppcodon"
     },
     {
-     "text": "Sie verdoppelt das Gen"
+     "text": "Sie verdoppelt das ganze Gen"
     }
    ],
    "source": "Grundbegriffe der Humangenetik, S. 21"
@@ -1069,14 +1077,14 @@
    "question": "Was ist NMD?",
    "options": [
     {
-     "text": "Abbau von mRNA mit vorzeitigem Stoppcodon",
+     "text": "Abbau von mRNA mit vorzeitigem Stopp",
      "correct": true
     },
     {
-     "text": "Neubildung mitochondrialer DNA"
+     "text": "Neubildung von mitochondrialer DNA"
     },
     {
-     "text": "Fehlverteilung von Chromosomen"
+     "text": "Fehlverteilung von Chromosomen in der Meiose"
     },
     {
      "text": "Methylierung des Promotors"
@@ -1091,20 +1099,20 @@
    "question": "Eine Deletion umfasst 3 Basen. Was passiert mit dem Leseraster?",
    "options": [
     {
-     "text": "Es bleibt erhalten, eine Aminosäure fehlt",
+     "text": "Es bleibt erhalten",
      "correct": true
     },
     {
      "text": "Es verschiebt sich"
     },
     {
-     "text": "Es entsteht immer ein Stoppcodon"
+     "text": "Es entsteht immer ein Stopp"
     },
     {
-     "text": "Das Protein wird nicht abgelesen"
+     "text": "Es wird neu begonnen"
     }
    ],
-   "explanation": "Faustregel: **durch 3 teilbar = in-frame**, sonst Frameshift.",
+   "explanation": "**Genau:** Es bleibt erhalten, eine Aminosäure fehlt.\n\nFaustregel: **durch 3 teilbar = in-frame**, sonst Frameshift.",
    "source": "Grundbegriffe der Humangenetik, S. 23"
   },
   {
@@ -1152,6 +1160,12 @@
     {
      "text": "F508del ist harmlos, weil es häufig ist",
      "explain": "Ca. 1 % und trotzdem krankheitsverursachend."
+    },
+    {
+     "text": "Polymorphismen liegen ausschließlich in Exons"
+    },
+    {
+     "text": "Ein Polymorphismus verursacht immer eine Krankheit"
     }
    ],
    "source": "Grundbegriffe der Humangenetik, S. 22"
@@ -1162,20 +1176,20 @@
    "question": "Was bedeutet multiple Allelie?",
    "options": [
     {
-     "text": "Mehr als zwei Allele eines Gens in der Bevölkerung",
+     "text": "Mehr als zwei Allele in der Bevölkerung",
      "correct": true
     },
     {
-     "text": "Ein Mensch hat mehr als zwei Allele"
+     "text": "Mehr als zwei Allele in einem Menschen"
     },
     {
-     "text": "Viele Gene für ein Merkmal"
+     "text": "Mehrere Gene für ein Merkmal"
     },
     {
-     "text": "Ein Gen für viele Merkmale"
+     "text": "Ein Gen für mehrere Merkmale"
     }
    ],
-   "explanation": "Beispiel **AB0**: A, B und 0. Ein einzelner Mensch hat trotzdem nur **zwei** davon.",
+   "explanation": "**Genau:** Mehr als zwei Allele eines Gens in der Bevölkerung.\n\nBeispiel **AB0**: A, B und 0. Ein einzelner Mensch hat trotzdem nur **zwei** davon.",
    "source": "Grundbegriffe der Humangenetik, S. 22"
   },
   {
@@ -1184,20 +1198,21 @@
    "question": "Warum führen Loss-of-Function-Mutationen oft zu rezessiven Krankheiten?",
    "options": [
     {
-     "text": "Ein gesundes Allel mit 50 % Funktion reicht meist aus",
+     "text": "50 % des Genprodukts reichen meist aus",
      "correct": true
     },
     {
-     "text": "Das defekte Allel stört das Protein des gesunden Allels"
+     "text": "Das defekte Protein stört das gesunde Protein"
     },
     {
-     "text": "Das Protein wird überaktiv"
+     "text": "Das veränderte Protein ist überaktiv"
     },
     {
-     "text": "Beide Allele werden abgeschaltet"
+     "text": "Beide Allele werden gemeinsam abgeschaltet"
     }
    ],
-   "source": "Grundbegriffe der Humangenetik, S. 24"
+   "source": "Grundbegriffe der Humangenetik, S. 24",
+   "explanation": "**Genau:** Ein gesundes Allel mit 50 % Funktion reicht meist aus."
   },
   {
    "id": "hg-haplo",
@@ -1205,21 +1220,21 @@
    "question": "Was ist Haploinsuffizienz?",
    "options": [
     {
-     "text": "50 % des Proteins reichen nicht, daher dominant",
+     "text": "50 % des Proteins reichen nicht aus",
      "correct": true
     },
     {
      "text": "Die Zelle hat nur 23 Chromosomen"
     },
     {
-     "text": "Ein Allel stört das andere aktiv",
+     "text": "Ein Allel stört das Produkt des anderen",
      "explain": "Dominant-negativ."
     },
     {
      "text": "Beide Allele sind defekt"
     }
    ],
-   "explanation": "Beispiel: **Dravet-Syndrom** (SCN1A).",
+   "explanation": "**Genau:** 50 % des Proteins reichen nicht, daher dominant.\n\nBeispiel: **Dravet-Syndrom** (SCN1A).",
    "source": "Grundbegriffe der Humangenetik, S. 24"
   },
   {
@@ -1235,10 +1250,10 @@
      "text": "Das gesunde Allel wird durch Methylierung abgeschaltet"
     },
     {
-     "text": "Es fehlt Vitamin C"
+     "text": "Die mRNA beider Allele wird durch NMD abgebaut"
     },
     {
-     "text": "Das Gen liegt auf dem X-Chromosom"
+     "text": "Die Hydroxylierung fällt wegen Vitamin-C-Mangels aus"
     }
    ],
    "explanation": "Kollagen Typ I enthält **zwei α1-Ketten** (COL1A1). Beide sind nur in ½ × ½ = **¼** der Fälle gesund.",
@@ -1306,13 +1321,13 @@
      "correct": true
     },
     {
-     "text": "Das ist nicht möglich"
+     "text": "Durch zwei stumme rezessive Allele"
     },
     {
-     "text": "Nur durch Blutsverwandtschaft"
+     "text": "Durch Heteroplasmie bei der Mutter"
     },
     {
-     "text": "Nur durch falsche Ernährung"
+     "text": "Durch zufällige X-Inaktivierung"
     }
    ],
    "source": "Grundbegriffe der Humangenetik, S. 26"

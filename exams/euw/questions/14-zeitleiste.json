@@ -683,7 +683,7 @@
    "question": "Was ist typisch für Tag 5 nach der Befruchtung?",
    "options": [
     {
-     "text": "Späte Blastozyste schlüpft aus der Zona pellucida",
+     "text": "Blastozyste schlüpft aus der Zona pellucida",
      "correct": true
     },
     {
@@ -708,7 +708,7 @@
    "question": "Was ist typisch für Tag 6 nach der Befruchtung?",
    "options": [
     {
-     "text": "Anheftung an das Endometrium, Implantation beginnt",
+     "text": "Anheftung an das Endometrium",
      "correct": true
     },
     {
@@ -733,7 +733,7 @@
    "question": "Was ist typisch für Tag 7 nach der Befruchtung?",
    "options": [
     {
-     "text": "Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten",
+     "text": "Hypoblast entsteht, Trophoblast teilt sich auf",
      "correct": true
     },
     {
@@ -1628,13 +1628,13 @@
      "correct": true
     },
     {
-     "text": "An Tag 15 spürt man Kindsbewegungen"
+     "text": "Um Tag 15 spürt man die ersten Kindsbewegungen"
     },
     {
-     "text": "An Tag 15 schlägt das Herz"
+     "text": "Um Tag 15 hört man erstmals den Herzschlag"
     },
     {
-     "text": "An Tag 15 beginnt die Übelkeit durch das Fruchtwasser"
+     "text": "Um Tag 15 beginnt das Wachstum des Bauchs"
     }
    ],
    "source": "Skript Embryologie, S. 19–21"
@@ -1730,20 +1730,20 @@
    "question": "Eine Frau ist am 1. Tag der 7. SSW. Was passiert beim Embryo gerade etwa?",
    "options": [
     {
-     "text": "Ende der 4. bzw. Beginn der 5. Woche: Neuralrohr schließt sich, Extremitätenknospen",
+     "text": "Neuralrohr schließt sich, Extremitätenknospen erscheinen",
      "correct": true
     },
     {
-     "text": "Implantation"
+     "text": "Implantation beginnt, Zona pellucida löst sich auf"
     },
     {
-     "text": "Ende der 2. Woche: Primitivstreifen entsteht, Gastrulation beginnt"
+     "text": "Primitivstreifen entsteht, Gastrulation beginnt"
     },
     {
-     "text": "Ende der 6. bzw. Beginn der 7. Woche: Finger getrennt, Darm in der Nabelschnur"
+     "text": "Finger sind getrennt, Darm liegt in der Nabelschnur"
     }
    ],
-   "explanation": "Beginn der 7. SSW = 6 vollendete SSW = 42 Tage nach der letzten Blutung, minus 14 = **Tag 28**.",
+   "explanation": "**Genau:** Ende der 4. bzw. Beginn der 5. Woche: Neuralrohr schließt sich, Extremitätenknospen.\n\nBeginn der 7. SSW = 6 vollendete SSW = 42 Tage nach der letzten Blutung, minus 14 = **Tag 28**.",
    "source": "Skript Embryologie, S. 18–19, 140"
   },
   {

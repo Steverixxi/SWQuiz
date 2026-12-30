@@ -12,13 +12,13 @@
      "correct": true
     },
     {
-     "text": "Der Dottersack zieht sie zusammen"
+     "text": "Ihre Ränder wachsen schneller als die Mitte"
     },
     {
-     "text": "Die Uteruswand drückt von außen"
+     "text": "Die Uteruswand drückt von außen auf den Keim"
     },
     {
-     "text": "Das Amnion schrumpft"
+     "text": "Das Amnion schrumpft und zieht sie zusammen"
     }
    ],
    "explanation": "Vor allem das **Neuralrohr** wächst schnell in die Länge. Dazu kommen seitlich Somiten und Seitenplatten.",
@@ -524,10 +524,10 @@
      "correct": true
     },
     {
-     "text": "Sie bilden sich zurück"
+     "text": "Sie bilden sich vollständig zurück"
     },
     {
-     "text": "Sie bilden die Somiten"
+     "text": "Sie gliedern sich in die ersten Somiten"
     },
     {
      "text": "Sie wandern in den Dottersack"
@@ -541,20 +541,21 @@
    "question": "Wohin wächst das Vorderhirn bei der Kopffaltung?",
    "options": [
     {
-     "text": "Über die Rachenmembran hinaus, sodass es über der Herzanlage liegt",
+     "text": "Über die Rachenmembran hinaus",
      "correct": true
     },
     {
-     "text": "Unter die Herzanlage, sodass das Herz dorsal liegt"
+     "text": "Unter die Herzanlage"
     },
     {
-     "text": "In den Haftstiel"
+     "text": "In den Haftstiel hinein"
     },
     {
      "text": "Hinter das Septum transversum"
     }
    ],
-   "source": "Skript Embryologie, S. 130"
+   "source": "Skript Embryologie, S. 130",
+   "explanation": "**Genau:** Über die Rachenmembran hinaus, sodass es über der Herzanlage liegt."
   },
   {
    "id": "abf-ventral",
@@ -580,6 +581,12 @@
     {
      "text": "Kloakenmembran",
      "explain": "Sie gehört zur Steißfalte."
+    },
+    {
+     "text": "Haftstiel"
+    },
+    {
+     "text": "Endknospe"
     }
    ],
    "source": "Skript Embryologie, S. 130"
@@ -613,20 +620,21 @@
    "question": "Was entsteht aus dem Septum transversum?",
    "options": [
     {
-     "text": "Centrum tendineum des Zwerchfells",
+     "text": "Centrum tendineum",
      "correct": true
     },
     {
-     "text": "Kammerseptum des Herzens"
+     "text": "Kammerseptum"
     },
     {
      "text": "Lungenanlage"
     },
     {
-     "text": "Oesophagus"
+     "text": "Speiseröhre"
     }
    ],
-   "source": "Skript Embryologie, S. 131"
+   "source": "Skript Embryologie, S. 131",
+   "explanation": "**Genau:** Centrum tendineum des Zwerchfells."
   },
   {
    "id": "abf-kranial-reihe",
@@ -863,10 +871,10 @@
      "correct": true
     },
     {
-     "text": "Magen und Duodenum"
+     "text": "Colon ascendens und Appendix"
     },
     {
-     "text": "Ileum und Caecum"
+     "text": "Magen und oberes Duodenum"
     },
     {
      "text": "Leber und Pankreas"
@@ -1028,20 +1036,21 @@
    "question": "Warum enthalten sakrokokzygeale Teratome Gewebe aller drei Keimblätter?",
    "options": [
     {
-     "text": "Die Zellen des Primitivstreifens sind noch pluripotent",
+     "text": "Der Primitivstreifen ist pluripotent",
      "correct": true
     },
     {
-     "text": "Sie entstehen aus drei verschiedenen Tumoren"
+     "text": "Drei verschiedene Tumoren verschmelzen"
     },
     {
-     "text": "Sie enthalten Gewebe der Mutter"
+     "text": "Mütterliche Zellen wandern ein"
     },
     {
-     "text": "Sie entstehen erst nach der Geburt"
+     "text": "Der Tumor entsteht erst nach der Geburt"
     }
    ],
-   "source": "Skript Embryologie, S. 134"
+   "source": "Skript Embryologie, S. 134",
+   "explanation": "**Genau:** Die Zellen des Primitivstreifens sind noch pluripotent."
   },
   {
    "id": "ter-rueckbildung",
@@ -1075,13 +1084,13 @@
      "correct": true
     },
     {
-     "text": "Schlecht, sie sind immer bösartig"
+     "text": "Schlecht, sie sind meist bösartig"
     },
     {
-     "text": "Eine Operation ist nicht möglich"
+     "text": "Schlecht, sie wachsen immer nach"
     },
     {
-     "text": "Sie bilden sich immer von selbst zurück"
+     "text": "Gut, sie heilen auch ohne Operation"
     }
    ],
    "source": "Skript Embryologie, S. 134"
@@ -1092,7 +1101,7 @@
    "question": "Was entsteht durch die laterale Abfaltung?",
    "options": [
     {
-     "text": "Linke und rechte Leibeswand sowie Mitteldarm",
+     "text": "Leibeswände und Mitteldarm",
      "correct": true
     },
     {
@@ -1102,10 +1111,11 @@
      "text": "Hinterdarm, Kloake und Harnblase"
     },
     {
-     "text": "Neuralrohr"
+     "text": "Neuralrohr und Neuralleiste"
     }
    ],
-   "source": "Skript Embryologie, S. 135"
+   "source": "Skript Embryologie, S. 135",
+   "explanation": "**Genau:** Linke und rechte Leibeswand sowie Mitteldarm."
   },
   {
    "id": "abf-omphalo",
@@ -1438,20 +1448,21 @@
    "question": "Was gilt für das Herz an Tag 24?",
    "options": [
     {
-     "text": "Es wölbt sich ventral vor und pumpt bereits wirksam",
+     "text": "Es wölbt sich vor und pumpt bereits wirksam",
      "correct": true
     },
     {
-     "text": "Es ist noch nicht angelegt"
+     "text": "Es ist als kardiogene Platte gerade erst angelegt"
     },
     {
-     "text": "Es besteht noch aus getrennten Schläuchen ohne Funktion"
+     "text": "Es besteht aus zwei getrennten Schläuchen ohne Schlag"
     },
     {
      "text": "Es ist bereits vollständig in vier Kammern geteilt"
     }
    ],
-   "source": "Skript Embryologie, S. 138"
+   "source": "Skript Embryologie, S. 138",
+   "explanation": "**Genau:** Es wölbt sich ventral vor und pumpt bereits wirksam."
   },
   {
    "id": "emb-t24-bild-1",
@@ -1918,8 +1929,13 @@
      "correct": true
     },
     {
-     "text": "Getrennte Finger",
-     "explain": "Erst 7.–8. Woche."
+     "text": "Getrennte Finger und Zehen"
+    },
+    {
+     "text": "Eindeutiges äußeres Geschlecht"
+    },
+    {
+     "text": "Geschlossene Augenlider"
     }
    ],
    "source": "Skript Embryologie, S. 140"
@@ -2030,7 +2046,7 @@
    "question": "Welche Extremitätenknospen erscheinen zuerst?",
    "options": [
     {
-     "text": "Die oberen, etwa 1–2 Tage vor den unteren",
+     "text": "Die oberen, 1–2 Tage früher",
      "correct": true
     },
     {
@@ -2043,7 +2059,7 @@
      "text": "Die unteren, 1–2 Tage früher"
     }
    ],
-   "explanation": "Arme Tag 26–27, Beine Tag 28. Auch später eilen die Arme den Beinen voraus.",
+   "explanation": "**Genau:** Die oberen, etwa 1–2 Tage vor den unteren.\n\nArme Tag 26–27, Beine Tag 28. Auch später eilen die Arme den Beinen voraus.",
    "source": "Skript Embryologie, S. 19, 139–140"
   },
   {
@@ -2076,20 +2092,21 @@
    "question": "Warum wächst in der 5. Woche besonders der Kopf?",
    "options": [
     {
-     "text": "Gehirn und Gesichtsstrukturen entwickeln sich rasch",
+     "text": "Gehirn und Gesicht entwickeln sich rasch",
      "correct": true
     },
     {
-     "text": "Der Schädel verknöchert"
+     "text": "Der knöcherne Schädel bildet sich vollständig aus"
     },
     {
-     "text": "Die Zähne brechen durch"
+     "text": "Die Zahnanlagen brechen durch"
     },
     {
      "text": "Der Dottersack verlagert sich in den Kopf"
     }
    ],
-   "source": "Skript Embryologie, S. 142"
+   "source": "Skript Embryologie, S. 142",
+   "explanation": "**Genau:** Gehirn und Gesichtsstrukturen entwickeln sich rasch."
   },
   {
    "id": "org-sinus-cerv",
@@ -2101,7 +2118,7 @@
      "correct": true
     },
     {
-     "text": "Durch Einstülpung der Ohrgrübchen"
+     "text": "Durch Einstülpung der Ohrgrübchen nach innen"
     },
     {
      "text": "Durch Abfaltung des Vorderdarms"
@@ -2119,20 +2136,21 @@
    "question": "Welches Organ wächst in der 5. Woche im Inneren rasch an?",
    "options": [
     {
-     "text": "Urniere (Mesonephros)",
+     "text": "Die Urniere",
      "correct": true
     },
     {
-     "text": "Milz"
+     "text": "Die Milz"
     },
     {
-     "text": "Lunge"
+     "text": "Die Lunge"
     },
     {
-     "text": "Schilddrüse"
+     "text": "Die Schilddrüse"
     }
    ],
-   "source": "Skript Embryologie, S. 142"
+   "source": "Skript Embryologie, S. 142",
+   "explanation": "**Genau:** Urniere (Mesonephros)."
   },
   {
    "id": "org-w6-ohr",
@@ -2166,10 +2184,10 @@
      "correct": true
     },
     {
-     "text": "Die Lider öffnen sich"
+     "text": "Die Augenlider öffnen sich"
     },
     {
-     "text": "Die Linse wird trüb"
+     "text": "Die Linse trübt sich ein"
     },
     {
      "text": "Die Iris wird durchblutet"
@@ -2183,11 +2201,11 @@
    "question": "Was ist der physiologische Nabelbruch?",
    "options": [
     {
-     "text": "Vorwölbung des Darms in das extraembryonale Zölom der Nabelschnur",
+     "text": "Vorwölbung des Darms in die Nabelschnur",
      "correct": true
     },
     {
-     "text": "Riss der Bauchwand bei der Geburt"
+     "text": "Riss der Bauchwand während der Geburt"
     },
     {
      "text": "Austritt der Leber durch eine Lücke im Zwerchfell"
@@ -2196,7 +2214,7 @@
      "text": "Bleibende Verbindung der Blase zum Nabel"
     }
    ],
-   "explanation": "Der Darm wächst schneller als die Bauchhöhle, weil **Leber und Urniere** viel Platz brauchen. Beginn: 6./7. Woche. Rückkehr in der **10. Woche**. Bleibt sie aus, entsteht eine **Omphalozele**.",
+   "explanation": "**Genau:** Vorwölbung des Darms in das extraembryonale Zölom der Nabelschnur.\n\nDer Darm wächst schneller als die Bauchhöhle, weil **Leber und Urniere** viel Platz brauchen. Beginn: 6./7. Woche. Rückkehr in der **10. Woche**. Bleibt sie aus, entsteht eine **Omphalozele**.",
    "source": "Skript Embryologie, S. 146, 159"
   },
   {
@@ -2209,13 +2227,13 @@
      "correct": true
     },
     {
-     "text": "Distal an den Zehen der unteren Extremität"
+     "text": "Distal an den unteren Extremitäten"
     },
     {
-     "text": "In der Schädelbasis"
+     "text": "Zentral an der Schädelbasis"
     },
     {
-     "text": "Am Becken"
+     "text": "Seitlich am Beckenring"
     }
    ],
    "source": "Skript Embryologie, S. 146"
@@ -2248,6 +2266,12 @@
     {
      "text": "Der Neuroporus posterior schließt sich",
      "explain": "Tag 28."
+    },
+    {
+     "text": "Die ersten Extremitätenknospen erscheinen"
+    },
+    {
+     "text": "Das Herz beginnt zu schlagen"
     }
    ],
    "source": "Skript Embryologie, S. 149"
@@ -2258,21 +2282,22 @@
    "question": "Was gilt am Ende der 8. Woche?",
    "options": [
     {
-     "text": "Alle äußerlichen Strukturen sind angelegt, der Embryo ist deutlich menschlich",
+     "text": "Alle äußerlichen Strukturen sind angelegt",
      "correct": true
     },
     {
      "text": "Der Embryo ist noch eine flache Scheibe"
     },
     {
-     "text": "Das äußere Geschlecht ist im Ultraschall bereits eindeutig erkennbar",
+     "text": "Das äußere Geschlecht ist eindeutig erkennbar",
      "explain": "Erst ab etwa der 10. Woche."
     },
     {
-     "text": "Die Lunge ist reif"
+     "text": "Die Lunge ist reif für die Atmung"
     }
    ],
-   "source": "Skript Embryologie, S. 150"
+   "source": "Skript Embryologie, S. 150",
+   "explanation": "**Genau:** Alle äußerlichen Strukturen sind angelegt, der Embryo ist deutlich menschlich."
   },
   {
    "id": "emb-w5-bild-1",

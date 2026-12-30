@@ -138,13 +138,13 @@
      "correct": true
     },
     {
-     "text": "Nur weibliche innere Organe"
+     "text": "Weibliche Gänge, zusätzlich Prostata und Samenblase"
     },
     {
      "text": "Weder Wolff- noch Müller-Strukturen"
     },
     {
-     "text": "Normaler weiblicher Phänotyp"
+     "text": "Normale weibliche innere und äußere Organe"
     }
    ],
    "explanation": "Verständnisfrage: Testosteron erhält den Wolff-Gang, aber ohne AMH bleibt auch der Müller-Gang bestehen (Persistenz der Müller-Gänge).",
@@ -178,20 +178,21 @@
    "question": "Welche Zellen exprimieren SRY?",
    "options": [
     {
-     "text": "Somatische Vorläuferzellen der Sertoli-Zellen",
+     "text": "Vorläufer der Sertoli-Zellen",
      "correct": true
     },
     {
-     "text": "Urkeimzellen"
+     "text": "Vorläufer der Urkeimzellen"
     },
     {
-     "text": "Leydig-Zellen"
+     "text": "Vorläufer der Leydig-Zellen"
     },
     {
      "text": "Alle Zellen des männlichen Embryos"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 4"
+   "source": "Folien Prof. Ebner, S. 4",
+   "explanation": "**Genau:** Somatische Vorläuferzellen der Sertoli-Zellen."
   },
   {
    "id": "zyk-sry-wirkung",
@@ -216,6 +217,12 @@
     },
     {
      "text": "Bildung von Östrogen in Granulosazellen"
+    },
+    {
+     "text": "Aktivierung von Wnt-4 und Foxl2"
+    },
+    {
+     "text": "Weiterentwicklung der Müller-Gänge"
     }
    ],
    "source": "Folien Prof. Ebner, S. 4"
@@ -277,10 +284,10 @@
      "text": "Männlicher Phänotyp, wenn kein X-Chromosom vorliegt"
     },
     {
-     "text": "Indifferente Gonade lebenslang"
+     "text": "Indifferenter Phänotyp, bis Hormone gegeben werden"
     },
     {
-     "text": "Weiblicher Phänotyp nur bei Östrogengabe"
+     "text": "Weiblicher Phänotyp, wenn Östrogen von außen kommt"
     }
    ],
    "explanation": "Für den **Phänotyp** gilt diese vereinfachte Sicht. Für den Erhalt des **Ovars** braucht es aktive Gene (Wnt-4, Foxl2, siehe VL 5).",
@@ -296,10 +303,10 @@
      "correct": true
     },
     {
-     "text": "Zwischen Dottersack und Amnion"
+     "text": "Zwischen Dottersack und Amnionhöhle"
     },
     {
-     "text": "Neben dem Neuralrohr"
+     "text": "Zwischen Neuralrohr und Somiten"
     },
     {
      "text": "In der Wand der Allantois"
@@ -652,12 +659,13 @@
      "correct": true
     },
     {
-     "text": "FSH",
-     "explain": "Hypophyse."
+     "text": "FSH und LH"
     },
     {
-     "text": "GnRH",
-     "explain": "Hypothalamus."
+     "text": "Gonadoliberin"
+    },
+    {
+     "text": "Prolaktin"
     }
    ],
    "source": "Folien Prof. Ebner, S. 17"
@@ -817,10 +825,10 @@
      "explain": "So erreicht der Hypothalamus den Hinterlappen."
     },
     {
-     "text": "Über den Liquor im dritten Ventrikel"
+     "text": "Über den Liquor des dritten Ventrikels in das Drüsengewebe"
     },
     {
-     "text": "Über das Lymphsystem"
+     "text": "Über Lymphgefäße im Hypophysenstiel"
     }
    ],
    "source": "Folien Prof. Ebner, S. 19"
@@ -835,13 +843,13 @@
      "correct": true
     },
     {
-     "text": "Kontinuierlich ab der Geburt"
+     "text": "Kontinuierlich, ab der Geburt"
     },
     {
-     "text": "Nur einmal pro Zyklus"
+     "text": "Einmal pro Zyklus, ab der Menarche"
     },
     {
-     "text": "Nur in der Schwangerschaft"
+     "text": "Nur während der Schwangerschaft"
     }
    ],
    "explanation": "Bis zur Pubertät ruht der GnRH-Pulsgenerator. **Dauerhaft** hohes GnRH (Agonist) senkt die Rezeptorzahl und damit LH und FSH. Das nutzt man im „langen Protokoll“.",
@@ -1111,20 +1119,20 @@
    "question": "Warum werden viele Follikel atretisch?",
    "options": [
     {
-     "text": "Sie haben zu wenig FSH-Rezeptoren, Androgene stauen sich an",
+     "text": "Zu wenig FSH-Rezeptoren, Androgene stauen sich an",
      "correct": true
     },
     {
-     "text": "Sie haben zu viele FSH-Rezeptoren und bilden zu viel Östrogen"
+     "text": "Zu viele FSH-Rezeptoren, Östrogene stauen sich an"
     },
     {
-     "text": "Ihnen fehlt die Zona pellucida"
+     "text": "Fehlende Zona pellucida, die Oozyte geht zugrunde"
     },
     {
-     "text": "Sie bekommen kein LH"
+     "text": "Zu wenig LH, die Thekazellen sterben ab"
     }
    ],
-   "explanation": "Ohne FSH-Rezeptoren keine Aromatisierung, also steigen die Androgene. Das betrifft Primärfollikel und unreife Sekundärfollikel.",
+   "explanation": "**Genau:** Sie haben zu wenig FSH-Rezeptoren, Androgene stauen sich an.\n\nOhne FSH-Rezeptoren keine Aromatisierung, also steigen die Androgene. Das betrifft Primärfollikel und unreife Sekundärfollikel.",
    "source": "Folien Prof. Ebner, S. 21"
   },
   {
@@ -1155,20 +1163,21 @@
    "question": "Was löst den LH-Peak aus?",
    "options": [
     {
-     "text": "Ansteigendes Östradiol aus dem reifenden Follikel",
+     "text": "Ansteigendes Östradiol aus dem Follikel",
      "correct": true
     },
     {
-     "text": "Abfallendes Östradiol"
+     "text": "Abfallendes Östradiol aus dem Follikel"
     },
     {
      "text": "Ansteigendes Progesteron aus dem Gelbkörper"
     },
     {
-     "text": "hCG aus dem Endometrium"
+     "text": "Ansteigendes hCG aus dem Endometrium"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 21"
+   "source": "Folien Prof. Ebner, S. 21",
+   "explanation": "**Genau:** Ansteigendes Östradiol aus dem reifenden Follikel."
   },
   {
    "id": "zyk-kumulus",
@@ -1224,11 +1233,11 @@
    "question": "Wozu gibt man bei der hormonellen Stimulation hCG?",
    "options": [
     {
-     "text": "Es ersetzt den LH-Peak und löst die Endreifung aus",
+     "text": "Es löst wie LH die Endreifung aus",
      "correct": true
     },
     {
-     "text": "Es stimuliert das Follikelwachstum",
+     "text": "Es stimuliert wie FSH das Follikelwachstum",
      "explain": "Das macht FSH/HMG."
     },
     {
@@ -1236,10 +1245,11 @@
      "explain": "Das machen GnRH-Analoga."
     },
     {
-     "text": "Es verhindert die Einnistung"
+     "text": "Es verhindert die vorzeitige Einnistung"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 23–24"
+   "source": "Folien Prof. Ebner, S. 23–24",
+   "explanation": "**Genau:** Es ersetzt den LH-Peak und löst die Endreifung aus."
   },
   {
    "id": "zyk-ivf-analoga",
@@ -1247,7 +1257,7 @@
    "question": "Wozu dienen GnRH-Agonisten und -Antagonisten im IVF-Protokoll?",
    "options": [
     {
-     "text": "Sie verhindern einen vorzeitigen LH-Anstieg und Eisprung",
+     "text": "Sie verhindern einen vorzeitigen LH-Anstieg",
      "correct": true
     },
     {
@@ -1257,10 +1267,11 @@
      "text": "Sie bauen das Endometrium vor dem Transfer ab"
     },
     {
-     "text": "Sie ersetzen Progesteron"
+     "text": "Sie ersetzen Progesteron in der Lutealphase"
     }
    ],
-   "source": "Folien Prof. Ebner, S. 23–24"
+   "source": "Folien Prof. Ebner, S. 23–24",
+   "explanation": "**Genau:** Sie verhindern einen vorzeitigen LH-Anstieg und Eisprung."
   },
   {
    "id": "zyk-ivf-vergleich",

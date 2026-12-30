@@ -37,7 +37,7 @@
    "question": "Wie entsteht die häufigste Form der Trisomie 21?",
    "options": [
     {
-     "text": "Non-Disjunction in der Meiose",
+     "text": "Non-Disjunction",
      "correct": true
     },
     {
@@ -45,14 +45,15 @@
      "explain": "Ca. 4 %."
     },
     {
-     "text": "Mosaik",
+     "text": "Mosaikbildung",
      "explain": "Ca. 1–2 %."
     },
     {
      "text": "Uniparentale Disomie"
     }
    ],
-   "source": "Genetische Datenbanken, S. 5"
+   "source": "Genetische Datenbanken, S. 5",
+   "explanation": "**Genau:** Non-Disjunction in der Meiose."
   },
   {
    "id": "dat-t21",
@@ -152,20 +153,20 @@
    "question": "Was geschieht bei einer Robertson-Translokation?",
    "options": [
     {
-     "text": "Die langen Arme zweier akrozentrischer Chromosomen verschmelzen, die kurzen gehen verloren",
+     "text": "Zwei akrozentrische Chromosomen verschmelzen",
      "correct": true
     },
     {
-     "text": "Zwei Chromosomen tauschen an den Enden der langen Arme gleich große Stücke aus"
+     "text": "Zwei Chromosomen tauschen gleich große Endstücke aus"
     },
     {
-     "text": "Ein Abschnitt dreht sich um"
+     "text": "Ein Abschnitt dreht sich innerhalb des Chromosoms um"
     },
     {
      "text": "Ein Chromosom verdoppelt sich"
     }
    ],
-   "explanation": "Zum Beispiel 14 und 21. Träger:innen sind **gesund** (45 Chromosomen), können aber Kinder mit Trisomie 21 bekommen.",
+   "explanation": "**Genau:** Die langen Arme zweier akrozentrischer Chromosomen verschmelzen, die kurzen gehen verloren.\n\nZum Beispiel 14 und 21. Träger:innen sind **gesund** (45 Chromosomen), können aber Kinder mit Trisomie 21 bekommen.",
    "source": "Genetische Datenbanken, S. 5"
   },
   {
@@ -178,13 +179,13 @@
      "correct": true
     },
     {
-     "text": "Keine weitere Untersuchung"
+     "text": "Sequenzierung von CFTR beim Kind"
     },
     {
-     "text": "Sequenzierung von CFTR"
+     "text": "Exom-Sequenzierung des Kindes"
     },
     {
-     "text": "NIPT beim Kind"
+     "text": "Keine, denn sie entsteht immer neu"
     }
    ],
    "source": "Genetische Datenbanken, S. 5, 10"
@@ -271,20 +272,20 @@
    "question": "Was entsteht durch t(9;22)?",
    "options": [
     {
-     "text": "Philadelphia-Chromosom mit BCR-ABL1",
+     "text": "Das Fusionsgen BCR-ABL1",
      "correct": true
     },
     {
-     "text": "Fusionsgen EWSR1-FLI1"
+     "text": "Das Fusionsgen EWSR1-FLI1"
     },
     {
-     "text": "Trisomie 22"
+     "text": "Eine Trisomie 22"
     },
     {
-     "text": "Deletion 22q11.2"
+     "text": "Eine Deletion 22q11.2"
     }
    ],
-   "explanation": "Folge: **chronische myeloische Leukämie**, seit 2001 mit **Imatinib** gezielt behandelbar.",
+   "explanation": "**Genau:** Philadelphia-Chromosom mit BCR-ABL1.\n\nFolge: **chronische myeloische Leukämie**, seit 2001 mit **Imatinib** gezielt behandelbar.",
    "source": "Genetische Datenbanken, S. 6"
   },
   {
@@ -317,7 +318,7 @@
    "question": "Was ist eine CNV?",
    "options": [
     {
-     "text": "Abschnitt in abweichender Kopienzahl, ca. 1 kb bis einige Mb",
+     "text": "Abschnitt in abweichender Kopienzahl",
      "correct": true
     },
     {
@@ -330,7 +331,8 @@
      "text": "Verlängerung eines Tripletts über einen Schwellenwert"
     }
    ],
-   "source": "Genetische Datenbanken, S. 7"
+   "source": "Genetische Datenbanken, S. 7",
+   "explanation": "**Genau:** Abschnitt in abweichender Kopienzahl, ca. 1 kb bis einige Mb."
   },
   {
    "id": "dat-22q11",
@@ -387,13 +389,13 @@
      "correct": true
     },
     {
+     "text": "Die nächste Generation erkrankt später und milder"
+    },
+    {
      "text": "Die Krankheit überspringt immer genau eine Generation"
     },
     {
-     "text": "Nur Männer erkranken"
-    },
-    {
-     "text": "Die Krankheit verschwindet"
+     "text": "Die Anlage wird schon vor der Geburt erkannt"
     }
    ],
    "source": "Genetische Datenbanken, S. 8"
@@ -569,10 +571,10 @@
      "correct": true
     },
     {
-     "text": "Die Sonden sind zu lang"
+     "text": "Die Sonden binden nur an Zentromere"
     },
     {
-     "text": "Es untersucht nur mRNA"
+     "text": "Es untersucht nur die mRNA der Zelle"
     },
     {
      "text": "Es kann nur Autosomen darstellen"
@@ -622,13 +624,13 @@
      "correct": true
     },
     {
-     "text": "Es ist billiger als ein Karyotyp"
+     "text": "Repeat-Expansionen sind sicher messbar"
     },
     {
-     "text": "Es findet balancierte Translokationen sicher"
+     "text": "Balancierte Translokationen sind sicher erkennbar"
     },
     {
-     "text": "Es braucht kein Blut"
+     "text": "Varianten unklarer Signifikanz gibt es nicht mehr"
     }
    ],
    "source": "Genetische Datenbanken, S. 10"
@@ -643,13 +645,13 @@
      "correct": true
     },
     {
-     "text": "Die Diagnose steht fest"
+     "text": "Keine weitere Untersuchung, die Diagnose steht fest"
     },
     {
-     "text": "Sofortiger Schwangerschaftsabbruch"
+     "text": "Wiederholung des NIPT nach der Geburt"
     },
     {
-     "text": "Wiederholung nach der Geburt"
+     "text": "Karyotyp aus dem Blut der Mutter"
     }
    ],
    "explanation": "NIPT ist ein **Screening**, kein Befund.",
@@ -674,17 +676,17 @@
    "question": "Wie geht man mit einer VUS um?",
    "options": [
     {
-     "text": "Keine klinischen Entscheidungen, später neu bewerten",
+     "text": "Keine Entscheidung darauf stützen, neu bewerten",
      "correct": true
     },
     {
-     "text": "Behandeln wie eine pathogene Variante"
+     "text": "Wie eine sicher pathogene Variante behandeln, operieren"
     },
     {
-     "text": "Dem Patienten sagen, dass er gesund ist"
+     "text": "Als Beweis für Gesundheit mitteilen"
     },
     {
-     "text": "Löschen und nicht berichten"
+     "text": "Aus dem Befund löschen, nicht berichten"
     }
    ],
    "source": "Genetische Datenbanken, S. 11"
@@ -727,20 +729,21 @@
    "question": "Eine Variante ist in gnomAD sehr selten. Was bedeutet das?",
    "options": [
     {
-     "text": "Sie ist mit einer seltenen Krankheit vereinbar, beweist sie aber nicht",
+     "text": "Sie passt zu einer seltenen Krankheit, beweist sie nicht",
      "correct": true
     },
     {
      "text": "Sie ist sicher pathogen, weil häufige Varianten harmlos sind"
     },
     {
-     "text": "Sie ist sicher benigne"
+     "text": "Sie ist sicher benigne, weil kaum jemand sie trägt"
     },
     {
-     "text": "Sie wurde falsch gemessen"
+     "text": "Sie wurde wahrscheinlich falsch gemessen"
     }
    ],
-   "source": "Genetische Datenbanken, S. 11, 14, 25"
+   "source": "Genetische Datenbanken, S. 11, 14, 25",
+   "explanation": "**Genau:** Sie ist mit einer seltenen Krankheit vereinbar, beweist sie aber nicht."
   },
   {
    "id": "dat-hgvs",
@@ -808,17 +811,17 @@
    "question": "Was bedeutet FGFR3 c.1138G>A p.(Gly380Arg)?",
    "options": [
     {
-     "text": "G wird an Position 1138 zu A, Glycin 380 wird zu Arginin",
+     "text": "G wird an Position 1138 zu A, Glycin 380 zu Arginin",
      "correct": true
     },
     {
-     "text": "A wird an Position 380 zu G, Arginin 1138 wird zu Glycin"
+     "text": "A wird an Position 1138 zu G, Arginin 380 zu Glycin"
     },
     {
-     "text": "An Position 380 entsteht ein Stopp"
+     "text": "G wird an Position 380 zu A, Glycin 1138 zu Arginin"
     },
     {
-     "text": "380 Basen sind verdoppelt"
+     "text": "An Position 1138 ist ein G deletiert, Codon 380 ist ein Stopp"
     }
    ],
    "source": "Genetische Datenbanken, S. 15"
@@ -874,7 +877,7 @@
    "question": "Was zeigen die Sterne in ClinVar?",
    "options": [
     {
-     "text": "Den Review-Status, 4 = Leitlinie",
+     "text": "Den Review-Status",
      "correct": true
     },
     {
@@ -887,7 +890,7 @@
      "text": "Die Zahl der Patient:innen"
     }
    ],
-   "explanation": "3 Sterne = Expertengremium. „Conflicting classifications“ heißt, dass sich Labore uneinig sind.",
+   "explanation": "**Genau:** Den Review-Status, 4 = Leitlinie.\n\n3 Sterne = Expertengremium. „Conflicting classifications“ heißt, dass sich Labore uneinig sind.",
    "source": "Genetische Datenbanken, S. 17"
   },
   {
@@ -954,7 +957,7 @@
      "text": "o/e = 1, das Gen ist tolerant"
     },
     {
-     "text": "o/e = 0,5, keine Aussage möglich"
+     "text": "o/e = 0,8, das Gen ist tolerant"
     }
    ],
    "explanation": "27 ÷ 353 = 0,08. Nur 8 % sind da, der Rest macht krank (Marfan, dominant) und verschwindet durch Selektion.",
@@ -982,20 +985,20 @@
    "question": "Warum gilt CFTR als tolerant, obwohl Mutationen Mukoviszidose auslösen?",
    "options": [
     {
-     "text": "Überträger mit einer defekten Kopie sind gesund und geben sie weiter",
+     "text": "Überträger sind gesund und geben die Variante weiter",
      "correct": true
     },
     {
      "text": "Mukoviszidose verläuft bei fast allen Erkrankten harmlos"
     },
     {
-     "text": "CFTR hat keine Funktion"
+     "text": "CFTR hat in den meisten Geweben keine Funktion"
     },
     {
-     "text": "Es gibt keine Mutationen in CFTR"
+     "text": "Verluste von CFTR kommen beim Menschen nicht vor"
     }
    ],
-   "explanation": "**Tolerant heißt nicht harmlos**, sondern: Eine Kopie zu verlieren ist verkraftbar.",
+   "explanation": "**Genau:** Überträger mit einer defekten Kopie sind gesund und geben sie weiter.\n\n**Tolerant heißt nicht harmlos**, sondern: Eine Kopie zu verlieren ist verkraftbar.",
    "source": "Genetische Datenbanken, S. 19, 23, 25"
   },
   {
@@ -1099,6 +1102,9 @@
     },
     {
      "text": "Bei Genen auf Autosomen generell"
+    },
+    {
+     "text": "Bei früh tödlichen dominanten Erkrankungen"
     }
    ],
    "source": "Genetische Datenbanken, S. 25"
@@ -1145,13 +1151,13 @@
      "correct": true
     },
     {
-     "text": "Sie ersetzen den Gentest"
+     "text": "Sicherer Beweis für Pathogenität"
     },
     {
-     "text": "Sie sind beweisend, wenn zwei übereinstimmen"
+     "text": "Voller Ersatz für den Gentest"
     },
     {
-     "text": "Sie sind verboten"
+     "text": "Beweis, wenn zwei übereinstimmen"
     }
    ],
    "source": "Genetische Datenbanken, S. 26"
@@ -1230,13 +1236,13 @@
      "correct": true
     },
     {
-     "text": "Der Erbgang ist rezessiv"
+     "text": "Der Erbgang ist autosomal-rezessiv"
     },
     {
-     "text": "Der Erbgang ist mitochondrial"
+     "text": "Die Variante liegt auf der mtDNA"
     },
     {
-     "text": "Die Eltern sind Mosaike in allen Zellen"
+     "text": "Die Variante ist beim Vater geprägt"
     }
    ],
    "source": "Genetische Datenbanken, S. 31"

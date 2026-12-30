@@ -158,7 +158,7 @@
    "question": "Was gilt für die Definition der Banden?",
    "options": [
     {
-     "text": "Es gibt keine „Interbanden“, aber Subbanden",
+     "text": "Es gibt keine „Interbanden“",
      "correct": true
     },
     {
@@ -171,7 +171,8 @@
      "text": "Banden gibt es nur auf dem q-Arm"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 45"
+   "source": "Grundlagen der Zytogenetik, S. 45",
+   "explanation": "**Genau:** Es gibt keine „Interbanden“, aber Subbanden."
   },
   {
    "id": "zz-aufl-band",
@@ -186,7 +187,7 @@
      "text": "Die Chromosomen sind stärker kondensiert"
     },
     {
-     "text": "Es gibt mehr Chromosomen"
+     "text": "Mehr Metaphasen wurden ausgewertet"
     },
     {
      "text": "Punktmutationen werden sichtbar"
@@ -249,7 +250,7 @@
      "correct": true
     },
     {
-     "text": "Interphase-FISH"
+     "text": "FISH an Interphasekernen"
     },
     {
      "text": "SNP-Array"
@@ -282,17 +283,17 @@
    "question": "Dieser Befund (9qh+) wird bei einem gesunden Menschen gefunden. Wie ist er zu werten?",
    "options": [
     {
-     "text": "Polymorphismus ohne Krankheitswert",
+     "text": "Als Polymorphismus ohne Krankheitswert",
      "correct": true
     },
     {
-     "text": "Hinweis auf Leukämie"
+     "text": "Als Hinweis auf eine beginnende Leukämie"
     },
     {
-     "text": "Ursache einer Trisomie 9"
+     "text": "Als Ursache einer Trisomie 9 bei Kindern"
     },
     {
-     "text": "Balancierte Translokation"
+     "text": "Als balancierte Translokation"
     }
    ],
    "image": "images/zyt-9qh.jpg",
@@ -324,13 +325,13 @@
      "correct": true
     },
     {
-     "text": "Verlust eines X-Chromosoms"
+     "text": "Verlust eines X-Chromosoms im Spermium"
     },
     {
-     "text": "Robertson-Translokation"
+     "text": "Robertson-Translokation eines Elternteils"
     },
     {
-     "text": "Isochromosom"
+     "text": "Bildung eines Isochromosoms"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 51"
@@ -341,7 +342,7 @@
    "question": "Wodurch entsteht Aneuploidie typischerweise?",
    "options": [
     {
-     "text": "Non-Disjunction in der Meiose",
+     "text": "Non-Disjunction",
      "correct": true
     },
     {
@@ -354,7 +355,8 @@
      "text": "Punktmutation"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 51"
+   "source": "Grundlagen der Zytogenetik, S. 51",
+   "explanation": "**Genau:** Non-Disjunction in der Meiose."
   },
   {
    "id": "zz-num-struk",
@@ -378,7 +380,7 @@
    "question": "Wann kann eine balancierte Translokation trotzdem krank machen?",
    "options": [
     {
-     "text": "Wenn der Bruch ein Gen trifft oder ein Positionseffekt entsteht",
+     "text": "Wenn der Bruch ein Gen trifft",
      "correct": true
     },
     {
@@ -388,10 +390,11 @@
      "text": "Wenn sie im SNP-Array als Verlust sichtbar ist"
     },
     {
-     "text": "Nie"
+     "text": "Nie, die DNA-Menge ist ja normal"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 53"
+   "source": "Grundlagen der Zytogenetik, S. 53",
+   "explanation": "**Genau:** Wenn der Bruch ein Gen trifft oder ein Positionseffekt entsteht."
   },
   {
    "id": "zz-balanc-eltern",
@@ -399,20 +402,21 @@
    "question": "Welche Gefahr besteht für Kinder gesunder Eltern mit balancierter Translokation?",
    "options": [
     {
-     "text": "Fehlverteilung in der Meiose mit unbalanciertem Chromosomensatz",
+     "text": "Unbalancierter Chromosomensatz",
      "correct": true
     },
     {
-     "text": "Neumutation des Translokationsgens in jeder Generation"
+     "text": "Neumutation der Translokation in jeder Generation"
     },
     {
-     "text": "Keine"
+     "text": "Keine, das Kind erbt immer den balancierten Satz"
     },
     {
-     "text": "Nur Unfruchtbarkeit der Mutter"
+     "text": "Sichere Leukämie im Kindesalter"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 53"
+   "source": "Grundlagen der Zytogenetik, S. 53",
+   "explanation": "**Genau:** Fehlverteilung in der Meiose mit unbalanciertem Chromosomensatz."
   },
   {
    "id": "zz-konst",
@@ -544,13 +548,13 @@
      "correct": true
     },
     {
-     "text": "HER2 ist amplifiziert, Trastuzumab"
+     "text": "HER2 ist betroffen, Trastuzumab kann wirken"
     },
     {
-     "text": "Keine Therapie möglich"
+     "text": "PML ist betroffen, Retinsäure kann wirken"
     },
     {
-     "text": "Folsäure"
+     "text": "EGFR ist betroffen, Cetuximab kann wirken"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 57"
@@ -577,20 +581,21 @@
    "question": "PML-RARA-positive Leukämie mit sehr vielen zusätzlichen Aberrationen im Karyogramm. Was zeigt das Beispiel?",
    "options": [
     {
-     "text": "Zytogenetik liefert auch bei klarem Molekularbefund Information zur Prognose",
+     "text": "Das Karyogramm liefert zusätzlich Prognose",
      "correct": true
     },
     {
-     "text": "Die PCR war falsch und es liegt keine PML-RARA-Fusion vor"
+     "text": "Die PCR war falsch, es gibt keine Fusion"
     },
     {
-     "text": "Die Prognose ist besonders gut"
+     "text": "Viele Aberrationen bedeuten eine gute Prognose"
     },
     {
-     "text": "Zytogenetik ist überflüssig"
+     "text": "Bei klarer PCR ist Zytogenetik überflüssig"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 59"
+   "source": "Grundlagen der Zytogenetik, S. 59",
+   "explanation": "**Genau:** Zytogenetik liefert auch bei klarem Molekularbefund Information zur Prognose."
   },
   {
    "id": "zz-variante",
@@ -598,20 +603,21 @@
    "question": "Was zeigt 46,XY,t(9;10;22)(q34;q24;q11)?",
    "options": [
     {
-     "text": "Philadelphia-Variante mit drei beteiligten Chromosomen",
+     "text": "Philadelphia-Variante mit drei Chromosomen",
      "correct": true
     },
     {
-     "text": "Drei verschiedene Trisomien in einer einzigen Zelllinie"
+     "text": "Drei verschiedene Trisomien in einer Zelllinie"
     },
     {
-     "text": "Eine Deletion auf Chromosom 10"
+     "text": "Deletion von 10q neben einer normalen 9 und 22"
     },
     {
-     "text": "Ein Mosaik"
+     "text": "Mosaik aus drei verschiedenen Zelllinien"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 60"
+   "source": "Grundlagen der Zytogenetik, S. 60",
+   "explanation": "**Genau:** Philadelphia-Variante mit drei beteiligten Chromosomen."
   },
   {
    "id": "zz-bcell",
@@ -619,20 +625,20 @@
    "question": "Warum stimuliert man bei NHL gezielt B-Zellen in Kultur?",
    "options": [
     {
-     "text": "Sonst teilen sich die wenigen klonalen B-Zellen nicht und werden übersehen",
+     "text": "Klonale B-Zellen würden sonst übersehen",
      "correct": true
     },
     {
-     "text": "Damit gesunde T-Zellen absterben und nur Tumorzellen übrig bleiben"
+     "text": "Gesunde T-Zellen sterben dadurch vollständig ab"
     },
     {
-     "text": "Damit FISH überflüssig wird"
+     "text": "FISH wird dadurch bei allen Patienten überflüssig"
     },
     {
-     "text": "Damit die Chromosomen länger werden"
+     "text": "Die Chromosomen werden dadurch länger"
     }
    ],
-   "explanation": "Beispiel: 1 % klonale B-Zellen. Unstimuliert 100 % normale Metaphasen, B-Zell-Kultur 50 % mit Markerchromosom. FISH wäre hier **unter dem Cut-off**.",
+   "explanation": "**Genau:** Sonst teilen sich die wenigen klonalen B-Zellen nicht und werden übersehen.\n\nBeispiel: 1 % klonale B-Zellen. Unstimuliert 100 % normale Metaphasen, B-Zell-Kultur 50 % mit Markerchromosom. FISH wäre hier **unter dem Cut-off**.",
    "source": "Grundlagen der Zytogenetik, S. 61"
   },
   {
@@ -701,13 +707,13 @@
      "correct": true
     },
     {
-     "text": "Freie Trisomie 21 in allen Zellen"
+     "text": "Freie Trisomie 21 in allen Zellen, weiblich"
     },
     {
-     "text": "Translokation 21;21"
+     "text": "Translokationstrisomie 21, weiblich"
     },
     {
-     "text": "Mann mit Trisomie 21"
+     "text": "Mosaik-Trisomie 21, männlich"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 62"
@@ -725,10 +731,10 @@
      "text": "Deletion am langen Arm von Chromosom 5"
     },
     {
-     "text": "Duplikation 5p"
+     "text": "Duplikation am kurzen Arm von Chromosom 5"
     },
     {
-     "text": "Monosomie 5"
+     "text": "Inversion am kurzen Arm von Chromosom 5"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 62"
@@ -739,20 +745,21 @@
    "question": "Was bedeutet 46,XX,inv(16)(p13q22)?",
    "options": [
     {
-     "text": "Inversion am Chromosom 16, die das Zentromer einschließt",
+     "text": "Inversion mit Bruch in p13 und q22",
      "correct": true
     },
     {
-     "text": "Insertion eines Stücks von 16q in den Arm 16p"
+     "text": "Insertion von 16q22 in den Arm 16p"
     },
     {
-     "text": "Translokation 16;22"
+     "text": "Translokation zwischen 16 und 22"
     },
     {
-     "text": "Trisomie 16"
+     "text": "Deletion von p13 bis q22"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 62"
+   "source": "Grundlagen der Zytogenetik, S. 62",
+   "explanation": "**Genau:** Inversion am Chromosom 16, die das Zentromer einschließt."
   },
   {
    "id": "zz-lesen-4",
@@ -767,10 +774,10 @@
      "text": "Ringchromosom aus beiden Armen von Chromosom 13"
     },
     {
-     "text": "Inversion von Chromosom 13"
+     "text": "Inversion um das Zentromer von Chromosom 13"
     },
     {
-     "text": "Insertion in Chromosom 13"
+     "text": "Insertion in den langen Arm von Chromosom 13"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 62"
@@ -781,14 +788,14 @@
    "question": "Was bedeutet 47,XX,+mar?",
    "options": [
     {
-     "text": "Zusätzliches Chromosom unbekannter Herkunft",
+     "text": "Zusätzliches Chromosom unklarer Herkunft",
      "correct": true
     },
     {
-     "text": "Fehlendes Chromosom"
+     "text": "Zusätzliches Chromosom 21 im Mosaik"
     },
     {
-     "text": "Mosaik mit einer zweiten Zelllinie"
+     "text": "Verlust eines Chromosoms, Marker positiv"
     },
     {
      "text": "Deletion eines Markers"
@@ -802,17 +809,17 @@
    "question": "Was bedeutet 46,XX,fra(X)(q27.3)?",
    "options": [
     {
-     "text": "Fragile Stelle bei FMR1",
+     "text": "Fragile Stelle auf Xq",
      "correct": true
     },
     {
-     "text": "Fehlendes X"
+     "text": "Fehlendes Stück auf Xq"
     },
     {
-     "text": "Fraktur des Femurs"
+     "text": "Verdoppeltes Stück auf Xq"
     },
     {
-     "text": "Duplikation Xq"
+     "text": "Ringbildung des X"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 62"
@@ -830,10 +837,10 @@
      "text": "Stück von 5p ist in 2q eingefügt"
     },
     {
-     "text": "Translokation 2;14"
+     "text": "Stücke von 2q und 5p sind ausgetauscht"
     },
     {
-     "text": "Deletion auf 5q"
+     "text": "Stück von 5q ist verloren gegangen"
     }
    ],
    "source": "Grundlagen der Zytogenetik, S. 62"
@@ -844,20 +851,21 @@
    "question": "Was ist das Prinzip der FISH?",
    "options": [
     {
-     "text": "Fluoreszenzmarkierte DNA-Sonden binden an ihre Zielsequenz",
+     "text": "Markierte DNA-Sonden binden an ihre Zielsequenz",
      "correct": true
     },
     {
-     "text": "Fluoreszenzmarkierte Antikörper binden an methylierte Histone"
+     "text": "Markierte Antikörper binden an methylierte Histone"
     },
     {
-     "text": "Enzyme schneiden die DNA"
+     "text": "Enzyme schneiden die DNA an festen Stellen"
     },
     {
-     "text": "Giemsa färbt AT-reiche Banden"
+     "text": "Giemsa färbt AT-reiche Banden dunkel"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 63–64"
+   "source": "Grundlagen der Zytogenetik, S. 63–64",
+   "explanation": "**Genau:** Fluoreszenzmarkierte DNA-Sonden binden an ihre Zielsequenz."
   },
   {
    "id": "fi-vorteil",
@@ -865,20 +873,21 @@
    "question": "Was ist der große Vorteil der FISH gegenüber dem Karyogramm?",
    "options": [
     {
-     "text": "Aussagen auch an Interphasekernen ohne Zellteilung",
+     "text": "Aussagen auch an Interphasekernen",
      "correct": true
     },
     {
-     "text": "Genomweite Suche nach unbekannten Aberrationen in einem Schritt"
+     "text": "Suche nach unbekannten Aberrationen im ganzen Genom"
     },
     {
-     "text": "Sie braucht kein Mikroskop"
+     "text": "Nachweis von Punktmutationen ohne Sequenzierung"
     },
     {
-     "text": "Sie zeigt Punktmutationen"
+     "text": "Auswertung ohne jedes Mikroskop"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 64"
+   "source": "Grundlagen der Zytogenetik, S. 64",
+   "explanation": "**Genau:** Aussagen auch an Interphasekernen ohne Zellteilung."
   },
   {
    "id": "fi-direkt",
@@ -1166,21 +1175,22 @@
    "question": "Break-Apart-Sonde für MLL (links normal): Was zeigt das rechte Bild?",
    "options": [
     {
-     "text": "Bruch im MLL-Gen, ein rotes und ein grünes Signal sind getrennt",
+     "text": "Bruch im MLL-Gen, Signale sind getrennt",
      "correct": true
     },
     {
-     "text": "Normalbefund"
+     "text": "Fusion von BCR und ABL, Signale sind verschmolzen"
     },
     {
-     "text": "Zwei Fusionsgene BCR-ABL"
+     "text": "Verlust beider MLL-Kopien, keine Signale"
     },
     {
-     "text": "Verlust beider MLL-Kopien, alle Signale stammen vom Hintergrund"
+     "text": "Normalbefund, Signale liegen zusammen"
     }
    ],
    "image": "images/zyt-dcba.jpg",
-   "source": "Grundlagen der Zytogenetik, S. 75"
+   "source": "Grundlagen der Zytogenetik, S. 75",
+   "explanation": "**Genau:** Bruch im MLL-Gen, ein rotes und ein grünes Signal sind getrennt."
   },
   {
    "id": "fi-del5q-bild",
@@ -1211,20 +1221,20 @@
    "question": "Warum braucht man bei Deletionssonden einen Cut-off?",
    "options": [
     {
-     "text": "Zwei übereinanderliegende Signale können wie eines aussehen",
+     "text": "Übereinanderliegende Signale sehen wie eines aus",
      "correct": true
     },
     {
-     "text": "Die Sonde bindet nur an RNA"
+     "text": "Die Sonde bindet auch an die RNA des Zielgens"
     },
     {
-     "text": "Gesunde Zellen haben in diesem Bereich immer eine Deletion"
+     "text": "Gesunde Zellen haben dort immer eine Deletion"
     },
     {
-     "text": "Die Farbe bleicht nicht aus"
+     "text": "Die Farbe leuchtet nur in jeder zweiten Zelle"
     }
    ],
-   "explanation": "Zellen sind dreidimensional. Liegen zwei Signale näher als **einen Signaldurchmesser**, zählt man nur eines. Erst ein Anteil über dem Cut-off gilt als echt.",
+   "explanation": "**Genau:** Zwei übereinanderliegende Signale können wie eines aussehen.\n\nZellen sind dreidimensional. Liegen zwei Signale näher als **einen Signaldurchmesser**, zählt man nur eines. Erst ein Anteil über dem Cut-off gilt als echt.",
    "source": "Grundlagen der Zytogenetik, S. 74"
   },
   {
@@ -1261,7 +1271,7 @@
    "question": "Welche Methode ist hier zu sehen?",
    "options": [
     {
-     "text": "Multicolor-FISH, jedes Chromosom eigene Farbe",
+     "text": "Multicolor-FISH",
      "correct": true
     },
     {
@@ -1275,7 +1285,7 @@
     }
    ],
    "image": "images/zyt-mfish.jpg",
-   "explanation": "Hilft bei **komplexen Umbauten** mit unklaren Markerchromosomen.",
+   "explanation": "**Genau:** Multicolor-FISH, jedes Chromosom eigene Farbe.\n\nHilft bei **komplexen Umbauten** mit unklaren Markerchromosomen.",
    "source": "Grundlagen der Zytogenetik, S. 79–80"
   },
   {
@@ -1284,20 +1294,21 @@
    "question": "Welche zwei Methoden ergänzen sich in der Hämatoonkologie laut Vorlesung?",
    "options": [
     {
-     "text": "Konventionelle Zytogenetik und FISH",
+     "text": "Karyogramm und FISH",
      "correct": true
     },
     {
      "text": "C-Bandierung und Schweißtest"
     },
     {
-     "text": "NIPT und PID"
+     "text": "NIPT und Polkörperdiagnostik"
     },
     {
      "text": "Western Blot und ELISA"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 78"
+   "source": "Grundlagen der Zytogenetik, S. 78",
+   "explanation": "**Genau:** Konventionelle Zytogenetik und FISH."
   },
   {
    "id": "sn-beadchip",
@@ -1305,20 +1316,21 @@
    "question": "Wie funktionieren Bead-Chips?",
    "options": [
     {
-     "text": "Sonden an Kügelchen werden nach Bindung um ein fluoreszierendes Nukleotid verlängert",
+     "text": "Sonden auf Kügelchen binden DNA und leuchten",
      "correct": true
     },
     {
-     "text": "Chromosomen werden nach Größe getrennt"
+     "text": "Chromosomen werden der Größe nach getrennt"
     },
     {
-     "text": "Antikörper markieren Zentromere"
+     "text": "Antikörper markieren die Zentromere farbig"
     },
     {
-     "text": "DNA wird vollständig sequenziert"
+     "text": "Die DNA wird vollständig sequenziert"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 84"
+   "source": "Grundlagen der Zytogenetik, S. 84",
+   "explanation": "**Genau:** Sonden an Kügelchen werden nach Bindung um ein fluoreszierendes Nukleotid verlängert."
   },
   {
    "id": "sn-zahl",
@@ -1326,7 +1338,7 @@
    "question": "Wie viele Positionen untersucht ein moderner SNP-Array etwa gleichzeitig?",
    "options": [
     {
-     "text": "Mehrere 100.000, z. B. 850.000",
+     "text": "Etwa 850.000",
      "correct": true
     },
     {
@@ -1336,10 +1348,11 @@
      "text": "Etwa 5.000"
     },
     {
-     "text": "3 Milliarden"
+     "text": "Etwa 3 Milliarden"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 84"
+   "source": "Grundlagen der Zytogenetik, S. 84",
+   "explanation": "**Genau:** Mehrere 100.000, z. B. 850.000."
   },
   {
    "id": "sn-kurven",
@@ -1456,7 +1469,7 @@
    "question": "Was kann der SNP-Array, was konventionelle Zytogenetik und FISH nicht können?",
    "options": [
     {
-     "text": "Homozygotie-Regionen (LOH) nachweisen",
+     "text": "Homozygote Regionen nachweisen",
      "correct": true
     },
     {
@@ -1466,10 +1479,10 @@
      "text": "Einzelne Zellen beurteilen"
     },
     {
-     "text": "Polyploidie im Lichtmikroskop zeigen"
+     "text": "Chromosomen im Lichtmikroskop zeigen"
     }
    ],
-   "explanation": "Interessant bei **rezessiven Erkrankungen** und Blutsverwandtschaft.",
+   "explanation": "**Genau:** Homozygotie-Regionen (LOH) nachweisen.\n\nInteressant bei **rezessiven Erkrankungen** und Blutsverwandtschaft.",
    "source": "Grundlagen der Zytogenetik, S. 91"
   },
   {
@@ -1494,20 +1507,21 @@
    "question": "Warum gibt es Hotspots für CNVs?",
    "options": [
     {
-     "text": "Segmentale Duplikationen (5 % des Genoms) führen zu Rekombinationsfehlern in der Meiose",
+     "text": "Segmentale Duplikationen stören die Rekombination",
      "correct": true
     },
     {
-     "text": "Telomere verkürzen sich"
+     "text": "Verkürzte Telomere verschmelzen in der Meiose"
     },
     {
-     "text": "Zentromere fehlen"
+     "text": "Fehlende Zentromere stören die Spindel"
     },
     {
-     "text": "Mitochondrien wandern in den Kern"
+     "text": "Mitochondriale DNA baut sich in den Kern ein"
     }
    ],
-   "source": "Grundlagen der Zytogenetik, S. 94"
+   "source": "Grundlagen der Zytogenetik, S. 94",
+   "explanation": "**Genau:** Segmentale Duplikationen (5 % des Genoms) führen zu Rekombinationsfehlern in der Meiose."
   },
   {
    "id": "cn-groesse",

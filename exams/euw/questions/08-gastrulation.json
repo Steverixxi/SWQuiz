@@ -8,7 +8,7 @@
    "question": "Welche Form hat der Keim an Tag 14?",
    "options": [
     {
-     "text": "Flache, zweischichtige Scheibe",
+     "text": "Zweischichtige Scheibe",
      "correct": true
     },
     {
@@ -24,7 +24,8 @@
      "explain": "Morula."
     }
    ],
-   "source": "Skript Embryologie, S. 87"
+   "source": "Skript Embryologie, S. 87",
+   "explanation": "**Genau:** Flache, zweischichtige Scheibe."
   },
   {
    "id": "gas-randbogen",
@@ -32,7 +33,7 @@
    "question": "Was ist der vordere Randbogen?",
    "options": [
     {
-     "text": "Verdickung aus zylindrischen Hypoblastzellen am kranialen Pol",
+     "text": "Verdickung des Hypoblasten am kranialen Pol",
      "correct": true
     },
     {
@@ -40,13 +41,13 @@
      "explain": "Das ist der Primitivstreifen."
     },
     {
-     "text": "Rand der Plazenta"
+     "text": "Verdickung des Trophoblasten am Haftstiel"
     },
     {
      "text": "Verbindung zwischen Amnion und Chorion"
     }
    ],
-   "explanation": "Er markiert den **vorderen Pol** und wirkt als Organisationszentrum für die kraniokaudale Achse. Sobald vorne und hinten feststehen, stehen auch **rechts und links** fest.",
+   "explanation": "**Genau:** Verdickung aus zylindrischen Hypoblastzellen am kranialen Pol.\n\nEr markiert den **vorderen Pol** und wirkt als Organisationszentrum für die kraniokaudale Achse. Sobald vorne und hinten feststehen, stehen auch **rechts und links** fest.",
    "source": "Skript Embryologie, S. 87"
   },
   {
@@ -186,7 +187,7 @@
    "question": "Was passiert bei der Gastrulation?",
    "options": [
     {
-     "text": "Aus der zweischichtigen Keimscheibe entstehen drei Keimblätter",
+     "text": "Es entstehen drei Keimblätter",
      "correct": true
     },
     {
@@ -202,7 +203,7 @@
      "explain": "Abfaltung."
     }
    ],
-   "explanation": "Gaster = Magen. Lewis Wolpert nannte die Gastrulation den wichtigsten Zeitpunkt im Leben.",
+   "explanation": "**Genau:** Aus der zweischichtigen Keimscheibe entstehen drei Keimblätter.\n\nGaster = Magen. Lewis Wolpert nannte die Gastrulation den wichtigsten Zeitpunkt im Leben.",
    "source": "Skript Embryologie, S. 89–90"
   },
   {
@@ -275,7 +276,7 @@
    "question": "Wodurch entsteht der Primitivstreifen?",
    "options": [
     {
-     "text": "Intraepitheliale Zellwanderung und lokale Proliferation",
+     "text": "Zellwanderung und lokale Proliferation",
      "correct": true
     },
     {
@@ -288,7 +289,8 @@
      "text": "Einwanderung mütterlicher Zellen"
     }
    ],
-   "source": "Skript Embryologie, S. 91"
+   "source": "Skript Embryologie, S. 91",
+   "explanation": "**Genau:** Intraepitheliale Zellwanderung und lokale Proliferation."
   },
   {
    "id": "gas-emt",
@@ -296,22 +298,22 @@
    "question": "Wie nennt man die Umwandlung der Epiblastzellen in wandernde Mesenchymzellen?",
    "options": [
     {
-     "text": "Epithelial-mesenchymale Umwandlung (Ingression)",
+     "text": "Epithelial-mesenchymale Umwandlung",
      "correct": true
     },
     {
-     "text": "Delamination",
+     "text": "Delamination der Zellschicht",
      "explain": "So entsteht der Hypoblast."
     },
     {
-     "text": "Kompaktierung (Bildung von Tight Junctions)",
+     "text": "Kompaktierung der Blastomeren",
      "explain": "Morula."
     },
     {
-     "text": "Induktion"
+     "text": "Primäre Induktion"
     }
    ],
-   "explanation": "Polarisierte Zelle, dann rund, dann vieleckig mit Fortsätzen. Die Zellen verlieren ihre Schlussleisten.",
+   "explanation": "**Genau:** Epithelial-mesenchymale Umwandlung (Ingression).\n\nPolarisierte Zelle, dann rund, dann vieleckig mit Fortsätzen. Die Zellen verlieren ihre Schlussleisten.",
    "source": "Skript Embryologie, S. 91"
   },
   {
@@ -337,7 +339,7 @@
      "correct": true
     },
     {
-     "text": "Durch Teilung des Hypoblasten"
+     "text": "Durch Teilung und Verdickung des Hypoblasten"
     },
     {
      "text": "Durch Abspaltung vom Trophoblasten"
@@ -355,14 +357,14 @@
    "question": "Was kennzeichnet das Mesoderm als neue Zellform?",
    "options": [
     {
-     "text": "Unpolarisierte Zellen (Mesenchym)",
+     "text": "Unpolarisierte, bewegliche Zellen",
      "correct": true
     },
     {
      "text": "Polarisierte Zellen mit Basalmembran"
     },
     {
-     "text": "Vielkernige Zellen ohne Grenzen"
+     "text": "Vielkernige, unbewegliche Zellen"
     },
     {
      "text": "Zellen mit Flimmerhaaren"
@@ -383,7 +385,7 @@
      "text": "Zellverdichtung am kaudalen Ende des Primitivstreifens"
     },
     {
-     "text": "Vorläufer des Haftstiels"
+     "text": "Zellverdichtung im Hypoblasten am Haftstiel"
     },
     {
      "text": "Verdickung des vorderen Randbogens"
@@ -428,10 +430,10 @@
      "text": "Weil er aktiv in das Amnion wandert"
     },
     {
-     "text": "Weil er vom Haftstiel gezogen wird"
+     "text": "Weil ihn der Haftstiel nach hinten zieht"
     },
     {
-     "text": "Weil der Dottersack schrumpft"
+     "text": "Weil der Dottersack stark schrumpft"
     }
    ],
    "explanation": "Hinweis: Das Skript schreibt, der Knoten wandere durch das Wachstum des Embryos nach kaudal „von kaudal nach kranial“. Der Streifen verlängert sich zunächst nach kranial. Später bildet er sich nach kaudal zurück.",
@@ -455,11 +457,13 @@
      "correct": true
     },
     {
-     "text": "SRY",
-     "explain": "Bestimmt das Geschlecht."
+     "text": "SRY und SOX9"
     },
     {
      "text": "hCG"
+    },
+    {
+     "text": "Dynein"
     }
    ],
    "source": "Skript Embryologie, S. 92"
@@ -490,20 +494,21 @@
    "question": "Was geschieht bei der Gastrulation mit dem Hypoblasten?",
    "options": [
     {
-     "text": "Er wird von Epiblastzellen verdrängt, die das Endoderm bilden",
+     "text": "Er wird von Epiblastzellen verdrängt",
      "correct": true
     },
     {
-     "text": "Er wird zum Mesoderm zwischen Ektoderm und Endoderm"
+     "text": "Er wird zum Mesoderm der Körpermitte"
     },
     {
-     "text": "Er wird zum Ektoderm"
+     "text": "Er wird zum Oberflächenektoderm"
     },
     {
      "text": "Er bildet die Chorda dorsalis"
     }
    ],
-   "source": "Skript Embryologie, S. 95"
+   "source": "Skript Embryologie, S. 95",
+   "explanation": "**Genau:** Er wird von Epiblastzellen verdrängt, die das Endoderm bilden."
   },
   {
    "id": "gas-pgc",
@@ -511,20 +516,20 @@
    "question": "Wohin wandern Urkeimzellen während der Gastrulation?",
    "options": [
     {
-     "text": "Über die Primitivrinne in das extraembryonale Mesoderm von Allantois und Dottersack",
+     "text": "In das Mesoderm von Allantois und Dottersack",
      "correct": true
     },
     {
-     "text": "Über die Neuralrinne in die Anlagen der Spinalganglien"
+     "text": "In die Anlagen der Spinalganglien am Neuralrohr"
     },
     {
-     "text": "In die Somiten"
+     "text": "In die Somiten beiderseits der Chorda"
     },
     {
-     "text": "In die Chorionzotten"
+     "text": "In die Zotten des Chorions"
     }
    ],
-   "explanation": "Dort bleiben sie von Gastrulation, Neurulation und Organogenese unbeeinflusst. Erst in der **5. Woche** besiedeln sie die Gonadenanlagen.",
+   "explanation": "**Genau:** Über die Primitivrinne in das extraembryonale Mesoderm von Allantois und Dottersack.\n\nDort bleiben sie von Gastrulation, Neurulation und Organogenese unbeeinflusst. Erst in der **5. Woche** besiedeln sie die Gonadenanlagen.",
    "source": "Skript Embryologie, S. 94"
   },
   {
@@ -951,13 +956,13 @@
      "correct": true
     },
     {
-     "text": "Beide aus Ektoderm"
+     "text": "Epidermis aus Ektoderm, Bindegewebe aus Endoderm"
     },
     {
      "text": "Epidermis aus Mesoderm, Bindegewebe aus Endoderm"
     },
     {
-     "text": "Beide aus Mesoderm"
+     "text": "Epidermis und Bindegewebe aus Mesoderm"
     }
    ],
    "source": "Skript Embryologie, S. 96"
@@ -968,20 +973,21 @@
    "question": "Welche Keimblätter bilden die Darmwand?",
    "options": [
     {
-     "text": "Endoderm das Epithel, Mesoderm Bindegewebe und Muskulatur",
+     "text": "Endoderm das Epithel, Mesoderm die Muskulatur",
      "correct": true
     },
     {
-     "text": "Nur das Endoderm"
+     "text": "Endoderm alle Schichten der Wand"
     },
     {
      "text": "Ektoderm das Epithel, Endoderm die Muskulatur"
     },
     {
-     "text": "Nur das Mesoderm"
+     "text": "Mesoderm das Epithel, Ektoderm die Muskulatur"
     }
    ],
-   "source": "Skript Embryologie, S. 96, 118"
+   "source": "Skript Embryologie, S. 96, 118",
+   "explanation": "**Genau:** Endoderm das Epithel, Mesoderm Bindegewebe und Muskulatur."
   },
   {
    "id": "kb-mesoderm",
