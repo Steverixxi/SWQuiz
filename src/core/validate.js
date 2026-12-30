@@ -15,7 +15,12 @@ export function validateMeta(meta, where = 'meta.json') {
   if (meta.date != null && !/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) {
     errors.push(`${where}: "date" muss im Format JJJJ-MM-TT sein, z. B. "2027-02-05"`);
   }
-  if (meta.date == null) errors.push(`${where}: "date" (Prüfungstag) fehlt`);
+  // null on purpose = exam day not known yet; a missing field is still an error
+  if (meta.date === undefined) errors.push(`${where}: "date" (Prüfungstag) fehlt (noch unbekannt: "date": null)`);
+  if (meta.formerDates != null && !(Array.isArray(meta.formerDates) && meta.formerDates.every((d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)))) {
+    errors.push(`${where}: "formerDates" muss eine Liste von Tagen im Format JJJJ-MM-TT sein`);
+  }
+  if (meta.hidden != null && typeof meta.hidden !== 'boolean') errors.push(`${where}: "hidden" muss true oder false sein`);
   if (meta.color != null && !/^#[0-9a-fA-F]{6}$/.test(meta.color)) {
     errors.push(`${where}: "color" muss eine Hex-Farbe wie "#4f7cff" sein`);
   }

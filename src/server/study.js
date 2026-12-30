@@ -3,6 +3,7 @@
 import {
   DEFAULT_SETTINGS,
   classify,
+  examDateAt,
   daysUntilExam,
   isDue,
   newCardsAllowedToday,
@@ -41,16 +42,19 @@ export class StudyService {
 
   snapshot(now = Date.now()) {
     const settings = this.settings();
-    const exams = this.library.all();
-    const byId = new Map(exams.map((e) => [e.id, e]));
-    const contextFor = (cardId) => {
+    // hidden exams ("hidden": true) are not listed or studied, but their answers still
+    // count in the history, so today's numbers and the streak stay right
+    const all = this.library.all();
+    const exams = all.filter((e) => e.meta.hidden !== true);
+    const byId = new Map(all.map((e) => [e.id, e]));
+    const contextFor = (cardId, t) => {
       const exam = byId.get(cardId.split('/')[0]);
       if (!exam || !exam.questions.some((q) => q.cardId === cardId)) return null;
-      return { examDate: exam.date };
+      return { examDate: examDateAt(t, { date: exam.date, formerDates: exam.meta.formerDates }, settings) };
     };
     // "formerIds" in meta.json keeps progress when a folder is renamed or merged
     const alias = new Map();
-    for (const e of exams) for (const old of e.meta.formerIds ?? []) alias.set(old, e.id);
+    for (const e of all) for (const old of e.meta.formerIds ?? []) alias.set(old, e.id);
     const resolve = (cardId) => {
       const i = cardId.indexOf('/');
       const to = alias.get(cardId.slice(0, i));
@@ -243,7 +247,7 @@ export class StudyService {
       counts,
       card: {
         ...pick.q,
-        examTitle: ex.exam,
+        examTitle: ex.exam === ex.topic ? ex.topic : `${ex.exam} · ${ex.topic}`,
         topic: ex.topic,
         examDate: ex.date,
         color: ex.color,

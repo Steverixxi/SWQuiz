@@ -6,7 +6,8 @@ import path from 'node:path';
 import { ExamLibrary } from '../src/server/exams.js';
 import { ProgressStore } from '../src/server/progress.js';
 import { StudyService } from '../src/server/study.js';
-import { validateQuestion } from '../src/core/validate.js';
+import { validateQuestion, validateMeta } from '../src/core/validate.js';
+import { examDateAt } from '../src/core/scheduler.js';
 
 function setup() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'swquiz-'));
@@ -105,4 +106,32 @@ test('open cards come in shuffled order, not chapter by chapter, and stay stable
   assert.equal(new Set(order).size, 10);
   const chapters = new Set(order.map((id) => id.split('/')[1].split('-')[0]));
   assert.ok(chapters.size > 1, `expected cards from several chapters, got ${order.join(', ')}`);
+});
+
+test('hidden exams disappear but their answers still count in the history', () => {
+  const { root, mk } = setup();
+  const a = mk('mac');
+  a.progress.addReview({ card: 'demo/q0', rating: 4 });
+  const meta = path.join(root, 'exams', 'demo', 'meta.json');
+  const m = JSON.parse(fs.readFileSync(meta, 'utf8'));
+  fs.writeFileSync(meta, JSON.stringify({ ...m, hidden: true }));
+  const b = new StudyService({ library: new ExamLibrary(path.join(root, 'exams')), progress: a.progress });
+  const d = b.dashboard();
+  assert.equal(d.exams.length, 0);
+  assert.equal(d.totals.openToday, 0);
+  assert.equal(d.totals.reviewsToday, 1);
+  assert.equal(d.streak, 1);
+  assert.ok(b.next({}).error);
+});
+
+test('formerDates: answers before the old exam day keep their intervals', () => {
+  const day = (iso) => new Date(`${iso}T12:00:00`).getTime();
+  const exam = { date: '2027-02-08', formerDates: ['2026-12-14'] };
+  assert.equal(examDateAt(day('2026-12-01'), exam), '2026-12-14');
+  assert.equal(examDateAt(day('2026-12-14'), exam), '2026-12-14');
+  assert.equal(examDateAt(day('2026-12-15'), exam), '2027-02-08');
+  assert.equal(examDateAt(day('2026-12-01'), { date: null }), null);
+  assert.deepEqual(validateMeta({ exam: 'SAP', topic: 'M', date: null }), []);
+  assert.match(validateMeta({ exam: 'SAP', topic: 'M' })[0], /date/);
+  assert.match(validateMeta({ exam: 'SAP', topic: 'M', date: null, formerDates: '2026-12-14' })[0], /formerDates/);
 });

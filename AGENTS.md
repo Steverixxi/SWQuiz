@@ -25,8 +25,18 @@ jedes Themas ausrichten. Inhalte sind reine JSON-Dateien. **Du musst keinen Code
      gruppiert (eine Prüfung kann mehrere Themen-Ordner haben).
    - `topic` = Thema dieses Ordners.
    - `date` = Prüfungstag, **immer** `JJJJ-MM-TT`. Danach richtet sich das Timing.
+     Steht der Tag noch nicht fest: `null` (dann läuft das Thema wie normales Anki).
+     Nie ein Datum erfinden.
    - optional: `color` (Hex), `description`, `archived: true` (blendet das Thema
      aus „Alles Fällige“ aus), `shuffle: false` (Antworten nicht mischen).
+   - optional: `hidden: true` nimmt die Prüfung vorerst ganz aus der App (SWQuiz und
+     MedQuiz, für alle). Fragen, Bilder und Fortschritt bleiben erhalten; Zeile
+     entfernen und sie ist mit altem Stand wieder da.
+   - optional: `formerDates: ["2026-12-14"]`, frühere Prüfungstage, wenn die Prüfung
+     einen neuen Tag bekommt (z. B. Modul kommt in die SAP). Alte Antworten behalten
+     so ihre damaligen Intervalle. **Beim Ändern von `date` nach einer geschriebenen
+     Prüfung immer den alten Tag hier eintragen**, sonst werden Intervalle zu lang.
+   - optional: `semester: 1` (Gruppierung in MedQuiz).
    - optional: `formerIds: ["alter-ordner"]`, wenn ein Ordner umbenannt oder mit
      anderen zusammengelegt wurde. Der Lernfortschritt unter dem alten Namen bleibt
      erhalten, solange die Fragen-`id`s gleich bleiben.
@@ -35,6 +45,15 @@ jedes Themas ausrichten. Inhalte sind reine JSON-Dateien. **Du musst keinen Code
 4. Bilder nach `images/`, Lernunterlagen als Markdown nach `notes/`.
 5. **Immer prüfen:** `npm run validate` (oder `npm run validate -- <ordner>`).
    Fehlerhafte Fragen werden in der App übersprungen und im Thema angezeigt.
+
+### SAP (Semesterabschlussprüfung)
+
+In der SAP kommen alle Module des Semesters wieder. Sie ist eine Kategorie mit den
+Modulen als Unterkategorien: `"exam": "SAP"`, `"topic": "<Modul>"`, `date` = SAP-Tag
+(bei allen Modulen gleich). Ein Modul ist zuerst eine normale Prüfung (`exam` = `topic`).
+Ist sie geschrieben, wandert es in die SAP: `exam` auf `"SAP"`, `date` auf den SAP-Tag,
+alten Tag in `formerDates`. Ändert sich nur der noch bevorstehende SAP-Tag, bei allen Modulen
+nur `date` anpassen (derzeit 2027-02-08, vorläufig). Ordnername und Fragen-`id`s bleiben, damit der Fortschritt bleibt.
 
 Dateien und Ordner, die mit `_` oder `.` beginnen, werden ignoriert (gut für Entwürfe).
 
