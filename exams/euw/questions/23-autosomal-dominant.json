@@ -1,0 +1,1417 @@
+{
+ "chapter": "Genetik VL 4 – Autosomal-dominanter Erbgang",
+ "source": "Autosomal-dominanter Erbgang (Tauer)",
+ "questions": [
+  {
+   "id": "ad-wege",
+   "type": "matching",
+   "question": "Drei Wege zur Dominanz: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Haploinsuffizienz",
+     "right": "50 % des Proteins reichen nicht"
+    },
+    {
+     "left": "Dominant-negativ",
+     "right": "Verändertes Protein stört das gesunde"
+    },
+    {
+     "left": "Gain-of-Function",
+     "right": "Protein überaktiv oder mit neuer Funktion"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 5"
+  },
+  {
+   "id": "ad-wege-bsp",
+   "type": "matching",
+   "question": "Ordne den Krankheiten ihren Mechanismus zu.",
+   "pairs": [
+    {
+     "left": "Familiäre Hypercholesterinämie",
+     "right": "Haploinsuffizienz"
+    },
+    {
+     "left": "Osteogenesis imperfecta Typ II–IV",
+     "right": "Dominant-negativ"
+    },
+    {
+     "left": "Achondroplasie",
+     "right": "Gain-of-Function"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 5, 9"
+  },
+  {
+   "id": "ad-autosomal",
+   "type": "single",
+   "question": "Was bedeutet „autosomal“?",
+   "options": [
+    {
+     "text": "Das Gen liegt auf Chromosom 1–22",
+     "correct": true
+    },
+    {
+     "text": "Das Gen liegt auf dem X-Chromosom"
+    },
+    {
+     "text": "Das Gen liegt auf der mtDNA"
+    },
+    {
+     "text": "Das Gen wirkt nur bei Männern"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 5"
+  },
+  {
+   "id": "ad-gedaechtnis",
+   "type": "single",
+   "question": "Ein Paar (Aa × aa) hat bereits zwei betroffene Kinder. Wie hoch ist das Risiko für das dritte?",
+   "options": [
+    {
+     "text": "50 %",
+     "correct": true
+    },
+    {
+     "text": "12,5 %"
+    },
+    {
+     "text": "25 %"
+    },
+    {
+     "text": "0 %"
+    }
+   ],
+   "explanation": "**Zufall hat kein Gedächtnis.** Bei jeder Schwangerschaft beginnt die Rechnung neu.",
+   "source": "Autosomal-dominanter Erbgang, S. 6"
+  },
+  {
+   "id": "ad-drei",
+   "type": "single",
+   "question": "Ein Elternteil ist Aa, der andere aa. Wie wahrscheinlich sind alle drei geplanten Kinder gesund?",
+   "options": [
+    {
+     "text": "1/8",
+     "correct": true
+    },
+    {
+     "text": "1/2"
+    },
+    {
+     "text": "1/4"
+    },
+    {
+     "text": "3/8"
+    }
+   ],
+   "explanation": "½ × ½ × ½ = 1/8. Unterscheide: Risiko für **ein** Kind (50 %) und Wahrscheinlichkeit einer **Kombination**.",
+   "source": "Autosomal-dominanter Erbgang, S. 6"
+  },
+  {
+   "id": "ad-untypisch",
+   "type": "matching",
+   "question": "Warum sieht ein AD-Stammbaum manchmal untypisch aus?",
+   "pairs": [
+    {
+     "left": "De-novo-Mutation",
+     "right": "Gesunde Eltern, betroffenes Kind"
+    },
+    {
+     "left": "Reduzierte Penetranz",
+     "right": "Generation scheint übersprungen"
+    },
+    {
+     "left": "Keimzellmosaik",
+     "right": "Zwei betroffene Kinder bei gesunden Eltern"
+    },
+    {
+     "left": "Späte Manifestation",
+     "right": "Eltern erkranken nach der Familienplanung"
+    },
+    {
+     "left": "Variable Expressivität",
+     "right": "In einer Familie mild bis schwer"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 7"
+  },
+  {
+   "id": "ad-haeuf",
+   "type": "matching",
+   "question": "Ordne den Krankheiten ihre Häufigkeit zu.",
+   "pairs": [
+    {
+     "left": "Familiäre Hypercholesterinämie",
+     "right": "1 : 311"
+    },
+    {
+     "left": "ADPKD",
+     "right": "1 : 1.000"
+    },
+    {
+     "left": "Neurofibromatose Typ 1",
+     "right": "1 : 3.000"
+    },
+    {
+     "left": "Marfan-Syndrom",
+     "right": "1 : 5.000"
+    },
+    {
+     "left": "Osteogenesis imperfecta",
+     "right": "1 : 15.000–20.000"
+    },
+    {
+     "left": "Achondroplasie",
+     "right": "1 : 25.000"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 9"
+  },
+  {
+   "id": "ad-gene",
+   "type": "matching",
+   "question": "Ordne den Krankheiten ihr Gen zu.",
+   "pairs": [
+    {
+     "left": "Familiäre Hypercholesterinämie",
+     "right": "LDLR, APOB, PCSK9"
+    },
+    {
+     "left": "ADPKD",
+     "right": "PKD1, PKD2"
+    },
+    {
+     "left": "Marfan-Syndrom",
+     "right": "FBN1"
+    },
+    {
+     "left": "Osteogenesis imperfecta",
+     "right": "COL1A1, COL1A2"
+    },
+    {
+     "left": "Achondroplasie",
+     "right": "FGFR3"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 9"
+  },
+  {
+   "id": "ad-leit",
+   "type": "matching",
+   "question": "Ordne den Krankheiten ihr Leitsymptom zu.",
+   "pairs": [
+    {
+     "left": "Familiäre Hypercholesterinämie",
+     "right": "Früher Herzinfarkt"
+    },
+    {
+     "left": "ADPKD",
+     "right": "Nierenzysten, Hypertonie"
+    },
+    {
+     "left": "Neurofibromatose Typ 1",
+     "right": "Café-au-lait-Flecken"
+    },
+    {
+     "left": "Marfan-Syndrom",
+     "right": "Aortenaneurysma, Linsenluxation"
+    },
+    {
+     "left": "Osteogenesis imperfecta",
+     "right": "Knochenbrüche"
+    },
+    {
+     "left": "Achondroplasie",
+     "right": "Disproportionierter Kleinwuchs"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 9"
+  },
+  {
+   "id": "fh-mech",
+   "type": "single",
+   "question": "Warum ist das LDL bei Familiärer Hypercholesterinämie erhöht?",
+   "options": [
+    {
+     "text": "Zu wenige LDL-Rezeptoren entfernen LDL aus dem Blut",
+     "correct": true
+    },
+    {
+     "text": "Der Darm nimmt durch einen Gendefekt zu viel Fett auf"
+    },
+    {
+     "text": "Die Leber bildet kein HDL"
+    },
+    {
+     "text": "Die Niere scheidet kein LDL aus"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 10"
+  },
+  {
+   "id": "fh-werte",
+   "type": "matching",
+   "question": "Ordne die LDL-Werte zu.",
+   "pairs": [
+    {
+     "left": "Heterozygot",
+     "right": "Oft > 190 mg/dl"
+    },
+    {
+     "left": "Homozygot",
+     "right": "Meist > 500 mg/dl"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 10"
+  },
+  {
+   "id": "fh-arcus",
+   "type": "single",
+   "question": "Ein 38-jähriger Mann zeigt diesen Befund am Auge. Woran denkst du?",
+   "options": [
+    {
+     "text": "Familiäre Hypercholesterinämie",
+     "correct": true
+    },
+    {
+     "text": "Neurofibromatose Typ 1"
+    },
+    {
+     "text": "Marfan-Syndrom"
+    },
+    {
+     "text": "Osteogenesis imperfecta"
+    }
+   ],
+   "image": "images/gen-arcus.jpg",
+   "explanation": "**Arcus lipoides corneae**. Vor dem 45. Lebensjahr verdächtig, im Alter meist harmlos.",
+   "source": "Autosomal-dominanter Erbgang, S. 10"
+  },
+  {
+   "id": "fh-xanthom",
+   "type": "single",
+   "question": "Welcher Befund ist hier zu sehen?",
+   "options": [
+    {
+     "text": "Xanthome (Fettablagerungen)",
+     "correct": true
+    },
+    {
+     "text": "Neurofibrome"
+    },
+    {
+     "text": "Café-au-lait-Flecken"
+    },
+    {
+     "text": "Hämatome"
+    }
+   ],
+   "image": "images/gen-xanthom.jpg",
+   "explanation": "Typische Orte sind Sehnen an Ellenbogen, Knien, Knöcheln und Händen.",
+   "source": "Autosomal-dominanter Erbgang, S. 10"
+  },
+  {
+   "id": "fh-unbeh",
+   "type": "single",
+   "question": "Welche Folge droht unbehandelt bei heterozygoter FH?",
+   "options": [
+    {
+     "text": "Herzinfarkt oft vor dem 50.–60. Lebensjahr",
+     "correct": true
+    },
+    {
+     "text": "Nierenversagen mit 20 Jahren"
+    },
+    {
+     "text": "Erblindung im Kindesalter"
+    },
+    {
+     "text": "Keine, das LDL normalisiert sich"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 10"
+  },
+  {
+   "id": "fh-stufen",
+   "type": "order",
+   "question": "Ordne das Stufenschema der FH-Therapie.",
+   "items": [
+    "Lebensstil",
+    "Statine",
+    "Ezetimib dazu",
+    "PCSK9-Hemmung dazu",
+    "Apherese oder Evinacumab bei homozygoter Form"
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 11"
+  },
+  {
+   "id": "fh-medis",
+   "type": "matching",
+   "question": "Ordne den Wirkstoffen ihr Ziel zu.",
+   "pairs": [
+    {
+     "left": "Ezetimib",
+     "right": "Hemmt die Cholesterinaufnahme im Darm"
+    },
+    {
+     "left": "PCSK9-Hemmer",
+     "right": "Antikörper oder siRNA gegen PCSK9"
+    },
+    {
+     "left": "Evinacumab",
+     "right": "Antikörper gegen ANGPTL3"
+    },
+    {
+     "left": "Statine",
+     "right": "Hemmen die Cholesterinbildung"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 11"
+  },
+  {
+   "id": "fh-statin-alter",
+   "type": "single",
+   "question": "Ab welchem Alter gibt man Kindern mit FH meist Statine?",
+   "options": [
+    {
+     "text": "Ab ca. 8–10 Jahren",
+     "correct": true
+    },
+    {
+     "text": "Ab der Geburt"
+    },
+    {
+     "text": "Ab 18 Jahren"
+    },
+    {
+     "text": "Ab 40 Jahren"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 11"
+  },
+  {
+   "id": "fh-kaskade",
+   "type": "single",
+   "question": "Was ist Kaskadenscreening?",
+   "options": [
+    {
+     "text": "Testung aller Verwandten 1. Grades einer betroffenen Person",
+     "correct": true
+    },
+    {
+     "text": "Testung aller Neugeborenen eines Landes auf eine Krankheit"
+    },
+    {
+     "text": "Wiederholte Tests derselben Person"
+    },
+    {
+     "text": "Test nur bei Schwangeren"
+    }
+   ],
+   "explanation": "Jede:r Verwandte 1. Grades hat ein 50-%-Risiko. Früh behandelte Kinder haben eine fast normale Lebenserwartung.",
+   "source": "Autosomal-dominanter Erbgang, S. 11"
+  },
+  {
+   "id": "pkd-was",
+   "type": "single",
+   "question": "Welche Erkrankung ist hier zu sehen?",
+   "options": [
+    {
+     "text": "Autosomal-dominante polyzystische Nierenerkrankung",
+     "correct": true
+    },
+    {
+     "text": "Einseitiges Nierenzellkarzinom mit Einblutungen"
+    },
+    {
+     "text": "Hufeisenniere"
+    },
+    {
+     "text": "Akute Pyelonephritis"
+    }
+   ],
+   "image": "images/gen-adpkd.jpg",
+   "explanation": "Die **häufigste erbliche Nierenerkrankung** (ca. 1 : 1.000).",
+   "source": "Autosomal-dominanter Erbgang, S. 12"
+  },
+  {
+   "id": "pkd-symptome",
+   "type": "multiple",
+   "question": "Welche Zeichen passen zu ADPKD?",
+   "options": [
+    {
+     "text": "Flankenschmerz",
+     "correct": true
+    },
+    {
+     "text": "Hämaturie",
+     "correct": true
+    },
+    {
+     "text": "Hypertonie",
+     "correct": true
+    },
+    {
+     "text": "Leberzysten",
+     "correct": true
+    },
+    {
+     "text": "Linsenluxation",
+     "explain": "Marfan."
+    },
+    {
+     "text": "Blaue Skleren",
+     "explain": "Osteogenesis imperfecta."
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 12"
+  },
+  {
+   "id": "pkd-aneurysma",
+   "type": "single",
+   "question": "An welche Gefäßkomplikation muss man bei ADPKD denken?",
+   "options": [
+    {
+     "text": "Intrakranielle Aneurysmen (ca. 10 %)",
+     "correct": true
+    },
+    {
+     "text": "Tiefe Beinvenenthrombose"
+    },
+    {
+     "text": "Koarktation der Aorta"
+    },
+    {
+     "text": "Varizen"
+    }
+   ],
+   "explanation": "Bei Familienanamnese für Aneurysmen oder Subarachnoidalblutung: **MRA-Screening**.",
+   "source": "Autosomal-dominanter Erbgang, S. 12"
+  },
+  {
+   "id": "pkd-beginn",
+   "type": "single",
+   "question": "Wann beginnen die Beschwerden bei ADPKD typischerweise?",
+   "options": [
+    {
+     "text": "Um das 40. Lebensjahr",
+     "correct": true
+    },
+    {
+     "text": "Bei der Geburt"
+    },
+    {
+     "text": "In der Pubertät"
+    },
+    {
+     "text": "Nach dem 80. Lebensjahr"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 12"
+  },
+  {
+   "id": "pkd-tolvaptan",
+   "type": "single",
+   "question": "Welches Medikament bremst das Zystenwachstum?",
+   "options": [
+    {
+     "text": "Tolvaptan",
+     "correct": true
+    },
+    {
+     "text": "Vosoritid"
+    },
+    {
+     "text": "Nusinersen"
+    },
+    {
+     "text": "Ezetimib"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 12"
+  },
+  {
+   "id": "pkd-vergleich",
+   "type": "matching",
+   "question": "Vergleiche PKD1 und PKD2.",
+   "pairs": [
+    {
+     "left": "PKD1: Ort und Anteil",
+     "right": "16p13.3, ca. 78–85 %"
+    },
+    {
+     "left": "PKD2: Ort und Anteil",
+     "right": "4q22, ca. 15 %"
+    },
+    {
+     "left": "PKD1: Nierenersatz",
+     "right": "Median 58 Jahre"
+    },
+    {
+     "left": "PKD2: Nierenersatz",
+     "right": "Median 79 Jahre"
+    }
+   ],
+   "explanation": "Merke: **PKD1 ist häufiger und schwerer.**",
+   "source": "Autosomal-dominanter Erbgang, S. 13"
+  },
+  {
+   "id": "pkd-zilium",
+   "type": "single",
+   "question": "Wo sitzen Polycystin-1 und -2?",
+   "options": [
+    {
+     "text": "Im Zilium der Nierenkanälchenzelle",
+     "correct": true
+    },
+    {
+     "text": "Im Zellkern der Podozyten"
+    },
+    {
+     "text": "In der Basalmembran des Glomerulus"
+    },
+    {
+     "text": "In den Mitochondrien"
+    }
+   ],
+   "explanation": "Sie messen dort den **Harnfluss**. Ihr Signal hält Teilung und Zellform im Gleichgewicht.",
+   "source": "Autosomal-dominanter Erbgang, S. 13"
+  },
+  {
+   "id": "pkd-twohit",
+   "type": "single",
+   "question": "Warum entstehen Zysten nur an einzelnen Stellen, obwohl alle Zellen die Variante tragen?",
+   "options": [
+    {
+     "text": "Es braucht einen zweiten, somatischen Treffer in der Zelle",
+     "correct": true
+    },
+    {
+     "text": "Nur manche Zellen haben einen Kern"
+    },
+    {
+     "text": "Die Variante wird in anderen Zellen repariert"
+    },
+    {
+     "text": "Zysten entstehen nur bei Infekten"
+    }
+   ],
+   "explanation": "Auf Ebene der Familie dominant, auf Ebene der **Zelle** rezessiv. Dasselbe Prinzip gilt für Tumorsuppressorgene (Two-Hit, VL 7).",
+   "source": "Autosomal-dominanter Erbgang, S. 13"
+  },
+  {
+   "id": "mar-steck",
+   "type": "matching",
+   "question": "Steckbrief Marfan-Syndrom: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Gen",
+     "right": "FBN1 (Fibrillin-1), 15q21.1"
+    },
+    {
+     "left": "Penetranz",
+     "right": "Ca. 100 %"
+    },
+    {
+     "left": "Neumutationen",
+     "right": "15–30 %"
+    },
+    {
+     "left": "Mutationstyp",
+     "right": "Ca. 70 % Missense"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 14"
+  },
+  {
+   "id": "mar-tgf",
+   "type": "single",
+   "question": "Welche zwei Folgen hat fehlendes Fibrillin?",
+   "options": [
+    {
+     "text": "Schwache Matrix und erhöhtes TGF-β",
+     "correct": true
+    },
+    {
+     "text": "Fester Knorpel und wenig TGF-β"
+    },
+    {
+     "text": "Mehr Kollagen I und wenig Elastin"
+    },
+    {
+     "text": "Zu viele LDL-Rezeptoren"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 14"
+  },
+  {
+   "id": "mar-tod",
+   "type": "single",
+   "question": "Was ist die Haupttodesursache beim Marfan-Syndrom?",
+   "options": [
+    {
+     "text": "Dissektion oder Ruptur der Aorta",
+     "correct": true
+    },
+    {
+     "text": "Nierenversagen durch Zysten"
+    },
+    {
+     "text": "Hirntumor"
+    },
+    {
+     "text": "Atemversagen"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 14"
+  },
+  {
+   "id": "mar-linse",
+   "type": "single",
+   "question": "Welcher Befund ist hier zu sehen und zu welcher Krankheit passt er?",
+   "options": [
+    {
+     "text": "Linsenluxation, Marfan-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Katarakt, Trisomie 21"
+    },
+    {
+     "text": "Leukokorie, Retinoblastom"
+    },
+    {
+     "text": "Lisch-Knötchen, NF1"
+    }
+   ],
+   "image": "images/gen-linse.jpg",
+   "explanation": "Bei Marfan ist die Linse meist nach **oben** verschoben.",
+   "source": "Autosomal-dominanter Erbgang, S. 14"
+  },
+  {
+   "id": "mar-hand",
+   "type": "matching",
+   "question": "Ordne die beiden Handzeichen zu.",
+   "pairs": [
+    {
+     "left": "Daumenzeichen",
+     "right": "Daumen überragt die geschlossene Faust"
+    },
+    {
+     "left": "Handgelenkzeichen",
+     "right": "Daumen und Kleinfinger überlappen am Handgelenk"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 15"
+  },
+  {
+   "id": "mar-hand-bild",
+   "type": "single",
+   "question": "Welche Krankheit legen diese Zeichen nahe?",
+   "options": [
+    {
+     "text": "Marfan-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Achondroplasie"
+    },
+    {
+     "text": "Down-Syndrom"
+    },
+    {
+     "text": "Osteogenesis imperfecta"
+    }
+   ],
+   "image": "images/gen-handzeichen.jpg",
+   "source": "Autosomal-dominanter Erbgang, S. 15"
+  },
+  {
+   "id": "mar-gent",
+   "type": "multiple",
+   "question": "Welche Kombinationen erfüllen die vereinfachten Gent-Kriterien?",
+   "options": [
+    {
+     "text": "Aortenwurzel und Linsenluxation",
+     "correct": true
+    },
+    {
+     "text": "Ein Kardinalsymptom und FBN1-Variante",
+     "correct": true
+    },
+    {
+     "text": "Aortenwurzel und systemischer Score ≥ 7",
+     "correct": true
+    },
+    {
+     "text": "Ein Kardinalsymptom und Familienanamnese",
+     "correct": true
+    },
+    {
+     "text": "Nur große Körpergröße"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 14"
+  },
+  {
+   "id": "mar-score",
+   "type": "matching",
+   "question": "Systemischer Score: Ordne die Punkte zu.",
+   "pairs": [
+    {
+     "left": "Handgelenk- und Daumenzeichen beide",
+     "right": "3 Punkte"
+    },
+    {
+     "left": "Kielbrust",
+     "right": "2 Punkte"
+    },
+    {
+     "left": "Skoliose",
+     "right": "1 Punkt"
+    },
+    {
+     "left": "Systemische Beteiligung",
+     "right": "Ab 7 Punkten"
+    },
+    {
+     "left": "Maximum",
+     "right": "20 Punkte"
+    }
+   ],
+   "explanation": "Je **2 Punkte** gibt es auch für Rückfußdeformität, Pneumothorax, Duraektasie und Protrusio acetabuli.",
+   "source": "Autosomal-dominanter Erbgang, S. 15"
+  },
+  {
+   "id": "mar-score2",
+   "type": "multiple",
+   "question": "Welche Befunde geben im systemischen Score 2 Punkte?",
+   "options": [
+    {
+     "text": "Pneumothorax",
+     "correct": true
+    },
+    {
+     "text": "Duraektasie",
+     "correct": true
+    },
+    {
+     "text": "Protrusio acetabuli",
+     "correct": true
+    },
+    {
+     "text": "Kielbrust",
+     "correct": true
+    },
+    {
+     "text": "Mitralklappenprolaps",
+     "explain": "1 Punkt."
+    },
+    {
+     "text": "Dehnungsstreifen",
+     "explain": "1 Punkt."
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 15"
+  },
+  {
+   "id": "mar-op",
+   "type": "single",
+   "question": "Ab welchem Durchmesser der Aortenwurzel wird bei Marfan operiert?",
+   "options": [
+    {
+     "text": "Ab 5,0 cm, bei Risikofaktoren ab 4,5 cm",
+     "correct": true
+    },
+    {
+     "text": "Ab 3,0 cm, bei Risikofaktoren ab 2,5 cm"
+    },
+    {
+     "text": "Ab 7,0 cm"
+    },
+    {
+     "text": "Nur bei Dissektion"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 16"
+  },
+  {
+   "id": "mar-mgmt",
+   "type": "multiple",
+   "question": "Was gehört zum Management beim Marfan-Syndrom?",
+   "options": [
+    {
+     "text": "Echokardiografie mindestens jährlich",
+     "correct": true
+    },
+    {
+     "text": "Betablocker und/oder Losartan",
+     "correct": true
+    },
+    {
+     "text": "Jährliche Augenkontrolle",
+     "correct": true
+    },
+    {
+     "text": "Notfallausweis",
+     "correct": true
+    },
+    {
+     "text": "Regelmäßiger Kraftsport mit Pressatmung",
+     "explain": "Meiden, belastet die Aorta."
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 16"
+  },
+  {
+   "id": "ach-fgfr3",
+   "type": "single",
+   "question": "Welche normale Aufgabe hat FGFR3?",
+   "options": [
+    {
+     "text": "Bremse des Knorpelwachstums",
+     "correct": true
+    },
+    {
+     "text": "Motor des Knorpelwachstums"
+    },
+    {
+     "text": "Bildung von Kollagen I"
+    },
+    {
+     "text": "Aufnahme von LDL"
+    }
+   ],
+   "explanation": "Die Mutation stellt die **Bremse dauerhaft an**. Deshalb führt ein Funktions**gewinn** zu weniger Wachstum.",
+   "source": "Autosomal-dominanter Erbgang, S. 17"
+  },
+  {
+   "id": "ach-steck",
+   "type": "matching",
+   "question": "Steckbrief Achondroplasie: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Mutation",
+     "right": "p.Gly380Arg (ca. 98 %)"
+    },
+    {
+     "left": "De novo",
+     "right": "Ca. 80 %"
+    },
+    {
+     "left": "Penetranz",
+     "right": "100 %"
+    },
+    {
+     "left": "Risikofaktor",
+     "right": "Höheres Alter des Vaters"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 17"
+  },
+  {
+   "id": "ach-saeugling",
+   "type": "single",
+   "question": "Welche Komplikation ist bei Säuglingen mit Achondroplasie besonders gefährlich?",
+   "options": [
+    {
+     "text": "Enge des Foramen magnum",
+     "correct": true
+    },
+    {
+     "text": "Linsenluxation"
+    },
+    {
+     "text": "Aortendissektion"
+    },
+    {
+     "text": "Hirnaneurysma"
+    }
+   ],
+   "explanation": "Der Hirnstamm kann eingeengt werden. Deshalb MRT und Schlaflabor.",
+   "source": "Autosomal-dominanter Erbgang, S. 17, 19"
+  },
+  {
+   "id": "ach-beide",
+   "type": "single",
+   "question": "Beide Eltern haben Achondroplasie (Aa × Aa). Wie wahrscheinlich ist ein normal großes Kind?",
+   "options": [
+    {
+     "text": "25 %",
+     "correct": true
+    },
+    {
+     "text": "50 %"
+    },
+    {
+     "text": "0 %"
+    },
+    {
+     "text": "75 %"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 18"
+  },
+  {
+   "id": "ach-kreuz",
+   "type": "matching",
+   "question": "Aa × Aa bei Achondroplasie: Ordne die Genotypen zu.",
+   "pairs": [
+    {
+     "left": "AA, 25 %",
+     "right": "Schwer, meist letal"
+    },
+    {
+     "left": "Aa, 50 %",
+     "right": "Achondroplasie"
+    },
+    {
+     "left": "aa, 25 %",
+     "right": "Normal groß"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 18"
+  },
+  {
+   "id": "ach-zwei-drittel",
+   "type": "single",
+   "question": "Beide Eltern haben Achondroplasie. Wie wahrscheinlich hat ein **lebensfähiges** Kind Achondroplasie?",
+   "options": [
+    {
+     "text": "2/3",
+     "correct": true
+    },
+    {
+     "text": "1/2"
+    },
+    {
+     "text": "3/4"
+    },
+    {
+     "text": "1/4"
+    }
+   ],
+   "explanation": "AA entfällt (meist letal). Von den übrigen drei Feldern sind zwei Aa.",
+   "source": "Autosomal-dominanter Erbgang, S. 18"
+  },
+  {
+   "id": "ach-semidom",
+   "type": "single",
+   "question": "Was bedeutet Semidominanz?",
+   "options": [
+    {
+     "text": "Homozygote sind deutlich schwerer betroffen als Heterozygote",
+     "correct": true
+    },
+    {
+     "text": "Homo- und Heterozygote sind gleich betroffen",
+     "explain": "Komplette Dominanz."
+    },
+    {
+     "text": "Beide Allele sind sichtbar",
+     "explain": "Kodominanz."
+    },
+    {
+     "text": "Nur jede zweite Generation ist betroffen"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 18, 24"
+  },
+  {
+   "id": "ach-vosoritid",
+   "type": "single",
+   "question": "Wie wirkt Vosoritid?",
+   "options": [
+    {
+     "text": "CNP-Analogon, bremst die überaktive FGFR3-Signalkaskade",
+     "correct": true
+    },
+    {
+     "text": "Ersetzt das FGFR3-Gen"
+    },
+    {
+     "text": "PCSK9-Antikörper, senkt das LDL in den Wachstumsfugen"
+    },
+    {
+     "text": "Verstärkt FGFR3"
+    }
+   ],
+   "explanation": "EU-Zulassung **2021**, heute ab **4 Monaten**, tägliche Injektion.",
+   "source": "Autosomal-dominanter Erbgang, S. 19"
+  },
+  {
+   "id": "oi-quant-qual",
+   "type": "matching",
+   "question": "Ordne die Formen der Osteogenesis imperfecta zu.",
+   "pairs": [
+    {
+     "left": "Quantitativ",
+     "right": "Zu wenig Kollagen I, meist mild (Typ I)"
+    },
+    {
+     "left": "Qualitativ",
+     "right": "Fehlerhaftes Kollagen, meist schwer (Typ II–IV)"
+    }
+   ],
+   "explanation": "Paradox, aber logisch: **Gar kein** Protein vom defekten Allel ist besser als ein **störendes**.",
+   "source": "Autosomal-dominanter Erbgang, S. 20"
+  },
+  {
+   "id": "oi-typen",
+   "type": "matching",
+   "question": "Ordne die Typen nach Silence zu.",
+   "pairs": [
+    {
+     "left": "Typ I",
+     "right": "Mild"
+    },
+    {
+     "left": "Typ III",
+     "right": "Schwer"
+    },
+    {
+     "left": "Typ IV und V",
+     "right": "Moderat"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 21"
+  },
+  {
+   "id": "oi-klinik",
+   "type": "multiple",
+   "question": "Welche Merkmale passen zur Osteogenesis imperfecta?",
+   "options": [
+    {
+     "text": "Blaugraue Skleren",
+     "correct": true
+    },
+    {
+     "text": "Frühe Schwerhörigkeit",
+     "correct": true
+    },
+    {
+     "text": "Häufige Knochenbrüche",
+     "correct": true
+    },
+    {
+     "text": "Dentinogenesis imperfecta",
+     "correct": true
+    },
+    {
+     "text": "Arcus lipoides"
+    },
+    {
+     "text": "Lisch-Knötchen"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 21–22"
+  },
+  {
+   "id": "oi-dd",
+   "type": "single",
+   "question": "Welche Differenzialdiagnose ist bei mehreren Knochenbrüchen im Kindesalter wichtig?",
+   "options": [
+    {
+     "text": "Kindesmisshandlung",
+     "correct": true
+    },
+    {
+     "text": "Mukoviszidose"
+    },
+    {
+     "text": "Phenylketonurie"
+    },
+    {
+     "text": "Marfan-Syndrom"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 21"
+  },
+  {
+   "id": "oi-gene",
+   "type": "single",
+   "question": "Welcher Anteil der Osteogenesis imperfecta beruht auf COL1A1 oder COL1A2?",
+   "options": [
+    {
+     "text": "85–90 %",
+     "correct": true
+    },
+    {
+     "text": "10–15 %"
+    },
+    {
+     "text": "50 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 20"
+  },
+  {
+   "id": "oi-therapie",
+   "type": "matching",
+   "question": "Ordne die Behandlung zu.",
+   "pairs": [
+    {
+     "left": "Bisphosphonate",
+     "right": "Hemmen den Knochenabbau, „Zebralinien“ im Röntgen"
+    },
+    {
+     "left": "Rodding",
+     "right": "Teleskopnägel stabilisieren lange Knochen"
+    },
+    {
+     "left": "Casting und Bracing",
+     "right": "Versorgung von Brüchen, dann früh mobilisieren"
+    },
+    {
+     "left": "Supplemente",
+     "right": "Kalzium und Vitamin D"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 22"
+  },
+  {
+   "id": "dom-arten",
+   "type": "matching",
+   "question": "Ordne die Formen der Dominanz zu.",
+   "pairs": [
+    {
+     "left": "Semidominanz",
+     "right": "Achondroplasie, FH"
+    },
+    {
+     "left": "Komplette Dominanz",
+     "right": "Huntington"
+    },
+    {
+     "left": "Kodominanz",
+     "right": "Blutgruppe AB"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 24"
+  },
+  {
+   "id": "dom-ab0",
+   "type": "single",
+   "question": "Wie verhalten sich die Allele der Blutgruppen?",
+   "options": [
+    {
+     "text": "A und B kodominant, beide dominant über 0",
+     "correct": true
+    },
+    {
+     "text": "0 dominant, A und B beide rezessiv gegenüber 0"
+    },
+    {
+     "text": "A dominant über B und 0"
+    },
+    {
+     "text": "Alle drei kodominant"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 24"
+  },
+  {
+   "id": "dom-ab0-eltern",
+   "type": "single",
+   "question": "Mutter A0, Vater B0. Welche Blutgruppen sind bei Kindern möglich?",
+   "options": [
+    {
+     "text": "A, B, AB und 0",
+     "correct": true
+    },
+    {
+     "text": "Nur AB"
+    },
+    {
+     "text": "Nur A und B"
+    },
+    {
+     "text": "Nur A, B und AB"
+    }
+   ],
+   "explanation": "Kombinationen: AB, A0, B0, 00, je 25 %.",
+   "source": "Autosomal-dominanter Erbgang, S. 24"
+  },
+  {
+   "id": "ad-therapien",
+   "type": "matching",
+   "question": "Verstandene Mechanismen führen zu Therapien: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Familiäre Hypercholesterinämie",
+     "right": "PCSK9-Hemmer"
+    },
+    {
+     "left": "ADPKD",
+     "right": "Tolvaptan"
+    },
+    {
+     "left": "Achondroplasie",
+     "right": "Vosoritid"
+    },
+    {
+     "left": "Neurofibromatose Typ 1",
+     "right": "Selumetinib"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 26"
+  },
+  {
+   "id": "dom-englisch",
+   "type": "matching",
+   "question": "Fachbegriffe Deutsch und Englisch: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Funktionsgewinn",
+     "right": "gain of function"
+    },
+    {
+     "left": "Wiederholungsrisiko",
+     "right": "recurrence risk"
+    },
+    {
+     "left": "Haploinsuffizienz",
+     "right": "haploinsufficiency"
+    },
+    {
+     "left": "Semidominanz",
+     "right": "incomplete dominance"
+    },
+    {
+     "left": "Kaskadenscreening",
+     "right": "cascade screening"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 25"
+  },
+  {
+   "id": "pkd-multi",
+   "type": "multiple",
+   "question": "In welchen Organen findet man bei ADPKD außer der Niere Zysten?",
+   "options": [
+    {
+     "text": "Leber",
+     "correct": true
+    },
+    {
+     "text": "Pankreas",
+     "correct": true
+    },
+    {
+     "text": "Samenblase",
+     "correct": true
+    },
+    {
+     "text": "Arachnoidea",
+     "correct": true
+    },
+    {
+     "text": "Schilddrüse"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 12"
+  },
+  {
+   "id": "pkd-ther",
+   "type": "multiple",
+   "question": "Was gehört zur Behandlung der ADPKD?",
+   "options": [
+    {
+     "text": "ACE-Hemmer oder AT1-Blocker",
+     "correct": true
+    },
+    {
+     "text": "Viel trinken, salzarm essen",
+     "correct": true
+    },
+    {
+     "text": "Tolvaptan",
+     "correct": true
+    },
+    {
+     "text": "Dialyse oder Transplantation im Spätstadium",
+     "correct": true
+    },
+    {
+     "text": "Statin als Ursachentherapie"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 12"
+  },
+  {
+   "id": "mar-alltag",
+   "type": "multiple",
+   "question": "Was rät man bei Marfan-Syndrom für den Alltag?",
+   "options": [
+    {
+     "text": "Kontakt- und Kraftsport mit Pressatmung meiden",
+     "correct": true
+    },
+    {
+     "text": "Moderater Ausdauersport ist erlaubt",
+     "correct": true
+    },
+    {
+     "text": "Notfallausweis wegen Dissektionsgefahr",
+     "correct": true
+    },
+    {
+     "text": "Jährliche Augenkontrolle",
+     "correct": true
+    },
+    {
+     "text": "Strikte Bettruhe"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 16"
+  },
+  {
+   "id": "mar-schwanger",
+   "type": "single",
+   "question": "Warum braucht eine Frau mit Marfan-Syndrom bei Kinderwunsch eine besondere Beratung?",
+   "options": [
+    {
+     "text": "Die Schwangerschaft belastet die Aorta, das Kind erbt die Anlage zu 50 %",
+     "correct": true
+    },
+    {
+     "text": "Marfan führt immer zu Unfruchtbarkeit bei Frauen"
+    },
+    {
+     "text": "Die Anlage wird nur auf Söhne vererbt"
+    },
+    {
+     "text": "Alle Kinder erkranken sicher"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 16"
+  },
+  {
+   "id": "ach-betreuung",
+   "type": "matching",
+   "question": "Achondroplasie: Ordne der Komplikation die Maßnahme zu.",
+   "pairs": [
+    {
+     "left": "Foramen-magnum-Enge",
+     "right": "MRT und Schlaflabor im Säuglingsalter"
+    },
+    {
+     "left": "Wiederholte Otitis media",
+     "right": "Paukenröhrchen"
+    },
+    {
+     "left": "Schlafapnoe",
+     "right": "Adenotonsillektomie, CPAP"
+    },
+    {
+     "left": "Spinalkanalstenose",
+     "right": "Neurochirurgische Dekompression"
+    }
+   ],
+   "source": "Autosomal-dominanter Erbgang, S. 17, 19"
+  }
+ ]
+}

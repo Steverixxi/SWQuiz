@@ -1,0 +1,724 @@
+{
+ "chapter": "VL 13 – Zwillingsentwicklung",
+ "source": "Skript Embryologie, S. 169–177",
+ "questions": [
+  {
+   "id": "zwi-haeufig",
+   "type": "single",
+   "question": "Wie häufig sind Zwillinge bei spontanen Schwangerschaften?",
+   "options": [
+    {
+     "text": "1 von 85",
+     "correct": true
+    },
+    {
+     "text": "1 von 20"
+    },
+    {
+     "text": "1 von 500"
+    },
+    {
+     "text": "1 von 8.100",
+     "explain": "Das wäre 1:90², also die Häufigkeit von Drillingen."
+    }
+   ],
+   "source": "Skript Embryologie, S. 170"
+  },
+  {
+   "id": "zwi-hellin",
+   "type": "matching",
+   "question": "Ordne den Mehrlingen ihre Häufigkeit zu.",
+   "pairs": [
+    {
+     "left": "Zwillinge",
+     "right": "1 : 85"
+    },
+    {
+     "left": "Drillinge",
+     "right": "1 : 90^2^"
+    },
+    {
+     "left": "Vierlinge",
+     "right": "1 : 90^3^"
+    },
+    {
+     "left": "Fünflinge",
+     "right": "1 : 90^4^"
+    }
+   ],
+   "explanation": "Hellin-Regel: Mit jedem weiteren Kind steigt der Exponent um 1.",
+   "source": "Skript Embryologie, S. 170"
+  },
+  {
+   "id": "zwi-ursachen",
+   "type": "multiple",
+   "question": "Wodurch hat die Zahl der Mehrlingsschwangerschaften zugenommen?",
+   "options": [
+    {
+     "text": "Behandlung mit Gonadotropinen",
+     "correct": true
+    },
+    {
+     "text": "In-vitro-Fertilisation",
+     "correct": true
+    },
+    {
+     "text": "Frühere Menopause"
+    },
+    {
+     "text": "Mehr Folsäure in der Nahrung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 170"
+  },
+  {
+   "id": "zwi-risiko",
+   "type": "single",
+   "question": "Was gilt für Mehrlingsschwangerschaften?",
+   "options": [
+    {
+     "text": "Fetale Morbidität und Mortalität sind erhöht",
+     "correct": true
+    },
+    {
+     "text": "Das Risiko ist gleich wie bei Einlingen"
+    },
+    {
+     "text": "Nur das Risiko der Mutter ist erhöht"
+    },
+    {
+     "text": "Fehlbildungen kommen nicht vor"
+    }
+   ],
+   "source": "Skript Embryologie, S. 170"
+  },
+  {
+   "id": "zwi-familiaer",
+   "type": "single",
+   "question": "Welche Zwillinge treten familiär gehäuft auf?",
+   "options": [
+    {
+     "text": "Dizygote",
+     "correct": true
+    },
+    {
+     "text": "Monozygote"
+    },
+    {
+     "text": "Beide gleich"
+    },
+    {
+     "text": "Nur siamesische"
+    }
+   ],
+   "explanation": "Vererbt wird die Neigung zu **mehreren Eisprüngen**. Die Teilung eines Keims ist dagegen Zufall.",
+   "source": "Skript Embryologie, S. 170"
+  },
+  {
+   "id": "zwi-anteil-mono",
+   "type": "single",
+   "question": "Welcher Anteil der Zwillinge ist etwa monozygot?",
+   "options": [
+    {
+     "text": "30 %",
+     "correct": true
+    },
+    {
+     "text": "5 %"
+    },
+    {
+     "text": "50 %"
+    },
+    {
+     "text": "70 %",
+     "explain": "Das ist der Anteil der dizygoten."
+    }
+   ],
+   "source": "Skript Embryologie, S. 170"
+  },
+  {
+   "id": "zwi-vergleich",
+   "type": "matching",
+   "question": "Vergleiche dizygote und monozygote Zwillinge.",
+   "pairs": [
+    {
+     "left": "Dizygot: Entstehung",
+     "right": "Zwei Oozyten werden befruchtet"
+    },
+    {
+     "left": "Monozygot: Entstehung",
+     "right": "Eine Zygote teilt sich in zwei Anlagen"
+    },
+    {
+     "left": "Dizygot: Geschlecht",
+     "right": "Gleich oder verschieden"
+    },
+    {
+     "left": "Monozygot: Geschlecht",
+     "right": "Immer gleich"
+    }
+   ],
+   "source": "Skript Embryologie, S. 171–172"
+  },
+  {
+   "id": "zwi-di-huellen",
+   "type": "single",
+   "question": "Welche Eihäute haben dizygote Zwillinge?",
+   "options": [
+    {
+     "text": "Zwei Amnien und zwei Chorien",
+     "correct": true
+    },
+    {
+     "text": "Ein Amnion und ein Chorion"
+    },
+    {
+     "text": "Zwei Amnien und ein Chorion",
+     "explain": "Das ist typisch für monozygote Zwillinge mit Teilung im Blastozystenstadium."
+    },
+    {
+     "text": "Ein Amnion und zwei Chorien",
+     "explain": "Das gibt es nicht."
+    }
+   ],
+   "explanation": "Die beiden Chorien und Plazenten können **sekundär verwachsen** und sehen dann wie eine Plazenta aus. Eine einzelne Plazenta beweist also keine Eineiigkeit.",
+   "source": "Skript Embryologie, S. 171"
+  },
+  {
+   "id": "zwi-bevoelkerung",
+   "type": "matching",
+   "question": "Wie häufig sind dizygote Zwillinge?",
+   "pairs": [
+    {
+     "left": "Asiaten",
+     "right": "1 : 500 Geburten"
+    },
+    {
+     "left": "Westeuropäer",
+     "right": "1 : 125 Geburten"
+    },
+    {
+     "left": "Einige afrikanische Bevölkerungsgruppen",
+     "right": "1 : 20 Geburten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 171"
+  },
+  {
+   "id": "zwi-mono-zeit",
+   "type": "single",
+   "question": "Wann teilt sich der Keim bei monozygoten Zwillingen in der Regel?",
+   "options": [
+    {
+     "text": "Im Blastozystenstadium, Ende der 1. Woche",
+     "correct": true
+    },
+    {
+     "text": "Im 2-Zell-Stadium, am 1. bis 2. Tag"
+    },
+    {
+     "text": "In der 3. Woche"
+    },
+    {
+     "text": "Vor der Befruchtung"
+    }
+   ],
+   "explanation": "Geteilt wird der **Embryoblast**. Der Trophoblast bleibt gemeinsam, daher ein Chorion und eine Plazenta.",
+   "source": "Skript Embryologie, S. 172"
+  },
+  {
+   "id": "zwi-mono-zeitpunkt",
+   "type": "matching",
+   "question": "Ordne dem Zeitpunkt der Teilung das Ergebnis zu.",
+   "pairs": [
+    {
+     "left": "2- bis 8-Zell-Stadium",
+     "right": "Zwei Amnien, zwei Chorien, getrennte Plazenten"
+    },
+    {
+     "left": "Blastozyste, Ende 1. Woche",
+     "right": "Gemeinsames Chorion, gemeinsame Plazenta"
+    },
+    {
+     "left": "Keimscheibe, unvollständige Teilung",
+     "right": "Siamesische Zwillinge"
+    }
+   ],
+   "explanation": "Je **später** die Teilung, desto **mehr** wird geteilt.\nHinweis: Das Skript schreibt auf S. 172 „in einer Amnionhöhle in einem Chorion“. Laut Moore haben Zwillinge nach Teilung des Embryoblasten meist **zwei Amnien** in einem Chorion (monochorial-diamnial, so auch S. 174). Ein gemeinsames Amnion entsteht erst bei Teilung der Keimscheibe in der 2. Woche.",
+   "source": "Skript Embryologie, S. 172, 174, 176"
+  },
+  {
+   "id": "zwi-mono-unterschied",
+   "type": "single",
+   "question": "Worauf beruhen Unterschiede zwischen eineiigen Zwillingen?",
+   "options": [
+    {
+     "text": "Epigenetik und Umwelt",
+     "correct": true
+    },
+    {
+     "text": "Unterschiedliche Spermien"
+    },
+    {
+     "text": "Unterschiedliche Eizellen"
+    },
+    {
+     "text": "Getrennte Meiosen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 172"
+  },
+  {
+   "id": "zwi-chimaere",
+   "type": "single",
+   "question": "Wie kann ein zweieiiger Zwilling Erythrozyten zweier Blutgruppen haben?",
+   "options": [
+    {
+     "text": "Durch Gefäßanastomosen in verwachsenen Plazenten",
+     "correct": true
+    },
+    {
+     "text": "Durch Bluttransfusion der Mutter"
+    },
+    {
+     "text": "Durch zwei Spermien pro Eizelle"
+    },
+    {
+     "text": "Durch Mosaik nach Nondisjunction"
+    }
+   ],
+   "explanation": "Man nennt es **Erythrozytenmosaik** oder **Blutgruppenchimärismus**. Chimäre = Zellen aus **verschiedenen** Zygoten. Mosaik im genetischen Sinn = verschiedene Zelllinien aus **einer** Zygote.",
+   "source": "Skript Embryologie, S. 173"
+  },
+  {
+   "id": "zwi-ttts-wer",
+   "type": "single",
+   "question": "Bei welchen Zwillingen tritt die feto-fetale Transfusion auf?",
+   "options": [
+    {
+     "text": "Bei monochorialen, diamnialen eineiigen Zwillingen",
+     "correct": true
+    },
+    {
+     "text": "Bei dichorialen zweieiigen Zwillingen"
+    },
+    {
+     "text": "Bei allen Zwillingen gleich häufig"
+    },
+    {
+     "text": "Nur bei siamesischen Zwillingen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 174"
+  },
+  {
+   "id": "zwi-ttts-zahl",
+   "type": "single",
+   "question": "Wie häufig ist die feto-fetale Transfusion bei monochorial-diamnialen Zwillingen und wie hoch ist die Sterblichkeit?",
+   "options": [
+    {
+     "text": "Bis zu 30 %, Sterblichkeit ca. 50 %",
+     "correct": true
+    },
+    {
+     "text": "Bis zu 5 %, Sterblichkeit ca. 5 %"
+    },
+    {
+     "text": "Bis zu 50 %, Sterblichkeit ca. 10 %"
+    },
+    {
+     "text": "Bis zu 80 %, Sterblichkeit ca. 90 %"
+    }
+   ],
+   "source": "Skript Embryologie, S. 174"
+  },
+  {
+   "id": "zwi-ttts-mech",
+   "type": "single",
+   "question": "Welche Verbindung verursacht die feto-fetale Transfusion?",
+   "options": [
+    {
+     "text": "Arteriovenöse Anastomosen in der Plazenta",
+     "correct": true
+    },
+    {
+     "text": "Venovenöse Anastomosen in der Nabelschnur"
+    },
+    {
+     "text": "Offener Ductus arteriosus"
+    },
+    {
+     "text": "Verbindung der Dottersäcke"
+    }
+   ],
+   "source": "Skript Embryologie, S. 174"
+  },
+  {
+   "id": "zwi-ttts-paar",
+   "type": "matching",
+   "question": "Ordne die Merkmale zu.",
+   "pairs": [
+    {
+     "left": "Spenderzwilling",
+     "right": "Klein, blass, anämisch, blasser Plazentateil"
+    },
+    {
+     "left": "Empfängerzwilling",
+     "right": "Groß, plethorisch, dunkelroter Plazentateil"
+    }
+   ],
+   "explanation": "**Spender** stirbt eher an der Anämie, **Empfänger** am Herzversagen durch Volumenbelastung.",
+   "source": "Skript Embryologie, S. 174"
+  },
+  {
+   "id": "zwi-ttts-tod",
+   "type": "single",
+   "question": "Woran kann der Empfängerzwilling bei der feto-fetalen Transfusion sterben?",
+   "options": [
+    {
+     "text": "An Herzversagen",
+     "correct": true
+    },
+    {
+     "text": "An Blutarmut",
+     "explain": "Spender."
+    },
+    {
+     "text": "An einer Infektion"
+    },
+    {
+     "text": "An Sauerstoffmangel durch Nabelschnurumschlingung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 174"
+  },
+  {
+   "id": "zwi-eiigkeit",
+   "type": "single",
+   "question": "Wie stellt man die Eiigkeit sicher fest?",
+   "options": [
+    {
+     "text": "Mit molekularbiologischen Methoden",
+     "correct": true
+    },
+    {
+     "text": "Am gleichen Geschlecht"
+    },
+    {
+     "text": "An der Zahl der Plazenten"
+    },
+    {
+     "text": "Am Geburtsgewicht"
+    }
+   ],
+   "explanation": "Wichtig ist das zum Beispiel für **Gewebe- und Organtransplantationen**.",
+   "source": "Skript Embryologie, S. 175"
+  },
+  {
+   "id": "zwi-siam-entst",
+   "type": "single",
+   "question": "Wie entstehen siamesische Zwillinge?",
+   "options": [
+    {
+     "text": "Durch unvollständige Teilung der Keimscheibe oder Verschmelzung benachbarter Keimscheiben",
+     "correct": true
+    },
+    {
+     "text": "Durch Befruchtung einer Eizelle mit zwei Spermien"
+    },
+    {
+     "text": "Durch Teilung im 2-Zell-Stadium"
+    },
+    {
+     "text": "Durch Verwachsung zweier getrennter Plazenten und ihrer Eihäute"
+    }
+   ],
+   "source": "Skript Embryologie, S. 176"
+  },
+  {
+   "id": "zwi-siam-name",
+   "type": "single",
+   "question": "Was bedeutet „Thorakopagus“?",
+   "options": [
+    {
+     "text": "Verwachsung am Brustkorb",
+     "correct": true
+    },
+    {
+     "text": "Verwachsung am Kopf",
+     "explain": "Kraniopagus."
+    },
+    {
+     "text": "Verwachsung am Steiß",
+     "explain": "Pygopagus."
+    },
+    {
+     "text": "Verwachsung der Plazenten"
+    }
+   ],
+   "image": "images/zwi-siam.jpg",
+   "source": "Skript Embryologie, S. 176"
+  },
+  {
+   "id": "zwi-siam-zahl",
+   "type": "single",
+   "question": "Wie häufig sind siamesische Zwillinge?",
+   "options": [
+    {
+     "text": "1 : 50.000 bis 100.000 Geburten",
+     "correct": true
+    },
+    {
+     "text": "1 : 500 bis 1.000 Geburten"
+    },
+    {
+     "text": "1 : 5.000 Geburten"
+    },
+    {
+     "text": "1 : 5 Millionen Geburten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 176"
+  },
+  {
+   "id": "zwi-parasit",
+   "type": "single",
+   "question": "Was ist eine asymmetrische (parasitäre) Doppelfehlbildung?",
+   "options": [
+    {
+     "text": "Ein unvollständiger Zwilling hängt an einem sonst normal entwickelten",
+     "correct": true
+    },
+    {
+     "text": "Zwei gleich große Zwillinge sind am Brustkorb verwachsen"
+    },
+    {
+     "text": "Ein Zwilling erhält zu viel Blut"
+    },
+    {
+     "text": "Ein Fetus mit Gewebe der Mutter"
+    }
+   ],
+   "source": "Skript Embryologie, S. 177"
+  },
+  {
+   "id": "zwi-di1-bild-1",
+   "type": "image",
+   "question": "Entwicklung zweieiiger Zwillinge (früh): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.6,
+     "y": 12.0,
+     "answer": "Decidua capsularis"
+    },
+    {
+     "n": 2,
+     "x": 22.6,
+     "y": 31.5,
+     "answer": "2-Zell-Stadium"
+    },
+    {
+     "n": 3,
+     "x": 89.1,
+     "y": 34.4,
+     "answer": "Getrennte Plazenten"
+    },
+    {
+     "n": 4,
+     "x": 51.4,
+     "y": 73.7,
+     "answer": "Implantation der Blastozysten"
+    },
+    {
+     "n": 5,
+     "x": 92.5,
+     "y": 83.1,
+     "answer": "Zwei Amnionmembranen"
+    }
+   ],
+   "distractors": [
+    "Getrennte Chorionhüllen",
+    "Zwei Zygoten",
+    "Blastozystenstadium"
+   ],
+   "image": "images/zwi-di-1.jpg",
+   "source": "Skript Embryologie, S. 171"
+  },
+  {
+   "id": "zwi-di1-bild-2",
+   "type": "image",
+   "question": "Entwicklung zweieiiger Zwillinge (früh): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.7,
+     "y": 24.2,
+     "answer": "Getrennte Chorionhüllen"
+    },
+    {
+     "n": 2,
+     "x": 11.1,
+     "y": 31.9,
+     "answer": "Zwei Zygoten"
+    },
+    {
+     "n": 3,
+     "x": 39.3,
+     "y": 42.4,
+     "answer": "Blastozystenstadium"
+    },
+    {
+     "n": 4,
+     "x": 79.9,
+     "y": 82.9,
+     "answer": "Zwei Chorionmembranen"
+    }
+   ],
+   "distractors": [
+    "2-Zell-Stadium",
+    "Getrennte Plazenten",
+    "Implantation der Blastozysten"
+   ],
+   "image": "images/zwi-di-1.jpg",
+   "source": "Skript Embryologie, S. 171"
+  },
+  {
+   "id": "zwi-di2-bild",
+   "type": "image",
+   "question": "Zweieiige Zwillinge, Eihäute: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.4,
+     "y": 10.0,
+     "answer": "Decidua capsularis"
+    },
+    {
+     "n": 2,
+     "x": 43.7,
+     "y": 25.2,
+     "answer": "Zwei Chorionhüllen, teilweise verschmolzen"
+    },
+    {
+     "n": 3,
+     "x": 89.1,
+     "y": 32.6,
+     "answer": "Vereinigte Plazenta"
+    },
+    {
+     "n": 4,
+     "x": 53.4,
+     "y": 71.3,
+     "answer": "Implantation in geringem Abstand"
+    },
+    {
+     "n": 5,
+     "x": 81.8,
+     "y": 81.5,
+     "answer": "Zwei Chorionmembranen (verschmolzen)"
+    },
+    {
+     "n": 6,
+     "x": 93.6,
+     "y": 81.5,
+     "answer": "Zwei Amnionmembranen"
+    }
+   ],
+   "image": "images/zwi-di-2.jpg",
+   "source": "Skript Embryologie, S. 171"
+  },
+  {
+   "id": "zwi-mono-bild-1",
+   "type": "image",
+   "question": "Entwicklung eineiiger Zwillinge: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.9,
+     "y": 12.2,
+     "answer": "Zwei Amnionmembranen"
+    },
+    {
+     "n": 2,
+     "x": 25.5,
+     "y": 42.8,
+     "answer": "Zwei Embryoblasten"
+    },
+    {
+     "n": 3,
+     "x": 15.2,
+     "y": 45.4,
+     "answer": "2-Zell-Stadium"
+    },
+    {
+     "n": 4,
+     "x": 79.9,
+     "y": 86.0,
+     "answer": "Anastomosen zwischen den Plazentagefäßen"
+    }
+   ],
+   "distractors": [
+    "Eine Plazenta, eine Chorionhülle, zwei Amnionhöhlen",
+    "Zygote",
+    "Eine Plazenta"
+   ],
+   "image": "images/zwi-mono.jpg",
+   "source": "Skript Embryologie, S. 172"
+  },
+  {
+   "id": "zwi-mono-bild-2",
+   "type": "image",
+   "question": "Entwicklung eineiiger Zwillinge: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.1,
+     "y": 21.4,
+     "answer": "Eine Plazenta, eine Chorionhülle, zwei Amnionhöhlen"
+    },
+    {
+     "n": 2,
+     "x": 6.0,
+     "y": 45.3,
+     "answer": "Zygote"
+    },
+    {
+     "n": 3,
+     "x": 80.2,
+     "y": 49.2,
+     "answer": "Eine Plazenta"
+    }
+   ],
+   "distractors": [
+    "Zwei Embryoblasten",
+    "2-Zell-Stadium",
+    "Anastomosen zwischen den Plazentagefäßen"
+   ],
+   "image": "images/zwi-mono.jpg",
+   "source": "Skript Embryologie, S. 172"
+  },
+  {
+   "id": "zwi-plaz-foto",
+   "type": "single",
+   "question": "Die Gefäße einer Zwillingsplazenta wurden mit Farbstoff gefüllt. Was lässt sich so darstellen?",
+   "options": [
+    {
+     "text": "Anastomosen zwischen den Kreisläufen",
+     "correct": true
+    },
+    {
+     "text": "Die Eiigkeit der Zwillinge"
+    },
+    {
+     "text": "Das Geschlecht der Zwillinge"
+    },
+    {
+     "text": "Die Reife der Lunge"
+    }
+   ],
+   "image": "images/zwi-plazenta-foto.jpg",
+   "source": "Skript Embryologie, S. 173"
+  }
+ ]
+}

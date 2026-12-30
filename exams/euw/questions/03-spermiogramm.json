@@ -1,0 +1,621 @@
+{
+ "chapter": "VL 3 – Spermiogramm",
+ "source": "Folien Prof. Ebner, S. 7–16",
+ "questions": [
+  {
+   "id": "spm-axonem-fkt",
+   "type": "matching",
+   "question": "Ordne den Teilen des Spermiums ihren Inhalt zu.",
+   "pairs": [
+    {
+     "left": "Kopf",
+     "right": "Zellkern und Akrosom"
+    },
+    {
+     "left": "Mittelstück",
+     "right": "Mitochondrien"
+    },
+    {
+     "left": "Schwanz",
+     "right": "Axonem mit 9×2+2 Mikrotubuli"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 9"
+  },
+  {
+   "id": "spm-axonem-bild-1",
+   "type": "image",
+   "question": "Querschnitt durch das Axonem: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 75.3,
+     "y": 17.8,
+     "answer": "Zentrale Mikrotubuli (Zentralfibrille)"
+    },
+    {
+     "n": 2,
+     "x": 5.6,
+     "y": 32.7,
+     "answer": "Äußere Dublette"
+    },
+    {
+     "n": 3,
+     "x": 23.6,
+     "y": 53.6,
+     "answer": "Radialspeiche"
+    },
+    {
+     "n": 4,
+     "x": 76.1,
+     "y": 78.2,
+     "answer": "Äußerer Dyneinarm"
+    },
+    {
+     "n": 5,
+     "x": 84.0,
+     "y": 90.6,
+     "answer": "Innerer Dyneinarm"
+    }
+   ],
+   "distractors": [
+    "Membran",
+    "Nexin-Brücke",
+    "Zentrale Scheide"
+   ],
+   "image": "images/rep-axonem.jpg",
+   "explanation": "Aufbau **9×2+2**: neun äußere Dubletten und zwei zentrale Mikrotubuli. Die **Dyneinarme** erzeugen unter ATP-Verbrauch die Bewegung. Fehlen sie, ist das Spermium unbeweglich (Kartagener-Syndrom).",
+   "source": "Folien Prof. Ebner, S. 9"
+  },
+  {
+   "id": "spm-axonem-bild-2",
+   "type": "image",
+   "question": "Querschnitt durch das Axonem: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.6,
+     "y": 20.4,
+     "answer": "Membran"
+    },
+    {
+     "n": 2,
+     "x": 75.1,
+     "y": 41.2,
+     "answer": "Nexin-Brücke"
+    },
+    {
+     "n": 3,
+     "x": 76.1,
+     "y": 64.0,
+     "answer": "Zentrale Scheide"
+    },
+    {
+     "n": 4,
+     "x": 24.4,
+     "y": 83.3,
+     "answer": "Kopf der Radialspeiche"
+    }
+   ],
+   "distractors": [
+    "Äußere Dublette",
+    "Radialspeiche",
+    "Äußerer Dyneinarm"
+   ],
+   "image": "images/rep-axonem.jpg",
+   "explanation": "Aufbau **9×2+2**: neun äußere Dubletten und zwei zentrale Mikrotubuli. Die **Dyneinarme** erzeugen unter ATP-Verbrauch die Bewegung. Fehlen sie, ist das Spermium unbeweglich (Kartagener-Syndrom).",
+   "source": "Folien Prof. Ebner, S. 9"
+  },
+  {
+   "id": "spm-kartagener",
+   "type": "single",
+   "question": "Warum sind Männer mit Kartagener-Syndrom oft unfruchtbar?",
+   "options": [
+    {
+     "text": "Die Dyneinarme im Axonem fehlen, Spermien sind unbeweglich",
+     "correct": true
+    },
+    {
+     "text": "Das Akrosom fehlt"
+    },
+    {
+     "text": "Das SRY-Gen fehlt"
+    },
+    {
+     "text": "Es werden keine Spermatogonien gebildet"
+    }
+   ],
+   "explanation": "Dieselbe Störung betrifft Flimmerhaare (Atemwegsinfekte) und die Rechts-links-Achse (Situs inversus). Der Fallbericht auf S. 16: Theophyllin half nicht, mit **ICSI und Ionophor** kam es zur Geburt gesunder Zwillinge.",
+   "source": "Folien Prof. Ebner, S. 9, 16"
+  },
+  {
+   "id": "spm-protamine",
+   "type": "single",
+   "question": "Wodurch werden Histone bei der Spermiogenese ersetzt?",
+   "options": [
+    {
+     "text": "Durch Protamine",
+     "correct": true
+    },
+    {
+     "text": "Durch Cohesine"
+    },
+    {
+     "text": "Durch Kollagene"
+    },
+    {
+     "text": "Durch Laminine"
+    }
+   ],
+   "explanation": "Zwischenschritt sind **Übergangsproteine (TNPs)**. Protamine packen die DNA extrem dicht, **Disulfidbrücken** im Nebenhoden stabilisieren sie.",
+   "source": "Folien Prof. Ebner, S. 8"
+  },
+  {
+   "id": "spm-chromatin",
+   "type": "order",
+   "question": "Ordne die Umbauschritte des Chromatins von der Spermatide bis zum Vorkern.",
+   "items": [
+    "Histone werden acetyliert",
+    "Übergangsproteine ersetzen Histone",
+    "Protamine ersetzen Übergangsproteine",
+    "Disulfidbrücken stabilisieren im Nebenhoden",
+    "Nach der Befruchtung: Protamine werden wieder durch Histone ersetzt"
+   ],
+   "source": "Folien Prof. Ebner, S. 8"
+  },
+  {
+   "id": "spm-makro-mikro",
+   "type": "matching",
+   "question": "Welche Untersuchung ist makroskopisch, welche mikroskopisch?",
+   "pairs": [
+    {
+     "left": "Makroskopisch",
+     "right": "Farbe, Geruch, Verflüssigung, Volumen, pH-Wert"
+    },
+    {
+     "left": "Mikroskopisch",
+     "right": "Anzahl, Motilität, Morphologie, Vitalität, Antikörper"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 10"
+  },
+  {
+   "id": "spm-makro",
+   "type": "multiple",
+   "question": "Welche Parameter gehören zur makroskopischen Untersuchung des Ejakulats?",
+   "options": [
+    {
+     "text": "Farbe",
+     "correct": true
+    },
+    {
+     "text": "Volumen",
+     "correct": true
+    },
+    {
+     "text": "pH-Wert",
+     "correct": true
+    },
+    {
+     "text": "Verflüssigung",
+     "correct": true
+    },
+    {
+     "text": "Motilität"
+    },
+    {
+     "text": "Morphologie"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 10"
+  },
+  {
+   "id": "spm-who",
+   "type": "matching",
+   "question": "Ordne die unteren WHO-Referenzwerte zu.",
+   "pairs": [
+    {
+     "left": "Volumen",
+     "right": "1,5 ml"
+    },
+    {
+     "left": "Gesamtzahl",
+     "right": "39 Mio."
+    },
+    {
+     "left": "Konzentration",
+     "right": "15 Mio./ml"
+    },
+    {
+     "left": "Gesamtmotilität",
+     "right": "40 %"
+    },
+    {
+     "left": "Progressive Motilität",
+     "right": "32 %"
+    },
+    {
+     "left": "Vitalität",
+     "right": "58 %"
+    },
+    {
+     "left": "Normale Morphologie",
+     "right": "4 %"
+    }
+   ],
+   "explanation": "Merkhilfe: 1,5 ml mal rund 15 Mio./ml ergibt nicht 39. Jeder Grenzwert ist einzeln die **5. Perzentile** fruchtbarer Männer.",
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-who-vol",
+   "type": "single",
+   "question": "Wie lautet der untere WHO-Referenzwert für: Volumen?",
+   "options": [
+    {
+     "text": "1,5 ml",
+     "correct": true
+    },
+    {
+     "text": "0,5 ml"
+    },
+    {
+     "text": "5 ml"
+    },
+    {
+     "text": "10 ml"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-who-konz",
+   "type": "single",
+   "question": "Wie lautet der untere WHO-Referenzwert für: Spermienkonzentration?",
+   "options": [
+    {
+     "text": "15 Mio./ml",
+     "correct": true
+    },
+    {
+     "text": "1 Mio./ml"
+    },
+    {
+     "text": "39 Mio./ml",
+     "explain": "Das ist die Gesamtzahl."
+    },
+    {
+     "text": "60 Mio./ml"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-who-ges",
+   "type": "single",
+   "question": "Wie lautet der untere WHO-Referenzwert für: Gesamtzahl der Spermien?",
+   "options": [
+    {
+     "text": "39 Mio.",
+     "correct": true
+    },
+    {
+     "text": "15 Mio.",
+     "explain": "Das ist die Konzentration pro ml."
+    },
+    {
+     "text": "4 Mio."
+    },
+    {
+     "text": "200 Mio."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-who-mot",
+   "type": "single",
+   "question": "Wie lautet der untere WHO-Referenzwert für: Gesamtmotilität?",
+   "options": [
+    {
+     "text": "40 %",
+     "correct": true
+    },
+    {
+     "text": "4 %",
+     "explain": "Morphologie."
+    },
+    {
+     "text": "58 %",
+     "explain": "Vitalität."
+    },
+    {
+     "text": "80 %"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-who-prog",
+   "type": "single",
+   "question": "Wie lautet der untere WHO-Referenzwert für: progressive Motilität?",
+   "options": [
+    {
+     "text": "32 %",
+     "correct": true
+    },
+    {
+     "text": "15 %"
+    },
+    {
+     "text": "40 %",
+     "explain": "Gesamtmotilität."
+    },
+    {
+     "text": "58 %",
+     "explain": "Vitalität."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-who-vit",
+   "type": "single",
+   "question": "Wie lautet der untere WHO-Referenzwert für: Vitalität?",
+   "options": [
+    {
+     "text": "58 %",
+     "correct": true
+    },
+    {
+     "text": "32 %",
+     "explain": "Progressive Motilität."
+    },
+    {
+     "text": "40 %",
+     "explain": "Gesamtmotilität."
+    },
+    {
+     "text": "90 %"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-who-morph",
+   "type": "single",
+   "question": "Wie lautet der untere WHO-Referenzwert für: Anteil normal geformter Spermien?",
+   "options": [
+    {
+     "text": "4 %",
+     "correct": true
+    },
+    {
+     "text": "15 %"
+    },
+    {
+     "text": "40 %"
+    },
+    {
+     "text": "58 %"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 11"
+  },
+  {
+   "id": "spm-begriffe",
+   "type": "matching",
+   "question": "Ordne die Fachbegriffe des Spermiogramms zu.",
+   "pairs": [
+    {
+     "left": "Oligozoospermie",
+     "right": "Zu wenige Spermien"
+    },
+    {
+     "left": "Asthenozoospermie",
+     "right": "Zu geringe Beweglichkeit"
+    },
+    {
+     "left": "Teratozoospermie",
+     "right": "Zu wenige normal geformte Spermien"
+    },
+    {
+     "left": "Azoospermie",
+     "right": "Keine Spermien im Ejakulat"
+    },
+    {
+     "left": "Kryptozoospermie",
+     "right": "Nur vereinzelte Spermien nach Zentrifugation"
+    }
+   ],
+   "explanation": "Die Folien nennen Azoo-, Krypto- und Asthenozoospermie in den Studien. Die übrigen Begriffe sind zum Verständnis ergänzt.",
+   "source": "Folien Prof. Ebner, S. 11, 15–16, 37 (ergänzt)"
+  },
+  {
+   "id": "spm-schwankung",
+   "type": "single",
+   "question": "Warum sollte man ein Spermiogramm wiederholen, bevor man Unfruchtbarkeit annimmt?",
+   "options": [
+    {
+     "text": "Die Werte schwanken von Woche zu Woche stark",
+     "correct": true
+    },
+    {
+     "text": "Das Labor darf nur ein Mal messen"
+    },
+    {
+     "text": "Spermien reifen erst im Reagenzglas"
+    },
+    {
+     "text": "Die Morphologie ist immer normal"
+    }
+   ],
+   "explanation": "Die Folie zeigt bei einem Mann Schwankungen etwa zwischen 0 und über 70 Mio./ml. Zudem dauert die Bildung rund 80 Tage: Ein Fieber wirkt erst Wochen später.",
+   "source": "Folien Prof. Ebner, S. 12"
+  },
+  {
+   "id": "spm-praep",
+   "type": "multiple",
+   "question": "Welche Verfahren dienen der Samenpräparation?",
+   "options": [
+    {
+     "text": "Swim-up",
+     "correct": true
+    },
+    {
+     "text": "Dichtegradientenzentrifugation",
+     "correct": true
+    },
+    {
+     "text": "MACS",
+     "correct": true
+    },
+    {
+     "text": "Elektrophorese",
+     "correct": true
+    },
+    {
+     "text": "Spermienselektoren",
+     "correct": true
+    },
+    {
+     "text": "Kryokonservierung",
+     "explain": "Lagerung, keine Auswahl."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 13"
+  },
+  {
+   "id": "spm-praep-prinzip",
+   "type": "matching",
+   "question": "Ordne den Verfahren ihr Prinzip zu.",
+   "pairs": [
+    {
+     "left": "Swim-up",
+     "right": "Bewegliche Spermien schwimmen in das Medium"
+    },
+    {
+     "left": "Dichtegradient",
+     "right": "Trennung nach Dichte in der Zentrifuge"
+    },
+    {
+     "left": "MACS",
+     "right": "Magnetische Trennung markierter Spermien"
+    },
+    {
+     "left": "Elektrophorese",
+     "right": "Trennung nach Oberflächenladung"
+    }
+   ],
+   "explanation": "Die Folie nennt nur die Namen. Die Prinzipien sind zum Verständnis ergänzt. Mit **MACS** entfernt man apoptotische Spermien.",
+   "source": "Folien Prof. Ebner, S. 13 (ergänzt)"
+  },
+  {
+   "id": "spm-camp",
+   "type": "single",
+   "question": "Wie erhöht Theophyllin die Beweglichkeit der Spermien?",
+   "options": [
+    {
+     "text": "Es hemmt die Phosphodiesterase, cAMP steigt",
+     "correct": true
+    },
+    {
+     "text": "Es aktiviert die Phosphodiesterase, cAMP sinkt"
+    },
+    {
+     "text": "Es löst Calciumwellen in der Eizelle aus",
+     "explain": "Das machen Ionophore."
+    },
+    {
+     "text": "Es ersetzt Protamine"
+    }
+   ],
+   "explanation": "cAMP kann man auf zwei Wegen anreichern: **Bildung fördern** (Forskolin aktiviert die Adenylatzyklase) oder **Abbau hemmen** (PDE-Inhibitoren wie Theophyllin).",
+   "source": "Folien Prof. Ebner, S. 14–15"
+  },
+  {
+   "id": "spm-pharma",
+   "type": "matching",
+   "question": "Ordne den Wirkstoffen ihr Ziel zu.",
+   "pairs": [
+    {
+     "left": "Forskolin",
+     "right": "Aktiviert die Adenylatzyklase"
+    },
+    {
+     "left": "Theophyllin",
+     "right": "Hemmt die Phosphodiesterase"
+    },
+    {
+     "left": "Ca^2+^-Ionophor",
+     "right": "Aktiviert die Eizelle"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 14–16, 33"
+  },
+  {
+   "id": "spm-theo-studie",
+   "type": "single",
+   "question": "Was zeigte die Studie mit aufgetauten Hodenspermien (TESE) und Theophyllin?",
+   "options": [
+    {
+     "text": "Höhere Befruchtungs- und Schwangerschaftsrate, kürzere Suchzeit",
+     "correct": true
+    },
+    {
+     "text": "Keine Unterschiede bei Befruchtung und Suchzeit"
+    },
+    {
+     "text": "Mehr Fehlbildungen und eine niedrigere Schwangerschaftsrate"
+    },
+    {
+     "text": "Niedrigere Befruchtungsrate"
+    }
+   ],
+   "explanation": "Befruchtung (2PN) 79,9 % gegenüber 63,3 %, klinische Schwangerschaft 53,9 % gegenüber 23,8 %, 4,6 statt 8,0 Minuten Suchzeit pro Spermium.",
+   "source": "Folien Prof. Ebner, S. 15"
+  },
+  {
+   "id": "spm-retrograd",
+   "type": "single",
+   "question": "Bei welchem Fall führte Theophyllin zur Geburt eines gesunden Kindes?",
+   "options": [
+    {
+     "text": "Retrograde Ejakulation mit absoluter Asthenozoospermie",
+     "correct": true
+    },
+    {
+     "text": "Azoospermie ohne nachweisbares Hodengewebe"
+    },
+    {
+     "text": "Fehlendes SRY"
+    },
+    {
+     "text": "Fehlendes PLCζ"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 16"
+  },
+  {
+   "id": "spm-tese",
+   "type": "single",
+   "question": "Woher stammen die Spermien bei der TESE?",
+   "options": [
+    {
+     "text": "Aus dem Hodengewebe",
+     "correct": true
+    },
+    {
+     "text": "Aus dem Nebenhoden",
+     "explain": "MESA."
+    },
+    {
+     "text": "Aus dem Harn"
+    },
+    {
+     "text": "Aus der Prostata"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 15 (ergänzt)"
+  }
+ ]
+}

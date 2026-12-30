@@ -1,0 +1,1361 @@
+{
+ "chapter": "VL 2 – Geschlechtsdifferenzierung und weiblicher Zyklus",
+ "source": "Folien Prof. Ebner, S. 3–24",
+ "questions": [
+  {
+   "id": "zyk-gen-geschlecht",
+   "type": "single",
+   "question": "Wann ist das genetische Geschlecht festgelegt?",
+   "options": [
+    {
+     "text": "Bei der Befruchtung",
+     "correct": true
+    },
+    {
+     "text": "In der 6.–7. Entwicklungswoche",
+     "explain": "Dann wird es morphologisch sichtbar."
+    },
+    {
+     "text": "Mit der Einnistung"
+    },
+    {
+     "text": "In der Pubertät"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 3"
+  },
+  {
+   "id": "zyk-morph-geschlecht",
+   "type": "single",
+   "question": "Ab wann sind die Geschlechter der Gonaden morphologisch zu unterscheiden?",
+   "options": [
+    {
+     "text": "Ab der 6.–7. Entwicklungswoche",
+     "correct": true
+    },
+    {
+     "text": "Ab der 3. Entwicklungswoche"
+    },
+    {
+     "text": "Ab der 12. Entwicklungswoche"
+    },
+    {
+     "text": "Ab der 20. Entwicklungswoche"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 3"
+  },
+  {
+   "id": "zyk-gaenge-meso",
+   "type": "single",
+   "question": "Aus welchem Gewebe entstehen Wolff- und Müller-Gänge?",
+   "options": [
+    {
+     "text": "Intermediäres Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Paraxiales Mesoderm"
+    },
+    {
+     "text": "Endoderm"
+    },
+    {
+     "text": "Neuroektoderm"
+    }
+   ],
+   "explanation": "Wolff-Gänge entstehen in der **4.–5. SSW**, Müller-Gänge in der **6. SSW**. Zunächst hat jeder Embryo beide.",
+   "source": "Folien Prof. Ebner, S. 3"
+  },
+  {
+   "id": "zyk-gaenge-wann",
+   "type": "matching",
+   "question": "Wann entstehen die Gänge?",
+   "pairs": [
+    {
+     "left": "Wolff-Gang",
+     "right": "4.–5. SSW"
+    },
+    {
+     "left": "Müller-Gang",
+     "right": "6. SSW"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 3"
+  },
+  {
+   "id": "zyk-gaenge-hormon",
+   "type": "matching",
+   "question": "Welches Hormon wirkt auf welchen Gang?",
+   "pairs": [
+    {
+     "left": "AMH aus Sertoli-Zellen",
+     "right": "Müller-Gang bildet sich zurück"
+    },
+    {
+     "left": "Testosteron aus Leydig-Zellen",
+     "right": "Wolff-Gang differenziert sich"
+    },
+    {
+     "left": "Fehlen beider Hormone",
+     "right": "Wolff-Gang bildet sich zurück, Müller-Gang bleibt"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 3–4"
+  },
+  {
+   "id": "zyk-derivate",
+   "type": "matching",
+   "question": "Ordne die Strukturen ihrem Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Nebenhoden und Samenleiter",
+     "right": "Wolff-Gang beim Mann"
+    },
+    {
+     "left": "Tube, Uterus, oberer Teil der Vagina",
+     "right": "Müller-Gang bei der Frau"
+    },
+    {
+     "left": "Gartner-Gang",
+     "right": "Rest des Wolff-Gangs bei der Frau"
+    },
+    {
+     "left": "Appendix testis",
+     "right": "Rest des Müller-Gangs beim Mann"
+    }
+   ],
+   "explanation": "Aus dem Wolff-Gang entstehen auch **Samenbläschen** und **Ductus ejaculatorius**.",
+   "source": "Folien Prof. Ebner, S. 3"
+  },
+  {
+   "id": "zyk-ohne-amh",
+   "type": "single",
+   "question": "Ein Embryo mit XY bildet Testosteron, aber kein AMH. Was ist zu erwarten?",
+   "options": [
+    {
+     "text": "Männliche Gänge, zusätzlich Uterus und Tuben",
+     "correct": true
+    },
+    {
+     "text": "Nur weibliche innere Organe"
+    },
+    {
+     "text": "Weder Wolff- noch Müller-Strukturen"
+    },
+    {
+     "text": "Normaler weiblicher Phänotyp"
+    }
+   ],
+   "explanation": "Verständnisfrage: Testosteron erhält den Wolff-Gang, aber ohne AMH bleibt auch der Müller-Gang bestehen (Persistenz der Müller-Gänge).",
+   "source": "Folien Prof. Ebner, S. 3–4"
+  },
+  {
+   "id": "zyk-sry-yp11",
+   "type": "single",
+   "question": "Wo auf dem Y-Chromosom liegt SRY?",
+   "options": [
+    {
+     "text": "Kurzer Arm, Yp11",
+     "correct": true
+    },
+    {
+     "text": "Langer Arm, Yq11",
+     "explain": "Dort liegt AZF."
+    },
+    {
+     "text": "Zentromer"
+    },
+    {
+     "text": "Auf beiden Armen"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 4"
+  },
+  {
+   "id": "zyk-sry-zellen",
+   "type": "single",
+   "question": "Welche Zellen exprimieren SRY?",
+   "options": [
+    {
+     "text": "Somatische Vorläuferzellen der Sertoli-Zellen",
+     "correct": true
+    },
+    {
+     "text": "Urkeimzellen"
+    },
+    {
+     "text": "Leydig-Zellen"
+    },
+    {
+     "text": "Alle Zellen des männlichen Embryos"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 4"
+  },
+  {
+   "id": "zyk-sry-wirkung",
+   "type": "multiple",
+   "question": "Welche Wirkungen gehen von SRY aus?",
+   "options": [
+    {
+     "text": "Primordiale Keimzellen entwickeln sich in Richtung Spermien",
+     "correct": true
+    },
+    {
+     "text": "Bildung von AMH",
+     "correct": true
+    },
+    {
+     "text": "Bildung von androgenbindendem Protein und Inhibin B",
+     "correct": true
+    },
+    {
+     "text": "Differenzierung von Leydig-Zellen",
+     "correct": true
+    },
+    {
+     "text": "Bildung von Östrogen in Granulosazellen"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 4"
+  },
+  {
+   "id": "zyk-dht",
+   "type": "single",
+   "question": "Welches Enzym wandelt Testosteron in DHT um?",
+   "options": [
+    {
+     "text": "5α-Reduktase",
+     "correct": true
+    },
+    {
+     "text": "Aromatase",
+     "explain": "Sie bildet Östrogene."
+    },
+    {
+     "text": "Adenylatzyklase"
+    },
+    {
+     "text": "Hyaluronidase"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 4"
+  },
+  {
+   "id": "zyk-dht-wirkung",
+   "type": "single",
+   "question": "Wofür ist DHT entscheidend?",
+   "options": [
+    {
+     "text": "Äußere männliche Genitalien",
+     "correct": true
+    },
+    {
+     "text": "Rückbildung der Müller-Gänge"
+    },
+    {
+     "text": "Samenleiter und Nebenhoden",
+     "explain": "Diese erhält Testosteron selbst."
+    },
+    {
+     "text": "Reifung der Eizelle"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 4"
+  },
+  {
+   "id": "zyk-default",
+   "type": "single",
+   "question": "Was gilt in der Folie als „default“-Entwicklung?",
+   "options": [
+    {
+     "text": "Weiblicher Phänotyp, wenn kein Y-Chromosom vorliegt",
+     "correct": true
+    },
+    {
+     "text": "Männlicher Phänotyp, wenn kein X-Chromosom vorliegt"
+    },
+    {
+     "text": "Indifferente Gonade lebenslang"
+    },
+    {
+     "text": "Weiblicher Phänotyp nur bei Östrogengabe"
+    }
+   ],
+   "explanation": "Für den **Phänotyp** gilt diese vereinfachte Sicht. Für den Erhalt des **Ovars** braucht es aktive Gene (Wnt-4, Foxl2, siehe VL 5).",
+   "source": "Folien Prof. Ebner, S. 4"
+  },
+  {
+   "id": "zyk-leiste-lage",
+   "type": "single",
+   "question": "Wo liegen die Genitalleisten beim 4 Wochen alten Embryo?",
+   "options": [
+    {
+     "text": "Zwischen Urniere und dorsalem Mesenterium",
+     "correct": true
+    },
+    {
+     "text": "Zwischen Dottersack und Amnion"
+    },
+    {
+     "text": "Neben dem Neuralrohr"
+    },
+    {
+     "text": "In der Wand der Allantois"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 5"
+  },
+  {
+   "id": "zyk-pgc-w6",
+   "type": "single",
+   "question": "Wie gelangen die Urkeimzellen vom Dottersack in die Genitalleisten?",
+   "options": [
+    {
+     "text": "Durch amöboide Bewegung",
+     "correct": true
+    },
+    {
+     "text": "Mit dem Blutstrom"
+    },
+    {
+     "text": "Durch Flimmerschlag"
+    },
+    {
+     "text": "Durch Verschmelzung der Gewebe"
+    }
+   ],
+   "explanation": "Prof. Ebner nennt **Woche 4** im Dottersack und **Woche 6** für das Einwandern. Im Skript VL 5 beginnt die Ankunft ab der **5. Woche**.",
+   "source": "Folien Prof. Ebner, S. 5"
+  },
+  {
+   "id": "zyk-sry-bild-1",
+   "type": "image",
+   "question": "Einfluss von SRY auf die Gonadenentwicklung: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.4,
+     "y": 7.3,
+     "answer": "Genitalleiste"
+    },
+    {
+     "n": 2,
+     "x": 78.7,
+     "y": 28.0,
+     "answer": "Weiblich"
+    },
+    {
+     "n": 3,
+     "x": 76.0,
+     "y": 60.7,
+     "answer": "Ovar"
+    },
+    {
+     "n": 4,
+     "x": 56.6,
+     "y": 74.2,
+     "answer": "Follikelzelle"
+    },
+    {
+     "n": 5,
+     "x": 9.7,
+     "y": 93.8,
+     "answer": "Anti-Müller-Hormon"
+    }
+   ],
+   "distractors": [
+    "Primordiale Keimzelle",
+    "Noch nicht festgelegte Gonade",
+    "Männlich"
+   ],
+   "image": "images/rep-sry.jpg",
+   "source": "Folien Prof. Ebner, S. 5"
+  },
+  {
+   "id": "zyk-sry-bild-2",
+   "type": "image",
+   "question": "Einfluss von SRY auf die Gonadenentwicklung: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.4,
+     "y": 15.2,
+     "answer": "Primordiale Keimzelle"
+    },
+    {
+     "n": 2,
+     "x": 21.5,
+     "y": 28.1,
+     "answer": "Männlich"
+    },
+    {
+     "n": 3,
+     "x": 19.4,
+     "y": 61.5,
+     "answer": "Hoden"
+    },
+    {
+     "n": 4,
+     "x": 57.0,
+     "y": 83.0,
+     "answer": "Thekazelle"
+    },
+    {
+     "n": 5,
+     "x": 72.1,
+     "y": 94.1,
+     "answer": "Östrogen"
+    }
+   ],
+   "distractors": [
+    "Noch nicht festgelegte Gonade",
+    "Weiblich",
+    "Somatische Zelle, die Sry exprimiert"
+   ],
+   "image": "images/rep-sry.jpg",
+   "source": "Folien Prof. Ebner, S. 5"
+  },
+  {
+   "id": "zyk-sry-bild-3",
+   "type": "image",
+   "question": "Einfluss von SRY auf die Gonadenentwicklung: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.2,
+     "y": 22.4,
+     "answer": "Noch nicht festgelegte Gonade"
+    },
+    {
+     "n": 2,
+     "x": 32.1,
+     "y": 44.2,
+     "answer": "Somatische Zelle, die Sry exprimiert"
+    },
+    {
+     "n": 3,
+     "x": 41.8,
+     "y": 74.2,
+     "answer": "Sertoli-Zelle"
+    },
+    {
+     "n": 4,
+     "x": 41.8,
+     "y": 83.3,
+     "answer": "Leydig-Zelle"
+    },
+    {
+     "n": 5,
+     "x": 28.6,
+     "y": 94.6,
+     "answer": "Testosteron"
+    }
+   ],
+   "distractors": [
+    "Weiblich",
+    "Männlich",
+    "Ovar"
+   ],
+   "image": "images/rep-sry.jpg",
+   "source": "Folien Prof. Ebner, S. 5"
+  },
+  {
+   "id": "zyk-gamet-bild-1",
+   "type": "image",
+   "question": "Gametogenese im Vergleich: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.4,
+     "y": 4.1,
+     "answer": "Spermatogenese"
+    },
+    {
+     "n": 2,
+     "x": 27.4,
+     "y": 30.3,
+     "answer": "Oogonie"
+    },
+    {
+     "n": 3,
+     "x": 27.6,
+     "y": 47.1,
+     "answer": "Oozyte I"
+    },
+    {
+     "n": 4,
+     "x": 27.8,
+     "y": 53.9,
+     "answer": "Diktyotän"
+    },
+    {
+     "n": 5,
+     "x": 27.7,
+     "y": 67.3,
+     "answer": "Oozyte II"
+    },
+    {
+     "n": 6,
+     "x": 66.9,
+     "y": 81.5,
+     "answer": "Spermatiden"
+    }
+   ],
+   "distractors": [
+    "Oogenese",
+    "Spermatogonie",
+    "Spermatozyte I"
+   ],
+   "image": "images/rep-gametogenese.jpg",
+   "source": "Folien Prof. Ebner, S. 6"
+  },
+  {
+   "id": "zyk-gamet-bild-2",
+   "type": "image",
+   "question": "Gametogenese im Vergleich: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 27.4,
+     "y": 4.2,
+     "answer": "Oogenese"
+    },
+    {
+     "n": 2,
+     "x": 65.6,
+     "y": 31.5,
+     "answer": "Spermatogonie"
+    },
+    {
+     "n": 3,
+     "x": 66.0,
+     "y": 47.6,
+     "answer": "Spermatozyte I"
+    },
+    {
+     "n": 4,
+     "x": 67.0,
+     "y": 65.4,
+     "answer": "Spermatozyten II"
+    },
+    {
+     "n": 5,
+     "x": 20.4,
+     "y": 78.1,
+     "answer": "Ovum mit 3 Polkörperchen"
+    },
+    {
+     "n": 6,
+     "x": 62.2,
+     "y": 95.9,
+     "answer": "Spermatozoen"
+    }
+   ],
+   "distractors": [
+    "Oogonie",
+    "Oozyte I",
+    "Diktyotän"
+   ],
+   "image": "images/rep-gametogenese.jpg",
+   "source": "Folien Prof. Ebner, S. 6"
+  },
+  {
+   "id": "zyk-ovar-bau",
+   "type": "matching",
+   "question": "Ordne den Teilen des Ovars ihr Merkmal zu.",
+   "pairs": [
+    {
+     "left": "Tunica albuginea",
+     "right": "Straffe Bindegewebskapsel"
+    },
+    {
+     "left": "Cortex ovarii",
+     "right": "Enthält Follikel, Ort der Eizellreifung"
+    },
+    {
+     "left": "Medulla ovarii",
+     "right": "Blutgefäße, Lymphgefäße und Nerven"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 17"
+  },
+  {
+   "id": "zyk-uterus-lage",
+   "type": "single",
+   "question": "Wo liegt der Uterus?",
+   "options": [
+    {
+     "text": "Zwischen Harnblase und Rektum",
+     "correct": true
+    },
+    {
+     "text": "Zwischen Harnblase und Symphyse"
+    },
+    {
+     "text": "Hinter dem Rektum"
+    },
+    {
+     "text": "Über dem Promontorium"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 17"
+  },
+  {
+   "id": "zyk-ante",
+   "type": "matching",
+   "question": "Ordne die Begriffe zur Lage des Uterus zu.",
+   "pairs": [
+    {
+     "left": "Anteversio",
+     "right": "Nach vorne über die Harnblase geneigt"
+    },
+    {
+     "left": "Anteflexio",
+     "right": "Corpus gegenüber der Cervix nach vorne geknickt"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 17"
+  },
+  {
+   "id": "zyk-endometrium",
+   "type": "matching",
+   "question": "Ordne die beiden Schichten des Endometriums zu.",
+   "pairs": [
+    {
+     "left": "Stratum basale",
+     "right": "Bleibt bei der Menstruation erhalten, regeneriert die Schleimhaut"
+    },
+    {
+     "left": "Stratum functionale",
+     "right": "Wird bei der Menstruation abgestoßen"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 17"
+  },
+  {
+   "id": "zyk-ovar-funktion",
+   "type": "multiple",
+   "question": "Welche Hormone bildet das Ovar?",
+   "options": [
+    {
+     "text": "Östrogene",
+     "correct": true
+    },
+    {
+     "text": "Progesteron",
+     "correct": true
+    },
+    {
+     "text": "Androgene",
+     "correct": true
+    },
+    {
+     "text": "FSH",
+     "explain": "Hypophyse."
+    },
+    {
+     "text": "GnRH",
+     "explain": "Hypothalamus."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 17"
+  },
+  {
+   "id": "zyk-uterus-bild-1",
+   "type": "image",
+   "question": "Innere weibliche Geschlechtsorgane: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.2,
+     "y": 10.4,
+     "answer": "Fundus uteri"
+    },
+    {
+     "n": 2,
+     "x": 65.5,
+     "y": 40.6,
+     "answer": "Perimetrium"
+    },
+    {
+     "n": 3,
+     "x": 91.4,
+     "y": 50.2,
+     "answer": "Fimbrien"
+    },
+    {
+     "n": 4,
+     "x": 60.5,
+     "y": 55.7,
+     "answer": "Endometrium"
+    },
+    {
+     "n": 5,
+     "x": 57.2,
+     "y": 75.1,
+     "answer": "Cervix uteri"
+    }
+   ],
+   "distractors": [
+    "Eileiter (Tuba uterina)",
+    "Myometrium",
+    "Corpus uteri"
+   ],
+   "image": "images/rep-uterus.jpg",
+   "source": "Folien Prof. Ebner, S. 17"
+  },
+  {
+   "id": "zyk-uterus-bild-2",
+   "type": "image",
+   "question": "Innere weibliche Geschlechtsorgane: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.4,
+     "y": 11.7,
+     "answer": "Eileiter (Tuba uterina)"
+    },
+    {
+     "n": 2,
+     "x": 61.2,
+     "y": 48.5,
+     "answer": "Myometrium"
+    },
+    {
+     "n": 3,
+     "x": 36.3,
+     "y": 51.9,
+     "answer": "Corpus uteri"
+    },
+    {
+     "n": 4,
+     "x": 13.1,
+     "y": 56.1,
+     "answer": "Ovar"
+    },
+    {
+     "n": 5,
+     "x": 56.7,
+     "y": 89.6,
+     "answer": "Vagina"
+    }
+   ],
+   "distractors": [
+    "Perimetrium",
+    "Fimbrien",
+    "Endometrium"
+   ],
+   "image": "images/rep-uterus.jpg",
+   "source": "Folien Prof. Ebner, S. 17"
+  },
+  {
+   "id": "zyk-steuerung",
+   "type": "single",
+   "question": "Welche Organe steuern den weiblichen Zyklus übergeordnet?",
+   "options": [
+    {
+     "text": "Hypothalamus und Hypophyse",
+     "correct": true
+    },
+    {
+     "text": "Uterus und Vagina"
+    },
+    {
+     "text": "Nebenniere und Schilddrüse"
+    },
+    {
+     "text": "Ovar und Plazenta"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 19"
+  },
+  {
+   "id": "zyk-hvl",
+   "type": "multiple",
+   "question": "Welche Hormone produziert die Adenohypophyse laut Folie?",
+   "options": [
+    {
+     "text": "LH und FSH",
+     "correct": true
+    },
+    {
+     "text": "TSH",
+     "correct": true
+    },
+    {
+     "text": "ACTH",
+     "correct": true
+    },
+    {
+     "text": "GH",
+     "correct": true
+    },
+    {
+     "text": "GnRH",
+     "explain": "Hypothalamus."
+    },
+    {
+     "text": "Oxytozin",
+     "explain": "Hinterlappen (Bildung im Hypothalamus)."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 19"
+  },
+  {
+   "id": "zyk-pfortader",
+   "type": "single",
+   "question": "Wie gelangt GnRH zur Adenohypophyse?",
+   "options": [
+    {
+     "text": "Über den hypothalamisch-hypophysären Pfortaderkreislauf",
+     "correct": true
+    },
+    {
+     "text": "Über Axone direkt in die Zellen der Adenohypophyse",
+     "explain": "So erreicht der Hypothalamus den Hinterlappen."
+    },
+    {
+     "text": "Über den Liquor im dritten Ventrikel"
+    },
+    {
+     "text": "Über das Lymphsystem"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 19"
+  },
+  {
+   "id": "zyk-puls",
+   "type": "single",
+   "question": "Wie wird GnRH ausgeschüttet?",
+   "options": [
+    {
+     "text": "Pulsatil, ab der Pubertät",
+     "correct": true
+    },
+    {
+     "text": "Kontinuierlich ab der Geburt"
+    },
+    {
+     "text": "Nur einmal pro Zyklus"
+    },
+    {
+     "text": "Nur in der Schwangerschaft"
+    }
+   ],
+   "explanation": "Bis zur Pubertät ruht der GnRH-Pulsgenerator. **Dauerhaft** hohes GnRH (Agonist) senkt die Rezeptorzahl und damit LH und FSH. Das nutzt man im „langen Protokoll“.",
+   "source": "Folien Prof. Ebner, S. 19"
+  },
+  {
+   "id": "zyk-zyklus-bild-1",
+   "type": "image",
+   "question": "Hormone und Vorgänge im Zyklus: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.0,
+     "y": 11.5,
+     "answer": "LH"
+    },
+    {
+     "n": 2,
+     "x": 49.7,
+     "y": 38.2,
+     "answer": "FSH"
+    },
+    {
+     "n": 3,
+     "x": 75.9,
+     "y": 58.7,
+     "answer": "Lutealphase"
+    },
+    {
+     "n": 4,
+     "x": 78.4,
+     "y": 88.5,
+     "answer": "Corpus luteum"
+    },
+    {
+     "n": 5,
+     "x": 49.6,
+     "y": 88.6,
+     "answer": "Rupturierter Follikel"
+    }
+   ],
+   "distractors": [
+    "Östrogen",
+    "Progesteron",
+    "Follikelphase"
+   ],
+   "image": "images/rep-zyklus.jpg",
+   "explanation": "**Follikelphase:** Östrogen steigt. **Ovulation:** nach dem LH-Gipfel. **Lutealphase:** Progesteron aus dem Corpus luteum dominiert. Ohne Schwangerschaft: Corpus albicans, Menstruation.",
+   "source": "Folien Prof. Ebner, S. 18"
+  },
+  {
+   "id": "zyk-zyklus-bild-2",
+   "type": "image",
+   "question": "Hormone und Vorgänge im Zyklus: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.6,
+     "y": 20.1,
+     "answer": "Östrogen"
+    },
+    {
+     "n": 2,
+     "x": 23.4,
+     "y": 58.7,
+     "answer": "Follikelphase"
+    },
+    {
+     "n": 3,
+     "x": 10.2,
+     "y": 65.9,
+     "answer": "Menstruation"
+    },
+    {
+     "n": 4,
+     "x": 5.1,
+     "y": 88.6,
+     "answer": "Primärfollikel"
+    },
+    {
+     "n": 5,
+     "x": 63.9,
+     "y": 88.6,
+     "answer": "Frühes Corpus luteum"
+    }
+   ],
+   "distractors": [
+    "Progesteron",
+    "FSH",
+    "Ovulation"
+   ],
+   "image": "images/rep-zyklus.jpg",
+   "explanation": "**Follikelphase:** Östrogen steigt. **Ovulation:** nach dem LH-Gipfel. **Lutealphase:** Progesteron aus dem Corpus luteum dominiert. Ohne Schwangerschaft: Corpus albicans, Menstruation.",
+   "source": "Folien Prof. Ebner, S. 18"
+  },
+  {
+   "id": "zyk-zyklus-bild-3",
+   "type": "image",
+   "question": "Hormone und Vorgänge im Zyklus: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.3,
+     "y": 26.1,
+     "answer": "Progesteron"
+    },
+    {
+     "n": 2,
+     "x": 49.8,
+     "y": 58.7,
+     "answer": "Ovulation"
+    },
+    {
+     "n": 3,
+     "x": 38.8,
+     "y": 88.5,
+     "answer": "Reifer Follikel"
+    },
+    {
+     "n": 4,
+     "x": 21.4,
+     "y": 88.6,
+     "answer": "Heranreifender Follikel"
+    },
+    {
+     "n": 5,
+     "x": 92.7,
+     "y": 88.6,
+     "answer": "Corpus albicans"
+    }
+   ],
+   "distractors": [
+    "FSH",
+    "Follikelphase",
+    "Lutealphase"
+   ],
+   "image": "images/rep-zyklus.jpg",
+   "explanation": "**Follikelphase:** Östrogen steigt. **Ovulation:** nach dem LH-Gipfel. **Lutealphase:** Progesteron aus dem Corpus luteum dominiert. Ohne Schwangerschaft: Corpus albicans, Menstruation.",
+   "source": "Folien Prof. Ebner, S. 18"
+  },
+  {
+   "id": "zyk-phasen",
+   "type": "matching",
+   "question": "Ordne den Phasen ihr Leithormon bzw. Ereignis zu.",
+   "pairs": [
+    {
+     "left": "Follikelphase",
+     "right": "Ansteigendes Östrogen"
+    },
+    {
+     "left": "Ovulation",
+     "right": "LH-Gipfel"
+    },
+    {
+     "left": "Lutealphase",
+     "right": "Hohes Progesteron"
+    },
+    {
+     "left": "Menstruation",
+     "right": "Abfall von Östrogen und Progesteron"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 18"
+  },
+  {
+   "id": "zyk-follikel-bild",
+   "type": "image",
+   "question": "Follikulogenese: Ordne die Stadien zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 6.3,
+     "y": 16.1,
+     "answer": "Primordialfollikel"
+    },
+    {
+     "n": 2,
+     "x": 10.5,
+     "y": 35.1,
+     "answer": "Primärfollikel"
+    },
+    {
+     "n": 3,
+     "x": 28.5,
+     "y": 63.0,
+     "answer": "Früher Sekundärfollikel"
+    },
+    {
+     "n": 4,
+     "x": 47.3,
+     "y": 76.1,
+     "answer": "Später Sekundärfollikel (mit ersten Hohlräumen)"
+    },
+    {
+     "n": 5,
+     "x": 67.1,
+     "y": 92.7,
+     "answer": "Tertiärfollikel"
+    }
+   ],
+   "image": "images/rep-follikel.jpg",
+   "source": "Folien Prof. Ebner, S. 20"
+  },
+  {
+   "id": "zyk-zweizell",
+   "type": "matching",
+   "question": "Zwei-Zell-Modell: Ordne den Zellen Hormon und Produkt zu.",
+   "pairs": [
+    {
+     "left": "Theca interna",
+     "right": "LH-Wirkung, bildet Androgene"
+    },
+    {
+     "left": "Granulosazellen",
+     "right": "FSH-Wirkung, Aromatisierung zu Östrogenen"
+    },
+    {
+     "left": "Basalmembran",
+     "right": "Androgene diffundieren hindurch"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 21"
+  },
+  {
+   "id": "zyk-zweizell-bild",
+   "type": "image",
+   "question": "Zusammenspiel von Theca und Granulosa: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.4,
+     "y": 9.3,
+     "answer": "Theca interna"
+    },
+    {
+     "n": 2,
+     "x": 19.2,
+     "y": 19.5,
+     "answer": "LH"
+    },
+    {
+     "n": 3,
+     "x": 73.5,
+     "y": 19.8,
+     "answer": "Granulosazellen"
+    },
+    {
+     "n": 4,
+     "x": 84.8,
+     "y": 28.8,
+     "answer": "Basalmembran"
+    },
+    {
+     "n": 5,
+     "x": 56.5,
+     "y": 62.8,
+     "answer": "FSH"
+    }
+   ],
+   "image": "images/rep-zweizell.jpg",
+   "explanation": "1. LH wirkt auf die Theca interna. 2. Androgene (Testosteron, Androstendion) diffundieren zur Granulosa. 3. Unter FSH wandelt Aromatase sie in Östrogene um.",
+   "source": "Folien Prof. Ebner, S. 21"
+  },
+  {
+   "id": "zyk-atresie",
+   "type": "single",
+   "question": "Warum werden viele Follikel atretisch?",
+   "options": [
+    {
+     "text": "Sie haben zu wenig FSH-Rezeptoren, Androgene stauen sich an",
+     "correct": true
+    },
+    {
+     "text": "Sie haben zu viele FSH-Rezeptoren und bilden zu viel Östrogen"
+    },
+    {
+     "text": "Ihnen fehlt die Zona pellucida"
+    },
+    {
+     "text": "Sie bekommen kein LH"
+    }
+   ],
+   "explanation": "Ohne FSH-Rezeptoren keine Aromatisierung, also steigen die Androgene. Das betrifft Primärfollikel und unreife Sekundärfollikel.",
+   "source": "Folien Prof. Ebner, S. 21"
+  },
+  {
+   "id": "zyk-selektion",
+   "type": "single",
+   "question": "Wann wird der dominante Follikel ausgewählt?",
+   "options": [
+    {
+     "text": "Um Zyklustag 7",
+     "correct": true
+    },
+    {
+     "text": "Um Zyklustag 1"
+    },
+    {
+     "text": "Um Zyklustag 14",
+     "explain": "Eisprung."
+    },
+    {
+     "text": "Um Zyklustag 21"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 21"
+  },
+  {
+   "id": "zyk-lhpeak",
+   "type": "single",
+   "question": "Was löst den LH-Peak aus?",
+   "options": [
+    {
+     "text": "Ansteigendes Östradiol aus dem reifenden Follikel",
+     "correct": true
+    },
+    {
+     "text": "Abfallendes Östradiol"
+    },
+    {
+     "text": "Ansteigendes Progesteron aus dem Gelbkörper"
+    },
+    {
+     "text": "hCG aus dem Endometrium"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 21"
+  },
+  {
+   "id": "zyk-kumulus",
+   "type": "matching",
+   "question": "Ordne die Kommunikation zwischen Eizelle und Kumuluszellen zu.",
+   "pairs": [
+    {
+     "left": "Kumuluszelle an Eizelle",
+     "right": "FF-MAS"
+    },
+    {
+     "left": "Über Gap Junctions",
+     "right": "cAMP, Purine, Pyrimidine, Aminosäuren"
+    },
+    {
+     "left": "Eizelle an Kumuluszelle",
+     "right": "GDF-9 und BMP-15"
+    }
+   ],
+   "explanation": "Die Eizelle ist also nicht passiv: Sie steuert mit GDF-9 und BMP-15 (= GDF-9B) ihre Hüllzellen.",
+   "source": "Folien Prof. Ebner, S. 22"
+  },
+  {
+   "id": "zyk-kumulus-bild",
+   "type": "image",
+   "question": "Austausch zwischen Kumuluszellen und Oozyte: Ordne die Signalwege zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.5,
+     "y": 16.3,
+     "answer": "Kumuluszelle an Oozyte: z. B. FF-MAS"
+    },
+    {
+     "n": 2,
+     "x": 81.6,
+     "y": 49.0,
+     "answer": "Über Gap Junctions: cAMP, Purine, Aminosäuren"
+    },
+    {
+     "n": 3,
+     "x": 71.9,
+     "y": 68.6,
+     "answer": "Oozyte an Kumuluszelle: z. B. GDF-9, BMP-15"
+    }
+   ],
+   "image": "images/rep-kumulus.jpg",
+   "source": "Folien Prof. Ebner, S. 22"
+  },
+  {
+   "id": "zyk-ivf-hcg",
+   "type": "single",
+   "question": "Wozu gibt man bei der hormonellen Stimulation hCG?",
+   "options": [
+    {
+     "text": "Es ersetzt den LH-Peak und löst die Endreifung aus",
+     "correct": true
+    },
+    {
+     "text": "Es stimuliert das Follikelwachstum",
+     "explain": "Das macht FSH/HMG."
+    },
+    {
+     "text": "Es unterdrückt die Hypophyse",
+     "explain": "Das machen GnRH-Analoga."
+    },
+    {
+     "text": "Es verhindert die Einnistung"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 23–24"
+  },
+  {
+   "id": "zyk-ivf-analoga",
+   "type": "single",
+   "question": "Wozu dienen GnRH-Agonisten und -Antagonisten im IVF-Protokoll?",
+   "options": [
+    {
+     "text": "Sie verhindern einen vorzeitigen LH-Anstieg und Eisprung",
+     "correct": true
+    },
+    {
+     "text": "Sie lösen sofort den Eisprung aller Follikel aus"
+    },
+    {
+     "text": "Sie bauen das Endometrium vor dem Transfer ab"
+    },
+    {
+     "text": "Sie ersetzen Progesteron"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 23–24"
+  },
+  {
+   "id": "zyk-ivf-vergleich",
+   "type": "matching",
+   "question": "Vergleiche die beiden Stimulationsprotokolle.",
+   "pairs": [
+    {
+     "left": "GnRH-Agonist (langes Protokoll)",
+     "right": "Beginn im Vorzyklus, um cT 23"
+    },
+    {
+     "left": "GnRH-Antagonist",
+     "right": "Zugabe erst um cT 8, bei Follikeln um 14 mm"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 23–24"
+  },
+  {
+   "id": "zyk-ivf-reihe",
+   "type": "order",
+   "question": "Ordne die Schritte des Antagonisten-Protokolls.",
+   "items": [
+    "FSH/HMG ab Zyklustag 3",
+    "GnRH-Antagonist ab etwa Tag 8",
+    "hCG an Tag 12 bei Follikeln um 19 mm",
+    "Follikelpunktion an Tag 14",
+    "Embryotransfer an Tag 16"
+   ],
+   "source": "Folien Prof. Ebner, S. 24"
+  },
+  {
+   "id": "zyk-ivf-groesse",
+   "type": "single",
+   "question": "Bei welcher Follikelgröße wird hCG gegeben?",
+   "options": [
+    {
+     "text": "Etwa 19 mm",
+     "correct": true
+    },
+    {
+     "text": "Etwa 5 mm"
+    },
+    {
+     "text": "Etwa 9 mm"
+    },
+    {
+     "text": "Etwa 35 mm"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 23–24"
+  },
+  {
+   "id": "zyk-ivf-punktion",
+   "type": "single",
+   "question": "Wie lange nach hCG erfolgt die Follikelpunktion laut Folie?",
+   "options": [
+    {
+     "text": "Etwa 2 Tage",
+     "correct": true
+    },
+    {
+     "text": "Etwa 6 Stunden"
+    },
+    {
+     "text": "Etwa 5 Tage"
+    },
+    {
+     "text": "Etwa 10 Tage"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 23–24"
+  },
+  {
+   "id": "zyk-ivf-abk",
+   "type": "matching",
+   "question": "Ordne die Abkürzungen zu.",
+   "pairs": [
+    {
+     "left": "cT",
+     "right": "Zyklustag"
+    },
+    {
+     "left": "FP",
+     "right": "Follikelpunktion"
+    },
+    {
+     "left": "ET",
+     "right": "Embryotransfer"
+    },
+    {
+     "left": "OP",
+     "right": "Eizellgewinnung (oocyte pick-up)"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 23–24, 38"
+  }
+ ]
+}

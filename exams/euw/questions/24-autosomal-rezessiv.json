@@ -1,0 +1,1163 @@
+{
+ "chapter": "Genetik VL 5 – Autosomal-rezessiver Erbgang",
+ "source": "Autosomal-rezessiver Erbgang (Tauer)",
+ "questions": [
+  {
+   "id": "ar-kreuz",
+   "type": "matching",
+   "question": "Aa × Aa bei rezessiver Krankheit: Ordne zu.",
+   "pairs": [
+    {
+     "left": "AA, 25 %",
+     "right": "Gesund, kein Träger"
+    },
+    {
+     "left": "Aa, 50 %",
+     "right": "Gesunde Überträger:innen"
+    },
+    {
+     "left": "aa, 25 %",
+     "right": "Krank"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 4"
+  },
+  {
+   "id": "ar-warum",
+   "type": "single",
+   "question": "Warum sind Überträger:innen (Aa) meist gesund?",
+   "options": [
+    {
+     "text": "50 % des Genprodukts reichen aus",
+     "correct": true
+    },
+    {
+     "text": "Das defekte Allel wird repariert"
+    },
+    {
+     "text": "Das gesunde Allel arbeitet doppelt so schnell"
+    },
+    {
+     "text": "Das defekte Allel wird nicht vererbt"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 4"
+  },
+  {
+   "id": "ar-typisch",
+   "type": "single",
+   "question": "Welche Proteine sind bei autosomal-rezessiven Krankheiten typisch betroffen?",
+   "options": [
+    {
+     "text": "Enzyme und Transporter",
+     "correct": true
+    },
+    {
+     "text": "Strukturproteine wie Kollagen",
+     "explain": "Eher dominant."
+    },
+    {
+     "text": "Wachstumsfaktor-Rezeptoren mit Funktionsgewinn"
+    },
+    {
+     "text": "Histone"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 4"
+  },
+  {
+   "id": "ar-23",
+   "type": "single",
+   "question": "Ein gesunder Mann hat einen Bruder mit Mukoviszidose, die Eltern sind gesund. Wie wahrscheinlich ist er Überträger?",
+   "options": [
+    {
+     "text": "2/3",
+     "correct": true
+    },
+    {
+     "text": "1/2"
+    },
+    {
+     "text": "1/4"
+    },
+    {
+     "text": "1/3"
+    }
+   ],
+   "explanation": "Er ist gesund, also fällt aa weg. Von drei Feldern (AA, Aa, aA) sind zwei Träger. Die Vorlesung nennt es den **Klassiker in jeder Prüfung**.",
+   "source": "Autosomal-rezessiver Erbgang, S. 5"
+  },
+  {
+   "id": "ar-23-kind",
+   "type": "single",
+   "question": "Derselbe Mann (Trägerrisiko 2/3) bekommt mit einer Frau aus der Allgemeinbevölkerung (Trägerfrequenz 1/25) ein Kind. Wie hoch ist das CF-Risiko?",
+   "options": [
+    {
+     "text": "1/150",
+     "correct": true
+    },
+    {
+     "text": "1/4"
+    },
+    {
+     "text": "1/25"
+    },
+    {
+     "text": "1/100"
+    }
+   ],
+   "explanation": "2/3 × 1/25 × 1/4 = 2/300 = **1/150**.",
+   "source": "Autosomal-rezessiver Erbgang, S. 5, 13"
+  },
+  {
+   "id": "ar-stammbaum",
+   "type": "multiple",
+   "question": "Welche Merkmale sind typisch im AR-Stammbaum?",
+   "options": [
+    {
+     "text": "Meist nur eine Generation betroffen",
+     "correct": true
+    },
+    {
+     "text": "Gesunde Eltern sind obligate Überträger",
+     "correct": true
+    },
+    {
+     "text": "Männer und Frauen gleich häufig",
+     "correct": true
+    },
+    {
+     "text": "Häufung bei Blutsverwandtschaft",
+     "correct": true
+    },
+    {
+     "text": "Betroffene in jeder Generation"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 6"
+  },
+  {
+   "id": "ar-konsang",
+   "type": "matching",
+   "question": "Konsanguinität: Ordne die Zahlen zu.",
+   "pairs": [
+    {
+     "left": "Gemeinsame Gene bei Cousin und Cousine 1. Grades",
+     "right": "1/8"
+    },
+    {
+     "left": "Basisrisiko jedes Paares",
+     "right": "3–4 %"
+    },
+    {
+     "left": "Zusatzrisiko bei Cousin-Cousine-Paaren",
+     "right": "2–3 %"
+    },
+    {
+     "left": "Anteil in Mitteleuropa",
+     "right": "< 1 %"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 7"
+  },
+  {
+   "id": "ar-konsang-warum",
+   "type": "single",
+   "question": "Warum erhöht Blutsverwandtschaft das Risiko rezessiver Krankheiten?",
+   "options": [
+    {
+     "text": "Beide können dasselbe seltene Allel von einem gemeinsamen Vorfahren geerbt haben",
+     "correct": true
+    },
+    {
+     "text": "Blutsverwandte haben in ihren Keimzellen deutlich mehr Neumutationen"
+    },
+    {
+     "text": "Dominante Allele werden rezessiv"
+    },
+    {
+     "text": "Die Meiose verläuft fehlerhaft"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 7"
+  },
+  {
+   "id": "ar-heterog",
+   "type": "matching",
+   "question": "Ordne die Begriffe der Heterogenität zu.",
+   "pairs": [
+    {
+     "left": "Allelische Heterogenität",
+     "right": "Viele Varianten im selben Gen"
+    },
+    {
+     "left": "Compound-heterozygot",
+     "right": "Zwei verschiedene pathogene Varianten auf beiden Allelen"
+    },
+    {
+     "left": "Lokusheterogenität",
+     "right": "Verschiedene Gene, gleiches Krankheitsbild"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 8"
+  },
+  {
+   "id": "ar-gehoerlos",
+   "type": "single",
+   "question": "Zwei gehörlose Eltern mit rezessiver Schwerhörigkeit haben nur hörende Kinder. Warum?",
+   "options": [
+    {
+     "text": "Verschiedene Gene sind betroffen (Lokusheterogenität)",
+     "correct": true
+    },
+    {
+     "text": "Die Kinder haben eine Neumutation"
+    },
+    {
+     "text": "Beide haben dieselbe homozygote Variante"
+    },
+    {
+     "text": "Schwerhörigkeit ist nicht erblich"
+    }
+   ],
+   "explanation": "Die Kinder sind für **beide** Gene nur heterozygot: AaBb.",
+   "source": "Autosomal-rezessiver Erbgang, S. 8"
+  },
+  {
+   "id": "ar-compound",
+   "type": "single",
+   "question": "Wie nennt man den Genotyp F508del/G551D?",
+   "options": [
+    {
+     "text": "Compound-heterozygot",
+     "correct": true
+    },
+    {
+     "text": "Homozygot"
+    },
+    {
+     "text": "Hemizygot"
+    },
+    {
+     "text": "Doppelt heterozygot in zwei Genen"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 8"
+  },
+  {
+   "id": "ar-ein-traeger",
+   "type": "multiple",
+   "question": "Ein Kind hat eine AR-Krankheit, aber nur ein Elternteil ist Träger. Was kommt in Frage?",
+   "options": [
+    {
+     "text": "De-novo-Variante auf dem zweiten Allel",
+     "correct": true
+    },
+    {
+     "text": "Uniparentale Isodisomie",
+     "correct": true
+    },
+    {
+     "text": "Große Deletion, die der einfache Test übersieht",
+     "correct": true
+    },
+    {
+     "text": "Nicht-Vaterschaft",
+     "correct": true
+    },
+    {
+     "text": "Reduzierte Penetranz beim Kind"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 9"
+  },
+  {
+   "id": "ar-isodis",
+   "type": "single",
+   "question": "Warum kann eine uniparentale Isodisomie eine rezessive Krankheit auslösen?",
+   "options": [
+    {
+     "text": "Beide Kopien stammen vom selben Chromosom des Träger-Elternteils",
+     "correct": true
+    },
+    {
+     "text": "Ein Chromosom fehlt ganz"
+    },
+    {
+     "text": "Das Gen liegt in drei Kopien vor und wird überaktiv"
+    },
+    {
+     "text": "Das Gen wird vom Y-Chromosom abgelesen"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 9"
+  },
+  {
+   "id": "hw-aussage",
+   "type": "single",
+   "question": "Was besagt das Hardy-Weinberg-Gleichgewicht?",
+   "options": [
+    {
+     "text": "Allel- und Genotyphäufigkeiten bleiben in einer idealen Bevölkerung gleich",
+     "correct": true
+    },
+    {
+     "text": "Dominante Allele werden in jeder Generation etwas häufiger"
+    },
+    {
+     "text": "Rezessive Allele verschwinden"
+    },
+    {
+     "text": "Alle Genotypen sind gleich häufig"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 11"
+  },
+  {
+   "id": "hw-vor",
+   "type": "multiple",
+   "question": "Welche Voraussetzungen gelten für das Hardy-Weinberg-Gleichgewicht?",
+   "options": [
+    {
+     "text": "Sehr große Bevölkerung",
+     "correct": true
+    },
+    {
+     "text": "Zufällige Partnerwahl",
+     "correct": true
+    },
+    {
+     "text": "Keine neuen Mutationen",
+     "correct": true
+    },
+    {
+     "text": "Keine Selektion",
+     "correct": true
+    },
+    {
+     "text": "Keine Zu- oder Abwanderung",
+     "correct": true
+    },
+    {
+     "text": "Kleine, isolierte Population"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 11"
+  },
+  {
+   "id": "hw-formel",
+   "type": "matching",
+   "question": "p² + 2pq + q² = 1: Ordne zu.",
+   "pairs": [
+    {
+     "left": "p²",
+     "right": "AA, gesund"
+    },
+    {
+     "left": "2pq",
+     "right": "Aa, Überträger:innen"
+    },
+    {
+     "left": "q²",
+     "right": "aa, erkrankt"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 12–13"
+  },
+  {
+   "id": "hw-2pq",
+   "type": "single",
+   "question": "Warum steht in der Formel 2pq und nicht pq?",
+   "options": [
+    {
+     "text": "Aa kann auf zwei Wegen entstehen",
+     "correct": true
+    },
+    {
+     "text": "Weil jeder Mensch zwei Zellen hat"
+    },
+    {
+     "text": "Weil p und q gleich groß sind"
+    },
+    {
+     "text": "Weil Träger doppelt erkranken"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 12"
+  },
+  {
+   "id": "hw-vorw",
+   "type": "single",
+   "question": "p = 0,6 und q = 0,4. Wie hoch ist der Anteil der Überträger:innen?",
+   "options": [
+    {
+     "text": "48 %",
+     "correct": true
+    },
+    {
+     "text": "24 %",
+     "explain": "Faktor 2 vergessen."
+    },
+    {
+     "text": "36 %",
+     "explain": "p²."
+    },
+    {
+     "text": "16 %",
+     "explain": "q²."
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 12"
+  },
+  {
+   "id": "hw-cf",
+   "type": "single",
+   "question": "Mukoviszidose tritt bei 1 : 2.500 auf. Wie hoch ist die Trägerfrequenz?",
+   "options": [
+    {
+     "text": "1 : 25",
+     "correct": true
+    },
+    {
+     "text": "1 : 50",
+     "explain": "Das ist q."
+    },
+    {
+     "text": "1 : 100"
+    },
+    {
+     "text": "1 : 1.250"
+    }
+   ],
+   "explanation": "q² = 1/2.500, q = 1/50, 2pq ≈ 2 × 1/50 = **1/25**.",
+   "source": "Autosomal-rezessiver Erbgang, S. 13"
+  },
+  {
+   "id": "hw-10000",
+   "type": "single",
+   "question": "Eine AR-Krankheit hat eine Häufigkeit von 1 : 10.000. Wie hoch ist die Trägerfrequenz?",
+   "options": [
+    {
+     "text": "1 : 50",
+     "correct": true
+    },
+    {
+     "text": "1 : 100",
+     "explain": "Das ist q."
+    },
+    {
+     "text": "1 : 200"
+    },
+    {
+     "text": "1 : 5.000"
+    }
+   ],
+   "explanation": "q = 1/100, 2q = **1/50**.",
+   "source": "Autosomal-rezessiver Erbgang, S. 13"
+  },
+  {
+   "id": "hw-umgekehrt",
+   "type": "single",
+   "question": "Die Trägerfrequenz beträgt 1 : 50. Wie häufig ist die AR-Krankheit etwa?",
+   "options": [
+    {
+     "text": "1 : 10.000",
+     "correct": true
+    },
+    {
+     "text": "1 : 2.500"
+    },
+    {
+     "text": "1 : 200"
+    },
+    {
+     "text": "1 : 100"
+    }
+   ],
+   "explanation": "2q = 1/50, q = 1/100, q² = 1/10.000. Oder: 1/50 × 1/50 × 1/4 = 1/10.000. Altfrage 2026.",
+   "source": "Autosomal-rezessiver Erbgang, S. 13"
+  },
+  {
+   "id": "hw-40000",
+   "type": "single",
+   "question": "Eine AR-Krankheit hat eine Häufigkeit von 1 : 40.000. Trägerfrequenz?",
+   "options": [
+    {
+     "text": "1 : 100",
+     "correct": true
+    },
+    {
+     "text": "1 : 200",
+     "explain": "Das ist q."
+    },
+    {
+     "text": "1 : 400"
+    },
+    {
+     "text": "1 : 20.000"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 13"
+  },
+  {
+   "id": "hw-rueck",
+   "type": "order",
+   "question": "Ordne die Schritte der Rückwärtsrechnung.",
+   "items": [
+    "Häufigkeit der Krankheit = q²",
+    "Wurzel ziehen ergibt q",
+    "p ist ungefähr 1",
+    "Trägerfrequenz 2pq ≈ 2q"
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 13"
+  },
+  {
+   "id": "cf-kanal",
+   "type": "single",
+   "question": "Welche Funktion hat CFTR?",
+   "options": [
+    {
+     "text": "Chloridkanal",
+     "correct": true
+    },
+    {
+     "text": "Natriumkanal",
+     "explain": "SCN1A."
+    },
+    {
+     "text": "LDL-Rezeptor"
+    },
+    {
+     "text": "Phenylalaninhydroxylase"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 15"
+  },
+  {
+   "id": "cf-organe",
+   "type": "multiple",
+   "question": "In welchen Organen bildet sich bei CF zäher Schleim?",
+   "options": [
+    {
+     "text": "Lunge",
+     "correct": true
+    },
+    {
+     "text": "Pankreas",
+     "correct": true
+    },
+    {
+     "text": "Darm",
+     "correct": true
+    },
+    {
+     "text": "Gallenwege",
+     "correct": true
+    },
+    {
+     "text": "Linse des Auges"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 15"
+  },
+  {
+   "id": "cf-zahlen",
+   "type": "matching",
+   "question": "Mukoviszidose in Zahlen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Häufigkeit in Mitteleuropa",
+     "right": "1 : 2.500–3.500"
+    },
+    {
+     "left": "Trägerfrequenz",
+     "right": "1 : 25"
+    },
+    {
+     "left": "Anteil F508del aller CF-Allele",
+     "right": "Ca. 70 %"
+    },
+    {
+     "left": "Homozygot F508del in Mitteleuropa",
+     "right": "Ca. 60 %"
+    },
+    {
+     "left": "Lebenserwartung heute",
+     "right": "> 50 Jahre"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 15–16"
+  },
+  {
+   "id": "cf-screen",
+   "type": "matching",
+   "question": "CF-Diagnostik: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Neugeborenen-Screening",
+     "right": "Immunreaktives Trypsinogen (IRT)"
+    },
+    {
+     "left": "Bestätigung",
+     "right": "Schweißtest, Chlorid ≥ 60 mmol/l"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 15 und Datenbanken S. 27"
+  },
+  {
+   "id": "cf-f508",
+   "type": "single",
+   "question": "Was für eine Mutation ist F508del?",
+   "options": [
+    {
+     "text": "In-frame-Deletion von drei Basen",
+     "correct": true
+    },
+    {
+     "text": "Frameshift durch eine einzelne Base"
+    },
+    {
+     "text": "Nonsense-Mutation"
+    },
+    {
+     "text": "Repeat-Expansion"
+    }
+   ],
+   "explanation": "Phenylalanin 508 fehlt. Das Protein **faltet falsch** und erreicht die Zellmembran kaum.",
+   "source": "Autosomal-rezessiver Erbgang, S. 16"
+  },
+  {
+   "id": "cf-modul",
+   "type": "matching",
+   "question": "Ordne den CFTR-Modulatoren ihre Wirkung zu.",
+   "pairs": [
+    {
+     "left": "Ivacaftor",
+     "right": "Öffnet den Kanal, z. B. bei G551D"
+    },
+    {
+     "left": "Elexacaftor und Tezacaftor",
+     "right": "Korrigieren die Faltung"
+    }
+   ],
+   "explanation": "Die Dreierkombination wirkt bei **F508del**: Korrektoren bringen den Kanal an die Membran, Ivacaftor öffnet ihn.",
+   "source": "Autosomal-rezessiver Erbgang, S. 16"
+  },
+  {
+   "id": "cf-kosten",
+   "type": "matching",
+   "question": "Ordne die Kosten zu, die die Vorlesung nennt.",
+   "pairs": [
+    {
+     "left": "Klassische Therapie",
+     "right": "Ca. 21.000 € pro Jahr"
+    },
+    {
+     "left": "Ivacaftor",
+     "right": "Ca. 330.000 € pro Jahr"
+    },
+    {
+     "left": "Lungentransplantation",
+     "right": "Ca. 150.000 €"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 16"
+  },
+  {
+   "id": "cf-klassisch",
+   "type": "multiple",
+   "question": "Was gehört zur klassischen CF-Therapie?",
+   "options": [
+    {
+     "text": "Inhalation von Schleimlösern",
+     "correct": true
+    },
+    {
+     "text": "Pankreasenzyme",
+     "correct": true
+    },
+    {
+     "text": "Fettlösliche Vitamine",
+     "correct": true
+    },
+    {
+     "text": "Antibiotika",
+     "correct": true
+    },
+    {
+     "text": "Phenylalaninarme Diät",
+     "explain": "PKU."
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 16"
+  },
+  {
+   "id": "pku-enzym",
+   "type": "single",
+   "question": "Welcher Schritt ist bei PKU gestört?",
+   "options": [
+    {
+     "text": "Phenylalanin zu Tyrosin",
+     "correct": true
+    },
+    {
+     "text": "Tyrosin zu Melanin",
+     "explain": "Okulokutaner Albinismus."
+    },
+    {
+     "text": "Phenylalanin zu Glycin"
+    },
+    {
+     "text": "Tryptophan zu Serotonin"
+    }
+   ],
+   "explanation": "Enzym: **PAH** mit dem Kofaktor **BH4**.",
+   "source": "Autosomal-rezessiver Erbgang, S. 17"
+  },
+  {
+   "id": "pku-hell",
+   "type": "single",
+   "question": "Warum haben unbehandelte PKU-Betroffene oft helle Haut und Haare?",
+   "options": [
+    {
+     "text": "Wenig Tyrosin, daher wenig Melanin",
+     "correct": true
+    },
+    {
+     "text": "Zu viel Melanin wird abgebaut"
+    },
+    {
+     "text": "Das Tyrosinase-Gen ist defekt"
+    },
+    {
+     "text": "Die Haut ist schlecht durchblutet"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 17"
+  },
+  {
+   "id": "pku-unbeh",
+   "type": "multiple",
+   "question": "Welche Folgen hat unbehandelte PKU?",
+   "options": [
+    {
+     "text": "Intelligenzminderung",
+     "correct": true
+    },
+    {
+     "text": "Mikrozephalie",
+     "correct": true
+    },
+    {
+     "text": "Epilepsie",
+     "correct": true
+    },
+    {
+     "text": "Ekzem",
+     "correct": true
+    },
+    {
+     "text": "„Mäuseartiger“ Geruch",
+     "correct": true
+    },
+    {
+     "text": "Aortenaneurysma"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 17"
+  },
+  {
+   "id": "pku-haeuf",
+   "type": "single",
+   "question": "Wie häufig ist PKU in Österreich?",
+   "options": [
+    {
+     "text": "Ca. 1 : 8.000",
+     "correct": true
+    },
+    {
+     "text": "Ca. 1 : 800"
+    },
+    {
+     "text": "Ca. 1 : 80.000"
+    },
+    {
+     "text": "Ca. 1 : 2.500",
+     "explain": "Mukoviszidose."
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 17"
+  },
+  {
+   "id": "pku-ther",
+   "type": "matching",
+   "question": "Ordne die PKU-Therapie zu.",
+   "pairs": [
+    {
+     "left": "Phe-arme Diät",
+     "right": "Lebenslang"
+    },
+    {
+     "left": "Sapropterin",
+     "right": "BH4-Ersatz"
+    },
+    {
+     "left": "Pegvaliase",
+     "right": "Enzymtherapie ab 16 Jahren"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 17"
+  },
+  {
+   "id": "pku-maternal",
+   "type": "single",
+   "question": "Was gilt für Frauen mit PKU, die schwanger werden wollen?",
+   "options": [
+    {
+     "text": "Strenge Diät schon vor der Konzeption",
+     "correct": true
+    },
+    {
+     "text": "Diät erst ab dem 3. Trimenon"
+    },
+    {
+     "text": "Keine Diät in der Schwangerschaft"
+    },
+    {
+     "text": "Eine Schwangerschaft ist unmöglich"
+    }
+   ],
+   "explanation": "**Maternale PKU:** Hohes Phenylalanin der Mutter schädigt das Kind, auch wenn dieses selbst gesund ist.",
+   "source": "Autosomal-rezessiver Erbgang, S. 17"
+  },
+  {
+   "id": "pku-screen",
+   "type": "single",
+   "question": "Wie wird PKU entdeckt?",
+   "options": [
+    {
+     "text": "Fersenblut auf der Trockenblutkarte im Neugeborenen-Screening",
+     "correct": true
+    },
+    {
+     "text": "Ultraschall in der 12. Woche"
+    },
+    {
+     "text": "Schweißtest an der Haut des Unterarms in der ersten Lebenswoche"
+    },
+    {
+     "text": "Karyogramm"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 17"
+  },
+  {
+   "id": "alb-typen",
+   "type": "matching",
+   "question": "Ordne die Formen des Albinismus zu.",
+   "pairs": [
+    {
+     "left": "Okulokutan (OCA)",
+     "right": "Haut, Haare und Augen, autosomal-rezessiv"
+    },
+    {
+     "left": "Okulär (OA1)",
+     "right": "Vor allem Augen, X-rezessiv"
+    },
+    {
+     "left": "Syndromal (HPS, CHS)",
+     "right": "Zusätzlich Blut, Lunge oder Immunsystem"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 18"
+  },
+  {
+   "id": "alb-tyr",
+   "type": "single",
+   "question": "Welches Gen ist bei okulokutanem Albinismus typisch betroffen?",
+   "options": [
+    {
+     "text": "TYR (Tyrosinase)",
+     "correct": true
+    },
+    {
+     "text": "PAH"
+    },
+    {
+     "text": "CFTR"
+    },
+    {
+     "text": "FBN1"
+    }
+   ],
+   "explanation": "8 Formen mit verschiedenen Genen (TYR, OCA2, TYRP1, SLC45A2 …) = **Lokusheterogenität**.",
+   "source": "Autosomal-rezessiver Erbgang, S. 18"
+  },
+  {
+   "id": "alb-augen",
+   "type": "multiple",
+   "question": "Welche Augenzeichen haben alle Albinismus-Typen?",
+   "options": [
+    {
+     "text": "Sehschwäche",
+     "correct": true
+    },
+    {
+     "text": "Nystagmus",
+     "correct": true
+    },
+    {
+     "text": "Fotophobie",
+     "correct": true
+    },
+    {
+     "text": "Linsenluxation"
+    },
+    {
+     "text": "Lisch-Knötchen"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 18"
+  },
+  {
+   "id": "alb-haeuf",
+   "type": "matching",
+   "question": "Wie häufig ist Albinismus?",
+   "pairs": [
+    {
+     "left": "Westliche Länder",
+     "right": "1 : 17.000–20.000"
+    },
+    {
+     "left": "Teile Afrikas",
+     "right": "1 : 5.000–15.000"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 18"
+  },
+  {
+   "id": "sma-gen",
+   "type": "single",
+   "question": "Welches Gen ist bei spinaler Muskelatrophie defekt?",
+   "options": [
+    {
+     "text": "SMN1 auf 5q13",
+     "correct": true
+    },
+    {
+     "text": "SMN2 auf 5q13",
+     "explain": "Das ist das Backup-Gen."
+    },
+    {
+     "text": "DMD auf Xp21"
+    },
+    {
+     "text": "HTT auf 4p16.3"
+    }
+   ],
+   "explanation": "Bei ca. **95 %** sind beide Kopien von SMN1 deletiert.",
+   "source": "Autosomal-rezessiver Erbgang, S. 19"
+  },
+  {
+   "id": "sma-kopien",
+   "type": "matching",
+   "question": "SMN2-Kopien bestimmen die Schwere: Ordne zu.",
+   "pairs": [
+    {
+     "left": "2 Kopien",
+     "right": "Meist Typ 1, Beginn vor 6 Monaten"
+    },
+    {
+     "left": "3 Kopien",
+     "right": "Meist Typ 2 oder 3"
+    },
+    {
+     "left": "≥ 4 Kopien",
+     "right": "Mild, Beginn im Jugend- oder Erwachsenenalter"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 19"
+  },
+  {
+   "id": "sma-exon7",
+   "type": "single",
+   "question": "Warum liefert SMN2 nur wenig funktionelles Protein?",
+   "options": [
+    {
+     "text": "Ein C→T in Exon 7 stört das Spleißen, Exon 7 fehlt meist",
+     "correct": true
+    },
+    {
+     "text": "SMN2 hat ein Stoppcodon am Anfang"
+    },
+    {
+     "text": "SMN2 ist methyliert und wird deshalb gar nicht abgelesen"
+    },
+    {
+     "text": "SMN2 liegt auf dem Y-Chromosom"
+    }
+   ],
+   "explanation": "Ca. **90 %** ohne Exon 7 (instabil), ca. **10 %** funktionell.",
+   "source": "Autosomal-rezessiver Erbgang, S. 20"
+  },
+  {
+   "id": "sma-ther",
+   "type": "matching",
+   "question": "Ordne die SMA-Therapien zu.",
+   "pairs": [
+    {
+     "left": "Nusinersen (2017)",
+     "right": "Antisense-Oligonukleotid, intrathekal"
+    },
+    {
+     "left": "Onasemnogen-Abeparvovec (2020)",
+     "right": "Gentherapie mit AAV9, einmalig"
+    },
+    {
+     "left": "Risdiplam (2021)",
+     "right": "Oraler Spleißmodifikator"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 19–20"
+  },
+  {
+   "id": "sma-ansatz",
+   "type": "matching",
+   "question": "Wo setzt welche Therapie an?",
+   "pairs": [
+    {
+     "left": "Nusinersen und Risdiplam",
+     "right": "Exon 7 bleibt im SMN2-Transkript"
+    },
+    {
+     "left": "Onasemnogen-Abeparvovec",
+     "right": "Bringt eine SMN1-Kopie"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 20"
+  },
+  {
+   "id": "sma-screen",
+   "type": "single",
+   "question": "Was erfasst das SMA-Neugeborenen-Screening in Österreich (seit 2021)?",
+   "options": [
+    {
+     "text": "Homozygote SMN1-Deletion per PCR",
+     "correct": true
+    },
+    {
+     "text": "Alle Punktmutationen in SMN1"
+    },
+    {
+     "text": "Die Zahl der Motoneurone"
+    },
+    {
+     "text": "Den CK-Wert"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 19"
+  },
+  {
+   "id": "sma-zahl",
+   "type": "matching",
+   "question": "SMA in Zahlen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Häufigkeit",
+     "right": "Ca. 1 : 10.000"
+    },
+    {
+     "left": "Trägerfrequenz",
+     "right": "Ca. 1 : 40–50"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 19"
+  },
+  {
+   "id": "sma-frueh",
+   "type": "single",
+   "question": "Warum ist die frühe Diagnose bei SMA so wichtig?",
+   "options": [
+    {
+     "text": "Vor Symptombeginn behandelte Kinder erreichen oft normale Meilensteine",
+     "correct": true
+    },
+    {
+     "text": "Später wirkt nur noch die Diät"
+    },
+    {
+     "text": "Die Krankheit ist ansteckend"
+    },
+    {
+     "text": "Nach Symptombeginn ist die Gentherapie grundsätzlich verboten"
+    }
+   ],
+   "explanation": "Untergegangene **Motoneurone** kommen nicht zurück.",
+   "source": "Autosomal-rezessiver Erbgang, S. 19–20"
+  },
+  {
+   "id": "pse-was",
+   "type": "single",
+   "question": "Was ist Pseudodominanz?",
+   "options": [
+    {
+     "text": "Eine AR-Krankheit tritt in aufeinanderfolgenden Generationen auf",
+     "correct": true
+    },
+    {
+     "text": "Eine AD-Krankheit überspringt eine Generation"
+    },
+    {
+     "text": "Homozygote sind schwerer krank"
+    },
+    {
+     "text": "Beide Allele sind sichtbar"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 21"
+  },
+  {
+   "id": "pse-risiko",
+   "type": "single",
+   "question": "Eine betroffene Person (aa) bekommt mit einem Überträger (Aa) ein Kind. Risiko?",
+   "options": [
+    {
+     "text": "50 %",
+     "correct": true
+    },
+    {
+     "text": "25 %"
+    },
+    {
+     "text": "100 %"
+    },
+    {
+     "text": "2/3"
+    }
+   ],
+   "source": "Autosomal-rezessiver Erbgang, S. 21"
+  },
+  {
+   "id": "pse-gruender",
+   "type": "single",
+   "question": "Was begünstigt Pseudodominanz?",
+   "options": [
+    {
+     "text": "Blutsverwandtschaft und Gründereffekt",
+     "correct": true
+    },
+    {
+     "text": "Hohes Alter des Vaters"
+    },
+    {
+     "text": "Mitochondriale Vererbung"
+    },
+    {
+     "text": "Große, gemischte Population"
+    }
+   ],
+   "explanation": "**Gründereffekt:** hohe Allelfrequenz, weil eine Population von wenigen Vorfahren abstammt.",
+   "source": "Autosomal-rezessiver Erbgang, S. 21–22"
+  }
+ ]
+}

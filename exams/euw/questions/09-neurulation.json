@@ -1,0 +1,1389 @@
+{
+ "chapter": "VL 9 – Neurulation",
+ "source": "Skript Embryologie, S. 99–114",
+ "questions": [
+  {
+   "id": "neu-prim-sek",
+   "type": "matching",
+   "question": "Ordne primäre und sekundäre Neurulation zu.",
+   "pairs": [
+    {
+     "left": "Primäre Neurulation",
+     "right": "Einstülpung und Verschluss, kraniales und mittleres Rückenmark"
+    },
+    {
+     "left": "Sekundäre Neurulation",
+     "right": "Zellstrang bildet einen Hohlraum, kaudales Rückenmark"
+    }
+   ],
+   "source": "Skript Embryologie, S. 100"
+  },
+  {
+   "id": "neu-prim-ende",
+   "type": "single",
+   "question": "Wann ist die primäre Neurulation beendet?",
+   "options": [
+    {
+     "text": "Mit dem Verschluss des Neuroporus posterior",
+     "correct": true
+    },
+    {
+     "text": "Mit dem Verschluss des Neuroporus anterior",
+     "explain": "Dieser schließt zuerst."
+    },
+    {
+     "text": "Mit der Bildung der Neuralplatte"
+    },
+    {
+     "text": "Mit der Rückbildung des Primitivstreifens"
+    }
+   ],
+   "explanation": "Um **Tag 28**. Danach beginnt am kaudalen Ende die **sekundäre** Neurulation. Kam als Altfrage 2026.",
+   "source": "Skript Embryologie, S. 107"
+  },
+  {
+   "id": "neu-platte-zeit",
+   "type": "single",
+   "question": "Wann bildet sich die Neuralplatte?",
+   "options": [
+    {
+     "text": "Tag 15–18",
+     "correct": true
+    },
+    {
+     "text": "Tag 6–8"
+    },
+    {
+     "text": "Tag 24–26"
+    },
+    {
+     "text": "Tag 35–40"
+    }
+   ],
+   "source": "Skript Embryologie, S. 101"
+  },
+  {
+   "id": "neu-platte-induktor",
+   "type": "single",
+   "question": "Welche Struktur induziert die Neuralplatte?",
+   "options": [
+    {
+     "text": "Chorda dorsalis",
+     "correct": true
+    },
+    {
+     "text": "Hypoblast"
+    },
+    {
+     "text": "Somiten"
+    },
+    {
+     "text": "Allantois"
+    }
+   ],
+   "explanation": "Die Chorda (bzw. Chordaplatte) sendet Signale an das darüberliegende Ektoderm. Dieses wird medial zu **Neuroektoderm**, lateral zu **Oberflächenektoderm**. Das Prinzip der Induktion entdeckten Spemann und Mangold.",
+   "source": "Skript Embryologie, S. 101, 106–107"
+  },
+  {
+   "id": "neu-ektoderm-teile",
+   "type": "matching",
+   "question": "Was wird aus welchem Teil des Ektoderms?",
+   "pairs": [
+    {
+     "left": "Medialer Teil über der Chordaplatte",
+     "right": "Neuralplatte"
+    },
+    {
+     "left": "Lateraler Teil",
+     "right": "Oberflächenektoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 101"
+  },
+  {
+   "id": "neu-chordaplatte",
+   "type": "single",
+   "question": "Was ist die Chordaplatte?",
+   "options": [
+    {
+     "text": "Nach kranial eingewanderte Zellen, die flach unter dem Ektoderm liegen",
+     "correct": true
+    },
+    {
+     "text": "Verdickung des Ektoderms am Rand der Neuralrinne"
+    },
+    {
+     "text": "Seitlicher Teil des Mesoderms"
+    },
+    {
+     "text": "Kontakt von Ektoderm und Endoderm am kaudalen Ende"
+    }
+   ],
+   "source": "Skript Embryologie, S. 101"
+  },
+  {
+   "id": "neu-platte-bild-1",
+   "type": "image",
+   "question": "Entwicklung der Neuralplatte in der Aufsicht: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.9,
+     "y": 15.1,
+     "answer": "Prächordalplatte"
+    },
+    {
+     "n": 2,
+     "x": 77.2,
+     "y": 28.0,
+     "answer": "Neuralfalte"
+    },
+    {
+     "n": 3,
+     "x": 45.7,
+     "y": 36.1,
+     "answer": "Neuralplatte"
+    },
+    {
+     "n": 4,
+     "x": 16.0,
+     "y": 47.5,
+     "answer": "Primitivknoten"
+    },
+    {
+     "n": 5,
+     "x": 80.6,
+     "y": 67.7,
+     "answer": "Chorda, von der Neuralrinne bedeckt"
+    },
+    {
+     "n": 6,
+     "x": 56.5,
+     "y": 72.5,
+     "answer": "Kloakenmembran"
+    }
+   ],
+   "distractors": [
+    "Rachenmembran",
+    "Kranial",
+    "Ektoderm"
+   ],
+   "image": "images/neu-platte.jpg",
+   "source": "Skript Embryologie, S. 101"
+  },
+  {
+   "id": "neu-platte-bild-2",
+   "type": "image",
+   "question": "Entwicklung der Neuralplatte in der Aufsicht: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 55.5,
+     "y": 19.1,
+     "answer": "Rachenmembran"
+    },
+    {
+     "n": 2,
+     "x": 5.9,
+     "y": 33.7,
+     "answer": "Kranial"
+    },
+    {
+     "n": 3,
+     "x": 14.0,
+     "y": 38.8,
+     "answer": "Ektoderm"
+    },
+    {
+     "n": 4,
+     "x": 42.4,
+     "y": 45.6,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 5,
+     "x": 13.4,
+     "y": 58.5,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 6,
+     "x": 5.9,
+     "y": 62.5,
+     "answer": "Kaudal"
+    }
+   ],
+   "distractors": [
+    "Neuralfalte",
+    "Neuralplatte",
+    "Primitivknoten"
+   ],
+   "image": "images/neu-platte.jpg",
+   "source": "Skript Embryologie, S. 101"
+  },
+  {
+   "id": "neu-praechordal",
+   "type": "single",
+   "question": "Was entsteht aus dem prächordalen Mesoderm laut Skript?",
+   "options": [
+    {
+     "text": "Zwischenhirn und Mesenchym der Augenanlagen",
+     "correct": true
+    },
+    {
+     "text": "Harnblase und Urachus im Haftstiel"
+    },
+    {
+     "text": "Nuclei pulposi"
+    },
+    {
+     "text": "Nebennierenmark"
+    }
+   ],
+   "explanation": "Es sind die ersten mesenchymähnlichen Zellen, die mit dem Chordafortsatz verbunden bleiben. Genau genommen **induziert** das prächordale Mesoderm das Vorderhirn (Dienzephalon) und liefert Mesenchym. Merke für die Prüfung die Formulierung des Skripts.",
+   "source": "Skript Embryologie, S. 102"
+  },
+  {
+   "id": "neu-membranen",
+   "type": "matching",
+   "question": "Ordne die beiden Kontaktstellen von Ektoderm und Endoderm zu.",
+   "pairs": [
+    {
+     "left": "Oropharyngealmembran",
+     "right": "Kranial, trennt Mund und Rachen"
+    },
+    {
+     "left": "Kloakenmembran",
+     "right": "Kaudal, verschließt den späteren Darmausgang"
+    }
+   ],
+   "explanation": "An beiden Stellen liegt **kein Mesoderm** zwischen Ektoderm und Endoderm. Deshalb können sie später einreißen.",
+   "source": "Skript Embryologie, S. 102"
+  },
+  {
+   "id": "neu-kranialmesoderm",
+   "type": "multiple",
+   "question": "Welche Anlagen entstehen im Mesoderm kranial der Oropharyngealmembran?",
+   "options": [
+    {
+     "text": "Herzanlage",
+     "correct": true
+    },
+    {
+     "text": "Leberanlage",
+     "correct": true
+    },
+    {
+     "text": "Septum transversum",
+     "correct": true
+    },
+    {
+     "text": "Harnblase",
+     "explain": "Kaudal, aus Allantois und Hinterdarm."
+    },
+    {
+     "text": "Chorda dorsalis"
+    }
+   ],
+   "source": "Skript Embryologie, S. 102"
+  },
+  {
+   "id": "all-definition",
+   "type": "single",
+   "question": "Was ist die Allantois?",
+   "options": [
+    {
+     "text": "Aussackung des Dottersackepithels in den Haftstiel",
+     "correct": true
+    },
+    {
+     "text": "Aussackung des Amnions in die Chorionhöhle"
+    },
+    {
+     "text": "Rest des Primitivstreifens"
+    },
+    {
+     "text": "Ausstülpung des Vorderdarms"
+    }
+   ],
+   "source": "Skript Embryologie, S. 104"
+  },
+  {
+   "id": "all-aufgabe",
+   "type": "single",
+   "question": "Welche Aufgabe hat die Allantois?",
+   "options": [
+    {
+     "text": "Sie stabilisiert den Haftstiel und bereitet die Gefäßverbindung zur Plazenta vor",
+     "correct": true
+    },
+    {
+     "text": "Sie bildet Fruchtwasser und speichert Harnstoff wie beim Vogel"
+    },
+    {
+     "text": "Sie induziert die Neuralplatte"
+    },
+    {
+     "text": "Sie speichert Dotter"
+    }
+   ],
+   "source": "Skript Embryologie, S. 104"
+  },
+  {
+   "id": "all-urachus",
+   "type": "single",
+   "question": "Was wird aus dem Allantoisgang?",
+   "options": [
+    {
+     "text": "Urachus in der Plica umbilicalis mediana",
+     "correct": true
+    },
+    {
+     "text": "Ductus arteriosus zwischen Aorta und Lunge"
+    },
+    {
+     "text": "Ductus omphaloentericus",
+     "explain": "Das ist der Dottersackgang."
+    },
+    {
+     "text": "Ureter"
+    }
+   ],
+   "explanation": "Der Urachus verbindet den Apex der **Harnblase** mit dem **Nabel**.",
+   "source": "Skript Embryologie, S. 104"
+  },
+  {
+   "id": "all-blase",
+   "type": "single",
+   "question": "Aus welchem Keimblatt entsteht die Harnblase am Übergang zum Hinterdarm?",
+   "options": [
+    {
+     "text": "Endoderm",
+     "correct": true
+    },
+    {
+     "text": "Ektoderm"
+    },
+    {
+     "text": "Paraxiales Mesoderm"
+    },
+    {
+     "text": "Neuroektoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 104"
+  },
+  {
+   "id": "cho-tag18",
+   "type": "single",
+   "question": "Was geschieht an Tag 18 mit der Chordaplatte?",
+   "options": [
+    {
+     "text": "Sie wölbt sich nach ventral vor und die Chorda dorsalis entsteht",
+     "correct": true
+    },
+    {
+     "text": "Sie bildet sich vollständig zurück"
+    },
+    {
+     "text": "Sie wandelt sich in die ersten Somitenpaare um"
+    },
+    {
+     "text": "Sie schließt sich dorsal zum Neuralrohr"
+    }
+   ],
+   "source": "Skript Embryologie, S. 105"
+  },
+  {
+   "id": "cho-reste",
+   "type": "single",
+   "question": "Wo findet man beim Erwachsenen Reste der Chorda dorsalis?",
+   "options": [
+    {
+     "text": "Im Nucleus pulposus der Bandscheiben",
+     "correct": true
+    },
+    {
+     "text": "Im Rückenmark"
+    },
+    {
+     "text": "Im Anulus fibrosus",
+     "explain": "Er entsteht aus dem Sklerotom."
+    },
+    {
+     "text": "Im Steißbein als Endknospe"
+    }
+   ],
+   "source": "Skript Embryologie, S. 106"
+  },
+  {
+   "id": "cho-laengs-bild-1",
+   "type": "image",
+   "question": "Längsschnitt durch den Embryo in der 3. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.4,
+     "y": 4.9,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 2,
+     "x": 67.5,
+     "y": 5.7,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 3,
+     "x": 80.8,
+     "y": 14.7,
+     "answer": "Mesoderm"
+    },
+    {
+     "n": 4,
+     "x": 35.4,
+     "y": 58.1,
+     "answer": "Primitivgrube"
+    },
+    {
+     "n": 5,
+     "x": 77.4,
+     "y": 80.7,
+     "answer": "Allantois"
+    },
+    {
+     "n": 6,
+     "x": 66.0,
+     "y": 93.6,
+     "answer": "Hypoblast"
+    }
+   ],
+   "distractors": [
+    "Neuralplatte",
+    "Endoderm"
+   ],
+   "image": "images/cho-laengs.jpg",
+   "source": "Skript Embryologie, S. 102–103"
+  },
+  {
+   "id": "cho-laengs-bild-2",
+   "type": "image",
+   "question": "Längsschnitt durch den Embryo in der 3. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.1,
+     "y": 5.7,
+     "answer": "Primitivgrube"
+    },
+    {
+     "n": 2,
+     "x": 29.1,
+     "y": 8.6,
+     "answer": "Neuralplatte"
+    },
+    {
+     "n": 3,
+     "x": 77.3,
+     "y": 27.7,
+     "answer": "Allantois"
+    },
+    {
+     "n": 4,
+     "x": 54.8,
+     "y": 59.8,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 5,
+     "x": 36.1,
+     "y": 90.2,
+     "answer": "Endoderm"
+    },
+    {
+     "n": 6,
+     "x": 20.0,
+     "y": 93.5,
+     "answer": "Chordafortsatz"
+    }
+   ],
+   "distractors": [
+    "Hypoblast",
+    "Mesoderm"
+   ],
+   "image": "images/cho-laengs.jpg",
+   "source": "Skript Embryologie, S. 102–103"
+  },
+  {
+   "id": "cho-quer-bild-1",
+   "type": "image",
+   "question": "Querschnitt durch die dreiblättrige Keimscheibe: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.9,
+     "y": 7.6,
+     "answer": "Mesoderm"
+    },
+    {
+     "n": 2,
+     "x": 23.5,
+     "y": 41.2,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 3,
+     "x": 66.4,
+     "y": 58.1,
+     "answer": "Amnion"
+    }
+   ],
+   "distractors": [
+    "Neuralplatte",
+    "Primitivrinne",
+    "Dottersack"
+   ],
+   "image": "images/cho-quer.jpg",
+   "source": "Skript Embryologie, S. 103"
+  },
+  {
+   "id": "cho-quer-bild-2",
+   "type": "image",
+   "question": "Querschnitt durch die dreiblättrige Keimscheibe: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 65.5,
+     "y": 7.8,
+     "answer": "Neuralplatte"
+    },
+    {
+     "n": 2,
+     "x": 37.5,
+     "y": 58.0,
+     "answer": "Primitivrinne"
+    },
+    {
+     "n": 3,
+     "x": 61.5,
+     "y": 93.3,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 4,
+     "x": 26.9,
+     "y": 93.5,
+     "answer": "Mesoderm"
+    }
+   ],
+   "distractors": [
+    "Amnion",
+    "Chordafortsatz"
+   ],
+   "image": "images/cho-quer.jpg",
+   "source": "Skript Embryologie, S. 103"
+  },
+  {
+   "id": "cho-t18a-bild-1",
+   "type": "image",
+   "question": "Bildung der Chorda dorsalis an Tag 18 (A): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.4,
+     "y": 12.0,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 2,
+     "x": 88.9,
+     "y": 27.2,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 3,
+     "x": 48.1,
+     "y": 28.0,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 4,
+     "x": 90.9,
+     "y": 51.9,
+     "answer": "Allantois"
+    },
+    {
+     "n": 5,
+     "x": 29.8,
+     "y": 74.8,
+     "answer": "Primitivstreifen"
+    }
+   ],
+   "distractors": [
+    "Schnittrand des Amnions",
+    "Primitivgrube",
+    "Dottersack"
+   ],
+   "image": "images/cho-t18-a.jpg",
+   "source": "Skript Embryologie, S. 105"
+  },
+  {
+   "id": "cho-t18a-bild-2",
+   "type": "image",
+   "question": "Bildung der Chorda dorsalis an Tag 18 (A): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.0,
+     "y": 15.6,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 2,
+     "x": 81.7,
+     "y": 59.4,
+     "answer": "Primitivgrube"
+    },
+    {
+     "n": 3,
+     "x": 37.8,
+     "y": 64.5,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 4,
+     "x": 92.1,
+     "y": 64.7,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Chordafortsatz",
+    "Allantois",
+    "Primitivstreifen"
+   ],
+   "image": "images/cho-t18-a.jpg",
+   "source": "Skript Embryologie, S. 105"
+  },
+  {
+   "id": "cho-t18a-bild-3",
+   "type": "image",
+   "question": "Bildung der Chorda dorsalis an Tag 18 (A): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.9,
+     "y": 83.3,
+     "answer": "Primitivgrube"
+    }
+   ],
+   "distractors": [
+    "Haftstiel",
+    "Chordafortsatz",
+    "Allantois"
+   ],
+   "image": "images/cho-t18-a.jpg",
+   "source": "Skript Embryologie, S. 105"
+  },
+  {
+   "id": "cho-t18b-bild-1",
+   "type": "image",
+   "question": "Bildung der Chorda dorsalis an Tag 18 (B): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 14.4,
+     "y": 12.2,
+     "answer": "Neuralplatte"
+    },
+    {
+     "n": 2,
+     "x": 80.9,
+     "y": 20.7,
+     "answer": "Mesoderm"
+    },
+    {
+     "n": 3,
+     "x": 36.0,
+     "y": 23.5,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 4,
+     "x": 89.3,
+     "y": 60.5,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 5,
+     "x": 13.9,
+     "y": 76.8,
+     "answer": "Rachenmembran"
+    },
+    {
+     "n": 6,
+     "x": 81.7,
+     "y": 79.4,
+     "answer": "Chordaplatte (ins Endoderm eingefügt)"
+    }
+   ],
+   "distractors": [
+    "Neuralrinne",
+    "Ektoderm",
+    "Prächordalplatte"
+   ],
+   "image": "images/cho-t18-b.jpg",
+   "source": "Skript Embryologie, S. 105"
+  },
+  {
+   "id": "cho-t18b-bild-2",
+   "type": "image",
+   "question": "Bildung der Chorda dorsalis an Tag 18 (B): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.0,
+     "y": 16.9,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 2,
+     "x": 57.7,
+     "y": 21.3,
+     "answer": "Ektoderm"
+    },
+    {
+     "n": 3,
+     "x": 11.0,
+     "y": 26.5,
+     "answer": "Prächordalplatte"
+    },
+    {
+     "n": 4,
+     "x": 38.6,
+     "y": 60.7,
+     "answer": "Kloakenmembran"
+    },
+    {
+     "n": 5,
+     "x": 30.6,
+     "y": 77.4,
+     "answer": "Endoderm"
+    }
+   ],
+   "distractors": [
+    "Mesoderm",
+    "Primitivstreifen",
+    "Dottersack"
+   ],
+   "image": "images/cho-t18-b.jpg",
+   "source": "Skript Embryologie, S. 105"
+  },
+  {
+   "id": "cho-rinne-bild-1",
+   "type": "image",
+   "question": "Neuralrinne über der Chorda dorsalis: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.6,
+     "y": 8.1,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 2,
+     "x": 12.4,
+     "y": 28.5,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 3,
+     "x": 39.0,
+     "y": 44.9,
+     "answer": "Kloakenmembran"
+    },
+    {
+     "n": 4,
+     "x": 78.0,
+     "y": 56.2,
+     "answer": "Neuralfalte"
+    },
+    {
+     "n": 5,
+     "x": 87.6,
+     "y": 63.9,
+     "answer": "Paraxiales Mesoderm"
+    },
+    {
+     "n": 6,
+     "x": 89.3,
+     "y": 86.2,
+     "answer": "Endoderm"
+    }
+   ],
+   "distractors": [
+    "Chordaplatte",
+    "Prächordalplatte",
+    "Intermediäres Mesoderm"
+   ],
+   "image": "images/cho-neuralrinne.jpg",
+   "source": "Skript Embryologie, S. 106"
+  },
+  {
+   "id": "cho-rinne-bild-2",
+   "type": "image",
+   "question": "Neuralrinne über der Chorda dorsalis: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.9,
+     "y": 16.7,
+     "answer": "Chordaplatte"
+    },
+    {
+     "n": 2,
+     "x": 10.8,
+     "y": 39.6,
+     "answer": "Prächordalplatte"
+    },
+    {
+     "n": 3,
+     "x": 68.0,
+     "y": 56.2,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 4,
+     "x": 53.1,
+     "y": 63.5,
+     "answer": "Intermediäres Mesoderm"
+    },
+    {
+     "n": 5,
+     "x": 48.5,
+     "y": 80.2,
+     "answer": "Seitenplattenmesoderm"
+    },
+    {
+     "n": 6,
+     "x": 85.6,
+     "y": 92.2,
+     "answer": "Chorda dorsalis"
+    }
+   ],
+   "distractors": [
+    "Neuralfalte",
+    "Paraxiales Mesoderm",
+    "Endoderm"
+   ],
+   "image": "images/cho-neuralrinne.jpg",
+   "source": "Skript Embryologie, S. 106"
+  },
+  {
+   "id": "neu-reihe",
+   "type": "order",
+   "question": "Ordne die Schritte der primären Neurulation.",
+   "items": [
+    "Chordaplatte legt sich unter das Ektoderm",
+    "Neuralplatte",
+    "Neuralrinne mit Neuralfalten",
+    "Neuralfalten verschmelzen auf Höhe der Somiten",
+    "Neuroporus anterior schließt sich",
+    "Neuroporus posterior schließt sich"
+   ],
+   "source": "Skript Embryologie, S. 101–107, 137–140"
+  },
+  {
+   "id": "neu-verschluss-start",
+   "type": "single",
+   "question": "Wo verschmelzen die Neuralfalten zuerst?",
+   "options": [
+    {
+     "text": "Auf Höhe der Somiten",
+     "correct": true
+    },
+    {
+     "text": "Am kranialen Ende"
+    },
+    {
+     "text": "Am kaudalen Ende"
+    },
+    {
+     "text": "Überall gleichzeitig"
+    }
+   ],
+   "explanation": "Von dort läuft der Verschluss in beide Richtungen. Die beiden offenen Enden heißen **Neuroporus anterior** (rostralis) und **posterior** (caudalis) und stehen mit der Amnionhöhle in Verbindung.",
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "neu-poren",
+   "type": "matching",
+   "question": "Ordne den Neuroporen Verschlusszeit und Folge eines Defekts zu.",
+   "pairs": [
+    {
+     "left": "Neuroporus anterior",
+     "right": "Tag 24–26, Defekt: Anenzephalie"
+    },
+    {
+     "left": "Neuroporus posterior",
+     "right": "Tag 28, Defekt: Spina bifida"
+    }
+   ],
+   "explanation": "Das Skript nennt für den vorderen Neuroporus Tag 24 (Zeittafel S. 19) und Tag 26 (Text S. 139). Merkhilfe: **vorne vor hinten**.",
+   "source": "Skript Embryologie, S. 19, 108–109, 139–140"
+  },
+  {
+   "id": "neu-rohr-ende",
+   "type": "single",
+   "question": "Bis wohin reicht das Rohr der primären Neurulation nach kaudal?",
+   "options": [
+    {
+     "text": "Bis auf Höhe der späteren Lendenwirbelsäule",
+     "correct": true
+    },
+    {
+     "text": "Bis auf Höhe der Halswirbelsäule"
+    },
+    {
+     "text": "Bis auf Höhe des 5. Brustwirbels"
+    },
+    {
+     "text": "Bis zur Steißbeinspitze",
+     "explain": "Der Rest entsteht durch sekundäre Neurulation."
+    }
+   ],
+   "source": "Skript Embryologie, S. 107"
+  },
+  {
+   "id": "neu-rohr-bild-1",
+   "type": "image",
+   "question": "Bildung des Neuralrohrs: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.7,
+     "y": 5.7,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 2,
+     "x": 85.8,
+     "y": 21.3,
+     "answer": "Neuralleiste"
+    },
+    {
+     "n": 3,
+     "x": 74.4,
+     "y": 35.3,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 4,
+     "x": 36.6,
+     "y": 91.0,
+     "answer": "Zentralkanal"
+    }
+   ],
+   "distractors": [
+    "Neuralfalte",
+    "Somit",
+    "Primitivknoten"
+   ],
+   "image": "images/neu-rohr.jpg",
+   "source": "Skript Embryologie, S. 107"
+  },
+  {
+   "id": "neu-rohr-bild-2",
+   "type": "image",
+   "question": "Bildung des Neuralrohrs: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.2,
+     "y": 10.1,
+     "answer": "Neuralfalte"
+    },
+    {
+     "n": 2,
+     "x": 8.8,
+     "y": 24.9,
+     "answer": "Somit"
+    },
+    {
+     "n": 3,
+     "x": 84.0,
+     "y": 35.3,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 4,
+     "x": 69.1,
+     "y": 56.9,
+     "answer": "Neuralleiste"
+    },
+    {
+     "n": 5,
+     "x": 37.9,
+     "y": 58.9,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 6,
+     "x": 17.8,
+     "y": 90.7,
+     "answer": "Neuralrohr"
+    }
+   ],
+   "distractors": [
+    "Primitivknoten",
+    "Primitivstreifen",
+    "Annäherung der Neuralfalten"
+   ],
+   "image": "images/neu-rohr.jpg",
+   "source": "Skript Embryologie, S. 107"
+  },
+  {
+   "id": "neu-rohr-bild-3",
+   "type": "image",
+   "question": "Bildung des Neuralrohrs: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.7,
+     "y": 14.9,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 2,
+     "x": 14.7,
+     "y": 30.8,
+     "answer": "Primitivknoten"
+    },
+    {
+     "n": 3,
+     "x": 27.6,
+     "y": 45.5,
+     "answer": "Annäherung der Neuralfalten"
+    },
+    {
+     "n": 4,
+     "x": 39.1,
+     "y": 85.4,
+     "answer": "Neuralleiste"
+    },
+    {
+     "n": 5,
+     "x": 68.3,
+     "y": 90.8,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 6,
+     "x": 83.2,
+     "y": 95.3,
+     "answer": "Chorda dorsalis"
+    }
+   ],
+   "distractors": [
+    "Somit",
+    "Primitivstreifen",
+    "Chordafortsatz"
+   ],
+   "image": "images/neu-rohr.jpg",
+   "source": "Skript Embryologie, S. 107"
+  },
+  {
+   "id": "neu-rohr-bild-4",
+   "type": "image",
+   "question": "Bildung des Neuralrohrs: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.8,
+     "y": 21.3,
+     "answer": "Neuralfalte"
+    },
+    {
+     "n": 2,
+     "x": 14.9,
+     "y": 35.3,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 3,
+     "x": 89.2,
+     "y": 45.9,
+     "answer": "Oberflächenektoderm"
+    },
+    {
+     "n": 4,
+     "x": 88.1,
+     "y": 60.0,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 5,
+     "x": 87.9,
+     "y": 71.7,
+     "answer": "Zukünftige Epidermis"
+    },
+    {
+     "n": 6,
+     "x": 90.1,
+     "y": 90.9,
+     "answer": "Zukünftiges Spinalganglion"
+    }
+   ],
+   "distractors": [
+    "Primitivknoten",
+    "Chordafortsatz",
+    "Annäherung der Neuralfalten"
+   ],
+   "image": "images/neu-rohr.jpg",
+   "source": "Skript Embryologie, S. 107"
+  },
+  {
+   "id": "neu-spina-bild",
+   "type": "image",
+   "question": "Formen der Spina bifida: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 4.9,
+     "y": 85.3,
+     "answer": "Spina bifida occulta"
+    },
+    {
+     "n": 2,
+     "x": 34.6,
+     "y": 85.3,
+     "answer": "Meningozele"
+    },
+    {
+     "n": 3,
+     "x": 69.8,
+     "y": 85.3,
+     "answer": "Meningomyelozele"
+    }
+   ],
+   "image": "images/neu-spinabifida.jpg",
+   "explanation": "**Spina bifida occulta:** nur der Wirbelbogen ist offen, Haut darüber geschlossen.\n**Meningozele:** Hirnhäute wölben sich vor.\n**Meningomyelozele:** zusätzlich Rückenmark im Sack.\n**Myeloschisis (Rachischisis):** Rückenmark liegt offen.",
+   "source": "Skript Embryologie, S. 108"
+  },
+  {
+   "id": "neu-spina-formen",
+   "type": "matching",
+   "question": "Ordne den Formen der Spina bifida ihren Befund zu.",
+   "pairs": [
+    {
+     "left": "Occulta",
+     "right": "Wirbelbogen offen, Haut geschlossen"
+    },
+    {
+     "left": "Meningozele",
+     "right": "Sack mit Hirnhäuten und Liquor"
+    },
+    {
+     "left": "Meningomyelozele",
+     "right": "Sack mit Hirnhäuten und Rückenmark"
+    },
+    {
+     "left": "Myeloschisis",
+     "right": "Rückenmark liegt offen an der Oberfläche"
+    }
+   ],
+   "source": "Skript Embryologie, S. 108"
+  },
+  {
+   "id": "neu-anenz-foto",
+   "type": "single",
+   "question": "Welcher Verschluss ist bei dieser Fehlbildung ausgeblieben?",
+   "options": [
+    {
+     "text": "Neuroporus anterior",
+     "correct": true
+    },
+    {
+     "text": "Neuroporus posterior"
+    },
+    {
+     "text": "Oropharyngealmembran"
+    },
+    {
+     "text": "Kloakenmembran"
+    }
+   ],
+   "image": "images/neu-anenzephalie.jpg",
+   "explanation": "**Anenzephalie:** Das vordere Ende des Neuralrohrs blieb offen. Schädeldach und Großhirn fehlen, das freiliegende Gewebe degeneriert. Nicht mit dem Leben vereinbar.",
+   "source": "Skript Embryologie, S. 109"
+  },
+  {
+   "id": "neu-folsaeure",
+   "type": "single",
+   "question": "Warum wird Folsäure bereits vor einer Schwangerschaft empfohlen?",
+   "options": [
+    {
+     "text": "Weil sich das Neuralrohr schon bis Tag 28 schließt",
+     "correct": true
+    },
+    {
+     "text": "Weil sie die Implantation auslöst"
+    },
+    {
+     "text": "Weil sie nur im 3. Trimenon wirkt"
+    },
+    {
+     "text": "Weil sie nur bei Beginn vor der Ovulation resorbiert wird"
+    }
+   ],
+   "explanation": "Zu diesem Zeitpunkt wissen viele Frauen noch nichts von der Schwangerschaft. Allgemeinwissen, ergänzt zur Folie über Neuralrohrdefekte.",
+   "source": "Skript Embryologie, S. 107–109 (ergänzt)"
+  },
+  {
+   "id": "neu-sek-beginn",
+   "type": "single",
+   "question": "Wann beginnt die sekundäre Neurulation?",
+   "options": [
+    {
+     "text": "Nach Verschluss des Neuroporus posterior",
+     "correct": true
+    },
+    {
+     "text": "Vor Bildung der Neuralplatte"
+    },
+    {
+     "text": "Gleichzeitig mit der Gastrulation"
+    },
+    {
+     "text": "Nach der 8. Woche"
+    }
+   ],
+   "source": "Skript Embryologie, S. 112"
+  },
+  {
+   "id": "neu-endknospe",
+   "type": "multiple",
+   "question": "Woraus bildet sich die Endknospe?",
+   "options": [
+    {
+     "text": "Kaudaler Abschnitt des Neuralrohrs",
+     "correct": true
+    },
+    {
+     "text": "Chorda dorsalis",
+     "correct": true
+    },
+    {
+     "text": "Reste des Primitivknotens",
+     "correct": true
+    },
+    {
+     "text": "Reste des Primitivstreifens",
+     "correct": true
+    },
+    {
+     "text": "Allantois"
+    }
+   ],
+   "source": "Skript Embryologie, S. 112"
+  },
+  {
+   "id": "neu-sek-mech",
+   "type": "single",
+   "question": "Wie entsteht das Neuralrohr bei der sekundären Neurulation?",
+   "options": [
+    {
+     "text": "Aus einem soliden Zellstrang, der sich aushöhlt",
+     "correct": true
+    },
+    {
+     "text": "Durch Auffaltung zweier Neuralfalten",
+     "explain": "Das ist die primäre Neurulation."
+    },
+    {
+     "text": "Durch Verschmelzung von Somiten"
+    },
+    {
+     "text": "Durch Einstülpung der Allantois"
+    }
+   ],
+   "source": "Skript Embryologie, S. 100, 112"
+  },
+  {
+   "id": "neu-endknospe-bild-1",
+   "type": "image",
+   "question": "Endknospe und sekundäre Neurulation: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 49.3,
+     "y": 10.8,
+     "answer": "1., 2. und 3. Schlundbogen"
+    },
+    {
+     "n": 2,
+     "x": 18.1,
+     "y": 27.1,
+     "answer": "Vorderhirn"
+    },
+    {
+     "n": 3,
+     "x": 21.2,
+     "y": 47.4,
+     "answer": "Stomatodeum"
+    },
+    {
+     "n": 4,
+     "x": 77.4,
+     "y": 74.7,
+     "answer": "Somiten"
+    }
+   ],
+   "distractors": [
+    "Ohrgrübchen (Innenohranlage)",
+    "Linsenplakode",
+    "Ausbuchtung der Herzanlage"
+   ],
+   "image": "images/neu-endknospe.jpg",
+   "source": "Skript Embryologie, S. 112–113"
+  },
+  {
+   "id": "neu-endknospe-bild-2",
+   "type": "image",
+   "question": "Endknospe und sekundäre Neurulation: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.9,
+     "y": 20.7,
+     "answer": "Ohrgrübchen (Innenohranlage)"
+    },
+    {
+     "n": 2,
+     "x": 22.1,
+     "y": 35.7,
+     "answer": "Linsenplakode"
+    },
+    {
+     "n": 3,
+     "x": 24.9,
+     "y": 61.5,
+     "answer": "Ausbuchtung der Herzanlage"
+    },
+    {
+     "n": 4,
+     "x": 43.7,
+     "y": 89.1,
+     "answer": "Endknospe"
+    }
+   ],
+   "distractors": [
+    "Vorderhirn",
+    "Stomatodeum",
+    "Somiten"
+   ],
+   "image": "images/neu-endknospe.jpg",
+   "source": "Skript Embryologie, S. 112–113"
+  }
+ ]
+}

@@ -1,0 +1,1980 @@
+{
+ "chapter": "Genetik VL 7 – Nicht-Mendelsche Genetik",
+ "source": "Nicht-Mendelsche Genetik (Tauer)",
+ "questions": [
+  {
+   "id": "nm-annahmen",
+   "type": "matching",
+   "question": "Mendels Annahme und die Ausnahme: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Alle Zellen haben dieselbe Information",
+     "right": "Mosaik"
+    },
+    {
+     "left": "Beide Elternallele sind gleichwertig",
+     "right": "Imprinting"
+    },
+    {
+     "left": "Allele bleiben stabil",
+     "right": "Repeat-Expansion"
+    },
+    {
+     "left": "Vererbung nur über den Kern",
+     "right": "Mitochondriale Vererbung"
+    },
+    {
+     "left": "Ein Gen bestimmt ein Merkmal",
+     "right": "Polygen und multifaktoriell"
+    },
+    {
+     "left": "Nur die Sequenz zählt",
+     "right": "Epigenetik"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 3"
+  },
+  {
+   "id": "nm-mosaik-bild",
+   "type": "image",
+   "question": "Welche Zellen tragen die Mutation? Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.7,
+     "y": 82.5,
+     "answer": "Keimbahnmutation"
+    },
+    {
+     "n": 2,
+     "x": 46.2,
+     "y": 82.5,
+     "answer": "Somatisches Mosaik"
+    },
+    {
+     "n": 3,
+     "x": 80.4,
+     "y": 82.5,
+     "answer": "Keimzellmosaik"
+    }
+   ],
+   "image": "images/gen-mosaik.jpg",
+   "source": "Nicht-Mendelsche Genetik, S. 5"
+  },
+  {
+   "id": "nm-mosaik",
+   "type": "matching",
+   "question": "Ordne die Mutationsformen zu.",
+   "pairs": [
+    {
+     "left": "Keimbahnmutation",
+     "right": "In allen Zellen des Kindes"
+    },
+    {
+     "left": "Somatisches Mosaik",
+     "right": "Nach der Befruchtung, nur ein Teil der Zellen"
+    },
+    {
+     "left": "Keimzellmosaik",
+     "right": "Nur in einem Teil der Keimzellen, Eltern gesund"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 5"
+  },
+  {
+   "id": "nm-nie0",
+   "type": "single",
+   "question": "Welche Aussage ist nach einer De-novo-Variante beim ersten Kind richtig?",
+   "options": [
+    {
+     "text": "Das Wiederholungsrisiko ist klein, aber nie 0 %",
+     "correct": true
+    },
+    {
+     "text": "Das Risiko ist genau 0 %, weil die Eltern gesund sind"
+    },
+    {
+     "text": "Das Risiko ist 25 %"
+    },
+    {
+     "text": "Das Risiko ist 50 %"
+    }
+   ],
+   "explanation": "Ein **Keimzellmosaik** lässt sich im Blut der Eltern oft nicht nachweisen.",
+   "source": "Nicht-Mendelsche Genetik, S. 5"
+  },
+  {
+   "id": "imp-def",
+   "type": "single",
+   "question": "Was ist genomisches Imprinting?",
+   "options": [
+    {
+     "text": "Die Aktivität eines Gens hängt davon ab, ob es von Mutter oder Vater stammt",
+     "correct": true
+    },
+    {
+     "text": "Ein Gen mutiert bei jeder Weitergabe"
+    },
+    {
+     "text": "Ein X-Chromosom wird in jeder Zelle zufällig und dauerhaft stillgelegt",
+     "explain": "X-Inaktivierung."
+    },
+    {
+     "text": "Zwei Gene werden gemeinsam vererbt"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 7"
+  },
+  {
+   "id": "imp-zahl",
+   "type": "single",
+   "question": "Wie viele Gene sind beim Menschen etwa geprägt?",
+   "options": [
+    {
+     "text": "Ca. 100–200",
+     "correct": true
+    },
+    {
+     "text": "Ca. 10"
+    },
+    {
+     "text": "Ca. 2.000"
+    },
+    {
+     "text": "Ca. 20.000"
+    }
+   ],
+   "explanation": "Meist in **Clustern**, gesteuert von **Imprintingzentren** (1–5 kb).",
+   "source": "Nicht-Mendelsche Genetik, S. 7"
+  },
+  {
+   "id": "imp-tim",
+   "type": "single",
+   "question": "Tim hat Bb. Das dominante B stammt von der Mutter und ist geprägt (stumm). Welchen Phänotyp zeigt er?",
+   "options": [
+    {
+     "text": "b, weil B stumm ist",
+     "correct": true
+    },
+    {
+     "text": "B, weil es dominant ist"
+    },
+    {
+     "text": "Eine Mischform"
+    },
+    {
+     "text": "Beide gleichzeitig"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 7"
+  },
+  {
+   "id": "imp-ablauf",
+   "type": "order",
+   "question": "Ordne den Ablauf der Prägung.",
+   "items": [
+    "Löschung in den Urkeimzellen",
+    "Neusetzen in der Gametogenese",
+    "Schutz beim Reset im frühen Embryo",
+    "Erhalt in allen Körperzellen"
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 8"
+  },
+  {
+   "id": "imp-reset",
+   "type": "single",
+   "question": "Warum gehen Imprints nach der Befruchtung nicht verloren?",
+   "options": [
+    {
+     "text": "Imprinting-Regionen sind vor der genomweiten Demethylierung geschützt",
+     "correct": true
+    },
+    {
+     "text": "Es gibt nach der Befruchtung keine Demethylierung"
+    },
+    {
+     "text": "Sie werden sofort neu gesetzt"
+    },
+    {
+     "text": "Sie liegen auf der mtDNA"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 8"
+  },
+  {
+   "id": "imp-fehler",
+   "type": "matching",
+   "question": "Vier Ursachen von Imprintingerkrankungen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Deletion",
+     "right": "Aktive Kopie fehlt"
+    },
+    {
+     "left": "UPD",
+     "right": "Beide Kopien vom gleichen Elternteil"
+    },
+    {
+     "left": "Epimutation",
+     "right": "Methylierung falsch"
+    },
+    {
+     "left": "Punktmutation",
+     "right": "Aktive Kopie defekt"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 9"
+  },
+  {
+   "id": "imp-chr-bild",
+   "type": "image",
+   "question": "Imprinting-Regionen: Ordne den Orten die Krankheiten zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 9.8,
+     "y": 91.4,
+     "answer": "Transienter neonataler Diabetes (TNDM)"
+    },
+    {
+     "n": 2,
+     "x": 25.0,
+     "y": 91.4,
+     "answer": "Silver-Russell-Syndrom durch maternale UPD"
+    },
+    {
+     "n": 3,
+     "x": 41.8,
+     "y": 91.4,
+     "answer": "Beckwith-Wiedemann- und Silver-Russell-Syndrom"
+    },
+    {
+     "n": 4,
+     "x": 56.8,
+     "y": 91.4,
+     "answer": "Temple- und Kagami-Ogata-Syndrom"
+    },
+    {
+     "n": 5,
+     "x": 72.7,
+     "y": 91.4,
+     "answer": "Prader-Willi- und Angelman-Syndrom"
+    },
+    {
+     "n": 6,
+     "x": 88.6,
+     "y": 91.4,
+     "answer": "Pseudohypoparathyreoidismus Typ 1b"
+    }
+   ],
+   "image": "images/gen-imprint-chr.jpg",
+   "source": "Nicht-Mendelsche Genetik, S. 10"
+  },
+  {
+   "id": "imp-regionen",
+   "type": "matching",
+   "question": "Ordne den Krankheiten ihre Region zu.",
+   "pairs": [
+    {
+     "left": "Prader-Willi und Angelman",
+     "right": "15q11-q13"
+    },
+    {
+     "left": "Beckwith-Wiedemann",
+     "right": "11p15"
+    },
+    {
+     "left": "Temple und Kagami-Ogata",
+     "right": "14q32"
+    },
+    {
+     "left": "Transienter neonataler Diabetes",
+     "right": "6q24"
+    },
+    {
+     "left": "Pseudohypoparathyreoidismus Ib",
+     "right": "20q13"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 10"
+  },
+  {
+   "id": "imp-haeuf",
+   "type": "matching",
+   "question": "Ordne die Häufigkeit zu.",
+   "pairs": [
+    {
+     "left": "Prader-Willi-Syndrom",
+     "right": "1 : 25.000–10.000"
+    },
+    {
+     "left": "Beckwith-Wiedemann-Syndrom",
+     "right": "1 : 11.000"
+    },
+    {
+     "left": "Silver-Russell-Syndrom",
+     "right": "1 : 100.000–30.000"
+    },
+    {
+     "left": "Transienter neonataler Diabetes",
+     "right": "1 : 800.000–400.000"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 10"
+  },
+  {
+   "id": "imp-defekt-anteil",
+   "type": "single",
+   "question": "Bei welcher Krankheit beruhen über 90 % auf einem Imprintingdefekt?",
+   "options": [
+    {
+     "text": "Pseudohypoparathyreoidismus Ib",
+     "correct": true
+    },
+    {
+     "text": "Prader-Willi-Syndrom",
+     "explain": "Ca. 1 %."
+    },
+    {
+     "text": "Angelman-Syndrom",
+     "explain": "Ca. 4 %."
+    },
+    {
+     "text": "Temple-Syndrom",
+     "explain": "Ca. 9 %."
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 10"
+  },
+  {
+   "id": "upd-entst",
+   "type": "order",
+   "question": "Ordne die Entstehung einer maternalen UPD.",
+   "items": [
+    "Eizelle mit zwei Kopien (Non-Disjunction)",
+    "Befruchtung ergibt eine Trisomie",
+    "Die Zelle verliert eine Kopie",
+    "Es trifft die väterliche Kopie, zwei mütterliche bleiben"
+   ],
+   "explanation": "Man nennt das **Trisomie-Rescue**. In 1 von 3 Fällen geht die väterliche Kopie verloren.",
+   "source": "Nicht-Mendelsche Genetik, S. 11"
+  },
+  {
+   "id": "upd-iso-het",
+   "type": "matching",
+   "question": "Ordne die Formen der UPD zu.",
+   "pairs": [
+    {
+     "left": "Heterodisomie",
+     "right": "Zwei verschiedene Homologe, Fehler in Meiose I"
+    },
+    {
+     "left": "Isodisomie",
+     "right": "Zweimal dasselbe Chromosom, rezessive Variante wird doppelt"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 11"
+  },
+  {
+   "id": "pws-as-fehlt",
+   "type": "matching",
+   "question": "Was fehlt?",
+   "pairs": [
+    {
+     "left": "Prader-Willi",
+     "right": "Aktive väterliche Gene"
+    },
+    {
+     "left": "Angelman",
+     "right": "Aktives mütterliches UBE3A"
+    }
+   ],
+   "explanation": "Eselsbrücke: **P**rader-Willi = **P**apas Gene fehlen. Angel**m**an = **M**amas Gene fehlen.",
+   "source": "Nicht-Mendelsche Genetik, S. 12"
+  },
+  {
+   "id": "pws-as-bild",
+   "type": "image",
+   "question": "Chromosom 15: rosa = mütterlich, blau = väterlich. Grün = aktive Gene, Kreis = geprägt (stumm), X = fehlt oder defekt. Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.4,
+     "y": 14.1,
+     "answer": "Normal"
+    },
+    {
+     "n": 2,
+     "x": 40.3,
+     "y": 14.1,
+     "answer": "Prader-Willi-Syndrom"
+    },
+    {
+     "n": 3,
+     "x": 67.2,
+     "y": 14.1,
+     "answer": "Angelman-Syndrom"
+    }
+   ],
+   "image": "images/gen-pws-as.jpg",
+   "source": "Nicht-Mendelsche Genetik, S. 12"
+  },
+  {
+   "id": "pws-upd",
+   "type": "single",
+   "question": "Welche UPD 15 führt zum Prader-Willi-Syndrom?",
+   "options": [
+    {
+     "text": "Maternale UPD 15",
+     "correct": true
+    },
+    {
+     "text": "Paternale UPD 15",
+     "explain": "Angelman."
+    },
+    {
+     "text": "Maternale UPD 7",
+     "explain": "Silver-Russell."
+    },
+    {
+     "text": "Paternale UPD 11",
+     "explain": "Beckwith-Wiedemann."
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 11–12"
+  },
+  {
+   "id": "pws-as-anteil",
+   "type": "matching",
+   "question": "Ordne die Anteile zu.",
+   "pairs": [
+    {
+     "left": "PWS und AS: Deletion",
+     "right": "65–75 %"
+    },
+    {
+     "left": "PWS: maternale UPD",
+     "right": "20–30 %"
+    },
+    {
+     "left": "AS: paternale UPD",
+     "right": "3–7 %"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 12"
+  },
+  {
+   "id": "pws-as-test",
+   "type": "single",
+   "question": "Welcher Test ist bei Verdacht auf Prader-Willi oder Angelman der erste?",
+   "options": [
+    {
+     "text": "Methylierungsanalyse",
+     "correct": true
+    },
+    {
+     "text": "Karyotyp"
+    },
+    {
+     "text": "Standard-Exom"
+    },
+    {
+     "text": "Repeat-Analyse"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 12"
+  },
+  {
+   "id": "pws-as-klinik",
+   "type": "matching",
+   "question": "Ordne die Klinik zu.",
+   "pairs": [
+    {
+     "left": "Prader-Willi, Säugling",
+     "right": "Muskelhypotonie, Trinkschwäche"
+    },
+    {
+     "left": "Prader-Willi, Kleinkind",
+     "right": "Hyperphagie, Adipositas"
+    },
+    {
+     "left": "Angelman",
+     "right": "Kaum Sprache, Ataxie, Epilepsie, fröhliches Lachen"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 13"
+  },
+  {
+   "id": "pws-ther",
+   "type": "single",
+   "question": "Welche Therapie passt zum Prader-Willi-Syndrom?",
+   "options": [
+    {
+     "text": "Wachstumshormon und Diät",
+     "correct": true
+    },
+    {
+     "text": "Antiepileptika als Standard",
+     "explain": "Angelman."
+    },
+    {
+     "text": "Enzymersatz"
+    },
+    {
+     "text": "Folsäure"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 13"
+  },
+  {
+   "id": "igf-gene",
+   "type": "matching",
+   "question": "11p15: Ordne die Gene zu.",
+   "pairs": [
+    {
+     "left": "IGF2",
+     "right": "Wachstums-Gas, nur väterlich aktiv"
+    },
+    {
+     "left": "CDKN1C",
+     "right": "Wachstums-Bremse, nur mütterlich aktiv"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 14"
+  },
+  {
+   "id": "bws-srs",
+   "type": "matching",
+   "question": "Ordne die Syndrome zu.",
+   "pairs": [
+    {
+     "left": "Silver-Russell",
+     "right": "Zu wenig IGF2, Kleinwuchs, relative Makrozephalie"
+    },
+    {
+     "left": "Beckwith-Wiedemann",
+     "right": "Zu viel IGF2, Makrosomie, Makroglossie"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 14"
+  },
+  {
+   "id": "bws-klinik",
+   "type": "multiple",
+   "question": "Welche Zeichen passen zu Beckwith-Wiedemann?",
+   "options": [
+    {
+     "text": "Makroglossie",
+     "correct": true
+    },
+    {
+     "text": "Bauchwanddefekt",
+     "correct": true
+    },
+    {
+     "text": "Hypoglykämie",
+     "correct": true
+    },
+    {
+     "text": "Hemihyperplasie",
+     "correct": true
+    },
+    {
+     "text": "Kleinwuchs",
+     "explain": "Silver-Russell."
+    }
+   ],
+   "explanation": "**Tumorscreening** wegen Wilms-Tumor und Hepatoblastom.",
+   "source": "Nicht-Mendelsche Genetik, S. 14"
+  },
+  {
+   "id": "bws-srs-urs",
+   "type": "matching",
+   "question": "Ordne die Ursachen zu.",
+   "pairs": [
+    {
+     "left": "Silver-Russell",
+     "right": "IC1-Methylierungsverlust, maternale UPD 7"
+    },
+    {
+     "left": "Beckwith-Wiedemann",
+     "right": "IC2-Methylierungsverlust, paternale UPD 11"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 14"
+  },
+  {
+   "id": "imp-methoden",
+   "type": "matching",
+   "question": "Ordne den Methoden ihre Stärke zu.",
+   "pairs": [
+    {
+     "left": "MS-MLPA",
+     "right": "Methylierung und Kopienzahl"
+    },
+    {
+     "left": "Mikrosatelliten",
+     "right": "UPD, braucht Eltern-DNA"
+    },
+    {
+     "left": "SNP-Array",
+     "right": "Deletion, Duplikation, UPD, aber keine Methylierung"
+    },
+    {
+     "left": "Sequenzierung",
+     "right": "Punktmutation, z. B. UBE3A"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 15"
+  },
+  {
+   "id": "imp-risiko",
+   "type": "matching",
+   "question": "Ordne das Wiederholungsrisiko zu.",
+   "pairs": [
+    {
+     "left": "Deletion, UPD oder primärer Imprintingdefekt",
+     "right": "Niedrig, meist neu entstanden"
+    },
+    {
+     "left": "Mutation im Imprintingzentrum oder Punktmutation",
+     "right": "Bis 50 %, kann vererbt sein"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 15"
+  },
+  {
+   "id": "hd-zahlen",
+   "type": "matching",
+   "question": "CAG-Wiederholungen im HTT-Gen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "≤ 26",
+     "right": "Normal"
+    },
+    {
+     "left": "27–35",
+     "right": "Intermediär"
+    },
+    {
+     "left": "36–39",
+     "right": "Reduzierte Penetranz"
+    },
+    {
+     "left": "≥ 40",
+     "right": "Volle Penetranz"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 17"
+  },
+  {
+   "id": "rep-krank",
+   "type": "matching",
+   "question": "Ordne den Krankheiten ihr Repeat zu.",
+   "pairs": [
+    {
+     "left": "Huntington",
+     "right": "CAG (HTT), Expansion über den Vater"
+    },
+    {
+     "left": "Fragiles-X",
+     "right": "CGG (FMR1), Expansion über die Mutter"
+    },
+    {
+     "left": "Myotone Dystrophie 1",
+     "right": "CTG (DMPK), kongenitale Form über die Mutter"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 17"
+  },
+  {
+   "id": "hd-protein",
+   "type": "single",
+   "question": "Welche Folge hat die CAG-Verlängerung im Huntingtin?",
+   "options": [
+    {
+     "text": "Zu langer Polyglutamin-Abschnitt, das Protein verklumpt",
+     "correct": true
+    },
+    {
+     "text": "Das Gen geht vollständig verloren"
+    },
+    {
+     "text": "Das Gen wird methyliert und es entsteht kein Protein"
+    },
+    {
+     "text": "Das Leseraster verschiebt sich"
+    }
+   ],
+   "explanation": "CAG = Glutamin. Geschädigt wird vor allem das **Striatum**.",
+   "source": "Nicht-Mendelsche Genetik, S. 17"
+  },
+  {
+   "id": "hd-klinik",
+   "type": "multiple",
+   "question": "Welche Zeichen passen zur Huntington-Krankheit?",
+   "options": [
+    {
+     "text": "Chorea",
+     "correct": true
+    },
+    {
+     "text": "Demenz",
+     "correct": true
+    },
+    {
+     "text": "Depression und Reizbarkeit",
+     "correct": true
+    },
+    {
+     "text": "Später Rigidität und Schluckstörung",
+     "correct": true
+    },
+    {
+     "text": "Muskelschwund der Waden"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 18"
+  },
+  {
+   "id": "hd-praedikt",
+   "type": "single",
+   "question": "Was ist beim prädiktiven Huntington-Test zu beachten?",
+   "options": [
+    {
+     "text": "Nur mit genetischer Beratung",
+     "correct": true
+    },
+    {
+     "text": "Pflicht für alle Verwandten"
+    },
+    {
+     "text": "Nur nach Symptombeginn erlaubt"
+    },
+    {
+     "text": "Er wird mit einem Karyotyp durchgeführt"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 18"
+  },
+  {
+   "id": "hd-anti",
+   "type": "single",
+   "question": "Ein Vater mit Huntington erkrankte mit 45, sein Sohn mit 25. Wie heißt das Phänomen?",
+   "options": [
+    {
+     "text": "Antizipation",
+     "correct": true
+    },
+    {
+     "text": "Pseudodominanz"
+    },
+    {
+     "text": "Heteroplasmie"
+    },
+    {
+     "text": "Pleiotropie"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 17–18"
+  },
+  {
+   "id": "mt-zahlen",
+   "type": "matching",
+   "question": "mtDNA in Zahlen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "37",
+     "right": "Gene insgesamt"
+    },
+    {
+     "left": "13",
+     "right": "Proteine der Atmungskette"
+    },
+    {
+     "left": "22",
+     "right": "tRNA"
+    },
+    {
+     "left": "2",
+     "right": "rRNA"
+    },
+    {
+     "left": "16.569",
+     "right": "Basenpaare"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 20"
+  },
+  {
+   "id": "mt-schwelle",
+   "type": "single",
+   "question": "Warum sind Geschwister mit derselben mtDNA-Variante unterschiedlich stark betroffen?",
+   "options": [
+    {
+     "text": "Zufällige Verteilung und Flaschenhals in der Eizelle",
+     "correct": true
+    },
+    {
+     "text": "Verschiedene Väter"
+    },
+    {
+     "text": "Zufällige X-Inaktivierung in den Muskelzellen"
+    },
+    {
+     "text": "Imprinting"
+    }
+   ],
+   "explanation": "Symptome treten erst ab einem **Schwellenwert** mutierter mtDNA auf.",
+   "source": "Nicht-Mendelsche Genetik, S. 21"
+  },
+  {
+   "id": "mt-vater",
+   "type": "single",
+   "question": "Ein Mann hat eine mtDNA-Krankheit. Wie hoch ist das Risiko für seine Kinder?",
+   "options": [
+    {
+     "text": "Praktisch 0 %",
+     "correct": true
+    },
+    {
+     "text": "50 %"
+    },
+    {
+     "text": "25 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 21"
+  },
+  {
+   "id": "mt-krank",
+   "type": "matching",
+   "question": "Ordne die mitochondrialen Krankheiten zu.",
+   "pairs": [
+    {
+     "left": "MELAS",
+     "right": "Schlaganfallähnliche Episoden, Laktatazidose"
+    },
+    {
+     "left": "MERRF",
+     "right": "Myoklonus-Epilepsie, ragged red fibers"
+    },
+    {
+     "left": "NARP",
+     "right": "Neuropathie, Ataxie, Retinopathie"
+    },
+    {
+     "left": "LHON",
+     "right": "Akuter, schmerzloser Visusverlust, junge Männer"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 22"
+  },
+  {
+   "id": "mt-var",
+   "type": "matching",
+   "question": "Ordne die Varianten zu.",
+   "pairs": [
+    {
+     "left": "MELAS",
+     "right": "m.3243A>G"
+    },
+    {
+     "left": "MERRF",
+     "right": "m.8344A>G"
+    },
+    {
+     "left": "NARP / Leigh",
+     "right": "m.8993T>G/C"
+    },
+    {
+     "left": "LHON",
+     "right": "m.11778G>A"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 22"
+  },
+  {
+   "id": "mt-valproat",
+   "type": "single",
+   "question": "Welches Medikament ist bei POLG-Mutationen kontraindiziert?",
+   "options": [
+    {
+     "text": "Valproat",
+     "correct": true
+    },
+    {
+     "text": "Paracetamol in jeder Dosis"
+    },
+    {
+     "text": "Penicillin"
+    },
+    {
+     "text": "Insulin"
+    }
+   ],
+   "explanation": "Gefahr: **akutes Leberversagen**. POLG ist **kerngenetisch** und folgt Mendel.",
+   "source": "Nicht-Mendelsche Genetik, S. 22"
+  },
+  {
+   "id": "mt-spende",
+   "type": "single",
+   "question": "Was geschieht bei der Mitochondrienspende (Vorkerntransfer)?",
+   "options": [
+    {
+     "text": "Die Vorkerne der Eltern kommen in eine entkernte Spender-Eizelle",
+     "correct": true
+    },
+    {
+     "text": "Mitochondrien werden ins Blut des Kindes gespritzt"
+    },
+    {
+     "text": "Die mtDNA wird mit CRISPR repariert"
+    },
+    {
+     "text": "Spermien bringen gesunde Mitochondrien mit"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 22"
+  },
+  {
+   "id": "th-bild",
+   "type": "image",
+   "question": "Two-Hit-Modell: Ordne die beiden Verläufe zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.8,
+     "y": 20.4,
+     "answer": "Erblich (Keimbahn)"
+    },
+    {
+     "n": 2,
+     "x": 55.9,
+     "y": 20.4,
+     "answer": "Sporadisch"
+    }
+   ],
+   "image": "images/gen-twohit.jpg",
+   "source": "Nicht-Mendelsche Genetik, S. 24"
+  },
+  {
+   "id": "th-suppressor",
+   "type": "single",
+   "question": "Was gilt für Tumorsuppressorgene?",
+   "options": [
+    {
+     "text": "In der Zelle rezessiv, in der Familie dominant vererbte Veranlagung",
+     "correct": true
+    },
+    {
+     "text": "In der Zelle dominant, in der Familie rezessiv"
+    },
+    {
+     "text": "Sie fördern die Zellteilung"
+    },
+    {
+     "text": "Ein Treffer genügt immer"
+    }
+   ],
+   "explanation": "Sie sind die **Bremsen** der Zellteilung. Erst wenn beide Kopien ausfallen, entsteht der Tumor (Verlust der Heterozygotie).",
+   "source": "Nicht-Mendelsche Genetik, S. 24"
+  },
+  {
+   "id": "th-gene",
+   "type": "matching",
+   "question": "Ordne den Genen das Tumorsyndrom zu.",
+   "pairs": [
+    {
+     "left": "RB1",
+     "right": "Retinoblastom"
+    },
+    {
+     "left": "TP53",
+     "right": "Li-Fraumeni-Syndrom"
+    },
+    {
+     "left": "BRCA1/2",
+     "right": "Brust- und Eierstockkrebs"
+    },
+    {
+     "left": "APC",
+     "right": "Familiäre adenomatöse Polyposis"
+    },
+    {
+     "left": "MLH1",
+     "right": "Lynch-Syndrom"
+    },
+    {
+     "left": "WT1",
+     "right": "Wilms-Tumor"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 24"
+  },
+  {
+   "id": "th-knudson",
+   "type": "single",
+   "question": "Nach wem ist die Two-Hit-Hypothese benannt?",
+   "options": [
+    {
+     "text": "Knudson",
+     "correct": true
+    },
+    {
+     "text": "Carter"
+    },
+    {
+     "text": "Falconer"
+    },
+    {
+     "text": "Lyon"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 24"
+  },
+  {
+   "id": "rb-formen",
+   "type": "matching",
+   "question": "Retinoblastom: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Erblich",
+     "right": "Früh (ca. 15 Monate), oft beidseitig, Zweittumoren"
+    },
+    {
+     "left": "Nicht erblich",
+     "right": "Später (ca. 24 Monate), einseitig, ein Tumor"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 25"
+  },
+  {
+   "id": "rb-leuko",
+   "type": "single",
+   "question": "Welcher Befund ist hier zu sehen und was ist zu tun?",
+   "options": [
+    {
+     "text": "Leukokorie, sofort zum Augenarzt",
+     "correct": true
+    },
+    {
+     "text": "Arcus lipoides, Cholesterin messen"
+    },
+    {
+     "text": "Lisch-Knötchen, Kontrolle in einem Jahr"
+    },
+    {
+     "text": "Normaler Rotreflex, nichts"
+    }
+   ],
+   "image": "images/gen-leukokorie.jpg",
+   "explanation": "Weißer statt roter Pupillenreflex: Verdacht auf **Retinoblastom**.",
+   "source": "Nicht-Mendelsche Genetik, S. 25"
+  },
+  {
+   "id": "rb-kinder",
+   "type": "single",
+   "question": "Wie hoch ist das Risiko der Kinder eines Menschen mit erblichem Retinoblastom, die Anlage zu erben?",
+   "options": [
+    {
+     "text": "50 %, Penetranz ca. 90 %",
+     "correct": true
+    },
+    {
+     "text": "25 %, Penetranz 100 %"
+    },
+    {
+     "text": "5 %, Penetranz 50 %"
+    },
+    {
+     "text": "0 %"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 25"
+  },
+  {
+   "id": "rb-krankrisiko",
+   "type": "single",
+   "question": "Anlage 50 %, Penetranz 90 %: Wie hoch ist das Erkrankungsrisiko eines Kindes?",
+   "options": [
+    {
+     "text": "45 %",
+     "correct": true
+    },
+    {
+     "text": "50 %"
+    },
+    {
+     "text": "90 %"
+    },
+    {
+     "text": "22,5 %"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 25"
+  },
+  {
+   "id": "pg-begriffe",
+   "type": "matching",
+   "question": "Ordne die Begriffe zu.",
+   "pairs": [
+    {
+     "left": "Polygen",
+     "right": "Viele Gene mit kleinem Effekt"
+    },
+    {
+     "left": "Multifaktoriell",
+     "right": "Gene und Umwelt"
+    },
+    {
+     "left": "Schwellenmodell",
+     "right": "Krank erst über einer Grenze"
+    },
+    {
+     "left": "Carter-Effekt",
+     "right": "Schwelle je nach Geschlecht verschieden"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 27"
+  },
+  {
+   "id": "pg-beispiele",
+   "type": "matching",
+   "question": "Ordne die Beispiele zu.",
+   "pairs": [
+    {
+     "left": "Polygen",
+     "right": "Körpergröße, Hautfarbe"
+    },
+    {
+     "left": "Multifaktoriell",
+     "right": "Diabetes Typ 2, Hypertonie"
+    },
+    {
+     "left": "Schwellenmodell",
+     "right": "Spalten, Neuralrohrdefekte"
+    },
+    {
+     "left": "Carter-Effekt",
+     "right": "Pylorusstenose, Hüftdysplasie"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 27"
+  },
+  {
+   "id": "pg-wdh",
+   "type": "single",
+   "question": "Worauf beruht das Wiederholungsrisiko bei multifaktoriellen Krankheiten?",
+   "options": [
+    {
+     "text": "Auf Erfahrungswerten, bei Verwandten 1. Grades meist wenige Prozent",
+     "correct": true
+    },
+    {
+     "text": "Auf den Mendel-Regeln, bei Verwandten 1. Grades immer 25 %"
+    },
+    {
+     "text": "Immer 50 %"
+    },
+    {
+     "text": "Auf der Zahl der Chromosomen"
+    }
+   ],
+   "explanation": "Es steigt mit der **Zahl** der Erkrankten und der **Schwere**.",
+   "source": "Nicht-Mendelsche Genetik, S. 27"
+  },
+  {
+   "id": "pg-additiv",
+   "type": "matching",
+   "question": "Ordne die Formen der Polygenie zu.",
+   "pairs": [
+    {
+     "left": "Additiv",
+     "right": "Effekte summieren sich"
+    },
+    {
+     "left": "Komplementär",
+     "right": "Jedes Gen ein Teilschritt, alles oder nichts"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 28"
+  },
+  {
+   "id": "pg-groesse",
+   "type": "single",
+   "question": "Wie hoch ist die Erblichkeit der Körpergröße?",
+   "options": [
+    {
+     "text": "Ca. 80 %",
+     "correct": true
+    },
+    {
+     "text": "Ca. 10 %"
+    },
+    {
+     "text": "Ca. 50 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 28"
+  },
+  {
+   "id": "pg-verwandte",
+   "type": "single",
+   "question": "Warum erkranken Verwandte bei multifaktoriellen Krankheiten häufiger?",
+   "options": [
+    {
+     "text": "Ihre Kurve der Anfälligkeit ist nach rechts verschoben",
+     "correct": true
+    },
+    {
+     "text": "Ihre Schwelle fehlt"
+    },
+    {
+     "text": "Sie haben ein Chromosom zu viel"
+    },
+    {
+     "text": "Sie tragen immer dieselbe Einzelmutation"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 29"
+  },
+  {
+   "id": "car-pylorus",
+   "type": "single",
+   "question": "Pylorusstenose ist bei Jungen häufiger. Wessen Kinder haben das höhere Risiko?",
+   "options": [
+    {
+     "text": "Kinder einer betroffenen Mutter",
+     "correct": true
+    },
+    {
+     "text": "Kinder eines betroffenen Vaters"
+    },
+    {
+     "text": "Beide gleich"
+    },
+    {
+     "text": "Nur Kinder gesunder Eltern"
+    }
+   ],
+   "explanation": "Das **seltener betroffene Geschlecht** braucht mehr Risikofaktoren, um zu erkranken, und gibt deshalb mehr davon weiter.",
+   "source": "Nicht-Mendelsche Genetik, S. 30"
+  },
+  {
+   "id": "car-huefte",
+   "type": "single",
+   "question": "Hüftdysplasie ist bei Mädchen 4–8-mal häufiger. Wessen Kinder haben laut Carter-Effekt das höhere Risiko?",
+   "options": [
+    {
+     "text": "Kinder eines betroffenen Vaters",
+     "correct": true
+    },
+    {
+     "text": "Kinder einer betroffenen Mutter"
+    },
+    {
+     "text": "Beide gleich"
+    },
+    {
+     "text": "Keines"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 31"
+  },
+  {
+   "id": "car-zahlen",
+   "type": "matching",
+   "question": "Pylorusstenose, Risiko der Kinder: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Söhne einer betroffenen Mutter",
+     "right": "19,4 %"
+    },
+    {
+     "left": "Töchter einer betroffenen Mutter",
+     "right": "7,3 %"
+    },
+    {
+     "left": "Söhne eines betroffenen Vaters",
+     "right": "5,5 %"
+    },
+    {
+     "left": "Töchter eines betroffenen Vaters",
+     "right": "2,4 %"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 30"
+  },
+  {
+   "id": "car-pyl-klinik",
+   "type": "multiple",
+   "question": "Was passt zur Pylorusstenose?",
+   "options": [
+    {
+     "text": "Beginn 2.–8. Lebenswoche",
+     "correct": true
+    },
+    {
+     "text": "Schwallartiges Erbrechen",
+     "correct": true
+    },
+    {
+     "text": "Tastbare „Olive“",
+     "correct": true
+    },
+    {
+     "text": "Therapie: Pyloromyotomie",
+     "correct": true
+    },
+    {
+     "text": "Weißer Pupillenreflex"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 30"
+  },
+  {
+   "id": "car-graf",
+   "type": "single",
+   "question": "Welche Untersuchung der Hüfte ist in Österreich Teil des Mutter-Kind-Passes?",
+   "options": [
+    {
+     "text": "Hüftsonografie nach Graf",
+     "correct": true
+    },
+    {
+     "text": "Röntgen nach Silence"
+    },
+    {
+     "text": "MRT"
+    },
+    {
+     "text": "Szintigrafie"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 31"
+  },
+  {
+   "id": "fol-aussagen",
+   "type": "multiple",
+   "question": "Was gilt für die Folsäure-Prophylaxe?",
+   "options": [
+    {
+     "text": "0,4 mg täglich",
+     "correct": true
+    },
+    {
+     "text": "Beginn mindestens 4 Wochen vor der Empfängnis",
+     "correct": true
+    },
+    {
+     "text": "Bis Ende des 1. Trimesters",
+     "correct": true
+    },
+    {
+     "text": "Senkt das Risiko um bis zu ca. 70 %",
+     "correct": true
+    },
+    {
+     "text": "Beginn nach dem positiven Test reicht immer aus",
+     "explain": "Das Neuralrohr ist dann oft schon geschlossen."
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 32"
+  },
+  {
+   "id": "fol-ntd",
+   "type": "single",
+   "question": "Wie häufig sind Neuralrohrdefekte in Europa?",
+   "options": [
+    {
+     "text": "Ca. 1 : 1.000",
+     "correct": true
+    },
+    {
+     "text": "Ca. 1 : 10"
+    },
+    {
+     "text": "Ca. 1 : 50.000"
+    },
+    {
+     "text": "Ca. 1 : 100"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 32"
+  },
+  {
+   "id": "epi-mech",
+   "type": "matching",
+   "question": "Drei Schalter der Epigenetik: Ordne zu.",
+   "pairs": [
+    {
+     "left": "DNA-Methylierung",
+     "right": "Methylgruppe an Cytosin (CpG), Gen stumm"
+    },
+    {
+     "left": "Histon-Acetylierung",
+     "right": "Öffnet das Chromatin, Gen an"
+    },
+    {
+     "left": "Nicht-kodierende RNA",
+     "right": "z. B. microRNA, XIST"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 34"
+  },
+  {
+   "id": "epi-cpg-bild-1",
+   "type": "image",
+   "question": "DNA-Methylierung: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 54.9,
+     "y": 32.7,
+     "answer": "Gen wird abgelesen"
+    },
+    {
+     "n": 2,
+     "x": 56.9,
+     "y": 53.4,
+     "answer": "Gen ist stillgelegt"
+    }
+   ],
+   "distractors": [
+    "Gen (kodierender Bereich)",
+    "CpG-Insel im Promotor"
+   ],
+   "image": "images/gen-cpg.jpg",
+   "source": "Nicht-Mendelsche Genetik, S. 35"
+  },
+  {
+   "id": "epi-cpg-bild-2",
+   "type": "image",
+   "question": "DNA-Methylierung: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.1,
+     "y": 65.2,
+     "answer": "Gen (kodierender Bereich)"
+    },
+    {
+     "n": 2,
+     "x": 25.4,
+     "y": 74.4,
+     "answer": "CpG-Insel im Promotor"
+    }
+   ],
+   "distractors": [
+    "Gen ist stillgelegt",
+    "Gen wird abgelesen"
+   ],
+   "image": "images/gen-cpg.jpg",
+   "source": "Nicht-Mendelsche Genetik, S. 35"
+  },
+  {
+   "id": "epi-schalter-bild",
+   "type": "image",
+   "question": "Epigenetische Schalter: Ordne die Zustände und Enzyme zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 7.7,
+     "y": 17.6,
+     "answer": "Gen aus, dicht gepacktes Heterochromatin"
+    },
+    {
+     "n": 2,
+     "x": 49.5,
+     "y": 17.6,
+     "answer": "HAT setzt Acetylgruppen, TET entfernt Methylgruppen"
+    },
+    {
+     "n": 3,
+     "x": 70.3,
+     "y": 17.6,
+     "answer": "Gen an, offenes Euchromatin"
+    },
+    {
+     "n": 4,
+     "x": 49.5,
+     "y": 82.3,
+     "answer": "HDAC entfernt Acetylgruppen, DNMT setzt Methylgruppen"
+    }
+   ],
+   "image": "images/gen-schalter.jpg",
+   "source": "Nicht-Mendelsche Genetik, S. 36"
+  },
+  {
+   "id": "epi-wer",
+   "type": "matching",
+   "question": "Writer und Eraser: Ordne die Enzyme zu.",
+   "pairs": [
+    {
+     "left": "DNMT",
+     "right": "Setzt Methylgruppen an DNA"
+    },
+    {
+     "left": "TET",
+     "right": "Entfernt Methylgruppen von DNA"
+    },
+    {
+     "left": "HAT",
+     "right": "Setzt Acetylgruppen an Histone"
+    },
+    {
+     "left": "HDAC",
+     "right": "Entfernt Acetylgruppen von Histonen"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 36"
+  },
+  {
+   "id": "epi-reader",
+   "type": "matching",
+   "question": "Reader: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Methyl-CpG-Bindeproteine (MBD)",
+     "right": "Lesen DNA-Methylierung"
+    },
+    {
+     "left": "Bromodomäne (BRD4)",
+     "right": "Liest Histon-Acetylierung"
+    },
+    {
+     "left": "Chromodomäne",
+     "right": "Liest Histon-Methylierung"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 36"
+  },
+  {
+   "id": "epi-histonmeth",
+   "type": "single",
+   "question": "Welche Wirkung hat Histon-Methylierung?",
+   "options": [
+    {
+     "text": "An oder aus, je nach Position",
+     "correct": true
+    },
+    {
+     "text": "Immer Gen aus, wie bei DNA"
+    },
+    {
+     "text": "Immer Gen an"
+    },
+    {
+     "text": "Keine"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 35–36"
+  },
+  {
+   "id": "epi-agouti",
+   "type": "single",
+   "question": "Was zeigen die Agouti-Mäuse?",
+   "options": [
+    {
+     "text": "Gleiches Genom, verschiedenes Aussehen durch Methylierung",
+     "correct": true
+    },
+    {
+     "text": "Verschiedenes Aussehen durch Neumutationen im Fell-Gen"
+    },
+    {
+     "text": "Mendelsche Aufspaltung 3 : 1"
+    },
+    {
+     "text": "Mitochondriale Vererbung"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 34"
+  },
+  {
+   "id": "epi-drugs",
+   "type": "matching",
+   "question": "Ordne die Epidrugs zu.",
+   "pairs": [
+    {
+     "left": "DNMT-Hemmer",
+     "right": "Azacitidin, Decitabin (MDS, AML)"
+    },
+    {
+     "left": "HDAC-Hemmer",
+     "right": "Vorinostat, Panobinostat, Givinostat"
+    },
+    {
+     "left": "EZH2-Hemmer",
+     "right": "Tazemetostat"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 37"
+  },
+  {
+   "id": "epi-drug-prinzip",
+   "type": "single",
+   "question": "Was wollen Epidrugs in Tumorzellen erreichen?",
+   "options": [
+    {
+     "text": "Stillgelegte Tumorsuppressorgene wieder anschalten",
+     "correct": true
+    },
+    {
+     "text": "Mutierte Tumorsuppressorgene durch gesunde ersetzen"
+    },
+    {
+     "text": "Die DNA-Sequenz reparieren"
+    },
+    {
+     "text": "Telomere verlängern"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 37"
+  },
+  {
+   "id": "epi-ncrna",
+   "type": "matching",
+   "question": "Nicht-kodierende RNA: Ordne zu.",
+   "pairs": [
+    {
+     "left": "miRNA",
+     "right": "Bindet mRNA, bremst die Übersetzung"
+    },
+    {
+     "left": "lncRNA",
+     "right": "Steuert Chromatin, z. B. XIST"
+    },
+    {
+     "left": "siRNA",
+     "right": "Schaltet Gene ab, Virenabwehr"
+    },
+    {
+     "left": "piRNA",
+     "right": "Schützt die Keimbahn vor springenden Genen"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 38"
+  },
+  {
+   "id": "epi-15",
+   "type": "single",
+   "question": "Wie viel des Genoms kodiert für Proteine?",
+   "options": [
+    {
+     "text": "Ca. 1,5 %",
+     "correct": true
+    },
+    {
+     "text": "Ca. 15 %"
+    },
+    {
+     "text": "Ca. 50 %"
+    },
+    {
+     "text": "Ca. 98 %"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 38"
+  },
+  {
+   "id": "mt-melas",
+   "type": "multiple",
+   "question": "MELAS: Was trifft zu?",
+   "options": [
+    {
+     "text": "m.3243A>G in MT-TL1 (Leucin-tRNA), ca. 80 %",
+     "correct": true
+    },
+    {
+     "text": "Epileptische Anfälle in ca. 85 %",
+     "correct": true
+    },
+    {
+     "text": "Homonyme Hemianopsie",
+     "correct": true
+    },
+    {
+     "text": "Akut: L-Arginin i. v.",
+     "correct": true
+    },
+    {
+     "text": "Valproat ist Mittel der Wahl",
+     "explain": "Kontraindiziert."
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 43"
+  },
+  {
+   "id": "mt-merrf-biopsie",
+   "type": "single",
+   "question": "Welcher Befund der Muskelbiopsie gibt MERRF den Namen?",
+   "options": [
+    {
+     "text": "Ragged-Red Fibers",
+     "correct": true
+    },
+    {
+     "text": "Fehlendes Dystrophin"
+    },
+    {
+     "text": "Amyloid"
+    },
+    {
+     "text": "Zentrale Kerne"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 44"
+  },
+  {
+   "id": "mt-leigh",
+   "type": "single",
+   "question": "Was geschieht bei der NARP-Variante, wenn über 90 % der mtDNA betroffen sind?",
+   "options": [
+    {
+     "text": "Es entsteht ein Leigh-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Die Krankheit verschwindet"
+    },
+    {
+     "text": "Es entsteht LHON"
+    },
+    {
+     "text": "Die Variante wird auf Söhne vererbt"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 45"
+  },
+  {
+   "id": "mt-lhon",
+   "type": "multiple",
+   "question": "LHON: Was trifft zu?",
+   "options": [
+    {
+     "text": "Nur der Sehnerv ist betroffen",
+     "correct": true
+    },
+    {
+     "text": "Meist homoplasmisch, unvollständige Penetranz",
+     "correct": true
+    },
+    {
+     "text": "Männer ca. 4 : 1 häufiger",
+     "correct": true
+    },
+    {
+     "text": "Therapie: Idebenon",
+     "correct": true
+    },
+    {
+     "text": "Immer beide Augen gleichzeitig",
+     "explain": "Erst ein Auge, dann das andere."
+    },
+    {
+     "text": "Komplex V der Atmungskette",
+     "explain": "Komplex I (MT-ND1/4/6)."
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 46"
+  },
+  {
+   "id": "mt-organproteine",
+   "type": "matching",
+   "question": "Ordne die mitochondrialen Störungen zu.",
+   "pairs": [
+    {
+     "left": "MELAS und MERRF",
+     "right": "tRNA-Gene, Proteinsynthese gestört"
+    },
+    {
+     "left": "NARP",
+     "right": "ATP-Synthase (MT-ATP6)"
+    },
+    {
+     "left": "LHON",
+     "right": "Komplex I der Atmungskette"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 43–46"
+  },
+  {
+   "id": "pg-haut",
+   "type": "matching",
+   "question": "Gene der Hautfarbe: Ordne zu.",
+   "pairs": [
+    {
+     "left": "MC1R",
+     "right": "Steuert Eumelanin gegen Phäomelanin"
+    },
+    {
+     "left": "ASIP",
+     "right": "Blockiert MC1R"
+    },
+    {
+     "left": "KITLG",
+     "right": "Vermehrung der Melanozyten"
+    },
+    {
+     "left": "TYR",
+     "right": "Tyrosin zu Dopachinon, Mutation: OCA1"
+    },
+    {
+     "left": "SLC45A2",
+     "right": "Transport, Mutation: OCA4"
+    },
+    {
+     "left": "SLC24A5",
+     "right": "Reifung der Melanosomen, Mutation: OCA6"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 47"
+  },
+  {
+   "id": "nm-englisch",
+   "type": "matching",
+   "question": "Fachbegriffe Deutsch und Englisch: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Genomische Prägung",
+     "right": "genomic imprinting"
+    },
+    {
+     "left": "Keimzellmosaik",
+     "right": "germline mosaicism"
+    },
+    {
+     "left": "Verlust der Heterozygotie",
+     "right": "loss of heterozygosity (LOH)"
+    },
+    {
+     "left": "Schwellenwertmodell",
+     "right": "liability threshold model"
+    },
+    {
+     "left": "Erblichkeit",
+     "right": "heritability"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 39"
+  },
+  {
+   "id": "rb-vergleich2",
+   "type": "matching",
+   "question": "Retinoblastom: Welche Aussage passt?",
+   "pairs": [
+    {
+     "left": "Erbliche Form",
+     "right": "Früh (ca. 15 Monate), beidseitig, später z. B. Osteosarkom"
+    },
+    {
+     "left": "Nicht erbliche Form",
+     "right": "Spät (ca. 24 Monate), einseitig, kein erhöhtes Zweittumor-Risiko"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 25"
+  },
+  {
+   "id": "mt-meiden",
+   "type": "matching",
+   "question": "Mitochondriale Krankheiten: Was ist therapeutisch wichtig?",
+   "pairs": [
+    {
+     "left": "MELAS",
+     "right": "Akut L-Arginin i. v., kein Valproat"
+    },
+    {
+     "left": "MERRF",
+     "right": "Levetiracetam, kein Valproat"
+    },
+    {
+     "left": "NARP",
+     "right": "Valproat, Barbiturate, Dichloracetat meiden"
+    },
+    {
+     "left": "LHON",
+     "right": "Idebenon, Rauchen und Alkohol meiden"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 43–46"
+  },
+  {
+   "id": "mt-polg-erb",
+   "type": "single",
+   "question": "Wie werden mitochondriale Krankheiten durch POLG-Varianten vererbt?",
+   "options": [
+    {
+     "text": "Nach Mendel, denn POLG liegt im Zellkern",
+     "correct": true
+    },
+    {
+     "text": "Immer maternal, denn POLG liegt in der mtDNA"
+    },
+    {
+     "text": "Nur über das Y-Chromosom"
+    },
+    {
+     "text": "Gar nicht, sie sind immer erworben"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 22"
+  },
+  {
+   "id": "hd-suizid",
+   "type": "single",
+   "question": "Worauf muss man bei Huntington neben Bewegung und Kognition besonders achten?",
+   "options": [
+    {
+     "text": "Depression und erhöhtes Suizidrisiko",
+     "correct": true
+    },
+    {
+     "text": "Niereninsuffizienz im Kindesalter"
+    },
+    {
+     "text": "Rezidivierende Pneumothoraces"
+    },
+    {
+     "text": "Leukokorie"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 18"
+  },
+  {
+   "id": "pyl-klinik",
+   "type": "matching",
+   "question": "Pylorusstenose: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Alter",
+     "right": "2. bis 8. Lebenswoche"
+    },
+    {
+     "left": "Leitsymptom",
+     "right": "Schwallartiges Erbrechen"
+    },
+    {
+     "left": "Tastbefund",
+     "right": "„Olive“"
+    },
+    {
+     "left": "Diagnose",
+     "right": "Sonografie"
+    },
+    {
+     "left": "Therapie",
+     "right": "Pyloromyotomie"
+    }
+   ],
+   "source": "Nicht-Mendelsche Genetik, S. 30"
+  }
+ ]
+}

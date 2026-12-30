@@ -1,0 +1,1321 @@
+{
+ "chapter": "Genetik VL 1 – Grundbegriffe und Mutationen",
+ "source": "Grundbegriffe der Humangenetik (Tauer)",
+ "questions": [
+  {
+   "id": "hg-zoom",
+   "type": "matching",
+   "question": "Ordne die Vergleiche aus der Vorlesung zu.",
+   "pairs": [
+    {
+     "left": "Genom",
+     "right": "Bibliothek"
+    },
+    {
+     "left": "Chromosom",
+     "right": "Buch"
+    },
+    {
+     "left": "Gen",
+     "right": "Rezept"
+    },
+    {
+     "left": "mRNA",
+     "right": "Fotokopie des Rezepts"
+    },
+    {
+     "left": "Protein",
+     "right": "Fertiges Gericht"
+    }
+   ],
+   "explanation": "Eine Mutation ist ein **Tippfehler im Rezept**.",
+   "source": "Grundbegriffe der Humangenetik, S. 5"
+  },
+  {
+   "id": "hg-zahlen",
+   "type": "matching",
+   "question": "Ordne die Zahlen zu.",
+   "pairs": [
+    {
+     "left": "Ca. 37 Billionen",
+     "right": "Zellen im Menschen"
+    },
+    {
+     "left": "46",
+     "right": "Chromosomen pro Körperzelle"
+    },
+    {
+     "left": "Ca. 20.000",
+     "right": "Gene"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 5"
+  },
+  {
+   "id": "hg-groesse",
+   "type": "order",
+   "question": "Ordne vom Größten zum Kleinsten.",
+   "items": [
+    "Zelle",
+    "Zellkern",
+    "Chromosom",
+    "Gen",
+    "Codon",
+    "Base"
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 5–6"
+  },
+  {
+   "id": "hg-dogma",
+   "type": "single",
+   "question": "Was beschreibt das zentrale Dogma?",
+   "options": [
+    {
+     "text": "DNA wird zu RNA, RNA zu Protein",
+     "correct": true
+    },
+    {
+     "text": "Protein wird zu RNA, RNA zu DNA"
+    },
+    {
+     "text": "DNA wird direkt zu Protein"
+    },
+    {
+     "text": "RNA wird zu DNA, DNA zu Protein"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 6"
+  },
+  {
+   "id": "hg-transk-transl",
+   "type": "matching",
+   "question": "Ordne die Vorgänge zu.",
+   "pairs": [
+    {
+     "left": "Transkription",
+     "right": "DNA wird in mRNA kopiert, im Zellkern"
+    },
+    {
+     "left": "Translation",
+     "right": "mRNA wird am Ribosom in Aminosäuren übersetzt"
+    },
+    {
+     "left": "Replikation",
+     "right": "DNA wird verdoppelt"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 6"
+  },
+  {
+   "id": "hg-codons",
+   "type": "single",
+   "question": "Wie viele Codons gibt es?",
+   "options": [
+    {
+     "text": "64",
+     "correct": true
+    },
+    {
+     "text": "20",
+     "explain": "So viele Aminosäuren."
+    },
+    {
+     "text": "16",
+     "explain": "Das wäre 4²."
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "explanation": "4 Basen, 3 Stellen: 4³ = **64** Codons für nur 20 Aminosäuren. Mehrere Codons kodieren dieselbe Aminosäure: Der Code ist **degeneriert**. Deshalb bleiben manche Mutationen „still“.",
+   "source": "Grundbegriffe der Humangenetik, S. 6"
+  },
+  {
+   "id": "hg-basenpaar",
+   "type": "single",
+   "question": "Welche Basen paaren in der DNA?",
+   "options": [
+    {
+     "text": "A mit T, G mit C",
+     "correct": true
+    },
+    {
+     "text": "A mit G, T mit C"
+    },
+    {
+     "text": "A mit C, G mit T"
+    },
+    {
+     "text": "A mit U, G mit T"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 6"
+  },
+  {
+   "id": "hg-atg",
+   "type": "single",
+   "question": "Welche Bedeutung haben ATG und TAA?",
+   "options": [
+    {
+     "text": "Start (Methionin) und Stopp",
+     "correct": true
+    },
+    {
+     "text": "Stopp und Start"
+    },
+    {
+     "text": "Beide Stopp"
+    },
+    {
+     "text": "Alanin und Tryptophan"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 6"
+  },
+  {
+   "id": "hg-gen-epi",
+   "type": "matching",
+   "question": "Ordne die Fachgebiete ihrer Leitfrage zu.",
+   "pairs": [
+    {
+     "left": "Genetik",
+     "right": "Wie lautet die Sequenz? (Bauplan)"
+    },
+    {
+     "left": "Epigenetik",
+     "right": "Wird das Gen abgelesen? (Lichtschalter)"
+    },
+    {
+     "left": "Humangenetik",
+     "right": "Was bedeutet das für Patient:in und Familie?"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 7"
+  },
+  {
+   "id": "hg-epi-mech",
+   "type": "multiple",
+   "question": "Welche Mechanismen sind epigenetisch?",
+   "options": [
+    {
+     "text": "DNA-Methylierung",
+     "correct": true
+    },
+    {
+     "text": "Histon-Modifikation",
+     "correct": true
+    },
+    {
+     "text": "Imprinting",
+     "correct": true
+    },
+    {
+     "text": "Punktmutation",
+     "explain": "Ändert die Sequenz."
+    },
+    {
+     "text": "Deletion",
+     "explain": "Ändert die Sequenz."
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 7"
+  },
+  {
+   "id": "hg-epi-def",
+   "type": "single",
+   "question": "Was kennzeichnet Epigenetik?",
+   "options": [
+    {
+     "text": "Vererbbare Änderung der Genaktivität ohne Änderung der Sequenz",
+     "correct": true
+    },
+    {
+     "text": "Vererbbare Änderung der Basenabfolge in regulatorischen Genabschnitten"
+    },
+    {
+     "text": "Verlust ganzer Chromosomen"
+    },
+    {
+     "text": "Nur Umweltschäden an Proteinen"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 7"
+  },
+  {
+   "id": "hg-geschichte",
+   "type": "order",
+   "question": "Bringe die Geschichte der Humangenetik in die Reihenfolge.",
+   "items": [
+    "Mendels Regeln (1866)",
+    "46 Chromosomen (1956)",
+    "Trisomie 21 (1959)",
+    "Sanger-Sequenzierung (1977)",
+    "Start des Human Genome Project (1990)",
+    "Genom „fertig“, ca. 92 % (2003)",
+    "Lückenloses Genom T2T (2022/23)"
+   ],
+   "explanation": "Das Embryologie-Skript nennt für Mendel 1865 (Vortrag), hier steht 1866 (Veröffentlichung).",
+   "source": "Grundbegriffe der Humangenetik, S. 8"
+  },
+  {
+   "id": "hg-t2t",
+   "type": "single",
+   "question": "Was bedeutet T2T?",
+   "options": [
+    {
+     "text": "Telomer-zu-Telomer, lückenlose Genomsequenz",
+     "correct": true
+    },
+    {
+     "text": "Translation-zu-Transkription"
+    },
+    {
+     "text": "Trisomie-zu-Triploidie, Übergang einer Aberration"
+    },
+    {
+     "text": "Zwei-Treffer-Hypothese"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 8"
+  },
+  {
+   "id": "hg-hgp",
+   "type": "single",
+   "question": "Wie viel des Genoms war 2003 beim „fertigen“ Human Genome Project sequenziert?",
+   "options": [
+    {
+     "text": "Etwa 92 %",
+     "correct": true
+    },
+    {
+     "text": "Etwa 50 %"
+    },
+    {
+     "text": "Etwa 99,9 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 8"
+  },
+  {
+   "id": "hg-nukleosom",
+   "type": "single",
+   "question": "Was ist ein Nukleosom?",
+   "options": [
+    {
+     "text": "DNA, die um Histone gewickelt ist",
+     "correct": true
+    },
+    {
+     "text": "Ein Paar homologer Chromosomen"
+    },
+    {
+     "text": "Der Ansatz der Spindelfasern"
+    },
+    {
+     "text": "Eine Base mit Zucker und Phosphat",
+     "explain": "Nukleotid."
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 10"
+  },
+  {
+   "id": "hg-chromatin",
+   "type": "matching",
+   "question": "Ordne die Chromatinformen zu.",
+   "pairs": [
+    {
+     "left": "Euchromatin",
+     "right": "Locker, Gene werden abgelesen"
+    },
+    {
+     "left": "Heterochromatin",
+     "right": "Dicht, Gene meist stumm"
+    }
+   ],
+   "explanation": "Beides sind Zustände der **Interphase**. In der Metaphase ist alles maximal verdichtet.",
+   "source": "Grundbegriffe der Humangenetik, S. 10"
+  },
+  {
+   "id": "hg-4p16",
+   "type": "matching",
+   "question": "Zerlege die Genposition 4p16.3.",
+   "pairs": [
+    {
+     "left": "4",
+     "right": "Chromosom"
+    },
+    {
+     "left": "p",
+     "right": "Arm"
+    },
+    {
+     "left": "16",
+     "right": "Region und Bande"
+    },
+    {
+     "left": ".3",
+     "right": "Subbande"
+    }
+   ],
+   "explanation": "Die Folie beschriftet 16 als „Region“ und .3 als „Bande“. Streng nach ISCN: Region **1**, Bande **6**, Subbande **3** (siehe Zytogenetik).",
+   "source": "Grundbegriffe der Humangenetik, S. 11"
+  },
+  {
+   "id": "hg-anatomie",
+   "type": "matching",
+   "question": "Ordne die Teile des Chromosoms zu.",
+   "pairs": [
+    {
+     "left": "p-Arm",
+     "right": "Kurzer Arm (petit)"
+    },
+    {
+     "left": "q-Arm",
+     "right": "Langer Arm"
+    },
+    {
+     "left": "Zentromer",
+     "right": "Einschnürung, Ansatz der Spindelfasern"
+    },
+    {
+     "left": "Telomer",
+     "right": "Schutzkappe am Ende"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 11"
+  },
+  {
+   "id": "hg-loci",
+   "type": "matching",
+   "question": "Ordne den Genen ihre Position zu.",
+   "pairs": [
+    {
+     "left": "Huntingtin (HTT)",
+     "right": "4p16.3"
+    },
+    {
+     "left": "RB1 (Retinoblastom)",
+     "right": "13q14"
+    },
+    {
+     "left": "FBN1 (Marfan)",
+     "right": "15q21"
+    },
+    {
+     "left": "CFTR (Mukoviszidose)",
+     "right": "7q31.2"
+    },
+    {
+     "left": "NF1 (Neurofibromatose)",
+     "right": "17q11.2"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 11, 14, 17"
+  },
+  {
+   "id": "hg-rb1-arm",
+   "type": "single",
+   "question": "Auf welchem Arm liegt RB1 (13q14)?",
+   "options": [
+    {
+     "text": "Langer Arm von Chromosom 13",
+     "correct": true
+    },
+    {
+     "text": "Kurzer Arm von Chromosom 13"
+    },
+    {
+     "text": "Langer Arm von Chromosom 14"
+    },
+    {
+     "text": "Zentromer von Chromosom 13"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 11"
+  },
+  {
+   "id": "hg-karyo",
+   "type": "matching",
+   "question": "Unterscheide die Begriffe.",
+   "pairs": [
+    {
+     "left": "Karyogramm",
+     "right": "Das geordnete Bild der Chromosomen"
+    },
+    {
+     "left": "Karyotyp",
+     "right": "Die Formel, z. B. 46,XY"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 12"
+  },
+  {
+   "id": "hg-formeln",
+   "type": "matching",
+   "question": "Ordne den Karyotypen ihre Bedeutung zu.",
+   "pairs": [
+    {
+     "left": "46,XX",
+     "right": "Unauffällig weiblich"
+    },
+    {
+     "left": "46,XY",
+     "right": "Unauffällig männlich"
+    },
+    {
+     "left": "47,XXY",
+     "right": "Klinefelter-Syndrom"
+    },
+    {
+     "left": "47,XX,+21",
+     "right": "Trisomie 21, weiblich"
+    },
+    {
+     "left": "45,X",
+     "right": "Turner-Syndrom"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 12"
+  },
+  {
+   "id": "hg-klinefelter-bild",
+   "type": "single",
+   "question": "Welcher Karyotyp ist hier dargestellt?",
+   "options": [
+    {
+     "text": "47,XXY",
+     "correct": true
+    },
+    {
+     "text": "46,XY"
+    },
+    {
+     "text": "47,XYY"
+    },
+    {
+     "text": "45,X"
+    }
+   ],
+   "image": "images/gen-klinefelter.jpg",
+   "explanation": "Zwei X-Chromosomen und ein Y: **Klinefelter-Syndrom**.",
+   "source": "Grundbegriffe der Humangenetik, S. 12"
+  },
+  {
+   "id": "hg-ploidie",
+   "type": "matching",
+   "question": "Ordne Chromosomenzahl und Zelltyp zu.",
+   "pairs": [
+    {
+     "left": "Haploid, n = 23",
+     "right": "Keimzellen"
+    },
+    {
+     "left": "Diploid, 2n = 46",
+     "right": "Körperzellen"
+    },
+    {
+     "left": "22 Paare",
+     "right": "Autosomen"
+    },
+    {
+     "left": "1 Paar",
+     "right": "Gonosomen"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 12"
+  },
+  {
+   "id": "hg-locus",
+   "type": "matching",
+   "question": "Straße voller Häuser: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Locus",
+     "right": "Feste Adresse auf dem Chromosom"
+    },
+    {
+     "left": "Gen",
+     "right": "Das Haus mit der Bauanleitung"
+    },
+    {
+     "left": "Allel",
+     "right": "Variante des Hauses an dieser Adresse"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 14"
+  },
+  {
+   "id": "hg-zygotie-bild",
+   "type": "image",
+   "question": "Ordne die Allelkombinationen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.5,
+     "y": 77.6,
+     "answer": "Homozygot"
+    },
+    {
+     "n": 2,
+     "x": 52.7,
+     "y": 77.6,
+     "answer": "Heterozygot"
+    },
+    {
+     "n": 3,
+     "x": 85.7,
+     "y": 77.6,
+     "answer": "Hemizygot"
+    }
+   ],
+   "image": "images/gen-zygotie.jpg",
+   "explanation": "**Homozygot:** zwei gleiche Allele. **Heterozygot:** zwei verschiedene. **Hemizygot:** nur ein Allel, z. B. X-Gene beim Mann.",
+   "source": "Grundbegriffe der Humangenetik, S. 14"
+  },
+  {
+   "id": "hg-hemizygot",
+   "type": "single",
+   "question": "Warum sind Männer für X-chromosomale Gene hemizygot?",
+   "options": [
+    {
+     "text": "Sie haben nur ein X-Chromosom",
+     "correct": true
+    },
+    {
+     "text": "Ihr zweites X ist inaktiviert"
+    },
+    {
+     "text": "Ihr Y trägt dieselben Gene doppelt"
+    },
+    {
+     "text": "Sie erben beide X vom Vater"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 14"
+  },
+  {
+   "id": "hg-kodominant",
+   "type": "single",
+   "question": "Was bedeutet kodominant?",
+   "options": [
+    {
+     "text": "Beide Allele sind im Phänotyp sichtbar",
+     "correct": true
+    },
+    {
+     "text": "Ein Allel überdeckt das andere"
+    },
+    {
+     "text": "Es entsteht eine Mischform",
+     "explain": "Intermediär."
+    },
+    {
+     "text": "Kein Allel wird abgelesen"
+    }
+   ],
+   "explanation": "Beispiel: Blutgruppe **AB**.",
+   "source": "Grundbegriffe der Humangenetik, S. 14"
+  },
+  {
+   "id": "hg-pku-lehre",
+   "type": "single",
+   "question": "Was zeigt die Phenylketonurie über Genotyp und Phänotyp?",
+   "options": [
+    {
+     "text": "Bei gleichem Genotyp bestimmt die Umwelt (Diät) den Phänotyp mit",
+     "correct": true
+    },
+    {
+     "text": "Der Genotyp allein bestimmt den Phänotyp"
+    },
+    {
+     "text": "Die Diät repariert das PAH-Gen in den Leberzellen"
+    },
+    {
+     "text": "Die Krankheit ist nicht genetisch"
+    }
+   ],
+   "explanation": "Zwei defekte **PAH**-Allele. Ohne Diät: schwere Hirnschädigung. Mit Diät ab Geburt: normale Entwicklung.",
+   "source": "Grundbegriffe der Humangenetik, S. 15"
+  },
+  {
+   "id": "hg-pen-exp",
+   "type": "matching",
+   "question": "Ordne die Begriffe zu.",
+   "pairs": [
+    {
+     "left": "Penetranz",
+     "right": "OB sich das Merkmal zeigt (Anteil der Träger:innen)"
+    },
+    {
+     "left": "Expressivität",
+     "right": "WIE STARK sich das Merkmal zeigt"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 16"
+  },
+  {
+   "id": "hg-pen-bsp",
+   "type": "matching",
+   "question": "Ordne den Erkrankungen ihre Penetranz zu.",
+   "pairs": [
+    {
+     "left": "Achondroplasie, Huntington (≥ 40 CAG)",
+     "right": "100 %"
+    },
+    {
+     "left": "Erbliches Retinoblastom",
+     "right": "Ca. 90 %"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 16"
+  },
+  {
+   "id": "hg-pen-sprung",
+   "type": "single",
+   "question": "Warum kann ein dominanter Erbgang scheinbar eine Generation überspringen?",
+   "options": [
+    {
+     "text": "Reduzierte Penetranz: Träger:innen bleiben gesund, geben die Anlage aber weiter",
+     "correct": true
+    },
+    {
+     "text": "Dominante Allele werden in jeder zweiten Generation rezessiv"
+    },
+    {
+     "text": "Das Allel geht in einer Generation verloren und entsteht dann neu"
+    },
+    {
+     "text": "Weil nur Frauen die Anlage vererben"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 16"
+  },
+  {
+   "id": "hg-nf1-stufen",
+   "type": "matching",
+   "question": "Neurofibromatose Typ 1: Ordne die Ausprägung zu.",
+   "pairs": [
+    {
+     "left": "Mild",
+     "right": "Café-au-lait-Flecken"
+    },
+    {
+     "left": "Mittel",
+     "right": "Zusätzlich Neurofibrome und Lisch-Knötchen"
+    },
+    {
+     "left": "Schwer",
+     "right": "Zusätzlich plexiforme Neurofibrome und Optikusgliom"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 16"
+  },
+  {
+   "id": "hg-nf1-expr",
+   "type": "single",
+   "question": "Welche Begriffe treffen auf NF1 zu?",
+   "options": [
+    {
+     "text": "Penetranz ca. 100 %, Expressivität sehr variabel",
+     "correct": true
+    },
+    {
+     "text": "Penetranz ca. 50 %, Expressivität konstant"
+    },
+    {
+     "text": "Penetranz ca. 10 %, Expressivität variabel"
+    },
+    {
+     "text": "Penetranz und Expressivität konstant"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 17"
+  },
+  {
+   "id": "hg-nf1-steck",
+   "type": "matching",
+   "question": "Steckbrief NF1: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Gen",
+     "right": "NF1, 17q11.2"
+    },
+    {
+     "left": "Erbgang",
+     "right": "Autosomal-dominant"
+    },
+    {
+     "left": "Häufigkeit",
+     "right": "Ca. 1 : 3.000"
+    },
+    {
+     "left": "De novo",
+     "right": "Ca. 50 %"
+    },
+    {
+     "left": "Therapie",
+     "right": "MEK-Hemmer Selumetinib"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 17"
+  },
+  {
+   "id": "hg-lisch-bild",
+   "type": "single",
+   "question": "Welchen Befund zeigt die Iris und zu welcher Krankheit passt er?",
+   "options": [
+    {
+     "text": "Lisch-Knötchen, Neurofibromatose Typ 1",
+     "correct": true
+    },
+    {
+     "text": "Ectopia lentis, Marfan-Syndrom"
+    },
+    {
+     "text": "Arcus lipoides, Familiäre Hypercholesterinämie"
+    },
+    {
+     "text": "Leukokorie, Retinoblastom"
+    }
+   ],
+   "image": "images/gen-lisch.jpg",
+   "explanation": "Lisch-Knötchen sind gutartige, bräunliche Hamartome der Iris.",
+   "source": "Grundbegriffe der Humangenetik, S. 17"
+  },
+  {
+   "id": "hg-nf1-zeichen",
+   "type": "multiple",
+   "question": "Welche Zeichen gehören zu NF1?",
+   "options": [
+    {
+     "text": "Café-au-lait-Flecken",
+     "correct": true
+    },
+    {
+     "text": "Axilläres Freckling",
+     "correct": true
+    },
+    {
+     "text": "Lisch-Knötchen",
+     "correct": true
+    },
+    {
+     "text": "Plexiformes Neurofibrom",
+     "correct": true
+    },
+    {
+     "text": "Linsenluxation",
+     "explain": "Marfan."
+    },
+    {
+     "text": "Xanthome",
+     "explain": "Familiäre Hypercholesterinämie."
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 17"
+  },
+  {
+   "id": "hg-rp",
+   "type": "multiple",
+   "question": "Was gilt für Retinitis pigmentosa?",
+   "options": [
+    {
+     "text": "Häufigste erbliche Netzhautdystrophie, ca. 1 : 4.000",
+     "correct": true
+    },
+    {
+     "text": "Über 80 beteiligte Gene",
+     "correct": true
+    },
+    {
+     "text": "Beginnt mit Nachtblindheit, dann Tunnelblick",
+     "correct": true
+    },
+    {
+     "text": "Gentherapie bei RPE65-Varianten",
+     "correct": true
+    },
+    {
+     "text": "Nur autosomal-dominant",
+     "explain": "AD, AR und X-chromosomal möglich."
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 18"
+  },
+  {
+   "id": "hg-heterogen",
+   "type": "single",
+   "question": "Wie nennt man es, wenn viele verschiedene Gene dieselbe Krankheit auslösen?",
+   "options": [
+    {
+     "text": "Genetische Heterogenität",
+     "correct": true
+    },
+    {
+     "text": "Pleiotropie",
+     "explain": "Ein Gen, viele Merkmale."
+    },
+    {
+     "text": "Variable Expressivität"
+    },
+    {
+     "text": "Antizipation"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 18"
+  },
+  {
+   "id": "hg-mut-groesse",
+   "type": "matching",
+   "question": "Mutationen nach Größe: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Genommutation",
+     "right": "Ganze Chromosomen, z. B. Trisomie"
+    },
+    {
+     "left": "Chromosomenmutation",
+     "right": "Teile von Chromosomen"
+    },
+    {
+     "left": "Genmutation",
+     "right": "Ein Gen, kleinste Form Punktmutation"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 20"
+  },
+  {
+   "id": "hg-mut-herkunft",
+   "type": "matching",
+   "question": "Mutationen nach Herkunft: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Spontan",
+     "right": "Kopierfehler bei der Replikation"
+    },
+    {
+     "left": "Induziert",
+     "right": "Strahlung, Chemikalien"
+    },
+    {
+     "left": "De novo",
+     "right": "Erstmals in der Familie"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 20"
+  },
+  {
+   "id": "hg-mut-zellen",
+   "type": "matching",
+   "question": "Mutationen nach Zelltyp: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Keimbahn",
+     "right": "In allen Zellen, vererbbar"
+    },
+    {
+     "left": "Somatisch",
+     "right": "Nur in einem Teil der Zellen, nicht vererbbar"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 20"
+  },
+  {
+   "id": "hg-mut-wirkung",
+   "type": "matching",
+   "question": "Mutationen nach Wirkung: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Loss-of-Function",
+     "right": "Funktionsverlust"
+    },
+    {
+     "left": "Gain-of-Function",
+     "right": "Überaktiv oder neue Funktion"
+    },
+    {
+     "left": "Dominant-negativ",
+     "right": "Stört das gesunde Protein"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 20, 24"
+  },
+  {
+   "id": "hg-begriffe",
+   "type": "matching",
+   "question": "Ordne die Mutationsbegriffe zu.",
+   "pairs": [
+    {
+     "left": "Stille Mutation",
+     "right": "Aminosäure bleibt gleich"
+    },
+    {
+     "left": "Spleiß-Mutation",
+     "right": "RNA wird falsch geschnitten"
+    },
+    {
+     "left": "Frameshift",
+     "right": "Leseraster verschoben"
+    },
+    {
+     "left": "Treibermutation",
+     "right": "Wachstumsvorteil für die Zelle"
+    },
+    {
+     "left": "Off-target-Mutation",
+     "right": "Ungewollte Änderung beim Genom-Editieren"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 21"
+  },
+  {
+   "id": "hg-trunk",
+   "type": "single",
+   "question": "Was ist eine trunkierende Mutation?",
+   "options": [
+    {
+     "text": "Sie führt zu einem verkürzten Genprodukt",
+     "correct": true
+    },
+    {
+     "text": "Sie verlängert das Protein"
+    },
+    {
+     "text": "Sie tauscht nur eine Aminosäure"
+    },
+    {
+     "text": "Sie verändert das Protein nicht"
+    }
+   ],
+   "explanation": "Typisch sind **Nonsense** und **Frameshift**.",
+   "source": "Grundbegriffe der Humangenetik, S. 21"
+  },
+  {
+   "id": "hg-still-harmlos",
+   "type": "single",
+   "question": "Warum ist eine stille Mutation nicht immer harmlos?",
+   "options": [
+    {
+     "text": "Sie kann das Spleißen stören",
+     "correct": true
+    },
+    {
+     "text": "Sie verschiebt das Leseraster"
+    },
+    {
+     "text": "Sie erzeugt ein Stoppcodon"
+    },
+    {
+     "text": "Sie verdoppelt das Gen"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 21"
+  },
+  {
+   "id": "hg-satz",
+   "type": "matching",
+   "question": "„SIE SAH DEN HUT“: Ordne den Mutationstyp zu.",
+   "pairs": [
+    {
+     "left": "SIE SAH DEN MUT",
+     "right": "Missense"
+    },
+    {
+     "left": "SIE SAH DEN ■",
+     "right": "Nonsense"
+    },
+    {
+     "left": "SIE AHD ENH UT",
+     "right": "Frameshift"
+    },
+    {
+     "left": "SIE SAH HUT",
+     "right": "In-frame-Deletion"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 21, 23"
+  },
+  {
+   "id": "hg-typ-bsp",
+   "type": "matching",
+   "question": "Ordne den Mutationstypen ihr Beispiel zu.",
+   "pairs": [
+    {
+     "left": "Missense",
+     "right": "Achondroplasie (FGFR3 p.Gly380Arg)"
+    },
+    {
+     "left": "Nonsense",
+     "right": "Dravet-Syndrom (SCN1A)"
+    },
+    {
+     "left": "Frameshift",
+     "right": "Duchenne (DMD)"
+    },
+    {
+     "left": "In-frame-Deletion",
+     "right": "Mukoviszidose (p.Phe508del)"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 23"
+  },
+  {
+   "id": "hg-nmd",
+   "type": "single",
+   "question": "Was ist NMD?",
+   "options": [
+    {
+     "text": "Abbau von mRNA mit vorzeitigem Stoppcodon",
+     "correct": true
+    },
+    {
+     "text": "Neubildung mitochondrialer DNA"
+    },
+    {
+     "text": "Fehlverteilung von Chromosomen"
+    },
+    {
+     "text": "Methylierung des Promotors"
+    }
+   ],
+   "explanation": "Nonsense-vermittelter mRNA-Abbau. Folge: Oft entsteht **gar kein** Protein statt eines verkürzten.",
+   "source": "Grundbegriffe der Humangenetik, S. 23"
+  },
+  {
+   "id": "hg-raster",
+   "type": "single",
+   "question": "Eine Deletion umfasst 3 Basen. Was passiert mit dem Leseraster?",
+   "options": [
+    {
+     "text": "Es bleibt erhalten, eine Aminosäure fehlt",
+     "correct": true
+    },
+    {
+     "text": "Es verschiebt sich"
+    },
+    {
+     "text": "Es entsteht immer ein Stoppcodon"
+    },
+    {
+     "text": "Das Protein wird nicht abgelesen"
+    }
+   ],
+   "explanation": "Faustregel: **durch 3 teilbar = in-frame**, sonst Frameshift.",
+   "source": "Grundbegriffe der Humangenetik, S. 23"
+  },
+  {
+   "id": "hg-poly",
+   "type": "single",
+   "question": "Ab welcher Häufigkeit spricht man von einem Polymorphismus?",
+   "options": [
+    {
+     "text": "Ab 1 % der Allele",
+     "correct": true
+    },
+    {
+     "text": "Ab 0,01 % der Allele"
+    },
+    {
+     "text": "Ab 10 % der Allele"
+    },
+    {
+     "text": "Ab 50 % der Allele"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 22"
+  },
+  {
+   "id": "hg-poly-aus",
+   "type": "multiple",
+   "question": "Welche Aussagen stimmen?",
+   "options": [
+    {
+     "text": "Die Blutgruppe AB0 ist ein Polymorphismus",
+     "correct": true
+    },
+    {
+     "text": "SNPs sind die häufigste Form",
+     "correct": true
+    },
+    {
+     "text": "Pro Genom gibt es etwa 4–5 Millionen Abweichungen",
+     "correct": true
+    },
+    {
+     "text": "Häufig heißt nicht automatisch harmlos",
+     "correct": true
+    },
+    {
+     "text": "F508del ist harmlos, weil es häufig ist",
+     "explain": "Ca. 1 % und trotzdem krankheitsverursachend."
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 22"
+  },
+  {
+   "id": "hg-multall",
+   "type": "single",
+   "question": "Was bedeutet multiple Allelie?",
+   "options": [
+    {
+     "text": "Mehr als zwei Allele eines Gens in der Bevölkerung",
+     "correct": true
+    },
+    {
+     "text": "Ein Mensch hat mehr als zwei Allele"
+    },
+    {
+     "text": "Viele Gene für ein Merkmal"
+    },
+    {
+     "text": "Ein Gen für viele Merkmale"
+    }
+   ],
+   "explanation": "Beispiel **AB0**: A, B und 0. Ein einzelner Mensch hat trotzdem nur **zwei** davon.",
+   "source": "Grundbegriffe der Humangenetik, S. 22"
+  },
+  {
+   "id": "hg-lof-rez",
+   "type": "single",
+   "question": "Warum führen Loss-of-Function-Mutationen oft zu rezessiven Krankheiten?",
+   "options": [
+    {
+     "text": "Ein gesundes Allel mit 50 % Funktion reicht meist aus",
+     "correct": true
+    },
+    {
+     "text": "Das defekte Allel stört das Protein des gesunden Allels"
+    },
+    {
+     "text": "Das Protein wird überaktiv"
+    },
+    {
+     "text": "Beide Allele werden abgeschaltet"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 24"
+  },
+  {
+   "id": "hg-haplo",
+   "type": "single",
+   "question": "Was ist Haploinsuffizienz?",
+   "options": [
+    {
+     "text": "50 % des Proteins reichen nicht, daher dominant",
+     "correct": true
+    },
+    {
+     "text": "Die Zelle hat nur 23 Chromosomen"
+    },
+    {
+     "text": "Ein Allel stört das andere aktiv",
+     "explain": "Dominant-negativ."
+    },
+    {
+     "text": "Beide Allele sind defekt"
+    }
+   ],
+   "explanation": "Beispiel: **Dravet-Syndrom** (SCN1A).",
+   "source": "Grundbegriffe der Humangenetik, S. 24"
+  },
+  {
+   "id": "hg-domneg",
+   "type": "single",
+   "question": "Warum bleibt bei dominant-negativer Osteogenesis imperfecta nur ca. 25 % intaktes Kollagen?",
+   "options": [
+    {
+     "text": "Schon eine defekte Kette macht die Tripelhelix defekt",
+     "correct": true
+    },
+    {
+     "text": "Das gesunde Allel wird durch Methylierung abgeschaltet"
+    },
+    {
+     "text": "Es fehlt Vitamin C"
+    },
+    {
+     "text": "Das Gen liegt auf dem X-Chromosom"
+    }
+   ],
+   "explanation": "Kollagen Typ I enthält **zwei α1-Ketten** (COL1A1). Beide sind nur in ½ × ½ = **¼** der Fälle gesund.",
+   "source": "Grundbegriffe der Humangenetik, S. 24"
+  },
+  {
+   "id": "hg-wirk-bsp",
+   "type": "matching",
+   "question": "Ordne den Krankheiten den Mechanismus zu.",
+   "pairs": [
+    {
+     "left": "Mukoviszidose",
+     "right": "Loss-of-Function, rezessiv"
+    },
+    {
+     "left": "Dravet-Syndrom",
+     "right": "Haploinsuffizienz, dominant"
+    },
+    {
+     "left": "Achondroplasie",
+     "right": "Gain-of-Function, dominant"
+    },
+    {
+     "left": "Osteogenesis imperfecta",
+     "right": "Dominant-negativ"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 24"
+  },
+  {
+   "id": "hg-glossar",
+   "type": "matching",
+   "question": "Englische Fachbegriffe: Ordne zu.",
+   "pairs": [
+    {
+     "left": "germline",
+     "right": "Keimbahn"
+    },
+    {
+     "left": "frameshift",
+     "right": "Leserasterverschiebung"
+    },
+    {
+     "left": "de novo variant",
+     "right": "Neumutation"
+    },
+    {
+     "left": "newborn screening",
+     "right": "Neugeborenen-Screening"
+    },
+    {
+     "left": "loss of function",
+     "right": "Funktionsverlust"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 25"
+  },
+  {
+   "id": "hg-gesunde-eltern",
+   "type": "single",
+   "question": "Wie können gesunde Eltern ein Kind mit einer dominanten Erkrankung bekommen?",
+   "options": [
+    {
+     "text": "Durch eine De-novo-Mutation",
+     "correct": true
+    },
+    {
+     "text": "Das ist nicht möglich"
+    },
+    {
+     "text": "Nur durch Blutsverwandtschaft"
+    },
+    {
+     "text": "Nur durch falsche Ernährung"
+    }
+   ],
+   "source": "Grundbegriffe der Humangenetik, S. 26"
+  }
+ ]
+}

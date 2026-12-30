@@ -1,0 +1,1119 @@
+{
+ "chapter": "VL 8 – Gastrulation und Keimscheibe",
+ "source": "Skript Embryologie, S. 86–99",
+ "questions": [
+  {
+   "id": "gas-tag14-form",
+   "type": "single",
+   "question": "Welche Form hat der Keim an Tag 14?",
+   "options": [
+    {
+     "text": "Flache, zweischichtige Scheibe",
+     "correct": true
+    },
+    {
+     "text": "Dreischichtige Scheibe",
+     "explain": "Ab etwa Tag 17."
+    },
+    {
+     "text": "Abgefalteter Zylinder",
+     "explain": "Ab der 4. Woche."
+    },
+    {
+     "text": "Kugeliger Zellhaufen",
+     "explain": "Morula."
+    }
+   ],
+   "source": "Skript Embryologie, S. 87"
+  },
+  {
+   "id": "gas-randbogen",
+   "type": "single",
+   "question": "Was ist der vordere Randbogen?",
+   "options": [
+    {
+     "text": "Verdickung aus zylindrischen Hypoblastzellen am kranialen Pol",
+     "correct": true
+    },
+    {
+     "text": "Verdickung des Epiblasten am kaudalen Pol",
+     "explain": "Das ist der Primitivstreifen."
+    },
+    {
+     "text": "Rand der Plazenta"
+    },
+    {
+     "text": "Verbindung zwischen Amnion und Chorion"
+    }
+   ],
+   "explanation": "Er markiert den **vorderen Pol** und wirkt als Organisationszentrum für die kraniokaudale Achse. Sobald vorne und hinten feststehen, stehen auch **rechts und links** fest.",
+   "source": "Skript Embryologie, S. 87"
+  },
+  {
+   "id": "gas-t14-schema-bild",
+   "type": "image",
+   "question": "Keim an Tag 14: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 63.8,
+     "y": 13.9,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 2,
+     "x": 16.5,
+     "y": 29.0,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 3,
+     "x": 21.4,
+     "y": 46.3,
+     "answer": "Vorderer Randbogen"
+    },
+    {
+     "n": 4,
+     "x": 70.5,
+     "y": 54.1,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 5,
+     "x": 61.6,
+     "y": 85.8,
+     "answer": "Dottersack"
+    }
+   ],
+   "image": "images/t14-schema.jpg",
+   "source": "Skript Embryologie, S. 87"
+  },
+  {
+   "id": "gas-t14-foto-bild-1",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.5,
+     "y": 13.3,
+     "answer": "Lakunäres Netzwerk mit mütterlichem Blut"
+    },
+    {
+     "n": 2,
+     "x": 8.3,
+     "y": 36.2,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 3,
+     "x": 81.7,
+     "y": 42.2,
+     "answer": "Amnion"
+    },
+    {
+     "n": 4,
+     "x": 86.2,
+     "y": 51.6,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 5,
+     "x": 81.3,
+     "y": 71.1,
+     "answer": "Dottersackwand"
+    }
+   ],
+   "distractors": [
+    "Parietales extraembryonales Mesoderm",
+    "Amnionhöhle",
+    "Epiblast"
+   ],
+   "image": "images/t14-foto.jpg",
+   "explanation": "**Präparat:** Schnitt durch einen etwa 14 Tage alten Keim im Endometrium.\n\n**Woran du es erkennst:** Zweischichtige Keimscheibe zwischen kleiner Amnionhöhle und Dottersack, außen große Chorionhöhle und Primärzotten.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Lakunäres Netzwerk mit mütterlichem Blut:** Heller Raum zwischen den Zotten, außerhalb des Keims.\n**2 Haftstiel:** Dichter Gewebestrang, der den Keim mit der Wand verbindet.\n**3 Amnion:** Dünnes Häutchen über der Keimscheibe.\n**4 Hypoblast:** Untere, dünne Lage der Keimscheibe.\n**5 Dottersackwand:** Dünne Wand des unteren runden Hohlraums.\n\n**Hintergrund:** Kranial verdickt sich der Hypoblast, kaudal beginnt der Primitivstreifen.",
+   "source": "Skript Embryologie, S. 86",
+   "blind": true
+  },
+  {
+   "id": "gas-t14-foto-bild-2",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.9,
+     "y": 21.7,
+     "answer": "Parietales extraembryonales Mesoderm"
+    },
+    {
+     "n": 2,
+     "x": 12.0,
+     "y": 41.1,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 3,
+     "x": 81.9,
+     "y": 48.9,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 4,
+     "x": 10.9,
+     "y": 67.0,
+     "answer": "Sekundärer Dottersack"
+    },
+    {
+     "n": 5,
+     "x": 81.9,
+     "y": 85.2,
+     "answer": "Extraembryonales Zölom (Chorionhöhle)"
+    }
+   ],
+   "distractors": [
+    "Haftstiel",
+    "Amnion",
+    "Hypoblast"
+   ],
+   "image": "images/t14-foto.jpg",
+   "explanation": "**Präparat:** Schnitt durch einen etwa 14 Tage alten Keim im Endometrium.\n\n**Woran du es erkennst:** Zweischichtige Keimscheibe zwischen kleiner Amnionhöhle und Dottersack, außen große Chorionhöhle und Primärzotten.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Parietales extraembryonales Mesoderm:** Lockere Lage innen an der Chorionwand.\n**2 Amnionhöhle:** Schmaler Raum über der Keimscheibe.\n**3 Epiblast:** Obere, dicke Lage der Keimscheibe.\n**4 Sekundärer Dottersack:** Runder Hohlraum unter der Keimscheibe.\n**5 Extraembryonales Zölom (Chorionhöhle):** Großer heller Raum um den ganzen Keim.\n\n**Hintergrund:** Kranial verdickt sich der Hypoblast, kaudal beginnt der Primitivstreifen.",
+   "source": "Skript Embryologie, S. 86",
+   "blind": true
+  },
+  {
+   "id": "gas-definition",
+   "type": "single",
+   "question": "Was passiert bei der Gastrulation?",
+   "options": [
+    {
+     "text": "Aus der zweischichtigen Keimscheibe entstehen drei Keimblätter",
+     "correct": true
+    },
+    {
+     "text": "Aus der Neuralplatte entsteht das Neuralrohr",
+     "explain": "Neurulation."
+    },
+    {
+     "text": "Die Blastozyste nistet sich ein",
+     "explain": "Implantation."
+    },
+    {
+     "text": "Der flache Embryo wird zum Zylinder",
+     "explain": "Abfaltung."
+    }
+   ],
+   "explanation": "Gaster = Magen. Lewis Wolpert nannte die Gastrulation den wichtigsten Zeitpunkt im Leben.",
+   "source": "Skript Embryologie, S. 89–90"
+  },
+  {
+   "id": "gas-woche",
+   "type": "single",
+   "question": "In welcher Embryonalwoche läuft die Gastrulation ab?",
+   "options": [
+    {
+     "text": "3. Woche",
+     "correct": true
+    },
+    {
+     "text": "1. Woche"
+    },
+    {
+     "text": "5. Woche"
+    },
+    {
+     "text": "8. Woche"
+    }
+   ],
+   "source": "Skript Embryologie, S. 89–90"
+  },
+  {
+   "id": "gas-erstes-zeichen",
+   "type": "single",
+   "question": "Was ist das erste Zeichen der Gastrulation?",
+   "options": [
+    {
+     "text": "Primitivstreifen",
+     "correct": true
+    },
+    {
+     "text": "Neuralrinne"
+    },
+    {
+     "text": "Somiten"
+    },
+    {
+     "text": "Chorda dorsalis"
+    }
+   ],
+   "explanation": "Er erscheint um Tag 14/15 am **hinteren (kaudalen)** Rand der Keimscheibe.",
+   "source": "Skript Embryologie, S. 91"
+  },
+  {
+   "id": "gas-streifen-ort",
+   "type": "single",
+   "question": "Wo entsteht der Primitivstreifen?",
+   "options": [
+    {
+     "text": "Am kaudalen Rand im Epiblast",
+     "correct": true
+    },
+    {
+     "text": "Am kranialen Rand im Hypoblast"
+    },
+    {
+     "text": "In der Mitte des Endoderms"
+    },
+    {
+     "text": "Im Trophoblasten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 91"
+  },
+  {
+   "id": "gas-streifen-wie",
+   "type": "single",
+   "question": "Wodurch entsteht der Primitivstreifen?",
+   "options": [
+    {
+     "text": "Intraepitheliale Zellwanderung und lokale Proliferation",
+     "correct": true
+    },
+    {
+     "text": "Apoptose der Hypoblastzellen"
+    },
+    {
+     "text": "Verschmelzung von Zellen zu einem Synzytium"
+    },
+    {
+     "text": "Einwanderung mütterlicher Zellen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 91"
+  },
+  {
+   "id": "gas-emt",
+   "type": "single",
+   "question": "Wie nennt man die Umwandlung der Epiblastzellen in wandernde Mesenchymzellen?",
+   "options": [
+    {
+     "text": "Epithelial-mesenchymale Umwandlung (Ingression)",
+     "correct": true
+    },
+    {
+     "text": "Delamination",
+     "explain": "So entsteht der Hypoblast."
+    },
+    {
+     "text": "Kompaktierung (Bildung von Tight Junctions)",
+     "explain": "Morula."
+    },
+    {
+     "text": "Induktion"
+    }
+   ],
+   "explanation": "Polarisierte Zelle, dann rund, dann vieleckig mit Fortsätzen. Die Zellen verlieren ihre Schlussleisten.",
+   "source": "Skript Embryologie, S. 91"
+  },
+  {
+   "id": "gas-emt-reihe",
+   "type": "order",
+   "question": "Ordne die Schritte der Ingression.",
+   "items": [
+    "Epiblast verdickt sich am hinteren Rand",
+    "Basalmembran unter dem Primitivstreifen löst sich auf",
+    "Zellen lösen sich aus dem Schlussleistennetz",
+    "Zellen wandern zwischen Epiblast und Hypoblast",
+    "Mesoderm breitet sich als drittes Keimblatt aus"
+   ],
+   "source": "Skript Embryologie, S. 91–92"
+  },
+  {
+   "id": "gas-drittes-kb",
+   "type": "single",
+   "question": "Wodurch entsteht das dritte Keimblatt?",
+   "options": [
+    {
+     "text": "Durch Zellwanderung aus dem Epiblasten",
+     "correct": true
+    },
+    {
+     "text": "Durch Teilung des Hypoblasten"
+    },
+    {
+     "text": "Durch Abspaltung vom Trophoblasten"
+    },
+    {
+     "text": "Durch Faltung des Endoderms"
+    }
+   ],
+   "explanation": "Kam als Altfrage 2026.",
+   "source": "Skript Embryologie, S. 91"
+  },
+  {
+   "id": "gas-mesenchym",
+   "type": "single",
+   "question": "Was kennzeichnet das Mesoderm als neue Zellform?",
+   "options": [
+    {
+     "text": "Unpolarisierte Zellen (Mesenchym)",
+     "correct": true
+    },
+    {
+     "text": "Polarisierte Zellen mit Basalmembran"
+    },
+    {
+     "text": "Vielkernige Zellen ohne Grenzen"
+    },
+    {
+     "text": "Zellen mit Flimmerhaaren"
+    }
+   ],
+   "source": "Skript Embryologie, S. 90"
+  },
+  {
+   "id": "gas-knoten",
+   "type": "single",
+   "question": "Was ist der Primitivknoten (Hensen-Knoten)?",
+   "options": [
+    {
+     "text": "Zellverdichtung am kranialen Ende des Primitivstreifens",
+     "correct": true
+    },
+    {
+     "text": "Zellverdichtung am kaudalen Ende des Primitivstreifens"
+    },
+    {
+     "text": "Vorläufer des Haftstiels"
+    },
+    {
+     "text": "Verdickung des vorderen Randbogens"
+    }
+   ],
+   "source": "Skript Embryologie, S. 92, 94"
+  },
+  {
+   "id": "gas-begriffe",
+   "type": "matching",
+   "question": "Ordne die Begriffe zu.",
+   "pairs": [
+    {
+     "left": "Primitivstreifen",
+     "right": "Verdickung des Epiblasten"
+    },
+    {
+     "left": "Primitivrinne",
+     "right": "Einsenkung entlang des Primitivstreifens"
+    },
+    {
+     "left": "Primitivknoten",
+     "right": "Verdichtung am kranialen Ende"
+    },
+    {
+     "left": "Primitivgrube",
+     "right": "Einsenkung im Primitivknoten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 91–94"
+  },
+  {
+   "id": "gas-knoten-wandert",
+   "type": "single",
+   "question": "Warum verändert der Primitivknoten seine Lage im Embryo?",
+   "options": [
+    {
+     "text": "Weil der Embryo nach kaudal wächst",
+     "correct": true
+    },
+    {
+     "text": "Weil er aktiv in das Amnion wandert"
+    },
+    {
+     "text": "Weil er vom Haftstiel gezogen wird"
+    },
+    {
+     "text": "Weil der Dottersack schrumpft"
+    }
+   ],
+   "explanation": "Hinweis: Das Skript schreibt, der Knoten wandere durch das Wachstum des Embryos nach kaudal „von kaudal nach kranial“. Der Streifen verlängert sich zunächst nach kranial. Später bildet er sich nach kaudal zurück.",
+   "source": "Skript Embryologie, S. 92"
+  },
+  {
+   "id": "gas-gene",
+   "type": "multiple",
+   "question": "Welche Faktoren steuern die Umwandlung der Zellen im Primitivstreifen?",
+   "options": [
+    {
+     "text": "Brachyury",
+     "correct": true
+    },
+    {
+     "text": "Nodal",
+     "correct": true
+    },
+    {
+     "text": "Inhibitoren",
+     "correct": true
+    },
+    {
+     "text": "SRY",
+     "explain": "Bestimmt das Geschlecht."
+    },
+    {
+     "text": "hCG"
+    }
+   ],
+   "source": "Skript Embryologie, S. 92"
+  },
+  {
+   "id": "gas-endoderm",
+   "type": "matching",
+   "question": "Ordne die Keimblätter ihrer Entstehung zu.",
+   "pairs": [
+    {
+     "left": "Ektoderm",
+     "right": "Verbleibende Zellen des Epiblasten"
+    },
+    {
+     "left": "Mesoderm",
+     "right": "Eingewanderte Zellen zwischen Epiblast und Hypoblast"
+    },
+    {
+     "left": "Endoderm",
+     "right": "Epiblastzellen, die den Hypoblasten verdrängen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 95"
+  },
+  {
+   "id": "gas-hypoblast-schicksal",
+   "type": "single",
+   "question": "Was geschieht bei der Gastrulation mit dem Hypoblasten?",
+   "options": [
+    {
+     "text": "Er wird von Epiblastzellen verdrängt, die das Endoderm bilden",
+     "correct": true
+    },
+    {
+     "text": "Er wird zum Mesoderm zwischen Ektoderm und Endoderm"
+    },
+    {
+     "text": "Er wird zum Ektoderm"
+    },
+    {
+     "text": "Er bildet die Chorda dorsalis"
+    }
+   ],
+   "source": "Skript Embryologie, S. 95"
+  },
+  {
+   "id": "gas-pgc",
+   "type": "single",
+   "question": "Wohin wandern Urkeimzellen während der Gastrulation?",
+   "options": [
+    {
+     "text": "Über die Primitivrinne in das extraembryonale Mesoderm von Allantois und Dottersack",
+     "correct": true
+    },
+    {
+     "text": "Über die Neuralrinne in die Anlagen der Spinalganglien"
+    },
+    {
+     "text": "In die Somiten"
+    },
+    {
+     "text": "In die Chorionzotten"
+    }
+   ],
+   "explanation": "Dort bleiben sie von Gastrulation, Neurulation und Organogenese unbeeinflusst. Erst in der **5. Woche** besiedeln sie die Gonadenanlagen.",
+   "source": "Skript Embryologie, S. 94"
+  },
+  {
+   "id": "gas-haftstiel-bild",
+   "type": "image",
+   "question": "Keimscheibe zu Beginn der 3. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.0,
+     "y": 14.6,
+     "answer": "Amnionepithel"
+    },
+    {
+     "n": 2,
+     "x": 54.1,
+     "y": 22.2,
+     "answer": "Zweischichtige Keimscheibe"
+    },
+    {
+     "n": 3,
+     "x": 13.4,
+     "y": 36.5,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 4,
+     "x": 66.9,
+     "y": 39.7,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 5,
+     "x": 15.6,
+     "y": 62.5,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 6,
+     "x": 60.9,
+     "y": 80.1,
+     "answer": "Dottersack"
+    }
+   ],
+   "image": "images/gas-haftstiel.jpg",
+   "source": "Skript Embryologie, S. 90"
+  },
+  {
+   "id": "gas-streifen-quer-bild",
+   "type": "image",
+   "question": "Querschnitt durch den Primitivstreifen: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.6,
+     "y": 16.0,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 2,
+     "x": 29.9,
+     "y": 39.1,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 3,
+     "x": 23.3,
+     "y": 72.2,
+     "answer": "Mesoderm"
+    },
+    {
+     "n": 4,
+     "x": 74.7,
+     "y": 73.9,
+     "answer": "Hypoblast"
+    }
+   ],
+   "image": "images/gas-streifen-quer.jpg",
+   "source": "Skript Embryologie, S. 91"
+  },
+  {
+   "id": "gas-streifen-auf-bild",
+   "type": "image",
+   "question": "Aufsicht auf die Keimscheibe: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.8,
+     "y": 25.8,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 2,
+     "x": 53.4,
+     "y": 38.4,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 3,
+     "x": 51.5,
+     "y": 60.5,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 4,
+     "x": 51.5,
+     "y": 75.1,
+     "answer": "Dottersack mit extraembryonalem Mesoderm"
+    },
+    {
+     "n": 5,
+     "x": 28.9,
+     "y": 81.6,
+     "answer": "Kaudal"
+    }
+   ],
+   "image": "images/gas-streifen-auf.jpg",
+   "source": "Skript Embryologie, S. 91"
+  },
+  {
+   "id": "gas-knoten-quer-bild-1",
+   "type": "image",
+   "question": "Einwanderung der Zellen im Schnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.0,
+     "y": 10.1,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 2,
+     "x": 66.0,
+     "y": 27.2,
+     "answer": "Extraembryonales Mesoderm"
+    },
+    {
+     "n": 3,
+     "x": 68.3,
+     "y": 49.4,
+     "answer": "Endoderm"
+    },
+    {
+     "n": 4,
+     "x": 69.8,
+     "y": 76.2,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Primitivknoten",
+    "Amnion",
+    "Primitivgrube"
+   ],
+   "image": "images/gas-knoten-quer.jpg",
+   "source": "Skript Embryologie, S. 92"
+  },
+  {
+   "id": "gas-knoten-quer-bild-2",
+   "type": "image",
+   "question": "Einwanderung der Zellen im Schnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 55.5,
+     "y": 10.1,
+     "answer": "Primitivknoten"
+    },
+    {
+     "n": 2,
+     "x": 23.4,
+     "y": 34.6,
+     "answer": "Amnion"
+    },
+    {
+     "n": 3,
+     "x": 23.0,
+     "y": 56.5,
+     "answer": "Primitivgrube"
+    },
+    {
+     "n": 4,
+     "x": 20.6,
+     "y": 77.6,
+     "answer": "Hypoblast"
+    }
+   ],
+   "distractors": [
+    "Extraembryonales Mesoderm",
+    "Endoderm",
+    "Dottersack"
+   ],
+   "image": "images/gas-knoten-quer.jpg",
+   "source": "Skript Embryologie, S. 92"
+  },
+  {
+   "id": "gas-knoten-auf-bild",
+   "type": "image",
+   "question": "Aufsicht mit Primitivknoten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.5,
+     "y": 14.9,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 2,
+     "x": 59.5,
+     "y": 62.3,
+     "answer": "Primitivknoten"
+    },
+    {
+     "n": 3,
+     "x": 58.1,
+     "y": 75.5,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 4,
+     "x": 55.7,
+     "y": 88.4,
+     "answer": "Primitivrinne"
+    }
+   ],
+   "image": "images/gas-knoten-auf.jpg",
+   "source": "Skript Embryologie, S. 92"
+  },
+  {
+   "id": "gas-epiblast-3d-bild",
+   "type": "image",
+   "question": "Aufsicht auf den Epiblasten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.4,
+     "y": 44.1,
+     "answer": "Primitivknoten"
+    },
+    {
+     "n": 2,
+     "x": 68.4,
+     "y": 52.6,
+     "answer": "Primitivrinne"
+    },
+    {
+     "n": 3,
+     "x": 66.7,
+     "y": 82.2,
+     "answer": "Haftstiel"
+    }
+   ],
+   "image": "images/gas-epiblast-3d.jpg",
+   "source": "Skript Embryologie, S. 93"
+  },
+  {
+   "id": "gas-mig-auf-bild-1",
+   "type": "image",
+   "question": "Wanderwege der Mesodermzellen in der Aufsicht: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.1,
+     "y": 8.3,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 2,
+     "x": 54.9,
+     "y": 29.4,
+     "answer": "Dottersack mit extraembryonalem Mesoderm"
+    },
+    {
+     "n": 3,
+     "x": 61.0,
+     "y": 49.8,
+     "answer": "Primitivgrube"
+    },
+    {
+     "n": 4,
+     "x": 46.9,
+     "y": 93.7,
+     "answer": "Haftstiel"
+    }
+   ],
+   "distractors": [
+    "Schnittrand des Amnions",
+    "Primitivknoten",
+    "Primitivrinne im Primitivstreifen"
+   ],
+   "image": "images/gas-mig-auf.jpg",
+   "source": "Skript Embryologie, S. 94"
+  },
+  {
+   "id": "gas-mig-auf-bild-2",
+   "type": "image",
+   "question": "Wanderwege der Mesodermzellen in der Aufsicht: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.9,
+     "y": 17.4,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 2,
+     "x": 59.2,
+     "y": 40.9,
+     "answer": "Primitivknoten"
+    },
+    {
+     "n": 3,
+     "x": 50.2,
+     "y": 72.3,
+     "answer": "Primitivrinne im Primitivstreifen"
+    }
+   ],
+   "distractors": [
+    "Dottersack mit extraembryonalem Mesoderm",
+    "Primitivgrube",
+    "Haftstiel"
+   ],
+   "image": "images/gas-mig-auf.jpg",
+   "source": "Skript Embryologie, S. 94"
+  },
+  {
+   "id": "gas-mig-quer-bild",
+   "type": "image",
+   "question": "Keimblattbildung im Querschnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 33.6,
+     "y": 20.5,
+     "answer": "Primitivknoten"
+    },
+    {
+     "n": 2,
+     "x": 58.8,
+     "y": 22.2,
+     "answer": "Primitivrinne im Primitivstreifen"
+    },
+    {
+     "n": 3,
+     "x": 85.4,
+     "y": 39.0,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 4,
+     "x": 10.7,
+     "y": 44.3,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 5,
+     "x": 25.7,
+     "y": 91.7,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 6,
+     "x": 62.4,
+     "y": 92.2,
+     "answer": "Migrierende Mesodermzelle"
+    }
+   ],
+   "image": "images/gas-mig-quer.jpg",
+   "source": "Skript Embryologie, S. 94–95"
+  },
+  {
+   "id": "kb-derivate",
+   "type": "matching",
+   "question": "Ordne die Gewebe ihrem Keimblatt zu.",
+   "pairs": [
+    {
+     "left": "Neuroektoderm",
+     "right": "Nervensystem und Sinnesorgane"
+    },
+    {
+     "left": "Oberflächenektoderm",
+     "right": "Haut und Hautanhangsgebilde"
+    },
+    {
+     "left": "Mesoderm",
+     "right": "Bewegungsapparat, Herz und Kreislauf, Urogenitalsystem"
+    },
+    {
+     "left": "Endoderm",
+     "right": "Innere Oberfläche und Drüsen von Atem- und Darmtrakt"
+    }
+   ],
+   "source": "Skript Embryologie, S. 96"
+  },
+  {
+   "id": "kb-leber",
+   "type": "single",
+   "question": "Aus welchem Keimblatt stammt das Drüsenepithel des Darmtrakts?",
+   "options": [
+    {
+     "text": "Endoderm",
+     "correct": true
+    },
+    {
+     "text": "Mesoderm",
+     "explain": "Daraus stammt das Bindegewebe des Darms."
+    },
+    {
+     "text": "Oberflächenektoderm"
+    },
+    {
+     "text": "Neuroektoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 96"
+  },
+  {
+   "id": "kb-epidermis",
+   "type": "single",
+   "question": "Aus welchem Keimblatt entsteht die Epidermis, aus welchem das Bindegewebe der Haut?",
+   "options": [
+    {
+     "text": "Epidermis aus Ektoderm, Bindegewebe aus Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Beide aus Ektoderm"
+    },
+    {
+     "text": "Epidermis aus Mesoderm, Bindegewebe aus Endoderm"
+    },
+    {
+     "text": "Beide aus Mesoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 96"
+  },
+  {
+   "id": "kb-darmwand",
+   "type": "single",
+   "question": "Welche Keimblätter bilden die Darmwand?",
+   "options": [
+    {
+     "text": "Endoderm das Epithel, Mesoderm Bindegewebe und Muskulatur",
+     "correct": true
+    },
+    {
+     "text": "Nur das Endoderm"
+    },
+    {
+     "text": "Ektoderm das Epithel, Endoderm die Muskulatur"
+    },
+    {
+     "text": "Nur das Mesoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 96, 118"
+  },
+  {
+   "id": "kb-mesoderm",
+   "type": "multiple",
+   "question": "Was entwickelt sich aus dem Mesoderm?",
+   "options": [
+    {
+     "text": "Herz und Gefäße",
+     "correct": true
+    },
+    {
+     "text": "Knochen und Muskeln",
+     "correct": true
+    },
+    {
+     "text": "Urogenitalsystem",
+     "correct": true
+    },
+    {
+     "text": "Bindegewebe der Haut",
+     "correct": true
+    },
+    {
+     "text": "Epithel der Lunge",
+     "explain": "Endoderm."
+    },
+    {
+     "text": "Rückenmark",
+     "explain": "Neuroektoderm."
+    }
+   ],
+   "source": "Skript Embryologie, S. 96"
+  },
+  {
+   "id": "kb-baum-bild-1",
+   "type": "image",
+   "question": "Stammbaum der Keimblätter: Ordne die Gewebe zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.9,
+     "y": 9.0,
+     "answer": "Amnionepithel"
+    },
+    {
+     "n": 2,
+     "x": 62.6,
+     "y": 28.1,
+     "answer": "Ektoderm"
+    },
+    {
+     "n": 3,
+     "x": 90.1,
+     "y": 36.3,
+     "answer": "Embryonales Mesoderm"
+    },
+    {
+     "n": 4,
+     "x": 90.2,
+     "y": 49.0,
+     "answer": "Chordafortsatz"
+    },
+    {
+     "n": 5,
+     "x": 90.2,
+     "y": 61.9,
+     "answer": "Endoderm"
+    },
+    {
+     "n": 6,
+     "x": 90.3,
+     "y": 80.2,
+     "answer": "Extraembryonales Mesoderm"
+    }
+   ],
+   "distractors": [
+    "Epiblast",
+    "Primitivstreifen",
+    "Zweischichtige Keimscheibe"
+   ],
+   "image": "images/kb-baum.jpg",
+   "source": "Skript Embryologie, S. 98"
+  },
+  {
+   "id": "kb-baum-bild-2",
+   "type": "image",
+   "question": "Stammbaum der Keimblätter: Ordne die Gewebe zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 90.4,
+     "y": 20.7,
+     "answer": "Extraembryonales Mesoderm"
+    },
+    {
+     "n": 2,
+     "x": 35.2,
+     "y": 28.3,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 3,
+     "x": 57.8,
+     "y": 47.4,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 4,
+     "x": 28.4,
+     "y": 59.3,
+     "answer": "Zweischichtige Keimscheibe"
+    },
+    {
+     "n": 5,
+     "x": 62.5,
+     "y": 82.4,
+     "answer": "Dottersackepithel"
+    },
+    {
+     "n": 6,
+     "x": 35.6,
+     "y": 90.8,
+     "answer": "Hypoblast"
+    }
+   ],
+   "distractors": [
+    "Ektoderm",
+    "Embryonales Mesoderm",
+    "Chordafortsatz"
+   ],
+   "image": "images/kb-baum.jpg",
+   "source": "Skript Embryologie, S. 98"
+  }
+ ]
+}

@@ -1,0 +1,1297 @@
+{
+ "chapter": "VL 4 – Befruchtung und Reproduktionsmedizin",
+ "source": "Folien Prof. Ebner, S. 25–49",
+ "questions": [
+  {
+   "id": "bef-anomalien",
+   "type": "matching",
+   "question": "Ordne die Anomalien der Eizelle zu.",
+   "pairs": [
+    {
+     "left": "Extrazytoplasmatisch",
+     "right": "Zona-Defekt, ovale Form, auffälliger 1. Polkörper"
+    },
+    {
+     "left": "Intrazytoplasmatisch",
+     "right": "Vakuolen, Cluster des glatten ER, refraktile Körper"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 25"
+  },
+  {
+   "id": "bef-anom-bild-1",
+   "type": "image",
+   "question": "Fotos auffälliger Eizellen: Ordne die Befunde zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 12.5,
+     "y": 6.8,
+     "answer": "Verfärbung"
+    },
+    {
+     "n": 2,
+     "x": 61.2,
+     "y": 6.8,
+     "answer": "Granula im perivitellinen Spalt"
+    },
+    {
+     "n": 3,
+     "x": 12.1,
+     "y": 31.0,
+     "answer": "Ovale Form"
+    },
+    {
+     "n": 4,
+     "x": 12.1,
+     "y": 55.7,
+     "answer": "Rieseneizelle"
+    },
+    {
+     "n": 5,
+     "x": 12.5,
+     "y": 78.7,
+     "answer": "Einschlüsse"
+    },
+    {
+     "n": 6,
+     "x": 61.2,
+     "y": 78.7,
+     "answer": "Dichte Zentralgranula"
+    }
+   ],
+   "distractors": [
+    "Zona-pellucida-Defekt",
+    "Auffällige Morphologie des 1. Polkörpers",
+    "Unreife"
+   ],
+   "image": "images/rep-anomalien.jpg",
+   "source": "Folien Prof. Ebner, S. 25"
+  },
+  {
+   "id": "bef-anom-bild-2",
+   "type": "image",
+   "question": "Fotos auffälliger Eizellen: Ordne die Befunde zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.0,
+     "y": 6.8,
+     "answer": "Zona-pellucida-Defekt"
+    },
+    {
+     "n": 2,
+     "x": 86.8,
+     "y": 6.8,
+     "answer": "Auffällige Morphologie des 1. Polkörpers"
+    },
+    {
+     "n": 3,
+     "x": 86.8,
+     "y": 31.0,
+     "answer": "Unreife"
+    },
+    {
+     "n": 4,
+     "x": 86.8,
+     "y": 55.7,
+     "answer": "Cluster des glatten ER"
+    },
+    {
+     "n": 5,
+     "x": 38.0,
+     "y": 78.7,
+     "answer": "Refraktile Körper"
+    },
+    {
+     "n": 6,
+     "x": 86.8,
+     "y": 78.7,
+     "answer": "Vakuolisierung"
+    }
+   ],
+   "distractors": [
+    "Granula im perivitellinen Spalt",
+    "Ovale Form",
+    "Rieseneizelle"
+   ],
+   "image": "images/rep-anomalien.jpg",
+   "source": "Folien Prof. Ebner, S. 25"
+  },
+  {
+   "id": "bef-intra",
+   "type": "multiple",
+   "question": "Welche Befunde sind intrazytoplasmatische Anomalien?",
+   "options": [
+    {
+     "text": "Einschlüsse",
+     "correct": true
+    },
+    {
+     "text": "Dichte Zentralgranula",
+     "correct": true
+    },
+    {
+     "text": "Vakuolisierung",
+     "correct": true
+    },
+    {
+     "text": "Cluster des glatten ER",
+     "correct": true
+    },
+    {
+     "text": "Granula im perivitellinen Spalt",
+     "explain": "Extrazytoplasmatisch."
+    },
+    {
+     "text": "Verfärbung",
+     "explain": "Auf der Folie extrazytoplasmatisch."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 25"
+  },
+  {
+   "id": "bef-altern",
+   "type": "matching",
+   "question": "In-vitro-Alterung der Eizelle: Was verändert sich?",
+   "pairs": [
+    {
+     "left": "Zona pellucida",
+     "right": "Härtet aus"
+    },
+    {
+     "left": "Perivitelliner Spalt",
+     "right": "Wird größer"
+    },
+    {
+     "left": "Kortikale Granula",
+     "right": "Wandern und werden teilweise ausgeschüttet"
+    },
+    {
+     "left": "Spindel",
+     "right": "Verändert ihre Form, Chromosomen zerstreuen sich"
+    },
+    {
+     "left": "Mitochondrien",
+     "right": "Membranpotential sinkt, Matrix schwillt"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 26"
+  },
+  {
+   "id": "bef-altern-pb",
+   "type": "single",
+   "question": "Was geschieht bei der alternden Eizelle mit dem 1. Polkörper?",
+   "options": [
+    {
+     "text": "Er degeneriert",
+     "correct": true
+    },
+    {
+     "text": "Er teilt sich in vier"
+    },
+    {
+     "text": "Er wird zum Vorkern"
+    },
+    {
+     "text": "Er verschmilzt mit dem Spermium"
+    }
+   ],
+   "explanation": "Folge für die Praxis: Eizellen müssen zeitnah befruchtet werden. Nach dem Eisprung ist das Zeitfenster kurz.",
+   "source": "Folien Prof. Ebner, S. 26"
+  },
+  {
+   "id": "bef-reihe",
+   "type": "order",
+   "question": "Ordne die Vorgänge der Befruchtung.",
+   "items": [
+    "Kapazitation",
+    "Akrosomreaktion",
+    "Durchdringen des Cumulus oophorus",
+    "Durchdringen der Zona pellucida",
+    "Passage des perivitellinen Spalts",
+    "Fusion mit dem Oolemma",
+    "Kortikale Reaktion und Zonareaktion"
+   ],
+   "source": "Folien Prof. Ebner, S. 28–29"
+  },
+  {
+   "id": "bef-kapazitation",
+   "type": "single",
+   "question": "Was geschieht bei der Kapazitation?",
+   "options": [
+    {
+     "text": "Bestandteile des Samenplasmas wie Cholesterin werden von der Oberfläche entfernt",
+     "correct": true
+    },
+    {
+     "text": "Das Akrosom verschmilzt mit der Membran und wird vollständig entleert",
+     "explain": "Akrosomreaktion."
+    },
+    {
+     "text": "Der Spermienkopf dekondensiert und bildet den Vorkern"
+    },
+    {
+     "text": "Das Spermium verliert den Schwanz"
+    }
+   ],
+   "explanation": "Sie läuft im weiblichen Genitaltrakt ab. Erst danach kann das Spermium die Akrosomreaktion durchführen.",
+   "source": "Folien Prof. Ebner, S. 28"
+  },
+  {
+   "id": "bef-akro-ca",
+   "type": "single",
+   "question": "Was löst die Annäherung von Plasma- und akrosomaler Membran aus?",
+   "options": [
+    {
+     "text": "Einstrom von Calcium",
+     "correct": true
+    },
+    {
+     "text": "Ausstrom von Calcium"
+    },
+    {
+     "text": "Einstrom von Natrium"
+    },
+    {
+     "text": "Anstieg des pH auf 9"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 28"
+  },
+  {
+   "id": "bef-enzyme",
+   "type": "matching",
+   "question": "Ordne den akrosomalen Enzymen ihre Barriere zu.",
+   "pairs": [
+    {
+     "left": "Hyaluronidase",
+     "right": "Cumulus oophorus"
+    },
+    {
+     "left": "Akrosin",
+     "right": "Zona pellucida"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 28"
+  },
+  {
+   "id": "bef-spezies",
+   "type": "single",
+   "question": "Wo wird sichergestellt, dass nur Spermien derselben Art eindringen?",
+   "options": [
+    {
+     "text": "An Rezeptoren der Zona pellucida",
+     "correct": true
+    },
+    {
+     "text": "Am Cumulus oophorus"
+    },
+    {
+     "text": "Im perivitellinen Spalt"
+    },
+    {
+     "text": "Am Polkörper"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 28"
+  },
+  {
+   "id": "bef-izumo",
+   "type": "single",
+   "question": "Welches Proteinpaar vermittelt die Fusion von Spermium und Oolemma?",
+   "options": [
+    {
+     "text": "Izumo1 und Juno",
+     "correct": true
+    },
+    {
+     "text": "ZP3 und Akrosin"
+    },
+    {
+     "text": "CXCR-4 und SDF-1"
+    },
+    {
+     "text": "Cadherin und Integrin"
+    }
+   ],
+   "explanation": "**Izumo1** sitzt am Spermium, **Juno** an der Eizelle. Das Spermium bindet mit dem **äquatorialen Segment** an die mikrovillireiche Region.",
+   "source": "Folien Prof. Ebner, S. 29"
+  },
+  {
+   "id": "bef-aequator",
+   "type": "single",
+   "question": "Mit welchem Abschnitt bindet das Spermium an die Eizelle?",
+   "options": [
+    {
+     "text": "Äquatoriales Segment",
+     "correct": true
+    },
+    {
+     "text": "Spitze des Akrosoms"
+    },
+    {
+     "text": "Mittelstück"
+    },
+    {
+     "text": "Schwanzende"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 29"
+  },
+  {
+   "id": "bef-kortikal",
+   "type": "single",
+   "question": "Was verhindert das Eindringen weiterer Spermien (Polyspermieblock)?",
+   "options": [
+    {
+     "text": "Exozytose der kortikalen Granula, Veränderung der Zona pellucida",
+     "correct": true
+    },
+    {
+     "text": "Schließen der Tight Junctions zwischen den Kumuluszellen"
+    },
+    {
+     "text": "Abgabe des ersten Polkörpers in den perivitellinen Raum"
+    },
+    {
+     "text": "Ausschüttung von hCG"
+    }
+   ],
+   "explanation": "Die Granula verändern die vitelline Membran und **inaktivieren die Rezeptoren** der Zona pellucida (Zonahärtung).",
+   "source": "Folien Prof. Ebner, S. 29"
+  },
+  {
+   "id": "bef-triploid",
+   "type": "single",
+   "question": "Was wäre die Folge, wenn der Polyspermieblock versagt?",
+   "options": [
+    {
+     "text": "Triploidie durch zusätzlichen Chromosomensatz",
+     "correct": true
+    },
+    {
+     "text": "Monosomie X durch Verlust eines Chromosoms"
+    },
+    {
+     "text": "Haploider Embryo"
+    },
+    {
+     "text": "Eineiige Zwillinge"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 29 (Verständnis)"
+  },
+  {
+   "id": "bef-plcz",
+   "type": "single",
+   "question": "Welcher Faktor des Spermiums aktiviert die Eizelle?",
+   "options": [
+    {
+     "text": "PLC zeta",
+     "correct": true
+    },
+    {
+     "text": "GDF-9"
+    },
+    {
+     "text": "Akrosin"
+    },
+    {
+     "text": "Inhibin B"
+    }
+   ],
+   "explanation": "PLCζ spaltet PIP~2~, es entsteht **IP~3~**. IP~3~ öffnet Kanäle im glatten ER, es kommt zu **Calciumoszillationen**. Diese beenden die Meiose II und lösen die kortikale Reaktion aus.",
+   "source": "Folien Prof. Ebner, S. 30–32"
+  },
+  {
+   "id": "bef-akt-reihe",
+   "type": "order",
+   "question": "Ordne die Signalkette der Eizellaktivierung.",
+   "items": [
+    "PLC zeta gelangt in die Eizelle",
+    "IP~3~ entsteht",
+    "IP~3~-Rezeptor am glatten ER öffnet sich",
+    "Calciumoszillationen",
+    "Kortikale Granula werden ausgeschüttet, Meiose II wird beendet",
+    "Zwei Vorkerne bilden sich"
+   ],
+   "source": "Folien Prof. Ebner, S. 30"
+  },
+  {
+   "id": "bef-akt-bild-1",
+   "type": "image",
+   "question": "Eizellaktivierung: Ordne Strukturen und Vorgänge zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.2,
+     "y": 7.3,
+     "answer": "Akrosomreaktion"
+    },
+    {
+     "n": 2,
+     "x": 11.2,
+     "y": 39.6,
+     "answer": "Zona pellucida"
+    },
+    {
+     "n": 3,
+     "x": 86.3,
+     "y": 55.1,
+     "answer": "1. Polkörper"
+    },
+    {
+     "n": 4,
+     "x": 23.0,
+     "y": 75.3,
+     "answer": "Dekondensation des Spermienkopfs"
+    },
+    {
+     "n": 5,
+     "x": 11.4,
+     "y": 81.8,
+     "answer": "Ooplasma"
+    },
+    {
+     "n": 6,
+     "x": 37.6,
+     "y": 92.7,
+     "answer": "Männlicher Vorkern"
+    }
+   ],
+   "distractors": [
+    "Härtung der Zona",
+    "Polyspermieblock",
+    "Freisetzung der Kortikalgranula"
+   ],
+   "image": "images/rep-aktivierung.jpg",
+   "source": "Folien Prof. Ebner, S. 30"
+  },
+  {
+   "id": "bef-akt-bild-2",
+   "type": "image",
+   "question": "Eizellaktivierung: Ordne Strukturen und Vorgänge zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.0,
+     "y": 22.2,
+     "answer": "Härtung der Zona"
+    },
+    {
+     "n": 2,
+     "x": 47.9,
+     "y": 44.3,
+     "answer": "Freisetzung der Kortikalgranula"
+    },
+    {
+     "n": 3,
+     "x": 5.9,
+     "y": 57.3,
+     "answer": "Perivitelliner Spalt"
+    },
+    {
+     "n": 4,
+     "x": 35.4,
+     "y": 75.7,
+     "answer": "IP~3~-Rezeptor"
+    },
+    {
+     "n": 5,
+     "x": 46.4,
+     "y": 81.8,
+     "answer": "Calciumoszillationen"
+    }
+   ],
+   "distractors": [
+    "Polyspermieblock",
+    "Zona pellucida",
+    "2. Polkörper"
+   ],
+   "image": "images/rep-aktivierung.jpg",
+   "source": "Folien Prof. Ebner, S. 30"
+  },
+  {
+   "id": "bef-akt-bild-3",
+   "type": "image",
+   "question": "Eizellaktivierung: Ordne Strukturen und Vorgänge zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.9,
+     "y": 23.1,
+     "answer": "Polyspermieblock"
+    },
+    {
+     "n": 2,
+     "x": 65.5,
+     "y": 45.3,
+     "answer": "2. Polkörper"
+    },
+    {
+     "n": 3,
+     "x": 11.2,
+     "y": 67.8,
+     "answer": "Oolemma"
+    },
+    {
+     "n": 4,
+     "x": 35.8,
+     "y": 80.6,
+     "answer": "Glattes ER"
+    },
+    {
+     "n": 5,
+     "x": 50.9,
+     "y": 92.5,
+     "answer": "Weiblicher Vorkern"
+    }
+   ],
+   "distractors": [
+    "Zona pellucida",
+    "Freisetzung der Kortikalgranula",
+    "1. Polkörper"
+   ],
+   "image": "images/rep-aktivierung.jpg",
+   "source": "Folien Prof. Ebner, S. 30"
+  },
+  {
+   "id": "bef-defizite",
+   "type": "multiple",
+   "question": "Welche Defizite des Spermiums können die Befruchtung oder Entwicklung stören?",
+   "options": [
+    {
+     "text": "Integrität des Zentrosoms",
+     "correct": true
+    },
+    {
+     "text": "Gehalt an PLC zeta",
+     "correct": true
+    },
+    {
+     "text": "Verhältnis der Protamine",
+     "correct": true
+    },
+    {
+     "text": "DNA-Methylierung",
+     "correct": true
+    },
+    {
+     "text": "Genetische Konstellation",
+     "correct": true
+    },
+    {
+     "text": "Gehalt an GDF-9",
+     "explain": "Faktor der Eizelle."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 31"
+  },
+  {
+   "id": "bef-zentrosom",
+   "type": "single",
+   "question": "Welche Struktur für die erste Teilung bringt das Spermium mit?",
+   "options": [
+    {
+     "text": "Zentrosom (Zentriol)",
+     "correct": true
+    },
+    {
+     "text": "Zona pellucida"
+    },
+    {
+     "text": "Den Großteil der Mitochondrien"
+    },
+    {
+     "text": "Kortikale Granula"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 31"
+  },
+  {
+   "id": "bef-yoon",
+   "type": "single",
+   "question": "Wie unterscheiden sich Spermien von Männern mit schlechter Befruchtungsrate in der Studie von Yoon?",
+   "options": [
+    {
+     "text": "Sie lösen keine oder nur wenige Calciumoszillationen aus",
+     "correct": true
+    },
+    {
+     "text": "Sie bewegen sich zu schnell"
+    },
+    {
+     "text": "Sie enthalten zu viel PLC zeta und aktivieren zu früh"
+    },
+    {
+     "text": "Sie haben zwei Köpfe"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 32"
+  },
+  {
+   "id": "bef-aoa",
+   "type": "multiple",
+   "question": "Welche Verfahren aktivieren Eizellen künstlich?",
+   "options": [
+    {
+     "text": "Elektrische Impulse",
+     "correct": true
+    },
+    {
+     "text": "Modifizierte ICSI-Technik",
+     "correct": true
+    },
+    {
+     "text": "Rekombinantes PLC zeta",
+     "correct": true
+    },
+    {
+     "text": "Calcium-Ionophore",
+     "correct": true
+    },
+    {
+     "text": "Strontiumchlorid",
+     "correct": true
+    },
+    {
+     "text": "Theophyllin",
+     "explain": "Steigert die Beweglichkeit der Spermien."
+    }
+   ],
+   "explanation": "Altfrage 2026: Theophyllin gehört **nicht** zur Eizellaktivierung.",
+   "source": "Folien Prof. Ebner, S. 33"
+  },
+  {
+   "id": "bef-aoa-nachteil",
+   "type": "matching",
+   "question": "Was sind Calcium-Ionophore, was ist ihr Gegenstück?",
+   "pairs": [
+    {
+     "left": "Ionomycin, Calcimycin (A23187)",
+     "right": "Calcium-Ionophore"
+    },
+    {
+     "left": "Puromycin, 6-DMAP, Phorbolester, Thimerosal",
+     "right": "Andere chemische Aktivatoren mit Nachteilen"
+    },
+    {
+     "left": "PLC zeta",
+     "right": "Natürlicher Faktor des Spermiums"
+    }
+   ],
+   "explanation": "Als Nachteile nennt die Folie: weniger effektiv, auf wenige Arten beschränkt (Strontium), Störung der Spindel.",
+   "source": "Folien Prof. Ebner, S. 33"
+  },
+  {
+   "id": "bef-ionophor-studie",
+   "type": "single",
+   "question": "Was brachte die Anwendung eines Ionophors bei schwerer männlicher Infertilität?",
+   "options": [
+    {
+     "text": "Höhere Befruchtungs- und Geburtenrate",
+     "correct": true
+    },
+    {
+     "text": "Keine Änderung"
+    },
+    {
+     "text": "Mehr Fehlbefruchtungen und Aborte"
+    },
+    {
+     "text": "Weniger Blastozysten"
+    }
+   ],
+   "explanation": "Befruchtungsrate 56,9 % statt 34,7 % im Vorzyklus.",
+   "source": "Folien Prof. Ebner, S. 37"
+  },
+  {
+   "id": "bef-icsi-def",
+   "type": "single",
+   "question": "Was geschieht bei der ICSI?",
+   "options": [
+    {
+     "text": "Ein Spermium wird direkt in das Zytoplasma der Eizelle injiziert",
+     "correct": true
+    },
+    {
+     "text": "Viele Spermien werden zur Eizelle in die Schale gegeben",
+     "explain": "Klassische IVF."
+    },
+    {
+     "text": "Spermien werden in den Uterus gespült",
+     "explain": "Insemination."
+    },
+    {
+     "text": "Ein Embryo wird eingefroren"
+    }
+   ],
+   "explanation": "Die ICSI umgeht Cumulus, Zona pellucida und Oolemma. Die **Aktivierung** der Eizelle muss trotzdem stattfinden.",
+   "source": "Folien Prof. Ebner, S. 34, 36"
+  },
+  {
+   "id": "bef-micsi",
+   "type": "single",
+   "question": "Welches Prinzip hat die modifizierte ICSI nach Tesarik?",
+   "options": [
+    {
+     "text": "Mehrfaches Ansaugen von Zytoplasma bringt Calcium in die Eizelle",
+     "correct": true
+    },
+    {
+     "text": "Das Spermium wird erwärmt"
+    },
+    {
+     "text": "Die Zona wird vor der Injektion mit Säure entfernt"
+    },
+    {
+     "text": "Zwei Spermien werden gleichzeitig in die Eizelle injiziert"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 33–34"
+  },
+  {
+   "id": "bef-mtdna",
+   "type": "single",
+   "question": "Wie unterschied sich die mtDNA-Menge befruchteter und nicht befruchteter Eizellen?",
+   "options": [
+    {
+     "text": "Befruchtete hatten mehr Kopien (209.000 gegenüber 152.000)",
+     "correct": true
+    },
+    {
+     "text": "Befruchtete hatten weniger Kopien (152.000 gegenüber 209.000)"
+    },
+    {
+     "text": "Beide hatten gleich viele"
+    },
+    {
+     "text": "Nur unbefruchtete enthielten mtDNA"
+    }
+   ],
+   "explanation": "Mitochondrien liefern ATP für die Befruchtung. Aktive Mitochondrien liegen vor allem in der Peripherie der Eizelle. Deshalb saugt man bei der **mICSI** gezielt peripheres Zytoplasma an.",
+   "source": "Folien Prof. Ebner, S. 35–36"
+  },
+  {
+   "id": "bef-zeit-bild-1",
+   "type": "image",
+   "question": "Embryonen in Kultur: Ordne Stadium und Stunden nach der Eizellgewinnung zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.2,
+     "y": 6.7,
+     "answer": "Vorkernstadium, 20–24 h"
+    },
+    {
+     "n": 2,
+     "x": 35.3,
+     "y": 27.5,
+     "answer": "2-Zell-Stadium, 26–29 h"
+    },
+    {
+     "n": 3,
+     "x": 51.0,
+     "y": 59.3,
+     "answer": "8-Zell-Stadium, 66–70 h"
+    },
+    {
+     "n": 4,
+     "x": 77.8,
+     "y": 80.2,
+     "answer": "Blastozyste, 114–120 h"
+    }
+   ],
+   "distractors": [
+    "Reife Eizelle, 0 h",
+    "4-Zell-Stadium, 42–44 h",
+    "Morula, 90–100 h"
+   ],
+   "image": "images/rep-embryo-zeit.jpg",
+   "source": "Folien Prof. Ebner, S. 38"
+  },
+  {
+   "id": "bef-zeit-bild-2",
+   "type": "image",
+   "question": "Embryonen in Kultur: Ordne Stadium und Stunden nach der Eizellgewinnung zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 9.8,
+     "y": 27.5,
+     "answer": "Reife Eizelle, 0 h"
+    },
+    {
+     "n": 2,
+     "x": 28.1,
+     "y": 59.3,
+     "answer": "4-Zell-Stadium, 42–44 h"
+    },
+    {
+     "n": 3,
+     "x": 56.2,
+     "y": 80.2,
+     "answer": "Morula, 90–100 h"
+    }
+   ],
+   "distractors": [
+    "2-Zell-Stadium, 26–29 h",
+    "8-Zell-Stadium, 66–70 h",
+    "Blastozyste, 114–120 h"
+   ],
+   "image": "images/rep-embryo-zeit.jpg",
+   "source": "Folien Prof. Ebner, S. 38"
+  },
+  {
+   "id": "bef-stunden",
+   "type": "matching",
+   "question": "Ordne den Stadien die Stunden zu.",
+   "pairs": [
+    {
+     "left": "Vorkernstadium (2PN)",
+     "right": "20–24 h"
+    },
+    {
+     "left": "2-Zell-Stadium",
+     "right": "26–29 h"
+    },
+    {
+     "left": "4-Zell-Stadium",
+     "right": "42–44 h"
+    },
+    {
+     "left": "8-Zell-Stadium",
+     "right": "66–70 h"
+    },
+    {
+     "left": "Morula",
+     "right": "90–100 h"
+    },
+    {
+     "left": "Blastozyste",
+     "right": "114–120 h"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 38"
+  },
+  {
+   "id": "bef-et-tag",
+   "type": "single",
+   "question": "An welchem Tag wird die Blastozyste laut Zeitachse übertragen?",
+   "options": [
+    {
+     "text": "Tag 5",
+     "correct": true
+    },
+    {
+     "text": "Tag 1"
+    },
+    {
+     "text": "Tag 9"
+    },
+    {
+     "text": "Tag 14"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 38"
+  },
+  {
+   "id": "bef-pn-kriterien",
+   "type": "multiple",
+   "question": "Wonach beurteilt man das Vorkernstadium?",
+   "options": [
+    {
+     "text": "Lage der Vorkerne",
+     "correct": true
+    },
+    {
+     "text": "Aneinanderliegen der Vorkerne",
+     "correct": true
+    },
+    {
+     "text": "Muster der Vorkerne (Nukleolen)",
+     "correct": true
+    },
+    {
+     "text": "Zytoplasmatischer Halo",
+     "correct": true
+    },
+    {
+     "text": "Ungleiche Größe der Vorkerne",
+     "correct": true
+    },
+    {
+     "text": "Kompaktierung",
+     "explain": "Erst ab dem 8-Zell-Stadium."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 39"
+  },
+  {
+   "id": "bef-furch-kriterien",
+   "type": "multiple",
+   "question": "Wonach beurteilt man Embryonen im Furchungsstadium?",
+   "options": [
+    {
+     "text": "Zahl der Zellen",
+     "correct": true
+    },
+    {
+     "text": "Fragmente",
+     "correct": true
+    },
+    {
+     "text": "Mehrkernigkeit",
+     "correct": true
+    },
+    {
+     "text": "Asymmetrische Teilung",
+     "correct": true
+    },
+    {
+     "text": "Beginnende Kompaktierung",
+     "correct": true
+    },
+    {
+     "text": "Expansionsgrad",
+     "explain": "Kriterium der Blastozyste."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 40"
+  },
+  {
+   "id": "bef-blasto-kriterien",
+   "type": "multiple",
+   "question": "Wonach beurteilt man Blastozysten?",
+   "options": [
+    {
+     "text": "Struktur der inneren Zellmasse",
+     "correct": true
+    },
+    {
+     "text": "Struktur des Trophektoderms",
+     "correct": true
+    },
+    {
+     "text": "Expansionsgrad",
+     "correct": true
+    },
+    {
+     "text": "Schlüpfstelle",
+     "correct": true
+    },
+    {
+     "text": "Nekrotische Herde",
+     "correct": true
+    },
+    {
+     "text": "Lage der Vorkerne"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 41"
+  },
+  {
+   "id": "bef-morph-grenze",
+   "type": "single",
+   "question": "Was zeigen die Beispiele von Kindern mit Trisomie 21 nach Transfer von Embryonen mit „100 % Morphologie“?",
+   "options": [
+    {
+     "text": "Gutes Aussehen schließt genetische Fehler nicht aus",
+     "correct": true
+    },
+    {
+     "text": "Schöne Embryonen sind immer gesund"
+    },
+    {
+     "text": "Trisomie 21 erkennt man an der Zona"
+    },
+    {
+     "text": "Morphologie ist ein genetischer Test"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 42"
+  },
+  {
+   "id": "bef-kryo",
+   "type": "single",
+   "question": "Wozu dient Kryokonservierung?",
+   "options": [
+    {
+     "text": "Eizellen, Spermien oder Embryonen für später einfrieren",
+     "correct": true
+    },
+    {
+     "text": "Spermien beweglicher machen"
+    },
+    {
+     "text": "Embryonen vor dem Transfer auf Trisomien testen"
+    },
+    {
+     "text": "Den Eisprung auslösen"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 43"
+  },
+  {
+   "id": "bef-geschl-kryo",
+   "type": "single",
+   "question": "Woran beurteilt man nach dem Auftauen einer Blastozyste, ob sie überlebt hat?",
+   "options": [
+    {
+     "text": "Sie dehnt sich wieder aus",
+     "correct": true
+    },
+    {
+     "text": "Sie bildet neue Vorkerne"
+    },
+    {
+     "text": "Sie verliert den Embryoblasten"
+    },
+    {
+     "text": "Sie wird zur Morula"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 43 (ergänzt)"
+  },
+  {
+   "id": "bef-w2-mmp",
+   "type": "single",
+   "question": "Welche Enzyme bauen bei der Einnistung die extrazelluläre Matrix ab?",
+   "options": [
+    {
+     "text": "Metalloproteinasen",
+     "correct": true
+    },
+    {
+     "text": "Aromatasen"
+    },
+    {
+     "text": "Phosphodiesterasen"
+    },
+    {
+     "text": "Polymerasen"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 44"
+  },
+  {
+   "id": "bef-w2-tag9",
+   "type": "single",
+   "question": "Welcher Bereich ist an Tag 9 noch nicht vom Synzytiotrophoblasten bedeckt?",
+   "options": [
+    {
+     "text": "Kleiner Bereich am abembryonalen Pol, von Fibrin verschlossen",
+     "correct": true
+    },
+    {
+     "text": "Kleiner Bereich am embryonalen Pol über dem Embryoblasten"
+    },
+    {
+     "text": "Der gesamte Zytotrophoblast"
+    },
+    {
+     "text": "Die Keimscheibe"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 45"
+  },
+  {
+   "id": "bef-w2-tage",
+   "type": "matching",
+   "question": "2. Woche nach Prof. Ebner: Ordne die Tage zu.",
+   "pairs": [
+    {
+     "left": "Tag 8",
+     "right": "Zwei Zellschichten, Amnionhöhle"
+    },
+    {
+     "left": "Tag 9",
+     "right": "Erste Lakunen, fast vollständig eingewachsen"
+    },
+    {
+     "left": "Tag 11–12",
+     "right": "Lakunäres Netzwerk, uteroplazentärer Kreislauf"
+    },
+    {
+     "left": "Tag 13–14",
+     "right": "Primäre Chorionzotten"
+    }
+   ],
+   "explanation": "Das Skript nennt für die vollständige Einbettung **Tag 10**.",
+   "source": "Folien Prof. Ebner, S. 44–46"
+  },
+  {
+   "id": "bef-w2-synonyme",
+   "type": "matching",
+   "question": "Ordne die gleichbedeutenden Begriffe zu.",
+   "pairs": [
+    {
+     "left": "Epiblast",
+     "right": "Primitives Ektoderm, dorsal"
+    },
+    {
+     "left": "Hypoblast",
+     "right": "Primitives Endoderm, ventral"
+    },
+    {
+     "left": "Embryoblast",
+     "right": "Innere Zellmasse"
+    },
+    {
+     "left": "Trophoblast",
+     "right": "Trophektoderm"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 44, 46"
+  },
+  {
+   "id": "bef-w2-retikulum",
+   "type": "single",
+   "question": "Woraus entsteht die Chorionhöhle laut Prof. Ebner?",
+   "options": [
+    {
+     "text": "Das extraembryonale Retikulum wird durch Flüssigkeit ersetzt, Mesoderm liegt außen und innen an",
+     "correct": true
+    },
+    {
+     "text": "Die Amnionhöhle teilt sich und der hintere Teil umwächst den ganzen Keim"
+    },
+    {
+     "text": "Der Dottersack verschmilzt mit den Lakunen des Synzytiotrophoblasten"
+    },
+    {
+     "text": "Der Zytotrophoblast wird aufgelöst"
+    }
+   ],
+   "explanation": "Zwei Membranen aus extraembryonalem Mesoderm legen sich an **Heuser-Membran** und **Zytotrophoblast**. Dazwischen bleibt die Chorionhöhle.",
+   "source": "Folien Prof. Ebner, S. 48–49"
+  },
+  {
+   "id": "bef-w2-exo",
+   "type": "single",
+   "question": "Was ist die Exozölomzyste?",
+   "options": [
+    {
+     "text": "Rest des verkümmerten primären Dottersacks",
+     "correct": true
+    },
+    {
+     "text": "Vorläufer der Allantois im Haftstiel"
+    },
+    {
+     "text": "Teil der Amnionhöhle"
+    },
+    {
+     "text": "Erste Lakune"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 49"
+  },
+  {
+   "id": "bef-w2-wachstum",
+   "type": "single",
+   "question": "Warum entstehen um Tag 12 Spalträume zwischen Trophoblast und Dottersack?",
+   "options": [
+    {
+     "text": "Der Zytotrophoblast wächst schneller als Dottersack und Amnionhöhle",
+     "correct": true
+    },
+    {
+     "text": "Der Dottersack wächst schneller als der Zytotrophoblast"
+    },
+    {
+     "text": "Mütterliches Blut dringt zwischen beide Schichten ein"
+    },
+    {
+     "text": "Der Epiblast löst sich auf"
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 48"
+  },
+  {
+   "id": "bef-morphkrit1",
+   "type": "multiple",
+   "question": "Welche Kriterien beurteilt man am Vorkernstadium (Tag 1)?",
+   "options": [
+    {
+     "text": "Lage und Aneinanderliegen der Vorkerne",
+     "correct": true
+    },
+    {
+     "text": "Muster der Nukleolen (pronuclear pattern)",
+     "correct": true
+    },
+    {
+     "text": "Größe der beiden Vorkerne",
+     "correct": true
+    },
+    {
+     "text": "Zytoplasmatischer Halo",
+     "correct": true
+    },
+    {
+     "text": "Struktur der inneren Zellmasse",
+     "explain": "Erst bei der Blastozyste."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 39"
+  },
+  {
+   "id": "bef-morphkrit2",
+   "type": "multiple",
+   "question": "Welche Kriterien beurteilt man an Furchungsstadien (Tag 2 bis 3)?",
+   "options": [
+    {
+     "text": "Zellzahl",
+     "correct": true
+    },
+    {
+     "text": "Fragmente und ihre Verteilung",
+     "correct": true
+    },
+    {
+     "text": "Gleichmäßigkeit der Teilung",
+     "correct": true
+    },
+    {
+     "text": "Mehrkernige Blastomeren",
+     "correct": true
+    },
+    {
+     "text": "Expansionsgrad der Höhle",
+     "explain": "Erst bei der Blastozyste."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 40"
+  },
+  {
+   "id": "bef-morphkrit3",
+   "type": "multiple",
+   "question": "Welche Kriterien beurteilt man an der Blastozyste (Tag 5)?",
+   "options": [
+    {
+     "text": "Struktur der inneren Zellmasse (ICM)",
+     "correct": true
+    },
+    {
+     "text": "Struktur des Trophektoderms (TE)",
+     "correct": true
+    },
+    {
+     "text": "Expansionsgrad",
+     "correct": true
+    },
+    {
+     "text": "Schlüpfstelle (hatching site)",
+     "correct": true
+    },
+    {
+     "text": "Lage der Vorkerne",
+     "explain": "Tag 1."
+    }
+   ],
+   "source": "Folien Prof. Ebner, S. 41"
+  }
+ ]
+}

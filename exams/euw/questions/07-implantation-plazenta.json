@@ -1,0 +1,2703 @@
+{
+ "chapter": "VL 7 – Implantation und Plazenta",
+ "source": "Skript Embryologie, S. 58–85",
+ "questions": [
+  {
+   "id": "imp-uterussekret",
+   "type": "single",
+   "question": "Wie lange bleibt die Blastozyste frei im Uterussekret, bevor sie sich anlagert?",
+   "options": [
+    {
+     "text": "Etwa 2 Tage",
+     "correct": true
+    },
+    {
+     "text": "Etwa 6 Stunden"
+    },
+    {
+     "text": "Etwa 7 Tage"
+    },
+    {
+     "text": "Etwa 14 Tage"
+    }
+   ],
+   "source": "Skript Embryologie, S. 60"
+  },
+  {
+   "id": "imp-tag-anlagerung",
+   "type": "single",
+   "question": "An welchem Tag lagert sich die Blastozyste an die Uterusschleimhaut an?",
+   "options": [
+    {
+     "text": "Tag 6",
+     "correct": true
+    },
+    {
+     "text": "Tag 2"
+    },
+    {
+     "text": "Tag 10",
+     "explain": "Da ist sie bereits vollständig eingebettet."
+    },
+    {
+     "text": "Tag 14"
+    }
+   ],
+   "source": "Skript Embryologie, S. 60, 73"
+  },
+  {
+   "id": "imp-pol",
+   "type": "single",
+   "question": "Mit welchem Teil lagert sich die Blastozyste an das Endometrium an?",
+   "options": [
+    {
+     "text": "Mit dem polaren Trophoblasten",
+     "correct": true
+    },
+    {
+     "text": "Mit dem muralen Trophoblasten"
+    },
+    {
+     "text": "Mit dem Hypoblasten"
+    },
+    {
+     "text": "Mit dem Dottersack"
+    }
+   ],
+   "explanation": "Der polare Trophoblast liegt über dem Embryoblasten. Dadurch liegt der Embryoblast später **zur Uteruswand** hin.",
+   "source": "Skript Embryologie, S. 60"
+  },
+  {
+   "id": "imp-synzytio-herkunft",
+   "type": "single",
+   "question": "Aus welchem Teil des Trophoblasten geht zuerst der Synzytiotrophoblast hervor?",
+   "options": [
+    {
+     "text": "Aus dem polaren Teil",
+     "correct": true
+    },
+    {
+     "text": "Aus dem muralen Teil",
+     "explain": "Dieser bleibt zunächst Zytotrophoblast."
+    },
+    {
+     "text": "Aus dem Embryoblasten"
+    },
+    {
+     "text": "Aus den Deziduazellen"
+    }
+   ],
+   "explanation": "Am Kontakt mit dem Endometrium (polar) verschmelzen Zellen zum Synzytiotrophoblasten. Das kam in der Prüfung 2026 vor.",
+   "source": "Skript Embryologie, S. 60"
+  },
+  {
+   "id": "imp-zyto-synzytio",
+   "type": "matching",
+   "question": "Ordne die Eigenschaften den Schichten des Trophoblasten zu.",
+   "pairs": [
+    {
+     "left": "Zytotrophoblast",
+     "right": "Einkernige, mitotisch aktive Zellen, liefert Nachschub"
+    },
+    {
+     "left": "Synzytiotrophoblast",
+     "right": "Vielkernige Schicht ohne Zellgrenzen, dringt in das Endometrium ein"
+    }
+   ],
+   "source": "Skript Embryologie, S. 63"
+  },
+  {
+   "id": "imp-synzytium",
+   "type": "single",
+   "question": "Was bedeutet „Synzytium“?",
+   "options": [
+    {
+     "text": "Vielkernige Zellmasse ohne Zellgrenzen",
+     "correct": true
+    },
+    {
+     "text": "Zellhaufen mit Tight Junctions"
+    },
+    {
+     "text": "Mehrschichtiges Epithel mit Basalmembran"
+    },
+    {
+     "text": "Gewebe aus abgestorbenen Zellen"
+    }
+   ],
+   "explanation": "Der Synzytiotrophoblast teilt sich selbst nicht. Er wächst, weil laufend Zellen des Zytotrophoblasten mit ihm **verschmelzen**.",
+   "source": "Skript Embryologie, S. 63"
+  },
+  {
+   "id": "imp-synzytio-stoffe",
+   "type": "multiple",
+   "question": "Welche Stoffe gibt der Synzytiotrophoblast bei der Einnistung ab?",
+   "options": [
+    {
+     "text": "Proteolytische Enzyme",
+     "correct": true
+    },
+    {
+     "text": "Interleukine",
+     "correct": true
+    },
+    {
+     "text": "Prostaglandine",
+     "correct": true
+    },
+    {
+     "text": "Fas-Ligand und TNF",
+     "correct": true
+    },
+    {
+     "text": "FSH und LH",
+     "explain": "Diese stammen aus der Hypophyse."
+    }
+   ],
+   "explanation": "Enzyme lösen das Gewebe auf, **Fas-Ligand** und **TNF** lösen Apoptose der mütterlichen Zellen aus.",
+   "source": "Skript Embryologie, S. 63"
+  },
+  {
+   "id": "imp-hcg",
+   "type": "single",
+   "question": "Welche Schicht bildet hCG?",
+   "options": [
+    {
+     "text": "Synzytiotrophoblast",
+     "correct": true
+    },
+    {
+     "text": "Zytotrophoblast"
+    },
+    {
+     "text": "Epiblast"
+    },
+    {
+     "text": "Heuser-Membran"
+    }
+   ],
+   "explanation": "hCG gelangt in die Lakunen und damit ins mütterliche Blut. Es hält den Gelbkörper aktiv, der Östrogen und Progesteron bildet. So bleibt die Schleimhaut erhalten. Darauf beruht der **Schwangerschaftstest**.",
+   "source": "Skript Embryologie, S. 80"
+  },
+  {
+   "id": "imp-hcg-wirkung",
+   "type": "single",
+   "question": "Wie hilft hCG, die Schwangerschaft zu erhalten?",
+   "options": [
+    {
+     "text": "Es fördert die Bildung von Östrogen und Progesteron",
+     "correct": true
+    },
+    {
+     "text": "Es hemmt die Bildung von Progesteron"
+    },
+    {
+     "text": "Es löst den Eisprung im nächsten Zyklus aus"
+    },
+    {
+     "text": "Es löst die Zona pellucida auf"
+    }
+   ],
+   "source": "Skript Embryologie, S. 80"
+  },
+  {
+   "id": "imp-t6-bild-1",
+   "type": "image",
+   "question": "Blastozyste an Tag 6: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 53.5,
+     "y": 6.3,
+     "answer": "Endometriumdrüse"
+    },
+    {
+     "n": 2,
+     "x": 64.6,
+     "y": 60.1,
+     "answer": "Endometriumepithel"
+    },
+    {
+     "n": 3,
+     "x": 63.5,
+     "y": 74.6,
+     "answer": "Embryoblast"
+    },
+    {
+     "n": 4,
+     "x": 64.4,
+     "y": 90.3,
+     "answer": "Trophoblast"
+    }
+   ],
+   "distractors": [
+    "Hypoblast",
+    "Endometriumkapillare",
+    "Embryonalpol"
+   ],
+   "image": "images/imp-tag6.jpg",
+   "explanation": "Tag 6: Kontakt am **embryonalen Pol**. Der Synzytiotrophoblast beginnt gerade zu entstehen.",
+   "source": "Skript Embryologie, S. 60"
+  },
+  {
+   "id": "imp-t6-bild-2",
+   "type": "image",
+   "question": "Blastozyste an Tag 6: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.5,
+     "y": 38.2,
+     "answer": "Endometriumkapillare"
+    },
+    {
+     "n": 2,
+     "x": 19.1,
+     "y": 61.8,
+     "answer": "Embryonalpol"
+    },
+    {
+     "n": 3,
+     "x": 18.3,
+     "y": 81.1,
+     "answer": "Blastozystenhöhle"
+    }
+   ],
+   "distractors": [
+    "Hypoblast",
+    "Endometriumepithel",
+    "Embryoblast"
+   ],
+   "image": "images/imp-tag6.jpg",
+   "explanation": "Tag 6: Kontakt am **embryonalen Pol**. Der Synzytiotrophoblast beginnt gerade zu entstehen.",
+   "source": "Skript Embryologie, S. 60"
+  },
+  {
+   "id": "imp-t7-bild-1",
+   "type": "image",
+   "question": "Keim an Tag 7: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.8,
+     "y": 10.8,
+     "answer": "Bindegewebe des Endometriums"
+    },
+    {
+     "n": 2,
+     "x": 63.3,
+     "y": 51.7,
+     "answer": "Synzytiotrophoblast"
+    },
+    {
+     "n": 3,
+     "x": 63.2,
+     "y": 67.6,
+     "answer": "Zytotrophoblast"
+    },
+    {
+     "n": 4,
+     "x": 63.5,
+     "y": 85.5,
+     "answer": "Blastozystenhöhle"
+    }
+   ],
+   "distractors": [
+    "Amnionhöhle",
+    "Drüsen mit Sekret",
+    "Epiblast"
+   ],
+   "image": "images/imp-tag7.jpg",
+   "source": "Skript Embryologie, S. 62–63"
+  },
+  {
+   "id": "imp-t7-bild-2",
+   "type": "image",
+   "question": "Keim an Tag 7: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.6,
+     "y": 36.3,
+     "answer": "Drüsen mit Sekret"
+    },
+    {
+     "n": 2,
+     "x": 65.9,
+     "y": 60.3,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 3,
+     "x": 68.4,
+     "y": 77.6,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 4,
+     "x": 63.0,
+     "y": 94.1,
+     "answer": "Uteruslumen"
+    }
+   ],
+   "distractors": [
+    "Amnionhöhle",
+    "Synzytiotrophoblast",
+    "Zytotrophoblast"
+   ],
+   "image": "images/imp-tag7.jpg",
+   "source": "Skript Embryologie, S. 62–63"
+  },
+  {
+   "id": "imp-t8-bild-1",
+   "type": "image",
+   "question": "Keim an Tag 8: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.9,
+     "y": 5.2,
+     "answer": "Uterusdrüse"
+    },
+    {
+     "n": 2,
+     "x": 77.5,
+     "y": 34.2,
+     "answer": "Amnion"
+    },
+    {
+     "n": 3,
+     "x": 10.0,
+     "y": 70.1,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 4,
+     "x": 62.1,
+     "y": 79.2,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 5,
+     "x": 49.6,
+     "y": 93.1,
+     "answer": "Zytotrophoblast"
+    }
+   ],
+   "distractors": [
+    "Kapillare im Endometrium",
+    "Synzytiotrophoblast",
+    "Epithel des Endometriums"
+   ],
+   "image": "images/imp-tag8.jpg",
+   "explanation": "Neu an Tag 8: **Amnionhöhle** und **zweischichtige Keimscheibe** aus Epiblast und Hypoblast.",
+   "source": "Skript Embryologie, S. 69"
+  },
+  {
+   "id": "imp-t8-bild-2",
+   "type": "image",
+   "question": "Keim an Tag 8: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.5,
+     "y": 5.2,
+     "answer": "Kapillare im Endometrium"
+    },
+    {
+     "n": 2,
+     "x": 78.2,
+     "y": 44.9,
+     "answer": "Synzytiotrophoblast"
+    },
+    {
+     "n": 3,
+     "x": 78.7,
+     "y": 76.1,
+     "answer": "Epithel des Endometriums"
+    },
+    {
+     "n": 4,
+     "x": 20.7,
+     "y": 80.1,
+     "answer": "Dottersackepithel"
+    },
+    {
+     "n": 5,
+     "x": 58.8,
+     "y": 85.5,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 6,
+     "x": 30.1,
+     "y": 86.4,
+     "answer": "Innere Oberfläche des Zytotrophoblasten"
+    }
+   ],
+   "distractors": [
+    "Amnion",
+    "Amnionhöhle",
+    "Epiblast"
+   ],
+   "image": "images/imp-tag8.jpg",
+   "explanation": "Neu an Tag 8: **Amnionhöhle** und **zweischichtige Keimscheibe** aus Epiblast und Hypoblast.",
+   "source": "Skript Embryologie, S. 69"
+  },
+  {
+   "id": "imp-t9-bild-1",
+   "type": "image",
+   "question": "Keim an Tag 9–10: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.9,
+     "y": 6.5,
+     "answer": "Zytotrophoblast"
+    },
+    {
+     "n": 2,
+     "x": 75.4,
+     "y": 31.4,
+     "answer": "Uterusdrüse"
+    },
+    {
+     "n": 3,
+     "x": 75.9,
+     "y": 71.8,
+     "answer": "Zweischichtige Keimscheibe"
+    },
+    {
+     "n": 4,
+     "x": 70.9,
+     "y": 91.9,
+     "answer": "Epithel des Endometriums"
+    },
+    {
+     "n": 5,
+     "x": 16.5,
+     "y": 94.5,
+     "answer": "Primärer Dottersack"
+    }
+   ],
+   "distractors": [
+    "Amnion",
+    "Mütterliches Blut in Lakunen",
+    "Extraembryonales Zölom"
+   ],
+   "image": "images/imp-tag9.jpg",
+   "explanation": "Neu: **Lakunen** im Synzytiotrophoblasten, primärer Dottersack mit Heuser-Membran, extraembryonales Mesoderm.",
+   "source": "Skript Embryologie, S. 70"
+  },
+  {
+   "id": "imp-t9-bild-2",
+   "type": "image",
+   "question": "Keim an Tag 9–10: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.4,
+     "y": 14.8,
+     "answer": "Amnion"
+    },
+    {
+     "n": 2,
+     "x": 75.9,
+     "y": 52.3,
+     "answer": "Mütterliches Blut in Lakunen"
+    },
+    {
+     "n": 3,
+     "x": 15.5,
+     "y": 81.5,
+     "answer": "Extraembryonales Zölom"
+    },
+    {
+     "n": 4,
+     "x": 52.5,
+     "y": 92.0,
+     "answer": "Extraembryonales Mesoderm"
+    },
+    {
+     "n": 5,
+     "x": 33.3,
+     "y": 94.5,
+     "answer": "Schlusskoagulum"
+    }
+   ],
+   "distractors": [
+    "Uterusdrüse",
+    "Zweischichtige Keimscheibe",
+    "Epithel des Endometriums"
+   ],
+   "image": "images/imp-tag9.jpg",
+   "explanation": "Neu: **Lakunen** im Synzytiotrophoblasten, primärer Dottersack mit Heuser-Membran, extraembryonales Mesoderm.",
+   "source": "Skript Embryologie, S. 70"
+  },
+  {
+   "id": "imp-ort-normal",
+   "type": "single",
+   "question": "Wo implantiert die Blastozyste am häufigsten?",
+   "options": [
+    {
+     "text": "In der dorsalen Wand des Uteruskörpers",
+     "correct": true
+    },
+    {
+     "text": "In der ventralen Wand der Zervix"
+    },
+    {
+     "text": "In der Ampulle des Eileiters",
+     "explain": "Das ist der häufigste ektope Ort."
+    },
+    {
+     "text": "Am inneren Muttermund"
+    }
+   ],
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "imp-tuben",
+   "type": "single",
+   "question": "Was droht bei einer Tubenschwangerschaft?",
+   "options": [
+    {
+     "text": "Ruptur des Eileiters in den ersten 8 Wochen",
+     "correct": true
+    },
+    {
+     "text": "Spontane Wanderung in den Uterus in der 12. Woche"
+    },
+    {
+     "text": "Verwachsung mit der Harnblase"
+    },
+    {
+     "text": "Bildung eines Siamesischen Zwillings"
+    }
+   ],
+   "explanation": "Der Eileiter muss laut Skript als Ganzes entfernt werden.",
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "imp-zervix",
+   "type": "single",
+   "question": "Was ist bei einer Implantation in der Zervix typisch?",
+   "options": [
+    {
+     "text": "Oft unbemerkter Verlust, sonst schwere Blutung",
+     "correct": true
+    },
+    {
+     "text": "Meist normale Schwangerschaft bis zum Termin"
+    },
+    {
+     "text": "Immer Ruptur in der 4. Woche"
+    },
+    {
+     "text": "Verschmelzung mit dem Eileiter"
+    }
+   ],
+   "explanation": "Die Blutungen lassen sich dann laut Skript nur durch **Hysterektomie** stillen.",
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "imp-orte-bild-1",
+   "type": "image",
+   "question": "Orte der Implantation: Ordne zu. Das X markiert den normalen Ort.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.2,
+     "y": 32.1,
+     "answer": "Bauchhöhle (Mesenterium des Darms)"
+    },
+    {
+     "n": 2,
+     "x": 20.0,
+     "y": 50.9,
+     "answer": "Dorsale Uteruswand (Normalfall)"
+    },
+    {
+     "n": 3,
+     "x": 46.3,
+     "y": 63.9,
+     "answer": "Ovar"
+    },
+    {
+     "n": 4,
+     "x": 36.1,
+     "y": 77.3,
+     "answer": "Innerer Muttermund"
+    }
+   ],
+   "distractors": [
+    "Uterusnaher Tubenabschnitt",
+    "Ampulle der Tuba uterina",
+    "Fimbrientrichter der Tube"
+   ],
+   "image": "images/imp-orte.jpg",
+   "explanation": "Die Häufigkeit ektoper Implantationen nimmt in der Abbildung von A (Ampulle, am häufigsten) nach H (am seltensten) ab.",
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "imp-orte-bild-2",
+   "type": "image",
+   "question": "Orte der Implantation: Ordne zu. Das X markiert den normalen Ort.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.8,
+     "y": 45.5,
+     "answer": "Uterusnaher Tubenabschnitt"
+    },
+    {
+     "n": 2,
+     "x": 66.3,
+     "y": 62.7,
+     "answer": "Ampulle der Tuba uterina"
+    },
+    {
+     "n": 3,
+     "x": 58.1,
+     "y": 67.9,
+     "answer": "Fimbrientrichter der Tube"
+    },
+    {
+     "n": 4,
+     "x": 34.4,
+     "y": 87.6,
+     "answer": "Cervix uteri"
+    }
+   ],
+   "distractors": [
+    "Dorsale Uteruswand (Normalfall)",
+    "Ovar",
+    "Innerer Muttermund"
+   ],
+   "image": "images/imp-orte.jpg",
+   "explanation": "Die Häufigkeit ektoper Implantationen nimmt in der Abbildung von A (Ampulle, am häufigsten) nach H (am seltensten) ab.",
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "imp-abd-bild-1",
+   "type": "image",
+   "question": "Abdominalschwangerschaft: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 40.9,
+     "y": 10.1,
+     "answer": "Ovar"
+    },
+    {
+     "n": 2,
+     "x": 80.5,
+     "y": 26.9,
+     "answer": "Rektum"
+    },
+    {
+     "n": 3,
+     "x": 80.6,
+     "y": 42.9,
+     "answer": "Embryo im Spatium rectouterinum"
+    },
+    {
+     "n": 4,
+     "x": 73.2,
+     "y": 76.3,
+     "answer": "Anus"
+    },
+    {
+     "n": 5,
+     "x": 44.5,
+     "y": 91.6,
+     "answer": "Vagina"
+    }
+   ],
+   "distractors": [
+    "Uterus",
+    "Harnblase",
+    "Symphysis pubica"
+   ],
+   "image": "images/imp-abdominal.jpg",
+   "explanation": "Der Keim nistet außerhalb des Uterus in der Bauchhöhle, hier zwischen Uterus und Rektum.",
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "imp-abd-bild-2",
+   "type": "image",
+   "question": "Abdominalschwangerschaft: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.5,
+     "y": 13.3,
+     "answer": "Uterus"
+    },
+    {
+     "n": 2,
+     "x": 17.3,
+     "y": 35.1,
+     "answer": "Harnblase"
+    },
+    {
+     "n": 3,
+     "x": 18.1,
+     "y": 50.4,
+     "answer": "Symphysis pubica"
+    },
+    {
+     "n": 4,
+     "x": 32.7,
+     "y": 91.6,
+     "answer": "Urethra"
+    }
+   ],
+   "distractors": [
+    "Rektum",
+    "Embryo im Spatium rectouterinum",
+    "Anus"
+   ],
+   "image": "images/imp-abdominal.jpg",
+   "explanation": "Der Keim nistet außerhalb des Uterus in der Bauchhöhle, hier zwischen Uterus und Rektum.",
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "imp-hypoblast-bildung",
+   "type": "single",
+   "question": "Wie entsteht der Hypoblast?",
+   "options": [
+    {
+     "text": "Durch Abspaltung (Delamination) vom Embryoblasten",
+     "correct": true
+    },
+    {
+     "text": "Durch Einwanderung über den Primitivstreifen",
+     "explain": "So entstehen Mesoderm und Endoderm."
+    },
+    {
+     "text": "Aus dem Zytotrophoblasten"
+    },
+    {
+     "text": "Aus der Dezidua"
+    }
+   ],
+   "explanation": "Er entsteht an der Seite, die der **Blastozystenhöhle** zugewandt ist. Zwischen Epi- und Hypoblast bildet sich eine **Basalmembran**.",
+   "source": "Skript Embryologie, S. 62"
+  },
+  {
+   "id": "imp-hypoblast-tag",
+   "type": "single",
+   "question": "Wann bildet sich laut Skript der Hypoblast?",
+   "options": [
+    {
+     "text": "Tag 7",
+     "correct": true
+    },
+    {
+     "text": "Tag 3"
+    },
+    {
+     "text": "Tag 12"
+    },
+    {
+     "text": "Tag 16"
+    }
+   ],
+   "source": "Skript Embryologie, S. 62"
+  },
+  {
+   "id": "imp-epi-hypo",
+   "type": "matching",
+   "question": "Ordne Epiblast und Hypoblast ihre Merkmale zu.",
+   "pairs": [
+    {
+     "left": "Epiblast",
+     "right": "Dorsal, der Amnionhöhle zugewandt, bildet später alle drei Keimblätter"
+    },
+    {
+     "left": "Hypoblast",
+     "right": "Ventral, der Blastozystenhöhle zugewandt, wird später verdrängt"
+    }
+   ],
+   "source": "Skript Embryologie, S. 62, 69, 95"
+  },
+  {
+   "id": "imp-keimblaetter-aus",
+   "type": "single",
+   "question": "Aus welcher Schicht entwickeln sich alle drei Keimblätter?",
+   "options": [
+    {
+     "text": "Epiblast",
+     "correct": true
+    },
+    {
+     "text": "Hypoblast",
+     "explain": "Er wird vom Endoderm verdrängt."
+    },
+    {
+     "text": "Zytotrophoblast"
+    },
+    {
+     "text": "Extraembryonales Mesoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 62"
+  },
+  {
+   "id": "imp-dv-achse",
+   "type": "single",
+   "question": "Wodurch wird die dorsoventrale Achse bereits festgelegt?",
+   "options": [
+    {
+     "text": "Durch die Bildung der Blastozystenhöhle",
+     "correct": true
+    },
+    {
+     "text": "Durch den Primitivstreifen",
+     "explain": "Dieser legt kranial-kaudal fest."
+    },
+    {
+     "text": "Durch die Einnistungsstelle im Uterus"
+    },
+    {
+     "text": "Durch die Schwerkraft"
+    }
+   ],
+   "explanation": "Der Epiblast erhält eine apikobasale Ausrichtung. Sie entspricht der späteren **dorsoventralen Körperachse**.",
+   "source": "Skript Embryologie, S. 62"
+  },
+  {
+   "id": "imp-achsen",
+   "type": "matching",
+   "question": "Wodurch werden die Körperachsen festgelegt?",
+   "pairs": [
+    {
+     "left": "Dorsoventral",
+     "right": "Blastozystenhöhle, Epiblast und Hypoblast"
+    },
+    {
+     "left": "Kraniokaudal",
+     "right": "Vorderer Randbogen und Primitivstreifen"
+    },
+    {
+     "left": "Rechts und links",
+     "right": "Ergibt sich, sobald vorne und hinten feststehen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 62, 87"
+  },
+  {
+   "id": "dez-reaktion",
+   "type": "single",
+   "question": "Woraus besteht die deziduale Reaktion?",
+   "options": [
+    {
+     "text": "Apoptose der Deziduazellen und Tight Junctions im Bindegewebe",
+     "correct": true
+    },
+    {
+     "text": "Abstoßung der gesamten Schleimhaut"
+    },
+    {
+     "text": "Bildung von Antikörpern gegen den Trophoblasten"
+    },
+    {
+     "text": "Vermehrung der Uterusmuskulatur"
+    }
+   ],
+   "source": "Skript Embryologie, S. 67"
+  },
+  {
+   "id": "dez-speicher",
+   "type": "single",
+   "question": "Was haben die Prädeziduazellen eingelagert?",
+   "options": [
+    {
+     "text": "Glykogen und Lipide",
+     "correct": true
+    },
+    {
+     "text": "Eisen und Kalzium"
+    },
+    {
+     "text": "Melanin"
+    },
+    {
+     "text": "Kollagen Typ II"
+    }
+   ],
+   "explanation": "Bei der Apoptose geben sie diese Nährstoffe an den Synzytiotrophoblasten ab.",
+   "source": "Skript Embryologie, S. 67"
+  },
+  {
+   "id": "dez-tj",
+   "type": "single",
+   "question": "Wozu bilden weitere Bindegewebsschichten Tight Junctions?",
+   "options": [
+    {
+     "text": "Sie grenzen die Implantationsstelle ab und schaffen einen immunologisch geschützten Raum",
+     "correct": true
+    },
+    {
+     "text": "Sie verankern die Zotten in der Muskulatur und halten die Plazenta fest"
+    },
+    {
+     "text": "Sie verhindern die Bildung von Lakunen"
+    },
+    {
+     "text": "Sie leiten Nervensignale weiter"
+    }
+   ],
+   "explanation": "Der Keim ist genetisch zur Hälfte fremd. Der **immunologisch privilegierte Raum** schützt ihn vor der Abwehr der Mutter.",
+   "source": "Skript Embryologie, S. 67"
+  },
+  {
+   "id": "dez-name",
+   "type": "single",
+   "question": "Was bedeutet „decidua“ (decadere)?",
+   "options": [
+    {
+     "text": "Abfallen",
+     "correct": true
+    },
+    {
+     "text": "Ernähren",
+     "explain": "Das ist trophe."
+    },
+    {
+     "text": "Umhüllen"
+    },
+    {
+     "text": "Verschmelzen"
+    }
+   ],
+   "explanation": "Die Dezidua wird bei der Geburt mit abgestoßen.",
+   "source": "Skript Embryologie, S. 67"
+  },
+  {
+   "id": "ut-wand-bild-1",
+   "type": "image",
+   "question": "Ordne die Schichten zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.0,
+     "y": 9.5,
+     "answer": "Endometrium"
+    },
+    {
+     "n": 2,
+     "x": 67.7,
+     "y": 33.4,
+     "answer": "Gefäße des Myometriums"
+    }
+   ],
+   "distractors": [
+    "Myometrium",
+    "Perimetrium (Peritonealüberzug)"
+   ],
+   "image": "images/ut-wand.jpg",
+   "explanation": "**Präparat:** Uterus, Übersicht der Wand mit Schleimhaut.\n\n**Woran du es erkennst:** Schleimhaut mit **einfachen, gestreckten Drüsenschläuchen** in zellreichem Bindegewebe, darunter eine sehr dicke Schicht glatter Muskulatur.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Endometrium:** Violette, zell- und drüsenreiche Schicht direkt am Lumen.\n**2 Gefäße des Myometriums:** Helle, runde Lücken zwischen den Muskelbündeln.\n\n**Hintergrund:** Die Blastozyste dringt bis in die Bindegewebsschicht mit Kapillaren und Drüsen ein.",
+   "source": "Skript Embryologie, S. 64",
+   "blind": true
+  },
+  {
+   "id": "ut-wand-bild-2",
+   "type": "image",
+   "question": "Ordne die Schichten zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 69.0,
+     "y": 20.2,
+     "answer": "Myometrium"
+    },
+    {
+     "n": 2,
+     "x": 67.7,
+     "y": 52.4,
+     "answer": "Perimetrium (Peritonealüberzug)"
+    }
+   ],
+   "distractors": [
+    "Gefäße des Myometriums",
+    "Endometrium"
+   ],
+   "image": "images/ut-wand.jpg",
+   "explanation": "**Präparat:** Uterus, Übersicht der Wand mit Schleimhaut.\n\n**Woran du es erkennst:** Schleimhaut mit **einfachen, gestreckten Drüsenschläuchen** in zellreichem Bindegewebe, darunter eine sehr dicke Schicht glatter Muskulatur.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Myometrium:** Dickste Schicht, einheitlich rosa: glatte Muskulatur.\n**2 Perimetrium (Peritonealüberzug):** Dünner Saum ganz außen, gegenüber der Schleimhaut.\n\n**Hintergrund:** Die Blastozyste dringt bis in die Bindegewebsschicht mit Kapillaren und Drüsen ein.",
+   "source": "Skript Embryologie, S. 64",
+   "blind": true
+  },
+  {
+   "id": "ut-dezidua-bild",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.0,
+     "y": 10.3,
+     "answer": "Prädeziduazellen (aus Stromazellen)"
+    },
+    {
+     "n": 2,
+     "x": 67.5,
+     "y": 31.7,
+     "answer": "Spiralarterie"
+    }
+   ],
+   "image": "images/ut-deziduazellen.jpg",
+   "explanation": "**Präparat:** Endometrium mit Deziduazellen.\n\n**Woran du es erkennst:** Deziduazellen sind **groß, hell und vieleckig**, weil sie Glykogen und Lipide speichern. Ihre Zellgrenzen sind gut sichtbar.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Prädeziduazellen (aus Stromazellen):** Bindegewebszellen zwischen Drüsen und Gefäßen, vergrößert und mit hellem Zytoplasma.\n**2 Spiralarterie:** Kleiner runder Querschnitt mit engem Lumen und mehreren Lagen Wandzellen. Mehrere nebeneinander, weil das Gefäß gewunden ist.\n\n**Hintergrund:** Sie geben ihre Nährstoffe an den Synzytiotrophoblasten ab.",
+   "source": "Skript Embryologie, S. 65",
+   "blind": true
+  },
+  {
+   "id": "dez-saft",
+   "type": "single",
+   "question": "Womit wird der Keim vor Anschluss an das mütterliche Blut ernährt?",
+   "options": [
+    {
+     "text": "Mit Sekret der Uterusdrüsen und Nährstoffen der Deziduazellen",
+     "correct": true
+    },
+    {
+     "text": "Mit dem Dottervorrat aus dem primären Dottersack",
+     "explain": "Beim Menschen enthält er keinen Dotter."
+    },
+    {
+     "text": "Mit Fruchtwasser"
+    },
+    {
+     "text": "Mit fetalem Blut aus der Plazenta"
+    }
+   ],
+   "source": "Skript Embryologie, S. 67–68, 78"
+  },
+  {
+   "id": "imp-tag10",
+   "type": "single",
+   "question": "Wann ist die Blastozyste vollständig im Endometrium eingebettet?",
+   "options": [
+    {
+     "text": "Am 10. Tag",
+     "correct": true
+    },
+    {
+     "text": "Am 6. Tag"
+    },
+    {
+     "text": "Am 14. Tag"
+    },
+    {
+     "text": "Am 21. Tag"
+    }
+   ],
+   "explanation": "Das wurde schon als Altfrage gestellt. Der Epitheldefekt ist dann durch das **Schlusskoagulum** (Fibrinpfropf) verschlossen.",
+   "source": "Skript Embryologie, S. 68"
+  },
+  {
+   "id": "amn-bildung",
+   "type": "single",
+   "question": "Wo entsteht die Amnionhöhle?",
+   "options": [
+    {
+     "text": "Als Spalt zwischen Embryoblast und polarem Trophoblast",
+     "correct": true
+    },
+    {
+     "text": "Zwischen Hypoblast und Zytotrophoblast"
+    },
+    {
+     "text": "Im extraembryonalen Mesoderm",
+     "explain": "Dort entsteht die Chorionhöhle."
+    },
+    {
+     "text": "Im Synzytiotrophoblasten",
+     "explain": "Dort entstehen die Lakunen."
+    }
+   ],
+   "source": "Skript Embryologie, S. 69"
+  },
+  {
+   "id": "amn-blasten",
+   "type": "single",
+   "question": "Woher stammen die Amnioblasten?",
+   "options": [
+    {
+     "text": "Vom Rand des Epiblasten",
+     "correct": true
+    },
+    {
+     "text": "Vom Rand des Hypoblasten",
+     "explain": "Von dort stammt die Heuser-Membran."
+    },
+    {
+     "text": "Vom Synzytiotrophoblasten"
+    },
+    {
+     "text": "Von den Deziduazellen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 69"
+  },
+  {
+   "id": "dot-heuser",
+   "type": "single",
+   "question": "Was ist die Heuser-Membran?",
+   "options": [
+    {
+     "text": "Epithel vom Rand des Hypoblasten, das die Blastozystenhöhle auskleidet",
+     "correct": true
+    },
+    {
+     "text": "Die Grenze zwischen Zyto- und Synzytiotrophoblast"
+    },
+    {
+     "text": "Die innere Schicht des Amnions"
+    },
+    {
+     "text": "Die Verbindung von Amnion und Chorion"
+    }
+   ],
+   "explanation": "Sie kleidet den neu entstandenen **primären Dottersack** aus (Dottersackepithel).",
+   "source": "Skript Embryologie, S. 70"
+  },
+  {
+   "id": "dot-mesoderm",
+   "type": "matching",
+   "question": "Wo liegen die Blätter des extraembryonalen Mesoderms?",
+   "pairs": [
+    {
+     "left": "Parietales Blatt",
+     "right": "Am Zytotrophoblasten"
+    },
+    {
+     "left": "Viszerales Blatt",
+     "right": "Am Dottersack- und Amnionepithel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 70"
+  },
+  {
+   "id": "cho-hoehle-lage",
+   "type": "single",
+   "question": "Wo liegt die Chorionhöhle?",
+   "options": [
+    {
+     "text": "Zwischen Chorion und viszeralem extraembryonalem Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Zwischen Epiblast und Amnionepithel"
+    },
+    {
+     "text": "Zwischen Hypoblast und Heuser-Membran"
+    },
+    {
+     "text": "Zwischen Synzytio- und Zytotrophoblast"
+    }
+   ],
+   "explanation": "Gleichbedeutend: **extraembryonales Zölom**. Die Höhle entsteht aus zusammenfließenden Lücken im extraembryonalen Mesoderm.",
+   "source": "Skript Embryologie, S. 72"
+  },
+  {
+   "id": "cho-schichten",
+   "type": "multiple",
+   "question": "Aus welchen Schichten besteht das Chorion?",
+   "options": [
+    {
+     "text": "Synzytiotrophoblast",
+     "correct": true
+    },
+    {
+     "text": "Zytotrophoblast",
+     "correct": true
+    },
+    {
+     "text": "Parietales extraembryonales Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Viszerales extraembryonales Mesoderm",
+     "explain": "Es liegt jenseits der Chorionhöhle."
+    },
+    {
+     "text": "Amnionepithel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 72"
+  },
+  {
+   "id": "cho-zotten-zweck",
+   "type": "single",
+   "question": "Wozu bildet das Chorion Zotten?",
+   "options": [
+    {
+     "text": "Für den Gasaustausch zwischen fetalem und mütterlichem Blut",
+     "correct": true
+    },
+    {
+     "text": "Zur Bildung von Urkeimzellen"
+    },
+    {
+     "text": "Zur Produktion von Fruchtwasser"
+    },
+    {
+     "text": "Zur Verankerung des Dottersacks in der Uteruswand"
+    }
+   ],
+   "source": "Skript Embryologie, S. 72"
+  },
+  {
+   "id": "cho-bild-1",
+   "type": "image",
+   "question": "Ordne die Strukturen des Keims an Tag 12–13 zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.1,
+     "y": 5.3,
+     "answer": "Primäre Chorionzotte"
+    },
+    {
+     "n": 2,
+     "x": 59.7,
+     "y": 6.5,
+     "answer": "Lakunäres Netzwerk"
+    },
+    {
+     "n": 3,
+     "x": 78.4,
+     "y": 43.5,
+     "answer": "Endometrium"
+    },
+    {
+     "n": 4,
+     "x": 76.7,
+     "y": 88.0,
+     "answer": "Primärer Dottersack"
+    },
+    {
+     "n": 5,
+     "x": 57.2,
+     "y": 90.7,
+     "answer": "Extraembryonales Zölom (Chorionhöhle)"
+    }
+   ],
+   "distractors": [
+    "Maternaler Sinusoid",
+    "Extraembryonales parietales Mesoderm",
+    "Chorion"
+   ],
+   "image": "images/imp-chorion.jpg",
+   "source": "Skript Embryologie, S. 72"
+  },
+  {
+   "id": "cho-bild-2",
+   "type": "image",
+   "question": "Ordne die Strukturen des Keims an Tag 12–13 zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.3,
+     "y": 6.5,
+     "answer": "Maternaler Sinusoid"
+    },
+    {
+     "n": 2,
+     "x": 16.4,
+     "y": 9.8,
+     "answer": "Extraembryonales parietales Mesoderm"
+    },
+    {
+     "n": 3,
+     "x": 79.1,
+     "y": 61.1,
+     "answer": "Chorion"
+    },
+    {
+     "n": 4,
+     "x": 22.3,
+     "y": 90.7,
+     "answer": "Extraembryonales viszerales Mesoderm"
+    }
+   ],
+   "distractors": [
+    "Lakunäres Netzwerk",
+    "Endometrium",
+    "Primärer Dottersack"
+   ],
+   "image": "images/imp-chorion.jpg",
+   "source": "Skript Embryologie, S. 72"
+  },
+  {
+   "id": "imp-schnitt-bild-1",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.9,
+     "y": 33.1,
+     "answer": "Stratum spongiosum"
+    },
+    {
+     "n": 2,
+     "x": 81.5,
+     "y": 69.2,
+     "answer": "Endometriale Blutgefäße"
+    },
+    {
+     "n": 3,
+     "x": 81.4,
+     "y": 83.9,
+     "answer": "Epithel des Endometriums"
+    },
+    {
+     "n": 4,
+     "x": 81.3,
+     "y": 94.3,
+     "answer": "Verschlusskoagulum"
+    }
+   ],
+   "distractors": [
+    "Endometriumdrüse",
+    "Stratum compactum",
+    "Keimscheibe"
+   ],
+   "image": "images/imp-schnitt.jpg",
+   "explanation": "**Präparat:** Schnitt durch die Implantationsstelle eines etwa 12 Tage alten Keims.\n\n**Woran du es erkennst:** Runde Keimanlage mitten in der Schleimhaut, umgeben von **blutgefüllten Lakunen**. In der Mitte die kleine zweischichtige Keimscheibe.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Stratum spongiosum:** Breite Zone mit weiten, gezackten Drüsen, schwammartig.\n**2 Endometriale Blutgefäße:** Gleichmäßig graue, mit Blut gefüllte Felder.\n**3 Epithel des Endometriums:** Dünner Rand zur Uterushöhle neben dem Keim.\n**4 Verschlusskoagulum:** Oberste Stelle direkt über dem Keim, dort drang er ein.\n\n**Hintergrund:** Der Keim ist vollständig eingebettet. Die Schleimhaut wölbt sich leicht vor.",
+   "source": "Skript Embryologie, S. 71",
+   "blind": true
+  },
+  {
+   "id": "imp-schnitt-bild-2",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.5,
+     "y": 52.7,
+     "answer": "Endometriumdrüse"
+    },
+    {
+     "n": 2,
+     "x": 8.5,
+     "y": 72.6,
+     "answer": "Stratum compactum"
+    },
+    {
+     "n": 3,
+     "x": 14.0,
+     "y": 85.3,
+     "answer": "Keimscheibe"
+    }
+   ],
+   "distractors": [
+    "Endometriale Blutgefäße",
+    "Epithel des Endometriums",
+    "Verschlusskoagulum"
+   ],
+   "image": "images/imp-schnitt.jpg",
+   "explanation": "**Präparat:** Schnitt durch die Implantationsstelle eines etwa 12 Tage alten Keims.\n\n**Woran du es erkennst:** Runde Keimanlage mitten in der Schleimhaut, umgeben von **blutgefüllten Lakunen**. In der Mitte die kleine zweischichtige Keimscheibe.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Endometriumdrüse:** Weißes, gezacktes Lumen mit dunklem Epithelsaum.\n**2 Stratum compactum:** Schmale, dichte Zone unter der Oberfläche, hier sitzt der Keim.\n**3 Keimscheibe:** Kleine dunkle Platte in der runden Keimanlage.\n\n**Hintergrund:** Der Keim ist vollständig eingebettet. Die Schleimhaut wölbt sich leicht vor.",
+   "source": "Skript Embryologie, S. 71",
+   "blind": true
+  },
+  {
+   "id": "imp-zusammen",
+   "type": "order",
+   "question": "Bringe die Schritte der Implantation in die Reihenfolge.",
+   "items": [
+    "Zona pellucida zerfällt (Tag 5)",
+    "Anheftung an das Endometrium (Tag 6)",
+    "Differenzierung des Trophoblasten (Tag 7)",
+    "Auflösung des Bindegewebes (Tag 8)",
+    "Lakunen versorgen den Synzytiotrophoblasten (Tag 9)",
+    "Schlusskoagulum (Tag 10)"
+   ],
+   "source": "Skript Embryologie, S. 73"
+  },
+  {
+   "id": "ks-waende",
+   "type": "matching",
+   "question": "Welche Schicht begrenzt welche Höhle?",
+   "pairs": [
+    {
+     "left": "Epiblast",
+     "right": "Boden der Amnionhöhle"
+    },
+    {
+     "left": "Hypoblast",
+     "right": "Dach des primären Dottersacks"
+    }
+   ],
+   "source": "Skript Embryologie, S. 76"
+  },
+  {
+   "id": "ks-definition",
+   "type": "single",
+   "question": "Was ist die zweischichtige Keimscheibe?",
+   "options": [
+    {
+     "text": "Epiblast und Hypoblast zusammen",
+     "correct": true
+    },
+    {
+     "text": "Zyto- und Synzytiotrophoblast zusammen"
+    },
+    {
+     "text": "Ektoderm und Endoderm zusammen"
+    },
+    {
+     "text": "Amnion und Chorion zusammen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 76"
+  },
+  {
+   "id": "ks-schema-bild",
+   "type": "image",
+   "question": "Ordne die Strukturen rund um die Keimscheibe zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.5,
+     "y": 11.3,
+     "answer": "Amnion"
+    },
+    {
+     "n": 2,
+     "x": 34.4,
+     "y": 11.3,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 3,
+     "x": 54.7,
+     "y": 11.3,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 4,
+     "x": 68.8,
+     "y": 59.7,
+     "answer": "Zweischichtige Keimscheibe"
+    },
+    {
+     "n": 5,
+     "x": 68.6,
+     "y": 89.4,
+     "answer": "Vorderer Randbogen"
+    }
+   ],
+   "image": "images/ks-schema.jpg",
+   "source": "Skript Embryologie, S. 76"
+  },
+  {
+   "id": "ks-schnitt-bild-1",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.9,
+     "y": 14.3,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 2,
+     "x": 82.7,
+     "y": 41.9,
+     "answer": "Zytotrophoblast"
+    },
+    {
+     "n": 3,
+     "x": 15.8,
+     "y": 69.9,
+     "answer": "Extraembryonales Zölom"
+    }
+   ],
+   "distractors": [
+    "Hypoblast",
+    "Amnion",
+    "Lakunäres Netzwerk"
+   ],
+   "image": "images/ks-schnitt.jpg",
+   "explanation": "**Präparat:** Schnitt durch die zweischichtige Keimscheibe (2. Woche).\n\n**Woran du es erkennst:** Zwei Zellschichten übereinander: oben hohe Zellen (**Epiblast**), unten flache bis kubische Zellen (**Hypoblast**). Darüber die Amnionhöhle, darunter der Dottersack.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Epiblast:** Hohe, dicht stehende Zellen auf der Seite der Amnionhöhle.\n**2 Zytotrophoblast:** Dunkle Zelllage mit klaren Zellgrenzen rund um den Keim.\n**3 Extraembryonales Zölom:** Helle Spalten im lockeren Mesoderm.\n\n**Hintergrund:** Der Epiblast geht am Rand kontinuierlich in das Amnionepithel über.",
+   "source": "Skript Embryologie, S. 76",
+   "blind": true
+  },
+  {
+   "id": "ks-schnitt-bild-2",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.7,
+     "y": 20.3,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 2,
+     "x": 82.6,
+     "y": 27.7,
+     "answer": "Amnion"
+    },
+    {
+     "n": 3,
+     "x": 15.8,
+     "y": 37.1,
+     "answer": "Lakunäres Netzwerk"
+    },
+    {
+     "n": 4,
+     "x": 82.7,
+     "y": 64.0,
+     "answer": "Primärer Dottersack"
+    },
+    {
+     "n": 5,
+     "x": 82.6,
+     "y": 86.8,
+     "answer": "Extraembryonales Mesoderm"
+    }
+   ],
+   "distractors": [
+    "Zytotrophoblast",
+    "Extraembryonales Zölom",
+    "Epiblast"
+   ],
+   "image": "images/ks-schnitt.jpg",
+   "explanation": "**Präparat:** Schnitt durch die zweischichtige Keimscheibe (2. Woche).\n\n**Woran du es erkennst:** Zwei Zellschichten übereinander: oben hohe Zellen (**Epiblast**), unten flache bis kubische Zellen (**Hypoblast**). Darüber die Amnionhöhle, darunter der Dottersack.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Hypoblast:** Flache Zellen auf der Seite des Dottersacks.\n**2 Amnion:** Dünnes Dach über der schmalen Höhle am Epiblasten.\n**3 Lakunäres Netzwerk:** Helle Lücken im Synzytiotrophoblasten außen.\n**4 Primärer Dottersack:** Größter heller Hohlraum, von dünner Membran begrenzt.\n**5 Extraembryonales Mesoderm:** Lockeres, netzartiges Gewebe zwischen Dottersack und Zytotrophoblast.\n\n**Hintergrund:** Der Epiblast geht am Rand kontinuierlich in das Amnionepithel über.",
+   "source": "Skript Embryologie, S. 76",
+   "blind": true
+  },
+  {
+   "id": "ks-foto-bild-1",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.2,
+     "y": 8.0,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 2,
+     "x": 83.0,
+     "y": 27.0,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 3,
+     "x": 11.7,
+     "y": 65.6,
+     "answer": "Dottersackepithel"
+    },
+    {
+     "n": 4,
+     "x": 14.9,
+     "y": 91.4,
+     "answer": "Extraembryonales Mesoderm"
+    }
+   ],
+   "distractors": [
+    "Amnionepithel",
+    "Hypoblast",
+    "Primärer Dottersack"
+   ],
+   "image": "images/ks-foto.jpg",
+   "explanation": "**Präparat:** Schnitt durch einen eingenisteten Keim der 2. Woche.\n\n**Woran du es erkennst:** **Zweischichtige Keimscheibe** zwischen zwei Hohlräumen: oben die kleinere Amnionhöhle, unten der größere Dottersack.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Amnionhöhle:** Oberer, kleinerer Hohlraum über den hohen Zellen.\n**2 Epiblast:** Dickes Band aus hohen, dunklen Zellen.\n**3 Dottersackepithel:** Dünne Zelllage um den unteren, größeren Hohlraum.\n**4 Extraembryonales Mesoderm:** Blasses, zellarmes Gewebe außen herum.\n\n**Hintergrund:** Der Epiblast bildet den Boden der Amnionhöhle, der Hypoblast das Dach des Dottersacks.",
+   "source": "Skript Embryologie, S. 77",
+   "blind": true
+  },
+  {
+   "id": "ks-foto-bild-2",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.3,
+     "y": 11.5,
+     "answer": "Amnionepithel"
+    },
+    {
+     "n": 2,
+     "x": 84.0,
+     "y": 45.2,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 3,
+     "x": 85.1,
+     "y": 71.4,
+     "answer": "Primärer Dottersack"
+    }
+   ],
+   "distractors": [
+    "Epiblast",
+    "Dottersackepithel",
+    "Extraembryonales Mesoderm"
+   ],
+   "image": "images/ks-foto.jpg",
+   "explanation": "**Präparat:** Schnitt durch einen eingenisteten Keim der 2. Woche.\n\n**Woran du es erkennst:** **Zweischichtige Keimscheibe** zwischen zwei Hohlräumen: oben die kleinere Amnionhöhle, unten der größere Dottersack.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Amnionepithel:** Einzelne Lage flacher Zellen als Dach des oberen Hohlraums.\n**2 Hypoblast:** Lockere, rundliche Zellen direkt unter dem dicken Band.\n**3 Primärer Dottersack:** Unterer, größerer Hohlraum.\n\n**Hintergrund:** Der Epiblast bildet den Boden der Amnionhöhle, der Hypoblast das Dach des Dottersacks.",
+   "source": "Skript Embryologie, S. 77",
+   "blind": true
+  },
+  {
+   "id": "cho-us",
+   "type": "single",
+   "question": "Welche Struktur wird Ende der 2. Woche als Erstes im Ultraschall sichtbar?",
+   "options": [
+    {
+     "text": "Chorionhöhle",
+     "correct": true
+    },
+    {
+     "text": "Primitivstreifen"
+    },
+    {
+     "text": "Herzanlage"
+    },
+    {
+     "text": "Nabelschnur"
+    }
+   ],
+   "source": "Skript Embryologie, S. 77"
+  },
+  {
+   "id": "dot-sekundaer",
+   "type": "single",
+   "question": "Wie entsteht der sekundäre Dottersack?",
+   "options": [
+    {
+     "text": "Der primäre Dottersack schnürt sich ein, der verbleibende Teil ist der sekundäre",
+     "correct": true
+    },
+    {
+     "text": "Das Amnion stülpt sich nach ventral aus und schnürt sich ab"
+    },
+    {
+     "text": "Zwei Lakunen des Synzytiotrophoblasten verschmelzen miteinander"
+    },
+    {
+     "text": "Aus dem Synzytiotrophoblasten"
+    }
+   ],
+   "explanation": "Der abgeschnürte Rest verkümmert oder bildet eine **Exozölomzyste**. Zeitpunkt: **Tag 13**.",
+   "source": "Skript Embryologie, S. 78"
+  },
+  {
+   "id": "dot-aussagen",
+   "type": "multiple",
+   "question": "Was gilt für den sekundären Dottersack des Menschen?",
+   "options": [
+    {
+     "text": "Er enthält die ersten embryonalen Blutgefäße",
+     "correct": true
+    },
+    {
+     "text": "Er enthält Urkeimzellen",
+     "correct": true
+    },
+    {
+     "text": "Er wird später in die Nabelschnur aufgenommen",
+     "correct": true
+    },
+    {
+     "text": "Er enthält reichlich Dotter als Nahrung",
+     "explain": "Beim Menschen ist er dotterfrei."
+    },
+    {
+     "text": "Er ist Teil der Dezidua",
+     "explain": "Er ist embryonales Gewebe."
+    }
+   ],
+   "source": "Skript Embryologie, S. 78"
+  },
+  {
+   "id": "dot-bild-1",
+   "type": "image",
+   "question": "Keim an Tag 13: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.8,
+     "y": 7.6,
+     "answer": "Mütterliches Blut"
+    },
+    {
+     "n": 2,
+     "x": 76.4,
+     "y": 28.4,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 3,
+     "x": 27.7,
+     "y": 73.2,
+     "answer": "Vorderer Randbogen"
+    },
+    {
+     "n": 4,
+     "x": 52.5,
+     "y": 82.4,
+     "answer": "Epithel des Endometriums"
+    }
+   ],
+   "distractors": [
+    "Primäre Chorionzotte",
+    "Sekundärer Dottersack",
+    "Überrest des primären Dottersacks"
+   ],
+   "image": "images/t13-dottersack.jpg",
+   "source": "Skript Embryologie, S. 78"
+  },
+  {
+   "id": "dot-bild-2",
+   "type": "image",
+   "question": "Keim an Tag 13: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.3,
+     "y": 7.6,
+     "answer": "Primäre Chorionzotte"
+    },
+    {
+     "n": 2,
+     "x": 78.3,
+     "y": 60.3,
+     "answer": "Sekundärer Dottersack"
+    },
+    {
+     "n": 3,
+     "x": 32.4,
+     "y": 81.1,
+     "answer": "Überrest des primären Dottersacks"
+    },
+    {
+     "n": 4,
+     "x": 75.9,
+     "y": 82.4,
+     "answer": "Extraembryonales parietales Mesoderm"
+    }
+   ],
+   "distractors": [
+    "Haftstiel",
+    "Vorderer Randbogen",
+    "Epithel des Endometriums"
+   ],
+   "image": "images/t13-dottersack.jpg",
+   "source": "Skript Embryologie, S. 78"
+  },
+  {
+   "id": "haftstiel",
+   "type": "single",
+   "question": "Welche Struktur verbindet den Keim mit dem Chorion?",
+   "options": [
+    {
+     "text": "Haftstiel",
+     "correct": true
+    },
+    {
+     "text": "Primitivstreifen"
+    },
+    {
+     "text": "Heuser-Membran"
+    },
+    {
+     "text": "Schlusskoagulum"
+    }
+   ],
+   "explanation": "Überall sonst sind Amnion und Dottersack vom extraembryonalen Zölom umgeben. Im Haftstiel entstehen die ersten Gefäße. Aus ihm wird ein Teil der **Nabelschnur**.",
+   "source": "Skript Embryologie, S. 80"
+  },
+  {
+   "id": "zot-arten",
+   "type": "matching",
+   "question": "Ordne den Zotten ihren Aufbau zu.",
+   "pairs": [
+    {
+     "left": "Primärzotte",
+     "right": "Zytotrophoblast innen, Synzytiotrophoblast außen"
+    },
+    {
+     "left": "Sekundärzotte",
+     "right": "Zusätzlich eingewandertes Mesenchym im Kern"
+    },
+    {
+     "left": "Tertiärzotte",
+     "right": "Zusätzlich Blutgefäße und Blutzellen"
+    }
+   ],
+   "explanation": "Merkhilfe: 1 = nur Trophoblast, 2 = plus Mesenchym, 3 = plus Gefäße.",
+   "source": "Skript Embryologie, S. 81–82"
+  },
+  {
+   "id": "zot-primaer-wann",
+   "type": "single",
+   "question": "Wann entstehen die Primärzotten?",
+   "options": [
+    {
+     "text": "Am Ende der 2. Woche",
+     "correct": true
+    },
+    {
+     "text": "Am Ende der 1. Woche"
+    },
+    {
+     "text": "In der 5. Woche"
+    },
+    {
+     "text": "Zu Beginn der Fetalperiode"
+    }
+   ],
+   "explanation": "Zeittafel: Tag 13, Beginn von Carnegie-Stadium 6.",
+   "source": "Skript Embryologie, S. 81–82"
+  },
+  {
+   "id": "zot-blut",
+   "type": "single",
+   "question": "Wo fließt mütterliches Blut?",
+   "options": [
+    {
+     "text": "Im intervillösen Raum",
+     "correct": true
+    },
+    {
+     "text": "In den Gefäßen der Zotten",
+     "explain": "Dort fließt kindliches Blut."
+    },
+    {
+     "text": "In der Chorionhöhle"
+    },
+    {
+     "text": "In der Amnionhöhle"
+    }
+   ],
+   "explanation": "Mütterliches und kindliches Blut mischen sich nicht. Dazwischen liegen Synzytiotrophoblast, vereinzelte Zytotrophoblastzellen, Mesenchym und Gefäßwand.",
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-wand",
+   "type": "single",
+   "question": "Woraus besteht die Wand der Tertiärzotte?",
+   "options": [
+    {
+     "text": "Synzytiotrophoblast und vereinzelte Zytotrophoblastzellen",
+     "correct": true
+    },
+    {
+     "text": "Durchgehend mehrschichtiger Zytotrophoblast"
+    },
+    {
+     "text": "Deziduazellen"
+    },
+    {
+     "text": "Amnionepithel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-aeste",
+   "type": "single",
+   "question": "In welche Äste verzweigen sich die Chorionzotten?",
+   "options": [
+    {
+     "text": "Intermediär- und Terminalzotten",
+     "correct": true
+    },
+    {
+     "text": "Parietal- und Viszeralzotten"
+    },
+    {
+     "text": "Primitiv- und Randzotten"
+    },
+    {
+     "text": "Polare und murale Zotten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-prim-bild-1",
+   "type": "image",
+   "question": "Primärzotte im Schnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.2,
+     "y": 7.6,
+     "answer": "Mütterliches Blut"
+    },
+    {
+     "n": 2,
+     "x": 18.1,
+     "y": 19.8,
+     "answer": "Extraembryonales parietales Mesoderm"
+    },
+    {
+     "n": 3,
+     "x": 59.4,
+     "y": 80.7,
+     "answer": "Chorion"
+    }
+   ],
+   "distractors": [
+    "Primäre Chorionzotte",
+    "Lakunäres Netzwerk im Chorion",
+    "Synzytiotrophoblast"
+   ],
+   "image": "images/zot-primaer.jpg",
+   "source": "Skript Embryologie, S. 81"
+  },
+  {
+   "id": "zot-prim-bild-2",
+   "type": "image",
+   "question": "Primärzotte im Schnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 43.5,
+     "y": 7.6,
+     "answer": "Primäre Chorionzotte"
+    },
+    {
+     "n": 2,
+     "x": 26.3,
+     "y": 11.8,
+     "answer": "Lakunäres Netzwerk im Chorion"
+    },
+    {
+     "n": 3,
+     "x": 53.9,
+     "y": 12.9,
+     "answer": "Synzytiotrophoblast"
+    },
+    {
+     "n": 4,
+     "x": 66.2,
+     "y": 42.5,
+     "answer": "Zytotrophoblastkern"
+    },
+    {
+     "n": 5,
+     "x": 30.3,
+     "y": 90.9,
+     "answer": "Embryo"
+    },
+    {
+     "n": 6,
+     "x": 58.8,
+     "y": 92.4,
+     "answer": "Chorionhöhle"
+    }
+   ],
+   "distractors": [
+    "Extraembryonales parietales Mesoderm",
+    "Chorion",
+    "Mütterliches Blut"
+   ],
+   "image": "images/zot-primaer.jpg",
+   "source": "Skript Embryologie, S. 81"
+  },
+  {
+   "id": "zot-sek-bild-1",
+   "type": "image",
+   "question": "Weiterentwicklung der Zotten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.3,
+     "y": 11.1,
+     "answer": "Sekundäre Chorionzotte"
+    },
+    {
+     "n": 2,
+     "x": 60.2,
+     "y": 32.8,
+     "answer": "Blutgefäßanlagen"
+    },
+    {
+     "n": 3,
+     "x": 59.8,
+     "y": 47.3,
+     "answer": "Endometrium"
+    },
+    {
+     "n": 4,
+     "x": 60.3,
+     "y": 69.2,
+     "answer": "Tertiäre Chorionzotte"
+    },
+    {
+     "n": 5,
+     "x": 87.1,
+     "y": 88.7,
+     "answer": "Kapillaren"
+    }
+   ],
+   "distractors": [
+    "Synzytiotrophoblast",
+    "Zytotrophoblast",
+    "Chorionplatte"
+   ],
+   "image": "images/zot-sek-tert.jpg",
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-sek-bild-2",
+   "type": "image",
+   "question": "Weiterentwicklung der Zotten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.0,
+     "y": 16.9,
+     "answer": "Synzytiotrophoblast"
+    },
+    {
+     "n": 2,
+     "x": 60.2,
+     "y": 38.5,
+     "answer": "Chorionplatte"
+    },
+    {
+     "n": 3,
+     "x": 60.3,
+     "y": 61.4,
+     "answer": "Zytotrophoblasthülle"
+    },
+    {
+     "n": 4,
+     "x": 60.1,
+     "y": 76.5,
+     "answer": "Intervillöser Raum"
+    },
+    {
+     "n": 5,
+     "x": 60.2,
+     "y": 92.2,
+     "answer": "Mütterlicher Sinusoid"
+    }
+   ],
+   "distractors": [
+    "Zytotrophoblast",
+    "Blutgefäßanlagen",
+    "Mesenchymkern"
+   ],
+   "image": "images/zot-sek-tert.jpg",
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-sek-bild-3",
+   "type": "image",
+   "question": "Weiterentwicklung der Zotten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.9,
+     "y": 25.3,
+     "answer": "Zytotrophoblast"
+    },
+    {
+     "n": 2,
+     "x": 84.6,
+     "y": 39.5,
+     "answer": "Mesenchymkern"
+    },
+    {
+     "n": 3,
+     "x": 84.3,
+     "y": 65.7,
+     "answer": "Mesenchym"
+    },
+    {
+     "n": 4,
+     "x": 60.2,
+     "y": 83.6,
+     "answer": "Mütterliches Blut"
+    }
+   ],
+   "distractors": [
+    "Blutgefäßanlagen",
+    "Chorionplatte",
+    "Endometrium"
+   ],
+   "image": "images/zot-sek-tert.jpg",
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-schema-bild-1",
+   "type": "image",
+   "question": "Entwicklung der Zotten: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.5,
+     "y": 9.8,
+     "answer": "Dezidua"
+    },
+    {
+     "n": 2,
+     "x": 52.7,
+     "y": 25.8,
+     "answer": "Chorion"
+    },
+    {
+     "n": 3,
+     "x": 91.4,
+     "y": 35.6,
+     "answer": "Synzytiotrophoblast"
+    },
+    {
+     "n": 4,
+     "x": 36.4,
+     "y": 38.0,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 5,
+     "x": 19.9,
+     "y": 58.6,
+     "answer": "Primärer Dottersack"
+    },
+    {
+     "n": 6,
+     "x": 23.3,
+     "y": 90.2,
+     "answer": "Uteruslumen"
+    }
+   ],
+   "distractors": [
+    "Mütterliche Gefäße",
+    "Zytotrophoblast",
+    "Lakune"
+   ],
+   "image": "images/zot-schema.jpg",
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-schema-bild-2",
+   "type": "image",
+   "question": "Entwicklung der Zotten: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.0,
+     "y": 19.6,
+     "answer": "Mütterliche Gefäße"
+    },
+    {
+     "n": 2,
+     "x": 4.9,
+     "y": 42.8,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 3,
+     "x": 37.1,
+     "y": 48.9,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 4,
+     "x": 69.6,
+     "y": 51.9,
+     "answer": "Sekundärer Dottersack"
+    }
+   ],
+   "distractors": [
+    "Zytotrophoblast",
+    "Chorion",
+    "Lakune"
+   ],
+   "image": "images/zot-schema.jpg",
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "zot-schema-bild-3",
+   "type": "image",
+   "question": "Entwicklung der Zotten: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.7,
+     "y": 25.4,
+     "answer": "Zytotrophoblast"
+    },
+    {
+     "n": 2,
+     "x": 33.9,
+     "y": 27.4,
+     "answer": "Lakune"
+    },
+    {
+     "n": 3,
+     "x": 88.0,
+     "y": 47.0,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 4,
+     "x": 53.2,
+     "y": 57.7,
+     "answer": "Chorionhöhle"
+    },
+    {
+     "n": 5,
+     "x": 37.6,
+     "y": 59.8,
+     "answer": "Extraembryonales Mesoderm"
+    },
+    {
+     "n": 6,
+     "x": 81.0,
+     "y": 88.9,
+     "answer": "Uterusepithel"
+    }
+   ],
+   "distractors": [
+    "Chorion",
+    "Synzytiotrophoblast",
+    "Epiblast"
+   ],
+   "image": "images/zot-schema.jpg",
+   "source": "Skript Embryologie, S. 82"
+  },
+  {
+   "id": "plaz-zotte-bild-1",
+   "type": "image",
+   "question": "Chorionzotte der Plazenta: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.1,
+     "y": 4.7,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 2,
+     "x": 88.8,
+     "y": 20.2,
+     "answer": "Chorionplatte"
+    },
+    {
+     "n": 3,
+     "x": 69.8,
+     "y": 44.6,
+     "answer": "Kerne im Synzytiotrophoblasten"
+    },
+    {
+     "n": 4,
+     "x": 60.8,
+     "y": 65.7,
+     "answer": "Rohr-Fibrinoid"
+    },
+    {
+     "n": 5,
+     "x": 68.2,
+     "y": 91.9,
+     "answer": "Extravillöse Trophoblastzelle"
+    }
+   ],
+   "distractors": [
+    "Verwachsungslinie Amnion/Chorion",
+    "Arterie (O~2~-arm)",
+    "Vene (O~2~-reich)"
+   ],
+   "image": "images/plaz-zotte.jpg",
+   "source": "Skript Embryologie, S. 83–84"
+  },
+  {
+   "id": "plaz-zotte-bild-2",
+   "type": "image",
+   "question": "Chorionzotte der Plazenta: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.9,
+     "y": 5.9,
+     "answer": "Verwachsungslinie Amnion/Chorion"
+    },
+    {
+     "n": 2,
+     "x": 63.3,
+     "y": 31.5,
+     "answer": "Synzytiotrophoblast"
+    },
+    {
+     "n": 3,
+     "x": 11.1,
+     "y": 50.4,
+     "answer": "Intervillöser Raum"
+    },
+    {
+     "n": 4,
+     "x": 88.8,
+     "y": 68.1,
+     "answer": "Basalplatte"
+    },
+    {
+     "n": 5,
+     "x": 87.2,
+     "y": 91.9,
+     "answer": "Decidua basalis"
+    }
+   ],
+   "distractors": [
+    "Arterie (O~2~-arm)",
+    "Vene (O~2~-reich)",
+    "Amnionepithel"
+   ],
+   "image": "images/plaz-zotte.jpg",
+   "source": "Skript Embryologie, S. 83–84"
+  },
+  {
+   "id": "plaz-zotte-bild-3",
+   "type": "image",
+   "question": "Chorionzotte der Plazenta: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.2,
+     "y": 7.6,
+     "answer": "Arterie (O~2~-arm)"
+    },
+    {
+     "n": 2,
+     "x": 95.1,
+     "y": 32.2,
+     "answer": "Langhans-Fibrinoid"
+    },
+    {
+     "n": 3,
+     "x": 83.3,
+     "y": 56.3,
+     "answer": "Matrixtyp-Fibrinoid"
+    },
+    {
+     "n": 4,
+     "x": 60.1,
+     "y": 73.2,
+     "answer": "Zellsäule"
+    },
+    {
+     "n": 5,
+     "x": 38.4,
+     "y": 92.1,
+     "answer": "Deziduazellen"
+    }
+   ],
+   "distractors": [
+    "Vene (O~2~-reich)",
+    "Amnionepithel",
+    "Chorionplatte"
+   ],
+   "image": "images/plaz-zotte.jpg",
+   "source": "Skript Embryologie, S. 83–84"
+  },
+  {
+   "id": "plaz-zotte-bild-4",
+   "type": "image",
+   "question": "Chorionzotte der Plazenta: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.0,
+     "y": 10.3,
+     "answer": "Vene (O~2~-reich)"
+    },
+    {
+     "n": 2,
+     "x": 70.3,
+     "y": 37.7,
+     "answer": "Zytotrophoblast"
+    },
+    {
+     "n": 3,
+     "x": 74.9,
+     "y": 61.6,
+     "answer": "Fibrintyp-Fibrinoid"
+    },
+    {
+     "n": 4,
+     "x": 85.9,
+     "y": 75.0,
+     "answer": "Künftige Lösungszone"
+    },
+    {
+     "n": 5,
+     "x": 49.5,
+     "y": 95.2,
+     "answer": "Nitabuch-Fibrinoid"
+    }
+   ],
+   "distractors": [
+    "Amnionepithel",
+    "Chorionplatte",
+    "Synzytiotrophoblast"
+   ],
+   "image": "images/plaz-zotte.jpg",
+   "source": "Skript Embryologie, S. 83–84"
+  },
+  {
+   "id": "plaz-zotte-bild-5",
+   "type": "image",
+   "question": "Chorionzotte der Plazenta: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.4,
+     "y": 11.0,
+     "answer": "Amnionepithel"
+    },
+    {
+     "n": 2,
+     "x": 70.9,
+     "y": 41.5,
+     "answer": "Hofbauer-Zelle"
+    },
+    {
+     "n": 3,
+     "x": 35.5,
+     "y": 65.0,
+     "answer": "Haftzotte"
+    },
+    {
+     "n": 4,
+     "x": 18.3,
+     "y": 83.1,
+     "answer": "Uteroplazentare Arterie (O~2~-reich)"
+    },
+    {
+     "n": 5,
+     "x": 26.2,
+     "y": 95.3,
+     "answer": "Uteroplazentare Vene (O~2~-arm)"
+    }
+   ],
+   "distractors": [
+    "Chorionplatte",
+    "Synzytiotrophoblast",
+    "Langhans-Fibrinoid"
+   ],
+   "image": "images/plaz-zotte.jpg",
+   "source": "Skript Embryologie, S. 83–84"
+  },
+  {
+   "id": "plaz-gesamt-bild-1",
+   "type": "image",
+   "question": "Aufbau der reifen Plazenta: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.1,
+     "y": 10.9,
+     "answer": "Nabelschnur"
+    },
+    {
+     "n": 2,
+     "x": 20.3,
+     "y": 22.7,
+     "answer": "Aa. umbilicales"
+    },
+    {
+     "n": 3,
+     "x": 81.3,
+     "y": 66.3,
+     "answer": "Uterine Spiralarterie"
+    },
+    {
+     "n": 4,
+     "x": 60.4,
+     "y": 89.4,
+     "answer": "Basalis der Uterusschleimhaut"
+    },
+    {
+     "n": 5,
+     "x": 21.9,
+     "y": 92.7,
+     "answer": "Intervillöser Raum"
+    }
+   ],
+   "distractors": [
+    "Zottenstamm",
+    "V. umbilicalis",
+    "Zottenast"
+   ],
+   "image": "images/plaz-gesamt.jpg",
+   "explanation": "**Mütterlicher Teil:** Decidua basalis mit Endometriumgefäßen. **Kindlicher Teil:** Chorionplatte mit Zotten und Nabelgefäßen.\nDie **Nabelvene** führt sauerstoffreiches Blut zum Kind, die beiden **Nabelarterien** führen sauerstoffarmes Blut zur Plazenta.",
+   "source": "Skript Embryologie, S. 83–85"
+  },
+  {
+   "id": "plaz-gesamt-bild-2",
+   "type": "image",
+   "question": "Aufbau der reifen Plazenta: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 32.7,
+     "y": 13.0,
+     "answer": "Zottenstamm"
+    },
+    {
+     "n": 2,
+     "x": 40.3,
+     "y": 24.7,
+     "answer": "Chorionzotten"
+    },
+    {
+     "n": 3,
+     "x": 20.6,
+     "y": 27.4,
+     "answer": "Amnionepithel"
+    },
+    {
+     "n": 4,
+     "x": 89.4,
+     "y": 43.1,
+     "answer": "Randsinus"
+    },
+    {
+     "n": 5,
+     "x": 74.8,
+     "y": 74.7,
+     "answer": "Uterusvene"
+    },
+    {
+     "n": 6,
+     "x": 13.6,
+     "y": 92.3,
+     "answer": "Rohr-Fibrinoid"
+    }
+   ],
+   "distractors": [
+    "V. umbilicalis",
+    "Zottenast",
+    "Aa. umbilicales"
+   ],
+   "image": "images/plaz-gesamt.jpg",
+   "explanation": "**Mütterlicher Teil:** Decidua basalis mit Endometriumgefäßen. **Kindlicher Teil:** Chorionplatte mit Zotten und Nabelgefäßen.\nDie **Nabelvene** führt sauerstoffreiches Blut zum Kind, die beiden **Nabelarterien** führen sauerstoffarmes Blut zur Plazenta.",
+   "source": "Skript Embryologie, S. 83–85"
+  },
+  {
+   "id": "plaz-gesamt-bild-3",
+   "type": "image",
+   "question": "Aufbau der reifen Plazenta: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.5,
+     "y": 16.8,
+     "answer": "V. umbilicalis"
+    },
+    {
+     "n": 2,
+     "x": 64.4,
+     "y": 24.8,
+     "answer": "Chorionplatte"
+    },
+    {
+     "n": 3,
+     "x": 86.5,
+     "y": 51.7,
+     "answer": "Myometrium"
+    },
+    {
+     "n": 4,
+     "x": 71.4,
+     "y": 79.5,
+     "answer": "Nitabuch-Fibrinoidstreifen"
+    },
+    {
+     "n": 5,
+     "x": 48.2,
+     "y": 92.4,
+     "answer": "Plazentarseptum"
+    }
+   ],
+   "distractors": [
+    "Zottenast",
+    "Aa. umbilicales",
+    "Chorionzotten"
+   ],
+   "image": "images/plaz-gesamt.jpg",
+   "explanation": "**Mütterlicher Teil:** Decidua basalis mit Endometriumgefäßen. **Kindlicher Teil:** Chorionplatte mit Zotten und Nabelgefäßen.\nDie **Nabelvene** führt sauerstoffreiches Blut zum Kind, die beiden **Nabelarterien** führen sauerstoffarmes Blut zur Plazenta.",
+   "source": "Skript Embryologie, S. 83–85"
+  },
+  {
+   "id": "plaz-gesamt-bild-4",
+   "type": "image",
+   "question": "Aufbau der reifen Plazenta: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.9,
+     "y": 20.0,
+     "answer": "Zottenast"
+    },
+    {
+     "n": 2,
+     "x": 77.0,
+     "y": 24.8,
+     "answer": "Trophoblast"
+    },
+    {
+     "n": 3,
+     "x": 83.9,
+     "y": 59.5,
+     "answer": "Zottengefäße"
+    },
+    {
+     "n": 4,
+     "x": 66.2,
+     "y": 86.0,
+     "answer": "Basalplatte"
+    },
+    {
+     "n": 5,
+     "x": 37.8,
+     "y": 92.6,
+     "answer": "Haftzotten"
+    }
+   ],
+   "distractors": [
+    "Aa. umbilicales",
+    "Chorionzotten",
+    "Chorionplatte"
+   ],
+   "image": "images/plaz-gesamt.jpg",
+   "explanation": "**Mütterlicher Teil:** Decidua basalis mit Endometriumgefäßen. **Kindlicher Teil:** Chorionplatte mit Zotten und Nabelgefäßen.\nDie **Nabelvene** führt sauerstoffreiches Blut zum Kind, die beiden **Nabelarterien** führen sauerstoffarmes Blut zur Plazenta.",
+   "source": "Skript Embryologie, S. 83–85"
+  },
+  {
+   "id": "plaz-anteile",
+   "type": "single",
+   "question": "Aus welchen beiden Geweben besteht die Plazenta?",
+   "options": [
+    {
+     "text": "Chorion (Kind) und Decidua basalis (Mutter)",
+     "correct": true
+    },
+    {
+     "text": "Amnion (Kind) und Myometrium (Mutter)"
+    },
+    {
+     "text": "Dottersack (Kind) und Zervix (Mutter)"
+    },
+    {
+     "text": "Hypoblast (Kind) und Eileiter (Mutter)"
+    }
+   ],
+   "source": "Skript Embryologie, S. 52, 82–85"
+  }
+ ]
+}
