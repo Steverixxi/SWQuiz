@@ -1,0 +1,2882 @@
+{
+ "chapter": "VL 11 – Abfaltung und Organogenese",
+ "source": "Skript Embryologie, S. 127–149",
+ "questions": [
+  {
+   "id": "abf-grund",
+   "type": "single",
+   "question": "Warum krümmt sich die flache Keimscheibe?",
+   "options": [
+    {
+     "text": "Ihre Ränder wachsen langsamer als die Mitte",
+     "correct": true
+    },
+    {
+     "text": "Ihre Ränder wachsen schneller als die Mitte"
+    },
+    {
+     "text": "Die Uteruswand drückt von außen auf den Keim"
+    },
+    {
+     "text": "Das Amnion schrumpft und zieht sie zusammen"
+    }
+   ],
+   "explanation": "Vor allem das **Neuralrohr** wächst schnell in die Länge. Dazu kommen seitlich Somiten und Seitenplatten.",
+   "source": "Skript Embryologie, S. 128, 132, 135"
+  },
+  {
+   "id": "abf-woche",
+   "type": "single",
+   "question": "In welcher Woche faltet sich der Embryo hauptsächlich ab?",
+   "options": [
+    {
+     "text": "4. Woche",
+     "correct": true
+    },
+    {
+     "text": "2. Woche"
+    },
+    {
+     "text": "6. Woche"
+    },
+    {
+     "text": "8. Woche"
+    }
+   ],
+   "source": "Skript Embryologie, S. 129–130"
+  },
+  {
+   "id": "abf-arten",
+   "type": "matching",
+   "question": "Ordne die Faltungen ihrem Ergebnis zu.",
+   "pairs": [
+    {
+     "left": "Kopffalte",
+     "right": "Vorderdarm, Herz liegt ventral"
+    },
+    {
+     "left": "Steißfalte",
+     "right": "Hinterdarm und Anlage der Harnblase"
+    },
+    {
+     "left": "Laterale Abfaltung",
+     "right": "Leibeswand und Mitteldarm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 130–135"
+  },
+  {
+   "id": "abf-vor-bild-1",
+   "type": "image",
+   "question": "Embryo vor der Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.7,
+     "y": 13.1,
+     "answer": "Angeschnittenes Amnion"
+    },
+    {
+     "n": 2,
+     "x": 85.2,
+     "y": 31.7,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 3,
+     "x": 74.2,
+     "y": 43.7,
+     "answer": "Somit"
+    },
+    {
+     "n": 4,
+     "x": 91.2,
+     "y": 44.9,
+     "answer": "Amnion"
+    },
+    {
+     "n": 5,
+     "x": 20.1,
+     "y": 77.8,
+     "answer": "Kloakenmembran"
+    }
+   ],
+   "distractors": [
+    "Rachenmembran",
+    "Neuralleiste",
+    "Neuralfalte"
+   ],
+   "image": "images/abf-vorher.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-vor-bild-2",
+   "type": "image",
+   "question": "Embryo vor der Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.6,
+     "y": 23.4,
+     "answer": "Rachenmembran"
+    },
+    {
+     "n": 2,
+     "x": 46.4,
+     "y": 31.9,
+     "answer": "Neuralfalte"
+    },
+    {
+     "n": 3,
+     "x": 90.9,
+     "y": 38.4,
+     "answer": "Somit"
+    },
+    {
+     "n": 4,
+     "x": 81.7,
+     "y": 63.8,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 5,
+     "x": 82.7,
+     "y": 87.2,
+     "answer": "Verbindung von intra- und extraembryonalem Zölom"
+    }
+   ],
+   "distractors": [
+    "Neuralleiste",
+    "Neuralrohr",
+    "Amnion"
+   ],
+   "image": "images/abf-vorher.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-vor-bild-3",
+   "type": "image",
+   "question": "Embryo vor der Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.8,
+     "y": 31.7,
+     "answer": "Neuralleiste"
+    },
+    {
+     "n": 2,
+     "x": 57.9,
+     "y": 31.9,
+     "answer": "Amnion"
+    },
+    {
+     "n": 3,
+     "x": 22.9,
+     "y": 41.3,
+     "answer": "Intraembryonales Zölom"
+    },
+    {
+     "n": 4,
+     "x": 50.2,
+     "y": 64.6,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Neuralrohr",
+    "Neuralfalte",
+    "Somit"
+   ],
+   "image": "images/abf-vorher.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-b-bild-1",
+   "type": "image",
+   "question": "Beginnende Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 36.4,
+     "y": 20.7,
+     "answer": "Vorderhirnanlage"
+    },
+    {
+     "n": 2,
+     "x": 88.0,
+     "y": 22.9,
+     "answer": "Somatopleura"
+    },
+    {
+     "n": 3,
+     "x": 27.4,
+     "y": 39.9,
+     "answer": "Amnion (Schnittrand)"
+    },
+    {
+     "n": 4,
+     "x": 90.5,
+     "y": 73.6,
+     "answer": "Intraembryonales Zölom"
+    },
+    {
+     "n": 5,
+     "x": 38.2,
+     "y": 77.1,
+     "answer": "Herz"
+    }
+   ],
+   "distractors": [
+    "Chorda dorsalis",
+    "Neuralleistenzellen",
+    "Dottersack"
+   ],
+   "image": "images/abf-reihe-b.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-b-bild-2",
+   "type": "image",
+   "question": "Beginnende Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.6,
+     "y": 20.7,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 11.3,
+     "y": 25.5,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 3,
+     "x": 8.3,
+     "y": 74.9,
+     "answer": "Haftstiel"
+    }
+   ],
+   "distractors": [
+    "Neuralleistenzellen",
+    "Somatopleura",
+    "Kloakenmembran"
+   ],
+   "image": "images/abf-reihe-b.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-b-bild-3",
+   "type": "image",
+   "question": "Beginnende Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.5,
+     "y": 21.2,
+     "answer": "Neuralleistenzellen"
+    },
+    {
+     "n": 2,
+     "x": 59.1,
+     "y": 29.0,
+     "answer": "Kloakenmembran"
+    },
+    {
+     "n": 3,
+     "x": 78.3,
+     "y": 61.7,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 4,
+     "x": 64.4,
+     "y": 66.0,
+     "answer": "Haftstiel"
+    }
+   ],
+   "distractors": [
+    "Dottersack",
+    "Amnion (Schnittrand)",
+    "Intraembryonales Zölom"
+   ],
+   "image": "images/abf-reihe-b.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-b-bild-4",
+   "type": "image",
+   "question": "Beginnende Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.0,
+     "y": 75.1,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Somatopleura",
+    "Kloakenmembran",
+    "Amnion (Schnittrand)"
+   ],
+   "image": "images/abf-reihe-b.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-c-bild-1",
+   "type": "image",
+   "question": "Fortschreitende Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.3,
+     "y": 13.7,
+     "answer": "Vorderdarm"
+    },
+    {
+     "n": 2,
+     "x": 55.1,
+     "y": 20.4,
+     "answer": "Hinterdarm"
+    },
+    {
+     "n": 3,
+     "x": 81.0,
+     "y": 27.6,
+     "answer": "Intraembryonales Zölom"
+    },
+    {
+     "n": 4,
+     "x": 29.9,
+     "y": 28.9,
+     "answer": "Amnion (Schnittrand)"
+    },
+    {
+     "n": 5,
+     "x": 44.2,
+     "y": 66.9,
+     "answer": "Dottersackgang"
+    },
+    {
+     "n": 6,
+     "x": 28.5,
+     "y": 79.0,
+     "answer": "Endknospe"
+    }
+   ],
+   "distractors": [
+    "Dermomyotom",
+    "Mitteldarm",
+    "Dottersack"
+   ],
+   "image": "images/abf-reihe-c.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-c-bild-2",
+   "type": "image",
+   "question": "Fortschreitende Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.3,
+     "y": 17.0,
+     "answer": "Dermomyotom"
+    },
+    {
+     "n": 2,
+     "x": 92.1,
+     "y": 37.5,
+     "answer": "Mitteldarm"
+    },
+    {
+     "n": 3,
+     "x": 51.2,
+     "y": 76.2,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 4,
+     "x": 60.3,
+     "y": 84.0,
+     "answer": "Extraembryonales Zölom"
+    }
+   ],
+   "distractors": [
+    "Hinterdarm",
+    "Intraembryonales Zölom",
+    "Amnion (Schnittrand)"
+   ],
+   "image": "images/abf-reihe-c.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-c-bild-3",
+   "type": "image",
+   "question": "Fortschreitende Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 89.8,
+     "y": 86.4,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Hinterdarm",
+    "Intraembryonales Zölom",
+    "Amnion (Schnittrand)"
+   ],
+   "image": "images/abf-reihe-c.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-d-bild-1",
+   "type": "image",
+   "question": "Abgefalteter Embryo: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 55.1,
+     "y": 15.7,
+     "answer": "Allantoisdivertikel"
+    },
+    {
+     "n": 2,
+     "x": 76.3,
+     "y": 27.6,
+     "answer": "Dorsales Mesenterium"
+    },
+    {
+     "n": 3,
+     "x": 65.1,
+     "y": 43.9,
+     "answer": "Amnion"
+    },
+    {
+     "n": 4,
+     "x": 92.2,
+     "y": 52.8,
+     "answer": "Mitteldarm"
+    },
+    {
+     "n": 5,
+     "x": 71.3,
+     "y": 63.9,
+     "answer": "Seitliche Bauchwand"
+    },
+    {
+     "n": 6,
+     "x": 44.8,
+     "y": 82.3,
+     "answer": "Nabelschnur"
+    }
+   ],
+   "distractors": [
+    "Spinalganglion",
+    "Dermomyotom"
+   ],
+   "image": "images/abf-reihe-d.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-d-bild-2",
+   "type": "image",
+   "question": "Abgefalteter Embryo: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.3,
+     "y": 21.2,
+     "answer": "Spinalganglion"
+    },
+    {
+     "n": 2,
+     "x": 92.2,
+     "y": 42.3,
+     "answer": "Dermomyotom"
+    },
+    {
+     "n": 3,
+     "x": 90.4,
+     "y": 73.9,
+     "answer": "Amnion"
+    }
+   ],
+   "distractors": [
+    "Dorsales Mesenterium",
+    "Mitteldarm",
+    "Seitliche Bauchwand"
+   ],
+   "image": "images/abf-reihe-d.jpg",
+   "source": "Skript Embryologie, S. 128"
+  },
+  {
+   "id": "abf-hirn",
+   "type": "single",
+   "question": "Was geschieht zu Beginn der 4. Woche am kranialen Ende der Neuralfalten?",
+   "options": [
+    {
+     "text": "Sie verdicken sich zur Hirnanlage",
+     "correct": true
+    },
+    {
+     "text": "Sie bilden sich vollständig zurück"
+    },
+    {
+     "text": "Sie gliedern sich in die ersten Somiten"
+    },
+    {
+     "text": "Sie wandern in den Dottersack"
+    }
+   ],
+   "source": "Skript Embryologie, S. 130"
+  },
+  {
+   "id": "abf-vorderhirn",
+   "type": "single",
+   "question": "Wohin wächst das Vorderhirn bei der Kopffaltung?",
+   "options": [
+    {
+     "text": "Über die Rachenmembran hinaus",
+     "correct": true
+    },
+    {
+     "text": "Unter die Herzanlage"
+    },
+    {
+     "text": "In den Haftstiel hinein"
+    },
+    {
+     "text": "Hinter das Septum transversum"
+    }
+   ],
+   "source": "Skript Embryologie, S. 130",
+   "explanation": "**Genau:** Über die Rachenmembran hinaus, sodass es über der Herzanlage liegt."
+  },
+  {
+   "id": "abf-ventral",
+   "type": "multiple",
+   "question": "Welche Strukturen gelangen durch die Kopffaltung nach ventral?",
+   "options": [
+    {
+     "text": "Septum transversum",
+     "correct": true
+    },
+    {
+     "text": "Herzanlage",
+     "correct": true
+    },
+    {
+     "text": "Perikardhöhle",
+     "correct": true
+    },
+    {
+     "text": "Rachenmembran",
+     "correct": true
+    },
+    {
+     "text": "Kloakenmembran",
+     "explain": "Sie gehört zur Steißfalte."
+    },
+    {
+     "text": "Haftstiel"
+    },
+    {
+     "text": "Endknospe"
+    }
+   ],
+   "source": "Skript Embryologie, S. 130"
+  },
+  {
+   "id": "abf-septum-lage",
+   "type": "single",
+   "question": "Wo liegt das Septum transversum nach der kranialen Abfaltung?",
+   "options": [
+    {
+     "text": "Kaudal des Herzens",
+     "correct": true
+    },
+    {
+     "text": "Kranial des Herzens",
+     "explain": "So war es vor der Abfaltung."
+    },
+    {
+     "text": "Dorsal des Neuralrohrs"
+    },
+    {
+     "text": "Im Haftstiel"
+    }
+   ],
+   "explanation": "Vor der Abfaltung liegt es ganz kranial. Durch das Einklappen des Kopfes wird die Reihenfolge **umgedreht**: Rachenmembran, Herz, Septum transversum.",
+   "source": "Skript Embryologie, S. 131"
+  },
+  {
+   "id": "abf-septum-wird",
+   "type": "single",
+   "question": "Was entsteht aus dem Septum transversum?",
+   "options": [
+    {
+     "text": "Centrum tendineum",
+     "correct": true
+    },
+    {
+     "text": "Kammerseptum"
+    },
+    {
+     "text": "Lungenanlage"
+    },
+    {
+     "text": "Speiseröhre"
+    }
+   ],
+   "source": "Skript Embryologie, S. 131",
+   "explanation": "**Genau:** Centrum tendineum des Zwerchfells."
+  },
+  {
+   "id": "abf-kranial-reihe",
+   "type": "order",
+   "question": "Ordne die Strukturen nach der kranialen Abfaltung von kranial nach kaudal.",
+   "items": [
+    "Vorderhirn",
+    "Rachenmembran",
+    "Herzanlage",
+    "Septum transversum"
+   ],
+   "source": "Skript Embryologie, S. 131"
+  },
+  {
+   "id": "abf-vorderdarm",
+   "type": "single",
+   "question": "Wodurch wird die Anlage von Pharynx und Ösophagus vom Stomatodeum getrennt?",
+   "options": [
+    {
+     "text": "Durch die Rachenmembran",
+     "correct": true
+    },
+    {
+     "text": "Durch die Kloakenmembran"
+    },
+    {
+     "text": "Durch das Septum transversum"
+    },
+    {
+     "text": "Durch die Allantois"
+    }
+   ],
+   "explanation": "Stomatodeum = primitive Mundbucht (Ektoderm). Der Vorderdarm dahinter ist endodermal.",
+   "source": "Skript Embryologie, S. 130"
+  },
+  {
+   "id": "abf-kran-bild-1",
+   "type": "image",
+   "question": "Kraniale Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 83.4,
+     "y": 15.5,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 56.8,
+     "y": 28.5,
+     "answer": "Neuralrohr (späteres Rückenmark)"
+    },
+    {
+     "n": 3,
+     "x": 17.4,
+     "y": 45.5,
+     "answer": "Hirnanlage"
+    },
+    {
+     "n": 4,
+     "x": 92.2,
+     "y": 66.3,
+     "answer": "Septum transversum"
+    },
+    {
+     "n": 5,
+     "x": 79.9,
+     "y": 76.9,
+     "answer": "Stomatodeum"
+    }
+   ],
+   "distractors": [
+    "Vorderhirn",
+    "Amnion",
+    "Kardiogene Platte"
+   ],
+   "image": "images/abf-kranial.jpg",
+   "source": "Skript Embryologie, S. 130–131"
+  },
+  {
+   "id": "abf-kran-bild-2",
+   "type": "image",
+   "question": "Kraniale Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.0,
+     "y": 24.3,
+     "answer": "Hirnanlage"
+    },
+    {
+     "n": 2,
+     "x": 91.8,
+     "y": 54.8,
+     "answer": "Herzanlage"
+    },
+    {
+     "n": 3,
+     "x": 18.1,
+     "y": 69.1,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 4,
+     "x": 47.1,
+     "y": 69.8,
+     "answer": "Perikardhöhle"
+    },
+    {
+     "n": 5,
+     "x": 83.6,
+     "y": 84.2,
+     "answer": "Rachenmembran"
+    }
+   ],
+   "distractors": [
+    "Vorderhirn",
+    "Neuralrohr (späteres Rückenmark)",
+    "Amnion"
+   ],
+   "image": "images/abf-kranial.jpg",
+   "source": "Skript Embryologie, S. 130–131"
+  },
+  {
+   "id": "abf-kran-bild-3",
+   "type": "image",
+   "question": "Kraniale Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.4,
+     "y": 24.3,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 32.6,
+     "y": 32.2,
+     "answer": "Amnion"
+    },
+    {
+     "n": 3,
+     "x": 16.8,
+     "y": 33.7,
+     "answer": "Kardiogene Platte"
+    },
+    {
+     "n": 4,
+     "x": 49.1,
+     "y": 61.9,
+     "answer": "Rachenmembran"
+    },
+    {
+     "n": 5,
+     "x": 92.0,
+     "y": 74.4,
+     "answer": "Perikardhöhle"
+    },
+    {
+     "n": 6,
+     "x": 37.9,
+     "y": 84.6,
+     "answer": "Septum transversum"
+    }
+   ],
+   "distractors": [
+    "Neuralrohr (späteres Rückenmark)",
+    "Vorderdarm",
+    "Herzanlage"
+   ],
+   "image": "images/abf-kranial.jpg",
+   "source": "Skript Embryologie, S. 130–131"
+  },
+  {
+   "id": "abf-kran-bild-4",
+   "type": "image",
+   "question": "Kraniale Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.6,
+     "y": 26.3,
+     "answer": "Vorderhirn"
+    },
+    {
+     "n": 2,
+     "x": 92.0,
+     "y": 44.3,
+     "answer": "Vorderdarm"
+    },
+    {
+     "n": 3,
+     "x": 47.1,
+     "y": 76.4,
+     "answer": "Herzanlage"
+    }
+   ],
+   "distractors": [
+    "Amnion",
+    "Kardiogene Platte",
+    "Rachenmembran"
+   ],
+   "image": "images/abf-kranial.jpg",
+   "source": "Skript Embryologie, S. 130–131"
+  },
+  {
+   "id": "abf-steiss-motor",
+   "type": "single",
+   "question": "Wodurch entsteht die kaudale Krümmung hauptsächlich?",
+   "options": [
+    {
+     "text": "Wachstum des Neuralrohrs",
+     "correct": true
+    },
+    {
+     "text": "Wachstum des Herzens"
+    },
+    {
+     "text": "Schrumpfen des Amnions"
+    },
+    {
+     "text": "Wachstum der Leber"
+    }
+   ],
+   "source": "Skript Embryologie, S. 132"
+  },
+  {
+   "id": "abf-hinterdarm",
+   "type": "single",
+   "question": "Was entsteht laut Skript aus dem Hinterdarm?",
+   "options": [
+    {
+     "text": "Colon descendens und Rektum",
+     "correct": true
+    },
+    {
+     "text": "Colon ascendens und Appendix"
+    },
+    {
+     "text": "Magen und oberes Duodenum"
+    },
+    {
+     "text": "Leber und Pankreas"
+    }
+   ],
+   "explanation": "Zusätzlich weitet sich der Hinterdarm aus und bildet die Anlage der **Harnblase**. „Schwanzdarm“ heißt der Teil in der Endknospe.",
+   "source": "Skript Embryologie, S. 132"
+  },
+  {
+   "id": "abf-kaud-bild-1",
+   "type": "image",
+   "question": "Kaudale Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 62.3,
+     "y": 13.6,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 81.9,
+     "y": 29.1,
+     "answer": "Kloake"
+    },
+    {
+     "n": 3,
+     "x": 62.2,
+     "y": 44.1,
+     "answer": "Allantois"
+    },
+    {
+     "n": 4,
+     "x": 92.3,
+     "y": 58.8,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 5,
+     "x": 80.0,
+     "y": 85.7,
+     "answer": "Haftstiel"
+    }
+   ],
+   "distractors": [
+    "Rückenmarksanlage",
+    "Primitivstreifen",
+    "Neuralrohr"
+   ],
+   "image": "images/abf-kaudal.jpg",
+   "source": "Skript Embryologie, S. 132"
+  },
+  {
+   "id": "abf-kaud-bild-2",
+   "type": "image",
+   "question": "Kaudale Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 72.4,
+     "y": 17.6,
+     "answer": "Rückenmarksanlage"
+    },
+    {
+     "n": 2,
+     "x": 19.4,
+     "y": 29.8,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 3,
+     "x": 22.9,
+     "y": 68.7,
+     "answer": "Kloakenmembran"
+    }
+   ],
+   "distractors": [
+    "Haftstiel",
+    "Kloake",
+    "Neuralrohr"
+   ],
+   "image": "images/abf-kaudal.jpg",
+   "source": "Skript Embryologie, S. 132"
+  },
+  {
+   "id": "abf-kaud-bild-3",
+   "type": "image",
+   "question": "Kaudale Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 37.5,
+     "y": 23.7,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 2,
+     "x": 6.5,
+     "y": 30.1,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 3,
+     "x": 92.3,
+     "y": 46.1,
+     "answer": "Primitivstreifen"
+    },
+    {
+     "n": 4,
+     "x": 9.0,
+     "y": 58.6,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 5,
+     "x": 38.8,
+     "y": 75.4,
+     "answer": "Allantois"
+    },
+    {
+     "n": 6,
+     "x": 65.6,
+     "y": 88.2,
+     "answer": "Kloakenmembran"
+    }
+   ],
+   "distractors": [
+    "Amnionhöhle",
+    "Rückenmarksanlage",
+    "Kloake"
+   ],
+   "image": "images/abf-kaudal.jpg",
+   "source": "Skript Embryologie, S. 132"
+  },
+  {
+   "id": "ter-ursprung",
+   "type": "single",
+   "question": "Woraus entstehen sakrokokzygeale Teratome?",
+   "options": [
+    {
+     "text": "Aus Resten des Primitivstreifens",
+     "correct": true
+    },
+    {
+     "text": "Aus Resten der Allantois"
+    },
+    {
+     "text": "Aus versprengten Deziduazellen"
+    },
+    {
+     "text": "Aus der Chorda dorsalis"
+    }
+   ],
+   "source": "Skript Embryologie, S. 134"
+  },
+  {
+   "id": "ter-gewebe",
+   "type": "single",
+   "question": "Warum enthalten sakrokokzygeale Teratome Gewebe aller drei Keimblätter?",
+   "options": [
+    {
+     "text": "Der Primitivstreifen ist pluripotent",
+     "correct": true
+    },
+    {
+     "text": "Drei verschiedene Tumoren verschmelzen"
+    },
+    {
+     "text": "Mütterliche Zellen wandern ein"
+    },
+    {
+     "text": "Der Tumor entsteht erst nach der Geburt"
+    }
+   ],
+   "source": "Skript Embryologie, S. 134",
+   "explanation": "**Genau:** Die Zellen des Primitivstreifens sind noch pluripotent."
+  },
+  {
+   "id": "ter-rueckbildung",
+   "type": "single",
+   "question": "Bis wann bildet sich der Primitivstreifen normalerweise vollständig zurück?",
+   "options": [
+    {
+     "text": "Bis zum Ende der 5. Woche",
+     "correct": true
+    },
+    {
+     "text": "Bis zum Ende der 2. Woche"
+    },
+    {
+     "text": "Bis zum Ende der 12. Woche"
+    },
+    {
+     "text": "Bis zur Geburt"
+    }
+   ],
+   "explanation": "So steht es im Skript. Moore nennt das Ende der **4.** Woche. In der Prüfung gilt das Skript.",
+   "source": "Skript Embryologie, S. 134"
+  },
+  {
+   "id": "ter-prognose",
+   "type": "single",
+   "question": "Wie ist die Prognose sakrokokzygealer Teratome bei rascher Operation nach der Geburt?",
+   "options": [
+    {
+     "text": "Gut, sie sind meist gutartig",
+     "correct": true
+    },
+    {
+     "text": "Schlecht, sie sind meist bösartig"
+    },
+    {
+     "text": "Schlecht, sie wachsen immer nach"
+    },
+    {
+     "text": "Gut, sie heilen auch ohne Operation"
+    }
+   ],
+   "source": "Skript Embryologie, S. 134"
+  },
+  {
+   "id": "abf-lateral",
+   "type": "single",
+   "question": "Was entsteht durch die laterale Abfaltung?",
+   "options": [
+    {
+     "text": "Leibeswände und Mitteldarm",
+     "correct": true
+    },
+    {
+     "text": "Vorderdarm und Pharynx"
+    },
+    {
+     "text": "Hinterdarm, Kloake und Harnblase"
+    },
+    {
+     "text": "Neuralrohr und Neuralleiste"
+    }
+   ],
+   "source": "Skript Embryologie, S. 135",
+   "explanation": "**Genau:** Linke und rechte Leibeswand sowie Mitteldarm."
+  },
+  {
+   "id": "abf-omphalo",
+   "type": "single",
+   "question": "Was verbindet der Ductus omphaloentericus?",
+   "options": [
+    {
+     "text": "Mitteldarm und Dottersack",
+     "correct": true
+    },
+    {
+     "text": "Harnblase und Nabel",
+     "explain": "Urachus."
+    },
+    {
+     "text": "Vorderdarm und Lunge"
+    },
+    {
+     "text": "Hinterdarm und Haftstiel"
+    }
+   ],
+   "explanation": "Bleibt ein Rest bestehen, entsteht ein **Meckel-Divertikel** am Ileum. Kam als Altfrage 2026.",
+   "source": "Skript Embryologie, S. 135"
+  },
+  {
+   "id": "abf-nabel",
+   "type": "single",
+   "question": "Woraus besteht der mesenchymale Kern der Nabelschnur?",
+   "options": [
+    {
+     "text": "Aus dem Haftstiel",
+     "correct": true
+    },
+    {
+     "text": "Aus dem Dottersack"
+    },
+    {
+     "text": "Aus der Dezidua"
+    },
+    {
+     "text": "Aus dem Neuralrohr"
+    }
+   ],
+   "explanation": "Außen bedeckt das **Amnion** die Nabelschnur als Epithel.",
+   "source": "Skript Embryologie, S. 135"
+  },
+  {
+   "id": "emb-t22",
+   "type": "single",
+   "question": "Welcher Tag passt: tiefe Neuralrinne, Neuralfalten verschmelzen auf Höhe der Somiten, beide Neuroporen offen?",
+   "options": [
+    {
+     "text": "Tag 22–23",
+     "correct": true
+    },
+    {
+     "text": "Tag 16"
+    },
+    {
+     "text": "Tag 28"
+    },
+    {
+     "text": "Tag 42"
+    }
+   ],
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "emb-t2223-bild-1",
+   "type": "image",
+   "question": "Embryo an Tag 22–23: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.3,
+     "y": 17.9,
+     "answer": "Sulcus opticus (Augenanlage)"
+    },
+    {
+     "n": 2,
+     "x": 42.4,
+     "y": 44.8,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 3,
+     "x": 74.3,
+     "y": 70.5,
+     "answer": "Neuroporus posterior"
+    }
+   ],
+   "distractors": [
+    "Neuralrinne",
+    "Bildung der primären Hirnbläschen",
+    "Somit"
+   ],
+   "image": "images/emb-t22-23.jpg",
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "emb-t2223-bild-2",
+   "type": "image",
+   "question": "Embryo an Tag 22–23: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.3,
+     "y": 19.1,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 2,
+     "x": 74.2,
+     "y": 33.7,
+     "answer": "Bildung der primären Hirnbläschen"
+    },
+    {
+     "n": 3,
+     "x": 9.7,
+     "y": 39.9,
+     "answer": "Somit"
+    },
+    {
+     "n": 4,
+     "x": 74.1,
+     "y": 52.2,
+     "answer": "Somiten"
+    }
+   ],
+   "distractors": [
+    "Neuralrohr",
+    "Neuroporus posterior",
+    "Sulcus opticus (Augenanlage)"
+   ],
+   "image": "images/emb-t22-23.jpg",
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "emb-t22a-bild-1",
+   "type": "image",
+   "question": "Embryo an Tag 22 von dorsal: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.6,
+     "y": 15.7,
+     "answer": "Neuralfalte (Bereich der Hirnanlage)"
+    },
+    {
+     "n": 2,
+     "x": 74.0,
+     "y": 32.9,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 3,
+     "x": 74.0,
+     "y": 47.9,
+     "answer": "Erste Somitenpaare"
+    },
+    {
+     "n": 4,
+     "x": 73.5,
+     "y": 81.3,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 5,
+     "x": 73.3,
+     "y": 91.8,
+     "answer": "Anteile der Chorionmembran"
+    }
+   ],
+   "distractors": [
+    "Neuralrinne",
+    "Angeschnittenes Amnion",
+    "Neuralfalte (Bereich der Rückenmarksanlage)"
+   ],
+   "image": "images/emb-t22-a.jpg",
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "emb-t22a-bild-2",
+   "type": "image",
+   "question": "Embryo an Tag 22 von dorsal: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.6,
+     "y": 19.2,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 2,
+     "x": 26.7,
+     "y": 44.6,
+     "answer": "Angeschnittenes Amnion"
+    },
+    {
+     "n": 3,
+     "x": 24.0,
+     "y": 72.7,
+     "answer": "Neuralfalte (Bereich der Rückenmarksanlage)"
+    },
+    {
+     "n": 4,
+     "x": 25.8,
+     "y": 86.7,
+     "answer": "Verlauf des Primitivstreifens"
+    }
+   ],
+   "distractors": [
+    "Dottersack",
+    "Erste Somitenpaare",
+    "Haftstiel"
+   ],
+   "image": "images/emb-t22-a.jpg",
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "emb-t23a-bild-1",
+   "type": "image",
+   "question": "Embryo an Tag 23 von dorsal: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.0,
+     "y": 9.2,
+     "answer": "Neuroporus anterior"
+    },
+    {
+     "n": 2,
+     "x": 65.9,
+     "y": 38.3,
+     "answer": "Verschmelzungspunkt der Neuralfalten"
+    },
+    {
+     "n": 3,
+     "x": 72.3,
+     "y": 53.9,
+     "answer": "Reste der Amnionhöhle"
+    },
+    {
+     "n": 4,
+     "x": 22.1,
+     "y": 90.4,
+     "answer": "Neuroporus posterior"
+    }
+   ],
+   "distractors": [
+    "Neuralfalten (Bereich der Hirnanlage)",
+    "Neuralrohr",
+    "Somiten"
+   ],
+   "image": "images/emb-t23-a.jpg",
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "emb-t23a-bild-2",
+   "type": "image",
+   "question": "Embryo an Tag 23 von dorsal: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.3,
+     "y": 19.9,
+     "answer": "Neuralfalten (Bereich der Hirnanlage)"
+    },
+    {
+     "n": 2,
+     "x": 20.2,
+     "y": 44.9,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 3,
+     "x": 17.8,
+     "y": 55.6,
+     "answer": "Somiten"
+    }
+   ],
+   "distractors": [
+    "Verschmelzungspunkt der Neuralfalten",
+    "Reste der Amnionhöhle",
+    "Neuroporus posterior"
+   ],
+   "image": "images/emb-t23-a.jpg",
+   "source": "Skript Embryologie, S. 137"
+  },
+  {
+   "id": "emb-t24-somiten",
+   "type": "single",
+   "question": "Wie viele Somitenpaare hat der Embryo an Tag 24 etwa?",
+   "options": [
+    {
+     "text": "4–12",
+     "correct": true
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "20–25"
+    },
+    {
+     "text": "42–44"
+    }
+   ],
+   "source": "Skript Embryologie, S. 138"
+  },
+  {
+   "id": "emb-boegen",
+   "type": "matching",
+   "question": "Ordne den ersten beiden Schlundbögen ihren Knorpel zu.",
+   "pairs": [
+    {
+     "left": "1. Bogen (Mandibularbogen)",
+     "right": "Meckel-Knorpel"
+    },
+    {
+     "left": "2. Bogen (Hyoidbogen)",
+     "right": "Reichert-Knorpel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 138"
+  },
+  {
+   "id": "emb-t24-herz",
+   "type": "single",
+   "question": "Was gilt für das Herz an Tag 24?",
+   "options": [
+    {
+     "text": "Es wölbt sich vor und pumpt bereits wirksam",
+     "correct": true
+    },
+    {
+     "text": "Es ist als kardiogene Platte gerade erst angelegt"
+    },
+    {
+     "text": "Es besteht aus zwei getrennten Schläuchen ohne Schlag"
+    },
+    {
+     "text": "Es ist bereits vollständig in vier Kammern geteilt"
+    }
+   ],
+   "source": "Skript Embryologie, S. 138",
+   "explanation": "**Genau:** Es wölbt sich ventral vor und pumpt bereits wirksam."
+  },
+  {
+   "id": "emb-t24-bild-1",
+   "type": "image",
+   "question": "Embryo an Tag 24: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.5,
+     "y": 15.0,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 2,
+     "x": 19.8,
+     "y": 34.2,
+     "answer": "Vorderhirn"
+    },
+    {
+     "n": 3,
+     "x": 20.7,
+     "y": 55.5,
+     "answer": "Herz"
+    },
+    {
+     "n": 4,
+     "x": 59.8,
+     "y": 79.1,
+     "answer": "Verbindung von intra- und extraembryonalem Zölom"
+    }
+   ],
+   "distractors": [
+    "Endknospe",
+    "Haftstiel",
+    "Dottersack"
+   ],
+   "image": "images/emb-t24.jpg",
+   "source": "Skript Embryologie, S. 138"
+  },
+  {
+   "id": "emb-t24-bild-2",
+   "type": "image",
+   "question": "Embryo an Tag 24: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.5,
+     "y": 31.2,
+     "answer": "Endknospe"
+    },
+    {
+     "n": 2,
+     "x": 85.3,
+     "y": 49.8,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 3,
+     "x": 27.7,
+     "y": 72.0,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Vorderhirn",
+    "Herz",
+    "Verbindung von intra- und extraembryonalem Zölom"
+   ],
+   "image": "images/emb-t24.jpg",
+   "source": "Skript Embryologie, S. 138"
+  },
+  {
+   "id": "emb-t24a-bild-1",
+   "type": "image",
+   "question": "Embryo an Tag 24 (Detail): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 26.6,
+     "y": 15.1,
+     "answer": "Schluss des Neuroporus anterior"
+    },
+    {
+     "n": 2,
+     "x": 23.9,
+     "y": 25.6,
+     "answer": "Vorderhirn"
+    },
+    {
+     "n": 3,
+     "x": 75.6,
+     "y": 34.3,
+     "answer": "Ausbuchtung der Herzanlage"
+    },
+    {
+     "n": 4,
+     "x": 36.7,
+     "y": 54.4,
+     "answer": "Neuralrohr (Bereich der Rückenmarksanlage)"
+    },
+    {
+     "n": 5,
+     "x": 79.2,
+     "y": 94.8,
+     "answer": "Haftstiel"
+    }
+   ],
+   "distractors": [
+    "1. Schlundbogen",
+    "Amnion",
+    "Somiten"
+   ],
+   "image": "images/emb-t24-a.jpg",
+   "source": "Skript Embryologie, S. 138"
+  },
+  {
+   "id": "emb-t24a-bild-2",
+   "type": "image",
+   "question": "Embryo an Tag 24 (Detail): Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.6,
+     "y": 21.9,
+     "answer": "1. Schlundbogen"
+    },
+    {
+     "n": 2,
+     "x": 74.3,
+     "y": 28.4,
+     "answer": "Amnion"
+    },
+    {
+     "n": 3,
+     "x": 74.8,
+     "y": 46.5,
+     "answer": "Somiten"
+    },
+    {
+     "n": 4,
+     "x": 38.2,
+     "y": 89.5,
+     "answer": "Neuroporus posterior"
+    }
+   ],
+   "distractors": [
+    "Vorderhirn",
+    "Ausbuchtung der Herzanlage",
+    "Neuralrohr (Bereich der Rückenmarksanlage)"
+   ],
+   "image": "images/emb-t24-a.jpg",
+   "source": "Skript Embryologie, S. 138"
+  },
+  {
+   "id": "emb-t2428-bild-1",
+   "type": "image",
+   "question": "Embryo zwischen Tag 24 und 28: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.8,
+     "y": 10.0,
+     "answer": "1. Schlundbogen (Mandibularbogen)"
+    },
+    {
+     "n": 2,
+     "x": 85.0,
+     "y": 16.6,
+     "answer": "4. Schlundbogen"
+    },
+    {
+     "n": 3,
+     "x": 52.3,
+     "y": 25.5,
+     "answer": "2. Schlundbogen (Hyoidbogen)"
+    },
+    {
+     "n": 4,
+     "x": 68.0,
+     "y": 33.8,
+     "answer": "Linsenplakode"
+    },
+    {
+     "n": 5,
+     "x": 65.2,
+     "y": 54.2,
+     "answer": "Schnittkante des Amnions"
+    },
+    {
+     "n": 6,
+     "x": 60.2,
+     "y": 70.0,
+     "answer": "Untere Extremitätenknospe"
+    }
+   ],
+   "distractors": [
+    "Fortschreitender Schluss des Neuroporus anterior",
+    "3. Schlundbogen",
+    "Ohrgrübchen"
+   ],
+   "image": "images/emb-t24-28.jpg",
+   "source": "Skript Embryologie, S. 138–140"
+  },
+  {
+   "id": "emb-t2428-bild-2",
+   "type": "image",
+   "question": "Embryo zwischen Tag 24 und 28: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.5,
+     "y": 16.5,
+     "answer": "Fortschreitender Schluss des Neuroporus anterior"
+    },
+    {
+     "n": 2,
+     "x": 47.6,
+     "y": 16.8,
+     "answer": "Ohrgrübchen"
+    },
+    {
+     "n": 3,
+     "x": 27.2,
+     "y": 25.9,
+     "answer": "2. Schlundbogen (Hyoidbogen)"
+    },
+    {
+     "n": 4,
+     "x": 37.4,
+     "y": 39.9,
+     "answer": "Ausbuchtung durch das Vorderhirn"
+    },
+    {
+     "n": 5,
+     "x": 27.2,
+     "y": 67.3,
+     "answer": "Somiten"
+    },
+    {
+     "n": 6,
+     "x": 86.0,
+     "y": 86.5,
+     "answer": "Obere Extremitätenknospe"
+    }
+   ],
+   "distractors": [
+    "3. Schlundbogen",
+    "4. Schlundbogen",
+    "Ausbuchtung durch die Herzanlage"
+   ],
+   "image": "images/emb-t24-28.jpg",
+   "source": "Skript Embryologie, S. 138–140"
+  },
+  {
+   "id": "emb-t2428-bild-3",
+   "type": "image",
+   "question": "Embryo zwischen Tag 24 und 28: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.4,
+     "y": 16.6,
+     "answer": "3. Schlundbogen"
+    },
+    {
+     "n": 2,
+     "x": 26.3,
+     "y": 19.1,
+     "answer": "Ohrgrübchen"
+    },
+    {
+     "n": 3,
+     "x": 10.1,
+     "y": 30.1,
+     "answer": "Ausbuchtung durch die Herzanlage"
+    },
+    {
+     "n": 4,
+     "x": 26.3,
+     "y": 49.4,
+     "answer": "Schnittkante des Amnions"
+    },
+    {
+     "n": 5,
+     "x": 9.3,
+     "y": 68.5,
+     "answer": "Neuroporus posterior (offen)"
+    },
+    {
+     "n": 6,
+     "x": 31.5,
+     "y": 79.1,
+     "answer": "Endknospe"
+    }
+   ],
+   "distractors": [
+    "4. Schlundbogen",
+    "2. Schlundbogen (Hyoidbogen)",
+    "Linsenplakode"
+   ],
+   "image": "images/emb-t24-28.jpg",
+   "source": "Skript Embryologie, S. 138–140"
+  },
+  {
+   "id": "emb-t26",
+   "type": "multiple",
+   "question": "Was ist an Tag 26 erkennbar?",
+   "options": [
+    {
+     "text": "Drei Paar Schlundbögen",
+     "correct": true
+    },
+    {
+     "text": "Verschluss des Neuroporus anterior",
+     "correct": true
+    },
+    {
+     "text": "Obere Extremitätenknospen",
+     "correct": true
+    },
+    {
+     "text": "Ohrgrübchen",
+     "correct": true
+    },
+    {
+     "text": "Untere Extremitätenknospen",
+     "explain": "Erst um Tag 28."
+    },
+    {
+     "text": "Verschluss des Neuroporus posterior",
+     "explain": "Erst um Tag 28."
+    }
+   ],
+   "source": "Skript Embryologie, S. 139"
+  },
+  {
+   "id": "emb-ohrgrube",
+   "type": "single",
+   "question": "Was entsteht aus den Ohrgrübchen?",
+   "options": [
+    {
+     "text": "Innenohr",
+     "correct": true
+    },
+    {
+     "text": "Ohrmuschel"
+    },
+    {
+     "text": "Gehörknöchelchen"
+    },
+    {
+     "text": "Tuba auditiva"
+    }
+   ],
+   "source": "Skript Embryologie, S. 139"
+  },
+  {
+   "id": "emb-t26-bild-1",
+   "type": "image",
+   "question": "Schnitt durch einen Embryo an Tag 26: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.1,
+     "y": 13.5,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 2,
+     "x": 41.5,
+     "y": 21.5,
+     "answer": "Perikardioperitonealer Kanal"
+    },
+    {
+     "n": 3,
+     "x": 18.3,
+     "y": 46.0,
+     "answer": "Herz"
+    },
+    {
+     "n": 4,
+     "x": 30.1,
+     "y": 81.3,
+     "answer": "Perikardhöhle"
+    }
+   ],
+   "distractors": [
+    "Dorsale Aorten",
+    "Vorderdarm",
+    "Peritonealhöhle"
+   ],
+   "image": "images/emb-t26-schnitt.jpg",
+   "source": "Skript Embryologie, S. 139"
+  },
+  {
+   "id": "emb-t26-bild-2",
+   "type": "image",
+   "question": "Schnitt durch einen Embryo an Tag 26: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.7,
+     "y": 19.4,
+     "answer": "Dorsale Aorten"
+    },
+    {
+     "n": 2,
+     "x": 24.0,
+     "y": 30.3,
+     "answer": "Vorderdarm"
+    },
+    {
+     "n": 3,
+     "x": 78.7,
+     "y": 46.5,
+     "answer": "Peritonealhöhle"
+    },
+    {
+     "n": 4,
+     "x": 20.5,
+     "y": 59.4,
+     "answer": "Stomatodeum (Mundbucht)"
+    },
+    {
+     "n": 5,
+     "x": 60.5,
+     "y": 78.9,
+     "answer": "Verbindung von intra- und extraembryonalem Zölom"
+    },
+    {
+     "n": 6,
+     "x": 42.8,
+     "y": 87.3,
+     "answer": "Septum transversum"
+    }
+   ],
+   "distractors": [
+    "Perikardioperitonealer Kanal",
+    "Herz",
+    "Perikardhöhle"
+   ],
+   "image": "images/emb-t26-schnitt.jpg",
+   "source": "Skript Embryologie, S. 139"
+  },
+  {
+   "id": "emb-t28m",
+   "type": "multiple",
+   "question": "Was ist an Tag 28 erkennbar?",
+   "options": [
+    {
+     "text": "Viertes Schlundbogenpaar",
+     "correct": true
+    },
+    {
+     "text": "Untere Extremitätenknospen",
+     "correct": true
+    },
+    {
+     "text": "Verschluss des Neuroporus posterior",
+     "correct": true
+    },
+    {
+     "text": "Schwanzähnliche Endknospe",
+     "correct": true
+    },
+    {
+     "text": "Getrennte Finger und Zehen"
+    },
+    {
+     "text": "Eindeutiges äußeres Geschlecht"
+    },
+    {
+     "text": "Geschlossene Augenlider"
+    }
+   ],
+   "source": "Skript Embryologie, S. 140"
+  },
+  {
+   "id": "emb-t28-bild-1",
+   "type": "image",
+   "question": "Embryo an Tag 28: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.9,
+     "y": 14.6,
+     "answer": "1., 2., 3. und 4. Schlundbogen"
+    },
+    {
+     "n": 2,
+     "x": 8.2,
+     "y": 28.6,
+     "answer": "Linsenplakode"
+    },
+    {
+     "n": 3,
+     "x": 8.1,
+     "y": 40.4,
+     "answer": "Riechplakode"
+    },
+    {
+     "n": 4,
+     "x": 80.1,
+     "y": 53.2,
+     "answer": "Obere Extremitätenknospe"
+    },
+    {
+     "n": 5,
+     "x": 78.2,
+     "y": 72.0,
+     "answer": "Somiten"
+    },
+    {
+     "n": 6,
+     "x": 72.5,
+     "y": 82.3,
+     "answer": "Ausbuchtung der Urniere"
+    }
+   ],
+   "distractors": [
+    "Mittelhirn",
+    "Ausbuchtung des linken Herzvorhofs",
+    "Ausbuchtung durch die linke Herzkammer"
+   ],
+   "image": "images/emb-t28.jpg",
+   "source": "Skript Embryologie, S. 140"
+  },
+  {
+   "id": "emb-t28-bild-2",
+   "type": "image",
+   "question": "Embryo an Tag 28: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 8.2,
+     "y": 15.3,
+     "answer": "Mittelhirn"
+    },
+    {
+     "n": 2,
+     "x": 79.2,
+     "y": 35.9,
+     "answer": "Ausbuchtung des linken Herzvorhofs"
+    },
+    {
+     "n": 3,
+     "x": 8.4,
+     "y": 49.3,
+     "answer": "Ausbuchtung durch die linke Herzkammer"
+    },
+    {
+     "n": 4,
+     "x": 8.2,
+     "y": 64.5,
+     "answer": "Nabelschnur"
+    },
+    {
+     "n": 5,
+     "x": 8.1,
+     "y": 76.1,
+     "answer": "Endknospe"
+    },
+    {
+     "n": 6,
+     "x": 8.1,
+     "y": 86.3,
+     "answer": "Untere Extremitätenknospe"
+    }
+   ],
+   "distractors": [
+    "Linsenplakode",
+    "Riechplakode",
+    "Obere Extremitätenknospe"
+   ],
+   "image": "images/emb-t28.jpg",
+   "source": "Skript Embryologie, S. 140"
+  },
+  {
+   "id": "emb-arm-bein",
+   "type": "single",
+   "question": "Welche Extremitätenknospen erscheinen zuerst?",
+   "options": [
+    {
+     "text": "Die oberen, 1–2 Tage früher",
+     "correct": true
+    },
+    {
+     "text": "Die unteren, etwa eine Woche früher"
+    },
+    {
+     "text": "Beide am selben Tag"
+    },
+    {
+     "text": "Die unteren, 1–2 Tage früher"
+    }
+   ],
+   "explanation": "**Genau:** Die oberen, etwa 1–2 Tage vor den unteren.\n\nArme Tag 26–27, Beine Tag 28. Auch später eilen die Arme den Beinen voraus.",
+   "source": "Skript Embryologie, S. 19, 139–140"
+  },
+  {
+   "id": "org-wochen",
+   "type": "matching",
+   "question": "Ordne der Woche ihr Kennzeichen zu.",
+   "pairs": [
+    {
+     "left": "5. Woche",
+     "right": "Starker Kopfwuchs, Sinus cervicalis, Urniere wächst"
+    },
+    {
+     "left": "6. Woche",
+     "right": "Aurikularhöcker, Netzhautpigment macht Augen sichtbar"
+    },
+    {
+     "left": "7. Woche",
+     "right": "Finger grenzen sich ab, physiologischer Nabelbruch"
+    },
+    {
+     "left": "8. Woche",
+     "right": "Endknospe bildet sich zurück, Augenlider sichtbar"
+    }
+   ],
+   "source": "Skript Embryologie, S. 142–149"
+  },
+  {
+   "id": "org-w5-kopf",
+   "type": "single",
+   "question": "Warum wächst in der 5. Woche besonders der Kopf?",
+   "options": [
+    {
+     "text": "Gehirn und Gesicht entwickeln sich rasch",
+     "correct": true
+    },
+    {
+     "text": "Der knöcherne Schädel bildet sich vollständig aus"
+    },
+    {
+     "text": "Die Zahnanlagen brechen durch"
+    },
+    {
+     "text": "Der Dottersack verlagert sich in den Kopf"
+    }
+   ],
+   "source": "Skript Embryologie, S. 142",
+   "explanation": "**Genau:** Gehirn und Gesichtsstrukturen entwickeln sich rasch."
+  },
+  {
+   "id": "org-sinus-cerv",
+   "type": "single",
+   "question": "Wodurch entsteht der Sinus cervicalis?",
+   "options": [
+    {
+     "text": "Durch Überwachsen des 3. und 4. Schlundbogens",
+     "correct": true
+    },
+    {
+     "text": "Durch Einstülpung der Ohrgrübchen nach innen"
+    },
+    {
+     "text": "Durch Abfaltung des Vorderdarms"
+    },
+    {
+     "text": "Durch Rückbildung der Endknospe"
+    }
+   ],
+   "explanation": "Der **2. Schlundbogen** wächst über den 3. und 4. hinweg. Bleibt der Sinus bestehen, entsteht eine laterale Halszyste.",
+   "source": "Skript Embryologie, S. 142"
+  },
+  {
+   "id": "org-mesonephros",
+   "type": "single",
+   "question": "Welches Organ wächst in der 5. Woche im Inneren rasch an?",
+   "options": [
+    {
+     "text": "Die Urniere",
+     "correct": true
+    },
+    {
+     "text": "Die Milz"
+    },
+    {
+     "text": "Die Lunge"
+    },
+    {
+     "text": "Die Schilddrüse"
+    }
+   ],
+   "source": "Skript Embryologie, S. 142",
+   "explanation": "**Genau:** Urniere (Mesonephros)."
+  },
+  {
+   "id": "org-w6-ohr",
+   "type": "single",
+   "question": "Was entsteht aus den Aurikularhöckern?",
+   "options": [
+    {
+     "text": "Ohrmuschel",
+     "correct": true
+    },
+    {
+     "text": "Innenohr",
+     "explain": "Aus den Ohrgrübchen."
+    },
+    {
+     "text": "Unterkiefer"
+    },
+    {
+     "text": "Augenlid"
+    }
+   ],
+   "source": "Skript Embryologie, S. 144"
+  },
+  {
+   "id": "org-w6-auge",
+   "type": "single",
+   "question": "Warum sieht man die Augen in der 6. Woche deutlich?",
+   "options": [
+    {
+     "text": "Die Netzhaut bildet Pigment",
+     "correct": true
+    },
+    {
+     "text": "Die Augenlider öffnen sich"
+    },
+    {
+     "text": "Die Linse trübt sich ein"
+    },
+    {
+     "text": "Die Iris wird durchblutet"
+    }
+   ],
+   "source": "Skript Embryologie, S. 144"
+  },
+  {
+   "id": "org-nabelbruch",
+   "type": "single",
+   "question": "Was ist der physiologische Nabelbruch?",
+   "options": [
+    {
+     "text": "Vorwölbung des Darms in die Nabelschnur",
+     "correct": true
+    },
+    {
+     "text": "Riss der Bauchwand während der Geburt"
+    },
+    {
+     "text": "Austritt der Leber durch eine Lücke im Zwerchfell"
+    },
+    {
+     "text": "Bleibende Verbindung der Blase zum Nabel"
+    }
+   ],
+   "explanation": "**Genau:** Vorwölbung des Darms in das extraembryonale Zölom der Nabelschnur.\n\nDer Darm wächst schneller als die Bauchhöhle, weil **Leber und Urniere** viel Platz brauchen. Beginn: 6./7. Woche. Rückkehr in der **10. Woche**. Bleibt sie aus, entsteht eine **Omphalozele**.",
+   "source": "Skript Embryologie, S. 146, 159"
+  },
+  {
+   "id": "org-ossi-arm",
+   "type": "single",
+   "question": "Wo setzt in der 7. Woche die Verknöcherung ein?",
+   "options": [
+    {
+     "text": "Proximal an den oberen Extremitäten",
+     "correct": true
+    },
+    {
+     "text": "Distal an den unteren Extremitäten"
+    },
+    {
+     "text": "Zentral an der Schädelbasis"
+    },
+    {
+     "text": "Seitlich am Beckenring"
+    }
+   ],
+   "source": "Skript Embryologie, S. 146"
+  },
+  {
+   "id": "org-w8",
+   "type": "multiple",
+   "question": "Was gilt für die 8. Woche?",
+   "options": [
+    {
+     "text": "Der Kopf macht fast die Hälfte der Gesamtlänge aus",
+     "correct": true
+    },
+    {
+     "text": "Hautlappen zwischen den Fingern bilden sich zurück",
+     "correct": true
+    },
+    {
+     "text": "Absichtliche Bewegungen können sichtbar werden",
+     "correct": true
+    },
+    {
+     "text": "Hände und Füße wandern nach ventral",
+     "correct": true
+    },
+    {
+     "text": "Ringförmiger Gefäßplexus in der Kopfhaut",
+     "correct": true
+    },
+    {
+     "text": "Der Neuroporus posterior schließt sich",
+     "explain": "Tag 28."
+    },
+    {
+     "text": "Die ersten Extremitätenknospen erscheinen"
+    },
+    {
+     "text": "Das Herz beginnt zu schlagen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 149"
+  },
+  {
+   "id": "org-w8-ende",
+   "type": "single",
+   "question": "Was gilt am Ende der 8. Woche?",
+   "options": [
+    {
+     "text": "Alle äußerlichen Strukturen sind angelegt",
+     "correct": true
+    },
+    {
+     "text": "Der Embryo ist noch eine flache Scheibe"
+    },
+    {
+     "text": "Das äußere Geschlecht ist eindeutig erkennbar",
+     "explain": "Erst ab etwa der 10. Woche."
+    },
+    {
+     "text": "Die Lunge ist reif für die Atmung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 150",
+   "explanation": "**Genau:** Alle äußerlichen Strukturen sind angelegt, der Embryo ist deutlich menschlich."
+  },
+  {
+   "id": "emb-w5-bild-1",
+   "type": "image",
+   "question": "Embryo, 5. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.7,
+     "y": 5.6,
+     "answer": "1. Schlundtasche (Schlundfurche)"
+    },
+    {
+     "n": 2,
+     "x": 12.9,
+     "y": 22.2,
+     "answer": "Mittelhirn"
+    },
+    {
+     "n": 3,
+     "x": 82.0,
+     "y": 38.1,
+     "answer": "Herzausbuchtung"
+    },
+    {
+     "n": 4,
+     "x": 81.2,
+     "y": 59.5,
+     "answer": "Obere Extremitätenknospe"
+    },
+    {
+     "n": 5,
+     "x": 69.7,
+     "y": 82.0,
+     "answer": "Somiten"
+    }
+   ],
+   "distractors": [
+    "IV. Hirnventrikel",
+    "1., 2. und 3. Schlundbogen",
+    "Sinus cervicalis"
+   ],
+   "image": "images/emb-w5.jpg",
+   "source": "Skript Embryologie, S. 142–143"
+  },
+  {
+   "id": "emb-w5-bild-2",
+   "type": "image",
+   "question": "Embryo, 5. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.7,
+     "y": 10.3,
+     "answer": "IV. Hirnventrikel"
+    },
+    {
+     "n": 2,
+     "x": 77.8,
+     "y": 27.7,
+     "answer": "Sinus cervicalis"
+    },
+    {
+     "n": 3,
+     "x": 11.4,
+     "y": 41.5,
+     "answer": "Riechplakode"
+    },
+    {
+     "n": 4,
+     "x": 15.0,
+     "y": 61.0,
+     "answer": "Endknospe"
+    },
+    {
+     "n": 5,
+     "x": 16.2,
+     "y": 87.1,
+     "answer": "Untere Extremitätenknospe"
+    }
+   ],
+   "distractors": [
+    "1., 2. und 3. Schlundbogen",
+    "Mittelhirn",
+    "Linsengrübchen"
+   ],
+   "image": "images/emb-w5.jpg",
+   "source": "Skript Embryologie, S. 142–143"
+  },
+  {
+   "id": "emb-w5-bild-3",
+   "type": "image",
+   "question": "Embryo, 5. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.2,
+     "y": 14.1,
+     "answer": "1., 2. und 3. Schlundbogen"
+    },
+    {
+     "n": 2,
+     "x": 14.2,
+     "y": 33.8,
+     "answer": "Linsengrübchen"
+    },
+    {
+     "n": 3,
+     "x": 10.1,
+     "y": 52.4,
+     "answer": "Nabelschnur"
+    },
+    {
+     "n": 4,
+     "x": 77.5,
+     "y": 72.3,
+     "answer": "Nephrogener Strang"
+    }
+   ],
+   "distractors": [
+    "Mittelhirn",
+    "Sinus cervicalis",
+    "Herzausbuchtung"
+   ],
+   "image": "images/emb-w5.jpg",
+   "source": "Skript Embryologie, S. 142–143"
+  },
+  {
+   "id": "emb-w6-bild-1",
+   "type": "image",
+   "question": "Embryo, 6. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 73.3,
+     "y": 11.7,
+     "answer": "Aurikularhöcker (Bildung der Ohrmuschel)"
+    },
+    {
+     "n": 2,
+     "x": 79.8,
+     "y": 47.3,
+     "answer": "Meatus acusticus externus"
+    },
+    {
+     "n": 3,
+     "x": 18.4,
+     "y": 58.6,
+     "answer": "Tränennasenfurche"
+    },
+    {
+     "n": 4,
+     "x": 18.2,
+     "y": 74.5,
+     "answer": "Riechgrübchen"
+    },
+    {
+     "n": 5,
+     "x": 17.6,
+     "y": 85.4,
+     "answer": "Nabelschnur"
+    }
+   ],
+   "distractors": [
+    "Augenlid",
+    "Auge (pigmentiert)",
+    "Fingerstrahlen an der Handplatte"
+   ],
+   "image": "images/emb-w6.jpg",
+   "source": "Skript Embryologie, S. 144–145"
+  },
+  {
+   "id": "emb-w6-bild-2",
+   "type": "image",
+   "question": "Embryo, 6. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.7,
+     "y": 35.2,
+     "answer": "Augenlid"
+    },
+    {
+     "n": 2,
+     "x": 17.6,
+     "y": 49.0,
+     "answer": "Auge (pigmentiert)"
+    },
+    {
+     "n": 3,
+     "x": 76.7,
+     "y": 67.9,
+     "answer": "Fingerstrahlen an der Handplatte"
+    },
+    {
+     "n": 4,
+     "x": 45.7,
+     "y": 83.1,
+     "answer": "Herzausbuchtung"
+    },
+    {
+     "n": 5,
+     "x": 50.0,
+     "y": 92.6,
+     "answer": "Fußplatte"
+    }
+   ],
+   "distractors": [
+    "Meatus acusticus externus",
+    "Tränennasenfurche",
+    "Riechgrübchen"
+   ],
+   "image": "images/emb-w6.jpg",
+   "source": "Skript Embryologie, S. 144–145"
+  },
+  {
+   "id": "emb-w7-bild-1",
+   "type": "image",
+   "question": "Embryo, 7. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.5,
+     "y": 10.7,
+     "answer": "Meatus acusticus externus"
+    },
+    {
+     "n": 2,
+     "x": 12.9,
+     "y": 29.1,
+     "answer": "Augenlid"
+    },
+    {
+     "n": 3,
+     "x": 14.6,
+     "y": 61.9,
+     "answer": "Furchung zwischen den Fingerstrahlen"
+    },
+    {
+     "n": 4,
+     "x": 20.8,
+     "y": 70.2,
+     "answer": "Ausbuchtung durch die Leber"
+    },
+    {
+     "n": 5,
+     "x": 24.4,
+     "y": 91.3,
+     "answer": "Zehenstrahl an der Fußplatte"
+    }
+   ],
+   "distractors": [
+    "Nackenbeuge",
+    "Ohrmuschel",
+    "Auge"
+   ],
+   "image": "images/emb-w7.jpg",
+   "source": "Skript Embryologie, S. 146–147"
+  },
+  {
+   "id": "emb-w7-bild-2",
+   "type": "image",
+   "question": "Embryo, 7. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 75.1,
+     "y": 21.3,
+     "answer": "Nackenbeuge"
+    },
+    {
+     "n": 2,
+     "x": 75.4,
+     "y": 34.7,
+     "answer": "Ohrmuschel"
+    },
+    {
+     "n": 3,
+     "x": 9.0,
+     "y": 36.5,
+     "answer": "Auge"
+    },
+    {
+     "n": 4,
+     "x": 16.6,
+     "y": 50.7,
+     "answer": "Fingerstrahl"
+    },
+    {
+     "n": 5,
+     "x": 76.2,
+     "y": 68.8,
+     "answer": "Handgelenk"
+    },
+    {
+     "n": 6,
+     "x": 17.4,
+     "y": 82.8,
+     "answer": "Nabelschnur"
+    }
+   ],
+   "distractors": [
+    "Augenlid",
+    "Furchung zwischen den Fingerstrahlen",
+    "Ausbuchtung durch die Leber"
+   ],
+   "image": "images/emb-w7.jpg",
+   "source": "Skript Embryologie, S. 146–147"
+  },
+  {
+   "id": "emb-w8-bild-1",
+   "type": "image",
+   "question": "Embryo, 8. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.5,
+     "y": 21.5,
+     "answer": "Gefäßplexus in der Kopfhaut"
+    },
+    {
+     "n": 2,
+     "x": 77.1,
+     "y": 35.7,
+     "answer": "Ohrmuschel"
+    },
+    {
+     "n": 3,
+     "x": 12.0,
+     "y": 41.8,
+     "answer": "Auge"
+    },
+    {
+     "n": 4,
+     "x": 19.0,
+     "y": 58.4,
+     "answer": "Vollständige Trennung der Finger"
+    },
+    {
+     "n": 5,
+     "x": 72.9,
+     "y": 74.6,
+     "answer": "Knie"
+    },
+    {
+     "n": 6,
+     "x": 26.8,
+     "y": 87.9,
+     "answer": "Furchung zwischen den Zehenstrahlen"
+    }
+   ],
+   "distractors": [
+    "Augenlid",
+    "Nase",
+    "Ellenbogen"
+   ],
+   "image": "images/emb-w8.jpg",
+   "source": "Skript Embryologie, S. 148–149"
+  },
+  {
+   "id": "emb-w8-bild-2",
+   "type": "image",
+   "question": "Embryo, 8. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.7,
+     "y": 33.2,
+     "answer": "Augenlid"
+    },
+    {
+     "n": 2,
+     "x": 11.9,
+     "y": 51.0,
+     "answer": "Nase"
+    },
+    {
+     "n": 3,
+     "x": 76.4,
+     "y": 55.1,
+     "answer": "Ellenbogen"
+    },
+    {
+     "n": 4,
+     "x": 22.9,
+     "y": 71.6,
+     "answer": "Physiologischer Nabelbruch"
+    },
+    {
+     "n": 5,
+     "x": 67.0,
+     "y": 87.6,
+     "answer": "Endknospe"
+    }
+   ],
+   "distractors": [
+    "Ohrmuschel",
+    "Auge",
+    "Vollständige Trennung der Finger"
+   ],
+   "image": "images/emb-w8.jpg",
+   "source": "Skript Embryologie, S. 148–149"
+  },
+  {
+   "id": "emb-w8-ende-bild-1",
+   "type": "image",
+   "question": "Embryo, Ende der 8. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.2,
+     "y": 14.3,
+     "answer": "Gefäßplexus in der Kopfhaut"
+    },
+    {
+     "n": 2,
+     "x": 14.6,
+     "y": 35.2,
+     "answer": "Auge"
+    },
+    {
+     "n": 3,
+     "x": 81.7,
+     "y": 52.3,
+     "answer": "Unterkiefer"
+    },
+    {
+     "n": 4,
+     "x": 21.9,
+     "y": 62.8,
+     "answer": "Handgelenk"
+    },
+    {
+     "n": 5,
+     "x": 23.7,
+     "y": 84.4,
+     "answer": "Vollständige Trennung der Zehen"
+    }
+   ],
+   "distractors": [
+    "Ohrmuschel",
+    "Augenlid",
+    "Schulter"
+   ],
+   "image": "images/emb-w8-ende.jpg",
+   "source": "Skript Embryologie, S. 150"
+  },
+  {
+   "id": "emb-w8-ende-bild-2",
+   "type": "image",
+   "question": "Embryo, Ende der 8. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 79.1,
+     "y": 24.4,
+     "answer": "Ohrmuschel"
+    },
+    {
+     "n": 2,
+     "x": 85.1,
+     "y": 42.2,
+     "answer": "Schulter"
+    },
+    {
+     "n": 3,
+     "x": 15.0,
+     "y": 55.1,
+     "answer": "Mund"
+    },
+    {
+     "n": 4,
+     "x": 22.7,
+     "y": 69.5,
+     "answer": "Nabelschnur"
+    },
+    {
+     "n": 5,
+     "x": 19.5,
+     "y": 87.1,
+     "answer": "Fußsohle"
+    }
+   ],
+   "distractors": [
+    "Augenlid",
+    "Auge",
+    "Nase"
+   ],
+   "image": "images/emb-w8-ende.jpg",
+   "source": "Skript Embryologie, S. 150"
+  },
+  {
+   "id": "emb-w8-ende-bild-3",
+   "type": "image",
+   "question": "Embryo, Ende der 8. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.1,
+     "y": 24.9,
+     "answer": "Augenlid"
+    },
+    {
+     "n": 2,
+     "x": 14.9,
+     "y": 45.1,
+     "answer": "Nase"
+    },
+    {
+     "n": 3,
+     "x": 84.7,
+     "y": 60.6,
+     "answer": "Arm"
+    },
+    {
+     "n": 4,
+     "x": 82.9,
+     "y": 70.0,
+     "answer": "Ellenbogen"
+    },
+    {
+     "n": 5,
+     "x": 45.3,
+     "y": 92.6,
+     "answer": "Knie"
+    }
+   ],
+   "distractors": [
+    "Auge",
+    "Schulter",
+    "Unterkiefer"
+   ],
+   "image": "images/emb-w8-ende.jpg",
+   "source": "Skript Embryologie, S. 150"
+  },
+  {
+   "id": "emb-chorion-foto-bild",
+   "type": "image",
+   "question": "Embryo in seinen Hüllen: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 87.1,
+     "y": 40.7,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 2,
+     "x": 87.3,
+     "y": 54.6,
+     "answer": "Chorionblutgefäße"
+    },
+    {
+     "n": 3,
+     "x": 15.2,
+     "y": 60.7,
+     "answer": "Physiologischer Nabelbruch"
+    },
+    {
+     "n": 4,
+     "x": 12.0,
+     "y": 71.1,
+     "answer": "Nabelschnur"
+    },
+    {
+     "n": 5,
+     "x": 87.2,
+     "y": 75.9,
+     "answer": "Chorionhaut"
+    },
+    {
+     "n": 6,
+     "x": 87.1,
+     "y": 92.5,
+     "answer": "Chorionzotte"
+    }
+   ],
+   "image": "images/emb-chorion-foto.jpg",
+   "source": "Skript Embryologie, S. 148–151"
+  }
+ ]
+}

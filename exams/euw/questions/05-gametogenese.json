@@ -1,0 +1,2108 @@
+{
+ "chapter": "VL 5 – Gametogenese",
+ "source": "Skript Embryologie, S. 27–40",
+ "questions": [
+  {
+   "id": "gam-definition",
+   "type": "single",
+   "question": "Was ist Gametogenese?",
+   "options": [
+    {
+     "text": "Die Bildung der Keimzellen",
+     "correct": true
+    },
+    {
+     "text": "Die Verschmelzung der Vorkerne",
+     "explain": "Das ist die Syngamie."
+    },
+    {
+     "text": "Die Bildung der Keimblätter",
+     "explain": "Das ist die Gastrulation."
+    },
+    {
+     "text": "Die Teilung der Zygote",
+     "explain": "Das ist die Furchung."
+    }
+   ],
+   "source": "Skript Embryologie, S. 28"
+  },
+  {
+   "id": "gam-urkeimzelle-ploidie",
+   "type": "single",
+   "question": "Welchen Chromosomensatz haben Urkeimzellen?",
+   "options": [
+    {
+     "text": "Diploid",
+     "correct": true
+    },
+    {
+     "text": "Haploid",
+     "explain": "Haploid werden die Keimzellen erst durch die Meiose."
+    },
+    {
+     "text": "Triploid"
+    },
+    {
+     "text": "Tetraploid"
+    }
+   ],
+   "explanation": "Urkeimzellen (primordiale Keimzellen, Gonozyten, PGCs) sind wie alle Körperzellen diploid (2n = 46). Erst die Meiose macht daraus haploide Gameten (n = 23).",
+   "source": "Skript Embryologie, S. 28, 30"
+  },
+  {
+   "id": "gam-zyklus-bild-1",
+   "type": "image",
+   "question": "Der Zyklus des Lebens: Ordne die Zellen und Vorgänge zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 54.3,
+     "y": 21.6,
+     "answer": "Eizelle (n)"
+    },
+    {
+     "n": 2,
+     "x": 16.9,
+     "y": 49.5,
+     "answer": "Meiose"
+    },
+    {
+     "n": 3,
+     "x": 22.0,
+     "y": 66.8,
+     "answer": "Ovar (Oogenese)"
+    },
+    {
+     "n": 4,
+     "x": 76.0,
+     "y": 71.7,
+     "answer": "Diploide Zygote (2n = 46)"
+    }
+   ],
+   "distractors": [
+    "Spermium (n)",
+    "Befruchtung",
+    "Testis (Spermatogenese)"
+   ],
+   "image": "images/gam-zyklus.jpg",
+   "explanation": "Haploid sind nur die Gameten. **Meiose** halbiert den Chromosomensatz, die **Befruchtung** stellt ihn wieder her. Alles danach sind Mitosen.",
+   "source": "Skript Embryologie, S. 28"
+  },
+  {
+   "id": "gam-zyklus-bild-2",
+   "type": "image",
+   "question": "Der Zyklus des Lebens: Ordne die Zellen und Vorgänge zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 55.0,
+     "y": 41.2,
+     "answer": "Spermium (n)"
+    },
+    {
+     "n": 2,
+     "x": 68.3,
+     "y": 49.7,
+     "answer": "Befruchtung"
+    },
+    {
+     "n": 3,
+     "x": 44.7,
+     "y": 67.3,
+     "answer": "Testis (Spermatogenese)"
+    },
+    {
+     "n": 4,
+     "x": 50.0,
+     "y": 86.3,
+     "answer": "Mitosen und Differenzierung"
+    }
+   ],
+   "distractors": [
+    "Meiose",
+    "Ovar (Oogenese)",
+    "Diploide Zygote (2n = 46)"
+   ],
+   "image": "images/gam-zyklus.jpg",
+   "explanation": "Haploid sind nur die Gameten. **Meiose** halbiert den Chromosomensatz, die **Befruchtung** stellt ihn wieder her. Alles danach sind Mitosen.",
+   "source": "Skript Embryologie, S. 28"
+  },
+  {
+   "id": "gam-keimbahn",
+   "type": "single",
+   "question": "Was versteht man unter der Keimbahn?",
+   "options": [
+    {
+     "text": "Die Zelllinie von der Zygote zu den Gameten",
+     "correct": true
+    },
+    {
+     "text": "Den Weg der befruchteten Eizelle durch den Eileiter"
+    },
+    {
+     "text": "Die Wanderung der Spermien vom Hoden zum Nebenhoden"
+    },
+    {
+     "text": "Die Linie von der Zygote zu allen Körperzellen"
+    }
+   ],
+   "explanation": "**Genau:** Die Zelllinie von der Zygote über die Urkeimzellen zu den Gameten.\n\nNur Zellen der Keimbahn geben Erbgut an die nächste Generation weiter. Somatische Zellen sterben mit dem Organismus. Darum sind **Keimbahnmutationen** vererbbar, somatische nicht.",
+   "source": "Skript Embryologie, S. 29"
+  },
+  {
+   "id": "gam-meiose-wer",
+   "type": "single",
+   "question": "Welche Zellen des Körpers durchlaufen eine Meiose?",
+   "options": [
+    {
+     "text": "Nur Keimzellen",
+     "correct": true
+    },
+    {
+     "text": "Alle teilungsfähigen Zellen"
+    },
+    {
+     "text": "Keimzellen und Blutstammzellen"
+    },
+    {
+     "text": "Alle Zellen des Embryoblasten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 29"
+  },
+  {
+   "id": "pgc-herkunft",
+   "type": "single",
+   "question": "Woraus entstehen die Urkeimzellen?",
+   "options": [
+    {
+     "text": "Aus dem posterioren proximalen Epiblast",
+     "correct": true
+    },
+    {
+     "text": "Aus dem Hypoblast am kranialen Pol"
+    },
+    {
+     "text": "Aus dem polaren Trophoblast"
+    },
+    {
+     "text": "Aus dem Epithel der Genitalleiste",
+     "explain": "Dorthin wandern sie nur ein."
+    }
+   ],
+   "explanation": "Möglicherweise tragen auch Zellen des **Amnions** bei. Im zwei Wochen alten Embryo sind sie bereits erkennbar.",
+   "source": "Skript Embryologie, S. 30"
+  },
+  {
+   "id": "pgc-signal",
+   "type": "single",
+   "question": "Welche beiden Signale spezifizieren Epiblastzellen zu Urkeimzellen?",
+   "options": [
+    {
+     "text": "BMP-4 und Wnt-3",
+     "correct": true
+    },
+    {
+     "text": "SDF-1 und SCF",
+     "explain": "Diese steuern die Wanderung."
+    },
+    {
+     "text": "FSH und LH",
+     "explain": "Diese steuern die Reifung ab der Pubertät."
+    },
+    {
+     "text": "SRY und SOX9",
+     "explain": "Diese steuern die Hodenentwicklung."
+    }
+   ],
+   "explanation": "**BMP-4** kommt aus dem extraembryonalen Ektoderm, **Wnt-3** aus dem Epiblast selbst.",
+   "source": "Skript Embryologie, S. 30"
+  },
+  {
+   "id": "pgc-tf",
+   "type": "single",
+   "question": "Was bewirken BLIMP-1, SOX17 und TFAP2C in den Urkeimzellen?",
+   "options": [
+    {
+     "text": "Sie unterdrücken somatische Gene",
+     "correct": true
+    },
+    {
+     "text": "Sie lösen die erste Reifeteilung aus"
+    },
+    {
+     "text": "Sie lenken die Wanderung zur Genitalleiste"
+    },
+    {
+     "text": "Sie aktivieren den Zelltod"
+    }
+   ],
+   "explanation": "**Genau:** Sie unterdrücken die Expression somatischer Gene.\n\nDamit bleiben die Zellen Keimzellen und werden nicht zu Körperzellen. BLIMP-1 heißt auch PRDM-1.",
+   "source": "Skript Embryologie, S. 30"
+  },
+  {
+   "id": "pgc-faktoren",
+   "type": "matching",
+   "question": "Ordne die Faktoren ihrer Aufgabe in den Urkeimzellen zu.",
+   "pairs": [
+    {
+     "left": "OCT-4 (POU5F1)",
+     "right": "Erhält die Pluripotenz"
+    },
+    {
+     "left": "Vasa",
+     "right": "Aktiviert keimzellspezifische Gene"
+    },
+    {
+     "left": "Nanos",
+     "right": "Unterdrückt Signale zum Zelltod"
+    },
+    {
+     "left": "BLIMP-1 (PRDM-1)",
+     "right": "Unterdrückt somatische Gene"
+    },
+    {
+     "left": "CXCR-4",
+     "right": "Rezeptor für das Lockstoffsignal"
+    }
+   ],
+   "source": "Skript Embryologie, S. 30–31"
+  },
+  {
+   "id": "pgc-woche3",
+   "type": "single",
+   "question": "Wohin wandern die Urkeimzellen in der 3. Woche?",
+   "options": [
+    {
+     "text": "In die Wand des Dottersacks",
+     "correct": true
+    },
+    {
+     "text": "In die Genitalleiste neben der Urniere",
+     "explain": "Dort kommen sie erst ab der 5. Woche an."
+    },
+    {
+     "text": "In das Epithel der Amnionhöhle"
+    },
+    {
+     "text": "In die Chorionzotten"
+    }
+   ],
+   "explanation": "**Genau:** In die Wand des Dottersacks nahe der Allantois.\n\nSie liegen dann im **extraembryonalen Mesoderm**, also außerhalb des Embryos. So sind sie vor somatischen Induktionsfaktoren geschützt, während im Embryo die Gastrulation läuft: Sie werden buchstäblich „beiseite gelegt“.",
+   "source": "Skript Embryologie, S. 30"
+  },
+  {
+   "id": "pgc-warum-extra",
+   "type": "single",
+   "question": "Warum ist es günstig, dass die Urkeimzellen zeitweise außerhalb des Embryos liegen?",
+   "options": [
+    {
+     "text": "Schutz vor somatischen Induktionsfaktoren",
+     "correct": true
+    },
+    {
+     "text": "Bessere Versorgung mit Sauerstoff"
+    },
+    {
+     "text": "Abschluss der ersten Reifeteilung"
+    },
+    {
+     "text": "Beteiligung an der Bildung der Blutzellen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 30",
+   "explanation": "**Genau:** Sie sind dort vor somatischen Induktionsfaktoren geschützt."
+  },
+  {
+   "id": "pgc-woche46",
+   "type": "single",
+   "question": "Wann wandern die Urkeimzellen zurück in den Embryo?",
+   "options": [
+    {
+     "text": "Zwischen der 4. und 6. Woche",
+     "correct": true
+    },
+    {
+     "text": "In der 2. Woche"
+    },
+    {
+     "text": "Zwischen der 8. und 10. Woche"
+    },
+    {
+     "text": "Erst in der Fetalperiode"
+    }
+   ],
+   "explanation": "Der dorsale Teil des Dottersacks wird durch die Abfaltung in den Embryo einbezogen. So gelangen sie in den **Hinterdarm** und über das **dorsale Mesenterium** in die **Genitalleiste**.",
+   "source": "Skript Embryologie, S. 31"
+  },
+  {
+   "id": "pgc-route",
+   "type": "order",
+   "question": "Ordne die Stationen der Urkeimzellen.",
+   "items": [
+    "Proximaler Epiblast (2. Woche)",
+    "Wand des Dottersacks nahe der Allantois (3. Woche)",
+    "Wand des Hinterdarms (ab 4. Woche)",
+    "Dorsales Mesenterium",
+    "Genitalleiste (ab 5. Woche)"
+   ],
+   "source": "Skript Embryologie, S. 30–31"
+  },
+  {
+   "id": "pgc-sdf",
+   "type": "single",
+   "question": "Welches Signal lockt die Urkeimzellen zur Genitalleiste?",
+   "options": [
+    {
+     "text": "SDF-1 (CXCL12)",
+     "correct": true
+    },
+    {
+     "text": "BMP-4"
+    },
+    {
+     "text": "SCF (KITLG)",
+     "explain": "SCF erhält Motilität und Überleben, ist aber nicht der Lockstoff der Genitalleiste."
+    },
+    {
+     "text": "Nanos"
+    }
+   ],
+   "explanation": "Die Genitalleiste gibt **SDF-1** ab, die Urkeimzellen tragen den Rezeptor **CXCR-4** (Chemotaxis).",
+   "source": "Skript Embryologie, S. 31"
+  },
+  {
+   "id": "pgc-scf",
+   "type": "single",
+   "question": "Welche Aufgabe hat SCF (KITLG) während der Wanderung?",
+   "options": [
+    {
+     "text": "Erhält Motilität und Lebensfähigkeit der Zellen",
+     "correct": true
+    },
+    {
+     "text": "Lockt die Zellen gezielt zur Genitalleiste",
+     "explain": "Das macht SDF-1."
+    },
+    {
+     "text": "Löst die erste Reifeteilung der Zellen aus"
+    },
+    {
+     "text": "Unterdrückt somatische Gene in den Zellen"
+    }
+   ],
+   "explanation": "**Genau:** Erhält Motilität und Lebensfähigkeit der Urkeimzellen.\n\nSCF ist ein **parakriner** Faktor aus den Zellen, die die wandernden Urkeimzellen umgeben.",
+   "source": "Skript Embryologie, S. 31"
+  },
+  {
+   "id": "pgc-zahl",
+   "type": "single",
+   "question": "Wie viele Urkeimzellen finden sich in der 5. Woche in den Gonadenanlagen?",
+   "options": [
+    {
+     "text": "700–1300",
+     "correct": true
+    },
+    {
+     "text": "2–10",
+     "explain": "So viele sind es am Anfang im Epiblast."
+    },
+    {
+     "text": "Etwa 40.000",
+     "explain": "So viele Oozyten bleiben bis zur Pubertät."
+    },
+    {
+     "text": "Etwa 6 Millionen",
+     "explain": "Höchstzahl der Oozyten vor der Geburt."
+    }
+   ],
+   "explanation": "Aus ursprünglich nur 2–3 (bis 10) Zellen werden durch laufende **Mitosen** 700–1300.",
+   "source": "Skript Embryologie, S. 31"
+  },
+  {
+   "id": "pgc-embryo-bild-1",
+   "type": "image",
+   "question": "Weg der Urkeimzellen im Embryo: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 67.6,
+     "y": 20.9,
+     "answer": "Urniere"
+    },
+    {
+     "n": 2,
+     "x": 76.3,
+     "y": 42.0,
+     "answer": "Gonadenanlage"
+    },
+    {
+     "n": 3,
+     "x": 69.6,
+     "y": 59.6,
+     "answer": "Primordiale Keimzellen"
+    },
+    {
+     "n": 4,
+     "x": 42.1,
+     "y": 84.6,
+     "answer": "Ureterknospe"
+    }
+   ],
+   "distractors": [
+    "Urnierengang",
+    "Dottersack",
+    "Metanephrogenes Blastem"
+   ],
+   "image": "images/pgc-embryo.jpg",
+   "explanation": "Die Urkeimzellen (türkise Punkte) wandern vom Dottersack über Hinterdarm und Mesenterium zur Gonadenanlage. Diese liegt direkt neben der Urniere.",
+   "source": "Skript Embryologie, S. 31"
+  },
+  {
+   "id": "pgc-embryo-bild-2",
+   "type": "image",
+   "question": "Weg der Urkeimzellen im Embryo: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.0,
+     "y": 29.3,
+     "answer": "Urnierengang"
+    },
+    {
+     "n": 2,
+     "x": 19.7,
+     "y": 57.7,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 3,
+     "x": 49.0,
+     "y": 80.5,
+     "answer": "Metanephrogenes Blastem"
+    }
+   ],
+   "distractors": [
+    "Gonadenanlage",
+    "Primordiale Keimzellen",
+    "Ureterknospe"
+   ],
+   "image": "images/pgc-embryo.jpg",
+   "explanation": "Die Urkeimzellen (türkise Punkte) wandern vom Dottersack über Hinterdarm und Mesenterium zur Gonadenanlage. Diese liegt direkt neben der Urniere.",
+   "source": "Skript Embryologie, S. 31"
+  },
+  {
+   "id": "pgc-quer-bild",
+   "type": "image",
+   "question": "Querschnitt durch den Embryo bei Ankunft der Urkeimzellen: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.6,
+     "y": 21.4,
+     "answer": "Aorta"
+    },
+    {
+     "n": 2,
+     "x": 22.3,
+     "y": 29.7,
+     "answer": "Primordiale Keimzellen"
+    },
+    {
+     "n": 3,
+     "x": 23.7,
+     "y": 45.9,
+     "answer": "Primäre Keimstränge"
+    },
+    {
+     "n": 4,
+     "x": 14.6,
+     "y": 64.2,
+     "answer": "Hinterdarm"
+    },
+    {
+     "n": 5,
+     "x": 73.6,
+     "y": 85.8,
+     "answer": "Mesenchym"
+    }
+   ],
+   "distractors": [
+    "Dottersack"
+   ],
+   "image": "images/pgc-querschnitt.jpg",
+   "source": "Skript Embryologie, S. 31"
+  },
+  {
+   "id": "gon-indifferent",
+   "type": "single",
+   "question": "Bis wann sind die Genitalleisten sexuell indifferent?",
+   "options": [
+    {
+     "text": "Bis etwa zur 6. Woche",
+     "correct": true
+    },
+    {
+     "text": "Bis zur Befruchtung"
+    },
+    {
+     "text": "Bis zur 2. Woche"
+    },
+    {
+     "text": "Bis zur Geburt"
+    }
+   ],
+   "explanation": "Anatomische Geschlechtsunterschiede entstehen erst in der **6.–8. Woche**. Bis dahin können auch die Urkeimzellen noch Oozyten oder Spermien werden.",
+   "source": "Skript Embryologie, S. 32"
+  },
+  {
+   "id": "gon-sry-ort",
+   "type": "single",
+   "question": "Wo liegt das SRY-Gen?",
+   "options": [
+    {
+     "text": "Auf dem Y-Chromosom",
+     "correct": true
+    },
+    {
+     "text": "Auf dem X-Chromosom"
+    },
+    {
+     "text": "Auf Chromosom 17",
+     "explain": "Dort liegt SOX9."
+    },
+    {
+     "text": "Auf der mitochondrialen DNA"
+    }
+   ],
+   "explanation": "SRY = **s**ex-determining **r**egion of **Y**, früher TDF (Testis-Determining Factor).",
+   "source": "Skript Embryologie, S. 32"
+  },
+  {
+   "id": "gon-sry-ziel",
+   "type": "single",
+   "question": "Über welchen Faktor löst SRY die Hodenentwicklung aus?",
+   "options": [
+    {
+     "text": "SOX9",
+     "correct": true
+    },
+    {
+     "text": "Wnt-4",
+     "explain": "Wnt-4 steht für die weibliche Richtung."
+    },
+    {
+     "text": "Foxl2",
+     "explain": "Foxl2 steht für die weibliche Richtung."
+    },
+    {
+     "text": "β-Catenin"
+    }
+   ],
+   "explanation": "SRY → SOX9 → Fgf9 → Testis. SOX9 hemmt gleichzeitig die Wnt-4/β-Catenin-Kaskade.",
+   "source": "Skript Embryologie, S. 32"
+  },
+  {
+   "id": "gon-weiblich",
+   "type": "single",
+   "question": "Was treibt die Entwicklung zum Ovar an?",
+   "options": [
+    {
+     "text": "Wnt-4 und Rspo-1 über β-Catenin und Foxl2",
+     "correct": true
+    },
+    {
+     "text": "Das Fehlen von Testosteron und AMH allein"
+    },
+    {
+     "text": "SOX9 und Fgf9 aus der Gonadenanlage"
+    },
+    {
+     "text": "AMH aus den Sertoli-Zellen"
+    }
+   ],
+   "explanation": "Das Ovar entsteht **nicht passiv**: Differenzierung und Erhalt sind aktive, lebenslange Vorgänge. Beide Signalwege hemmen sich gegenseitig.",
+   "source": "Skript Embryologie, S. 32"
+  },
+  {
+   "id": "gon-aussagen",
+   "type": "multiple",
+   "question": "Welche Aussagen zur Geschlechtsdetermination der Gonaden stimmen?",
+   "options": [
+    {
+     "text": "Die Gene für Wnt-4 und Rspo-1 liegen auf Autosomen",
+     "correct": true
+    },
+    {
+     "text": "Wt1, Lhx9, Gata4 und Sf1 wirken in der bipotentialen Anlage",
+     "correct": true
+    },
+    {
+     "text": "Weiblicher und männlicher Signalweg hemmen sich gegenseitig",
+     "correct": true
+    },
+    {
+     "text": "Das Ovar entsteht ohne jede aktive Regulation",
+     "explain": "Es braucht dauerhaft Wnt-4, β-Catenin und Foxl2."
+    },
+    {
+     "text": "SRY wird in den Urkeimzellen gebraucht, nicht in den somatischen Zellen",
+     "explain": "Entscheidend sind die somatischen Zellen der Genitalanlage."
+    }
+   ],
+   "source": "Skript Embryologie, S. 32"
+  },
+  {
+   "id": "gon-netz-bild-1",
+   "type": "image",
+   "question": "Signalnetz der Gonadenentwicklung: Ordne die Faktoren zu. Schwarze Pfeile fördern, rote Linien hemmen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 27.1,
+     "y": 31.8,
+     "answer": "XX"
+    },
+    {
+     "n": 2,
+     "x": 71.1,
+     "y": 31.8,
+     "answer": "Foxl2"
+    },
+    {
+     "n": 3,
+     "x": 36.0,
+     "y": 49.0,
+     "answer": "Wnt4 / Rspo1"
+    },
+    {
+     "n": 4,
+     "x": 35.4,
+     "y": 73.7,
+     "answer": "Sry"
+    },
+    {
+     "n": 5,
+     "x": 71.1,
+     "y": 73.7,
+     "answer": "Fgf9"
+    }
+   ],
+   "distractors": [
+    "AMH",
+    "BMP-4",
+    "β-Catenin"
+   ],
+   "image": "images/gon-netzwerk.jpg",
+   "explanation": "Oben (rosa) der weibliche, unten (blau) der männliche Weg.\n**Weiblich:** Wnt4/Rspo1, β-Catenin, Foxl2, Ovar.\n**Männlich:** Sry, Sox9, Fgf9, Testis.",
+   "source": "Skript Embryologie, S. 32"
+  },
+  {
+   "id": "gon-netz-bild-2",
+   "type": "image",
+   "question": "Signalnetz der Gonadenentwicklung: Ordne die Faktoren zu. Schwarze Pfeile fördern, rote Linien hemmen.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.9,
+     "y": 31.8,
+     "answer": "β-Catenin"
+    },
+    {
+     "n": 2,
+     "x": 87.7,
+     "y": 31.8,
+     "answer": "Ovar"
+    },
+    {
+     "n": 3,
+     "x": 27.1,
+     "y": 73.2,
+     "answer": "XY"
+    },
+    {
+     "n": 4,
+     "x": 53.1,
+     "y": 73.7,
+     "answer": "Sox9"
+    },
+    {
+     "n": 5,
+     "x": 87.7,
+     "y": 73.7,
+     "answer": "Testis"
+    }
+   ],
+   "distractors": [
+    "AMH",
+    "BMP-4",
+    "Foxl2"
+   ],
+   "image": "images/gon-netzwerk.jpg",
+   "explanation": "Oben (rosa) der weibliche, unten (blau) der männliche Weg.\n**Weiblich:** Wnt4/Rspo1, β-Catenin, Foxl2, Ovar.\n**Männlich:** Sry, Sox9, Fgf9, Testis.",
+   "source": "Skript Embryologie, S. 32"
+  },
+  {
+   "id": "mei-replikation",
+   "type": "single",
+   "question": "Wann wird die DNA im Lauf der Meiose repliziert?",
+   "options": [
+    {
+     "text": "Nur vor der ersten Reifeteilung",
+     "correct": true
+    },
+    {
+     "text": "Vor beiden Reifeteilungen"
+    },
+    {
+     "text": "Nur vor der zweiten Reifeteilung"
+    },
+    {
+     "text": "Gar nicht"
+    }
+   ],
+   "explanation": "Eine Replikation, zwei Teilungen: Aus 4C werden 2C (nach Meiose I) und 1C (nach Meiose II).",
+   "source": "Skript Embryologie, S. 33"
+  },
+  {
+   "id": "mei-ergebnis",
+   "type": "single",
+   "question": "Was entsteht aus einer Zelle durch die Meiose?",
+   "options": [
+    {
+     "text": "Vier haploide, verschiedene Zellen",
+     "correct": true
+    },
+    {
+     "text": "Zwei diploide, identische Zellen",
+     "explain": "Das ist das Ergebnis der Mitose."
+    },
+    {
+     "text": "Vier diploide, verschiedene Zellen"
+    },
+    {
+     "text": "Zwei haploide, identische Zellen"
+    }
+   ],
+   "explanation": "**Genau:** Vier haploide, genetisch unterschiedliche Zellen.\n\nGenetische Vielfalt entsteht durch **Crossing-over** in der Prophase I und durch die zufällige Verteilung der homologen Chromosomen.",
+   "source": "Skript Embryologie, S. 33"
+  },
+  {
+   "id": "mei-dna",
+   "type": "matching",
+   "question": "Ordne den Zellen Chromosomensatz und DNA-Gehalt zu.",
+   "pairs": [
+    {
+     "left": "Primäre Oozyte nach der Replikation",
+     "right": "2n, 4C"
+    },
+    {
+     "left": "Sekundäre Oozyte",
+     "right": "1n, 2C"
+    },
+    {
+     "left": "Reife Eizelle nach Meiose II",
+     "right": "1n, 1C"
+    },
+    {
+     "left": "Oogonie vor der Replikation",
+     "right": "2n, 2C"
+    }
+   ],
+   "explanation": "**n** zählt die Chromosomensätze, **C** die DNA-Menge. In Meiose I trennen sich homologe Chromosomen (2n wird 1n), in Meiose II die Schwesterchromatiden (2C wird 1C).",
+   "source": "Skript Embryologie, S. 33, 35, 37"
+  },
+  {
+   "id": "oog-perioden",
+   "type": "single",
+   "question": "In welche drei Abschnitte lässt sich die Oogenese grob einteilen?",
+   "options": [
+    {
+     "text": "Vermehrung, Wachstum, Reifung",
+     "correct": true
+    },
+    {
+     "text": "Reifung, Vermehrung, Rückbildung"
+    },
+    {
+     "text": "Wanderung, Furchung, Reifung"
+    },
+    {
+     "text": "Proliferation, Sekretion, Menstruation",
+     "explain": "Das sind die Phasen des Endometriums."
+    }
+   ],
+   "source": "Skript Embryologie, S. 34"
+  },
+  {
+   "id": "oog-mitose-ende",
+   "type": "single",
+   "question": "Bis wann vermehren sich die weiblichen Keimzellen durch Mitose?",
+   "options": [
+    {
+     "text": "Bis zur 24. SSW",
+     "correct": true
+    },
+    {
+     "text": "Bis zur Pubertät"
+    },
+    {
+     "text": "Bis zur Menopause"
+    },
+    {
+     "text": "Bis zur 8. SSW",
+     "explain": "Zu dieser Zeit beginnt schon die erste Meiose."
+    }
+   ],
+   "explanation": "**Genau:** Bis maximal zur 24. SSW.\n\nDanach proliferieren weibliche Keimzellen **nie wieder**. Der Vorrat an Eizellen steht vor der Geburt fest.",
+   "source": "Skript Embryologie, S. 34"
+  },
+  {
+   "id": "oog-meiosebeginn",
+   "type": "single",
+   "question": "Wann beginnt die erste meiotische Teilung der weiblichen Keimzellen?",
+   "options": [
+    {
+     "text": "In der 8. Embryonalwoche",
+     "correct": true
+    },
+    {
+     "text": "In den Wochen nach der Geburt"
+    },
+    {
+     "text": "Zu Beginn der Pubertät",
+     "explain": "Beim Mann beginnt die Meiose dann."
+    },
+    {
+     "text": "Kurz vor jedem Eisprung",
+     "explain": "Dann wird sie wieder aufgenommen."
+    }
+   ],
+   "source": "Skript Embryologie, S. 34"
+  },
+  {
+   "id": "oog-arrest1",
+   "type": "single",
+   "question": "In welcher Phase wird die Meiose I der Oozyte unterbrochen?",
+   "options": [
+    {
+     "text": "Prophase I, Diplotän",
+     "correct": true
+    },
+    {
+     "text": "Metaphase I"
+    },
+    {
+     "text": "Prophase I, Pachytän"
+    },
+    {
+     "text": "Metaphase II",
+     "explain": "Das ist der zweite Arrest nach dem Eisprung."
+    }
+   ],
+   "explanation": "Das Ruhestadium heißt **Diktyotän** und dauert 12 bis rund 45 Jahre. Follikelzellen halten es über cAMP und cGMP aufrecht. Die lange Pause erklärt, warum Fehlverteilungen mit dem Alter der Mutter zunehmen.",
+   "source": "Skript Embryologie, S. 34"
+  },
+  {
+   "id": "oog-arrest2",
+   "type": "single",
+   "question": "In welcher Phase wartet die sekundäre Oozyte nach dem Eisprung?",
+   "options": [
+    {
+     "text": "Metaphase II",
+     "correct": true
+    },
+    {
+     "text": "Prophase I",
+     "explain": "Erster Arrest, vor der Geburt."
+    },
+    {
+     "text": "Anaphase I"
+    },
+    {
+     "text": "Telophase II"
+    }
+   ],
+   "explanation": "Erst wenn das Spermium eindringt, wird die 2. Reifeteilung beendet und der 2. Polkörper abgegeben.",
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "oog-mei1-ende",
+   "type": "single",
+   "question": "Wann wird die erste Reifeteilung abgeschlossen?",
+   "options": [
+    {
+     "text": "Kurz vor der Ovulation",
+     "correct": true
+    },
+    {
+     "text": "Vor der Geburt"
+    },
+    {
+     "text": "Nach dem Eindringen des Spermiums",
+     "explain": "Dann wird Meiose II beendet."
+    },
+    {
+     "text": "Im Eileiter, 24 Stunden nach dem Eisprung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "oog-zeitpunkte",
+   "type": "matching",
+   "question": "Ordne den Schritten der weiblichen Meiose den Zeitpunkt zu.",
+   "pairs": [
+    {
+     "left": "Beginn der 1. Reifeteilung",
+     "right": "8. Embryonalwoche"
+    },
+    {
+     "left": "Arrest im Diktyotän",
+     "right": "Vor der Geburt bis nach der Pubertät"
+    },
+    {
+     "left": "Ende der 1. Reifeteilung",
+     "right": "Kurz vor dem Eisprung"
+    },
+    {
+     "left": "Ende der 2. Reifeteilung",
+     "right": "Beim Eindringen des Spermiums"
+    }
+   ],
+   "source": "Skript Embryologie, S. 34–36"
+  },
+  {
+   "id": "oog-zahlen",
+   "type": "matching",
+   "question": "Ordne die Zahlen aus dem Leben der Oozyten zu.",
+   "pairs": [
+    {
+     "left": "Ca. 6 Millionen",
+     "right": "Ursprünglicher Vorrat vor der Geburt"
+    },
+    {
+     "left": "Ca. 40.000",
+     "right": "Vorrat zur Pubertät"
+    },
+    {
+     "left": "Ca. 520",
+     "right": "Eisprünge im ganzen Leben"
+    },
+    {
+     "left": "10–50",
+     "right": "Oozyten, die pro Zyklus die Meiose wieder aufnehmen"
+    }
+   ],
+   "explanation": "520 = etwa 13 Eisprünge pro Jahr × 40 Jahre.",
+   "source": "Skript Embryologie, S. 34, 36"
+  },
+  {
+   "id": "oog-volumen",
+   "type": "single",
+   "question": "Wie stark wächst das Volumen der primären Oozyte ab der Pubertät?",
+   "options": [
+    {
+     "text": "Bis zu 1000-fach",
+     "correct": true
+    },
+    {
+     "text": "Etwa 10-fach"
+    },
+    {
+     "text": "Etwa 50-fach"
+    },
+    {
+     "text": "Es bleibt gleich"
+    }
+   ],
+   "explanation": "Eine Eizelle hat dadurch etwa die **100-fache Masse** einer typischen Körperzelle. Sie speichert mRNA und Dottermaterial für die ersten Furchungsteilungen.",
+   "source": "Skript Embryologie, S. 34–35"
+  },
+  {
+   "id": "oog-zona-wann",
+   "type": "single",
+   "question": "Wann bildet sich die Zona pellucida?",
+   "options": [
+    {
+     "text": "Bereits pränatal",
+     "correct": true
+    },
+    {
+     "text": "Beim Eisprung"
+    },
+    {
+     "text": "Bei der Befruchtung"
+    },
+    {
+     "text": "Erst in der Morula"
+    }
+   ],
+   "explanation": "Die Zona pellucida (Eihaut) ist eine dicke Schicht aus **Glykoproteinen** um die Oozyte. Sie bleibt bis zum Schlüpfen der Blastozyste bestehen.",
+   "source": "Skript Embryologie, S. 34"
+  },
+  {
+   "id": "oog-follikel-epithel",
+   "type": "matching",
+   "question": "Ordne die Follikelstadien ihrem Merkmal zu.",
+   "pairs": [
+    {
+     "left": "Primordialfollikel",
+     "right": "Einschichtiges plattes Follikelepithel"
+    },
+    {
+     "left": "Primärfollikel",
+     "right": "Einschichtiges kubisches Follikelepithel"
+    },
+    {
+     "left": "Sekundärfollikel",
+     "right": "Mehrschichtiges Follikelepithel"
+    },
+    {
+     "left": "Tertiärfollikel (Graaf)",
+     "right": "Flüssigkeitsgefüllte Höhle (Antrum)"
+    }
+   ],
+   "source": "Skript Embryologie, S. 34, 36"
+  },
+  {
+   "id": "oog-primaer-wann",
+   "type": "single",
+   "question": "Wann werden aus Primordialfollikeln Primärfollikel?",
+   "options": [
+    {
+     "text": "Kurz vor der Pubertät",
+     "correct": true
+    },
+    {
+     "text": "In der 8. Embryonalwoche"
+    },
+    {
+     "text": "In der Mitte jedes Zyklus"
+    },
+    {
+     "text": "Nach dem Eisprung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 34"
+  },
+  {
+   "id": "oog-follikel-bild",
+   "type": "image",
+   "question": "Ordne die Follikelstadien zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.7,
+     "y": 5.0,
+     "answer": "Primordialfollikel"
+    },
+    {
+     "n": 2,
+     "x": 34.4,
+     "y": 30.1,
+     "answer": "Primärfollikel"
+    },
+    {
+     "n": 3,
+     "x": 82.4,
+     "y": 44.0,
+     "answer": "Zona pellucida"
+    },
+    {
+     "n": 4,
+     "x": 36.1,
+     "y": 58.6,
+     "answer": "Sekundärfollikel"
+    }
+   ],
+   "distractors": [
+    "Tertiärfollikel"
+   ],
+   "image": "images/oog-follikel.jpg",
+   "explanation": "Achte auf das Follikelepithel: **platt** (primordial), **kubisch einschichtig** (primär), **mehrschichtig** (sekundär), **Antrum** (tertiär).",
+   "source": "Skript Embryologie, S. 35"
+  },
+  {
+   "id": "oog-tertiaer-bild",
+   "type": "image",
+   "question": "Ordne die Strukturen dieses Follikels zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.8,
+     "y": 37.5,
+     "answer": "Antrum folliculi"
+    },
+    {
+     "n": 2,
+     "x": 78.0,
+     "y": 51.0,
+     "answer": "1. Polkörperchen"
+    },
+    {
+     "n": 3,
+     "x": 76.3,
+     "y": 64.5,
+     "answer": "Cumulus oophorus"
+    },
+    {
+     "n": 4,
+     "x": 80.3,
+     "y": 75.2,
+     "answer": "Granulosazellen"
+    },
+    {
+     "n": 5,
+     "x": 69.4,
+     "y": 87.3,
+     "answer": "Theca externa et interna"
+    }
+   ],
+   "distractors": [
+    "Corona radiata",
+    "2. Polkörperchen"
+   ],
+   "image": "images/oog-tertiaer.jpg",
+   "explanation": "Der große Hohlraum (Antrum) macht ihn zum **Tertiärfollikel**. Die Oozyte sitzt auf dem Eihügel (Cumulus oophorus).",
+   "source": "Skript Embryologie, S. 37"
+  },
+  {
+   "id": "oog-reif-bild-1",
+   "type": "image",
+   "question": "Reife Eizelle nach dem Eisprung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 77.3,
+     "y": 29.4,
+     "answer": "2. Polkörperchen"
+    },
+    {
+     "n": 2,
+     "x": 80.5,
+     "y": 47.0,
+     "answer": "Zona pellucida"
+    }
+   ],
+   "distractors": [
+    "Theca interna",
+    "Antrum folliculi",
+    "Corona radiata"
+   ],
+   "image": "images/oog-reif.jpg",
+   "explanation": "Beim Eisprung nimmt die Oozyte die innersten Granulosazellen als **Corona radiata** mit. Das 2. Polkörperchen entsteht erst nach der Befruchtung.",
+   "source": "Skript Embryologie, S. 37"
+  },
+  {
+   "id": "oog-reif-bild-2",
+   "type": "image",
+   "question": "Reife Eizelle nach dem Eisprung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.3,
+     "y": 60.4,
+     "answer": "Corona radiata"
+    }
+   ],
+   "distractors": [
+    "Theca interna",
+    "Antrum folliculi",
+    "Zona pellucida"
+   ],
+   "image": "images/oog-reif.jpg",
+   "explanation": "Beim Eisprung nimmt die Oozyte die innersten Granulosazellen als **Corona radiata** mit. Das 2. Polkörperchen entsteht erst nach der Befruchtung.",
+   "source": "Skript Embryologie, S. 37"
+  },
+  {
+   "id": "oog-meiose-bild",
+   "type": "image",
+   "question": "Ende der Meiose nach der Pubertät: Ordne die Zellen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.2,
+     "y": 6.7,
+     "answer": "1. Polkörper"
+    },
+    {
+     "n": 2,
+     "x": 71.3,
+     "y": 40.7,
+     "answer": "Oocyte II (haploid, 2C)"
+    },
+    {
+     "n": 3,
+     "x": 71.8,
+     "y": 88.8,
+     "answer": "Reife Eizelle (haploid, 1C)"
+    },
+    {
+     "n": 4,
+     "x": 14.4,
+     "y": 95.6,
+     "answer": "Spermium"
+    }
+   ],
+   "image": "images/oog-meiose.jpg",
+   "explanation": "**Oben:** Meiose I liefert Oocyte II und den 1. Polkörper.\n**Unten:** Das Spermium löst den Abschluss von Meiose II aus.",
+   "source": "Skript Embryologie, S. 37"
+  },
+  {
+   "id": "oog-polkoerper",
+   "type": "single",
+   "question": "Welche Aufgabe hat das Polkörperchen?",
+   "options": [
+    {
+     "text": "Es nimmt die überzähligen Chromosomen auf",
+     "correct": true
+    },
+    {
+     "text": "Es versorgt die Oozyte mit Nährstoffen"
+    },
+    {
+     "text": "Es markiert die Eintrittsstelle des Spermiums"
+    },
+    {
+     "text": "Es bildet die Glykoproteine der Zona pellucida"
+    }
+   ],
+   "explanation": "Durch die **ungleiche Teilung** behält eine Eizelle fast das ganze Zytoplasma mit mRNA, Mitochondrien und Nährstoffen.",
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "oog-cumulus",
+   "type": "single",
+   "question": "Wie heißen die Follikelepithelzellen, auf denen die Oozyte im Tertiärfollikel liegt?",
+   "options": [
+    {
+     "text": "Cumulus oophorus",
+     "correct": true
+    },
+    {
+     "text": "Theca interna"
+    },
+    {
+     "text": "Corpus luteum"
+    },
+    {
+     "text": "Stratum basale"
+    }
+   ],
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "oog-theka",
+   "type": "single",
+   "question": "Welche Schicht nennt das Skript als wichtigste Quelle der Östrogene?",
+   "options": [
+    {
+     "text": "Theca interna",
+     "correct": true
+    },
+    {
+     "text": "Theca externa"
+    },
+    {
+     "text": "Zona pellucida"
+    },
+    {
+     "text": "Corona radiata"
+    }
+   ],
+   "explanation": "Angeregt durch FSH und LH. Genau genommen bildet die Theca interna unter **LH** Androgene, die die **Granulosazellen** unter **FSH** in Östrogene umwandeln (siehe VL 2, Zwei-Zell-Modell).",
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "oog-lh",
+   "type": "single",
+   "question": "Welches Hormon bringt die ruhende Meiose zum Zeitpunkt der Ovulation wieder in Gang?",
+   "options": [
+    {
+     "text": "LH",
+     "correct": true
+    },
+    {
+     "text": "Progesteron"
+    },
+    {
+     "text": "Inhibin"
+    },
+    {
+     "text": "hCG aus dem Trophoblast"
+    }
+   ],
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "oog-hormon-bild-1",
+   "type": "image",
+   "question": "Hormonelle Steuerung der Oogenese ab der Pubertät: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.7,
+     "y": 9.9,
+     "answer": "Hypothalamus"
+    },
+    {
+     "n": 2,
+     "x": 24.5,
+     "y": 20.6,
+     "answer": "Hypophysenvorderlappen"
+    },
+    {
+     "n": 3,
+     "x": 68.2,
+     "y": 85.1,
+     "answer": "Gelbkörper (Corpus luteum)"
+    },
+    {
+     "n": 4,
+     "x": 5.3,
+     "y": 87.1,
+     "answer": "Wachsender Follikel"
+    },
+    {
+     "n": 5,
+     "x": 26.5,
+     "y": 95.3,
+     "answer": "Follikelphase"
+    },
+    {
+     "n": 6,
+     "x": 49.8,
+     "y": 95.4,
+     "answer": "Ovulation"
+    }
+   ],
+   "distractors": [
+    "GnRH",
+    "LH-Anstieg löst Eisprung aus",
+    "Degeneration des Gelbkörpers"
+   ],
+   "image": "images/oog-hormone.jpg",
+   "explanation": "GnRH aus dem Hypothalamus steuert FSH und LH aus der Hypophyse. Ein **hoher** Östradiolspiegel fördert die Ausschüttung (positive Rückkopplung) und führt zum LH-Gipfel. Ein **niedriger** Östradiolspiegel hemmt, ebenso die Kombination aus Östradiol und Progesteron in der Lutealphase.",
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "oog-hormon-bild-2",
+   "type": "image",
+   "question": "Hormonelle Steuerung der Oogenese ab der Pubertät: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 25.0,
+     "y": 13.4,
+     "answer": "GnRH"
+    },
+    {
+     "n": 2,
+     "x": 62.4,
+     "y": 64.1,
+     "answer": "LH-Anstieg löst Eisprung aus"
+    },
+    {
+     "n": 3,
+     "x": 89.6,
+     "y": 85.5,
+     "answer": "Degeneration des Gelbkörpers"
+    },
+    {
+     "n": 4,
+     "x": 31.5,
+     "y": 89.8,
+     "answer": "Reifender Follikel"
+    },
+    {
+     "n": 5,
+     "x": 75.4,
+     "y": 95.3,
+     "answer": "Lutealphase"
+    }
+   ],
+   "distractors": [
+    "Hypophysenvorderlappen",
+    "Gelbkörper (Corpus luteum)",
+    "Wachsender Follikel"
+   ],
+   "image": "images/oog-hormone.jpg",
+   "explanation": "GnRH aus dem Hypothalamus steuert FSH und LH aus der Hypophyse. Ein **hoher** Östradiolspiegel fördert die Ausschüttung (positive Rückkopplung) und führt zum LH-Gipfel. Ein **niedriger** Östradiolspiegel hemmt, ebenso die Kombination aus Östradiol und Progesteron in der Lutealphase.",
+   "source": "Skript Embryologie, S. 36"
+  },
+  {
+   "id": "spg-embryo",
+   "type": "single",
+   "question": "Was machen die männlichen Keimzellen im embryonalen Hoden?",
+   "options": [
+    {
+     "text": "Sie bleiben im mitotischen Zellzyklus arretiert",
+     "correct": true
+    },
+    {
+     "text": "Sie beginnen die Meiose und stoppen in Prophase I",
+     "explain": "Das machen die weiblichen Keimzellen."
+    },
+    {
+     "text": "Sie bilden bereits Spermatiden"
+    },
+    {
+     "text": "Sie sterben ab und werden später neu gebildet"
+    }
+   ],
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-start",
+   "type": "single",
+   "question": "Wann beginnt die Spermatogenese?",
+   "options": [
+    {
+     "text": "Mit der Pubertät",
+     "correct": true
+    },
+    {
+     "text": "In der 8. Embryonalwoche"
+    },
+    {
+     "text": "Bei der Geburt"
+    },
+    {
+     "text": "Im 2. Lebensjahr"
+    }
+   ],
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-ab",
+   "type": "matching",
+   "question": "Ordne die Spermatogonien ihrem Merkmal zu.",
+   "pairs": [
+    {
+     "left": "Typ A",
+     "right": "Diploide Stammzelle an der Kanalwand, bleibt teilungsfähig"
+    },
+    {
+     "left": "Typ B",
+     "right": "Diploid, stellt die Mitose ein und wird zur primären Spermatozyte"
+    }
+   ],
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-reihe",
+   "type": "order",
+   "question": "Ordne die Entwicklungsstufen der Spermien.",
+   "items": [
+    "Spermatogonie Typ A",
+    "Spermatogonie Typ B",
+    "Primäre Spermatozyte",
+    "Sekundäre Spermatozyte",
+    "Spermatide",
+    "Spermium"
+   ],
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-anzahl",
+   "type": "single",
+   "question": "Wie viele Spermatiden entstehen aus einer primären Spermatozyte?",
+   "options": [
+    {
+     "text": "Vier",
+     "correct": true
+    },
+    {
+     "text": "Eine",
+     "explain": "Bei der Frau entsteht nur eine Eizelle, der Rest sind Polkörperchen."
+    },
+    {
+     "text": "Zwei",
+     "explain": "Zwei sekundäre Spermatozyten entstehen nach Meiose I."
+    },
+    {
+     "text": "Acht"
+    }
+   ],
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-genese-iogenese",
+   "type": "single",
+   "question": "Was ist der Unterschied zwischen Spermatogenese und Spermiogenese?",
+   "options": [
+    {
+     "text": "Spermiogenese ist nur die Umformung der Spermatide",
+     "correct": true
+    },
+    {
+     "text": "Spermiogenese umfasst nur die beiden Reifeteilungen"
+    },
+    {
+     "text": "Spermatogenese läuft im Nebenhoden, Spermiogenese im Hoden"
+    },
+    {
+     "text": "Spermiogenese ist die Vermehrung der Spermatogonien"
+    }
+   ],
+   "explanation": "**Genau:** Spermiogenese ist nur die Umformung der Spermatide zum Spermium.\n\n**Spermatogenese:** Spermatogonie Typ B bis Spermatide (mit Meiose).\n**Spermiogenese:** kugelige Spermatide bis Spermium mit Kopf und Schwanz, ohne Teilung.",
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-dauer",
+   "type": "single",
+   "question": "Wie lange dauern Spermatogenese und Spermiogenese im Hoden?",
+   "options": [
+    {
+     "text": "Etwa 64 Tage",
+     "correct": true
+    },
+    {
+     "text": "Etwa 14 Tage"
+    },
+    {
+     "text": "Etwa 28 Tage"
+    },
+    {
+     "text": "Etwa 120 Tage"
+    }
+   ],
+   "explanation": "Dazu kommen **8–17 Tage** Reifung und Transport in den Nebenhoden. Deshalb nennt man oft rund **80 Tage** für die gesamte Produktion.",
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-sertoli",
+   "type": "single",
+   "question": "Was machen die Sertoli-Zellen?",
+   "options": [
+    {
+     "text": "Bilden die Blut-Hoden-Schranke unter FSH",
+     "correct": true
+    },
+    {
+     "text": "Bilden Testosteron unter LH",
+     "explain": "Das machen Leydig-Zellen."
+    },
+    {
+     "text": "Speichern reife Spermien bis zur Ejakulation",
+     "explain": "Das macht der Nebenhoden."
+    },
+    {
+     "text": "Teilen sich mitotisch zu Spermatogonien"
+    }
+   ],
+   "source": "Skript Embryologie, S. 38",
+   "explanation": "**Genau:** Bilden die Blut-Hoden-Schranke und lenken die Keimzellentwicklung unter FSH."
+  },
+  {
+   "id": "spg-leydig",
+   "type": "single",
+   "question": "Welches Hormon wirkt auf die Leydig-Zellen und was bewirkt es?",
+   "options": [
+    {
+     "text": "LH, Bildung von Testosteron",
+     "correct": true
+    },
+    {
+     "text": "FSH, Bildung von Testosteron"
+    },
+    {
+     "text": "LH, Bildung von Inhibin"
+    },
+    {
+     "text": "Prolaktin, Bildung von AMH"
+    }
+   ],
+   "explanation": "Merkhilfe: **L**H wirkt auf **L**eydig, F**S**H auf **S**ertoli. Leydig-Zellen liegen **zwischen** den Samenkanälchen.",
+   "source": "Skript Embryologie, S. 38"
+  },
+  {
+   "id": "spg-regelkreis",
+   "type": "matching",
+   "question": "Ordne die Hormone des männlichen Regelkreises ihrer Wirkung zu.",
+   "pairs": [
+    {
+     "left": "GnRH",
+     "right": "Regt die Hypophyse zur Ausschüttung von FSH und LH an"
+    },
+    {
+     "left": "FSH",
+     "right": "Wirkt auf Sertoli-Zellen"
+    },
+    {
+     "left": "LH",
+     "right": "Wirkt auf Leydig-Zellen"
+    },
+    {
+     "left": "Testosteron",
+     "right": "Fördert die Spermatogenese, hemmt Hypothalamus und Hypophyse"
+    },
+    {
+     "left": "Inhibin",
+     "right": "Hemmt die Hypophyse, stammt aus Sertoli-Zellen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 40"
+  },
+  {
+   "id": "spg-hormon-bild-1",
+   "type": "image",
+   "question": "Hormonelle Kontrolle der Spermatogenese: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.6,
+     "y": 9.1,
+     "answer": "Hypothalamus"
+    },
+    {
+     "n": 2,
+     "x": 50.5,
+     "y": 34.9,
+     "answer": "Hypophysenvorderlappen"
+    },
+    {
+     "n": 3,
+     "x": 64.3,
+     "y": 44.8,
+     "answer": "LH"
+    },
+    {
+     "n": 4,
+     "x": 34.0,
+     "y": 59.5,
+     "answer": "Sertoli-Zellen"
+    },
+    {
+     "n": 5,
+     "x": 76.8,
+     "y": 77.6,
+     "answer": "Testosteron"
+    }
+   ],
+   "distractors": [
+    "Östrogen",
+    "Progesteron",
+    "GnRH"
+   ],
+   "image": "images/spg-hormone.jpg",
+   "explanation": "Zwei negative Rückkopplungen: **Testosteron** hemmt Hypothalamus und Hypophyse, **Inhibin** nur die Hypophyse (vor allem FSH).",
+   "source": "Skript Embryologie, S. 40"
+  },
+  {
+   "id": "spg-hormon-bild-2",
+   "type": "image",
+   "question": "Hormonelle Kontrolle der Spermatogenese: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 54.2,
+     "y": 18.6,
+     "answer": "GnRH"
+    },
+    {
+     "n": 2,
+     "x": 37.5,
+     "y": 44.8,
+     "answer": "FSH"
+    },
+    {
+     "n": 3,
+     "x": 67.9,
+     "y": 59.1,
+     "answer": "Leydig-Zellen"
+    },
+    {
+     "n": 4,
+     "x": 21.2,
+     "y": 77.1,
+     "answer": "Inhibin"
+    },
+    {
+     "n": 5,
+     "x": 48.2,
+     "y": 77.8,
+     "answer": "Spermatogenese"
+    }
+   ],
+   "distractors": [
+    "Östrogen",
+    "Progesteron",
+    "Hypophysenvorderlappen"
+   ],
+   "image": "images/spg-hormone.jpg",
+   "explanation": "Zwei negative Rückkopplungen: **Testosteron** hemmt Hypothalamus und Hypophyse, **Inhibin** nur die Hypophyse (vor allem FSH).",
+   "source": "Skript Embryologie, S. 40"
+  },
+  {
+   "id": "spg-kaskade-bild-1",
+   "type": "image",
+   "question": "Ordne die Stufen der Spermienentwicklung zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.7,
+     "y": 4.8,
+     "answer": "Urkeimzelle"
+    },
+    {
+     "n": 2,
+     "x": 39.7,
+     "y": 27.6,
+     "answer": "Spermatogonium"
+    },
+    {
+     "n": 3,
+     "x": 61.3,
+     "y": 49.2,
+     "answer": "Meiose I"
+    },
+    {
+     "n": 4,
+     "x": 61.5,
+     "y": 64.4,
+     "answer": "Meiose II"
+    },
+    {
+     "n": 5,
+     "x": 34.3,
+     "y": 86.5,
+     "answer": "Spermium"
+    }
+   ],
+   "distractors": [
+    "Spermatogoniale Stammzelle",
+    "Spermatocyte I",
+    "Spermatocyte II"
+   ],
+   "image": "images/spg-kaskade.jpg",
+   "source": "Skript Embryologie, S. 39"
+  },
+  {
+   "id": "spg-kaskade-bild-2",
+   "type": "image",
+   "question": "Ordne die Stufen der Spermienentwicklung zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.0,
+     "y": 14.9,
+     "answer": "Spermatogoniale Stammzelle"
+    },
+    {
+     "n": 2,
+     "x": 28.2,
+     "y": 41.6,
+     "answer": "Spermatocyte I"
+    },
+    {
+     "n": 3,
+     "x": 28.2,
+     "y": 56.5,
+     "answer": "Spermatocyte II"
+    },
+    {
+     "n": 4,
+     "x": 49.8,
+     "y": 71.9,
+     "answer": "Frühe Spermatide"
+    }
+   ],
+   "distractors": [
+    "Spermatogonium",
+    "Meiose I",
+    "Meiose II"
+   ],
+   "image": "images/spg-kaskade.jpg",
+   "source": "Skript Embryologie, S. 39"
+  },
+  {
+   "id": "spg-kanal-bild-1",
+   "type": "image",
+   "question": "Wand eines Hodenkanälchens: Ordne die Zellen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.6,
+     "y": 5.5,
+     "answer": "Typ-B-Spermatogonie"
+    },
+    {
+     "n": 2,
+     "x": 12.1,
+     "y": 12.0,
+     "answer": "Sertoli-Zelle"
+    },
+    {
+     "n": 3,
+     "x": 83.6,
+     "y": 61.1,
+     "answer": "Sekundäre Spermatozyte"
+    },
+    {
+     "n": 4,
+     "x": 62.1,
+     "y": 81.7,
+     "answer": "Lumen"
+    }
+   ],
+   "distractors": [
+    "Leydig-Zelle",
+    "Typ-A-Spermatogonie",
+    "Primäre Spermatozyte"
+   ],
+   "image": "images/spg-kanaelchen.jpg",
+   "explanation": "Die Reifung läuft von **außen** (Spermatogonien an der Wand) nach **innen** (Spermien im Lumen).",
+   "source": "Skript Embryologie, S. 39"
+  },
+  {
+   "id": "spg-kanal-bild-2",
+   "type": "image",
+   "question": "Wand eines Hodenkanälchens: Ordne die Zellen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.5,
+     "y": 8.1,
+     "answer": "Typ-A-Spermatogonie"
+    },
+    {
+     "n": 2,
+     "x": 89.4,
+     "y": 44.5,
+     "answer": "Primäre Spermatozyte"
+    },
+    {
+     "n": 3,
+     "x": 88.8,
+     "y": 76.4,
+     "answer": "Spermatiden"
+    },
+    {
+     "n": 4,
+     "x": 46.0,
+     "y": 91.4,
+     "answer": "Spermium"
+    }
+   ],
+   "distractors": [
+    "Leydig-Zelle",
+    "Sertoli-Zelle",
+    "Sekundäre Spermatozyte"
+   ],
+   "image": "images/spg-kanaelchen.jpg",
+   "explanation": "Die Reifung läuft von **außen** (Spermatogonien an der Wand) nach **innen** (Spermien im Lumen).",
+   "source": "Skript Embryologie, S. 39"
+  },
+  {
+   "id": "spg-spermium-bild-1",
+   "type": "image",
+   "question": "Aufbau eines Spermiums: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.0,
+     "y": 13.5,
+     "answer": "Hals"
+    },
+    {
+     "n": 2,
+     "x": 71.9,
+     "y": 29.5,
+     "answer": "Mittelstück"
+    },
+    {
+     "n": 3,
+     "x": 47.6,
+     "y": 38.2,
+     "answer": "Plasmamembran"
+    },
+    {
+     "n": 4,
+     "x": 72.2,
+     "y": 68.5,
+     "answer": "Mitochondrien"
+    },
+    {
+     "n": 5,
+     "x": 88.5,
+     "y": 74.6,
+     "answer": "Zellkern"
+    }
+   ],
+   "distractors": [
+    "Schwanz",
+    "Kopf",
+    "Akrosom"
+   ],
+   "image": "images/spg-spermium.jpg",
+   "source": "Skript Embryologie, S. 39"
+  },
+  {
+   "id": "spg-spermium-bild-2",
+   "type": "image",
+   "question": "Aufbau eines Spermiums: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.4,
+     "y": 24.0,
+     "answer": "Schwanz"
+    },
+    {
+     "n": 2,
+     "x": 80.2,
+     "y": 30.8,
+     "answer": "Kopf"
+    },
+    {
+     "n": 3,
+     "x": 88.8,
+     "y": 65.2,
+     "answer": "Akrosom"
+    },
+    {
+     "n": 4,
+     "x": 83.1,
+     "y": 83.9,
+     "answer": "Centriol"
+    }
+   ],
+   "distractors": [
+    "Mittelstück",
+    "Plasmamembran",
+    "Mitochondrien"
+   ],
+   "image": "images/spg-spermium.jpg",
+   "source": "Skript Embryologie, S. 39"
+  },
+  {
+   "id": "spg-bau-bild-1",
+   "type": "image",
+   "question": "Feinbau des Spermienkopfs und Mittelstücks: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.1,
+     "y": 11.4,
+     "answer": "Kopf, Akrosom"
+    },
+    {
+     "n": 2,
+     "x": 69.2,
+     "y": 35.8,
+     "answer": "Zentriol"
+    },
+    {
+     "n": 3,
+     "x": 70.0,
+     "y": 62.1,
+     "answer": "Mitochondrien"
+    },
+    {
+     "n": 4,
+     "x": 37.1,
+     "y": 87.2,
+     "answer": "Hauptstück"
+    }
+   ],
+   "distractors": [
+    "Kopf, Kern",
+    "Hals",
+    "Mittelstück"
+   ],
+   "image": "images/spg-bau.jpg",
+   "explanation": "**Kopf:** haploider Kern mit Akrosom. **Hals:** Zentriol. **Mittelstück:** Mitochondrien als Energiequelle. **Hauptstück:** Schwanz.",
+   "source": "Skript Embryologie, S. 40"
+  },
+  {
+   "id": "spg-bau-bild-2",
+   "type": "image",
+   "question": "Feinbau des Spermienkopfs und Mittelstücks: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.2,
+     "y": 24.6,
+     "answer": "Kopf, Kern"
+    },
+    {
+     "n": 2,
+     "x": 26.7,
+     "y": 48.0,
+     "answer": "Hals"
+    },
+    {
+     "n": 3,
+     "x": 36.9,
+     "y": 67.7,
+     "answer": "Mittelstück"
+    }
+   ],
+   "distractors": [
+    "Zentriol",
+    "Mitochondrien",
+    "Hauptstück"
+   ],
+   "image": "images/spg-bau.jpg",
+   "explanation": "**Kopf:** haploider Kern mit Akrosom. **Hals:** Zentriol. **Mittelstück:** Mitochondrien als Energiequelle. **Hauptstück:** Schwanz.",
+   "source": "Skript Embryologie, S. 40"
+  },
+  {
+   "id": "spg-mito",
+   "type": "single",
+   "question": "Wozu dienen die vielen Mitochondrien im Mittelstück?",
+   "options": [
+    {
+     "text": "Sie liefern Energie für die Schwanzbewegung",
+     "correct": true
+    },
+    {
+     "text": "Sie liefern Enzyme zum Auflösen der Zona pellucida",
+     "explain": "Das macht das Akrosom."
+    },
+    {
+     "text": "Sie bilden das Mitochondriengenom des Kindes",
+     "explain": "Dieses stammt von der Eizelle."
+    },
+    {
+     "text": "Sie liefern Calcium für die Eizellaktivierung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 40"
+  },
+  {
+   "id": "gam-vergleich",
+   "type": "matching",
+   "question": "Vergleiche Oogenese und Spermatogenese.",
+   "pairs": [
+    {
+     "left": "Oogenese: Beginn der Meiose",
+     "right": "Embryonalzeit"
+    },
+    {
+     "left": "Spermatogenese: Beginn der Meiose",
+     "right": "Pubertät"
+    },
+    {
+     "left": "Oogenese: Ergebnis pro Zelle",
+     "right": "Eine Eizelle und Polkörperchen"
+    },
+    {
+     "left": "Spermatogenese: Ergebnis pro Zelle",
+     "right": "Vier Spermien"
+    },
+    {
+     "left": "Oogenese: Vorrat",
+     "right": "Vor der Geburt festgelegt"
+    },
+    {
+     "left": "Spermatogenese: Vorrat",
+     "right": "Lebenslange Neubildung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 34–38"
+  }
+ ]
+}

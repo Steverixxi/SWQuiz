@@ -1,0 +1,1680 @@
+{
+ "chapter": "Zytogenetik – Geschichte, Chromosomen und Techniken",
+ "source": "Grundlagen der Zytogenetik (Webersinke)",
+ "questions": [
+  {
+   "id": "zy-vorteil",
+   "type": "single",
+   "question": "Warum bleibt die Zytogenetik trotz moderner Sequenzierung wichtig?",
+   "options": [
+    {
+     "text": "Sie kann einzelne Zellen beurteilen",
+     "correct": true
+    },
+    {
+     "text": "Sie findet Punktmutationen am besten"
+    },
+    {
+     "text": "Sie kommt ohne Zellen aus"
+    },
+    {
+     "text": "Sie ist die einzige Methode für RNA"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 3",
+   "explanation": "**Genau:** Sie erlaubt die genetische Analyse einzelner Zellen."
+  },
+  {
+   "id": "zy-gezielt",
+   "type": "matching",
+   "question": "Gezielte oder genomweite Suche? Ordne zu.",
+   "pairs": [
+    {
+     "left": "Gezielt",
+     "right": "Sanger, PCR, FISH"
+    },
+    {
+     "left": "Genomweit",
+     "right": "Konventionelle Zytogenetik, SNP-Array, NGS"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 4"
+  },
+  {
+   "id": "zy-forscher",
+   "type": "matching",
+   "question": "Ordne die Forscher zu.",
+   "pairs": [
+    {
+     "left": "Flemming",
+     "right": "Begriffe Chromatin und Mitose"
+    },
+    {
+     "left": "Waldeyer-Hartz",
+     "right": "Begriff Chromosom (1888)"
+    },
+    {
+     "left": "Boveri",
+     "right": "Fehlerhafter Chromosomenbestand als Tumorursache (1914)"
+    },
+    {
+     "left": "Avery",
+     "right": "DNA ist Trägerin der Erbinformation (1944)"
+    },
+    {
+     "left": "Nowell und Hungerford",
+     "right": "Philadelphia-Chromosom (1960)"
+    },
+    {
+     "left": "Rowley",
+     "right": "t(9;22) erklärt das Philadelphia-Chromosom (1973)"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 5–12"
+  },
+  {
+   "id": "zy-chrono",
+   "type": "order",
+   "question": "Ordne die Meilensteine zeitlich.",
+   "items": [
+    "DNA als Erbträger (1944)",
+    "Struktur der DNA (1953)",
+    "46 Chromosomen (1956)",
+    "PHA-Stimulation und Philadelphia-Chromosom (1960)",
+    "Erste Bandierung mit Quinacrin (1970)",
+    "Philadelphia = t(9;22) (1973)",
+    "BCR-ABL1 molekular geklärt (ca. 1985)"
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 7–12"
+  },
+  {
+   "id": "zy-avery-exp",
+   "type": "single",
+   "question": "Averys Versuch: Womit wurden harmlose lebende Pneumokokken virulent?",
+   "options": [
+    {
+     "text": "Mit der DNA hitzeinaktivierter virulenter Stämme",
+     "correct": true
+    },
+    {
+     "text": "Mit den gereinigten Proteinen virulenter Stämme"
+    },
+    {
+     "text": "Mit den Polysacchariden der Kapsel"
+    },
+    {
+     "text": "Mit den Lipiden der Zellmembran"
+    }
+   ],
+   "image": "images/zyt-avery.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 7"
+  },
+  {
+   "id": "zy-pha",
+   "type": "single",
+   "question": "Wozu dient Phytohämagglutinin (PHA)?",
+   "options": [
+    {
+     "text": "Es regt Lymphozyten zur Mitose an",
+     "correct": true
+    },
+    {
+     "text": "Es stoppt die Mitose in der Metaphase",
+     "explain": "Colchicin."
+    },
+    {
+     "text": "Es färbt AT-reiche Banden an",
+     "explain": "Giemsa."
+    },
+    {
+     "text": "Es lässt Zellen aufquellen",
+     "explain": "Hypotone KCl-Lösung."
+    }
+   ],
+   "explanation": "**Genau:** Es regt Lymphozyten des Bluts zur Mitose an.\n\nPHA ist ein Protein aus **Bohnen**, das an Zelloberflächen bindet. Blutlymphozyten teilen sich sonst nicht.",
+   "source": "Grundlagen der Zytogenetik, S. 9, 29"
+  },
+  {
+   "id": "zy-quinacrin",
+   "type": "single",
+   "question": "Warum war die Bandierung ein Meilenstein?",
+   "options": [
+    {
+     "text": "Strukturelle Aberrationen wurden gut erkennbar",
+     "correct": true
+    },
+    {
+     "text": "Chromosomen wurden erstmals überhaupt sichtbar"
+    },
+    {
+     "text": "Die DNA-Sequenz wurde direkt ablesbar"
+    },
+    {
+     "text": "Zellkulturen wurden damit überflüssig"
+    }
+   ],
+   "explanation": "**Genau:** Erst damit lassen sich strukturelle Aberrationen gut untersuchen.\n\nQuinacrin wurde zuvor zur **Malariaprophylaxe** eingesetzt.",
+   "source": "Grundlagen der Zytogenetik, S. 11"
+  },
+  {
+   "id": "zy-genom",
+   "type": "matching",
+   "question": "Genom in Zahlen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Haploides Genom",
+     "right": "3 Milliarden Basenpaare"
+    },
+    {
+     "left": "Diploider Zellkern",
+     "right": "6 Gigabasen"
+    },
+    {
+     "left": "DNA pro Zelle",
+     "right": "Ca. 2 m"
+    },
+    {
+     "left": "Durchmesser des Zellkerns",
+     "right": "Ca. 10 µm"
+    },
+    {
+     "left": "Ein Chromosom",
+     "right": "55–250 Mb"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 13–14"
+  },
+  {
+   "id": "zy-dna-molekuel",
+   "type": "single",
+   "question": "Aus wie vielen DNA-Molekülen besteht ein (Ein-Chromatid-)Chromosom?",
+   "options": [
+    {
+     "text": "Aus einem",
+     "correct": true
+    },
+    {
+     "text": "Aus zwei"
+    },
+    {
+     "text": "Aus Millionen"
+    },
+    {
+     "text": "Aus acht",
+     "explain": "So viele Histone hat ein Nukleosom."
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 14",
+   "explanation": "**Genau:** Aus einem einzigen."
+  },
+  {
+   "id": "zy-chromatin-zus",
+   "type": "single",
+   "question": "Woraus besteht Chromatin?",
+   "options": [
+    {
+     "text": "Ca. 50 % DNA und 50 % Proteine",
+     "correct": true
+    },
+    {
+     "text": "Ca. 90 % DNA und 10 % Lipide"
+    },
+    {
+     "text": "Ca. 10 % DNA und 90 % Proteine"
+    },
+    {
+     "text": "Ca. 50 % DNA und 50 % RNA"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 14"
+  },
+  {
+   "id": "zy-verpack-bild-1",
+   "type": "image",
+   "question": "Verpackung der DNA: Ordne die Stufen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.7,
+     "y": 7.1,
+     "answer": "DNA-Doppelhelix (2 nm)"
+    },
+    {
+     "n": 2,
+     "x": 47.8,
+     "y": 51.8,
+     "answer": "H1-Histon"
+    },
+    {
+     "n": 3,
+     "x": 42.8,
+     "y": 61.7,
+     "answer": "11 nm (Nukleosom)"
+    },
+    {
+     "n": 4,
+     "x": 62.0,
+     "y": 75.4,
+     "answer": "30-nm-Faser"
+    },
+    {
+     "n": 5,
+     "x": 23.0,
+     "y": 79.5,
+     "answer": "700 nm (Chromatid)"
+    }
+   ],
+   "distractors": [
+    "Nukleosomenkern aus 8 Histonen",
+    "Chromatosom",
+    "300 nm (Schleifen)"
+   ],
+   "image": "images/zyt-verpackung.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 15"
+  },
+  {
+   "id": "zy-verpack-bild-2",
+   "type": "image",
+   "question": "Verpackung der DNA: Ordne die Stufen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.1,
+     "y": 45.7,
+     "answer": "Nukleosomenkern aus 8 Histonen"
+    },
+    {
+     "n": 2,
+     "x": 59.3,
+     "y": 61.2,
+     "answer": "Chromatosom"
+    },
+    {
+     "n": 3,
+     "x": 13.9,
+     "y": 62.5,
+     "answer": "300 nm (Schleifen)"
+    },
+    {
+     "n": 4,
+     "x": 11.5,
+     "y": 78.7,
+     "answer": "250-nm-Faser"
+    },
+    {
+     "n": 5,
+     "x": 71.9,
+     "y": 90.5,
+     "answer": "1400 nm (Metaphasechromosom)"
+    }
+   ],
+   "distractors": [
+    "H1-Histon",
+    "11 nm (Nukleosom)",
+    "30-nm-Faser"
+   ],
+   "image": "images/zyt-verpackung.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 15"
+  },
+  {
+   "id": "zy-nukl",
+   "type": "single",
+   "question": "Aus wie vielen Histonen besteht der Nukleosomenkern?",
+   "options": [
+    {
+     "text": "8",
+     "correct": true
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "explanation": "Je zwei Moleküle **H2A, H2B, H3 und H4**. Die DNA windet sich **1,65-mal** herum. **H1** liegt außen und gehört nicht zum Kern.",
+   "source": "Grundlagen der Zytogenetik, S. 16"
+  },
+  {
+   "id": "zy-histone",
+   "type": "multiple",
+   "question": "Welche Histone bilden den Nukleosomenkern?",
+   "options": [
+    {
+     "text": "H2A",
+     "correct": true
+    },
+    {
+     "text": "H2B",
+     "correct": true
+    },
+    {
+     "text": "H3",
+     "correct": true
+    },
+    {
+     "text": "H4",
+     "correct": true
+    },
+    {
+     "text": "H1",
+     "explain": "Linker-Histon."
+    },
+    {
+     "text": "Protamin"
+    },
+    {
+     "text": "Kohäsin"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 16"
+  },
+  {
+   "id": "zy-hetero",
+   "type": "matching",
+   "question": "Ordne die Formen des Chromatins zu.",
+   "pairs": [
+    {
+     "left": "Euchromatin",
+     "right": "Lose verpackt, transkriptionell aktiv"
+    },
+    {
+     "left": "Fakultatives Heterochromatin",
+     "right": "Abhängig vom Zelltyp"
+    },
+    {
+     "left": "Konstitutionelles Heterochromatin",
+     "right": "In allen Zellen kondensiert, repetitiv (1qh, 9qh, Yq)"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 17"
+  },
+  {
+   "id": "zy-hetero-klin",
+   "type": "single",
+   "question": "Ein Zugewinn betrifft nur konstitutionelles Heterochromatin. Was bedeutet das meist?",
+   "options": [
+    {
+     "text": "Klinisch meist ohne Bedeutung",
+     "correct": true
+    },
+    {
+     "text": "Meist schwere Fehlbildungen"
+    },
+    {
+     "text": "Hinweis auf eine Leukämie"
+    },
+    {
+     "text": "Sichere Unfruchtbarkeit"
+    }
+   ],
+   "explanation": "Es enthält kaum Gene.",
+   "source": "Grundlagen der Zytogenetik, S. 17"
+  },
+  {
+   "id": "zy-chrom-bild-1",
+   "type": "image",
+   "question": "Aufbau eines Chromosoms: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 35.3,
+     "y": 20.0,
+     "answer": "Chromatid"
+    },
+    {
+     "n": 2,
+     "x": 24.2,
+     "y": 25.9,
+     "answer": "Telomer"
+    },
+    {
+     "n": 3,
+     "x": 24.2,
+     "y": 49.6,
+     "answer": "Zentromer"
+    }
+   ],
+   "distractors": [
+    "Zellkern",
+    "Kurzer Arm (p)",
+    "Langer Arm (q)"
+   ],
+   "image": "images/zyt-chromosom.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 18"
+  },
+  {
+   "id": "zy-chrom-bild-2",
+   "type": "image",
+   "question": "Aufbau eines Chromosoms: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 56.8,
+     "y": 22.2,
+     "answer": "Zellkern"
+    },
+    {
+     "n": 2,
+     "x": 17.8,
+     "y": 37.7,
+     "answer": "Kurzer Arm (p)"
+    },
+    {
+     "n": 3,
+     "x": 17.8,
+     "y": 69.8,
+     "answer": "Langer Arm (q)"
+    },
+    {
+     "n": 4,
+     "x": 24.2,
+     "y": 84.0,
+     "answer": "Telomer"
+    }
+   ],
+   "distractors": [
+    "Zentromer",
+    "Chromatid"
+   ],
+   "image": "images/zyt-chromosom.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 18"
+  },
+  {
+   "id": "zy-telo-seq",
+   "type": "single",
+   "question": "Welche Sequenz wiederholt sich in menschlichen Telomeren?",
+   "options": [
+    {
+     "text": "TTAGGG",
+     "correct": true
+    },
+    {
+     "text": "CAG"
+    },
+    {
+     "text": "CGG"
+    },
+    {
+     "text": "TATAAA"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 19"
+  },
+  {
+   "id": "zy-telo",
+   "type": "multiple",
+   "question": "Was gilt für Telomere?",
+   "options": [
+    {
+     "text": "Sie verhindern die Fusion von Chromosomenenden",
+     "correct": true
+    },
+    {
+     "text": "Sie werden pro Teilung ca. 50 Nukleotide kürzer",
+     "correct": true
+    },
+    {
+     "text": "Telomerase verlängert sie mit einer RNA-Vorlage",
+     "correct": true
+    },
+    {
+     "text": "Telomerase ist in Keim- und Tumorzellen aktiv",
+     "correct": true
+    },
+    {
+     "text": "Sie bestehen aus α-Satelliten-DNA"
+    },
+    {
+     "text": "Sie sind der Ansatz der Mitosespindel am Chromosom"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 19"
+  },
+  {
+   "id": "zy-zentro",
+   "type": "single",
+   "question": "Woraus bestehen Zentromere?",
+   "options": [
+    {
+     "text": "α-Satelliten-DNA",
+     "correct": true
+    },
+    {
+     "text": "TTAGGG-Wiederholungen"
+    },
+    {
+     "text": "CpG-Inseln"
+    },
+    {
+     "text": "Ribosomale Gene"
+    }
+   ],
+   "explanation": "**Genau:** α-Satelliten-DNA, 171 bp, ca. 10.000-fach wiederholt.\n\nSie unterscheiden sich zwischen den Chromosomen. Deshalb gibt es chromosomenspezifische **Zentromer-FISH-Sonden**.",
+   "source": "Grundlagen der Zytogenetik, S. 20"
+  },
+  {
+   "id": "zy-kineto",
+   "type": "single",
+   "question": "Was ist das Kinetochor?",
+   "options": [
+    {
+     "text": "Proteinkomplex am Zentromer",
+     "correct": true
+    },
+    {
+     "text": "DNA-Abschnitt am Chromosomenende"
+    },
+    {
+     "text": "Organell, das Mikrotubuli bildet",
+     "explain": "Zentrosom."
+    },
+    {
+     "text": "Enzym zur Verlängerung der Telomere"
+    }
+   ],
+   "explanation": "**Genau:** Proteinkomplex am Zentromer, der Mikrotubuli bindet.\n\nÜber **80 Proteine**. Aufgaben: Bindung an Zentromer-DNA, Bindung und Bewegung an Mikrotubuli, Steuerung des Zellzyklus.",
+   "source": "Grundlagen der Zytogenetik, S. 21"
+  },
+  {
+   "id": "zy-kineto-bild",
+   "type": "image",
+   "question": "Zentromer und Kinetochor: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.5,
+     "y": 24.1,
+     "answer": "Inneres und äußeres Kinetochor"
+    },
+    {
+     "n": 2,
+     "x": 81.8,
+     "y": 60.4,
+     "answer": "Mikrotubuli"
+    },
+    {
+     "n": 3,
+     "x": 31.7,
+     "y": 61.5,
+     "answer": "Fibröse Korona"
+    },
+    {
+     "n": 4,
+     "x": 76.7,
+     "y": 74.4,
+     "answer": "Inneres Zentromer"
+    }
+   ],
+   "image": "images/zyt-kinetochor.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 21"
+  },
+  {
+   "id": "zy-coh",
+   "type": "matching",
+   "question": "Ordne die Proteinkomplexe zu.",
+   "pairs": [
+    {
+     "left": "Cohesin",
+     "right": "Hält Schwesterchromatiden zusammen"
+    },
+    {
+     "left": "Condensin",
+     "right": "Verdichtet einzelne Chromatiden zu Schleifen"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 22"
+  },
+  {
+   "id": "zy-coh-bild-1",
+   "type": "image",
+   "question": "Cohesin und Condensin: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.6,
+     "y": 4.9,
+     "answer": "Condensin"
+    },
+    {
+     "n": 2,
+     "x": 12.7,
+     "y": 5.4,
+     "answer": "Cohesin"
+    },
+    {
+     "n": 3,
+     "x": 18.9,
+     "y": 54.9,
+     "answer": "Prophase"
+    },
+    {
+     "n": 4,
+     "x": 52.6,
+     "y": 55.2,
+     "answer": "Metaphase"
+    }
+   ],
+   "distractors": [
+    "Chromatiden",
+    "Chromosomenkondensation"
+   ],
+   "image": "images/zyt-cohesin.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 22"
+  },
+  {
+   "id": "zy-coh-bild-2",
+   "type": "image",
+   "question": "Cohesin und Condensin: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.6,
+     "y": 59.2,
+     "answer": "Chromatiden"
+    },
+    {
+     "n": 2,
+     "x": 35.8,
+     "y": 72.3,
+     "answer": "Chromosomenkondensation"
+    }
+   ],
+   "distractors": [
+    "Cohesin",
+    "Prophase",
+    "Metaphase"
+   ],
+   "image": "images/zyt-cohesin.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 22"
+  },
+  {
+   "id": "zy-mitose",
+   "type": "order",
+   "question": "Ordne die Phasen der Mitose.",
+   "items": [
+    "Prophase",
+    "Prometaphase",
+    "Metaphase",
+    "Anaphase",
+    "Telophase",
+    "Zytokinese"
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 23"
+  },
+  {
+   "id": "zy-mitose-was",
+   "type": "matching",
+   "question": "Was geschieht in welcher Phase?",
+   "pairs": [
+    {
+     "left": "Prophase",
+     "right": "Chromosomen kondensieren"
+    },
+    {
+     "left": "Metaphase",
+     "right": "Chromosomen liegen in der Äquatorialebene"
+    },
+    {
+     "left": "Anaphase",
+     "right": "Schwesterchromatiden trennen sich"
+    },
+    {
+     "left": "Telophase",
+     "right": "Zwei neue Kerne entstehen"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 23"
+  },
+  {
+   "id": "zy-mitose-bild-1",
+   "type": "image",
+   "question": "Zellzyklus und Mitose: Ordne die Phasen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 31.1,
+     "y": 4.0,
+     "answer": "Interphase"
+    },
+    {
+     "n": 2,
+     "x": 76.0,
+     "y": 27.8,
+     "answer": "Anaphase"
+    },
+    {
+     "n": 3,
+     "x": 76.0,
+     "y": 51.1,
+     "answer": "Telophase"
+    },
+    {
+     "n": 4,
+     "x": 76.4,
+     "y": 71.1,
+     "answer": "Zytokinese"
+    }
+   ],
+   "distractors": [
+    "Metaphase",
+    "Prophase",
+    "Prometaphase"
+   ],
+   "image": "images/zyt-mitose.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 23"
+  },
+  {
+   "id": "zy-mitose-bild-2",
+   "type": "image",
+   "question": "Zellzyklus und Mitose: Ordne die Phasen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.4,
+     "y": 4.1,
+     "answer": "Metaphase"
+    },
+    {
+     "n": 2,
+     "x": 30.9,
+     "y": 28.0,
+     "answer": "Prophase"
+    },
+    {
+     "n": 3,
+     "x": 31.9,
+     "y": 61.4,
+     "answer": "Prometaphase"
+    }
+   ],
+   "distractors": [
+    "Anaphase",
+    "Telophase",
+    "Zytokinese"
+   ],
+   "image": "images/zyt-mitose.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 23"
+  },
+  {
+   "id": "zy-zentrosom",
+   "type": "single",
+   "question": "Welche Aufgabe haben Zentrosomen?",
+   "options": [
+    {
+     "text": "Sie organisieren die Mikrotubuli der Spindel",
+     "correct": true
+    },
+    {
+     "text": "Sie halten die Schwesterchromatiden zusammen"
+    },
+    {
+     "text": "Sie schützen die Chromosomenenden"
+    },
+    {
+     "text": "Sie bilden ribosomale RNA"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 24"
+  },
+  {
+   "id": "zy-spindel-bild",
+   "type": "image",
+   "question": "Mitotische Spindel: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.2,
+     "y": 33.5,
+     "answer": "Zentrosom"
+    },
+    {
+     "n": 2,
+     "x": 31.7,
+     "y": 54.3,
+     "answer": "Mikrotubuli"
+    },
+    {
+     "n": 3,
+     "x": 30.2,
+     "y": 77.6,
+     "answer": "Kinetochor"
+    }
+   ],
+   "image": "images/zyt-spindel.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 24"
+  },
+  {
+   "id": "zy-sox3",
+   "type": "single",
+   "question": "Welches Gen auf dem X ist das Homolog zu SRY?",
+   "options": [
+    {
+     "text": "SOX3",
+     "correct": true
+    },
+    {
+     "text": "SOX9"
+    },
+    {
+     "text": "XIST"
+    },
+    {
+     "text": "SHOX"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 25"
+  },
+  {
+   "id": "zy-gonosom",
+   "type": "matching",
+   "question": "Gonosomen: Ordne die Zahlen zu.",
+   "pairs": [
+    {
+     "left": "Funktionelle Gene auf dem Y",
+     "right": "63"
+    },
+    {
+     "left": "Gene auf dem X",
+     "right": "Ca. 800"
+    },
+    {
+     "left": "Entstehung aus Autosomen",
+     "right": "Vor ca. 150 Mio. Jahren"
+    },
+    {
+     "left": "Lyon-Hypothese",
+     "right": "1961"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 25"
+  },
+  {
+   "id": "zy-xinakt-zeit",
+   "type": "single",
+   "question": "Wann findet die X-Inaktivierung statt?",
+   "options": [
+    {
+     "text": "In der frühen Embryogenese",
+     "correct": true
+    },
+    {
+     "text": "In der späten Fetalperiode"
+    },
+    {
+     "text": "In der Pubertät"
+    },
+    {
+     "text": "Bei der Befruchtung"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 26",
+   "explanation": "**Genau:** Frühe Embryogenese, bis zum 100-Zell-Stadium."
+  },
+  {
+   "id": "zy-proben",
+   "type": "matching",
+   "question": "Ordne die Proben ihrem Einsatz zu.",
+   "pairs": [
+    {
+     "left": "Peripheres Blut mit PHA",
+     "right": "Postnatale Diagnostik"
+    },
+    {
+     "left": "Chorionzotten, Fruchtwasser, Nabelschnurblut",
+     "right": "Pränatale Diagnostik"
+    },
+    {
+     "left": "Knochenmark, Lymphknoten",
+     "right": "Onkologie"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 27"
+  },
+  {
+   "id": "zy-praenatal",
+   "type": "matching",
+   "question": "Ab wann ist welche Untersuchung möglich?",
+   "pairs": [
+    {
+     "left": "Chorionzottenbiopsie",
+     "right": "10.–11. SSW"
+    },
+    {
+     "left": "Amniozentese",
+     "right": "Ab 14. SSW"
+    },
+    {
+     "left": "Nabelschnurpunktion",
+     "right": "Ab 22. SSW"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 28"
+  },
+  {
+   "id": "zy-cvs",
+   "type": "matching",
+   "question": "Chorionzotten: Ordne die Kulturen zu.",
+   "pairs": [
+    {
+     "left": "Kurzzeitkultur, 1–3 Tage",
+     "right": "Zytotrophoblast"
+    },
+    {
+     "left": "Langzeitkultur, 1½–3 Wochen",
+     "right": "Fibroblasten des Zottenkerns"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 28"
+  },
+  {
+   "id": "zy-cvs-cave",
+   "type": "single",
+   "question": "Welche Falle droht bei der Chorionzottenbiopsie?",
+   "options": [
+    {
+     "text": "Ein Plazentamosaik kann täuschen",
+     "correct": true
+    },
+    {
+     "text": "Es werden nur mütterliche Zellen gewonnen"
+    },
+    {
+     "text": "Trisomien sind grundsätzlich nicht erkennbar"
+    },
+    {
+     "text": "Das Ergebnis dauert immer 3 Monate"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 28",
+   "explanation": "**Genau:** Plazentamosaik, der Befund gilt nicht unbedingt für das Kind."
+  },
+  {
+   "id": "zy-fw",
+   "type": "single",
+   "question": "Woraus bestehen die Zellen im Fruchtwasser laut Vorlesung überwiegend?",
+   "options": [
+    {
+     "text": "Trophoblastzellen",
+     "correct": true
+    },
+    {
+     "text": "Fibroblasten"
+    },
+    {
+     "text": "Blutzellen"
+    },
+    {
+     "text": "Epithelzellen der Haut"
+    }
+   ],
+   "explanation": "**Genau:** Zu ca. 70 % aus Trophoblastzellen.\n\nDazu ca. 20 % Epithelzellen und 10 % Fibroblasten.",
+   "source": "Grundlagen der Zytogenetik, S. 28"
+  },
+  {
+   "id": "zy-labor",
+   "type": "order",
+   "question": "Ordne den Laborablauf der Zytogenetik.",
+   "items": [
+    "Zellkultur, z. B. mit PHA",
+    "Colchicin stoppt in der Metaphase",
+    "Aufquellen in hypotoner KCl-Lösung",
+    "Fixierung mit Methanol-Eisessig",
+    "Auf den Objektträger tropfen",
+    "Färbung",
+    "Mikroskopie"
+   ],
+   "explanation": "Das nennt die Vorlesung als **Prüfungsschwerpunkt**.",
+   "source": "Grundlagen der Zytogenetik, S. 29–31, 95"
+  },
+  {
+   "id": "zy-reagenz",
+   "type": "matching",
+   "question": "Ordne den Reagenzien ihre Aufgabe zu.",
+   "pairs": [
+    {
+     "left": "PHA",
+     "right": "Regt zur Mitose an"
+    },
+    {
+     "left": "Colchicin",
+     "right": "Spindelgift, stoppt in der Metaphase"
+    },
+    {
+     "left": "Hypotone KCl-Lösung",
+     "right": "Lässt Zellen aufquellen"
+    },
+    {
+     "left": "Methanol-Eisessig",
+     "right": "Fixiert"
+    },
+    {
+     "left": "Trypsin",
+     "right": "Verdaut Proteine vor der Giemsa-Färbung"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 29–34"
+  },
+  {
+   "id": "zy-metaphase-warum",
+   "type": "single",
+   "question": "Warum untersucht man Chromosomen in der Metaphase?",
+   "options": [
+    {
+     "text": "Sie sind dann maximal kondensiert",
+     "correct": true
+    },
+    {
+     "text": "Ihre DNA wird dann gerade repliziert"
+    },
+    {
+     "text": "Ihre Gene werden dann besonders aktiv abgelesen"
+    },
+    {
+     "text": "Die Kernhülle schützt sie dann"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 29",
+   "explanation": "**Genau:** Sie sind maximal kondensiert und einzeln sichtbar."
+  },
+  {
+   "id": "zy-dauer",
+   "type": "single",
+   "question": "Wie lange dauert die Zellkultur für Metaphasen typischerweise?",
+   "options": [
+    {
+     "text": "24–72 Stunden",
+     "correct": true
+    },
+    {
+     "text": "1–2 Stunden"
+    },
+    {
+     "text": "3 Wochen"
+    },
+    {
+     "text": "3 Monate"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 29"
+  },
+  {
+   "id": "zy-banden",
+   "type": "matching",
+   "question": "Bandierungstechniken: Ordne zu.",
+   "pairs": [
+    {
+     "left": "G-Bandierung",
+     "right": "Giemsa nach Trypsin, dauerhaft"
+    },
+    {
+     "left": "Q-Bandierung",
+     "right": "Quinacrin, bleicht aus"
+    },
+    {
+     "left": "R-Bandierung",
+     "right": "Acridinorange, umgekehrtes G-Muster"
+    },
+    {
+     "left": "C-Bandierung",
+     "right": "Zentromere"
+    },
+    {
+     "left": "NOR-Färbung",
+     "right": "Satelliten, Silbernitrat"
+    },
+    {
+     "left": "DAPI",
+     "right": "Gegenfärbung bei FISH"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 32"
+  },
+  {
+   "id": "zy-hell-dunkel",
+   "type": "matching",
+   "question": "G-Banden: Ordne die Eigenschaften zu.",
+   "pairs": [
+    {
+     "left": "Helle Banden",
+     "right": "GC-reich, genreich, früh replizierend"
+    },
+    {
+     "left": "Dunkle Banden",
+     "right": "AT-reich, genarm, spät replizierend"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 33"
+  },
+  {
+   "id": "zy-banden-bild",
+   "type": "image",
+   "question": "Entstehung des Bandenmusters: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 76.2,
+     "y": 8.6,
+     "answer": "Große Chromatinschleife"
+    },
+    {
+     "n": 2,
+     "x": 49.1,
+     "y": 11.0,
+     "answer": "Kleine Chromatinschleife"
+    },
+    {
+     "n": 3,
+     "x": 23.7,
+     "y": 80.2,
+     "answer": "Helle Bande"
+    },
+    {
+     "n": 4,
+     "x": 49.5,
+     "y": 80.4,
+     "answer": "Dunkle Bande (höherer Faltungsgrad)"
+    }
+   ],
+   "image": "images/zyt-banden.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 33"
+  },
+  {
+   "id": "zy-bild-gtg",
+   "type": "single",
+   "question": "Welche Färbetechnik ist hier zu sehen?",
+   "options": [
+    {
+     "text": "G-Bandierung",
+     "correct": true
+    },
+    {
+     "text": "Q-Bandierung"
+    },
+    {
+     "text": "C-Bandierung"
+    },
+    {
+     "text": "Multicolor-FISH"
+    }
+   ],
+   "image": "images/zyt-gtg.jpg",
+   "explanation": "**Genau:** G-Bandierung (GTG).\n\nSchwarz-weißes Streifenmuster, dauerhaft und automatisierbar.",
+   "source": "Grundlagen der Zytogenetik, S. 34"
+  },
+  {
+   "id": "zy-bild-qfq",
+   "type": "single",
+   "question": "Welche Färbetechnik ist hier zu sehen?",
+   "options": [
+    {
+     "text": "Q-Bandierung",
+     "correct": true
+    },
+    {
+     "text": "G-Bandierung"
+    },
+    {
+     "text": "C-Bandierung"
+    },
+    {
+     "text": "Multicolor-FISH"
+    }
+   ],
+   "image": "images/zyt-qfq.jpg",
+   "explanation": "**Genau:** Q-Bandierung (QFQ).\n\nFluoreszierende Banden. Schnell, bleicht aber aus.",
+   "source": "Grundlagen der Zytogenetik, S. 35"
+  },
+  {
+   "id": "zy-bild-cband",
+   "type": "single",
+   "question": "Welche Färbetechnik ist hier zu sehen?",
+   "options": [
+    {
+     "text": "C-Bandierung",
+     "correct": true
+    },
+    {
+     "text": "G-Bandierung"
+    },
+    {
+     "text": "Q-Bandierung"
+    },
+    {
+     "text": "Multicolor-FISH"
+    }
+   ],
+   "image": "images/zyt-cband.jpg",
+   "explanation": "**Genau:** C-Bandierung (Zentromere).\n\nNur die Zentromerregionen sind stark gefärbt.",
+   "source": "Grundlagen der Zytogenetik, S. 36"
+  },
+  {
+   "id": "zy-gtg-qfq",
+   "type": "matching",
+   "question": "Vergleiche GTG und QFQ.",
+   "pairs": [
+    {
+     "left": "GTG",
+     "right": "Dauerhaft, automatisierbar, dauert länger"
+    },
+    {
+     "left": "QFQ",
+     "right": "Schnell, bleicht aus, schwer automatisierbar"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 34–35"
+  },
+  {
+   "id": "zy-gtg-reihe",
+   "type": "order",
+   "question": "Ordne die Schritte der GTG-Färbung.",
+   "items": [
+    "Altern der Chromosomen durch Wärme",
+    "Trypsin-Verdau",
+    "Giemsa",
+    "Waschen",
+    "Analyse"
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 34"
+  },
+  {
+   "id": "zy-schlecht",
+   "type": "single",
+   "question": "Warum wertet man bei Tumoren auch Metaphasen schlechter Qualität aus?",
+   "options": [
+    {
+     "text": "Die krankhafte Zelllinie hat oft schlechte Qualität",
+     "correct": true
+    },
+    {
+     "text": "Metaphasen guter Qualität sind meist Artefakte"
+    },
+    {
+     "text": "Die Software erkennt nur unscharfe Chromosomen"
+    },
+    {
+     "text": "Schlechte Metaphasen stammen von gesunden Zellen"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 39",
+   "explanation": "**Genau:** Die krankhafte Zelllinie hat oft schlechte Chromosomenqualität."
+  },
+  {
+   "id": "zy-keine-meta",
+   "type": "single",
+   "question": "Es gibt keine Metaphasen. Welche Methode ist trotzdem möglich?",
+   "options": [
+    {
+     "text": "Interphase-FISH",
+     "correct": true
+    },
+    {
+     "text": "GTG-Karyogramm"
+    },
+    {
+     "text": "C-Bandierung"
+    },
+    {
+     "text": "Multicolor-FISH"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 38, 64",
+   "explanation": "**Genau:** FISH an Interphasekernen."
+  },
+  {
+   "id": "zy-tiere",
+   "type": "matching",
+   "question": "Wie viele Chromosomen haben diese Arten?",
+   "pairs": [
+    {
+     "left": "Drosophila",
+     "right": "8"
+    },
+    {
+     "left": "Hausmaus",
+     "right": "40"
+    },
+    {
+     "left": "Mensch",
+     "right": "46"
+    },
+    {
+     "left": "Gorilla",
+     "right": "48"
+    },
+    {
+     "left": "Kanarienvogel",
+     "right": "80"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 40"
+  },
+  {
+   "id": "zy-formen",
+   "type": "matching",
+   "question": "Ordne die Chromosomenformen zu.",
+   "pairs": [
+    {
+     "left": "Metazentrisch",
+     "right": "Zentromer in der Mitte"
+    },
+    {
+     "left": "Submetazentrisch",
+     "right": "Zentromer verschoben, p deutlich kürzer"
+    },
+    {
+     "left": "Akrozentrisch",
+     "right": "Zentromer fast am Ende, Satelliten"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 42"
+  },
+  {
+   "id": "zy-formen-bild",
+   "type": "image",
+   "question": "Form der Chromosomen: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 91.5,
+     "y": 23.5,
+     "answer": "Satelliten"
+    },
+    {
+     "n": 2,
+     "x": 10.0,
+     "y": 33.3,
+     "answer": "Zentromer"
+    },
+    {
+     "n": 3,
+     "x": 23.1,
+     "y": 84.3,
+     "answer": "Metazentrisch"
+    },
+    {
+     "n": 4,
+     "x": 55.3,
+     "y": 84.3,
+     "answer": "Submetazentrisch"
+    },
+    {
+     "n": 5,
+     "x": 83.0,
+     "y": 84.3,
+     "answer": "Akrozentrisch"
+    }
+   ],
+   "image": "images/zyt-formen.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 42"
+  },
+  {
+   "id": "zy-akro",
+   "type": "single",
+   "question": "Welche Chromosomen sind akrozentrisch und tragen Satelliten?",
+   "options": [
+    {
+     "text": "13, 14, 15, 21 und 22",
+     "correct": true
+    },
+    {
+     "text": "1, 2, 3, 16 und 19"
+    },
+    {
+     "text": "6, 7, 8, 9 und 10"
+    },
+    {
+     "text": "16, 17, 18, 19 und 20"
+    }
+   ],
+   "explanation": "Ihre Satelliten enthalten Gene für **ribosomale RNA** (Nucleolar Organizer Region, NOR). Nur diese Chromosomen bilden Robertson-Translokationen.",
+   "source": "Grundlagen der Zytogenetik, S. 42, 49"
+  },
+  {
+   "id": "zy-gruppen",
+   "type": "matching",
+   "question": "Chromosomengruppen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "A",
+     "right": "1–3"
+    },
+    {
+     "left": "B",
+     "right": "4–5"
+    },
+    {
+     "left": "C",
+     "right": "6–12 und X"
+    },
+    {
+     "left": "D",
+     "right": "13–15"
+    },
+    {
+     "left": "E",
+     "right": "16–18"
+    },
+    {
+     "left": "F",
+     "right": "19–20"
+    },
+    {
+     "left": "G",
+     "right": "21–22 (und Y)"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 43"
+  },
+  {
+   "id": "zy-gruppen-bild-1",
+   "type": "image",
+   "question": "Karyogramm: Ordne die Gruppen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 44.0,
+     "y": 13.4,
+     "answer": "Gruppe A"
+    },
+    {
+     "n": 2,
+     "x": 95.0,
+     "y": 42.3,
+     "answer": "Gruppe C"
+    },
+    {
+     "n": 3,
+     "x": 52.7,
+     "y": 64.4,
+     "answer": "Gruppe E"
+    },
+    {
+     "n": 4,
+     "x": 34.8,
+     "y": 87.3,
+     "answer": "Gruppe G"
+    }
+   ],
+   "distractors": [
+    "Gruppe B",
+    "Gruppe D",
+    "Gruppe F"
+   ],
+   "image": "images/zyt-gruppen.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 43"
+  },
+  {
+   "id": "zy-gruppen-bild-2",
+   "type": "image",
+   "question": "Karyogramm: Ordne die Gruppen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 66.6,
+     "y": 13.4,
+     "answer": "Gruppe B"
+    },
+    {
+     "n": 2,
+     "x": 42.8,
+     "y": 64.4,
+     "answer": "Gruppe D"
+    },
+    {
+     "n": 3,
+     "x": 27.5,
+     "y": 87.3,
+     "answer": "Gruppe F"
+    }
+   ],
+   "distractors": [
+    "Gruppe C",
+    "Gruppe E",
+    "Gruppe G"
+   ],
+   "image": "images/zyt-gruppen.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 43"
+  },
+  {
+   "id": "zy-c-gruppe",
+   "type": "single",
+   "question": "Welche Gruppe ist bei der Auswertung am schwierigsten?",
+   "options": [
+    {
+     "text": "C",
+     "correct": true
+    },
+    {
+     "text": "A"
+    },
+    {
+     "text": "D"
+    },
+    {
+     "text": "G"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 43"
+  },
+  {
+   "id": "zy-karyo-xy",
+   "type": "single",
+   "question": "Welcher Karyotyp ist hier zu sehen?",
+   "options": [
+    {
+     "text": "46,XY",
+     "correct": true
+    },
+    {
+     "text": "46,XX"
+    },
+    {
+     "text": "47,XXY"
+    },
+    {
+     "text": "45,X"
+    }
+   ],
+   "image": "images/zyt-karyo-xy.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 46"
+  },
+  {
+   "id": "zy-karyo-tri8",
+   "type": "single",
+   "question": "Welcher Karyotyp ist hier zu sehen?",
+   "options": [
+    {
+     "text": "47,XX,+8",
+     "correct": true
+    },
+    {
+     "text": "47,XX,+21"
+    },
+    {
+     "text": "46,XX"
+    },
+    {
+     "text": "47,XXX"
+    }
+   ],
+   "image": "images/zyt-karyo-tri8.jpg",
+   "source": "Grundlagen der Zytogenetik, S. 50"
+  },
+  {
+   "id": "zy-ploid-namen",
+   "type": "matching",
+   "question": "Wie viele Kopien eines Chromosoms liegen vor?",
+   "pairs": [
+    {
+     "left": "Nullisomie",
+     "right": "0"
+    },
+    {
+     "left": "Monosomie",
+     "right": "1"
+    },
+    {
+     "left": "Disomie",
+     "right": "2"
+    },
+    {
+     "left": "Trisomie",
+     "right": "3"
+    },
+    {
+     "left": "Tetrasomie",
+     "right": "4"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 51"
+  },
+  {
+   "id": "zy-senesz",
+   "type": "single",
+   "question": "Was geschieht mit Körperzellen, deren Telomere zu kurz geworden sind?",
+   "options": [
+    {
+     "text": "Sie teilen sich nicht mehr",
+     "correct": true
+    },
+    {
+     "text": "Sie werden zu Keimzellen"
+    },
+    {
+     "text": "Sie bilden neue Zentromere"
+    },
+    {
+     "text": "Sie verdoppeln ihr Genom"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 19",
+   "explanation": "**Genau:** Sie teilen sich nicht mehr (Seneszenz)."
+  },
+  {
+   "id": "zy-tubulin",
+   "type": "single",
+   "question": "Woraus bestehen die Fasern der Teilungsspindel?",
+   "options": [
+    {
+     "text": "Aus Tubulin",
+     "correct": true
+    },
+    {
+     "text": "Aus Aktin"
+    },
+    {
+     "text": "Aus Kollagen"
+    },
+    {
+     "text": "Aus Histonen"
+    }
+   ],
+   "source": "Grundlagen der Zytogenetik, S. 24",
+   "explanation": "**Genau:** Aus Tubulin (Mikrotubuli)."
+  }
+ ]
+}

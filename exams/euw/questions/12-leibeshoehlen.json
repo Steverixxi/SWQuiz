@@ -1,0 +1,2305 @@
+{
+ "chapter": "VL 12 – Leibeshöhlen und Zwerchfell",
+ "source": "Skript Embryologie, S. 152–168",
+ "questions": [
+  {
+   "id": "lbh-def",
+   "type": "single",
+   "question": "Was ist eine Leibeshöhle?",
+   "options": [
+    {
+     "text": "Raum, der die inneren Organe enthält",
+     "correct": true
+    },
+    {
+     "text": "Hohlraum innerhalb eines Organs wie Magen oder Darm"
+    },
+    {
+     "text": "Raum zwischen Uterus und Chorion"
+    },
+    {
+     "text": "Flüssigkeitsraum im Neuralrohr"
+    }
+   ],
+   "explanation": "**Genau:** Raum in der Leibeswand, der die inneren Organe enthält.\n\nZwischen Leibeswand und Organen liegt entweder **Bindegewebe** oder ein **Verschiebespalt** mit dünnem Flüssigkeitsfilm.",
+   "source": "Skript Embryologie, S. 153"
+  },
+  {
+   "id": "lbh-prim-sek",
+   "type": "matching",
+   "question": "Ordne primäre und sekundäre Leibeshöhle zu.",
+   "pairs": [
+    {
+     "left": "Primäre Leibeshöhle",
+     "right": "Raum zwischen Epi- und Hypoblast, wird von Mesoderm ausgefüllt"
+    },
+    {
+     "left": "Sekundäre Leibeshöhle (Zölom)",
+     "right": "Entsteht durch zusammenfließende Spalten im Mesoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 153"
+  },
+  {
+   "id": "lbh-zoelome",
+   "type": "matching",
+   "question": "Ordne die beiden Zölome ihrer Lage zu.",
+   "pairs": [
+    {
+     "left": "Extraembryonales Zölom",
+     "right": "Zwischen Trophoblast und Dottersack (Chorionhöhle)"
+    },
+    {
+     "left": "Intraembryonales Zölom",
+     "right": "Zwischen Ektoderm und Endoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 153"
+  },
+  {
+   "id": "lbh-erste",
+   "type": "single",
+   "question": "Was ist die erste Anlage des intraembryonalen Zöloms?",
+   "options": [
+    {
+     "text": "Pleuroperikardhöhle im kranialen Teil der Keimscheibe",
+     "correct": true
+    },
+    {
+     "text": "Peritonealhöhle am kaudalen Ende der Keimscheibe"
+    },
+    {
+     "text": "Nabelzölom im Haftstiel um den Dottergang"
+    },
+    {
+     "text": "Recessus costodiaphragmaticus im Brustraum"
+    }
+   ],
+   "explanation": "**Genau:** Hufeisenförmige Pleuroperikardhöhle im kranialen Teil der Keimscheibe.\n\nZeitpunkt: **Ende der 3. Woche**. Erst Anfang der 4. Woche folgt der kaudale Spalt für die Peritonealhöhle.",
+   "source": "Skript Embryologie, S. 154"
+  },
+  {
+   "id": "lbh-peri-beginn",
+   "type": "single",
+   "question": "Wann entsteht die Anlage der Peritonealhöhle?",
+   "options": [
+    {
+     "text": "Beginn der 4. Woche",
+     "correct": true
+    },
+    {
+     "text": "Ende der 2. Woche"
+    },
+    {
+     "text": "Beginn der 7. Woche"
+    },
+    {
+     "text": "10. Woche"
+    }
+   ],
+   "source": "Skript Embryologie, S. 154"
+  },
+  {
+   "id": "lbh-dpp",
+   "type": "single",
+   "question": "Was verbindet der Ductus pericardioperitonealis?",
+   "options": [
+    {
+     "text": "Pleuroperikardhöhle und Peritonealhöhle",
+     "correct": true
+    },
+    {
+     "text": "Pleurahöhle und Lumen der Trachea"
+    },
+    {
+     "text": "Perikardhöhle und Lumen des Dottersacks"
+    },
+    {
+     "text": "Peritonealhöhle und Amnionhöhle"
+    }
+   ],
+   "explanation": "Die beiden engen Gänge sind die **Anlage der Pleurahöhlen**: In sie wachsen die Lungenknospen hinein. Kam als Altfrage 2026.",
+   "source": "Skript Embryologie, S. 154, 156, 162"
+  },
+  {
+   "id": "lbh-pleura-anlage",
+   "type": "single",
+   "question": "Welche Struktur ist die Anlage der Pleurahöhlen?",
+   "options": [
+    {
+     "text": "Ductus pericardioperitoneales",
+     "correct": true
+    },
+    {
+     "text": "Ductus omphaloentericus"
+    },
+    {
+     "text": "Septum transversum"
+    },
+    {
+     "text": "Mesenterium dorsale"
+    }
+   ],
+   "source": "Skript Embryologie, S. 156, 162"
+  },
+  {
+   "id": "lbh-pleuren",
+   "type": "matching",
+   "question": "Ordne die Ursprünge der Bauchfellblätter zu.",
+   "pairs": [
+    {
+     "left": "Parietales Peritoneum",
+     "right": "Somatopleura"
+    },
+    {
+     "left": "Viszerales Peritoneum",
+     "right": "Splanchnopleura"
+    }
+   ],
+   "explanation": "Gilt sinngemäß auch für Pleura und Perikard: **parietal = Wand = Somatopleura**, **viszeral = Organ = Splanchnopleura**.",
+   "source": "Skript Embryologie, S. 155, 160"
+  },
+  {
+   "id": "lbh-perikard",
+   "type": "matching",
+   "question": "Ordne die Blätter der Perikardhöhle zu.",
+   "pairs": [
+    {
+     "left": "Parietales Blatt",
+     "right": "Perikard"
+    },
+    {
+     "left": "Viszerales Blatt",
+     "right": "Epikard"
+    }
+   ],
+   "source": "Skript Embryologie, S. 161"
+  },
+  {
+   "id": "lbh-mesothel",
+   "type": "single",
+   "question": "Welches Epithel bedeckt alle Leibeshöhlen und ihre Organe?",
+   "options": [
+    {
+     "text": "Mesothel",
+     "correct": true
+    },
+    {
+     "text": "Urothel"
+    },
+    {
+     "text": "Endothel"
+    },
+    {
+     "text": "Flimmerepithel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 160"
+  },
+  {
+   "id": "lbh-w4",
+   "type": "multiple",
+   "question": "Welche Räume sind in der 4. Woche aus dem intraembryonalen Zölom entstanden?",
+   "options": [
+    {
+     "text": "Perikardhöhle",
+     "correct": true
+    },
+    {
+     "text": "Peritonealhöhle",
+     "correct": true
+    },
+    {
+     "text": "Ductus pericardioperitoneales",
+     "correct": true
+    },
+    {
+     "text": "Chorionhöhle",
+     "explain": "Extraembryonales Zölom."
+    },
+    {
+     "text": "Amnionhöhle"
+    },
+    {
+     "text": "Lumen des Dottersacks"
+    }
+   ],
+   "source": "Skript Embryologie, S. 160"
+  },
+  {
+   "id": "lbh-nabel",
+   "type": "single",
+   "question": "Womit steht die Peritonealhöhle anfangs über das Nabelzölom in Verbindung?",
+   "options": [
+    {
+     "text": "Mit dem extraembryonalen Zölom",
+     "correct": true
+    },
+    {
+     "text": "Mit der Pleuroperikardhöhle"
+    },
+    {
+     "text": "Mit der Amnionhöhle"
+    },
+    {
+     "text": "Mit dem Lumen des Darms"
+    }
+   ],
+   "source": "Skript Embryologie, S. 159"
+  },
+  {
+   "id": "lbh-w10",
+   "type": "single",
+   "question": "Wann kehren die Darmabschnitte in die Peritonealhöhle zurück?",
+   "options": [
+    {
+     "text": "In der 10. Woche",
+     "correct": true
+    },
+    {
+     "text": "In der 5. Woche"
+    },
+    {
+     "text": "In der 7. Woche",
+     "explain": "Da tritt der Darm in die Nabelschnur aus."
+    },
+    {
+     "text": "Bei der Geburt"
+    }
+   ],
+   "explanation": "Danach obliteriert das extraembryonale Zölom in der Nabelschnur.",
+   "source": "Skript Embryologie, S. 159"
+  },
+  {
+   "id": "lbh-septum1",
+   "type": "single",
+   "question": "Was ist die erste quere Scheidewand im Embryo und wo liegt sie nach der Abfaltung?",
+   "options": [
+    {
+     "text": "Septum transversum, kranial des Dottergangs",
+     "correct": true
+    },
+    {
+     "text": "Pleuroperitonealmembran, zwischen Lunge und Leber"
+    },
+    {
+     "text": "Kloakenmembran, zwischen Darm und Blase"
+    },
+    {
+     "text": "Pleuroperikardmembran, zwischen Herz und Lunge"
+    }
+   ],
+   "source": "Skript Embryologie, S. 158",
+   "explanation": "**Genau:** Septum transversum, zwischen Perikardhöhle und Ductus omphaloentericus."
+  },
+  {
+   "id": "lbh-ventr-meso",
+   "type": "single",
+   "question": "Wodurch entsteht das ventrale Mesenterium?",
+   "options": [
+    {
+     "text": "Durch die Entwicklung der Leber",
+     "correct": true
+    },
+    {
+     "text": "Durch die Wanderung der Milz"
+    },
+    {
+     "text": "Durch die Drehung der Nabelschleife"
+    },
+    {
+     "text": "Durch die Rückbildung des Dottersacks"
+    }
+   ],
+   "explanation": "**Genau:** Durch die Leberentwicklung im Septum transversum.\n\nEs enthält später die **V. umbilicalis** und verbindet Magen und oberes Duodenum mit der vorderen Bauchwand.",
+   "source": "Skript Embryologie, S. 158, 161"
+  },
+  {
+   "id": "lbh-vumb",
+   "type": "single",
+   "question": "Welches Gefäß liegt später im ventralen Mesenterium?",
+   "options": [
+    {
+     "text": "V. umbilicalis",
+     "correct": true
+    },
+    {
+     "text": "A. mesenterica superior",
+     "explain": "Dorsales Mesenterium."
+    },
+    {
+     "text": "Truncus coeliacus",
+     "explain": "Dorsales Mesenterium."
+    },
+    {
+     "text": "V. cardinalis communis"
+    }
+   ],
+   "source": "Skript Embryologie, S. 158"
+  },
+  {
+   "id": "lbh-arterien",
+   "type": "matching",
+   "question": "Ordne den Darmabschnitten ihre Arterie im dorsalen Mesenterium zu.",
+   "pairs": [
+    {
+     "left": "Vorderdarm",
+     "right": "Truncus coeliacus"
+    },
+    {
+     "left": "Mitteldarm",
+     "right": "A. mesenterica superior"
+    },
+    {
+     "left": "Hinterdarm",
+     "right": "A. mesenterica inferior"
+    }
+   ],
+   "source": "Skript Embryologie, S. 161"
+  },
+  {
+   "id": "lbh-dors-meso",
+   "type": "multiple",
+   "question": "Welche Darmabschnitte hängen am dorsalen Mesenterium?",
+   "options": [
+    {
+     "text": "Unterer Teil des Vorderdarms",
+     "correct": true
+    },
+    {
+     "text": "Mitteldarm",
+     "correct": true
+    },
+    {
+     "text": "Hinterdarm",
+     "correct": true
+    },
+    {
+     "text": "Pharynx mit Schlundtaschen"
+    },
+    {
+     "text": "Mundbucht"
+    }
+   ],
+   "source": "Skript Embryologie, S. 158"
+  },
+  {
+   "id": "lbh-meso-inhalt",
+   "type": "single",
+   "question": "Was verläuft in den Mesenterien?",
+   "options": [
+    {
+     "text": "Nerven und Gefäße",
+     "correct": true
+    },
+    {
+     "text": "Harnleiter und Urachus"
+    },
+    {
+     "text": "Muskelstränge zum Zwerchfell"
+    },
+    {
+     "text": "Bronchialknospen und Trachea"
+    }
+   ],
+   "source": "Skript Embryologie, S. 161"
+  },
+  {
+   "id": "lbh-falten",
+   "type": "matching",
+   "question": "Ordne die Serosafalten der Trennung zu, die sie bewirken.",
+   "pairs": [
+    {
+     "left": "Plicae pleuropericardiacae",
+     "right": "Pleurahöhle von Perikardhöhle"
+    },
+    {
+     "left": "Plicae pleuroperitoneales",
+     "right": "Pleurahöhle von Peritonealhöhle"
+    }
+   ],
+   "source": "Skript Embryologie, S. 162"
+  },
+  {
+   "id": "lbh-cardinales",
+   "type": "single",
+   "question": "Welche Strukturen verlaufen in den Plicae pleuropericardiacae?",
+   "options": [
+    {
+     "text": "Vv. cardinales communes und N. phrenicus",
+     "correct": true
+    },
+    {
+     "text": "Aorta und N. vagus"
+    },
+    {
+     "text": "V. umbilicalis und Urachus"
+    },
+    {
+     "text": "Truncus coeliacus und N. splanchnicus"
+    }
+   ],
+   "explanation": "Die **Vv. cardinales communes** führen Blut zum Sinus venosus des Herzens. Der **N. phrenicus** stammt aus dem Plexus cervicalis und zieht zum Septum transversum. Deshalb läuft er beim Erwachsenen zwischen Perikard und Pleura.",
+   "source": "Skript Embryologie, S. 163"
+  },
+  {
+   "id": "lbh-w7-trennung",
+   "type": "single",
+   "question": "Wann werden Perikard- und Pleurahöhle vollständig getrennt?",
+   "options": [
+    {
+     "text": "In der 7. Woche",
+     "correct": true
+    },
+    {
+     "text": "In der 3. Woche"
+    },
+    {
+     "text": "In der 10. Woche"
+    },
+    {
+     "text": "In der 20. Woche"
+    }
+   ],
+   "source": "Skript Embryologie, S. 164"
+  },
+  {
+   "id": "lbh-bronchial",
+   "type": "single",
+   "question": "Aus welchem Keimblatt stammen die Bronchialknospen?",
+   "options": [
+    {
+     "text": "Endoderm",
+     "correct": true
+    },
+    {
+     "text": "Mesoderm"
+    },
+    {
+     "text": "Ektoderm"
+    },
+    {
+     "text": "Neuralleiste"
+    }
+   ],
+   "source": "Skript Embryologie, S. 164"
+  },
+  {
+   "id": "lbh-dpperi",
+   "type": "single",
+   "question": "Bis wann bleibt der Ductus pleuroperitonealis offen?",
+   "options": [
+    {
+     "text": "Bis zum Ende des 2. Monats",
+     "correct": true
+    },
+    {
+     "text": "Bis zum Ende der 3. Woche"
+    },
+    {
+     "text": "Bis zum Ende des 5. Monats"
+    },
+    {
+     "text": "Bis zur Geburt"
+    }
+   ],
+   "explanation": "**Genau:** Bis zum Ende des 2. Entwicklungsmonats.\n\nBleibt er (meist links) offen, entsteht eine **angeborene Zwerchfellhernie**: Darm liegt im Brustraum und hemmt das Lungenwachstum.",
+   "source": "Skript Embryologie, S. 165, 168"
+  },
+  {
+   "id": "lbh-zoelom-bild-1",
+   "type": "image",
+   "question": "Zölom in der Keimscheibe: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.0,
+     "y": 11.2,
+     "answer": "Neuralfalten"
+    },
+    {
+     "n": 2,
+     "x": 80.6,
+     "y": 26.0,
+     "answer": "Somatopleura"
+    },
+    {
+     "n": 3,
+     "x": 50.1,
+     "y": 39.5,
+     "answer": "Intraembryonales Zölom"
+    },
+    {
+     "n": 4,
+     "x": 20.0,
+     "y": 60.4,
+     "answer": "Anlage der Peritonealhöhle"
+    },
+    {
+     "n": 5,
+     "x": 60.4,
+     "y": 76.8,
+     "answer": "Somit"
+    }
+   ],
+   "distractors": [
+    "Anlage der Perikardhöhle",
+    "Neuralrohr",
+    "Schnittrand des Amnions"
+   ],
+   "image": "images/lbh-zoelom.jpg",
+   "source": "Skript Embryologie, S. 154"
+  },
+  {
+   "id": "lbh-zoelom-bild-2",
+   "type": "image",
+   "question": "Zölom in der Keimscheibe: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 18.8,
+     "y": 23.3,
+     "answer": "Anlage der Perikardhöhle"
+    },
+    {
+     "n": 2,
+     "x": 43.3,
+     "y": 26.3,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 3,
+     "x": 17.5,
+     "y": 41.0,
+     "answer": "Anlage der Pleurahöhle"
+    },
+    {
+     "n": 4,
+     "x": 86.4,
+     "y": 73.1,
+     "answer": "Dottersackwand"
+    },
+    {
+     "n": 5,
+     "x": 72.1,
+     "y": 88.7,
+     "answer": "Chorda dorsalis"
+    }
+   ],
+   "distractors": [
+    "Neuralrohr",
+    "Somatopleura",
+    "Amnionhöhle"
+   ],
+   "image": "images/lbh-zoelom.jpg",
+   "source": "Skript Embryologie, S. 154"
+  },
+  {
+   "id": "lbh-zoelom-bild-3",
+   "type": "image",
+   "question": "Zölom in der Keimscheibe: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.5,
+     "y": 25.8,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 2,
+     "x": 91.9,
+     "y": 38.1,
+     "answer": "Amnionhöhle"
+    },
+    {
+     "n": 3,
+     "x": 45.4,
+     "y": 51.2,
+     "answer": "Extraembryonales Zölom"
+    },
+    {
+     "n": 4,
+     "x": 9.2,
+     "y": 76.7,
+     "answer": "Dottersack"
+    },
+    {
+     "n": 5,
+     "x": 84.3,
+     "y": 88.7,
+     "answer": "Splanchnopleura"
+    }
+   ],
+   "distractors": [
+    "Somatopleura",
+    "Schnittrand des Amnions",
+    "Intraembryonales Zölom"
+   ],
+   "image": "images/lbh-zoelom.jpg",
+   "source": "Skript Embryologie, S. 154"
+  },
+  {
+   "id": "lbh-falt-1-bild-1",
+   "type": "image",
+   "question": "Zölom vor der Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.2,
+     "y": 13.3,
+     "answer": "Herzwulst"
+    },
+    {
+     "n": 2,
+     "x": 54.3,
+     "y": 20.2,
+     "answer": "Mitteldarm"
+    },
+    {
+     "n": 3,
+     "x": 91.0,
+     "y": 24.9,
+     "answer": "Amnion"
+    },
+    {
+     "n": 4,
+     "x": 35.1,
+     "y": 45.8,
+     "answer": "Herz"
+    },
+    {
+     "n": 5,
+     "x": 45.4,
+     "y": 64.9,
+     "answer": "Perikardhöhle"
+    },
+    {
+     "n": 6,
+     "x": 66.4,
+     "y": 86.8,
+     "answer": "Extraembryonales Zölom"
+    }
+   ],
+   "distractors": [
+    "Aorta",
+    "Intraembryonales Zölom",
+    "Haftstiel"
+   ],
+   "image": "images/lbh-falt-1.jpg",
+   "source": "Skript Embryologie, S. 155"
+  },
+  {
+   "id": "lbh-falt-1-bild-2",
+   "type": "image",
+   "question": "Zölom vor der Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.7,
+     "y": 19.8,
+     "answer": "Amnion"
+    },
+    {
+     "n": 2,
+     "x": 74.0,
+     "y": 50.9,
+     "answer": "Intraembryonales Zölom"
+    },
+    {
+     "n": 3,
+     "x": 49.3,
+     "y": 73.1,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Mitteldarm",
+    "Aorta",
+    "Herz"
+   ],
+   "image": "images/lbh-falt-1.jpg",
+   "source": "Skript Embryologie, S. 155"
+  },
+  {
+   "id": "lbh-falt-1-bild-3",
+   "type": "image",
+   "question": "Zölom vor der Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 7.5,
+     "y": 20.0,
+     "answer": "Amnion"
+    },
+    {
+     "n": 2,
+     "x": 75.0,
+     "y": 32.1,
+     "answer": "Aorta"
+    },
+    {
+     "n": 3,
+     "x": 60.2,
+     "y": 62.9,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 4,
+     "x": 89.9,
+     "y": 78.8,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Herz",
+    "Intraembryonales Zölom",
+    "Perikardhöhle"
+   ],
+   "image": "images/lbh-falt-1.jpg",
+   "source": "Skript Embryologie, S. 155"
+  },
+  {
+   "id": "lbh-falt-2-bild-1",
+   "type": "image",
+   "question": "Abfaltung und Zölom: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 79.3,
+     "y": 15.8,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 2,
+     "x": 88.5,
+     "y": 20.4,
+     "answer": "Peritonealhöhle"
+    },
+    {
+     "n": 3,
+     "x": 75.4,
+     "y": 66.9,
+     "answer": "Viszerales Peritoneum"
+    },
+    {
+     "n": 4,
+     "x": 79.8,
+     "y": 86.7,
+     "answer": "Septum transversum"
+    }
+   ],
+   "distractors": [
+    "Mitteldarm",
+    "Dottersackgang (Ductus omphaloentericus)",
+    "Hinterdarm"
+   ],
+   "image": "images/lbh-falt-2.jpg",
+   "source": "Skript Embryologie, S. 155"
+  },
+  {
+   "id": "lbh-falt-2-bild-2",
+   "type": "image",
+   "question": "Abfaltung und Zölom: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 46.4,
+     "y": 16.5,
+     "answer": "Mitteldarm"
+    },
+    {
+     "n": 2,
+     "x": 59.0,
+     "y": 26.1,
+     "answer": "Hinterdarm"
+    },
+    {
+     "n": 3,
+     "x": 75.2,
+     "y": 32.9,
+     "answer": "Dorsales Mesenterium"
+    },
+    {
+     "n": 4,
+     "x": 36.1,
+     "y": 42.4,
+     "answer": "Septum transversum"
+    },
+    {
+     "n": 5,
+     "x": 42.9,
+     "y": 67.9,
+     "answer": "Nabelschnur"
+    }
+   ],
+   "distractors": [
+    "Dottersackgang (Ductus omphaloentericus)",
+    "Peritonealhöhle",
+    "Vorderdarm"
+   ],
+   "image": "images/lbh-falt-2.jpg",
+   "source": "Skript Embryologie, S. 155"
+  },
+  {
+   "id": "lbh-falt-2-bild-3",
+   "type": "image",
+   "question": "Abfaltung und Zölom: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.5,
+     "y": 17.1,
+     "answer": "Dottersackgang (Ductus omphaloentericus)"
+    },
+    {
+     "n": 2,
+     "x": 36.2,
+     "y": 29.0,
+     "answer": "Vorderdarm"
+    },
+    {
+     "n": 3,
+     "x": 74.0,
+     "y": 52.3,
+     "answer": "Parietales Peritoneum"
+    },
+    {
+     "n": 4,
+     "x": 90.6,
+     "y": 75.4,
+     "answer": "Vordere Körperwand"
+    }
+   ],
+   "distractors": [
+    "Peritonealhöhle",
+    "Hinterdarm",
+    "Dorsales Mesenterium"
+   ],
+   "image": "images/lbh-falt-2.jpg",
+   "source": "Skript Embryologie, S. 155"
+  },
+  {
+   "id": "lbh-pp-1-bild-1",
+   "type": "image",
+   "question": "Pleuroperikardhöhle, Aufsicht: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 88.4,
+     "y": 21.2,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 2,
+     "x": 54.8,
+     "y": 26.9,
+     "answer": "Ductus pericardioperitonealis"
+    },
+    {
+     "n": 3,
+     "x": 55.2,
+     "y": 59.8,
+     "answer": "Septum transversum (Anlage des Centrum tendineum)"
+    },
+    {
+     "n": 4,
+     "x": 19.4,
+     "y": 80.5,
+     "answer": "Perikardhöhle"
+    },
+    {
+     "n": 5,
+     "x": 36.7,
+     "y": 84.3,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Schnittkante des Amnions",
+    "Herz",
+    "Peritonealhöhle"
+   ],
+   "image": "images/lbh-pp-1.jpg",
+   "source": "Skript Embryologie, S. 156"
+  },
+  {
+   "id": "lbh-pp-1-bild-2",
+   "type": "image",
+   "question": "Pleuroperikardhöhle, Aufsicht: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.2,
+     "y": 21.8,
+     "answer": "Schnittkante des Amnions"
+    },
+    {
+     "n": 2,
+     "x": 11.5,
+     "y": 27.3,
+     "answer": "Herz"
+    },
+    {
+     "n": 3,
+     "x": 48.5,
+     "y": 39.4,
+     "answer": "Peritonealhöhle"
+    },
+    {
+     "n": 4,
+     "x": 90.8,
+     "y": 44.1,
+     "answer": "Vorderdarm"
+    },
+    {
+     "n": 5,
+     "x": 40.4,
+     "y": 73.3,
+     "answer": "Allantois"
+    }
+   ],
+   "distractors": [
+    "Ductus pericardioperitonealis",
+    "Septum transversum (Anlage des Centrum tendineum)",
+    "Perikardhöhle"
+   ],
+   "image": "images/lbh-pp-1.jpg",
+   "source": "Skript Embryologie, S. 156"
+  },
+  {
+   "id": "lbh-pp-2-bild-1",
+   "type": "image",
+   "question": "Pleuroperikardhöhle, nach Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 17.7,
+     "y": 13.8,
+     "answer": "V. cardinalis communis"
+    },
+    {
+     "n": 2,
+     "x": 65.0,
+     "y": 13.8,
+     "answer": "Ductus pericardioperitonealis"
+    },
+    {
+     "n": 3,
+     "x": 61.7,
+     "y": 42.3,
+     "answer": "Herz"
+    },
+    {
+     "n": 4,
+     "x": 15.8,
+     "y": 74.6,
+     "answer": "Perikardhöhle"
+    },
+    {
+     "n": 5,
+     "x": 26.0,
+     "y": 82.1,
+     "answer": "Septum transversum"
+    }
+   ],
+   "distractors": [
+    "Neuralrohr",
+    "Peritonealhöhle",
+    "Vorderdarm"
+   ],
+   "image": "images/lbh-pp-2.jpg",
+   "source": "Skript Embryologie, S. 156"
+  },
+  {
+   "id": "lbh-pp-2-bild-2",
+   "type": "image",
+   "question": "Pleuroperikardhöhle, nach Abfaltung: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.3,
+     "y": 13.8,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 2,
+     "x": 89.8,
+     "y": 14.0,
+     "answer": "Peritonealhöhle"
+    },
+    {
+     "n": 3,
+     "x": 65.7,
+     "y": 30.0,
+     "answer": "Vorderdarm"
+    },
+    {
+     "n": 4,
+     "x": 61.7,
+     "y": 62.6,
+     "answer": "Perikardhöhle"
+    },
+    {
+     "n": 5,
+     "x": 75.5,
+     "y": 72.6,
+     "answer": "Septum transversum"
+    },
+    {
+     "n": 6,
+     "x": 91.4,
+     "y": 79.7,
+     "answer": "Verbindung von intra- und extraembryonalem Zölom"
+    }
+   ],
+   "distractors": [
+    "Ductus pericardioperitonealis",
+    "Herz",
+    "V. cardinalis communis"
+   ],
+   "image": "images/lbh-pp-2.jpg",
+   "source": "Skript Embryologie, S. 156"
+  },
+  {
+   "id": "lbh-laengs-bild-1",
+   "type": "image",
+   "question": "Längsschnitt durch den Embryo: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 74.8,
+     "y": 38.0,
+     "answer": "Anlage des Zwerchfells"
+    },
+    {
+     "n": 2,
+     "x": 36.3,
+     "y": 48.6,
+     "answer": "Herz"
+    },
+    {
+     "n": 3,
+     "x": 74.8,
+     "y": 61.0,
+     "answer": "Dorsales Mesenterium"
+    },
+    {
+     "n": 4,
+     "x": 15.4,
+     "y": 79.7,
+     "answer": "Allantois"
+    }
+   ],
+   "distractors": [
+    "Vorderhirn",
+    "Leber",
+    "A. mesenterica superior (Mitteldarmarterie)"
+   ],
+   "image": "images/lbh-laengs.jpg",
+   "source": "Skript Embryologie, S. 158"
+  },
+  {
+   "id": "lbh-laengs-bild-2",
+   "type": "image",
+   "question": "Längsschnitt durch den Embryo: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 20.1,
+     "y": 44.7,
+     "answer": "Vorderhirn"
+    },
+    {
+     "n": 2,
+     "x": 38.5,
+     "y": 58.9,
+     "answer": "Leber"
+    },
+    {
+     "n": 3,
+     "x": 69.3,
+     "y": 74.1,
+     "answer": "A. mesenterica superior (Mitteldarmarterie)"
+    },
+    {
+     "n": 4,
+     "x": 33.4,
+     "y": 93.0,
+     "answer": "Metanephros (Niere)"
+    }
+   ],
+   "distractors": [
+    "Herz",
+    "Dorsales Mesenterium",
+    "Allantois"
+   ],
+   "image": "images/lbh-laengs.jpg",
+   "source": "Skript Embryologie, S. 158"
+  },
+  {
+   "id": "lbh-b-bild-1",
+   "type": "image",
+   "question": "Querschnitt durch die Leibeshöhle: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.9,
+     "y": 18.7,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 2,
+     "x": 35.4,
+     "y": 40.3,
+     "answer": "Ductus pericardioperitonealis"
+    },
+    {
+     "n": 3,
+     "x": 30.6,
+     "y": 60.3,
+     "answer": "Tracheateil des Ösophagotrachealschlauchs"
+    },
+    {
+     "n": 4,
+     "x": 64.4,
+     "y": 83.2,
+     "answer": "Herz und Perikardhöhle"
+    }
+   ],
+   "distractors": [
+    "Chorda dorsalis und Aorta dorsalis",
+    "Ösophagusteil des Ösophagotrachealschlauchs",
+    "Dorsales Mesokard"
+   ],
+   "image": "images/lbh-b.jpg",
+   "source": "Skript Embryologie, S. 157"
+  },
+  {
+   "id": "lbh-b-bild-2",
+   "type": "image",
+   "question": "Querschnitt durch die Leibeshöhle: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 39.2,
+     "y": 27.3,
+     "answer": "Chorda dorsalis und Aorta dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 76.1,
+     "y": 50.8,
+     "answer": "Ösophagusteil des Ösophagotrachealschlauchs"
+    },
+    {
+     "n": 3,
+     "x": 74.3,
+     "y": 71.6,
+     "answer": "Dorsales Mesokard"
+    }
+   ],
+   "distractors": [
+    "Ductus pericardioperitonealis",
+    "Tracheateil des Ösophagotrachealschlauchs",
+    "Herz und Perikardhöhle"
+   ],
+   "image": "images/lbh-b.jpg",
+   "source": "Skript Embryologie, S. 157"
+  },
+  {
+   "id": "lbh-cd-bild-1",
+   "type": "image",
+   "question": "Leibeshöhle und Mesenterien: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 52.6,
+     "y": 7.1,
+     "answer": "Vorderdarmarterie (Truncus coeliacus)"
+    },
+    {
+     "n": 2,
+     "x": 59.0,
+     "y": 24.7,
+     "answer": "Ventrales Mesenterium"
+    },
+    {
+     "n": 3,
+     "x": 46.4,
+     "y": 45.2,
+     "answer": "Vordere Bauchwand"
+    },
+    {
+     "n": 4,
+     "x": 51.6,
+     "y": 71.3,
+     "answer": "Peritonealhöhle"
+    },
+    {
+     "n": 5,
+     "x": 52.8,
+     "y": 79.8,
+     "answer": "Dorsales Mesenterium"
+    },
+    {
+     "n": 6,
+     "x": 51.1,
+     "y": 96.4,
+     "answer": "Dottersack"
+    }
+   ],
+   "distractors": [
+    "Magen",
+    "Mitteldarm"
+   ],
+   "image": "images/lbh-cd.jpg",
+   "source": "Skript Embryologie, S. 157–158"
+  },
+  {
+   "id": "lbh-cd-bild-2",
+   "type": "image",
+   "question": "Leibeshöhle und Mesenterien: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 59.0,
+     "y": 15.4,
+     "answer": "Magen"
+    },
+    {
+     "n": 2,
+     "x": 56.5,
+     "y": 33.1,
+     "answer": "Peritonealhöhle"
+    },
+    {
+     "n": 3,
+     "x": 50.9,
+     "y": 85.9,
+     "answer": "Mitteldarm"
+    }
+   ],
+   "distractors": [
+    "Ventrales Mesenterium",
+    "Vordere Bauchwand",
+    "Dorsales Mesenterium"
+   ],
+   "image": "images/lbh-cd.jpg",
+   "source": "Skript Embryologie, S. 157–158"
+  },
+  {
+   "id": "lbh-e-bild-1",
+   "type": "image",
+   "question": "Peritonealhöhle und Darm: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 68.6,
+     "y": 16.6,
+     "answer": "Neuralrohr"
+    },
+    {
+     "n": 2,
+     "x": 34.9,
+     "y": 45.2,
+     "answer": "Peritonealhöhle"
+    },
+    {
+     "n": 3,
+     "x": 35.4,
+     "y": 74.1,
+     "answer": "Hinterdarm"
+    },
+    {
+     "n": 4,
+     "x": 72.4,
+     "y": 82.4,
+     "answer": "Parietales Peritoneum"
+    }
+   ],
+   "distractors": [
+    "Aorta dorsalis",
+    "Viszerales Peritoneum",
+    "Dorsales Mesenterium"
+   ],
+   "image": "images/lbh-e.jpg",
+   "source": "Skript Embryologie, S. 159"
+  },
+  {
+   "id": "lbh-e-bild-2",
+   "type": "image",
+   "question": "Peritonealhöhle und Darm: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 71.7,
+     "y": 35.9,
+     "answer": "Aorta dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 73.6,
+     "y": 59.0,
+     "answer": "Viszerales Peritoneum"
+    },
+    {
+     "n": 3,
+     "x": 35.1,
+     "y": 59.6,
+     "answer": "Dorsales Mesenterium"
+    }
+   ],
+   "distractors": [
+    "Peritonealhöhle",
+    "Hinterdarm",
+    "Parietales Peritoneum"
+   ],
+   "image": "images/lbh-e.jpg",
+   "source": "Skript Embryologie, S. 159"
+  },
+  {
+   "id": "lbh-septum-bild-1",
+   "type": "image",
+   "question": "Septum transversum und Mesenterien: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 45.0,
+     "y": 8.3,
+     "answer": "Rückenmark"
+    },
+    {
+     "n": 2,
+     "x": 31.4,
+     "y": 18.4,
+     "answer": "Spinalganglion"
+    },
+    {
+     "n": 3,
+     "x": 22.0,
+     "y": 28.7,
+     "answer": "Aorta"
+    },
+    {
+     "n": 4,
+     "x": 15.9,
+     "y": 39.2,
+     "answer": "Lunge"
+    },
+    {
+     "n": 5,
+     "x": 69.4,
+     "y": 58.9,
+     "answer": "Leber"
+    },
+    {
+     "n": 6,
+     "x": 62.7,
+     "y": 84.2,
+     "answer": "Herz"
+    }
+   ],
+   "distractors": [
+    "Mesoösophagus",
+    "Pleurahöhle",
+    "Plica pleuroperitonealis"
+   ],
+   "image": "images/lbh-septum.jpg",
+   "source": "Skript Embryologie, S. 158–161"
+  },
+  {
+   "id": "lbh-septum-bild-2",
+   "type": "image",
+   "question": "Septum transversum und Mesenterien: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 57.2,
+     "y": 16.6,
+     "answer": "Mesoösophagus"
+    },
+    {
+     "n": 2,
+     "x": 63.5,
+     "y": 23.4,
+     "answer": "Pleurahöhle"
+    },
+    {
+     "n": 3,
+     "x": 69.0,
+     "y": 32.6,
+     "answer": "Plica pleuroperitonealis"
+    },
+    {
+     "n": 4,
+     "x": 71.3,
+     "y": 46.8,
+     "answer": "Ductus pleuroperitonealis"
+    },
+    {
+     "n": 5,
+     "x": 65.0,
+     "y": 69.6,
+     "answer": "Septum transversum"
+    },
+    {
+     "n": 6,
+     "x": 57.6,
+     "y": 93.5,
+     "answer": "Perikardhöhle"
+    }
+   ],
+   "distractors": [
+    "Spinalganglion",
+    "Aorta",
+    "Lunge"
+   ],
+   "image": "images/lbh-septum.jpg",
+   "source": "Skript Embryologie, S. 158–161"
+  },
+  {
+   "id": "lbh-pleura-1-bild-1",
+   "type": "image",
+   "question": "Abtrennung der Pleurahöhlen, früh: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.2,
+     "y": 13.1,
+     "answer": "Chorda dorsalis"
+    },
+    {
+     "n": 2,
+     "x": 12.7,
+     "y": 30.8,
+     "answer": "Bronchialknospe"
+    },
+    {
+     "n": 3,
+     "x": 84.6,
+     "y": 54.4,
+     "answer": "Seitliche Brustwand"
+    },
+    {
+     "n": 4,
+     "x": 47.1,
+     "y": 86.9,
+     "answer": "Perikardhöhle"
+    }
+   ],
+   "distractors": [
+    "Aorta",
+    "Ductus pericardioperitonealis",
+    "Lunge"
+   ],
+   "image": "images/lbh-pleura-1.jpg",
+   "source": "Skript Embryologie, S. 162–163"
+  },
+  {
+   "id": "lbh-pleura-1-bild-2",
+   "type": "image",
+   "question": "Abtrennung der Pleurahöhlen, früh: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.9,
+     "y": 24.7,
+     "answer": "Aorta"
+    },
+    {
+     "n": 2,
+     "x": 9.8,
+     "y": 62.2,
+     "answer": "N. phrenicus"
+    },
+    {
+     "n": 3,
+     "x": 82.4,
+     "y": 70.1,
+     "answer": "Pleuroperikardialmembran"
+    },
+    {
+     "n": 4,
+     "x": 49.2,
+     "y": 75.5,
+     "answer": "Plica pleuropericardiaca"
+    }
+   ],
+   "distractors": [
+    "Ductus pericardioperitonealis",
+    "Bronchialknospe",
+    "Lunge"
+   ],
+   "image": "images/lbh-pleura-1.jpg",
+   "source": "Skript Embryologie, S. 162–163"
+  },
+  {
+   "id": "lbh-pleura-1-bild-3",
+   "type": "image",
+   "question": "Abtrennung der Pleurahöhlen, früh: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 28.7,
+     "y": 29.0,
+     "answer": "Ductus pericardioperitonealis"
+    },
+    {
+     "n": 2,
+     "x": 83.0,
+     "y": 41.0,
+     "answer": "Lunge"
+    },
+    {
+     "n": 3,
+     "x": 57.7,
+     "y": 41.2,
+     "answer": "Pleurahöhle"
+    },
+    {
+     "n": 4,
+     "x": 34.1,
+     "y": 63.1,
+     "answer": "Linke V. cardinalis communis"
+    },
+    {
+     "n": 5,
+     "x": 7.9,
+     "y": 80.0,
+     "answer": "Herz"
+    }
+   ],
+   "distractors": [
+    "Bronchialknospe",
+    "Seitliche Brustwand",
+    "N. phrenicus"
+   ],
+   "image": "images/lbh-pleura-1.jpg",
+   "source": "Skript Embryologie, S. 162–163"
+  },
+  {
+   "id": "lbh-pleura-2-bild-1",
+   "type": "image",
+   "question": "Abtrennung der Pleurahöhlen, später: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.7,
+     "y": 15.9,
+     "answer": "Aorta"
+    },
+    {
+     "n": 2,
+     "x": 35.2,
+     "y": 28.4,
+     "answer": "Mesoösophagus"
+    },
+    {
+     "n": 3,
+     "x": 88.7,
+     "y": 44.9,
+     "answer": "Brustwand"
+    },
+    {
+     "n": 4,
+     "x": 46.8,
+     "y": 69.7,
+     "answer": "Herzbeutel"
+    },
+    {
+     "n": 5,
+     "x": 22.6,
+     "y": 86.5,
+     "answer": "Perikardhöhle"
+    }
+   ],
+   "distractors": [
+    "Pleurahöhle",
+    "Ösophagus im embryonalen Mediastinum",
+    "V. cava inferior"
+   ],
+   "image": "images/lbh-pleura-2.jpg",
+   "source": "Skript Embryologie, S. 164"
+  },
+  {
+   "id": "lbh-pleura-2-bild-2",
+   "type": "image",
+   "question": "Abtrennung der Pleurahöhlen, später: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 11.9,
+     "y": 16.4,
+     "answer": "Aorta"
+    },
+    {
+     "n": 2,
+     "x": 9.2,
+     "y": 37.6,
+     "answer": "Pleurahöhle"
+    },
+    {
+     "n": 3,
+     "x": 45.2,
+     "y": 45.4,
+     "answer": "Ösophagus im embryonalen Mediastinum"
+    },
+    {
+     "n": 4,
+     "x": 84.5,
+     "y": 57.6,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 5,
+     "x": 10.0,
+     "y": 68.6,
+     "answer": "N. phrenicus"
+    },
+    {
+     "n": 6,
+     "x": 82.4,
+     "y": 85.8,
+     "answer": "Perikardhöhle"
+    }
+   ],
+   "distractors": [
+    "Brustwand",
+    "Herzbeutel",
+    "Mesoösophagus"
+   ],
+   "image": "images/lbh-pleura-2.jpg",
+   "source": "Skript Embryologie, S. 164"
+  },
+  {
+   "id": "zwe-ursprung",
+   "type": "matching",
+   "question": "Ordne den vier Bausteinen des Zwerchfells ihren Anteil zu.",
+   "pairs": [
+    {
+     "left": "Septum transversum",
+     "right": "Centrum tendineum"
+    },
+    {
+     "left": "Pleuroperitonealmembran",
+     "right": "Scheidewand zwischen Pleura- und Peritonealhöhle"
+    },
+    {
+     "left": "Dorsales Mesenterium des Ösophagus",
+     "right": "Muskulatur der Zwerchfellschenkel"
+    },
+    {
+     "left": "Körperwand",
+     "right": "Randanteile durch Vergrößerung der Pleurahöhlen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-crura",
+   "type": "single",
+   "question": "Woraus entstehen die Zwerchfellschenkel?",
+   "options": [
+    {
+     "text": "Dorsales Mesenterium",
+     "correct": true
+    },
+    {
+     "text": "Septum transversum"
+    },
+    {
+     "text": "Ventrales Mesenterium"
+    },
+    {
+     "text": "Pleuroperikardmembran"
+    }
+   ],
+   "source": "Skript Embryologie, S. 166",
+   "explanation": "**Genau:** Dorsales Mesenterium des Ösophagus."
+  },
+  {
+   "id": "zwe-phrenicus",
+   "type": "single",
+   "question": "Warum wird das Zwerchfell von Halssegmenten (N. phrenicus) innerviert?",
+   "options": [
+    {
+     "text": "Seine Anlage liegt ursprünglich im Halsbereich",
+     "correct": true
+    },
+    {
+     "text": "Der Nerv wächst erst nach der Geburt in das Zwerchfell ein"
+    },
+    {
+     "text": "Der Plexus brachialis bildet sich zurück"
+    },
+    {
+     "text": "Die Halswirbel wandern nach kaudal"
+    }
+   ],
+   "explanation": "**Genau:** Seine Anlage liegt ursprünglich im Halsbereich und verlagert sich nach kaudal.\n\nDurch das schnelle Wachstum des Rückens verschiebt sich das Zwerchfell nach kaudal. Der Nerv (**C3–C5**) wächst mit und wird lang.",
+   "source": "Skript Embryologie, S. 167"
+  },
+  {
+   "id": "zwe-qualitaet",
+   "type": "single",
+   "question": "Wie versorgt der N. phrenicus das Zwerchfell?",
+   "options": [
+    {
+     "text": "Motorisch und sensibel",
+     "correct": true
+    },
+    {
+     "text": "Motorisch und vegetativ"
+    },
+    {
+     "text": "Nur sensibel"
+    },
+    {
+     "text": "Nur motorisch"
+    }
+   ],
+   "source": "Skript Embryologie, S. 167"
+  },
+  {
+   "id": "zwe-myoblasten",
+   "type": "multiple",
+   "question": "Woher stammen die Myoblasten des Zwerchfells?",
+   "options": [
+    {
+     "text": "Aus zervikalen Somiten",
+     "correct": true
+    },
+    {
+     "text": "Aus dem Mesenchym des Septum transversum",
+     "correct": true
+    },
+    {
+     "text": "Aus thorakalen Segmenten",
+     "correct": true
+    },
+    {
+     "text": "Aus der Neuralleiste des Halses"
+    },
+    {
+     "text": "Aus dem Endoderm des Vorderdarms"
+    }
+   ],
+   "source": "Skript Embryologie, S. 167"
+  },
+  {
+   "id": "zwe-recessus-f",
+   "type": "single",
+   "question": "Welchen Raum bilden Zwerchfellkuppel, Brustwand und Lunge gemeinsam?",
+   "options": [
+    {
+     "text": "Recessus costodiaphragmaticus",
+     "correct": true
+    },
+    {
+     "text": "Bursa omentalis"
+    },
+    {
+     "text": "Ductus pleuropericardiacus"
+    },
+    {
+     "text": "Nabelzölom"
+    }
+   ],
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-entw-bild-1",
+   "type": "image",
+   "question": "Entwicklung des Zwerchfells: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 58.8,
+     "y": 14.8,
+     "answer": "Mesenterium des Ösophagus"
+    },
+    {
+     "n": 2,
+     "x": 38.2,
+     "y": 19.5,
+     "answer": "Ösophagus"
+    },
+    {
+     "n": 3,
+     "x": 20.3,
+     "y": 68.4,
+     "answer": "Ductus pericardioperitonealis"
+    },
+    {
+     "n": 4,
+     "x": 37.1,
+     "y": 74.6,
+     "answer": "Plica pleuroperitonealis"
+    },
+    {
+     "n": 5,
+     "x": 84.8,
+     "y": 86.1,
+     "answer": "Muskulatur aus der lateralen Körperwand"
+    }
+   ],
+   "distractors": [
+    "Centrum tendineum",
+    "V. cava inferior",
+    "Pleuroperitonealmembran"
+   ],
+   "image": "images/zwe-entw.jpg",
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-entw-bild-2",
+   "type": "image",
+   "question": "Entwicklung des Zwerchfells: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 83.9,
+     "y": 14.8,
+     "answer": "Centrum tendineum"
+    },
+    {
+     "n": 2,
+     "x": 16.0,
+     "y": 50.0,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 3,
+     "x": 68.9,
+     "y": 69.0,
+     "answer": "Pleuroperitonealmembran"
+    },
+    {
+     "n": 4,
+     "x": 34.2,
+     "y": 85.2,
+     "answer": "Aorta"
+    }
+   ],
+   "distractors": [
+    "Ösophagus",
+    "Ductus pericardioperitonealis",
+    "Plica pleuroperitonealis"
+   ],
+   "image": "images/zwe-entw.jpg",
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-anteile-bild-1",
+   "type": "image",
+   "question": "Herkunft der Zwerchfellanteile: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 79.3,
+     "y": 46.8,
+     "answer": "Centrum tendineum"
+    },
+    {
+     "n": 2,
+     "x": 9.6,
+     "y": 61.5,
+     "answer": "Mesenterium des Ösophagus"
+    },
+    {
+     "n": 3,
+     "x": 79.0,
+     "y": 67.9,
+     "answer": "Ösophagus"
+    },
+    {
+     "n": 4,
+     "x": 9.6,
+     "y": 89.8,
+     "answer": "Muskulatur aus der lateralen Körperwand"
+    },
+    {
+     "n": 5,
+     "x": 79.2,
+     "y": 89.8,
+     "answer": "Zwerchfellschenkel"
+    }
+   ],
+   "distractors": [
+    "Septum transversum",
+    "V. cava inferior",
+    "Pleuroperitonealfalten und -membranen"
+   ],
+   "image": "images/zwe-anteile.jpg",
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-anteile-bild-2",
+   "type": "image",
+   "question": "Herkunft der Zwerchfellanteile: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 9.6,
+     "y": 47.2,
+     "answer": "Septum transversum"
+    },
+    {
+     "n": 2,
+     "x": 79.0,
+     "y": 57.5,
+     "answer": "V. cava inferior"
+    },
+    {
+     "n": 3,
+     "x": 9.5,
+     "y": 75.6,
+     "answer": "Pleuroperitonealfalten und -membranen"
+    },
+    {
+     "n": 4,
+     "x": 79.0,
+     "y": 78.8,
+     "answer": "Aorta"
+    }
+   ],
+   "distractors": [
+    "Mesenterium des Ösophagus",
+    "Ösophagus",
+    "Muskulatur aus der lateralen Körperwand"
+   ],
+   "image": "images/zwe-anteile.jpg",
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-recessus-bild-1",
+   "type": "image",
+   "question": "Pleurahöhle und Zwerchfell: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.7,
+     "y": 9.6,
+     "answer": "Perikardhöhle"
+    },
+    {
+     "n": 2,
+     "x": 8.9,
+     "y": 10.5,
+     "answer": "Lunge"
+    },
+    {
+     "n": 3,
+     "x": 14.5,
+     "y": 72.9,
+     "answer": "Körperwand"
+    },
+    {
+     "n": 4,
+     "x": 68.2,
+     "y": 87.4,
+     "answer": "Recessus costodiaphragmaticus der Pleura"
+    }
+   ],
+   "distractors": [
+    "Pleurahöhle",
+    "Ösophagus",
+    "Zwerchfell"
+   ],
+   "image": "images/zwe-recessus.jpg",
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-recessus-bild-2",
+   "type": "image",
+   "question": "Pleurahöhle und Zwerchfell: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 34.4,
+     "y": 10.1,
+     "answer": "Pleurahöhle"
+    },
+    {
+     "n": 2,
+     "x": 64.7,
+     "y": 10.7,
+     "answer": "Ösophagus"
+    },
+    {
+     "n": 3,
+     "x": 33.2,
+     "y": 84.5,
+     "answer": "Zwerchfell"
+    }
+   ],
+   "distractors": [
+    "Lunge",
+    "Körperwand",
+    "Recessus costodiaphragmaticus der Pleura"
+   ],
+   "image": "images/zwe-recessus.jpg",
+   "source": "Skript Embryologie, S. 166"
+  },
+  {
+   "id": "zwe-deszensus-bild-1",
+   "type": "image",
+   "question": "Verlagerung des Zwerchfells: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 22.6,
+     "y": 36.4,
+     "answer": "1. Somit"
+    },
+    {
+     "n": 2,
+     "x": 71.1,
+     "y": 59.2,
+     "answer": "Leber"
+    },
+    {
+     "n": 3,
+     "x": 23.0,
+     "y": 60.5,
+     "answer": "Zervikale Somiten 3–5"
+    },
+    {
+     "n": 4,
+     "x": 64.8,
+     "y": 77.4,
+     "answer": "Zwerchfell"
+    }
+   ],
+   "distractors": [
+    "Herz",
+    "Septum transversum"
+   ],
+   "image": "images/zwe-deszensus.jpg",
+   "source": "Skript Embryologie, S. 167"
+  },
+  {
+   "id": "zwe-deszensus-bild-2",
+   "type": "image",
+   "question": "Verlagerung des Zwerchfells: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.4,
+     "y": 47.7,
+     "answer": "Herz"
+    },
+    {
+     "n": 2,
+     "x": 26.9,
+     "y": 85.5,
+     "answer": "Septum transversum"
+    }
+   ],
+   "distractors": [
+    "Leber",
+    "Zervikale Somiten 3–5",
+    "Zwerchfell"
+   ],
+   "image": "images/zwe-deszensus.jpg",
+   "source": "Skript Embryologie, S. 167"
+  },
+  {
+   "id": "zwe-hernie-bild-1",
+   "type": "image",
+   "question": "Angeborene Zwerchfellhernie: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 64.1,
+     "y": 14.3,
+     "answer": "Ösophagus"
+    },
+    {
+     "n": 2,
+     "x": 42.9,
+     "y": 20.8,
+     "answer": "Komprimierte Lunge"
+    },
+    {
+     "n": 3,
+     "x": 89.6,
+     "y": 32.1,
+     "answer": "Aorta"
+    },
+    {
+     "n": 4,
+     "x": 12.6,
+     "y": 61.9,
+     "answer": "Zwerchfell"
+    },
+    {
+     "n": 5,
+     "x": 42.4,
+     "y": 82.8,
+     "answer": "Magen"
+    }
+   ],
+   "distractors": [
+    "Posterolateraler Zwerchfelldefekt",
+    "Darm in der Brusthöhle",
+    "Herz"
+   ],
+   "image": "images/zwe-hernie.jpg",
+   "source": "Skript Embryologie, S. 168"
+  },
+  {
+   "id": "zwe-hernie-bild-2",
+   "type": "image",
+   "question": "Angeborene Zwerchfellhernie: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 83.3,
+     "y": 19.2,
+     "answer": "Posterolateraler Zwerchfelldefekt"
+    },
+    {
+     "n": 2,
+     "x": 43.1,
+     "y": 38.0,
+     "answer": "Darm in der Brusthöhle"
+    },
+    {
+     "n": 3,
+     "x": 8.8,
+     "y": 43.4,
+     "answer": "Herz"
+    },
+    {
+     "n": 4,
+     "x": 42.8,
+     "y": 68.7,
+     "answer": "Leber"
+    },
+    {
+     "n": 5,
+     "x": 85.2,
+     "y": 84.9,
+     "answer": "Perikard"
+    }
+   ],
+   "distractors": [
+    "Komprimierte Lunge",
+    "Aorta",
+    "Zwerchfell"
+   ],
+   "image": "images/zwe-hernie.jpg",
+   "source": "Skript Embryologie, S. 168"
+  },
+  {
+   "id": "zwe-eventration-bild-1",
+   "type": "image",
+   "question": "Vergleich von Zwerchfelldefekten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 82.9,
+     "y": 17.6,
+     "answer": "Aussackung des Zwerchfells"
+    },
+    {
+     "n": 2,
+     "x": 60.8,
+     "y": 18.5,
+     "answer": "Darm"
+    },
+    {
+     "n": 3,
+     "x": 42.1,
+     "y": 30.1,
+     "answer": "Komprimierte Lunge"
+    },
+    {
+     "n": 4,
+     "x": 12.3,
+     "y": 67.5,
+     "answer": "Leber"
+    }
+   ],
+   "distractors": [
+    "Zwerchfell"
+   ],
+   "image": "images/zwe-eventration.jpg",
+   "source": "Skript Embryologie, S. 168"
+  },
+  {
+   "id": "zwe-eventration-bild-2",
+   "type": "image",
+   "question": "Vergleich von Zwerchfelldefekten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.4,
+     "y": 18.1,
+     "answer": "Komprimierte Lunge"
+    },
+    {
+     "n": 2,
+     "x": 42.4,
+     "y": 43.9,
+     "answer": "Aussackung des Zwerchfells"
+    },
+    {
+     "n": 3,
+     "x": 42.2,
+     "y": 79.2,
+     "answer": "Zwerchfell"
+    }
+   ],
+   "distractors": [
+    "Leber",
+    "Darm"
+   ],
+   "image": "images/zwe-eventration.jpg",
+   "source": "Skript Embryologie, S. 168"
+  },
+  {
+   "id": "zwe-eventration-bild-3",
+   "type": "image",
+   "question": "Vergleich von Zwerchfelldefekten: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 42.2,
+     "y": 58.4,
+     "answer": "Darm"
+    }
+   ],
+   "distractors": [
+    "Leber",
+    "Zwerchfell",
+    "Aussackung des Zwerchfells"
+   ],
+   "image": "images/zwe-eventration.jpg",
+   "source": "Skript Embryologie, S. 168"
+  },
+  {
+   "id": "zwe-hernie-ev",
+   "type": "single",
+   "question": "Was unterscheidet die Eventration von der Zwerchfellhernie?",
+   "options": [
+    {
+     "text": "Das Zwerchfell ist geschlossen, aber schwach",
+     "correct": true
+    },
+    {
+     "text": "Das Zwerchfell fehlt auf beiden Seiten vollständig"
+    },
+    {
+     "text": "Der Darm liegt frei in der Pleurahöhle, aber ohne Folgen"
+    },
+    {
+     "text": "Bei der Eventration ist das Herz betroffen"
+    }
+   ],
+   "explanation": "**Genau:** Das Zwerchfell ist geschlossen, aber muskelschwach und wölbt sich hoch.\n\n**Hernie:** Loch im Zwerchfell, meist links hinten, Eingeweide treten in die Pleurahöhle.\n**Eventration:** Kein Loch, aber fehlende Muskulatur einer Hälfte.",
+   "source": "Skript Embryologie, S. 168"
+  }
+ ]
+}

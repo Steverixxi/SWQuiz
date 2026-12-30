@@ -1,0 +1,1424 @@
+{
+ "chapter": "VL 6 – Keimzell- und Furchungsteilungen",
+ "source": "Skript Embryologie, S. 43–57",
+ "questions": [
+  {
+   "id": "fur-syngamie",
+   "type": "single",
+   "question": "Was bezeichnet der Begriff Syngamie?",
+   "options": [
+    {
+     "text": "Verschmelzung der beiden Vorkerne",
+     "correct": true
+    },
+    {
+     "text": "Kontakt des Spermiums mit der Zona pellucida"
+    },
+    {
+     "text": "Ablösung der Corona radiata"
+    },
+    {
+     "text": "Teilung der Zygote in zwei Zellen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 44",
+   "explanation": "**Genau:** Verschmelzung des männlichen und weiblichen Vorkerns."
+  },
+  {
+   "id": "fur-vorkern-dna",
+   "type": "single",
+   "question": "Wann verdoppeln die Vorkerne ihre DNA?",
+   "options": [
+    {
+     "text": "Bevor sich ihre Kernmembranen auflösen",
+     "correct": true
+    },
+    {
+     "text": "Erst nach der Verschmelzung zur Zygote"
+    },
+    {
+     "text": "Gar nicht, die DNA reicht für die erste Teilung"
+    },
+    {
+     "text": "Erst im 2-Zell-Stadium"
+    }
+   ],
+   "explanation": "**Genau:** Getrennt voneinander, bevor sich ihre Kernmembranen auflösen.\n\nBeide Vorkerne replizieren selbstständig. Dann lösen sich die Membranen auf und die Chromosomen ordnen sich an der ersten Teilungsspindel an.",
+   "source": "Skript Embryologie, S. 44"
+  },
+  {
+   "id": "fur-zygote",
+   "type": "single",
+   "question": "Was ist die Zygote?",
+   "options": [
+    {
+     "text": "Die erste diploide Zelle",
+     "correct": true
+    },
+    {
+     "text": "Die Eizelle in Metaphase II"
+    },
+    {
+     "text": "Der Zellhaufen aus 16 Blastomeren",
+     "explain": "Das ist die Morula."
+    },
+    {
+     "text": "Die Keimblase mit Hohlraum",
+     "explain": "Das ist die Blastozyste."
+    }
+   ],
+   "explanation": "**Genau:** Die erste diploide Zelle mit dem Erbgut beider Eltern.\n\nSie ist **totipotent**: Aus ihr kann ein vollständiger Organismus entstehen.",
+   "source": "Skript Embryologie, S. 44"
+  },
+  {
+   "id": "fur-oozyte-bild-1",
+   "type": "image",
+   "question": "Eizelle kurz vor dem Eindringen des Spermiums: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.0,
+     "y": 27.8,
+     "answer": "Zona pellucida"
+    },
+    {
+     "n": 2,
+     "x": 30.3,
+     "y": 28.9,
+     "answer": "Teilungsspindel der 2. Reifeteilung"
+    },
+    {
+     "n": 3,
+     "x": 83.8,
+     "y": 74.3,
+     "answer": "1. Polkörperchen"
+    }
+   ],
+   "distractors": [
+    "2. Polkörperchen",
+    "Corona radiata",
+    "Sekundäre Oozyte"
+   ],
+   "image": "images/bef-oozyte.jpg",
+   "explanation": "Die Eizelle steht in **Metaphase II**, deshalb sieht man die Spindel der 2. Reifeteilung und erst ein Polkörperchen.",
+   "source": "Skript Embryologie, S. 44"
+  },
+  {
+   "id": "fur-oozyte-bild-2",
+   "type": "image",
+   "question": "Eizelle kurz vor dem Eindringen des Spermiums: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 86.0,
+     "y": 38.8,
+     "answer": "Corona radiata"
+    },
+    {
+     "n": 2,
+     "x": 29.8,
+     "y": 69.1,
+     "answer": "Sekundäre Oozyte"
+    }
+   ],
+   "distractors": [
+    "2. Polkörperchen",
+    "Teilungsspindel der 2. Reifeteilung",
+    "1. Polkörperchen"
+   ],
+   "image": "images/bef-oozyte.jpg",
+   "explanation": "Die Eizelle steht in **Metaphase II**, deshalb sieht man die Spindel der 2. Reifeteilung und erst ein Polkörperchen.",
+   "source": "Skript Embryologie, S. 44"
+  },
+  {
+   "id": "fur-vorkern-bild-1",
+   "type": "image",
+   "question": "Von den Vorkernen zur Zygote: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 50.6,
+     "y": 9.1,
+     "answer": "Weiblicher Vorkern"
+    },
+    {
+     "n": 2,
+     "x": 57.0,
+     "y": 38.6,
+     "answer": "Degenerierender Spermienschwanz"
+    },
+    {
+     "n": 3,
+     "x": 30.5,
+     "y": 49.2,
+     "answer": "2. Polkörperchen"
+    },
+    {
+     "n": 4,
+     "x": 34.4,
+     "y": 70.4,
+     "answer": "Chromosomen"
+    },
+    {
+     "n": 5,
+     "x": 35.8,
+     "y": 86.4,
+     "answer": "Auflösung der Vorkernmembranen"
+    }
+   ],
+   "distractors": [
+    "Männlicher Vorkern",
+    "1. und 2. Polkörperchen",
+    "Teilungsspindel der Furchungsteilung"
+   ],
+   "image": "images/bef-vorkerne.jpg",
+   "source": "Skript Embryologie, S. 44"
+  },
+  {
+   "id": "fur-vorkern-bild-2",
+   "type": "image",
+   "question": "Von den Vorkernen zur Zygote: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.5,
+     "y": 28.0,
+     "answer": "Männlicher Vorkern"
+    },
+    {
+     "n": 2,
+     "x": 83.7,
+     "y": 44.2,
+     "answer": "1. und 2. Polkörperchen"
+    },
+    {
+     "n": 3,
+     "x": 79.8,
+     "y": 61.4,
+     "answer": "Teilungsspindel der Furchungsteilung"
+    },
+    {
+     "n": 4,
+     "x": 56.5,
+     "y": 78.3,
+     "answer": "Zygote"
+    }
+   ],
+   "distractors": [
+    "Degenerierender Spermienschwanz",
+    "2. Polkörperchen",
+    "Chromosomen"
+   ],
+   "image": "images/bef-vorkerne.jpg",
+   "source": "Skript Embryologie, S. 44"
+  },
+  {
+   "id": "fur-befruchtung-reihe",
+   "type": "order",
+   "question": "Ordne die Schritte vom Spermienkontakt bis zur ersten Teilung.",
+   "items": [
+    "Spermium dringt in die Oozyte ein",
+    "Zweite Reifeteilung wird beendet, 2. Polkörperchen entsteht",
+    "Männlicher und weiblicher Vorkern bilden sich",
+    "Vorkerne verdoppeln ihre DNA",
+    "Kernmembranen der Vorkerne lösen sich auf",
+    "Erste Furchungsteilung"
+   ],
+   "source": "Skript Embryologie, S. 36, 44"
+  },
+  {
+   "id": "fur-definition",
+   "type": "single",
+   "question": "Was sind Furchungsteilungen?",
+   "options": [
+    {
+     "text": "Mitosen, bei denen die Zellen kleiner werden",
+     "correct": true
+    },
+    {
+     "text": "Meiosen, bei denen die Zellen haploid werden"
+    },
+    {
+     "text": "Mitosen, bei denen der Keim laufend größer wird"
+    },
+    {
+     "text": "Teilungen, bei denen die Zellkerne ungeteilt bleiben"
+    }
+   ],
+   "explanation": "**Genau:** Mitosen der Zygote, bei denen die Zellen immer kleiner werden.\n\nDie **Zona pellucida** hält die Größe konstant. Das Zytoplasma der großen Eizelle wird nur aufgeteilt, es gibt kein Zellwachstum zwischen den Teilungen.",
+   "source": "Skript Embryologie, S. 46"
+  },
+  {
+   "id": "fur-beginn",
+   "type": "single",
+   "question": "Wann beginnen die Furchungsteilungen?",
+   "options": [
+    {
+     "text": "Etwa 24–30 Stunden nach der Befruchtung",
+     "correct": true
+    },
+    {
+     "text": "Etwa 4–6 Stunden nach der Befruchtung"
+    },
+    {
+     "text": "Etwa 3–4 Tage nach der Befruchtung"
+    },
+    {
+     "text": "Direkt nach der Implantation"
+    }
+   ],
+   "source": "Skript Embryologie, S. 46"
+  },
+  {
+   "id": "fur-blastomeren",
+   "type": "single",
+   "question": "Wie heißen die Zellen, die durch Furchung entstehen?",
+   "options": [
+    {
+     "text": "Blastomeren",
+     "correct": true
+    },
+    {
+     "text": "Trophoblasten"
+    },
+    {
+     "text": "Amnioblasten"
+    },
+    {
+     "text": "Gonozyten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 46"
+  },
+  {
+   "id": "fur-tage",
+   "type": "matching",
+   "question": "Ordne die Tage nach der Befruchtung dem Stadium zu (Text im Skript).",
+   "pairs": [
+    {
+     "left": "Tag 1",
+     "right": "2-Zell-Stadium"
+    },
+    {
+     "left": "Tag 2",
+     "right": "4-Zell-Stadium"
+    },
+    {
+     "left": "Tag 3",
+     "right": "8-Zell-Stadium"
+    },
+    {
+     "left": "Tag 4",
+     "right": "Morula (16 Zellen)"
+    },
+    {
+     "left": "Tag 5",
+     "right": "Blastozyste, Embryoblast ragt in die Höhle"
+    }
+   ],
+   "explanation": "Die Zeittafel auf S. 19 zeigt die Morula schon an Tag 3 und die frühe Blastozyste an Tag 4. Die Übergänge sind fließend: **Morula Tag 3/4, Blastozyste Tag 4/5**.",
+   "source": "Skript Embryologie, S. 46, 50–53"
+  },
+  {
+   "id": "fur-tag1-mrna",
+   "type": "single",
+   "question": "Womit bestreitet die Zygote die erste Teilung?",
+   "options": [
+    {
+     "text": "Mit Eiweißen und mRNA der Eizelle",
+     "correct": true
+    },
+    {
+     "text": "Mit neu abgelesenen Genen des Embryos"
+    },
+    {
+     "text": "Mit mRNA aus dem Spermium"
+    },
+    {
+     "text": "Mit Nährstoffen aus dem Endometrium"
+    }
+   ],
+   "explanation": "Das neu zusammengesetzte Genom wird erst ab **Tag 2** (4-Zell-Stadium) abgelesen.",
+   "source": "Skript Embryologie, S. 46"
+  },
+  {
+   "id": "fur-genomaktivierung",
+   "type": "single",
+   "question": "Ab wann wird das neu zusammengesetzte Genom des Embryos transkribiert?",
+   "options": [
+    {
+     "text": "Ab Tag 2, im 4-Zell-Stadium",
+     "correct": true
+    },
+    {
+     "text": "Sofort bei der Syngamie"
+    },
+    {
+     "text": "Ab Tag 6, bei der Implantation"
+    },
+    {
+     "text": "Ab Tag 14, mit dem Primitivstreifen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 46"
+  },
+  {
+   "id": "fur-kompaktierung",
+   "type": "single",
+   "question": "Welche Moleküle bewirken die Kompaktierung im 8-Zell-Stadium?",
+   "options": [
+    {
+     "text": "Cadherine",
+     "correct": true
+    },
+    {
+     "text": "Integrine"
+    },
+    {
+     "text": "Kollagene"
+    },
+    {
+     "text": "Immunglobuline"
+    }
+   ],
+   "explanation": "Cadherine sind **Adhäsionsglykoproteine**. Die Zellen flachen sich ab und liegen eng aneinander. Danach dichten **Tight Junctions** die äußeren Zellen ab, sodass sich innen Flüssigkeit sammeln kann.",
+   "source": "Skript Embryologie, S. 46, 50"
+  },
+  {
+   "id": "fur-morula-name",
+   "type": "single",
+   "question": "Woher kommt der Name Morula?",
+   "options": [
+    {
+     "text": "Vom Aussehen einer Maulbeere",
+     "correct": true
+    },
+    {
+     "text": "Vom Forscher Moro, der sie entdeckte"
+    },
+    {
+     "text": "Von der Form einer Münze"
+    },
+    {
+     "text": "Vom lateinischen Wort für Hülle"
+    }
+   ],
+   "source": "Skript Embryologie, S. 46",
+   "explanation": "**Genau:** Vom Aussehen einer Maulbeere (morus)."
+  },
+  {
+   "id": "fur-epf",
+   "type": "single",
+   "question": "Was ist der Early Pregnancy Factor?",
+   "options": [
+    {
+     "text": "Ein immunsuppressives Protein",
+     "correct": true
+    },
+    {
+     "text": "Ein Hormon des Gelbkörpers"
+    },
+    {
+     "text": "Ein Enzym des Akrosoms"
+    },
+    {
+     "text": "Ein Antikörper der Mutter gegen den Keim"
+    }
+   ],
+   "explanation": "**Genau:** Ein immunsuppressives Protein der Blastomeren.\n\nEr ist schon **24–28 Stunden** nach der Befruchtung im Serum der Mutter nachweisbar, also lange vor hCG. Als Test ist er aber nicht standardisiert und aufwendig.",
+   "source": "Skript Embryologie, S. 47"
+  },
+  {
+   "id": "fur-epf-zeit",
+   "type": "single",
+   "question": "Wann ist der Early Pregnancy Factor im Serum der Mutter nachweisbar?",
+   "options": [
+    {
+     "text": "Nach 24–28 Stunden",
+     "correct": true
+    },
+    {
+     "text": "Nach 6–7 Tagen"
+    },
+    {
+     "text": "Nach 2–3 Wochen",
+     "explain": "Ab dann wird hCG messbar."
+    },
+    {
+     "text": "Nach 8–9 Wochen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 47",
+   "explanation": "**Genau:** 24–28 Stunden nach der Befruchtung."
+  },
+  {
+   "id": "fur-weg-bild-1",
+   "type": "image",
+   "question": "Weg des Keims durch Eileiter und Uterus: Ordne die Stadien zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 10.7,
+     "y": 7.5,
+     "answer": "Hinterwand des Uterus"
+    },
+    {
+     "n": 2,
+     "x": 47.4,
+     "y": 13.2,
+     "answer": "8-Zell-Stadium"
+    },
+    {
+     "n": 3,
+     "x": 36.0,
+     "y": 13.4,
+     "answer": "Morula"
+    },
+    {
+     "n": 4,
+     "x": 67.3,
+     "y": 14.5,
+     "answer": "2-Zell-Stadium"
+    },
+    {
+     "n": 5,
+     "x": 94.4,
+     "y": 35.7,
+     "answer": "Oozyte in der Tuba uterina"
+    }
+   ],
+   "distractors": [
+    "Blastozyste",
+    "4-Zell-Stadium",
+    "Zygote"
+   ],
+   "image": "images/furch-weg.jpg",
+   "explanation": "Befruchtung in der **Ampulle**, Furchung während der Wanderung durch den Eileiter, Ankunft im Uterus als Morula (Tag 3/4), Einnistung als Blastozyste.",
+   "source": "Skript Embryologie, S. 45"
+  },
+  {
+   "id": "fur-weg-bild-2",
+   "type": "image",
+   "question": "Weg des Keims durch Eileiter und Uterus: Ordne die Stadien zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.5,
+     "y": 8.7,
+     "answer": "Blastozyste"
+    },
+    {
+     "n": 2,
+     "x": 57.4,
+     "y": 13.2,
+     "answer": "4-Zell-Stadium"
+    },
+    {
+     "n": 3,
+     "x": 78.7,
+     "y": 13.9,
+     "answer": "Zygote"
+    },
+    {
+     "n": 4,
+     "x": 90.9,
+     "y": 17.0,
+     "answer": "Befruchtete Oozyte"
+    },
+    {
+     "n": 5,
+     "x": 31.6,
+     "y": 77.8,
+     "answer": "Endometrium"
+    }
+   ],
+   "distractors": [
+    "8-Zell-Stadium",
+    "Morula",
+    "2-Zell-Stadium"
+   ],
+   "image": "images/furch-weg.jpg",
+   "explanation": "Befruchtung in der **Ampulle**, Furchung während der Wanderung durch den Eileiter, Ankunft im Uterus als Morula (Tag 3/4), Einnistung als Blastozyste.",
+   "source": "Skript Embryologie, S. 45"
+  },
+  {
+   "id": "fur-ovar-bild-1",
+   "type": "image",
+   "question": "Follikelzyklus im Ovar: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 30.5,
+     "y": 11.1,
+     "answer": "Wachsender Follikel"
+    },
+    {
+     "n": 2,
+     "x": 60.6,
+     "y": 12.0,
+     "answer": "Reifer Follikel"
+    },
+    {
+     "n": 3,
+     "x": 14.7,
+     "y": 53.0,
+     "answer": "Peritonealepithel"
+    },
+    {
+     "n": 4,
+     "x": 29.5,
+     "y": 73.4,
+     "answer": "Reifes Corpus luteum"
+    },
+    {
+     "n": 5,
+     "x": 88.7,
+     "y": 90.1,
+     "answer": "Heranwachsendes Corpus luteum"
+    }
+   ],
+   "distractors": [
+    "Sekundärfollikel",
+    "Tertiärfollikel",
+    "Primärfollikel"
+   ],
+   "image": "images/furch-ovar.jpg",
+   "source": "Skript Embryologie, S. 45"
+  },
+  {
+   "id": "fur-ovar-bild-2",
+   "type": "image",
+   "question": "Follikelzyklus im Ovar: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 35.7,
+     "y": 11.1,
+     "answer": "Sekundärfollikel"
+    },
+    {
+     "n": 2,
+     "x": 11.8,
+     "y": 21.9,
+     "answer": "Primärfollikel"
+    },
+    {
+     "n": 3,
+     "x": 18.4,
+     "y": 63.6,
+     "answer": "Corpus albicans"
+    },
+    {
+     "n": 4,
+     "x": 64.1,
+     "y": 78.8,
+     "answer": "Rupturierter Follikel"
+    }
+   ],
+   "distractors": [
+    "Tertiärfollikel",
+    "Reifer Follikel",
+    "Blutgefäß"
+   ],
+   "image": "images/furch-ovar.jpg",
+   "source": "Skript Embryologie, S. 45"
+  },
+  {
+   "id": "fur-ovar-bild-3",
+   "type": "image",
+   "question": "Follikelzyklus im Ovar: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.4,
+     "y": 11.1,
+     "answer": "Tertiärfollikel"
+    },
+    {
+     "n": 2,
+     "x": 12.6,
+     "y": 37.7,
+     "answer": "Blutgefäß"
+    },
+    {
+     "n": 3,
+     "x": 76.1,
+     "y": 70.0,
+     "answer": "Abgegebene Oozyte"
+    },
+    {
+     "n": 4,
+     "x": 36.0,
+     "y": 82.6,
+     "answer": "Degenerierender (atretischer) Follikel"
+    }
+   ],
+   "distractors": [
+    "Reifer Follikel",
+    "Primärfollikel",
+    "Peritonealepithel"
+   ],
+   "image": "images/furch-ovar.jpg",
+   "source": "Skript Embryologie, S. 45"
+  },
+  {
+   "id": "fur-stadien-bild-1",
+   "type": "image",
+   "question": "Ordne die Furchungsstadien und Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 26.2,
+     "y": 10.2,
+     "answer": "2. Polkörperchen"
+    },
+    {
+     "n": 2,
+     "x": 38.2,
+     "y": 35.5,
+     "answer": "Blastomere"
+    },
+    {
+     "n": 3,
+     "x": 80.8,
+     "y": 47.4,
+     "answer": "4-Zell-Stadium"
+    },
+    {
+     "n": 4,
+     "x": 49.0,
+     "y": 88.8,
+     "answer": "Zona pellucida"
+    },
+    {
+     "n": 5,
+     "x": 19.3,
+     "y": 94.8,
+     "answer": "8-Zell-Stadium"
+    }
+   ],
+   "distractors": [
+    "2-Zell-Stadium",
+    "Morula"
+   ],
+   "image": "images/furch-stadien.jpg",
+   "source": "Skript Embryologie, S. 46"
+  },
+  {
+   "id": "fur-stadien-bild-2",
+   "type": "image",
+   "question": "Ordne die Furchungsstadien und Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.3,
+     "y": 19.8,
+     "answer": "Zona pellucida"
+    },
+    {
+     "n": 2,
+     "x": 19.8,
+     "y": 47.4,
+     "answer": "2-Zell-Stadium"
+    },
+    {
+     "n": 3,
+     "x": 81.6,
+     "y": 94.8,
+     "answer": "Morula"
+    }
+   ],
+   "distractors": [
+    "Blastomere",
+    "4-Zell-Stadium",
+    "8-Zell-Stadium"
+   ],
+   "image": "images/furch-stadien.jpg",
+   "source": "Skript Embryologie, S. 46"
+  },
+  {
+   "id": "bla-schluepfen",
+   "type": "single",
+   "question": "Was bedeutet „Schlüpfen“ der Blastozyste?",
+   "options": [
+    {
+     "text": "Auflösung der Zona pellucida",
+     "correct": true
+    },
+    {
+     "text": "Durchbruch durch das Uterusepithel"
+    },
+    {
+     "text": "Austritt der Eizelle aus dem Follikel"
+    },
+    {
+     "text": "Abgabe des 2. Polkörperchens"
+    }
+   ],
+   "explanation": "Erst ohne Zona pellucida kann sich der Trophoblast an das Endometrium anlagern. Bleibt sie bestehen, ist keine Implantation möglich.",
+   "source": "Skript Embryologie, S. 50"
+  },
+  {
+   "id": "bla-anteile",
+   "type": "matching",
+   "question": "Ordne den Teilen der Blastozyste ihre Beschreibung zu.",
+   "pairs": [
+    {
+     "left": "Embryoblast",
+     "right": "Innere Zellmasse, verbunden durch Gap Junctions"
+    },
+    {
+     "left": "Polarer Trophoblast",
+     "right": "Umgibt den Embryoblasten"
+    },
+    {
+     "left": "Muraler Trophoblast",
+     "right": "Umgibt die Blastozystenhöhle"
+    },
+    {
+     "left": "Zona pellucida",
+     "right": "Löst sich beim Schlüpfen auf"
+    }
+   ],
+   "source": "Skript Embryologie, S. 50"
+  },
+  {
+   "id": "bla-embryoblast-wird",
+   "type": "single",
+   "question": "Was entsteht aus dem Embryoblasten?",
+   "options": [
+    {
+     "text": "Alle Zellen des Embryos",
+     "correct": true
+    },
+    {
+     "text": "Der embryonale Teil der Plazenta",
+     "explain": "Dieser entsteht aus dem Trophoblasten."
+    },
+    {
+     "text": "Der mütterliche Teil der Plazenta",
+     "explain": "Das ist mütterliches Gewebe."
+    },
+    {
+     "text": "Der Synzytiotrophoblast"
+    }
+   ],
+   "source": "Skript Embryologie, S. 50, 52"
+  },
+  {
+   "id": "bla-trophoblast-wird",
+   "type": "single",
+   "question": "Was entsteht aus dem Trophoblasten?",
+   "options": [
+    {
+     "text": "Der embryonale Teil der Plazenta",
+     "correct": true
+    },
+    {
+     "text": "Die drei Keimblätter"
+    },
+    {
+     "text": "Die Urkeimzellen"
+    },
+    {
+     "text": "Der mütterliche Teil der Plazenta",
+     "explain": "Das ist die Decidua basalis."
+    }
+   ],
+   "explanation": "„trophe“ heißt Ernährung.",
+   "source": "Skript Embryologie, S. 50, 52"
+  },
+  {
+   "id": "bla-potenz",
+   "type": "matching",
+   "question": "Ordne den Zellen ihre Entwicklungspotenz zu.",
+   "pairs": [
+    {
+     "left": "Blastomeren der Morula",
+     "right": "Totipotent"
+    },
+    {
+     "left": "Embryoblast",
+     "right": "Pluripotent"
+    },
+    {
+     "left": "Trophoblast",
+     "right": "Bereits differenziert"
+    }
+   ],
+   "explanation": "**Totipotent:** kann Embryo **und** Plazenta bilden, also einen ganzen Organismus.\n**Pluripotent:** kann alle Zellen des Embryos bilden, aber nicht den Trophoblasten.",
+   "source": "Skript Embryologie, S. 52"
+  },
+  {
+   "id": "bla-junction",
+   "type": "single",
+   "question": "Welche Zellkontakte verbinden die Zellen des Embryoblasten?",
+   "options": [
+    {
+     "text": "Gap Junctions",
+     "correct": true
+    },
+    {
+     "text": "Desmosomen"
+    },
+    {
+     "text": "Hemidesmosomen"
+    },
+    {
+     "text": "Tight Junctions",
+     "explain": "Diese bilden die Zellen der Morula bei der Compaction, vor allem außen."
+    }
+   ],
+   "source": "Skript Embryologie, S. 50"
+  },
+  {
+   "id": "bla-schema-bild",
+   "type": "image",
+   "question": "Ordne Strukturen und Stadien der Blastozyste zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 47.6,
+     "y": 11.7,
+     "answer": "Embryoblast (innere Zellmasse)"
+    },
+    {
+     "n": 2,
+     "x": 40.8,
+     "y": 31.8,
+     "answer": "Degenerierende Zona pellucida"
+    },
+    {
+     "n": 3,
+     "x": 47.9,
+     "y": 55.1,
+     "answer": "Blastozystenhöhle"
+    },
+    {
+     "n": 4,
+     "x": 47.3,
+     "y": 76.4,
+     "answer": "Trophoblast"
+    },
+    {
+     "n": 5,
+     "x": 17.0,
+     "y": 86.9,
+     "answer": "Frühe Blastozyste"
+    },
+    {
+     "n": 6,
+     "x": 82.0,
+     "y": 88.3,
+     "answer": "Späte Blastozyste"
+    }
+   ],
+   "image": "images/bla-schema.jpg",
+   "source": "Skript Embryologie, S. 50"
+  },
+  {
+   "id": "bla-foto-bild-1",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.4,
+     "y": 11.0,
+     "answer": "Polkörperchen"
+    },
+    {
+     "n": 2,
+     "x": 47.9,
+     "y": 29.5,
+     "answer": "Embryoblast (innere Zellmasse)"
+    },
+    {
+     "n": 3,
+     "x": 48.1,
+     "y": 53.4,
+     "answer": "Blastozystenhöhle"
+    },
+    {
+     "n": 4,
+     "x": 40.7,
+     "y": 89.0,
+     "answer": "Reste der Zona pellucida"
+    }
+   ],
+   "distractors": [
+    "Trophoblast"
+   ],
+   "image": "images/bla-foto.jpg",
+   "explanation": "**Präparat:** Schnittbilder menschlicher Blastozysten.\n\n**Woran du es erkennst:** Einschichtige Hülle, großer Hohlraum und ein Zellhaufen an einem Pol. **A** noch mit Resten der Zona pellucida, **B** älter: Embryoblast und Trophoblast sind klar abgrenzbar, die Höhle ist groß. Diese Aufnahme (B) kam auch in der Prüfung 2026 vor.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Polkörperchen:** Kleine Zelle, die außen aufsitzt.\n**2 Embryoblast (innere Zellmasse):** Zellhaufen, der von innen an einem Pol anliegt.\n**3 Blastozystenhöhle:** Heller Hohlraum in der Mitte.\n**4 Reste der Zona pellucida:** Dunkler, zellfreier Streifen außen, teils abgelöst.",
+   "source": "Skript Embryologie, S. 51",
+   "blind": true
+  },
+  {
+   "id": "bla-foto-bild-2",
+   "type": "image",
+   "question": "Ordne die markierten Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 48.1,
+     "y": 66.4,
+     "answer": "Trophoblast"
+    }
+   ],
+   "distractors": [
+    "Embryoblast (innere Zellmasse)",
+    "Blastozystenhöhle",
+    "Reste der Zona pellucida"
+   ],
+   "image": "images/bla-foto.jpg",
+   "explanation": "**Präparat:** Schnittbilder menschlicher Blastozysten.\n\n**Woran du es erkennst:** Einschichtige Hülle, großer Hohlraum und ein Zellhaufen an einem Pol. **A** noch mit Resten der Zona pellucida, **B** älter: Embryoblast und Trophoblast sind klar abgrenzbar, die Höhle ist groß. Diese Aufnahme (B) kam auch in der Prüfung 2026 vor.\n\n**Woran du die markierten Strukturen erkennst:**\n**1 Trophoblast:** Äußere Zelllage um die Höhle.",
+   "source": "Skript Embryologie, S. 51",
+   "blind": true
+  },
+  {
+   "id": "bla-weg-bild-1",
+   "type": "image",
+   "question": "Erste Woche im Überblick: Ordne Stadien und Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 91.9,
+     "y": 9.9,
+     "answer": "Myometrium"
+    },
+    {
+     "n": 2,
+     "x": 46.7,
+     "y": 38.3,
+     "answer": "8-Zell-Stadium"
+    },
+    {
+     "n": 3,
+     "x": 54.1,
+     "y": 61.2,
+     "answer": "Blastozyste"
+    },
+    {
+     "n": 4,
+     "x": 86.5,
+     "y": 77.4,
+     "answer": "Hypoblast"
+    },
+    {
+     "n": 5,
+     "x": 76.2,
+     "y": 88.6,
+     "answer": "Synzytiotrophoblast"
+    }
+   ],
+   "distractors": [
+    "Endometrium",
+    "Diploide Zygote",
+    "Morula"
+   ],
+   "image": "images/bla-weg.jpg",
+   "source": "Skript Embryologie, S. 53"
+  },
+  {
+   "id": "bla-weg-bild-2",
+   "type": "image",
+   "question": "Erste Woche im Überblick: Ordne Stadien und Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 92.7,
+     "y": 22.9,
+     "answer": "Endometrium"
+    },
+    {
+     "n": 2,
+     "x": 51.4,
+     "y": 47.7,
+     "answer": "Morula"
+    },
+    {
+     "n": 3,
+     "x": 84.6,
+     "y": 67.6,
+     "answer": "Epiblast"
+    },
+    {
+     "n": 4,
+     "x": 29.0,
+     "y": 80.5,
+     "answer": "1. Polkörperchen"
+    }
+   ],
+   "distractors": [
+    "Diploide Zygote",
+    "8-Zell-Stadium",
+    "2. Polkörperchen"
+   ],
+   "image": "images/bla-weg.jpg",
+   "source": "Skript Embryologie, S. 53"
+  },
+  {
+   "id": "bla-weg-bild-3",
+   "type": "image",
+   "question": "Erste Woche im Überblick: Ordne Stadien und Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 24.6,
+     "y": 30.3,
+     "answer": "Diploide Zygote"
+    },
+    {
+     "n": 2,
+     "x": 21.2,
+     "y": 55.8,
+     "answer": "2. Polkörperchen"
+    },
+    {
+     "n": 3,
+     "x": 54.2,
+     "y": 75.5,
+     "answer": "Implantation"
+    },
+    {
+     "n": 4,
+     "x": 86.0,
+     "y": 88.3,
+     "answer": "Zytotrophoblast"
+    }
+   ],
+   "distractors": [
+    "8-Zell-Stadium",
+    "Morula",
+    "Blastozyste"
+   ],
+   "image": "images/bla-weg.jpg",
+   "source": "Skript Embryologie, S. 53"
+  },
+  {
+   "id": "bla-prinzip-stellen",
+   "type": "single",
+   "question": "In welcher Reihenfolge verliert der frühe Keim an Entwicklungspotenz?",
+   "options": [
+    {
+     "text": "Totipotent, dann pluripotent, dann differenziert",
+     "correct": true
+    },
+    {
+     "text": "Pluripotent, dann totipotent, dann differenziert"
+    },
+    {
+     "text": "Differenziert, dann pluripotent, dann totipotent"
+    },
+    {
+     "text": "Totipotent, dann differenziert, dann pluripotent"
+    }
+   ],
+   "source": "Skript Embryologie, S. 52"
+  },
+  {
+   "id": "es-gewinnung",
+   "type": "single",
+   "question": "Wie werden die Trophoblastzellen bei der Gewinnung embryonaler Stammzellen entfernt?",
+   "options": [
+    {
+     "text": "Durch eine Komplementreaktion",
+     "correct": true
+    },
+    {
+     "text": "Durch wiederholten Kälteschock"
+    },
+    {
+     "text": "Durch Zugabe von Wachstumsfaktoren",
+     "explain": "Diese steuern später die Differenzierung."
+    },
+    {
+     "text": "Durch Auflösung mit Trypsin"
+    }
+   ],
+   "explanation": "**Genau:** Durch eine antikörperaktivierte Komplementreaktion.\n\nDie Embryoblastzellen bleiben erhalten. Die Abbildung zeigt als Alternative die Zerstörung mit **Laserstrahlen**.",
+   "source": "Skript Embryologie, S. 54"
+  },
+  {
+   "id": "es-aussagen",
+   "type": "multiple",
+   "question": "Was gilt für embryonale Stammzellen?",
+   "options": [
+    {
+     "text": "Sie lassen sich in Zellkultur vermehren",
+     "correct": true
+    },
+    {
+     "text": "Sie bleiben in Kultur pluripotent",
+     "correct": true
+    },
+    {
+     "text": "Wachstumsfaktoren steuern ihre Differenzierung",
+     "correct": true
+    },
+    {
+     "text": "Sie stammen aus dem Trophoblasten",
+     "explain": "Sie stammen aus der inneren Zellmasse."
+    },
+    {
+     "text": "Sie können nur Nervenzellen bilden"
+    }
+   ],
+   "source": "Skript Embryologie, S. 54"
+  },
+  {
+   "id": "es-bild-1",
+   "type": "image",
+   "question": "Gewinnung embryonaler Stammzellen: Ordne die Schritte zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 38.0,
+     "y": 4.1,
+     "answer": "Trophoblast"
+    },
+    {
+     "n": 2,
+     "x": 20.1,
+     "y": 11.1,
+     "answer": "Zerstörung des Trophoblasten mit Antikörpern"
+    },
+    {
+     "n": 3,
+     "x": 28.2,
+     "y": 45.5,
+     "answer": "Isolation der inneren Zellmasse"
+    },
+    {
+     "n": 4,
+     "x": 21.3,
+     "y": 79.6,
+     "answer": "Differenzierung durch Wachstumsfaktoren"
+    },
+    {
+     "n": 5,
+     "x": 81.0,
+     "y": 92.3,
+     "answer": "Muskelzellen"
+    }
+   ],
+   "distractors": [
+    "Innere Zellmasse",
+    "Zerstörung des Trophoblasten mit Laserstrahlen",
+    "ES-Zellen in Zellkultur"
+   ],
+   "image": "images/es-zellen.jpg",
+   "source": "Skript Embryologie, S. 54"
+  },
+  {
+   "id": "es-bild-2",
+   "type": "image",
+   "question": "Gewinnung embryonaler Stammzellen: Ordne die Schritte zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 70.6,
+     "y": 5.2,
+     "answer": "Innere Zellmasse"
+    },
+    {
+     "n": 2,
+     "x": 81.0,
+     "y": 37.4,
+     "answer": "Zerstörung des Trophoblasten mit Laserstrahlen"
+    },
+    {
+     "n": 3,
+     "x": 83.0,
+     "y": 57.5,
+     "answer": "ES-Zellen in Zellkultur"
+    },
+    {
+     "n": 4,
+     "x": 30.4,
+     "y": 91.7,
+     "answer": "Blutzellen"
+    },
+    {
+     "n": 5,
+     "x": 51.8,
+     "y": 95.9,
+     "answer": "Nervenzellen"
+    }
+   ],
+   "distractors": [
+    "Zerstörung des Trophoblasten mit Antikörpern",
+    "Isolation der inneren Zellmasse",
+    "Differenzierung durch Wachstumsfaktoren"
+   ],
+   "image": "images/es-zellen.jpg",
+   "source": "Skript Embryologie, S. 54"
+  },
+  {
+   "id": "pid-was",
+   "type": "single",
+   "question": "Was wird bei der Präimplantationsdiagnostik untersucht?",
+   "options": [
+    {
+     "text": "Der Keim vor der Einnistung",
+     "correct": true
+    },
+    {
+     "text": "Fetale DNA im mütterlichen Blut",
+     "explain": "Das ist der NIPT."
+    },
+    {
+     "text": "Zellen aus dem Fruchtwasser"
+    },
+    {
+     "text": "Blut aus der Nabelschnur"
+    }
+   ],
+   "explanation": "Entnommen wird laut Skript eine **Blastomere aus dem 4- oder 8-Zell-Stadium**, zum Beispiel zur Geschlechtsbestimmung bei X- oder Y-chromosomalen Erkrankungen.",
+   "source": "Skript Embryologie, S. 55"
+  },
+  {
+   "id": "pid-stadium",
+   "type": "single",
+   "question": "Aus welchem Stadium wird bei der PID laut Skript eine Blastomere entnommen?",
+   "options": [
+    {
+     "text": "4- bis 8-Zell-Stadium",
+     "correct": true
+    },
+    {
+     "text": "2-Zell-Stadium"
+    },
+    {
+     "text": "Zygote"
+    },
+    {
+     "text": "Embryo der 3. Woche"
+    }
+   ],
+   "explanation": "Warum schadet das nicht? Die Blastomeren sind in diesem Stadium noch **totipotent**, die übrigen Zellen ersetzen die entnommene.",
+   "source": "Skript Embryologie, S. 55"
+  },
+  {
+   "id": "pid-deutschland",
+   "type": "single",
+   "question": "Welche Untersuchung nennt das Skript für Deutschland als allein erlaubt?",
+   "options": [
+    {
+     "text": "Polkörperchen-Diagnostik",
+     "correct": true
+    },
+    {
+     "text": "Blastomeren-Biopsie"
+    },
+    {
+     "text": "Trophoblast-Biopsie"
+    },
+    {
+     "text": "Chorionzottenbiopsie an der Blastozyste"
+    }
+   ],
+   "explanation": "Untersucht wird die befruchtete Eizelle über ihre Polkörperchen, also nur das mütterliche Erbgut. Hinweis: So steht es im Skript. Seit 2011 ist in Deutschland die PID am Embryo unter strengen Auflagen ebenfalls möglich.",
+   "source": "Skript Embryologie, S. 55"
+  },
+  {
+   "id": "pid-oesterreich",
+   "type": "multiple",
+   "question": "Unter welchen Bedingungen ist PID in Österreich laut Skript erlaubt?",
+   "options": [
+    {
+     "text": "Mindestens drei erfolglose IVF-Versuche, wahrscheinlich genetisch bedingt",
+     "correct": true
+    },
+    {
+     "text": "Drei Fehl- oder Totgeburten, wahrscheinlich genetisch bedingt",
+     "correct": true
+    },
+    {
+     "text": "Erhebliche genetische Erkrankung bei den Eltern",
+     "correct": true
+    },
+    {
+     "text": "Wunsch nach einem Kind mit einem bestimmten Geschlecht"
+    },
+    {
+     "text": "Alter der Mutter über 35 Jahren ohne weiteren Grund"
+    }
+   ],
+   "source": "Skript Embryologie, S. 55"
+  },
+  {
+   "id": "nipt-prinzip",
+   "type": "single",
+   "question": "Worauf beruht der nicht-invasive Pränataltest (NIPT)?",
+   "options": [
+    {
+     "text": "Auf fetaler DNA im mütterlichen Blut",
+     "correct": true
+    },
+    {
+     "text": "Auf fetalen Zellen aus dem Fruchtwasser",
+     "explain": "Amniozentese."
+    },
+    {
+     "text": "Auf Zellen aus den Chorionzotten",
+     "explain": "Chorionzottenbiopsie."
+    },
+    {
+     "text": "Auf dem hCG-Wert im Urin der Mutter"
+    }
+   ],
+   "source": "Skript Embryologie, S. 56",
+   "explanation": "**Genau:** Auf fetalen DNA-Fragmenten im mütterlichen Blut."
+  },
+  {
+   "id": "nipt-zeit",
+   "type": "single",
+   "question": "Ab wann ist der NIPT möglich?",
+   "options": [
+    {
+     "text": "Ab der 10. Woche",
+     "correct": true
+    },
+    {
+     "text": "Ab der 4. Woche"
+    },
+    {
+     "text": "Ab der 16. Woche"
+    },
+    {
+     "text": "Ab der 22. Woche",
+     "explain": "Ab dann ist eine Nabelschnurpunktion möglich."
+    }
+   ],
+   "source": "Skript Embryologie, S. 56"
+  },
+  {
+   "id": "nipt-aussagen",
+   "type": "multiple",
+   "question": "Was gilt laut Skript für den NIPT?",
+   "options": [
+    {
+     "text": "Es genügt eine einfache Blutabnahme",
+     "correct": true
+    },
+    {
+     "text": "Kein Risiko für Mutter und Kind",
+     "correct": true
+    },
+    {
+     "text": "Etwa 90 % Treffsicherheit für bekannte Merkmale wie Geschlecht und Trisomien",
+     "correct": true
+    },
+    {
+     "text": "Er weist alle genetischen Erkrankungen nach"
+    },
+    {
+     "text": "Er braucht eine Punktion der Fruchtblase"
+    }
+   ],
+   "source": "Skript Embryologie, S. 56"
+  }
+ ]
+}

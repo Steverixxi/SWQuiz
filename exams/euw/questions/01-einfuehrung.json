@@ -1,0 +1,1011 @@
+{
+ "chapter": "VL 1 – Einführung und Geschichte",
+ "source": "Skript Embryologie, S. 5–22",
+ "questions": [
+  {
+   "id": "ein-definition",
+   "type": "single",
+   "question": "Womit befasst sich die Embryologie laut Skript?",
+   "options": [
+    {
+     "text": "Mit der Entwicklung von der Befruchtung bis zur Geburt",
+     "correct": true
+    },
+    {
+     "text": "Mit den ersten acht Wochen nach der Befruchtung",
+     "explain": "Das ist nur die Embryonalperiode. Auch die Fetalperiode gehört zur Embryologie."
+    },
+    {
+     "text": "Mit der Entwicklung vom Eisprung bis zum 1. Geburtstag"
+    },
+    {
+     "text": "Mit der Entstehung und Behandlung von Fehlbildungen",
+     "explain": "Das ist die Teratologie."
+    }
+   ],
+   "explanation": "**Genau:** Mit der vorgeburtlichen Entwicklung von der Befruchtung bis zur Geburt.\n\nEmbryologie = Wissenschaft von der vorgeburtlichen Entwicklung der Lebewesen, beginnend mit der Befruchtung der Eizelle bis zur Geburt.",
+   "source": "Skript Embryologie, S. 6"
+  },
+  {
+   "id": "ein-embryo-dauer",
+   "type": "single",
+   "question": "Bis wann spricht man von einem Embryo?",
+   "options": [
+    {
+     "text": "Bis zum Ende der 8. Woche nach der Befruchtung",
+     "correct": true
+    },
+    {
+     "text": "Bis zum Ende der 4. Woche nach der Befruchtung"
+    },
+    {
+     "text": "Bis zum Ende der 12. Woche nach der Befruchtung",
+     "explain": "Das 1. Trimenon ist eine andere Einteilung."
+    },
+    {
+     "text": "Bis zum Ende der 8. SSW",
+     "explain": "Die 8 Wochen zählen ab der Befruchtung. In SSW gerechnet wären das 10 Wochen."
+    }
+   ],
+   "explanation": "**Embryo:** Befruchtung bis Ende der 8. Entwicklungswoche. In dieser Zeit werden alle wesentlichen Strukturen und Organe angelegt.\n**Fetus:** 9. Woche bis Geburt. Die angelegten Gewebe wachsen und differenzieren sich.",
+   "source": "Skript Embryologie, S. 17"
+  },
+  {
+   "id": "ein-fetus-merkmal",
+   "type": "single",
+   "question": "Was kennzeichnet die Fetalperiode?",
+   "options": [
+    {
+     "text": "Wachstum und Differenzierung angelegter Organe",
+     "correct": true
+    },
+    {
+     "text": "Erste Anlage aller wesentlichen Organe und Körperteile",
+     "explain": "Das ist die Embryonalperiode."
+    },
+    {
+     "text": "Einteilung der Entwicklung in 23 Carnegie-Stadien",
+     "explain": "Die Carnegie-Stadien enden mit der Embryonalperiode."
+    },
+    {
+     "text": "Bildung der drei Keimblätter aus dem Epiblasten",
+     "explain": "Das passiert in der 3. Woche."
+    }
+   ],
+   "explanation": "**Genau:** Wachstum und Differenzierung bereits angelegter Gewebe und Organe.\n\nMerke: Embryonalperiode = **anlegen**, Fetalperiode = **wachsen und reifen**. Deshalb ist die Embryonalperiode besonders empfindlich für große Fehlbildungen.",
+   "source": "Skript Embryologie, S. 17"
+  },
+  {
+   "id": "ein-carnegie-zahl",
+   "type": "single",
+   "question": "In wie viele Carnegie-Stadien wird die Embryonalperiode eingeteilt?",
+   "options": [
+    {
+     "text": "23",
+     "correct": true
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "46"
+    }
+   ],
+   "explanation": "23 Stadien vom Tag der Befruchtung (Stadium 1) bis Tag 56 (Stadium 23). Mit Tag 57 beginnt die Fetalperiode.",
+   "source": "Skript Embryologie, S. 17"
+  },
+  {
+   "id": "ein-carnegie-kriterium",
+   "type": "single",
+   "question": "Wonach werden die Carnegie-Stadien eingeteilt?",
+   "options": [
+    {
+     "text": "Nach morphologischen Merkmalen",
+     "correct": true
+    },
+    {
+     "text": "Nach der Scheitel-Steiß-Länge allein",
+     "explain": "Die Länge begleitet die Stadien nur, sie definiert sie nicht."
+    },
+    {
+     "text": "Nach dem Alter in Tagen",
+     "explain": "Zwei gleich alte Embryonen können in verschiedenen Stadien sein."
+    },
+    {
+     "text": "Nach dem hCG-Wert der Mutter"
+    }
+   ],
+   "source": "Skript Embryologie, S. 17"
+  },
+  {
+   "id": "ein-perioden",
+   "type": "matching",
+   "question": "Ordne die Lebensabschnitte ihrer Dauer zu.",
+   "pairs": [
+    {
+     "left": "Embryo",
+     "right": "Befruchtung bis Ende der 8. Woche"
+    },
+    {
+     "left": "Fetus",
+     "right": "9. Woche bis Geburt"
+    },
+    {
+     "left": "Säugling",
+     "right": "Geburt bis Ende des 1. Lebensjahrs"
+    },
+    {
+     "left": "Kindheit",
+     "right": "13. Lebensmonat bis Pubertät"
+    }
+   ],
+   "source": "Skript Embryologie, S. 17"
+  },
+  {
+   "id": "ein-ssw-beginn",
+   "type": "single",
+   "question": "Ab wann wird die Schwangerschaftswoche (SSW) gezählt?",
+   "options": [
+    {
+     "text": "Ab dem 1. Tag der letzten Menstruationsblutung",
+     "correct": true
+    },
+    {
+     "text": "Ab dem Tag des Eisprungs"
+    },
+    {
+     "text": "Ab dem Tag der Befruchtung",
+     "explain": "Das ist die Embryonalwoche."
+    },
+    {
+     "text": "Ab dem Tag der ersten ausgebliebenen Blutung"
+    }
+   ],
+   "explanation": "Der 1. Tag der letzten Blutung ist der Mutter bekannt, der Tag der Befruchtung meist nicht. Deshalb beginnt die klinische Zählung dort, obwohl der Embryo noch gar nicht existiert.",
+   "source": "Skript Embryologie, S. 18"
+  },
+  {
+   "id": "ein-ssw-differenz",
+   "type": "single",
+   "question": "Wie groß ist der Unterschied zwischen SSW und Embryonalwoche?",
+   "options": [
+    {
+     "text": "Etwa 14 Tage",
+     "correct": true
+    },
+    {
+     "text": "Etwa 7 Tage"
+    },
+    {
+     "text": "Etwa 21 Tage"
+    },
+    {
+     "text": "Etwa 28 Tage"
+    }
+   ],
+   "explanation": "SSW = Embryonalwoche + ca. 2 Wochen. In den ersten zwei „Schwangerschaftswochen“ steht die Frau noch vor dem Eisprung.",
+   "source": "Skript Embryologie, S. 18"
+  },
+  {
+   "id": "ein-ssw-befruchtung",
+   "type": "single",
+   "question": "In welcher SSW findet die Befruchtung normalerweise statt?",
+   "options": [
+    {
+     "text": "Etwa in der 3. SSW",
+     "correct": true
+    },
+    {
+     "text": "Etwa in der 1. SSW",
+     "explain": "In der 1. SSW ist gerade die Menstruation."
+    },
+    {
+     "text": "Etwa in der 5. SSW"
+    },
+    {
+     "text": "Etwa in der 7. SSW"
+    }
+   ],
+   "source": "Skript Embryologie, S. 18"
+  },
+  {
+   "id": "ein-ssw-rechnen",
+   "type": "single",
+   "question": "Ein Embryo ist seit der Befruchtung 6 Wochen alt. Welcher SSW entspricht das etwa?",
+   "options": [
+    {
+     "text": "8. SSW",
+     "correct": true
+    },
+    {
+     "text": "4. SSW",
+     "explain": "Hier wurden zwei Wochen abgezogen statt addiert."
+    },
+    {
+     "text": "6. SSW"
+    },
+    {
+     "text": "10. SSW"
+    }
+   ],
+   "explanation": "6 Wochen + ca. 2 Wochen = ca. 8 Wochen. Achte in der Prüfung immer darauf, ob nach **Embryonalwochen** oder **SSW** gefragt ist.",
+   "source": "Skript Embryologie, S. 18"
+  },
+  {
+   "id": "ein-ssw-rechnen2",
+   "type": "single",
+   "question": "Welcher Embryonalwoche entspricht die 10. SSW etwa?",
+   "options": [
+    {
+     "text": "8. Embryonalwoche",
+     "correct": true
+    },
+    {
+     "text": "6. Embryonalwoche"
+    },
+    {
+     "text": "10. Embryonalwoche"
+    },
+    {
+     "text": "12. Embryonalwoche"
+    }
+   ],
+   "explanation": "10 − 2 = 8. Mit dem Ende der 10. SSW endet also ungefähr die Embryonalperiode.",
+   "source": "Skript Embryologie, S. 18"
+  },
+  {
+   "id": "ein-aegypten",
+   "type": "single",
+   "question": "Wie erklärte man im alten Ägypten (3.000 v. Chr.) die Entstehung des Kindes?",
+   "options": [
+    {
+     "text": "Sonnengott Aton schafft den Keim in der Frau und den Samen im Mann",
+     "correct": true
+    },
+    {
+     "text": "Der Embryo entsteht aus Menstruationsblut, das Sperma aktiviert",
+     "explain": "Griechische Vorstellung."
+    },
+    {
+     "text": "Aus Blut und Samen entsteht nach 7 Tagen ein Bläschen",
+     "explain": "Indische Vorstellung."
+    },
+    {
+     "text": "Jedes Ei enthält ein vorgeformtes Miniaturwesen",
+     "explain": "Präformationstheorie, Malpighi."
+    }
+   ],
+   "explanation": "Die Seele sollte bei der Geburt über die **Plazenta** in das Kind übergehen.",
+   "source": "Skript Embryologie, S. 8"
+  },
+  {
+   "id": "ein-indien",
+   "type": "order",
+   "question": "Indien, 1.416 v. Chr.: In welcher Reihenfolge entwickelt sich der Embryo nach dieser Vorstellung?",
+   "items": [
+    "Verbindung von Blut und Samen",
+    "Bläschen (nach 7 Tagen)",
+    "Kugelförmiger Haufen (nach 2 Wochen)",
+    "Feste Masse (nach 1 Monat)",
+    "Kopf (nach 2 Monaten)"
+   ],
+   "source": "Skript Embryologie, S. 8"
+  },
+  {
+   "id": "ein-griechen",
+   "type": "single",
+   "question": "Woraus entsteht der Embryo nach griechischer Vorstellung (460–377 v. Chr.)?",
+   "options": [
+    {
+     "text": "Aus Menstruationsblut, aktiviert durch Sperma",
+     "correct": true
+    },
+    {
+     "text": "Aus einer eiähnlichen Substanz im Uterus der Frau",
+     "explain": "Das war Harveys Idee."
+    },
+    {
+     "text": "Aus „Globuli“, die in der Uteruswand liegen",
+     "explain": "Das war Wolffs Idee."
+    },
+    {
+     "text": "Aus einem winzigen Menschen im Spermium",
+     "explain": "Das war Ham."
+    }
+   ],
+   "explanation": "**Genau:** Aus Menstruationsblut, das durch Sperma aktiviert wird.\n\nBeschrieben wurde eine formlose Masse, ein „unvollständig ausgestalteter Samen mit einer nährenden Seele und sämtlichen Körperteilen“.",
+   "source": "Skript Embryologie, S. 8"
+  },
+  {
+   "id": "ein-galen",
+   "type": "single",
+   "question": "Wer beschrieb im 2. Jahrhundert n. Chr. Allantois, Amnion und Plazenta sowie die Ernährung des Feten?",
+   "options": [
+    {
+     "text": "Galen",
+     "correct": true
+    },
+    {
+     "text": "Hippokrates"
+    },
+    {
+     "text": "Africanus von Salerno"
+    },
+    {
+     "text": "De Graaf"
+    }
+   ],
+   "source": "Skript Embryologie, S. 8"
+  },
+  {
+   "id": "ein-talmud",
+   "type": "matching",
+   "question": "Talmud (101–200 n. Chr.): Was stammt vom Vater, was von der Mutter?",
+   "pairs": [
+    {
+     "left": "Vater",
+     "right": "Knochen, Sehnen, Nägel, Mark im Kopf, Weiß des Auges"
+    },
+    {
+     "left": "Mutter",
+     "right": "Haut, Fleisch, Blut, Haare"
+    }
+   ],
+   "explanation": "Der Talmud unterscheidet außerdem **sechs Stadien** der Entwicklung.",
+   "source": "Skript Embryologie, S. 8"
+  },
+  {
+   "id": "ein-koran",
+   "type": "single",
+   "question": "Nach wie vielen Tagen siedelt sich der Keim laut Koran (7. Jh.) in der Gebärmutter an?",
+   "options": [
+    {
+     "text": "Nach 6 Tagen",
+     "correct": true
+    },
+    {
+     "text": "Nach 2 Tagen"
+    },
+    {
+     "text": "Nach 14 Tagen"
+    },
+    {
+     "text": "Nach 40 Tagen"
+    }
+   ],
+   "explanation": "Erstaunlich nah an der Realität: Die Implantation beginnt tatsächlich um **Tag 6**. Der Mensch entsteht nach dieser Vorstellung aus einer Mischung männlicher und weiblicher Sekrete und geht aus einem kleinen Tropfen hervor.",
+   "source": "Skript Embryologie, S. 9"
+  },
+  {
+   "id": "ein-salerno",
+   "type": "single",
+   "question": "Wer beschrieb in „De Humana Natura“ die Entwicklung des Embryos in Bezug auf die Planeten und jeden Schwangerschaftsmonat?",
+   "options": [
+    {
+     "text": "Africanus von Salerno",
+     "correct": true
+    },
+    {
+     "text": "Leonardo da Vinci"
+    },
+    {
+     "text": "Hieronymus Fabricius"
+    },
+    {
+     "text": "William Harvey"
+    }
+   ],
+   "source": "Skript Embryologie, S. 9"
+  },
+  {
+   "id": "ein-davinci",
+   "type": "single",
+   "question": "Welchen Beitrag leistete Leonardo da Vinci zur Embryologie?",
+   "options": [
+    {
+     "text": "Zeichnungen von Uteruspräparaten mit Feten",
+     "correct": true
+    },
+    {
+     "text": "Entdeckung der Spermien im Mikroskop"
+    },
+    {
+     "text": "Beschreibung der drei Keimblätter"
+    },
+    {
+     "text": "Entdeckung der Säugetier-Oozyte im Ovar"
+    }
+   ],
+   "source": "Skript Embryologie, S. 10"
+  },
+  {
+   "id": "ein-harvey",
+   "type": "single",
+   "question": "Zu welchem (falschen) Schluss kam Harvey?",
+   "options": [
+    {
+     "text": "Embryonen werden vom Uterus sezerniert",
+     "correct": true
+    },
+    {
+     "text": "Embryonen kommen aus den Ovarien",
+     "explain": "Das erkannte De Graaf."
+    },
+    {
+     "text": "Im Spermium steckt ein winziger Mensch",
+     "explain": "Ham."
+    },
+    {
+     "text": "Es gibt nur ein Keimblatt"
+    }
+   ],
+   "explanation": "Harvey untersuchte **Hühnerembryonen** und die Entwicklung des **Damhirschs**. Er dachte, der Samen werde im Uterus in eine eiähnliche Substanz umgewandelt.",
+   "source": "Skript Embryologie, S. 10"
+  },
+  {
+   "id": "ein-degraaf",
+   "type": "single",
+   "question": "Welche Struktur ist nach De Graaf (1672) benannt?",
+   "options": [
+    {
+     "text": "Der sprungreife Follikel",
+     "correct": true
+    },
+    {
+     "text": "Der Gang der Urniere",
+     "explain": "Wolff-Gang."
+    },
+    {
+     "text": "Die Stammzotte der Plazenta"
+    },
+    {
+     "text": "Der Primitivknoten",
+     "explain": "Hensen-Knoten."
+    }
+   ],
+   "explanation": "De Graaf fand kleine Kammern im Uterus von Kaninchen und schloss, dass Embryonen aus den **Ovarien** kommen. Der sprungreife Follikel heißt bis heute Graaf-Follikel.",
+   "source": "Skript Embryologie, S. 11"
+  },
+  {
+   "id": "ein-malpighi",
+   "type": "single",
+   "question": "Wofür steht die Präformationstheorie (Malpighi, 1675)?",
+   "options": [
+    {
+     "text": "Im Ei steckt bereits ein vorgeformtes Miniaturwesen",
+     "correct": true
+    },
+    {
+     "text": "Der Embryo entsteht schrittweise aus Keimblättern"
+    },
+    {
+     "text": "Ei und Spermium sind beide nötig",
+     "explain": "Spallanzani."
+    },
+    {
+     "text": "Merkmale werden über Chromosomen vererbt",
+     "explain": "Sutton und Boveri."
+    }
+   ],
+   "explanation": "Malpighi glaubte, jedes Hühnerei enthalte ein Miniaturhühnchen. Ham übertrug die Idee 1677 auf das Spermium.",
+   "source": "Skript Embryologie, S. 11"
+  },
+  {
+   "id": "ein-ham",
+   "type": "single",
+   "question": "Wer entdeckte 1677 das Spermium und vermutete darin einen winzigen Menschen?",
+   "options": [
+    {
+     "text": "Ham",
+     "correct": true
+    },
+    {
+     "text": "Malpighi"
+    },
+    {
+     "text": "Spallanzani"
+    },
+    {
+     "text": "von Baer"
+    }
+   ],
+   "source": "Skript Embryologie, S. 11"
+  },
+  {
+   "id": "ein-wolff",
+   "type": "single",
+   "question": "Welche Strukturen tragen den Namen von Wolff (1759)?",
+   "options": [
+    {
+     "text": "Urniere und primärer Harnleiter",
+     "correct": true
+    },
+    {
+     "text": "Nachniere und Ureterknospe"
+    },
+    {
+     "text": "Uterus und Eileiter",
+     "explain": "Diese entstehen aus dem Müller-Gang."
+    },
+    {
+     "text": "Primitivknoten und Primitivgrube"
+    }
+   ],
+   "explanation": "**Genau:** Urniere (Wolff-Körper) und primärer Harnleiter (Wolff-Gang).\n\nWolff ließ den Embryo aus „Globuli“ entstehen, fand in unbefruchteten Eiern keine Embryonen und entwickelte den Begriff der **Keimblätter**.",
+   "source": "Skript Embryologie, S. 12"
+  },
+  {
+   "id": "ein-spallanzani",
+   "type": "single",
+   "question": "Was zeigte Spallanzani 1775?",
+   "options": [
+    {
+     "text": "Ei und Spermium sind beide nötig",
+     "correct": true
+    },
+    {
+     "text": "Der Embryo entsteht nur aus dem Ei"
+    },
+    {
+     "text": "Der Embryo entsteht nur aus dem Spermium"
+    },
+    {
+     "text": "Säugetiere haben keine Eizellen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 12",
+   "explanation": "**Genau:** Ei und Spermium sind beide für die Entwicklung nötig."
+  },
+  {
+   "id": "ein-pander",
+   "type": "single",
+   "question": "Wer entdeckte und benannte 1817 die verschiedenen Keimblätter des Embryos?",
+   "options": [
+    {
+     "text": "Christian Pander",
+     "correct": true
+    },
+    {
+     "text": "Karl von Baer"
+    },
+    {
+     "text": "Caspar Wolff",
+     "explain": "Er prägte den Begriff schon früher als Idee."
+    },
+    {
+     "text": "Wilhelm His"
+    }
+   ],
+   "source": "Skript Embryologie, S. 13"
+  },
+  {
+   "id": "ein-teratologie",
+   "type": "single",
+   "question": "Wer begründete 1818 die Teratologie?",
+   "options": [
+    {
+     "text": "Saint-Hilaire und Meckel",
+     "correct": true
+    },
+    {
+     "text": "Schleiden und Schwann"
+    },
+    {
+     "text": "Spemann und Mangold"
+    },
+    {
+     "text": "Sutton und Boveri"
+    }
+   ],
+   "explanation": "Teratologie = Lehre von den **Fehlbildungen** der menschlichen Entwicklung.",
+   "source": "Skript Embryologie, S. 13"
+  },
+  {
+   "id": "ein-baer",
+   "type": "multiple",
+   "question": "Was trifft auf Karl von Baer (1827) zu?",
+   "options": [
+    {
+     "text": "Er entdeckte die Säugetier-Oozyte im Eifollikel des Hundes",
+     "correct": true
+    },
+    {
+     "text": "Verschiedene Tierarten haben einander entsprechende Embryonalstadien",
+     "correct": true
+    },
+    {
+     "text": "Allgemeine Merkmale erscheinen vor spezifischen Merkmalen",
+     "correct": true
+    },
+    {
+     "text": "Er bewies, dass Keimzellen haploid sind"
+    },
+    {
+     "text": "Er beobachtete als Erster Spermien im Mikroskop"
+    },
+    {
+     "text": "Spezifische Merkmale erscheinen vor allgemeinen Merkmalen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 13"
+  },
+  {
+   "id": "ein-zelltheorie",
+   "type": "single",
+   "question": "Was besagt die Zelltheorie von Schleiden und Schwann (1839)?",
+   "options": [
+    {
+     "text": "Der Körper besteht aus Zellen und Zellprodukten",
+     "correct": true
+    },
+    {
+     "text": "Jede Körperzelle enthält 46 Chromosomen"
+    },
+    {
+     "text": "Zellen entstehen spontan aus Körperflüssigkeit"
+    },
+    {
+     "text": "Jede Zelle enthält einen Miniaturkörper"
+    }
+   ],
+   "explanation": "**Genau:** Der gesamte Körper besteht aus Zellen und Zellprodukten.\n\nFolge für die Embryologie: Der Embryo geht aus **einer einzelnen Zelle** hervor, die viele Teilungen durchläuft.",
+   "source": "Skript Embryologie, S. 14"
+  },
+  {
+   "id": "ein-his",
+   "type": "single",
+   "question": "Wodurch wurde Wilhelm His (1831–1904) bekannt?",
+   "options": [
+    {
+     "text": "Neue Gewebeaufbereitung, Rekonstruktionsmodelle",
+     "correct": true
+    },
+    {
+     "text": "Entdeckung des Organisators, Versuche an Amphibien"
+    },
+    {
+     "text": "Chromosomentheorie der Vererbung"
+    },
+    {
+     "text": "Entdeckung der Trisomie 21"
+    }
+   ],
+   "source": "Skript Embryologie, S. 14",
+   "explanation": "**Genau:** Bessere Gewebeaufbereitung und Rekonstruktionsmodelle."
+  },
+  {
+   "id": "ein-spemann",
+   "type": "single",
+   "question": "Wofür erhielt Spemann den Nobelpreis?",
+   "options": [
+    {
+     "text": "Für die Entdeckung der Induktion",
+     "correct": true
+    },
+    {
+     "text": "Für die Entdeckung der Meiose"
+    },
+    {
+     "text": "Für die Zelltheorie"
+    },
+    {
+     "text": "Für die Entdeckung der 46 Chromosomen"
+    }
+   ],
+   "explanation": "Mit **Hilde Mangold** zeigte er, dass ein Gewebe („Organisator“) die Entwicklung eines Nachbargewebes auslösen kann. Beim Menschen ist die **Chorda dorsalis** ein solcher Induktor für das Neuralgewebe.\nHinweis: Das Skript nennt auf S. 14 das Jahr 1935, auf S. 106 das Jahr 1936. Richtig ist **1935**.",
+   "source": "Skript Embryologie, S. 14 und 106"
+  },
+  {
+   "id": "ein-mendel",
+   "type": "single",
+   "question": "Wann veröffentlichte Mendel die Regeln der Vererbung?",
+   "options": [
+    {
+     "text": "1865",
+     "correct": true
+    },
+    {
+     "text": "1775"
+    },
+    {
+     "text": "1902"
+    },
+    {
+     "text": "1956"
+    }
+   ],
+   "source": "Skript Embryologie, S. 14"
+  },
+  {
+   "id": "ein-flemming",
+   "type": "single",
+   "question": "Wer entdeckte 1878 die Chromosomen und ihre Rolle bei der Befruchtung?",
+   "options": [
+    {
+     "text": "Flemming",
+     "correct": true
+    },
+    {
+     "text": "van Beneden",
+     "explain": "Er beschrieb 1883 Merkmale der Meiose."
+    },
+    {
+     "text": "Lejeune"
+    },
+    {
+     "text": "Tjio"
+    }
+   ],
+   "source": "Skript Embryologie, S. 15"
+  },
+  {
+   "id": "ein-tjio",
+   "type": "single",
+   "question": "Was zeigten Tjio und Levan 1956?",
+   "options": [
+    {
+     "text": "Der Mensch hat 46 Chromosomen",
+     "correct": true
+    },
+    {
+     "text": "Bei Down-Syndrom liegen 47 Chromosomen vor",
+     "explain": "Lejeune, 1959."
+    },
+    {
+     "text": "Chromosomen tragen die Erbanlagen",
+     "explain": "Sutton und Boveri, 1902."
+    },
+    {
+     "text": "DNA ist Trägerin der Erbinformation",
+     "explain": "Avery, 1944."
+    }
+   ],
+   "source": "Skript Embryologie, S. 15",
+   "explanation": "**Genau:** Normale menschliche Körperzellen haben 46 Chromosomen."
+  },
+  {
+   "id": "ein-lejeune",
+   "type": "single",
+   "question": "Was entdeckte Lejeune 1959?",
+   "options": [
+    {
+     "text": "47 Chromosomen beim Down-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "45 Chromosomen beim Turner-Syndrom"
+    },
+    {
+     "text": "Das Philadelphia-Chromosom"
+    },
+    {
+     "text": "Die Meiose"
+    }
+   ],
+   "source": "Skript Embryologie, S. 15"
+  },
+  {
+   "id": "ein-19jh",
+   "type": "matching",
+   "question": "Ordne die Forscher ihren Entdeckungen zu.",
+   "pairs": [
+    {
+     "left": "Flemming (1878)",
+     "right": "Entdeckung der Chromosomen"
+    },
+    {
+     "left": "van Beneden (1883)",
+     "right": "Merkmale der Meiose"
+    },
+    {
+     "left": "Sutton und Boveri (1902)",
+     "right": "Chromosomentheorie der Vererbung"
+    },
+    {
+     "left": "Tjio und Levan (1956)",
+     "right": "46 Chromosomen beim Menschen"
+    },
+    {
+     "left": "Lejeune (1959)",
+     "right": "47 Chromosomen beim Down-Syndrom"
+    }
+   ],
+   "source": "Skript Embryologie, S. 15"
+  },
+  {
+   "id": "ein-neuzeit",
+   "type": "matching",
+   "question": "Ordne die Forscher der Neuzeit ihren Ideen zu.",
+   "pairs": [
+    {
+     "left": "De Graaf",
+     "right": "Embryonen kommen aus den Ovarien"
+    },
+    {
+     "left": "Malpighi",
+     "right": "Miniaturhühnchen im Ei"
+    },
+    {
+     "left": "Ham",
+     "right": "Winziger Mensch im Spermium"
+    },
+    {
+     "left": "Wolff",
+     "right": "Keimblätter entstehen aus Globuli"
+    },
+    {
+     "left": "Spallanzani",
+     "right": "Ei und Spermium sind beide nötig"
+    }
+   ],
+   "source": "Skript Embryologie, S. 11–12"
+  },
+  {
+   "id": "ein-chronologie",
+   "type": "order",
+   "question": "Bringe die Meilensteine in die zeitliche Reihenfolge.",
+   "items": [
+    "Graaf-Follikel (1672)",
+    "Säugetier-Oozyte (1827)",
+    "Mendels Regeln (1865)",
+    "Entdeckung der Chromosomen (1878)",
+    "Chromosomentheorie (1902)",
+    "46 Chromosomen (1956)",
+    "Trisomie 21 (1959)"
+   ],
+   "source": "Skript Embryologie, S. 11–15"
+  },
+  {
+   "id": "ein-forschung",
+   "type": "multiple",
+   "question": "Welche Themen nennt das Skript als heutige Forschungsgebiete der Embryologie?",
+   "options": [
+    {
+     "text": "Stammzellforschung",
+     "correct": true
+    },
+    {
+     "text": "Neuroembryologie",
+     "correct": true
+    },
+    {
+     "text": "Frühe Kardiogenese und Herzfehler",
+     "correct": true
+    },
+    {
+     "text": "Entwicklung des Immunsystems",
+     "correct": true
+    },
+    {
+     "text": "Präformationstheorie",
+     "explain": "Historische Idee."
+    },
+    {
+     "text": "Suche nach dem Homunkulus im Spermium"
+    },
+    {
+     "text": "Entstehung des Keims aus Menstruationsblut"
+    }
+   ],
+   "source": "Skript Embryologie, S. 16"
+  },
+  {
+   "id": "ein-achsen-embryo",
+   "type": "image",
+   "question": "Ordne die Lage- und Richtungsbezeichnungen am Embryo zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 16.1,
+     "y": 10.2,
+     "answer": "Kranial"
+    },
+    {
+     "n": 2,
+     "x": 91.2,
+     "y": 29.9,
+     "answer": "Dorsal"
+    },
+    {
+     "n": 3,
+     "x": 21.8,
+     "y": 60.6,
+     "answer": "Ventral"
+    },
+    {
+     "n": 4,
+     "x": 55.4,
+     "y": 92.8,
+     "answer": "Kaudal"
+    }
+   ],
+   "distractors": [
+    "Superior",
+    "Medial"
+   ],
+   "image": "images/ach-embryo.jpg",
+   "explanation": "Am gekrümmten Embryo sagt man **kranial** und **kaudal** (statt superior und inferior), **dorsal** und **ventral** (statt posterior und anterior).",
+   "source": "Skript Embryologie, S. 22"
+  },
+  {
+   "id": "ein-achsen-mensch",
+   "type": "image",
+   "question": "Ordne die Richtungsbezeichnungen am stehenden Menschen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 51.1,
+     "y": 6.9,
+     "answer": "Superior"
+    },
+    {
+     "n": 2,
+     "x": 21.2,
+     "y": 48.4,
+     "answer": "Anterior"
+    },
+    {
+     "n": 3,
+     "x": 82.2,
+     "y": 48.4,
+     "answer": "Posterior"
+    },
+    {
+     "n": 4,
+     "x": 49.0,
+     "y": 95.2,
+     "answer": "Inferior"
+    }
+   ],
+   "distractors": [
+    "Kranial",
+    "Dorsal"
+   ],
+   "image": "images/ach-mensch.jpg",
+   "source": "Skript Embryologie, S. 22"
+  },
+  {
+   "id": "ein-schnitte",
+   "type": "image",
+   "question": "Ordne die Schnittebenen und Richtungen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.3,
+     "y": 11.8,
+     "answer": "Sagittalebene"
+    },
+    {
+     "n": 2,
+     "x": 37.7,
+     "y": 32.6,
+     "answer": "Lateral"
+    },
+    {
+     "n": 3,
+     "x": 12.3,
+     "y": 91.0,
+     "answer": "Medianschnitt"
+    },
+    {
+     "n": 4,
+     "x": 87.8,
+     "y": 91.0,
+     "answer": "Frontalschnitt"
+    },
+    {
+     "n": 5,
+     "x": 51.1,
+     "y": 91.6,
+     "answer": "Transversalschnitt"
+    }
+   ],
+   "image": "images/ach-schnitte.jpg",
+   "explanation": "**Medianschnitt:** genau durch die Mitte, teilt in rechts und links.\n**Sagittalebene:** parallel dazu, seitlich versetzt.\n**Transversalschnitt:** quer, teilt in kranial und kaudal.\n**Frontalschnitt:** teilt in ventral und dorsal.",
+   "source": "Skript Embryologie, S. 22"
+  }
+ ]
+}

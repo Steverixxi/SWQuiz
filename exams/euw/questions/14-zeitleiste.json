@@ -1,0 +1,1828 @@
+{
+ "chapter": "Zeitleiste – Was passiert wann?",
+ "source": "Skript Embryologie, S. 19–21, 43–151",
+ "questions": [
+  {
+   "id": "zei-wann-t1",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Befruchtung, Zygote?",
+   "options": [
+    {
+     "text": "Tag 1",
+     "correct": true
+    },
+    {
+     "text": "Tag 4",
+     "explain": "Frühe Blastozyste, Hohlraum entsteht (Stadium 3)."
+    },
+    {
+     "text": "Tag 5",
+     "explain": "Späte Blastozyste schlüpft aus der Zona pellucida."
+    },
+    {
+     "text": "Tag 16",
+     "explain": "Mesodermzellen wandern ein (Stadium 7)."
+    }
+   ],
+   "explanation": "**Tag 1:** Befruchtung, Zygote (Stadium 1).\nIn der Ampulle des Eileiters. Die 2. Reifeteilung wird beendet.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t2",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Zygote teilt sich, 2- bis 4-Zell-Stadium?",
+   "options": [
+    {
+     "text": "Tag 2",
+     "correct": true
+    },
+    {
+     "text": "Tag 5",
+     "explain": "Späte Blastozyste schlüpft aus der Zona pellucida."
+    },
+    {
+     "text": "Tag 6",
+     "explain": "Anheftung an das Endometrium, Implantation beginnt (Stadium 4)."
+    },
+    {
+     "text": "Tag 22",
+     "explain": "Herz beginnt zu schlagen, Neuralfalten verschmelzen (Stadium 10)."
+    }
+   ],
+   "explanation": "**Tag 2:** Zygote teilt sich, 2- bis 4-Zell-Stadium (Stadium 2).\nDas Genom des Embryos wird aktiv.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t3",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: 8 bis 16 Zellen, Kompaktierung, Morula?",
+   "options": [
+    {
+     "text": "Tag 3",
+     "correct": true
+    },
+    {
+     "text": "Tag 6",
+     "explain": "Anheftung an das Endometrium, Implantation beginnt (Stadium 4)."
+    },
+    {
+     "text": "Tag 7",
+     "explain": "Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten (Stadium 5 beginnt)."
+    },
+    {
+     "text": "Tag 15",
+     "explain": "Primitivstreifen, erste ausbleibende Menstruation."
+    }
+   ],
+   "explanation": "**Tag 3:** 8 bis 16 Zellen, Kompaktierung, Morula.\nCadherine halten die Zellen zusammen.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t4",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Frühe Blastozyste, Hohlraum entsteht?",
+   "options": [
+    {
+     "text": "Tag 4",
+     "correct": true
+    },
+    {
+     "text": "Tag 1",
+     "explain": "Befruchtung, Zygote (Stadium 1)."
+    },
+    {
+     "text": "Tag 7",
+     "explain": "Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten (Stadium 5 beginnt)."
+    },
+    {
+     "text": "Tag 26",
+     "explain": "Drei Pharyngealbögen, Armknospen erscheinen (Stadium 12)."
+    }
+   ],
+   "explanation": "**Tag 4:** Frühe Blastozyste, Hohlraum entsteht (Stadium 3).\nLaut Text S. 46 ist an Tag 4 noch das 16-Zell-Stadium (Morula). Übergang.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t5",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Späte Blastozyste schlüpft aus der Zona pellucida?",
+   "options": [
+    {
+     "text": "Tag 5",
+     "correct": true
+    },
+    {
+     "text": "Tag 2",
+     "explain": "Zygote teilt sich, 2- bis 4-Zell-Stadium (Stadium 2)."
+    },
+    {
+     "text": "Tag 8",
+     "explain": "Amnionhöhle und zweischichtige Keimscheibe."
+    },
+    {
+     "text": "Tag 24",
+     "explain": "Rostraler Neuroporus schließt sich, zwei Pharyngealbögen (Stadium 11)."
+    }
+   ],
+   "explanation": "**Tag 5:** Späte Blastozyste schlüpft aus der Zona pellucida.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t6",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Anheftung an das Endometrium, Implantation beginnt?",
+   "options": [
+    {
+     "text": "Tag 6",
+     "correct": true
+    },
+    {
+     "text": "Tag 3",
+     "explain": "8 bis 16 Zellen, Kompaktierung, Morula."
+    },
+    {
+     "text": "Tag 9",
+     "explain": "Lakunen im Synzytiotrophoblasten, primärer Dottersack."
+    },
+    {
+     "text": "Tag 28",
+     "explain": "Beinknospen, Neuroporus posterior schließt sich (Stadium 13)."
+    }
+   ],
+   "explanation": "**Tag 6:** Anheftung an das Endometrium, Implantation beginnt (Stadium 4).\nMit dem polaren Trophoblasten.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t7",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten?",
+   "options": [
+    {
+     "text": "Tag 7",
+     "correct": true
+    },
+    {
+     "text": "Tag 4",
+     "explain": "Frühe Blastozyste, Hohlraum entsteht (Stadium 3)."
+    },
+    {
+     "text": "Tag 10",
+     "explain": "Vollständig eingebettet, Schlusskoagulum."
+    },
+    {
+     "text": "Tag 24",
+     "explain": "Rostraler Neuroporus schließt sich, zwei Pharyngealbögen (Stadium 11)."
+    }
+   ],
+   "explanation": "**Tag 7:** Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten (Stadium 5 beginnt).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t8",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Amnionhöhle und zweischichtige Keimscheibe?",
+   "options": [
+    {
+     "text": "Tag 8",
+     "correct": true
+    },
+    {
+     "text": "Tag 5",
+     "explain": "Späte Blastozyste schlüpft aus der Zona pellucida."
+    },
+    {
+     "text": "Tag 11",
+     "explain": "Mütterliches Blut im lakunären Netzwerk."
+    },
+    {
+     "text": "Tag 22",
+     "explain": "Herz beginnt zu schlagen, Neuralfalten verschmelzen (Stadium 10)."
+    }
+   ],
+   "explanation": "**Tag 8:** Amnionhöhle und zweischichtige Keimscheibe.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t9",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Lakunen im Synzytiotrophoblasten, primärer Dottersack?",
+   "options": [
+    {
+     "text": "Tag 9",
+     "correct": true
+    },
+    {
+     "text": "Tag 6",
+     "explain": "Anheftung an das Endometrium, Implantation beginnt (Stadium 4)."
+    },
+    {
+     "text": "Tag 12",
+     "explain": "Extraembryonales Mesoderm mit Zölom."
+    },
+    {
+     "text": "Tag 18",
+     "explain": "Neuralplatte, Chorda dorsalis bildet sich (Stadium 8)."
+    }
+   ],
+   "explanation": "**Tag 9:** Lakunen im Synzytiotrophoblasten, primärer Dottersack.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t10",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Vollständig eingebettet, Schlusskoagulum?",
+   "options": [
+    {
+     "text": "Tag 10",
+     "correct": true
+    },
+    {
+     "text": "Tag 7",
+     "explain": "Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten (Stadium 5 beginnt)."
+    },
+    {
+     "text": "Tag 13",
+     "explain": "Primäre Zotten, sekundärer Dottersack (Stadium 6 beginnt)."
+    },
+    {
+     "text": "Tag 5",
+     "explain": "Späte Blastozyste schlüpft aus der Zona pellucida."
+    }
+   ],
+   "explanation": "**Tag 10:** Vollständig eingebettet, Schlusskoagulum.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t11",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Mütterliches Blut im lakunären Netzwerk?",
+   "options": [
+    {
+     "text": "Tag 11",
+     "correct": true
+    },
+    {
+     "text": "Tag 8",
+     "explain": "Amnionhöhle und zweischichtige Keimscheibe."
+    },
+    {
+     "text": "Tag 14",
+     "explain": "Haftstiel, vorderer Randbogen."
+    },
+    {
+     "text": "Tag 28",
+     "explain": "Beinknospen, Neuroporus posterior schließt sich (Stadium 13)."
+    }
+   ],
+   "explanation": "**Tag 11:** Mütterliches Blut im lakunären Netzwerk.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t12",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Extraembryonales Mesoderm mit Zölom?",
+   "options": [
+    {
+     "text": "Tag 12",
+     "correct": true
+    },
+    {
+     "text": "Tag 9",
+     "explain": "Lakunen im Synzytiotrophoblasten, primärer Dottersack."
+    },
+    {
+     "text": "Tag 15",
+     "explain": "Primitivstreifen, erste ausbleibende Menstruation."
+    },
+    {
+     "text": "Tag 3",
+     "explain": "8 bis 16 Zellen, Kompaktierung, Morula."
+    }
+   ],
+   "explanation": "**Tag 12:** Extraembryonales Mesoderm mit Zölom.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t13",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Primäre Zotten, sekundärer Dottersack?",
+   "options": [
+    {
+     "text": "Tag 13",
+     "correct": true
+    },
+    {
+     "text": "Tag 10",
+     "explain": "Vollständig eingebettet, Schlusskoagulum."
+    },
+    {
+     "text": "Tag 16",
+     "explain": "Mesodermzellen wandern ein (Stadium 7)."
+    },
+    {
+     "text": "Tag 26",
+     "explain": "Drei Pharyngealbögen, Armknospen erscheinen (Stadium 12)."
+    }
+   ],
+   "explanation": "**Tag 13:** Primäre Zotten, sekundärer Dottersack (Stadium 6 beginnt).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t14",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Haftstiel, vorderer Randbogen?",
+   "options": [
+    {
+     "text": "Tag 14",
+     "correct": true
+    },
+    {
+     "text": "Tag 11",
+     "explain": "Mütterliches Blut im lakunären Netzwerk."
+    },
+    {
+     "text": "Tag 17",
+     "explain": "Dreischichtiger Embryo."
+    },
+    {
+     "text": "Tag 7",
+     "explain": "Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten (Stadium 5 beginnt)."
+    }
+   ],
+   "explanation": "**Tag 14:** Haftstiel, vorderer Randbogen.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t15",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Primitivstreifen, erste ausbleibende Menstruation?",
+   "options": [
+    {
+     "text": "Tag 15",
+     "correct": true
+    },
+    {
+     "text": "Tag 12",
+     "explain": "Extraembryonales Mesoderm mit Zölom."
+    },
+    {
+     "text": "Tag 18",
+     "explain": "Neuralplatte, Chorda dorsalis bildet sich (Stadium 8)."
+    },
+    {
+     "text": "Tag 3",
+     "explain": "8 bis 16 Zellen, Kompaktierung, Morula."
+    }
+   ],
+   "explanation": "**Tag 15:** Primitivstreifen, erste ausbleibende Menstruation.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t16",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Mesodermzellen wandern ein?",
+   "options": [
+    {
+     "text": "Tag 16",
+     "correct": true
+    },
+    {
+     "text": "Tag 13",
+     "explain": "Primäre Zotten, sekundärer Dottersack (Stadium 6 beginnt)."
+    },
+    {
+     "text": "Tag 12",
+     "explain": "Extraembryonales Mesoderm mit Zölom."
+    },
+    {
+     "text": "Tag 10",
+     "explain": "Vollständig eingebettet, Schlusskoagulum."
+    }
+   ],
+   "explanation": "**Tag 16:** Mesodermzellen wandern ein (Stadium 7).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t17",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Dreischichtiger Embryo?",
+   "options": [
+    {
+     "text": "Tag 17",
+     "correct": true
+    },
+    {
+     "text": "Tag 14",
+     "explain": "Haftstiel, vorderer Randbogen."
+    },
+    {
+     "text": "Tag 20",
+     "explain": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt (Stadium 9)."
+    },
+    {
+     "text": "Tag 1",
+     "explain": "Befruchtung, Zygote (Stadium 1)."
+    }
+   ],
+   "explanation": "**Tag 17:** Dreischichtiger Embryo.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t18",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Neuralplatte, Chorda dorsalis bildet sich?",
+   "options": [
+    {
+     "text": "Tag 18",
+     "correct": true
+    },
+    {
+     "text": "Tag 15",
+     "explain": "Primitivstreifen, erste ausbleibende Menstruation."
+    },
+    {
+     "text": "Tag 14",
+     "explain": "Haftstiel, vorderer Randbogen."
+    },
+    {
+     "text": "Tag 11",
+     "explain": "Mütterliches Blut im lakunären Netzwerk."
+    }
+   ],
+   "explanation": "**Tag 18:** Neuralplatte, Chorda dorsalis bildet sich (Stadium 8).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t20",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Erste Somiten, Gehirnanlage, Schilddrüse beginnt?",
+   "options": [
+    {
+     "text": "Tag 20",
+     "correct": true
+    },
+    {
+     "text": "Tag 17",
+     "explain": "Dreischichtiger Embryo."
+    },
+    {
+     "text": "Tag 16",
+     "explain": "Mesodermzellen wandern ein (Stadium 7)."
+    },
+    {
+     "text": "Tag 12",
+     "explain": "Extraembryonales Mesoderm mit Zölom."
+    }
+   ],
+   "explanation": "**Tag 20:** Erste Somiten, Gehirnanlage, Schilddrüse beginnt (Stadium 9).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t22",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Herz beginnt zu schlagen, Neuralfalten verschmelzen?",
+   "options": [
+    {
+     "text": "Tag 22",
+     "correct": true
+    },
+    {
+     "text": "Tag 18",
+     "explain": "Neuralplatte, Chorda dorsalis bildet sich (Stadium 8)."
+    },
+    {
+     "text": "Tag 26",
+     "explain": "Drei Pharyngealbögen, Armknospen erscheinen (Stadium 12)."
+    },
+    {
+     "text": "Tag 5",
+     "explain": "Späte Blastozyste schlüpft aus der Zona pellucida."
+    }
+   ],
+   "explanation": "**Tag 22:** Herz beginnt zu schlagen, Neuralfalten verschmelzen (Stadium 10).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t24",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Rostraler Neuroporus schließt sich, zwei Pharyngealbögen?",
+   "options": [
+    {
+     "text": "Tag 24",
+     "correct": true
+    },
+    {
+     "text": "Tag 20",
+     "explain": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt (Stadium 9)."
+    },
+    {
+     "text": "Tag 28",
+     "explain": "Beinknospen, Neuroporus posterior schließt sich (Stadium 13)."
+    },
+    {
+     "text": "Tag 1",
+     "explain": "Befruchtung, Zygote (Stadium 1)."
+    }
+   ],
+   "explanation": "**Tag 24:** Rostraler Neuroporus schließt sich, zwei Pharyngealbögen (Stadium 11).\nDer Text auf S. 139 nennt für den Verschluss Tag 26.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t26",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Drei Pharyngealbögen, Armknospen erscheinen?",
+   "options": [
+    {
+     "text": "Tag 26",
+     "correct": true
+    },
+    {
+     "text": "Tag 22",
+     "explain": "Herz beginnt zu schlagen, Neuralfalten verschmelzen (Stadium 10)."
+    },
+    {
+     "text": "Tag 20",
+     "explain": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt (Stadium 9)."
+    },
+    {
+     "text": "Tag 9",
+     "explain": "Lakunen im Synzytiotrophoblasten, primärer Dottersack."
+    }
+   ],
+   "explanation": "**Tag 26:** Drei Pharyngealbögen, Armknospen erscheinen (Stadium 12).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-wann-t28",
+   "type": "single",
+   "question": "An welchem Tag nach der Befruchtung: Beinknospen, Neuroporus posterior schließt sich?",
+   "options": [
+    {
+     "text": "Tag 28",
+     "correct": true
+    },
+    {
+     "text": "Tag 24",
+     "explain": "Rostraler Neuroporus schließt sich, zwei Pharyngealbögen (Stadium 11)."
+    },
+    {
+     "text": "Tag 22",
+     "explain": "Herz beginnt zu schlagen, Neuralfalten verschmelzen (Stadium 10)."
+    },
+    {
+     "text": "Tag 5",
+     "explain": "Späte Blastozyste schlüpft aus der Zona pellucida."
+    }
+   ],
+   "explanation": "**Tag 28:** Beinknospen, Neuroporus posterior schließt sich (Stadium 13).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t1",
+   "type": "single",
+   "question": "Was ist typisch für Tag 1 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Befruchtung, Zygote",
+     "correct": true
+    },
+    {
+     "text": "8 bis 16 Zellen, Kompaktierung, Morula",
+     "explain": "Tag 3."
+    },
+    {
+     "text": "Späte Blastozyste schlüpft aus der Zona pellucida",
+     "explain": "Tag 5."
+    },
+    {
+     "text": "Mütterliches Blut im lakunären Netzwerk",
+     "explain": "Tag 11."
+    }
+   ],
+   "explanation": "**Tag 1:** Befruchtung, Zygote (Stadium 1).\nIn der Ampulle des Eileiters. Die 2. Reifeteilung wird beendet.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t2",
+   "type": "single",
+   "question": "Was ist typisch für Tag 2 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Zygote teilt sich, 2- bis 4-Zell-Stadium",
+     "correct": true
+    },
+    {
+     "text": "Frühe Blastozyste, Hohlraum entsteht",
+     "explain": "Tag 4."
+    },
+    {
+     "text": "Anheftung an das Endometrium, Implantation beginnt",
+     "explain": "Tag 6."
+    },
+    {
+     "text": "Amnionhöhle und zweischichtige Keimscheibe",
+     "explain": "Tag 8."
+    }
+   ],
+   "explanation": "**Tag 2:** Zygote teilt sich, 2- bis 4-Zell-Stadium (Stadium 2).\nDas Genom des Embryos wird aktiv.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t3",
+   "type": "single",
+   "question": "Was ist typisch für Tag 3 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "8 bis 16 Zellen, Kompaktierung, Morula",
+     "correct": true
+    },
+    {
+     "text": "Befruchtung, Zygote",
+     "explain": "Tag 1."
+    },
+    {
+     "text": "Anheftung an das Endometrium, Implantation beginnt",
+     "explain": "Tag 6."
+    },
+    {
+     "text": "Extraembryonales Mesoderm mit Zölom",
+     "explain": "Tag 12."
+    }
+   ],
+   "explanation": "**Tag 3:** 8 bis 16 Zellen, Kompaktierung, Morula.\nCadherine halten die Zellen zusammen.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t4",
+   "type": "single",
+   "question": "Was ist typisch für Tag 4 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Frühe Blastozyste, Hohlraum entsteht",
+     "correct": true
+    },
+    {
+     "text": "Zygote teilt sich, 2- bis 4-Zell-Stadium",
+     "explain": "Tag 2."
+    },
+    {
+     "text": "Befruchtung, Zygote",
+     "explain": "Tag 1."
+    },
+    {
+     "text": "Lakunen im Synzytiotrophoblasten, primärer Dottersack",
+     "explain": "Tag 9."
+    }
+   ],
+   "explanation": "**Tag 4:** Frühe Blastozyste, Hohlraum entsteht (Stadium 3).\nLaut Text S. 46 ist an Tag 4 noch das 16-Zell-Stadium (Morula). Übergang.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t5",
+   "type": "single",
+   "question": "Was ist typisch für Tag 5 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Blastozyste schlüpft aus der Zona pellucida",
+     "correct": true
+    },
+    {
+     "text": "8 bis 16 Zellen, Kompaktierung, Morula",
+     "explain": "Tag 3."
+    },
+    {
+     "text": "Zygote teilt sich, 2- bis 4-Zell-Stadium",
+     "explain": "Tag 2."
+    },
+    {
+     "text": "Befruchtung, Zygote",
+     "explain": "Tag 1."
+    }
+   ],
+   "explanation": "**Tag 5:** Späte Blastozyste schlüpft aus der Zona pellucida.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t6",
+   "type": "single",
+   "question": "Was ist typisch für Tag 6 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Anheftung an das Endometrium",
+     "correct": true
+    },
+    {
+     "text": "Frühe Blastozyste, Hohlraum entsteht",
+     "explain": "Tag 4."
+    },
+    {
+     "text": "8 bis 16 Zellen, Kompaktierung, Morula",
+     "explain": "Tag 3."
+    },
+    {
+     "text": "Vollständig eingebettet, Schlusskoagulum",
+     "explain": "Tag 10."
+    }
+   ],
+   "explanation": "**Tag 6:** Anheftung an das Endometrium, Implantation beginnt (Stadium 4).\nMit dem polaren Trophoblasten.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t7",
+   "type": "single",
+   "question": "Was ist typisch für Tag 7 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Hypoblast entsteht, Trophoblast teilt sich auf",
+     "correct": true
+    },
+    {
+     "text": "Späte Blastozyste schlüpft aus der Zona pellucida",
+     "explain": "Tag 5."
+    },
+    {
+     "text": "Frühe Blastozyste, Hohlraum entsteht",
+     "explain": "Tag 4."
+    },
+    {
+     "text": "Extraembryonales Mesoderm mit Zölom",
+     "explain": "Tag 12."
+    }
+   ],
+   "explanation": "**Tag 7:** Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten (Stadium 5 beginnt).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t8",
+   "type": "single",
+   "question": "Was ist typisch für Tag 8 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Amnionhöhle und zweischichtige Keimscheibe",
+     "correct": true
+    },
+    {
+     "text": "Anheftung an das Endometrium, Implantation beginnt",
+     "explain": "Tag 6."
+    },
+    {
+     "text": "Späte Blastozyste schlüpft aus der Zona pellucida",
+     "explain": "Tag 5."
+    },
+    {
+     "text": "8 bis 16 Zellen, Kompaktierung, Morula",
+     "explain": "Tag 3."
+    }
+   ],
+   "explanation": "**Tag 8:** Amnionhöhle und zweischichtige Keimscheibe.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t9",
+   "type": "single",
+   "question": "Was ist typisch für Tag 9 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Lakunen im Synzytiotrophoblasten, primärer Dottersack",
+     "correct": true
+    },
+    {
+     "text": "Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten",
+     "explain": "Tag 7."
+    },
+    {
+     "text": "Anheftung an das Endometrium, Implantation beginnt",
+     "explain": "Tag 6."
+    },
+    {
+     "text": "Primäre Zotten, sekundärer Dottersack",
+     "explain": "Tag 13."
+    }
+   ],
+   "explanation": "**Tag 9:** Lakunen im Synzytiotrophoblasten, primärer Dottersack.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t10",
+   "type": "single",
+   "question": "Was ist typisch für Tag 10 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Vollständig eingebettet, Schlusskoagulum",
+     "correct": true
+    },
+    {
+     "text": "Amnionhöhle und zweischichtige Keimscheibe",
+     "explain": "Tag 8."
+    },
+    {
+     "text": "Hypoblast entsteht, Trophoblast teilt sich in zwei Schichten",
+     "explain": "Tag 7."
+    },
+    {
+     "text": "Primitivstreifen, erste ausbleibende Menstruation",
+     "explain": "Tag 15."
+    }
+   ],
+   "explanation": "**Tag 10:** Vollständig eingebettet, Schlusskoagulum.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t11",
+   "type": "single",
+   "question": "Was ist typisch für Tag 11 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Mütterliches Blut im lakunären Netzwerk",
+     "correct": true
+    },
+    {
+     "text": "Lakunen im Synzytiotrophoblasten, primärer Dottersack",
+     "explain": "Tag 9."
+    },
+    {
+     "text": "Amnionhöhle und zweischichtige Keimscheibe",
+     "explain": "Tag 8."
+    },
+    {
+     "text": "Primitivstreifen, erste ausbleibende Menstruation",
+     "explain": "Tag 15."
+    }
+   ],
+   "explanation": "**Tag 11:** Mütterliches Blut im lakunären Netzwerk.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t12",
+   "type": "single",
+   "question": "Was ist typisch für Tag 12 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Extraembryonales Mesoderm mit Zölom",
+     "correct": true
+    },
+    {
+     "text": "Vollständig eingebettet, Schlusskoagulum",
+     "explain": "Tag 10."
+    },
+    {
+     "text": "Lakunen im Synzytiotrophoblasten, primärer Dottersack",
+     "explain": "Tag 9."
+    },
+    {
+     "text": "Amnionhöhle und zweischichtige Keimscheibe",
+     "explain": "Tag 8."
+    }
+   ],
+   "explanation": "**Tag 12:** Extraembryonales Mesoderm mit Zölom.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t13",
+   "type": "single",
+   "question": "Was ist typisch für Tag 13 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Primäre Zotten, sekundärer Dottersack",
+     "correct": true
+    },
+    {
+     "text": "Mütterliches Blut im lakunären Netzwerk",
+     "explain": "Tag 11."
+    },
+    {
+     "text": "Vollständig eingebettet, Schlusskoagulum",
+     "explain": "Tag 10."
+    },
+    {
+     "text": "Dreischichtiger Embryo",
+     "explain": "Tag 17."
+    }
+   ],
+   "explanation": "**Tag 13:** Primäre Zotten, sekundärer Dottersack (Stadium 6 beginnt).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t14",
+   "type": "single",
+   "question": "Was ist typisch für Tag 14 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Haftstiel, vorderer Randbogen",
+     "correct": true
+    },
+    {
+     "text": "Extraembryonales Mesoderm mit Zölom",
+     "explain": "Tag 12."
+    },
+    {
+     "text": "Mütterliches Blut im lakunären Netzwerk",
+     "explain": "Tag 11."
+    },
+    {
+     "text": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt",
+     "explain": "Tag 20."
+    }
+   ],
+   "explanation": "**Tag 14:** Haftstiel, vorderer Randbogen.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t15",
+   "type": "single",
+   "question": "Was ist typisch für Tag 15 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Primitivstreifen, erste ausbleibende Menstruation",
+     "correct": true
+    },
+    {
+     "text": "Primäre Zotten, sekundärer Dottersack",
+     "explain": "Tag 13."
+    },
+    {
+     "text": "Extraembryonales Mesoderm mit Zölom",
+     "explain": "Tag 12."
+    },
+    {
+     "text": "Amnionhöhle und zweischichtige Keimscheibe",
+     "explain": "Tag 8."
+    }
+   ],
+   "explanation": "**Tag 15:** Primitivstreifen, erste ausbleibende Menstruation.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t16",
+   "type": "single",
+   "question": "Was ist typisch für Tag 16 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Mesodermzellen wandern ein",
+     "correct": true
+    },
+    {
+     "text": "Haftstiel, vorderer Randbogen",
+     "explain": "Tag 14."
+    },
+    {
+     "text": "Primäre Zotten, sekundärer Dottersack",
+     "explain": "Tag 13."
+    },
+    {
+     "text": "Herz beginnt zu schlagen, Neuralfalten verschmelzen",
+     "explain": "Tag 22."
+    }
+   ],
+   "explanation": "**Tag 16:** Mesodermzellen wandern ein (Stadium 7).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t17",
+   "type": "single",
+   "question": "Was ist typisch für Tag 17 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Dreischichtiger Embryo",
+     "correct": true
+    },
+    {
+     "text": "Primitivstreifen, erste ausbleibende Menstruation",
+     "explain": "Tag 15."
+    },
+    {
+     "text": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt",
+     "explain": "Tag 20."
+    },
+    {
+     "text": "Herz beginnt zu schlagen, Neuralfalten verschmelzen",
+     "explain": "Tag 22."
+    }
+   ],
+   "explanation": "**Tag 17:** Dreischichtiger Embryo.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t18",
+   "type": "single",
+   "question": "Was ist typisch für Tag 18 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Neuralplatte, Chorda dorsalis bildet sich",
+     "correct": true
+    },
+    {
+     "text": "Mesodermzellen wandern ein",
+     "explain": "Tag 16."
+    },
+    {
+     "text": "Primitivstreifen, erste ausbleibende Menstruation",
+     "explain": "Tag 15."
+    },
+    {
+     "text": "Primäre Zotten, sekundärer Dottersack",
+     "explain": "Tag 13."
+    }
+   ],
+   "explanation": "**Tag 18:** Neuralplatte, Chorda dorsalis bildet sich (Stadium 8).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t20",
+   "type": "single",
+   "question": "Was ist typisch für Tag 20 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt",
+     "correct": true
+    },
+    {
+     "text": "Neuralplatte, Chorda dorsalis bildet sich",
+     "explain": "Tag 18."
+    },
+    {
+     "text": "Dreischichtiger Embryo",
+     "explain": "Tag 17."
+    },
+    {
+     "text": "Rostraler Neuroporus schließt sich, zwei Pharyngealbögen",
+     "explain": "Tag 24."
+    }
+   ],
+   "explanation": "**Tag 20:** Erste Somiten, Gehirnanlage, Schilddrüse beginnt (Stadium 9).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t22",
+   "type": "single",
+   "question": "Was ist typisch für Tag 22 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Herz beginnt zu schlagen, Neuralfalten verschmelzen",
+     "correct": true
+    },
+    {
+     "text": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt",
+     "explain": "Tag 20."
+    },
+    {
+     "text": "Neuralplatte, Chorda dorsalis bildet sich",
+     "explain": "Tag 18."
+    },
+    {
+     "text": "Dreischichtiger Embryo",
+     "explain": "Tag 17."
+    }
+   ],
+   "explanation": "**Tag 22:** Herz beginnt zu schlagen, Neuralfalten verschmelzen (Stadium 10).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t24",
+   "type": "single",
+   "question": "Was ist typisch für Tag 24 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Rostraler Neuroporus schließt sich, zwei Pharyngealbögen",
+     "correct": true
+    },
+    {
+     "text": "Herz beginnt zu schlagen, Neuralfalten verschmelzen",
+     "explain": "Tag 22."
+    },
+    {
+     "text": "Erste Somiten, Gehirnanlage, Schilddrüse beginnt",
+     "explain": "Tag 20."
+    },
+    {
+     "text": "Dreischichtiger Embryo",
+     "explain": "Tag 17."
+    }
+   ],
+   "explanation": "**Tag 24:** Rostraler Neuroporus schließt sich, zwei Pharyngealbögen (Stadium 11).\nDer Text auf S. 139 nennt für den Verschluss Tag 26.",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t26",
+   "type": "single",
+   "question": "Was ist typisch für Tag 26 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Drei Pharyngealbögen, Armknospen erscheinen",
+     "correct": true
+    },
+    {
+     "text": "Rostraler Neuroporus schließt sich, zwei Pharyngealbögen",
+     "explain": "Tag 24."
+    },
+    {
+     "text": "Herz beginnt zu schlagen, Neuralfalten verschmelzen",
+     "explain": "Tag 22."
+    },
+    {
+     "text": "Dreischichtiger Embryo",
+     "explain": "Tag 17."
+    }
+   ],
+   "explanation": "**Tag 26:** Drei Pharyngealbögen, Armknospen erscheinen (Stadium 12).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-was-t28",
+   "type": "single",
+   "question": "Was ist typisch für Tag 28 nach der Befruchtung?",
+   "options": [
+    {
+     "text": "Beinknospen, Neuroporus posterior schließt sich",
+     "correct": true
+    },
+    {
+     "text": "Drei Pharyngealbögen, Armknospen erscheinen",
+     "explain": "Tag 26."
+    },
+    {
+     "text": "Herz beginnt zu schlagen, Neuralfalten verschmelzen",
+     "explain": "Tag 22."
+    },
+    {
+     "text": "Dreischichtiger Embryo",
+     "explain": "Tag 17."
+    }
+   ],
+   "explanation": "**Tag 28:** Beinknospen, Neuroporus posterior schließt sich (Stadium 13).",
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-reihe-w1",
+   "type": "order",
+   "question": "1. Woche: Bringe die Ereignisse in die Reihenfolge.",
+   "items": [
+    "Befruchtung (Zygote)",
+    "2-Zell-Stadium",
+    "4-Zell-Stadium",
+    "8-Zell-Stadium",
+    "Morula",
+    "Blastozyste",
+    "Anheftung an das Endometrium"
+   ],
+   "source": "Skript Embryologie, S. 46–60"
+  },
+  {
+   "id": "zei-reihe-w2",
+   "type": "order",
+   "question": "2. Woche: Bringe die Ereignisse in die Reihenfolge.",
+   "items": [
+    "Amnionhöhle und zweischichtige Keimscheibe",
+    "Lakunen im Synzytiotrophoblasten",
+    "Schlusskoagulum, Keim vollständig eingebettet",
+    "Extraembryonales Zölom",
+    "Primäre Zotten und sekundärer Dottersack",
+    "Vorderer Randbogen und Haftstiel"
+   ],
+   "source": "Skript Embryologie, S. 66–88"
+  },
+  {
+   "id": "zei-reihe-w3",
+   "type": "order",
+   "question": "3. Woche: Bringe die Ereignisse in die Reihenfolge.",
+   "items": [
+    "Primitivstreifen",
+    "Einwanderung der Mesodermzellen",
+    "Dreischichtige Keimscheibe",
+    "Neuralplatte",
+    "Erste Somiten",
+    "Herz beginnt zu schlagen"
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-reihe-w4",
+   "type": "order",
+   "question": "4. Woche: Bringe die Ereignisse in die Reihenfolge.",
+   "items": [
+    "Neuralfalten verschmelzen auf Höhe der Somiten",
+    "Zwei Pharyngealbögen",
+    "Drei Pharyngealbögen und Armknospen",
+    "Beinknospen und Verschluss des Neuroporus posterior"
+   ],
+   "source": "Skript Embryologie, S. 137–140"
+  },
+  {
+   "id": "zei-reihe-gesamt",
+   "type": "order",
+   "question": "Bringe die großen Entwicklungsschritte in die Reihenfolge.",
+   "items": [
+    "Befruchtung",
+    "Furchung",
+    "Implantation",
+    "Gastrulation",
+    "Neurulation",
+    "Abfaltung",
+    "Fetalperiode"
+   ],
+   "source": "Skript Embryologie, S. 19–21, 43–151"
+  },
+  {
+   "id": "zei-reihe-hand",
+   "type": "order",
+   "question": "Bringe die Entwicklung der Hand in die Reihenfolge.",
+   "items": [
+    "Armknospe (Tag 26–27)",
+    "Handteller (Tag 33)",
+    "Fingerstrahlen (Tag 40–41)",
+    "Furchen zwischen den Fingerstrahlen (Tag 45)",
+    "Getrennte Finger mit Schwimmhäuten (Tag 50)"
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-reihe-genital",
+   "type": "order",
+   "question": "Bringe die Entwicklung der äußeren Genitalien in die Reihenfolge.",
+   "items": [
+    "Genitalhöcker und Urogenitalmembran (Tag 47)",
+    "Äußere Genitalien indifferent (Tag 53)",
+    "Phallus und Labioskrotalwulst (Tag 60–62)",
+    "Geschlecht eindeutig erkennbar (Tag 68)"
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-reihe-pgc",
+   "type": "order",
+   "question": "Bringe Keimzell- und Gonadenentwicklung in die Reihenfolge.",
+   "items": [
+    "Urkeimzellen im Epiblast (2. Woche)",
+    "Urkeimzellen im Dottersack (3. Woche)",
+    "Wanderung in den Embryo (ab 4. Woche)",
+    "Ankunft in der Genitalleiste (5. Woche)",
+    "Anatomische Geschlechtsunterschiede (6.–8. Woche)",
+    "Beginn der Meiose bei weiblichen Keimzellen (8. Woche)"
+   ],
+   "source": "Skript Embryologie, S. 30–34"
+  },
+  {
+   "id": "zei-wochen",
+   "type": "matching",
+   "question": "Ordne jeder Woche ihr Hauptereignis zu.",
+   "pairs": [
+    {
+     "left": "1. Woche",
+     "right": "Furchung, Blastozyste"
+    },
+    {
+     "left": "2. Woche",
+     "right": "Einnistung, zweischichtige Keimscheibe"
+    },
+    {
+     "left": "3. Woche",
+     "right": "Gastrulation, drei Keimblätter"
+    },
+    {
+     "left": "4. Woche",
+     "right": "Abfaltung, Neuralrohr schließt sich"
+    },
+    {
+     "left": "5.–8. Woche",
+     "right": "Organogenese"
+    }
+   ],
+   "source": "Skript Embryologie, S. 43–151"
+  },
+  {
+   "id": "zei-wochen2",
+   "type": "matching",
+   "question": "Ordne den Wochen die äußeren Merkmale zu.",
+   "pairs": [
+    {
+     "left": "4. Woche",
+     "right": "Schlundbögen und Extremitätenknospen"
+    },
+    {
+     "left": "5. Woche",
+     "right": "Starker Kopfwuchs, Sinus cervicalis"
+    },
+    {
+     "left": "6. Woche",
+     "right": "Ohrhöcker, pigmentierte Augen"
+    },
+    {
+     "left": "7. Woche",
+     "right": "Finger grenzen sich ab, Nabelbruch"
+    },
+    {
+     "left": "8. Woche",
+     "right": "Finger getrennt, Endknospe verschwunden"
+    }
+   ],
+   "source": "Skript Embryologie, S. 138–149"
+  },
+  {
+   "id": "zei-carnegie1",
+   "type": "matching",
+   "question": "Ordne den Carnegie-Stadien das Ereignis zu (1. bis 2. Woche).",
+   "pairs": [
+    {
+     "left": "Stadium 1",
+     "right": "Befruchtung"
+    },
+    {
+     "left": "Stadium 2",
+     "right": "Furchung"
+    },
+    {
+     "left": "Stadium 3",
+     "right": "Freie Blastozyste"
+    },
+    {
+     "left": "Stadium 4",
+     "right": "Beginn der Implantation"
+    },
+    {
+     "left": "Stadium 5",
+     "right": "Zweischichtige Keimscheibe"
+    },
+    {
+     "left": "Stadium 6",
+     "right": "Zotten, Primitivstreifen beginnt"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-carnegie2",
+   "type": "matching",
+   "question": "Ordne den Carnegie-Stadien das Ereignis zu (3. bis 4. Woche).",
+   "pairs": [
+    {
+     "left": "Stadium 7",
+     "right": "Mesodermzellen wandern (Tag 16)"
+    },
+    {
+     "left": "Stadium 8",
+     "right": "Neuralplatte (Tag 18)"
+    },
+    {
+     "left": "Stadium 9",
+     "right": "Erste Somiten (Tag 20)"
+    },
+    {
+     "left": "Stadium 10",
+     "right": "Neuralfalten verschmelzen (Tag 22)"
+    },
+    {
+     "left": "Stadium 11",
+     "right": "Neuroporus anterior schließt sich (Tag 24)"
+    },
+    {
+     "left": "Stadium 13",
+     "right": "Beinknospen (Tag 28)"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-carnegie3",
+   "type": "matching",
+   "question": "Ordne den späten Carnegie-Stadien Tag und Merkmal zu.",
+   "pairs": [
+    {
+     "left": "Stadium 16",
+     "right": "Tag 37: Fußteller"
+    },
+    {
+     "left": "Stadium 17",
+     "right": "Tag 41: Fingerstrahlen"
+    },
+    {
+     "left": "Stadium 18",
+     "right": "Tag 44: Augenlider bilden sich"
+    },
+    {
+     "left": "Stadium 20",
+     "right": "Tag 50: Finger getrennt"
+    },
+    {
+     "left": "Stadium 23",
+     "right": "Tag 56: Ende der Embryonalperiode"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-laenge",
+   "type": "matching",
+   "question": "Ordne dem Alter die ungefähre Länge zu.",
+   "pairs": [
+    {
+     "left": "Tag 18",
+     "right": "1,5 mm"
+    },
+    {
+     "left": "Tag 28",
+     "right": "4–4,5 mm"
+    },
+    {
+     "left": "6. Woche",
+     "right": "11 mm"
+    },
+    {
+     "left": "8. Woche (Ende)",
+     "right": "30 mm"
+    },
+    {
+     "left": "Tag 70 (10. Woche)",
+     "right": "61 mm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21, 140–151"
+  },
+  {
+   "id": "zei-achsen",
+   "type": "matching",
+   "question": "Wann wird was festgelegt?",
+   "pairs": [
+    {
+     "left": "Dorsoventrale Achse",
+     "right": "Blastozyste (Tag 5–8)"
+    },
+    {
+     "left": "Kraniokaudale Achse",
+     "right": "Tag 14 (Randbogen, Primitivstreifen)"
+    }
+   ],
+   "source": "Skript Embryologie, S. 62, 87, 119"
+  },
+  {
+   "id": "zei-organe",
+   "type": "matching",
+   "question": "Ordne den Organen ihren ersten Auftritt zu.",
+   "pairs": [
+    {
+     "left": "Schilddrüse",
+     "right": "Tag 20"
+    },
+    {
+     "left": "Augen- und Ohranlagen",
+     "right": "Tag 23"
+    },
+    {
+     "left": "Linsengruben und Augenbecher",
+     "right": "Tag 30"
+    },
+    {
+     "left": "Hirnbläschen unterscheidbar",
+     "right": "Tag 33"
+    },
+    {
+     "left": "Äußerer Gehörgang",
+     "right": "Tag 40"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-neural",
+   "type": "matching",
+   "question": "Ordne die Schritte der Neurulation den Tagen zu.",
+   "pairs": [
+    {
+     "left": "Tag 15–18",
+     "right": "Neuralplatte"
+    },
+    {
+     "left": "Tag 19–21",
+     "right": "Neuralrinne"
+    },
+    {
+     "left": "Tag 22–23",
+     "right": "Beginn des Verschlusses"
+    },
+    {
+     "left": "Tag 24–26",
+     "right": "Neuroporus anterior schließt sich"
+    },
+    {
+     "left": "Tag 28",
+     "right": "Neuroporus posterior schließt sich"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19, 101, 137–140"
+  },
+  {
+   "id": "zei-kreislauf",
+   "type": "matching",
+   "question": "Ordne die Schritte der Kreislaufentwicklung zu.",
+   "pairs": [
+    {
+     "left": "Anfang 3. Woche",
+     "right": "Gefäße in Dottersack und Haftstiel"
+    },
+    {
+     "left": "Zwei Tage später",
+     "right": "Gefäße im Embryo"
+    },
+    {
+     "left": "Ende 3. Woche",
+     "right": "Herz beginnt zu schlagen"
+    },
+    {
+     "left": "Tag 24",
+     "right": "Wirksame Blutzirkulation"
+    },
+    {
+     "left": "Ab 5. Woche",
+     "right": "Differenzierte Hämatopoese"
+    }
+   ],
+   "source": "Skript Embryologie, S. 120–123, 138"
+  },
+  {
+   "id": "zei-zoelom",
+   "type": "matching",
+   "question": "Ordne die Schritte der Leibeshöhlen zu.",
+   "pairs": [
+    {
+     "left": "Ende 3. Woche",
+     "right": "Pleuroperikardhöhle"
+    },
+    {
+     "left": "Beginn 4. Woche",
+     "right": "Anlage der Peritonealhöhle"
+    },
+    {
+     "left": "7. Woche",
+     "right": "Trennung von Perikard- und Pleurahöhle"
+    },
+    {
+     "left": "Ende 2. Monat",
+     "right": "Verschluss des Ductus pleuroperitonealis"
+    },
+    {
+     "left": "10. Woche",
+     "right": "Darm kehrt in die Bauchhöhle zurück"
+    }
+   ],
+   "source": "Skript Embryologie, S. 154–165"
+  },
+  {
+   "id": "zei-dotter",
+   "type": "matching",
+   "question": "Ordne die Schritte der Hüllen zu.",
+   "pairs": [
+    {
+     "left": "Tag 8",
+     "right": "Amnionhöhle"
+    },
+    {
+     "left": "Tag 9",
+     "right": "Primärer Dottersack"
+    },
+    {
+     "left": "Tag 12",
+     "right": "Extraembryonales Zölom"
+    },
+    {
+     "left": "Tag 13",
+     "right": "Sekundärer Dottersack und Primärzotten"
+    },
+    {
+     "left": "Tag 14",
+     "right": "Haftstiel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-zyklus",
+   "type": "matching",
+   "question": "Welcher Zeitraum passt zum Zyklus der Mutter?",
+   "pairs": [
+    {
+     "left": "1.–2. SSW",
+     "right": "Menstruation und Follikelreifung, noch kein Embryo"
+    },
+    {
+     "left": "3. SSW",
+     "right": "Befruchtung und Furchung"
+    },
+    {
+     "left": "4. SSW",
+     "right": "Implantation"
+    },
+    {
+     "left": "5. SSW",
+     "right": "Ausbleibende Menstruation, Gastrulation"
+    }
+   ],
+   "explanation": "SSW = Embryonalwoche + 2.",
+   "source": "Skript Embryologie, S. 18–19"
+  },
+  {
+   "id": "zei-15",
+   "type": "single",
+   "question": "Warum fällt die Schwangerschaft oft gerade zu Beginn der Gastrulation auf?",
+   "options": [
+    {
+     "text": "Um Tag 15 bleibt die erste Menstruation aus",
+     "correct": true
+    },
+    {
+     "text": "Um Tag 15 spürt man die ersten Kindsbewegungen"
+    },
+    {
+     "text": "Um Tag 15 hört man erstmals den Herzschlag"
+    },
+    {
+     "text": "Um Tag 15 beginnt das Wachstum des Bauchs"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-embryonal-ende",
+   "type": "single",
+   "question": "Mit welchem Tag beginnt die Fetalperiode?",
+   "options": [
+    {
+     "text": "Tag 57",
+     "correct": true
+    },
+    {
+     "text": "Tag 28"
+    },
+    {
+     "text": "Tag 42"
+    },
+    {
+     "text": "Tag 84"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-gehirn",
+   "type": "single",
+   "question": "Wann verschmelzen Mund- und Nasenhöhle zu einem zusammenhängenden Raum?",
+   "options": [
+    {
+     "text": "Tag 36",
+     "correct": true
+    },
+    {
+     "text": "Tag 16"
+    },
+    {
+     "text": "Tag 24"
+    },
+    {
+     "text": "Tag 60"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-geschlecht",
+   "type": "single",
+   "question": "Ab welchem Tag sind die äußeren Genitalien laut Zeittafel eindeutig weiblich oder männlich?",
+   "options": [
+    {
+     "text": "Tag 68",
+     "correct": true
+    },
+    {
+     "text": "Tag 28"
+    },
+    {
+     "text": "Tag 42"
+    },
+    {
+     "text": "Tag 53",
+     "explain": "Da sind sie noch indifferent."
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-profil",
+   "type": "single",
+   "question": "An welchem Tag nennt die Zeittafel erstmals ein menschliches Profil?",
+   "options": [
+    {
+     "text": "Tag 64",
+     "correct": true
+    },
+    {
+     "text": "Tag 33"
+    },
+    {
+     "text": "Tag 45"
+    },
+    {
+     "text": "Tag 28"
+    }
+   ],
+   "source": "Skript Embryologie, S. 19–21"
+  },
+  {
+   "id": "zei-ossw",
+   "type": "single",
+   "question": "Eine Frau ist am 1. Tag der 7. SSW. Was passiert beim Embryo gerade etwa?",
+   "options": [
+    {
+     "text": "Neuralrohr schließt sich, Extremitätenknospen erscheinen",
+     "correct": true
+    },
+    {
+     "text": "Implantation beginnt, Zona pellucida löst sich auf"
+    },
+    {
+     "text": "Primitivstreifen entsteht, Gastrulation beginnt"
+    },
+    {
+     "text": "Finger sind getrennt, Darm liegt in der Nabelschnur"
+    }
+   ],
+   "explanation": "**Genau:** Ende der 4. bzw. Beginn der 5. Woche: Neuralrohr schließt sich, Extremitätenknospen.\n\nBeginn der 7. SSW = 6 vollendete SSW = 42 Tage nach der letzten Blutung, minus 14 = **Tag 28**.",
+   "source": "Skript Embryologie, S. 18–19, 140"
+  },
+  {
+   "id": "zei-nabelbruch",
+   "type": "single",
+   "question": "Von wann bis wann liegt Darm in der Nabelschnur?",
+   "options": [
+    {
+     "text": "Etwa 7. bis 10. Woche",
+     "correct": true
+    },
+    {
+     "text": "Etwa 2. bis 4. Woche"
+    },
+    {
+     "text": "Etwa 12. bis 20. Woche"
+    },
+    {
+     "text": "Etwa 4. bis 5. Woche"
+    }
+   ],
+   "source": "Skript Embryologie, S. 146, 159"
+  },
+  {
+   "id": "zei-tuben-ruptur",
+   "type": "single",
+   "question": "In welchem Zeitraum rupturiert eine Tubenschwangerschaft typischerweise?",
+   "options": [
+    {
+     "text": "In den ersten 8 Wochen",
+     "correct": true
+    },
+    {
+     "text": "In der 12. bis 16. Woche"
+    },
+    {
+     "text": "In der 20. Woche"
+    },
+    {
+     "text": "Erst bei der Geburt"
+    }
+   ],
+   "source": "Skript Embryologie, S. 61"
+  },
+  {
+   "id": "zei-karte-w1",
+   "type": "flashcard",
+   "front": "Karteikarte: Was passiert an jedem Tag der **1. Woche**?",
+   "back": "**Tag 1** Befruchtung, Zygote (St. 1)\n**Tag 2** 2- bis 4-Zell-Stadium, Genom wird aktiv (St. 2)\n**Tag 3** 8-Zell-Stadium, Kompaktierung, Morula\n**Tag 4** 16 Zellen, frühe Blastozyste (St. 3)\n**Tag 5** Blastozyste schlüpft\n**Tag 6** Anheftung am Endometrium (St. 4)\n**Tag 7** Hypoblast, Zyto- und Synzytiotrophoblast (St. 5)"
+  },
+  {
+   "id": "zei-karte-w2",
+   "type": "flashcard",
+   "front": "Karteikarte: Was passiert an jedem Tag der **2. Woche**?",
+   "back": "**Tag 8** Amnionhöhle, zweischichtige Keimscheibe\n**Tag 9** Lakunen, primärer Dottersack\n**Tag 10** vollständig eingebettet, Schlusskoagulum\n**Tag 11** mütterliches Blut im Lakunennetz\n**Tag 12** extraembryonales Mesoderm und Zölom\n**Tag 13** Primärzotten, sekundärer Dottersack (St. 6)\n**Tag 14** Haftstiel, vorderer Randbogen"
+  },
+  {
+   "id": "zei-karte-w3",
+   "type": "flashcard",
+   "front": "Karteikarte: Was passiert in der **3. Woche**?",
+   "back": "**Tag 15** Primitivstreifen, Menstruation bleibt aus\n**Tag 16** Mesodermzellen wandern (St. 7)\n**Tag 17** drei Keimblätter\n**Tag 18** Neuralplatte, Chorda dorsalis, 1,5 mm (St. 8)\n**Tag 19** Neuralrinne\n**Tag 20** erste Somiten, Schilddrüse (St. 9)\n**Tag 21** Neuralrinne tief, Haftstiel\nDazu: erste Gefäße, Endokardschläuche, Pleuroperikardhöhle"
+  },
+  {
+   "id": "zei-karte-w4",
+   "type": "flashcard",
+   "front": "Karteikarte: Was passiert in der **4. Woche**?",
+   "back": "**Tag 22** Herz schlägt, Neuralfalten verschmelzen (St. 10)\n**Tag 23** Augen- und Ohranlagen, beide Neuroporen offen\n**Tag 24** 2 Schlundbögen, Neuroporus anterior schließt sich (St. 11)\n**Tag 25** Ohrgrübchen\n**Tag 26** 3 Schlundbögen, Vorderhirn, Armknospen (St. 12)\n**Tag 27** Armknospe deutlich\n**Tag 28** 4 Schlundbögen, Beinknospen, Neuroporus posterior schließt sich (St. 13)\nDazu: Abfaltung in allen Richtungen"
+  },
+  {
+   "id": "zei-karte-w58",
+   "type": "flashcard",
+   "front": "Karteikarte: Was passiert in den **Wochen 5 bis 8**?",
+   "back": "**5. Woche** Kopf wächst stark, Sinus cervicalis, Urniere, Urkeimzellen in der Genitalleiste, Linsen- und Nasengruben\n**6. Woche** Handteller, Fingerstrahlen, Ohrhöcker, pigmentierte Augen\n**7. Woche** Finger grenzen sich ab, Lider, Nabelbruch, Verknöcherung beginnt, Perikard und Pleura getrennt\n**8. Woche** Finger und Zehen getrennt, Endknospe weg, erste gezielte Bewegungen, Tag 56 = St. 23"
+  },
+  {
+   "id": "zei-karte-fetal",
+   "type": "flashcard",
+   "front": "Karteikarte: Was zeigt die Zeittafel zu Beginn der **Fetalperiode** (Woche 9 und 10)?",
+   "back": "**Tag 57** Beginn der Fetalperiode\n**Tag 60–62** Phallus, Urethralfalte, Labioskrotalwulst\n**Tag 64** menschliches Profil\n**Tag 66** Ohren sitzen noch tief\n**Tag 68** Geschlecht äußerlich eindeutig\n**Tag 70** 61 mm\n**10. Woche** Darm kehrt in die Bauchhöhle zurück"
+  }
+ ]
+}

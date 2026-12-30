@@ -1,0 +1,1132 @@
+{
+ "chapter": "Genetik VL 6 – X- und Y-chromosomaler Erbgang",
+ "source": "X- und Y-chromosomaler Erbgang (Tauer)",
+ "questions": [
+  {
+   "id": "xy-groesse",
+   "type": "matching",
+   "question": "Vergleiche X und Y.",
+   "pairs": [
+    {
+     "left": "X: Größe",
+     "right": "Ca. 156 Mb"
+    },
+    {
+     "left": "Y: Größe",
+     "right": "Ca. 62 Mb"
+    },
+    {
+     "left": "X: Gene",
+     "right": "Über 800"
+    },
+    {
+     "left": "Y: Gene",
+     "right": "Wenige Dutzend"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 4"
+  },
+  {
+   "id": "xy-loci",
+   "type": "matching",
+   "question": "Ordne den Genen ihren Ort zu.",
+   "pairs": [
+    {
+     "left": "SRY",
+     "right": "Yp11.2"
+    },
+    {
+     "left": "AZF",
+     "right": "Yq11"
+    },
+    {
+     "left": "DMD",
+     "right": "Xp21"
+    },
+    {
+     "left": "XIST",
+     "right": "Xq13"
+    },
+    {
+     "left": "FMR1",
+     "right": "Xq27.3"
+    },
+    {
+     "left": "F8",
+     "right": "Xq28"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 4"
+  },
+  {
+   "id": "xy-bild-1",
+   "type": "image",
+   "question": "X- und Y-Chromosom: Ordne Gene und Regionen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 81.4,
+     "y": 12.0,
+     "answer": "PAR1 mit SHOX"
+    },
+    {
+     "n": 2,
+     "x": 83.3,
+     "y": 33.3,
+     "answer": "AZF (Yq11)"
+    },
+    {
+     "n": 3,
+     "x": 28.6,
+     "y": 50.8,
+     "answer": "XIST (Xq13)"
+    },
+    {
+     "n": 4,
+     "x": 23.3,
+     "y": 87.5,
+     "answer": "PAR2 und F8 (Xq28)"
+    }
+   ],
+   "distractors": [
+    "SRY (Yp11.2)",
+    "DMD (Xp21)",
+    "PAR2"
+   ],
+   "image": "images/gen-xy.jpg",
+   "source": "X- und Y-chromosomaler Erbgang, S. 4–5"
+  },
+  {
+   "id": "xy-bild-2",
+   "type": "image",
+   "question": "X- und Y-Chromosom: Ordne Gene und Regionen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 23.3,
+     "y": 14.5,
+     "answer": "PAR1 mit SHOX"
+    },
+    {
+     "n": 2,
+     "x": 84.5,
+     "y": 18.8,
+     "answer": "SRY (Yp11.2)"
+    },
+    {
+     "n": 3,
+     "x": 27.4,
+     "y": 27.7,
+     "answer": "DMD (Xp21)"
+    },
+    {
+     "n": 4,
+     "x": 81.0,
+     "y": 40.2,
+     "answer": "PAR2"
+    },
+    {
+     "n": 5,
+     "x": 25.0,
+     "y": 80.7,
+     "answer": "FMR1 (Xq27.3)"
+    }
+   ],
+   "distractors": [
+    "XIST (Xq13)",
+    "PAR2 und F8 (Xq28)",
+    "AZF (Yq11)"
+   ],
+   "image": "images/gen-xy.jpg",
+   "source": "X- und Y-chromosomaler Erbgang, S. 4–5"
+  },
+  {
+   "id": "xy-par",
+   "type": "multiple",
+   "question": "Was gilt für die pseudoautosomalen Regionen?",
+   "options": [
+    {
+     "text": "Homologe Endabschnitte von X und Y",
+     "correct": true
+    },
+    {
+     "text": "Sie paaren sich in der männlichen Meiose und rekombinieren",
+     "correct": true
+    },
+    {
+     "text": "Ihre Gene werden wie autosomale vererbt",
+     "correct": true
+    },
+    {
+     "text": "Ihre Gene werden meist nicht inaktiviert",
+     "correct": true
+    },
+    {
+     "text": "Sie enthalten das SRY-Gen und die AZF-Region"
+    },
+    {
+     "text": "Sie liegen am Zentromer von X und Y"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 5"
+  },
+  {
+   "id": "xy-shox",
+   "type": "matching",
+   "question": "SHOX-Dosis und Körpergröße: Ordne zu.",
+   "pairs": [
+    {
+     "left": "1 Kopie (45,X oder SHOX-Defizienz)",
+     "right": "Kleinwuchs"
+    },
+    {
+     "left": "2 Kopien (46,XX und 46,XY)",
+     "right": "Normal"
+    },
+    {
+     "left": "3 Kopien (47,XXY, 47,XXX)",
+     "right": "Eher großer Wuchs"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 6"
+  },
+  {
+   "id": "xy-shox-vs",
+   "type": "single",
+   "question": "Warum kann eine SHOX-Variante vom Vater auf den Sohn übergehen?",
+   "options": [
+    {
+     "text": "SHOX liegt auch auf dem Y",
+     "correct": true
+    },
+    {
+     "text": "SHOX liegt nur auf dem X"
+    },
+    {
+     "text": "SHOX liegt auf Chromosom 21"
+    },
+    {
+     "text": "Der Sohn erbt beide X vom Vater"
+    }
+   ],
+   "explanation": "**Genau:** SHOX liegt in der PAR auch auf dem Y.\n\nDie Ausnahme von der Regel „kein Vater-Sohn-Weg“.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 6"
+  },
+  {
+   "id": "xy-leri",
+   "type": "single",
+   "question": "Welches Syndrom hat kurze Unterarme und Unterschenkel und eine Madelung-Deformität?",
+   "options": [
+    {
+     "text": "Léri-Weill-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Silver-Russell-Syndrom"
+    },
+    {
+     "text": "Marfan-Syndrom"
+    },
+    {
+     "text": "Rett-Syndrom"
+    }
+   ],
+   "explanation": "Ursache: SHOX-Defizienz. **Wachstumshormon** ist zugelassen.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 6"
+  },
+  {
+   "id": "xy-inakt",
+   "type": "order",
+   "question": "Ordne die Schritte der X-Inaktivierung.",
+   "items": [
+    "Zählen: nur ein X bleibt aktiv",
+    "Zufällig wählen, mütterlich oder väterlich",
+    "XIST-RNA überzieht das gewählte X",
+    "Histon- und DNA-Methylierung, Deacetylierung",
+    "Barr-Körperchen",
+    "Stabile Weitergabe an Tochterzellen"
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 8"
+  },
+  {
+   "id": "xy-barr",
+   "type": "single",
+   "question": "Was zeigt der Pfeil bzw. die dunkle Struktur in diesen Kernen?",
+   "options": [
+    {
+     "text": "Das inaktive X-Chromosom",
+     "correct": true
+    },
+    {
+     "text": "Den Nukleolus mit rRNA-Genen"
+    },
+    {
+     "text": "Das Philadelphia-Chromosom"
+    },
+    {
+     "text": "Angelagerte Mitochondrien"
+    }
+   ],
+   "image": "images/gen-barr.jpg",
+   "explanation": "**Genau:** Barr-Körperchen, das inaktive X.\n\nZahl der Barr-Körperchen = Zahl der X-Chromosomen minus 1.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 7"
+  },
+  {
+   "id": "xy-barr-zahl",
+   "type": "matching",
+   "question": "Wie viele Barr-Körperchen erwartest du?",
+   "pairs": [
+    {
+     "left": "45,X",
+     "right": "Keines"
+    },
+    {
+     "left": "46,XX",
+     "right": "Eines"
+    },
+    {
+     "left": "47,XXX",
+     "right": "Zwei"
+    }
+   ],
+   "explanation": "Regel: Zahl der X minus 1. 47,XXY hat ebenfalls eines, 46,XY keines.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 7–8"
+  },
+  {
+   "id": "xy-mosaik",
+   "type": "single",
+   "question": "Warum sind Frauen für X-Gene ein Mosaik?",
+   "options": [
+    {
+     "text": "In jeder Zelle wird zufällig ein X stillgelegt",
+     "correct": true
+    },
+    {
+     "text": "Sie entstehen aus zwei verschmolzenen Zygoten"
+    },
+    {
+     "text": "Ihre beiden X-Chromosomen tauschen sich laufend aus"
+    },
+    {
+     "text": "In jeder Zelle geht das väterliche X verloren"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 7",
+   "explanation": "**Genau:** In jeder frühen Zelle wird zufällig ein X stillgelegt und das bleibt in den Tochterzellen."
+  },
+  {
+   "id": "xy-15",
+   "type": "single",
+   "question": "Welcher Anteil der Gene entgeht der X-Inaktivierung?",
+   "options": [
+    {
+     "text": "Ca. 15 %",
+     "correct": true
+    },
+    {
+     "text": "Ca. 1 %"
+    },
+    {
+     "text": "Ca. 50 %"
+    },
+    {
+     "text": "Ca. 85 %"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 7"
+  },
+  {
+   "id": "xy-aneupl-mild",
+   "type": "single",
+   "question": "Warum verlaufen gonosomale Aneuploidien milder als autosomale?",
+   "options": [
+    {
+     "text": "Überzählige X werden abgeschaltet",
+     "correct": true
+    },
+    {
+     "text": "Das X trägt fast keine Gene"
+    },
+    {
+     "text": "Das Y gleicht jeden Verlust aus"
+    },
+    {
+     "text": "Sie betreffen nur Keimzellen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 7"
+  },
+  {
+   "id": "xy-skewed",
+   "type": "single",
+   "question": "Eine Konduktorin für Duchenne zeigt Muskelschwäche. Welche Erklärung passt?",
+   "options": [
+    {
+     "text": "Verschobene X-Inaktivierung",
+     "correct": true
+    },
+    {
+     "text": "Unvollständige Penetranz des DMD-Gens"
+    },
+    {
+     "text": "Maternales Imprinting"
+    },
+    {
+     "text": "Heteroplasmie der Muskelzellen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 7"
+  },
+  {
+   "id": "xy-regeln",
+   "type": "multiple",
+   "question": "Welche Regeln gelten für den X-chromosomalen Erbgang?",
+   "options": [
+    {
+     "text": "Keine Vater-Sohn-Übertragung",
+     "correct": true
+    },
+    {
+     "text": "Alle Töchter eines betroffenen Vaters sind Konduktorinnen",
+     "correct": true
+    },
+    {
+     "text": "Söhne einer Konduktorin sind zu 50 % betroffen",
+     "correct": true
+    },
+    {
+     "text": "Männer sind häufiger und schwerer betroffen",
+     "correct": true
+    },
+    {
+     "text": "Alle Söhne eines betroffenen Vaters sind betroffen"
+    },
+    {
+     "text": "Überträgerinnen haben niemals Symptome"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 10"
+  },
+  {
+   "id": "xy-risiko-kond",
+   "type": "matching",
+   "question": "Mutter Konduktorin, Vater gesund: Ordne die Risiken zu.",
+   "pairs": [
+    {
+     "left": "Für einen Sohn, betroffen zu sein",
+     "right": "50 %"
+    },
+    {
+     "left": "Für alle Kinder zusammen, betroffen zu sein",
+     "right": "25 %"
+    },
+    {
+     "left": "Für eine Tochter, betroffen zu sein",
+     "right": "0 % (Regelfall)"
+    }
+   ],
+   "explanation": "Achte auf die Frage: Ist das Geschlecht bekannt? Eine Tochter ist zu 50 % **Konduktorin**.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 11"
+  },
+  {
+   "id": "xy-risiko-vater",
+   "type": "matching",
+   "question": "Vater betroffen, Mutter gesund (kein Träger): Ordne zu.",
+   "pairs": [
+    {
+     "left": "Töchter",
+     "right": "100 % Konduktorinnen"
+    },
+    {
+     "left": "Söhne",
+     "right": "0 % betroffen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 11"
+  },
+  {
+   "id": "xy-xr-ped",
+   "type": "single",
+   "question": "Nur Männer sind betroffen, verbunden über gesunde Frauen. Was ist am wahrscheinlichsten?",
+   "options": [
+    {
+     "text": "X-chromosomal",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-rezessiv"
+    },
+    {
+     "text": "Y-chromosomal"
+    },
+    {
+     "text": "Mitochondrial"
+    }
+   ],
+   "image": "images/gen-ped-x.jpg",
+   "explanation": "**Genau:** X-chromosomal-rezessiv.\n\nBei AR müssten **mehrere eingeheiratete** Personen zufällig Überträger sein (1/50 × 1/50 = 1 : 2.500). Das ist viel unwahrscheinlicher.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 10, 12"
+  },
+  {
+   "id": "xy-xr-xd",
+   "type": "single",
+   "question": "Warum sagt man heute meist nur „X-chromosomal“ statt XR oder XD?",
+   "options": [
+    {
+     "text": "Frauen können gesund bis betroffen sein",
+     "correct": true
+    },
+    {
+     "text": "Auf dem X liegen ausschließlich rezessive Gene"
+    },
+    {
+     "text": "Männer haben zwei Kopien der meisten X-Gene"
+    },
+    {
+     "text": "Der Erbgang ist noch nicht geklärt"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 10",
+   "explanation": "**Genau:** Frauen können je nach X-Inaktivierung gesund bis betroffen sein."
+  },
+  {
+   "id": "dmd-steck",
+   "type": "matching",
+   "question": "Steckbrief Duchenne: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Gen",
+     "right": "DMD (Dystrophin), Xp21.2"
+    },
+    {
+     "left": "Größe",
+     "right": "Ca. 2,2 Mb, 79 Exons"
+    },
+    {
+     "left": "Neumutationen",
+     "right": "Ca. 1/3"
+    },
+    {
+     "left": "Deletionen",
+     "right": "Ca. 68 %"
+    },
+    {
+     "left": "Beginn",
+     "right": "2–5 Jahre"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 14"
+  },
+  {
+   "id": "dmd-klinik",
+   "type": "multiple",
+   "question": "Welche Zeichen passen zu Duchenne?",
+   "options": [
+    {
+     "text": "Gowers-Zeichen",
+     "correct": true
+    },
+    {
+     "text": "Wadenpseudohypertrophie",
+     "correct": true
+    },
+    {
+     "text": "CK 10–100-fach erhöht",
+     "correct": true
+    },
+    {
+     "text": "Beteiligung von Herz und Atmung",
+     "correct": true
+    },
+    {
+     "text": "Spontanblutungen in Gelenke",
+     "explain": "Hämophilie."
+    },
+    {
+     "text": "Erste Symptome nach dem 40. Lebensjahr"
+    },
+    {
+     "text": "Luxation der Augenlinse"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 14"
+  },
+  {
+   "id": "dmd-gowers",
+   "type": "single",
+   "question": "Was ist das Gowers-Zeichen?",
+   "options": [
+    {
+     "text": "Aufstehen mit Abstützen an den Beinen",
+     "correct": true
+    },
+    {
+     "text": "Der Daumen überragt bei Faustschluss den Handrand"
+    },
+    {
+     "text": "Die Pupille leuchtet weiß statt rot"
+    },
+    {
+     "text": "Gehen auf den Zehenspitzen mit steifen Knien"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 14",
+   "explanation": "**Genau:** Das Kind klettert beim Aufstehen mit den Händen an den Beinen hoch."
+  },
+  {
+   "id": "dmd-raster",
+   "type": "matching",
+   "question": "Leseraster-Regel: Ordne zu.",
+   "pairs": [
+    {
+     "left": "Duchenne",
+     "right": "Out-of-frame, kein Dystrophin"
+    },
+    {
+     "left": "Becker",
+     "right": "In-frame, verkürztes Dystrophin, milder"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 14"
+  },
+  {
+   "id": "dmd-50",
+   "type": "single",
+   "question": "Welche Krankheit ist bei dieser Deletion (Exon 50) zu erwarten?",
+   "options": [
+    {
+     "text": "Duchenne, Leseraster verschoben",
+     "correct": true
+    },
+    {
+     "text": "Becker, Leseraster erhalten"
+    },
+    {
+     "text": "Becker, Leseraster verschoben"
+    },
+    {
+     "text": "Duchenne, Leseraster erhalten"
+    }
+   ],
+   "image": "images/gen-dmd-50.jpg",
+   "source": "X- und Y-chromosomaler Erbgang, S. 14"
+  },
+  {
+   "id": "dmd-4547",
+   "type": "single",
+   "question": "Welche Krankheit ist bei dieser Deletion (Exon 45–47) zu erwarten?",
+   "options": [
+    {
+     "text": "Becker, Leseraster erhalten",
+     "correct": true
+    },
+    {
+     "text": "Duchenne, Leseraster verschoben"
+    },
+    {
+     "text": "Becker, Leseraster verschoben"
+    },
+    {
+     "text": "Duchenne, Leseraster erhalten"
+    }
+   ],
+   "image": "images/gen-dmd-4547.jpg",
+   "explanation": "Die **größere** Deletion macht hier die **mildere** Krankheit. Entscheidend ist das Raster, nicht die Größe.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 14"
+  },
+  {
+   "id": "dmd-diag",
+   "type": "order",
+   "question": "Ordne die Diagnostik bei Verdacht auf Duchenne.",
+   "items": [
+    "CK stark erhöht",
+    "MLPA auf Deletion oder Duplikation",
+    "Sequenzierung, falls MLPA unauffällig",
+    "Diagnose, Konduktorinnen testen"
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 15"
+  },
+  {
+   "id": "dmd-ther",
+   "type": "matching",
+   "question": "Ordne die Therapien zu.",
+   "pairs": [
+    {
+     "left": "Glukokortikoide",
+     "right": "Standard, verzögern den Verlust der Gehfähigkeit"
+    },
+    {
+     "left": "Vamorolon",
+     "right": "Kortisonähnlich, weniger Nebenwirkungen"
+    },
+    {
+     "left": "Givinostat",
+     "right": "HDAC-Hemmer"
+    },
+    {
+     "left": "Exon-Skipping",
+     "right": "Soll das Leseraster wiederherstellen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 15"
+  },
+  {
+   "id": "dmd-kond",
+   "type": "single",
+   "question": "Welche Kontrollen brauchen Konduktorinnen für Duchenne?",
+   "options": [
+    {
+     "text": "Kardiologische Kontrollen",
+     "correct": true
+    },
+    {
+     "text": "Regelmäßige Augenkontrollen"
+    },
+    {
+     "text": "Keine besonderen Kontrollen"
+    },
+    {
+     "text": "Jährliche Darmspiegelung"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 15"
+  },
+  {
+   "id": "hae-gen",
+   "type": "matching",
+   "question": "Ordne die Hämophilien zu.",
+   "pairs": [
+    {
+     "left": "Hämophilie A",
+     "right": "F8, Xq28, ca. 1 : 5.000 Jungen"
+    },
+    {
+     "left": "Hämophilie B",
+     "right": "F9, Xq27.1, ca. 1 : 25.000–30.000 Jungen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 16"
+  },
+  {
+   "id": "hae-schwere",
+   "type": "matching",
+   "question": "Ordne die Restaktivität dem Schweregrad zu.",
+   "pairs": [
+    {
+     "left": "< 1 %",
+     "right": "Schwer, Spontanblutungen in Gelenke"
+    },
+    {
+     "left": "1–5 %",
+     "right": "Mittelschwer"
+    },
+    {
+     "left": "5–40 %",
+     "right": "Mild, Blutung nach OP oder Trauma"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 16"
+  },
+  {
+   "id": "hae-intron22",
+   "type": "single",
+   "question": "Welche Veränderung verursacht ca. 45 % der schweren Hämophilie A?",
+   "options": [
+    {
+     "text": "Intron-22-Inversion in F8",
+     "correct": true
+    },
+    {
+     "text": "Deletion von Exon 50 in DMD"
+    },
+    {
+     "text": "CGG-Expansion in FMR1"
+    },
+    {
+     "text": "Punktmutation im F9-Gen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 16"
+  },
+  {
+   "id": "hae-royal",
+   "type": "single",
+   "question": "Welche Hämophilie ist die „Royal Disease“?",
+   "options": [
+    {
+     "text": "Hämophilie B",
+     "correct": true
+    },
+    {
+     "text": "Hämophilie A"
+    },
+    {
+     "text": "Von-Willebrand-Syndrom"
+    },
+    {
+     "text": "Hämophilie C"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 16"
+  },
+  {
+   "id": "hae-emi",
+   "type": "single",
+   "question": "Wie wirkt Emicizumab?",
+   "options": [
+    {
+     "text": "Der Antikörper verbindet Faktor IXa und X",
+     "correct": true
+    },
+    {
+     "text": "Gentherapie bringt ein intaktes F8-Gen in die Leber"
+    },
+    {
+     "text": "Der Antikörper hemmt Faktor Xa"
+    },
+    {
+     "text": "Das Medikament verstärkt den Abbau von Fibrin"
+    }
+   ],
+   "explanation": "**Genau:** Antikörper verbindet Faktor IXa und X und ersetzt die Brücke von Faktor VIII.\n\nDarum wirkt es **nur bei Hämophilie A**.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 16"
+  },
+  {
+   "id": "fra-zahlen",
+   "type": "matching",
+   "question": "FMR1-CGG-Wiederholungen: Ordne zu.",
+   "pairs": [
+    {
+     "left": "< 45",
+     "right": "Normal"
+    },
+    {
+     "left": "45–54",
+     "right": "Grauzone"
+    },
+    {
+     "left": "55–200",
+     "right": "Prämutation"
+    },
+    {
+     "left": "> 200",
+     "right": "Vollmutation"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 17"
+  },
+  {
+   "id": "fra-mech",
+   "type": "single",
+   "question": "Warum fehlt bei der Vollmutation das Protein FMRP?",
+   "options": [
+    {
+     "text": "Das Gen wird methyliert und abgeschaltet",
+     "correct": true
+    },
+    {
+     "text": "Ein frühes Stoppcodon beendet die Translation"
+    },
+    {
+     "text": "Das Gen ist vollständig deletiert"
+    },
+    {
+     "text": "Ein Polyglutamin-Abschnitt lässt es verklumpen",
+     "explain": "Huntington."
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 17"
+  },
+  {
+   "id": "fra-praemut",
+   "type": "matching",
+   "question": "Welche Krankheiten verursacht die Prämutation selbst?",
+   "pairs": [
+    {
+     "left": "FXTAS",
+     "right": "Tremor-Ataxie-Syndrom"
+    },
+    {
+     "left": "FXPOI",
+     "right": "Vorzeitige Ovarialinsuffizienz"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 17"
+  },
+  {
+   "id": "fra-mutter",
+   "type": "single",
+   "question": "Über welchen Elternteil expandiert die Prämutation zur Vollmutation?",
+   "options": [
+    {
+     "text": "Nur über die Mutter",
+     "correct": true
+    },
+    {
+     "text": "Nur über den Vater"
+    },
+    {
+     "text": "Über beide gleich"
+    },
+    {
+     "text": "Nur bei Blutsverwandtschaft"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 17"
+  },
+  {
+   "id": "fra-klinik",
+   "type": "multiple",
+   "question": "Welche Zeichen passen zum Fragilen-X-Syndrom?",
+   "options": [
+    {
+     "text": "Entwicklungsverzögerung",
+     "correct": true
+    },
+    {
+     "text": "Autistische Merkmale",
+     "correct": true
+    },
+    {
+     "text": "Langes Gesicht, große Ohren",
+     "correct": true
+    },
+    {
+     "text": "Pseudohypertrophie der Waden"
+    },
+    {
+     "text": "Rachitis mit O-Beinen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 17"
+  },
+  {
+   "id": "fra-test",
+   "type": "single",
+   "question": "Welcher Test ist bei Verdacht auf Fragiles-X nötig?",
+   "options": [
+    {
+     "text": "Repeat-Analyse",
+     "correct": true
+    },
+    {
+     "text": "Standard-Exom",
+     "explain": "Übersieht es."
+    },
+    {
+     "text": "Karyotyp"
+    },
+    {
+     "text": "MLPA auf DMD"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 17"
+  },
+  {
+   "id": "xw-gene",
+   "type": "matching",
+   "question": "Weitere X-chromosomale Krankheiten: Ordne das Gen zu.",
+   "pairs": [
+    {
+     "left": "Rett-Syndrom",
+     "right": "MECP2"
+    },
+    {
+     "left": "X-chromosomale Hypophosphatämie",
+     "right": "PHEX"
+    },
+    {
+     "left": "X-chromosomale Ichthyose",
+     "right": "STS"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 18"
+  },
+  {
+   "id": "xw-klinik",
+   "type": "matching",
+   "question": "Ordne die Klinik zu.",
+   "pairs": [
+    {
+     "left": "Rett-Syndrom",
+     "right": "Regression ab 6–18 Monaten, Handstereotypien"
+    },
+    {
+     "left": "X-chromosomale Hypophosphatämie",
+     "right": "Rachitis, O-Beine, Kleinwuchs"
+    },
+    {
+     "left": "X-chromosomale Ichthyose",
+     "right": "Dunkle, polygonale Schuppen"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 18"
+  },
+  {
+   "id": "xw-mech",
+   "type": "matching",
+   "question": "Ordne den Mechanismus zu.",
+   "pairs": [
+    {
+     "left": "MECP2 fehlt",
+     "right": "Gene im Gehirn werden falsch gesteuert"
+    },
+    {
+     "left": "PHEX defekt",
+     "right": "Zu viel FGF23, Niere verliert Phosphat"
+    },
+    {
+     "left": "Steroidsulfatase fehlt",
+     "right": "Cholesterinsulfat staut sich in der Haut"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 18"
+  },
+  {
+   "id": "xw-rett",
+   "type": "single",
+   "question": "Warum sind fast nur Mädchen vom Rett-Syndrom betroffen?",
+   "options": [
+    {
+     "text": "Betroffene Jungen überleben meist nicht",
+     "correct": true
+    },
+    {
+     "text": "Das Gen liegt auf dem Y-Chromosom"
+    },
+    {
+     "text": "Jungen haben zwei gesunde Kopien des Gens"
+    },
+    {
+     "text": "Mädchen haben kein MECP2-Gen"
+    }
+   ],
+   "explanation": "**Genau:** Jungen ohne zweites X sind meist so schwer betroffen, dass sie nicht überleben.\n\nÜber 99 % entstehen neu. Häufigkeit ca. 1 : 10.000. Die Begründung ist zum Verständnis ergänzt.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 18 (ergänzt)"
+  },
+  {
+   "id": "xw-burosumab",
+   "type": "single",
+   "question": "Welcher Wirkstoff wird bei X-chromosomaler Hypophosphatämie eingesetzt?",
+   "options": [
+    {
+     "text": "Burosumab",
+     "correct": true
+    },
+    {
+     "text": "Emicizumab"
+    },
+    {
+     "text": "Tolvaptan"
+    },
+    {
+     "text": "Risdiplam"
+    }
+   ],
+   "explanation": "Antikörper gegen **FGF23**.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 18"
+  },
+  {
+   "id": "xw-wehen",
+   "type": "single",
+   "question": "Bei welcher Krankheit des Kindes hat die Mutter oft verzögerte Wehen (niedriges Östriol)?",
+   "options": [
+    {
+     "text": "X-chromosomale Ichthyose",
+     "correct": true
+    },
+    {
+     "text": "X-chromosomale Hypophosphatämie"
+    },
+    {
+     "text": "Duchenne-Muskeldystrophie"
+    },
+    {
+     "text": "Hämophilie A"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 18"
+  },
+  {
+   "id": "y-umkehr",
+   "type": "matching",
+   "question": "Ordne die Geschlechtsentwicklung zu.",
+   "pairs": [
+    {
+     "left": "46,XX mit SRY auf einem X",
+     "right": "Männlich, Hoden"
+    },
+    {
+     "left": "46,XY mit defektem SRY (Swyer)",
+     "right": "Weiblich, keine Hoden"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 20"
+  },
+  {
+   "id": "y-xxmann",
+   "type": "single",
+   "question": "Wie entsteht ein 46,XX-Mann?",
+   "options": [
+    {
+     "text": "SRY gelangt beim Vater auf das X",
+     "correct": true
+    },
+    {
+     "text": "Das Y geht in der Eizelle der Mutter verloren"
+    },
+    {
+     "text": "Zwei Spermien befruchten eine Eizelle"
+    },
+    {
+     "text": "Beide X-Chromosomen werden inaktiviert"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 20",
+   "explanation": "**Genau:** SRY gelangt durch fehlerhaftes Crossing-over beim Vater auf das X."
+  },
+  {
+   "id": "y-azf",
+   "type": "single",
+   "question": "Was bewirken Mikrodeletionen in AZF (Yq11)?",
+   "options": [
+    {
+     "text": "Keine oder kaum Spermien",
+     "correct": true
+    },
+    {
+     "text": "Kleinwuchs mit Madelung-Deformität"
+    },
+    {
+     "text": "Weiblichen Phänotyp"
+    },
+    {
+     "text": "Erhöhtes Tumorrisiko"
+    }
+   ],
+   "explanation": "Gefunden bei ca. **5–10 %** der Männer mit Azoospermie.",
+   "source": "X- und Y-chromosomaler Erbgang, S. 20"
+  },
+  {
+   "id": "y-azf-icsi",
+   "type": "single",
+   "question": "Ein Mann mit AZF-Deletion wird durch ICSI Vater. Was gilt für seine Kinder?",
+   "options": [
+    {
+     "text": "Alle Söhne erben die Deletion, keine Tochter",
+     "correct": true
+    },
+    {
+     "text": "Alle Töchter erben die Deletion, kein Sohn"
+    },
+    {
+     "text": "Die Hälfte der Söhne erbt sie, keine Tochter"
+    },
+    {
+     "text": "Kein Kind erbt sie, denn sie ist somatisch"
+    }
+   ],
+   "source": "X- und Y-chromosomaler Erbgang, S. 20"
+  }
+ ]
+}

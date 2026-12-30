@@ -1,0 +1,1018 @@
+{
+ "chapter": "Genetik VL 2 – Stammbaum und Mendel",
+ "source": "Stammbaumerstellung und Familienanamnese (Tauer)",
+ "questions": [
+  {
+   "id": "stb-warum",
+   "type": "matching",
+   "question": "Warum fragt man nach der Familie?",
+   "pairs": [
+    {
+     "left": "Diagnose",
+     "right": "Muster über Generationen verrät den Erbgang"
+    },
+    {
+     "left": "Risiko",
+     "right": "Wahrscheinlichkeit für Geschwister und Kinder"
+    },
+    {
+     "left": "Prävention",
+     "right": "Verwandte gezielt untersuchen (Kaskadenscreening)"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 4"
+  },
+  {
+   "id": "stb-gen3",
+   "type": "single",
+   "question": "Wie viele Generationen soll eine Familienanamnese umfassen?",
+   "options": [
+    {
+     "text": "3",
+     "correct": true
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 5, 24"
+  },
+  {
+   "id": "stb-kern",
+   "type": "multiple",
+   "question": "Welche Fragen gehören zu den 6 Kernfragen der Familienanamnese?",
+   "options": [
+    {
+     "text": "Fehl- oder Totgeburten, früh verstorbene Kinder?",
+     "correct": true
+    },
+    {
+     "text": "Ähnliche Erkrankungen in der Familie?",
+     "correct": true
+    },
+    {
+     "text": "Sind die Eltern miteinander verwandt?",
+     "correct": true
+    },
+    {
+     "text": "Woher stammen die Familienzweige?",
+     "correct": true
+    },
+    {
+     "text": "Welche Blutgruppen haben die Großeltern?"
+    },
+    {
+     "text": "Welche Berufe hatten die Eltern?"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 5"
+  },
+  {
+   "id": "stb-hinweis",
+   "type": "matching",
+   "question": "Worauf weisen die Antworten hin?",
+   "pairs": [
+    {
+     "left": "Mehrere Fehlgeburten",
+     "right": "Chromosomenstörung"
+    },
+    {
+     "left": "Eltern sind verwandt",
+     "right": "Rezessive Erkrankung"
+    },
+    {
+     "left": "Herkunft der Familie",
+     "right": "Unterschiedliche Allelfrequenzen"
+    },
+    {
+     "left": "Krebs vor dem 50. Lebensjahr",
+     "right": "Erbliche Tumorneigung"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 5"
+  },
+  {
+   "id": "stb-frage-gut",
+   "type": "single",
+   "question": "Welche Frage ist professionell formuliert?",
+   "options": [
+    {
+     "text": "„Gibt es in Ihrer Familie ähnliche Erkrankungen?“",
+     "correct": true
+    },
+    {
+     "text": "„Ihre Familie ist doch sicher gesund, oder?“",
+     "explain": "Suggestiv."
+    },
+    {
+     "text": "„Haben Sie in der Familie Erbkrankheiten?“",
+     "explain": "Zu ungenau."
+    },
+    {
+     "text": "„Sind Ihre Eltern etwa miteinander verwandt?“",
+     "explain": "Wertend."
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 6",
+   "explanation": "**Genau:** „Gibt es in Ihrer Familie Erkrankungen, die mehrere Personen betreffen?“."
+  },
+  {
+   "id": "stb-mendel",
+   "type": "matching",
+   "question": "Ordne die Mendel-Regeln zu.",
+   "pairs": [
+    {
+     "left": "1. Regel",
+     "right": "Uniformität der F1"
+    },
+    {
+     "left": "2. Regel",
+     "right": "Aufspaltung in der F2"
+    },
+    {
+     "left": "3. Regel",
+     "right": "Unabhängige Verteilung verschiedener Gene"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 8–10"
+  },
+  {
+   "id": "stb-m1",
+   "type": "single",
+   "question": "GG × gg: Wie sieht die F1-Generation aus?",
+   "options": [
+    {
+     "text": "Alle Gg, alle gleich",
+     "correct": true
+    },
+    {
+     "text": "1 GG : 2 Gg : 1 gg"
+    },
+    {
+     "text": "Hälfte GG, Hälfte gg"
+    },
+    {
+     "text": "Hälfte Gg, Hälfte gg"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 8"
+  },
+  {
+   "id": "stb-m2",
+   "type": "matching",
+   "question": "Gg × Gg: Welche Verhältnisse entstehen in der F2?",
+   "pairs": [
+    {
+     "left": "Phänotyp",
+     "right": "3 : 1"
+    },
+    {
+     "left": "Genotyp",
+     "right": "1 : 2 : 1"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 9"
+  },
+  {
+   "id": "stb-m3-bed",
+   "type": "single",
+   "question": "Unter welcher Bedingung gilt die 3. Mendel-Regel?",
+   "options": [
+    {
+     "text": "Die Gene liegen auf verschiedenen Chromosomen",
+     "correct": true
+    },
+    {
+     "text": "Die Gene liegen eng benachbart auf einem Chromosom"
+    },
+    {
+     "text": "Beide Eltern sind reinerbig rezessiv"
+    },
+    {
+     "text": "Beide Merkmale hängen von einem Gen ab"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 10–12"
+  },
+  {
+   "id": "stb-9331",
+   "type": "single",
+   "question": "Welches Phänotyp-Verhältnis zeigt die F2 bei zwei unabhängigen Genen (GgRr × GgRr)?",
+   "options": [
+    {
+     "text": "9 : 3 : 3 : 1",
+     "correct": true
+    },
+    {
+     "text": "3 : 1"
+    },
+    {
+     "text": "1 : 2 : 1"
+    },
+    {
+     "text": "1 : 1 : 1 : 1"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 11"
+  },
+  {
+   "id": "stb-GgRr",
+   "type": "single",
+   "question": "Wie wahrscheinlich ist der Genotyp GgRr in der F2?",
+   "options": [
+    {
+     "text": "4/16",
+     "correct": true
+    },
+    {
+     "text": "9/16",
+     "explain": "Phänotyp gelb und rund."
+    },
+    {
+     "text": "1/16"
+    },
+    {
+     "text": "2/16"
+    }
+   ],
+   "explanation": "**Genau:** 4/16 = 1/4.\n\nUnabhängig heißt multiplizieren: Gg ist ½, Rr ist ½, also ½ × ½ = **¼**.",
+   "source": "Stammbaum und Familienanamnese, S. 11"
+  },
+  {
+   "id": "stb-gruenrund",
+   "type": "single",
+   "question": "Wie wahrscheinlich ist „grün und rund“ in der F2 (beide Merkmale unabhängig)?",
+   "options": [
+    {
+     "text": "3/16",
+     "correct": true
+    },
+    {
+     "text": "1/16"
+    },
+    {
+     "text": "9/16"
+    },
+    {
+     "text": "1/4"
+    }
+   ],
+   "explanation": "grün ¼ × rund ¾ = 3/16.",
+   "source": "Stammbaum und Familienanamnese, S. 11"
+  },
+  {
+   "id": "stb-kopplung",
+   "type": "single",
+   "question": "Was bedeutet Kopplung?",
+   "options": [
+    {
+     "text": "Benachbarte Gene werden meist gemeinsam vererbt",
+     "correct": true
+    },
+    {
+     "text": "Zwei Chromosomen verschmelzen am Zentromer"
+    },
+    {
+     "text": "Zwei Allele sind gleichzeitig im Phänotyp sichtbar"
+    },
+    {
+     "text": "Zwei Krankheiten treten zufällig zusammen auf"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 12",
+   "explanation": "**Genau:** Eng benachbarte Gene auf einem Chromosom werden meist gemeinsam vererbt."
+  },
+  {
+   "id": "stb-cross",
+   "type": "single",
+   "question": "Was trennt gekoppelte Gene?",
+   "options": [
+    {
+     "text": "Crossing-over",
+     "correct": true
+    },
+    {
+     "text": "Transkription"
+    },
+    {
+     "text": "Methylierung"
+    },
+    {
+     "text": "Zytokinese"
+    }
+   ],
+   "explanation": "Je **weiter** die Gene auseinanderliegen, desto häufiger werden sie getrennt.",
+   "source": "Stammbaum und Familienanamnese, S. 12"
+  },
+  {
+   "id": "stb-dominanzformen",
+   "type": "matching",
+   "question": "Ordne die Formen der Dominanz zu.",
+   "pairs": [
+    {
+     "left": "Intermediär",
+     "right": "Mischform, rot × weiß ergibt rosa"
+    },
+    {
+     "left": "Kodominant",
+     "right": "Beide sichtbar, Blutgruppe AB"
+    },
+    {
+     "left": "Dominant",
+     "right": "Ein Allel überdeckt das andere"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 12"
+  },
+  {
+   "id": "stb-punnett",
+   "type": "single",
+   "question": "Wie nennt man das Quadrat, mit dem man Kreuzungen berechnet?",
+   "options": [
+    {
+     "text": "Kombinationsquadrat",
+     "correct": true
+    },
+    {
+     "text": "Karyogramm"
+    },
+    {
+     "text": "Hellin-Tafel"
+    },
+    {
+     "text": "Hardy-Weinberg-Tafel"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 8–11",
+   "explanation": "**Genau:** Punnett-Quadrat (Kombinationsquadrat)."
+  },
+  {
+   "id": "stb-symbole-bild-1",
+   "type": "image",
+   "question": "Stammbaumsymbole: Ordne die Bedeutung zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 15.0,
+     "y": 10.7,
+     "answer": "Mann"
+    },
+    {
+     "n": 2,
+     "x": 15.0,
+     "y": 25.9,
+     "answer": "Frau"
+    },
+    {
+     "n": 3,
+     "x": 20.0,
+     "y": 40.2,
+     "answer": "Geschlecht unbekannt"
+    },
+    {
+     "n": 4,
+     "x": 20.0,
+     "y": 54.5,
+     "answer": "Betroffen"
+    },
+    {
+     "n": 5,
+     "x": 78.3,
+     "y": 69.7,
+     "answer": "Fehlgeburt"
+    },
+    {
+     "n": 6,
+     "x": 81.7,
+     "y": 84.8,
+     "answer": "Proband:in (Indexperson)"
+    }
+   ],
+   "distractors": [
+    "Partnerschaft",
+    "Blutsverwandte Partner",
+    "Geschwister"
+   ],
+   "image": "images/gen-symbole.jpg",
+   "source": "Stammbaum und Familienanamnese, S. 14"
+  },
+  {
+   "id": "stb-symbole-bild-2",
+   "type": "image",
+   "question": "Stammbaumsymbole: Ordne die Bedeutung zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 78.3,
+     "y": 10.7,
+     "answer": "Partnerschaft"
+    },
+    {
+     "n": 2,
+     "x": 78.3,
+     "y": 27.7,
+     "answer": "Blutsverwandte Partner"
+    },
+    {
+     "n": 3,
+     "x": 78.3,
+     "y": 44.7,
+     "answer": "Geschwister"
+    },
+    {
+     "n": 4,
+     "x": 20.0,
+     "y": 69.7,
+     "answer": "Überträger:in"
+    },
+    {
+     "n": 5,
+     "x": 16.7,
+     "y": 84.8,
+     "answer": "Verstorben"
+    }
+   ],
+   "distractors": [
+    "Frau",
+    "Geschlecht unbekannt",
+    "Betroffen"
+   ],
+   "image": "images/gen-symbole.jpg",
+   "source": "Stammbaum und Familienanamnese, S. 14"
+  },
+  {
+   "id": "stb-symb",
+   "type": "matching",
+   "question": "Ordne den Symbolen ihre Bedeutung zu.",
+   "pairs": [
+    {
+     "left": "Quadrat",
+     "right": "Mann"
+    },
+    {
+     "left": "Kreis",
+     "right": "Frau"
+    },
+    {
+     "left": "Raute",
+     "right": "Geschlecht unbekannt"
+    },
+    {
+     "left": "Doppellinie",
+     "right": "Blutsverwandte Partner"
+    },
+    {
+     "left": "Schräger Strich",
+     "right": "Verstorben"
+    },
+    {
+     "left": "Pfeil",
+     "right": "Proband:in (Indexperson)"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 14"
+  },
+  {
+   "id": "stb-regeln",
+   "type": "multiple",
+   "question": "Welche Regeln gelten beim Zeichnen eines Stammbaums?",
+   "options": [
+    {
+     "text": "Generationen römisch nummerieren",
+     "correct": true
+    },
+    {
+     "text": "Personen arabisch von links nach rechts",
+     "correct": true
+    },
+    {
+     "text": "Ältestes Geschwister links",
+     "correct": true
+    },
+    {
+     "text": "Legende angeben",
+     "correct": true
+    },
+    {
+     "text": "Männer immer oberhalb der Frauen zeichnen"
+    },
+    {
+     "text": "Jüngstes Geschwister links"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 14"
+  },
+  {
+   "id": "stb-entscheid",
+   "type": "order",
+   "question": "Entscheidungsbaum: In welcher Reihenfolge fragst du bei einem dominanten Muster?",
+   "items": [
+    "Tritt das Merkmal in jeder Generation auf?",
+    "Gibt es eine Vater-Sohn-Übertragung?",
+    "Autosomal-dominant, wenn ja"
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 16"
+  },
+  {
+   "id": "stb-muster",
+   "type": "matching",
+   "question": "Ordne dem Muster den Erbgang zu.",
+   "pairs": [
+    {
+     "left": "Jede Generation, Vater-Sohn-Übertragung",
+     "right": "Autosomal-dominant"
+    },
+    {
+     "left": "Jede Generation, Väter nur an Töchter",
+     "right": "X-chromosomal-dominant"
+    },
+    {
+     "left": "Springt, beide Geschlechter betroffen",
+     "right": "Autosomal-rezessiv"
+    },
+    {
+     "left": "Springt, vor allem Männer betroffen",
+     "right": "X-chromosomal-rezessiv"
+    },
+    {
+     "left": "Nur Mütter geben an alle Kinder weiter",
+     "right": "Mitochondrial"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 16"
+  },
+  {
+   "id": "stb-vs",
+   "type": "single",
+   "question": "Was schließt eine Vater-Sohn-Übertragung aus?",
+   "options": [
+    {
+     "text": "X-chromosomale Vererbung",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-dominante Vererbung"
+    },
+    {
+     "text": "Y-chromosomale Vererbung"
+    },
+    {
+     "text": "Reduzierte Penetranz"
+    }
+   ],
+   "explanation": "Der Sohn bekommt vom Vater das **Y**, nie das X.",
+   "source": "Stammbaum und Familienanamnese, S. 16, 23"
+  },
+  {
+   "id": "stb-ped-ad",
+   "type": "single",
+   "question": "Welcher Erbgang passt am besten zu diesem Stammbaum?",
+   "options": [
+    {
+     "text": "Autosomal-dominant",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-rezessiv"
+    },
+    {
+     "text": "X-chromosomal-rezessiv"
+    },
+    {
+     "text": "Mitochondrial"
+    },
+    {
+     "text": "Y-chromosomal (holandrisch)"
+    }
+   ],
+   "image": "images/gen-ped-ad.jpg",
+   "explanation": "Jede Generation betroffen (vertikal), beide Geschlechter, **Vater-Sohn-Übertragung** kommt vor.",
+   "source": "Stammbaum und Familienanamnese, S. 17"
+  },
+  {
+   "id": "stb-ped-ar",
+   "type": "single",
+   "question": "Welcher Erbgang passt am besten zu diesem Stammbaum?",
+   "options": [
+    {
+     "text": "Autosomal-rezessiv",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-dominant"
+    },
+    {
+     "text": "X-chromosomal-rezessiv"
+    },
+    {
+     "text": "Mitochondrial"
+    },
+    {
+     "text": "Y-chromosomal (holandrisch)"
+    }
+   ],
+   "image": "images/gen-ped-ar.jpg",
+   "explanation": "Betroffene oft nur in **einer** Generation (horizontal), Eltern gesunde Überträger, beide Geschlechter.",
+   "source": "Stammbaum und Familienanamnese, S. 18"
+  },
+  {
+   "id": "stb-ped-ar2",
+   "type": "single",
+   "question": "Welcher Erbgang passt am besten zu diesem Stammbaum?",
+   "options": [
+    {
+     "text": "Autosomal-rezessiv",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-dominant"
+    },
+    {
+     "text": "X-chromosomal-rezessiv"
+    },
+    {
+     "text": "Mitochondrial"
+    },
+    {
+     "text": "Y-chromosomal (holandrisch)"
+    }
+   ],
+   "image": "images/gen-ped-ar2.jpg",
+   "explanation": "Doppellinie = **blutsverwandte Eltern**. Gesunde Eltern, betroffene Kinder.",
+   "source": "Stammbaum und Familienanamnese, S. 18"
+  },
+  {
+   "id": "stb-ped-xr",
+   "type": "single",
+   "question": "Welcher Erbgang passt am besten zu diesem Stammbaum?",
+   "options": [
+    {
+     "text": "X-chromosomal-rezessiv",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-dominant"
+    },
+    {
+     "text": "Autosomal-rezessiv"
+    },
+    {
+     "text": "Mitochondrial"
+    },
+    {
+     "text": "Y-chromosomal (holandrisch)"
+    }
+   ],
+   "image": "images/gen-ped-xr.jpg",
+   "explanation": "Betroffen sind **Männer**, übertragen über gesunde Mütter, keine Vater-Sohn-Übertragung.",
+   "source": "Stammbaum und Familienanamnese, S. 19"
+  },
+  {
+   "id": "stb-ped-mt",
+   "type": "single",
+   "question": "Welcher Erbgang passt am besten zu diesem Stammbaum?",
+   "options": [
+    {
+     "text": "Mitochondrial",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-dominant"
+    },
+    {
+     "text": "Autosomal-rezessiv"
+    },
+    {
+     "text": "X-chromosomal-rezessiv"
+    },
+    {
+     "text": "Y-chromosomal (holandrisch)"
+    }
+   ],
+   "image": "images/gen-ped-mt.jpg",
+   "explanation": "**Mütter** geben an **alle** Kinder weiter, Väter an keines.",
+   "source": "Stammbaum und Familienanamnese, S. 20"
+  },
+  {
+   "id": "stb-ped-y",
+   "type": "single",
+   "question": "Welcher Erbgang passt am besten zu diesem Stammbaum?",
+   "options": [
+    {
+     "text": "Y-chromosomal",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-dominant"
+    },
+    {
+     "text": "Autosomal-rezessiv"
+    },
+    {
+     "text": "X-chromosomal-rezessiv"
+    },
+    {
+     "text": "Mitochondrial"
+    }
+   ],
+   "image": "images/gen-ped-y.jpg",
+   "explanation": "**Genau:** Y-chromosomal (holandrisch).\n\n**Vater an alle Söhne**, keine Tochter betroffen.",
+   "source": "Stammbaum und Familienanamnese, S. 21"
+  },
+  {
+   "id": "stb-ad-risiko",
+   "type": "single",
+   "question": "Wie hoch ist das Risiko für Kinder eines heterozygot Betroffenen bei autosomal-dominantem Erbgang?",
+   "options": [
+    {
+     "text": "50 %",
+     "correct": true
+    },
+    {
+     "text": "25 %"
+    },
+    {
+     "text": "75 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 17"
+  },
+  {
+   "id": "stb-ar-risiko",
+   "type": "single",
+   "question": "Beide Eltern sind Überträger einer autosomal-rezessiven Krankheit. Wie hoch ist das Risiko für jedes Kind?",
+   "options": [
+    {
+     "text": "25 %",
+     "correct": true
+    },
+    {
+     "text": "50 %",
+     "explain": "Wahrscheinlichkeit, Überträger zu sein."
+    },
+    {
+     "text": "75 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 18"
+  },
+  {
+   "id": "stb-ar-carrier",
+   "type": "single",
+   "question": "Ein **gesundes** Geschwister eines Kindes mit AR-Erkrankung: Wie wahrscheinlich ist es Überträger?",
+   "options": [
+    {
+     "text": "2/3",
+     "correct": true
+    },
+    {
+     "text": "1/2"
+    },
+    {
+     "text": "1/4"
+    },
+    {
+     "text": "1/3"
+    }
+   ],
+   "explanation": "Von vier Kombinationen (AA, Aa, aA, aa) fällt aa weg, weil das Geschwister gesund ist. Von den drei übrigen sind **zwei** Überträger.",
+   "source": "Stammbaum und Familienanamnese, S. 18"
+  },
+  {
+   "id": "stb-xr-mann",
+   "type": "single",
+   "question": "Ein Mann hat eine X-chromosomal-rezessive Krankheit, seine Partnerin ist keine Trägerin. Was gilt für die Kinder?",
+   "options": [
+    {
+     "text": "Alle Töchter Trägerinnen, kein Sohn betroffen",
+     "correct": true
+    },
+    {
+     "text": "Alle Söhne betroffen, keine Tochter Trägerin"
+    },
+    {
+     "text": "Hälfte der Töchter Trägerinnen, Hälfte der Söhne betroffen"
+    },
+    {
+     "text": "Alle Töchter betroffen, alle Söhne Überträger"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 19"
+  },
+  {
+   "id": "stb-xr-frau",
+   "type": "single",
+   "question": "Eine Konduktorin und ein gesunder Mann bekommen einen Sohn. Wie hoch ist sein Risiko?",
+   "options": [
+    {
+     "text": "50 %",
+     "correct": true
+    },
+    {
+     "text": "25 %",
+     "explain": "Bezogen auf alle Kinder ohne Kenntnis des Geschlechts."
+    },
+    {
+     "text": "100 %"
+    },
+    {
+     "text": "0 %"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 19"
+  },
+  {
+   "id": "stb-mito",
+   "type": "multiple",
+   "question": "Was gilt für mitochondriale Vererbung?",
+   "options": [
+    {
+     "text": "Vererbung nur über die Mutter",
+     "correct": true
+    },
+    {
+     "text": "37 Gene, davon 13 für die Atmungskette",
+     "correct": true
+    },
+    {
+     "text": "Heteroplasmie macht die Ausprägung variabel",
+     "correct": true
+    },
+    {
+     "text": "Betroffen sind Organe mit hohem Energiebedarf",
+     "correct": true
+    },
+    {
+     "text": "Alle Mitochondriopathien liegen auf der mtDNA",
+     "explain": "Die meisten sind kerngenetisch bedingt."
+    },
+    {
+     "text": "Betroffene Väter vererben sie an alle Töchter"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 20"
+  },
+  {
+   "id": "stb-heteroplasmie",
+   "type": "single",
+   "question": "Was bedeutet Heteroplasmie?",
+   "options": [
+    {
+     "text": "Mischung normaler und mutierter mtDNA",
+     "correct": true
+    },
+    {
+     "text": "Zwei verschiedene Allele am selben Locus",
+     "explain": "Heterozygotie."
+    },
+    {
+     "text": "Verschiedene Gene für eine Krankheit",
+     "explain": "Heterogenität."
+    },
+    {
+     "text": "Zwei verschiedene Homologe von einem Elternteil",
+     "explain": "Heterodisomie."
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 20",
+   "explanation": "**Genau:** Mischung normaler und mutierter mtDNA in einer Zelle."
+  },
+  {
+   "id": "stb-mito-bsp",
+   "type": "multiple",
+   "question": "Welche Krankheiten sind mitochondriale Beispiele aus der Vorlesung?",
+   "options": [
+    {
+     "text": "LHON",
+     "correct": true
+    },
+    {
+     "text": "MELAS",
+     "correct": true
+    },
+    {
+     "text": "Mukoviszidose"
+    },
+    {
+     "text": "Marfan-Syndrom"
+    },
+    {
+     "text": "Duchenne"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 20"
+  },
+  {
+   "id": "stb-y",
+   "type": "single",
+   "question": "Welche Folge haben Mutationen auf dem Y-Chromosom oft?",
+   "options": [
+    {
+     "text": "Infertilität",
+     "correct": true
+    },
+    {
+     "text": "Blindheit"
+    },
+    {
+     "text": "Kleinwuchs"
+    },
+    {
+     "text": "Herzfehler"
+    }
+   ],
+   "explanation": "Mit **ICSI** können sie trotzdem an Söhne weitergegeben werden.",
+   "source": "Stammbaum und Familienanamnese, S. 21"
+  },
+  {
+   "id": "stb-grenzen",
+   "type": "matching",
+   "question": "Ordne die Grenzen der Stammbaumanalyse zu.",
+   "pairs": [
+    {
+     "left": "Kleine Familie",
+     "right": "Muster nicht erkennbar"
+    },
+    {
+     "left": "De-novo-Mutation",
+     "right": "Erste betroffene Person"
+    },
+    {
+     "left": "Reduzierte Penetranz",
+     "right": "Merkmal scheint zu springen"
+    },
+    {
+     "left": "Späte Manifestation",
+     "right": "Junge Träger:innen noch gesund"
+    },
+    {
+     "left": "Multifaktoriell",
+     "right": "Gene und Umwelt, kein Mendel-Muster"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 22"
+  },
+  {
+   "id": "stb-unauff",
+   "type": "single",
+   "question": "Was gilt bei unauffälligem Stammbaum?",
+   "options": [
+    {
+     "text": "Eine genetische Ursache bleibt möglich",
+     "correct": true
+    },
+    {
+     "text": "Eine genetische Ursache ist ausgeschlossen"
+    },
+    {
+     "text": "Es liegt sicher eine De-novo-Mutation vor"
+    },
+    {
+     "text": "Ein Gentest ist nicht sinnvoll"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 24",
+   "explanation": "**Genau:** Eine genetische Ursache ist nicht ausgeschlossen."
+  },
+  {
+   "id": "stb-glossar",
+   "type": "matching",
+   "question": "Englische Begriffe: Ordne zu.",
+   "pairs": [
+    {
+     "left": "pedigree",
+     "right": "Stammbaum"
+    },
+    {
+     "left": "proband",
+     "right": "Indexperson"
+    },
+    {
+     "left": "carrier",
+     "right": "Überträger:in"
+    },
+    {
+     "left": "consanguinity",
+     "right": "Blutsverwandtschaft"
+    },
+    {
+     "left": "linkage",
+     "right": "Kopplung"
+    }
+   ],
+   "source": "Stammbaum und Familienanamnese, S. 23"
+  }
+ ]
+}

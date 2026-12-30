@@ -1,0 +1,1259 @@
+{
+ "chapter": "VL 10 – Erste Organanlagen",
+ "source": "Skript Embryologie, S. 115–126",
+ "questions": [
+  {
+   "id": "nll-derivate",
+   "type": "multiple",
+   "question": "Was entsteht aus Neuralleistenzellen?",
+   "options": [
+    {
+     "text": "Peripheres Nervensystem (Neurone und Gliazellen)",
+     "correct": true
+    },
+    {
+     "text": "Weiche Hirnhäute",
+     "correct": true
+    },
+    {
+     "text": "Pigmentzellen der Haut",
+     "correct": true
+    },
+    {
+     "text": "Nebennierenmark",
+     "correct": true
+    },
+    {
+     "text": "Septierung des Ausflusstrakts im Herzen",
+     "correct": true
+    },
+    {
+     "text": "Nebennierenrinde",
+     "explain": "Mesoderm."
+    },
+    {
+     "text": "Gehirn und Rückenmark"
+    },
+    {
+     "text": "Glatte Muskulatur der Darmwand"
+    }
+   ],
+   "explanation": "Dazu kommt das **Binde- und Stützgewebe des Kopfs**. Weil die Neuralleiste so vieles bildet, nennt man sie oft das „vierte Keimblatt“.",
+   "source": "Skript Embryologie, S. 116"
+  },
+  {
+   "id": "nll-herkunft",
+   "type": "single",
+   "question": "Woher stammen die Neuralleistenzellen?",
+   "options": [
+    {
+     "text": "Vom Rand der Neuralfalten",
+     "correct": true
+    },
+    {
+     "text": "Aus dem paraxialen Mesoderm"
+    },
+    {
+     "text": "Aus dem Endoderm des Vorderdarms"
+    },
+    {
+     "text": "Aus der Chorda dorsalis"
+    }
+   ],
+   "explanation": "**Genau:** Vom Rand der Neuralfalten (Neuroektoderm).\n\nEpithelzellen der Neuralleisten lösen sich und **wandern in das Mesoderm** ein.",
+   "source": "Skript Embryologie, S. 116, 124"
+  },
+  {
+   "id": "nll-herzfehler",
+   "type": "single",
+   "question": "Ein Kind hat Fehlbildungen des Gesichts und des Ausflusstrakts am Herzen. Welche Zellpopulation erklärt beides?",
+   "options": [
+    {
+     "text": "Neuralleistenzellen",
+     "correct": true
+    },
+    {
+     "text": "Somitenzellen"
+    },
+    {
+     "text": "Endodermzellen"
+    },
+    {
+     "text": "Zellen des Trophoblasten"
+    }
+   ],
+   "explanation": "Neuralleistenzellen bilden das Stützgewebe des Kopfs **und** septieren den Ausflusstrakt.",
+   "source": "Skript Embryologie, S. 116"
+  },
+  {
+   "id": "mes-staenge",
+   "type": "matching",
+   "question": "In welche Stränge gliedert sich das Mesoderm und was wird daraus?",
+   "pairs": [
+    {
+     "left": "Paraxiales Mesoderm",
+     "right": "Somiten: Achsenskelett, Skelettmuskeln, Dermis"
+    },
+    {
+     "left": "Intermediäres Mesoderm",
+     "right": "Nieren, Gonaden, Geschlechtsgänge"
+    },
+    {
+     "left": "Seitenplattenmesoderm",
+     "right": "Zölom, Somato- und Splanchnopleura"
+    }
+   ],
+   "source": "Skript Embryologie, S. 117–118"
+  },
+  {
+   "id": "som-erstes",
+   "type": "single",
+   "question": "Wann entsteht das erste Somitenpaar?",
+   "options": [
+    {
+     "text": "Ende der 3. Woche",
+     "correct": true
+    },
+    {
+     "text": "Ende der 1. Woche"
+    },
+    {
+     "text": "Ende der 5. Woche"
+    },
+    {
+     "text": "Ende der 8. Woche"
+    }
+   ],
+   "explanation": "Zeittafel: Tag 20 (Carnegie-Stadium 9). Weitere Paare folgen nacheinander von kranial nach kaudal. Ihre Zahl dient der Altersbestimmung.",
+   "source": "Skript Embryologie, S. 117"
+  },
+  {
+   "id": "som-reste",
+   "type": "single",
+   "question": "Was geschieht mit den Somiten 38 und 39?",
+   "options": [
+    {
+     "text": "Sie bilden sich zurück oder gehen ins Steißbein ein",
+     "correct": true
+    },
+    {
+     "text": "Sie bilden den ersten Halswirbel und das Hinterhaupt"
+    },
+    {
+     "text": "Sie wandern nach lateral und bilden die Nieren"
+    },
+    {
+     "text": "Sie werden in den Haftstiel aufgenommen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 117",
+   "explanation": "**Genau:** Sie werden zurückgebildet oder in die Steißwirbel aufgenommen."
+  },
+  {
+   "id": "som-name",
+   "type": "single",
+   "question": "Welches Mesoderm bildet die Somiten (Urwirbel)?",
+   "options": [
+    {
+     "text": "Paraxiales Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Intermediäres Mesoderm"
+    },
+    {
+     "text": "Seitenplattenmesoderm"
+    },
+    {
+     "text": "Extraembryonales Mesoderm"
+    }
+   ],
+   "source": "Skript Embryologie, S. 117"
+  },
+  {
+   "id": "mes-auf-bild-1",
+   "type": "image",
+   "question": "Aufsicht auf den Embryo der 3. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.7,
+     "y": 3.3,
+     "answer": "Kardiogene Zone"
+    },
+    {
+     "n": 2,
+     "x": 61.3,
+     "y": 14.0,
+     "answer": "Neuralfalte"
+    },
+    {
+     "n": 3,
+     "x": 61.7,
+     "y": 38.5,
+     "answer": "Dottersack mit extraembryonalem Mesoderm"
+    },
+    {
+     "n": 4,
+     "x": 61.3,
+     "y": 59.8,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 5,
+     "x": 62.0,
+     "y": 79.1,
+     "answer": "Peritonealhöhle (Zölom)"
+    }
+   ],
+   "distractors": [
+    "Neuralplatte",
+    "Neuralrinne",
+    "Beginnende Zölombildung"
+   ],
+   "image": "images/mes-aufsicht.jpg",
+   "source": "Skript Embryologie, S. 117"
+  },
+  {
+   "id": "mes-auf-bild-2",
+   "type": "image",
+   "question": "Aufsicht auf den Embryo der 3. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.5,
+     "y": 7.0,
+     "answer": "Neuralplatte"
+    },
+    {
+     "n": 2,
+     "x": 61.5,
+     "y": 21.7,
+     "answer": "Beginnende Zölombildung"
+    },
+    {
+     "n": 3,
+     "x": 61.3,
+     "y": 43.0,
+     "answer": "Zölom"
+    },
+    {
+     "n": 4,
+     "x": 62.0,
+     "y": 68.1,
+     "answer": "Perikardhöhle (Zölom)"
+    }
+   ],
+   "distractors": [
+    "Neuralrinne",
+    "Neuralfalte",
+    "Schnittrand des Amnions"
+   ],
+   "image": "images/mes-aufsicht.jpg",
+   "source": "Skript Embryologie, S. 117"
+  },
+  {
+   "id": "mes-auf-bild-3",
+   "type": "image",
+   "question": "Aufsicht auf den Embryo der 3. Woche: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 61.3,
+     "y": 10.4,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 2,
+     "x": 62.0,
+     "y": 26.0,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 3,
+     "x": 61.3,
+     "y": 54.0,
+     "answer": "Erster Somit"
+    },
+    {
+     "n": 4,
+     "x": 62.0,
+     "y": 73.4,
+     "answer": "Perikardioperitonealer Kanal"
+    }
+   ],
+   "distractors": [
+    "Neuralfalte",
+    "Beginnende Zölombildung",
+    "Dottersack mit extraembryonalem Mesoderm"
+   ],
+   "image": "images/mes-aufsicht.jpg",
+   "source": "Skript Embryologie, S. 117"
+  },
+  {
+   "id": "mes-quer-bild-1",
+   "type": "image",
+   "question": "Gliederung des Mesoderms im Querschnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 60.8,
+     "y": 8.2,
+     "answer": "Neuralrinne"
+    },
+    {
+     "n": 2,
+     "x": 68.1,
+     "y": 13.6,
+     "answer": "Ektoderm"
+    },
+    {
+     "n": 3,
+     "x": 56.6,
+     "y": 30.4,
+     "answer": "Zölomspalten"
+    },
+    {
+     "n": 4,
+     "x": 21.9,
+     "y": 53.8,
+     "answer": "Somit"
+    },
+    {
+     "n": 5,
+     "x": 19.3,
+     "y": 91.9,
+     "answer": "Intraembryonales Zölom"
+    }
+   ],
+   "distractors": [
+    "Paraxiales Mesoderm",
+    "Intermediäres Mesoderm",
+    "Amnion"
+   ],
+   "image": "images/mes-quer.jpg",
+   "source": "Skript Embryologie, S. 117–118"
+  },
+  {
+   "id": "mes-quer-bild-2",
+   "type": "image",
+   "question": "Gliederung des Mesoderms im Querschnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 41.6,
+     "y": 9.5,
+     "answer": "Paraxiales Mesoderm"
+    },
+    {
+     "n": 2,
+     "x": 80.1,
+     "y": 18.3,
+     "answer": "Amnion"
+    },
+    {
+     "n": 3,
+     "x": 37.3,
+     "y": 38.7,
+     "answer": "Neuralfalten"
+    },
+    {
+     "n": 4,
+     "x": 51.4,
+     "y": 59.1,
+     "answer": "Viszeropleurales Mesoderm"
+    },
+    {
+     "n": 5,
+     "x": 21.9,
+     "y": 73.0,
+     "answer": "Somit"
+    },
+    {
+     "n": 6,
+     "x": 81.2,
+     "y": 73.2,
+     "answer": "Somatopleura"
+    }
+   ],
+   "distractors": [
+    "Intermediäres Mesoderm",
+    "Ektoderm",
+    "Seitenplattenmesoderm"
+   ],
+   "image": "images/mes-quer.jpg",
+   "source": "Skript Embryologie, S. 117–118"
+  },
+  {
+   "id": "mes-quer-bild-3",
+   "type": "image",
+   "question": "Gliederung des Mesoderms im Querschnitt: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 21.4,
+     "y": 9.7,
+     "answer": "Intermediäres Mesoderm"
+    },
+    {
+     "n": 2,
+     "x": 14.3,
+     "y": 25.4,
+     "answer": "Seitenplattenmesoderm"
+    },
+    {
+     "n": 3,
+     "x": 67.7,
+     "y": 44.2,
+     "answer": "Somatopleurales Mesoderm"
+    },
+    {
+     "n": 4,
+     "x": 58.7,
+     "y": 62.7,
+     "answer": "Zölom"
+    },
+    {
+     "n": 5,
+     "x": 46.9,
+     "y": 74.6,
+     "answer": "Fusion der Neuralfalten zum Neuralrohr"
+    },
+    {
+     "n": 6,
+     "x": 67.7,
+     "y": 96.3,
+     "answer": "Splanchnopleura"
+    }
+   ],
+   "distractors": [
+    "Ektoderm",
+    "Amnion",
+    "Zölomspalten"
+   ],
+   "image": "images/mes-quer.jpg",
+   "source": "Skript Embryologie, S. 117–118"
+  },
+  {
+   "id": "spl-blaetter",
+   "type": "matching",
+   "question": "Ordne die beiden Blätter des Seitenplattenmesoderms zu.",
+   "pairs": [
+    {
+     "left": "Somatopleura",
+     "right": "Liegt am Oberflächenektoderm, geht in das Amnionmesoderm über"
+    },
+    {
+     "left": "Splanchnopleura",
+     "right": "Liegt am Endoderm, geht in das Dottersackmesoderm über"
+    }
+   ],
+   "explanation": "Zwischen beiden liegt das **intraembryonale Zölom**. Aus der Somatopleura wird die Leibeswand, aus der Splanchnopleura die Wand der Eingeweide.",
+   "source": "Skript Embryologie, S. 118"
+  },
+  {
+   "id": "zoe-u-form",
+   "type": "single",
+   "question": "Welche Höhlen entstehen aus dem U-förmigen kranialen Zölomschlauch?",
+   "options": [
+    {
+     "text": "Perikard- und Pleurahöhle",
+     "correct": true
+    },
+    {
+     "text": "Amnion- und Chorionhöhle"
+    },
+    {
+     "text": "Peritonealhöhle und Beckenhöhle",
+     "explain": "Die Peritonealhöhle entsteht aus dem übrigen Zölom."
+    },
+    {
+     "text": "Hirnventrikel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 118"
+  },
+  {
+   "id": "zoe-beginn",
+   "type": "single",
+   "question": "Wo bildet sich das intraembryonale Zölom?",
+   "options": [
+    {
+     "text": "Im Seitenplattenmesoderm",
+     "correct": true
+    },
+    {
+     "text": "Im paraxialen Mesoderm"
+    },
+    {
+     "text": "Zwischen Epiblast und Amnion"
+    },
+    {
+     "text": "In der Neuralplatte"
+    }
+   ],
+   "explanation": "Das Skript nennt als Beginn „ab der 2. Woche“. Nach Lehrbüchern bilden sich die Spalten in der **3. Woche**, weil es vorher kein intraembryonales Mesoderm gibt.",
+   "source": "Skript Embryologie, S. 118"
+  },
+  {
+   "id": "sit-arten",
+   "type": "matching",
+   "question": "Ordne die Situs-Formen zu.",
+   "pairs": [
+    {
+     "left": "Situs solitus",
+     "right": "Herz links, Leber rechts"
+    },
+    {
+     "left": "Situs inversus",
+     "right": "Herz rechts, Leber links"
+    },
+    {
+     "left": "Situs ambiguus",
+     "right": "Gemischte Anordnung"
+    }
+   ],
+   "source": "Skript Embryologie, S. 119"
+  },
+  {
+   "id": "sit-zilien",
+   "type": "single",
+   "question": "Welche Störung führt zu Fehlern der Rechts-links-Achse?",
+   "options": [
+    {
+     "text": "Störung des Transports in Zilien",
+     "correct": true
+    },
+    {
+     "text": "Störung der Bildung von Kollagen Typ I"
+    },
+    {
+     "text": "Störung der Zona pellucida"
+    },
+    {
+     "text": "Störung der Hämatopoese"
+    }
+   ],
+   "explanation": "Bewegliche Zilien am Primitivknoten erzeugen eine Strömung nach links. Fallen sie aus, ist die Seitenwahl zufällig. Laut Skript wirkt die Seitenlage über die molekulare Differenzierung des **Seitenplattenmesoderms**.",
+   "source": "Skript Embryologie, S. 119"
+  },
+  {
+   "id": "gef-beginn",
+   "type": "single",
+   "question": "Wo und wann beginnt die Bildung der Blutgefäße?",
+   "options": [
+    {
+     "text": "Anfang der 3. Woche, extraembryonal",
+     "correct": true
+    },
+    {
+     "text": "Anfang der 5. Woche, in der Leber"
+    },
+    {
+     "text": "Ende der 1. Woche, in der Blastozyste"
+    },
+    {
+     "text": "In der 8. Woche, im Knochenmark"
+    }
+   ],
+   "explanation": "**Genau:** Anfang der 3. Woche im extraembryonalen Mesoderm.\n\nGenauer: im Mesoderm von **Dottersack** und **Haftstiel**. Zwei Tage später entstehen Gefäße auch im Embryo (Splanchno- und Somatopleura).",
+   "source": "Skript Embryologie, S. 120"
+  },
+  {
+   "id": "gef-warum",
+   "type": "single",
+   "question": "Warum muss der menschliche Embryo so früh Blutgefäße bilden?",
+   "options": [
+    {
+     "text": "Der Dottersack enthält keinen Dotter",
+     "correct": true
+    },
+    {
+     "text": "Das Herz schlägt schon seit der 1. Woche"
+    },
+    {
+     "text": "Die Lunge nimmt ihre Arbeit auf"
+    },
+    {
+     "text": "Der Synzytiotrophoblast bildet sich zurück"
+    }
+   ],
+   "source": "Skript Embryologie, S. 120",
+   "explanation": "**Genau:** Der Dottersack enthält keinen nährstoffreichen Dotter."
+  },
+  {
+   "id": "gef-mechanismen",
+   "type": "matching",
+   "question": "Ordne die Mechanismen der Gefäßbildung zu.",
+   "pairs": [
+    {
+     "left": "Vaskulogenese",
+     "right": "Neubildung von Gefäßen aus Mesodermzellen"
+    },
+    {
+     "left": "Angiogenese",
+     "right": "Aussprossen aus vorhandenen Gefäßen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 120"
+  },
+  {
+   "id": "gef-reihe",
+   "type": "order",
+   "question": "Ordne die Schritte der Vaskulogenese.",
+   "items": [
+    "Dichte Mesodermzellknoten am Dottersackepithel",
+    "Blutinseln",
+    "Spalten im Zentrum fließen zu Hohlräumen zusammen",
+    "Randzellen werden flach und zu Endothel",
+    "Hohlräume verschmelzen zu Netzen und Gefäßen",
+    "Kapillaren sprossen an den Organanlagen aus"
+   ],
+   "source": "Skript Embryologie, S. 121"
+  },
+  {
+   "id": "gef-blutzellen",
+   "type": "single",
+   "question": "Aus welchen Zellen entstehen die ersten Blutzellen?",
+   "options": [
+    {
+     "text": "Hämangioblasten im Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Hepatoblasten in der Leberanlage"
+    },
+    {
+     "text": "Neuralleistenzellen im Dottersack"
+    },
+    {
+     "text": "Zellen des Synzytiotrophoblasten"
+    }
+   ],
+   "source": "Skript Embryologie, S. 122",
+   "explanation": "**Genau:** Hämangioblasten im Mesoderm von Dottersack und Allantois."
+  },
+  {
+   "id": "gef-haemato",
+   "type": "single",
+   "question": "Ab wann findet eine differenzierte Hämatopoese statt?",
+   "options": [
+    {
+     "text": "Ab der 5. Woche",
+     "correct": true
+    },
+    {
+     "text": "Ab der 2. Woche"
+    },
+    {
+     "text": "Ab der 12. Woche"
+    },
+    {
+     "text": "Erst nach der Geburt"
+    }
+   ],
+   "source": "Skript Embryologie, S. 122"
+  },
+  {
+   "id": "gef-wand",
+   "type": "single",
+   "question": "Wozu differenziert sich das Mesenchym um die entstehenden Gefäße?",
+   "options": [
+    {
+     "text": "Perizyten und glatte Muskelzellen",
+     "correct": true
+    },
+    {
+     "text": "Endothelzellen und die ersten Blutzellen",
+     "explain": "Diese entstehen aus der Wand der Blutinseln."
+    },
+    {
+     "text": "Erythrozyten und Thrombozyten"
+    },
+    {
+     "text": "Neurone und Gliazellen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 122",
+   "explanation": "**Genau:** Perizyten, glatte Muskelzellen und Bindegewebszellen."
+  },
+  {
+   "id": "gef-insel-bild-1",
+   "type": "image",
+   "question": "Blutinseln am Dottersack: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 80.9,
+     "y": 12.8,
+     "answer": "Herzanlage"
+    },
+    {
+     "n": 2,
+     "x": 47.1,
+     "y": 37.0,
+     "answer": "Dottersack mit Blutinseln"
+    },
+    {
+     "n": 3,
+     "x": 15.5,
+     "y": 51.4,
+     "answer": "Keimscheibe"
+    },
+    {
+     "n": 4,
+     "x": 84.7,
+     "y": 71.0,
+     "answer": "Blutgefäßanlage"
+    }
+   ],
+   "distractors": [
+    "Neuralplatte",
+    "Schnittrand des Amnions",
+    "Haftstiel"
+   ],
+   "image": "images/gef-blutinseln.jpg",
+   "source": "Skript Embryologie, S. 121"
+  },
+  {
+   "id": "gef-insel-bild-2",
+   "type": "image",
+   "question": "Blutinseln am Dottersack: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 84.2,
+     "y": 27.9,
+     "answer": "Neuralplatte"
+    },
+    {
+     "n": 2,
+     "x": 17.7,
+     "y": 38.7,
+     "answer": "Schnittrand des Amnions"
+    },
+    {
+     "n": 3,
+     "x": 38.1,
+     "y": 65.1,
+     "answer": "Haftstiel"
+    },
+    {
+     "n": 4,
+     "x": 13.6,
+     "y": 76.8,
+     "answer": "Zukünftige Blutgefäße"
+    },
+    {
+     "n": 5,
+     "x": 84.1,
+     "y": 85.9,
+     "answer": "Blutinsel"
+    },
+    {
+     "n": 6,
+     "x": 38.1,
+     "y": 87.2,
+     "answer": "Wand der Chorionhöhle"
+    }
+   ],
+   "distractors": [
+    "Dottersack mit Blutinseln",
+    "Keimscheibe",
+    "Blutgefäßanlage"
+   ],
+   "image": "images/gef-blutinseln.jpg",
+   "source": "Skript Embryologie, S. 121"
+  },
+  {
+   "id": "gef-vasku-bild-1",
+   "type": "image",
+   "question": "Entstehung der Blutgefäße: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 35.9,
+     "y": 9.1,
+     "answer": "Dottersackwand"
+    },
+    {
+     "n": 2,
+     "x": 61.2,
+     "y": 12.8,
+     "answer": "Lumen eines primitiven Blutgefäßes"
+    },
+    {
+     "n": 3,
+     "x": 88.9,
+     "y": 13.2,
+     "answer": "Dottersackepithel"
+    },
+    {
+     "n": 4,
+     "x": 32.9,
+     "y": 60.2,
+     "answer": "Vorstufen von Blutzellen"
+    }
+   ],
+   "distractors": [
+    "Blutinsel",
+    "Blutgefäßanlage",
+    "Hämatopoetische Stammzellen (Hämangioblasten)"
+   ],
+   "image": "images/gef-vaskulogenese.jpg",
+   "source": "Skript Embryologie, S. 121–122"
+  },
+  {
+   "id": "gef-vasku-bild-2",
+   "type": "image",
+   "question": "Entstehung der Blutgefäße: Ordne die Strukturen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 19.2,
+     "y": 9.3,
+     "answer": "Blutinsel"
+    },
+    {
+     "n": 2,
+     "x": 80.0,
+     "y": 13.2,
+     "answer": "Blutgefäßanlage"
+    },
+    {
+     "n": 3,
+     "x": 16.1,
+     "y": 59.3,
+     "answer": "Hämatopoetische Stammzellen (Hämangioblasten)"
+    },
+    {
+     "n": 4,
+     "x": 70.1,
+     "y": 61.5,
+     "answer": "Verschmelzung benachbarter Gefäßspalten"
+    }
+   ],
+   "distractors": [
+    "Lumen eines primitiven Blutgefäßes",
+    "Dottersackepithel",
+    "Vorstufen von Blutzellen"
+   ],
+   "image": "images/gef-vaskulogenese.jpg",
+   "source": "Skript Embryologie, S. 121–122"
+  },
+  {
+   "id": "hrz-platte",
+   "type": "single",
+   "question": "Wo liegt die kardiogene Platte?",
+   "options": [
+    {
+     "text": "Im vorderen Drittel der Splanchnopleura",
+     "correct": true
+    },
+    {
+     "text": "Im paraxialen Mesoderm neben der Chorda"
+    },
+    {
+     "text": "Im Trophoblasten am embryonalen Pol"
+    },
+    {
+     "text": "In der Somatopleura am Übergang zum Haftstiel"
+    }
+   ],
+   "source": "Skript Embryologie, S. 122",
+   "explanation": "**Genau:** Anterior und lateral im vorderen Drittel der Keimscheibe, in der Splanchnopleura."
+  },
+  {
+   "id": "hrz-tubulaer",
+   "type": "single",
+   "question": "Wie entsteht das tubuläre Herz?",
+   "options": [
+    {
+     "text": "Zwei Endokardschläuche verschmelzen in der Mittellinie",
+     "correct": true
+    },
+    {
+     "text": "Ein Endokardschlauch teilt sich der Länge nach in zwei Hälften"
+    },
+    {
+     "text": "Die beiden dorsalen Aorten verschmelzen im Brustraum"
+    },
+    {
+     "text": "Eine Ausstülpung des Vorderdarms umgibt sich mit Muskulatur"
+    }
+   ],
+   "explanation": "**Genau:** Zwei Endokardschläuche verschmelzen in der anterioren Mittellinie.\n\nOrt: anterior der **Oropharyngealmembran**. Zeit: 3. Woche.",
+   "source": "Skript Embryologie, S. 123"
+  },
+  {
+   "id": "hrz-pole",
+   "type": "matching",
+   "question": "Womit sind die beiden Pole des tubulären Herzens verbunden?",
+   "pairs": [
+    {
+     "left": "Arterieller Pol",
+     "right": "Paarige Aortenanlagen"
+    },
+    {
+     "left": "Venöser Pol",
+     "right": "Herzsinus und paarige Gefäße von Dottersack und Allantois"
+    }
+   ],
+   "explanation": "Kam als Altfrage 2026.",
+   "source": "Skript Embryologie, S. 123"
+  },
+  {
+   "id": "hrz-schlag",
+   "type": "single",
+   "question": "Wann beginnt das Herz zu schlagen?",
+   "options": [
+    {
+     "text": "Ende der 3. Woche",
+     "correct": true
+    },
+    {
+     "text": "Ende der 1. Woche"
+    },
+    {
+     "text": "Mitte der 6. Woche"
+    },
+    {
+     "text": "Ende der 8. Woche"
+    }
+   ],
+   "explanation": "**Genau:** Ende der 3. Woche (Tag 21–22).\n\nDie Zeittafel des Skripts nennt **Tag 22**, der Text „Ende der 3. Woche“. Das Herz ist das erste arbeitende Organ.",
+   "source": "Skript Embryologie, S. 19, 123"
+  },
+  {
+   "id": "der-ektoderm",
+   "type": "matching",
+   "question": "Ordne die Strukturen ihrem Ursprung zu.",
+   "pairs": [
+    {
+     "left": "Zahnschmelz",
+     "right": "Oberflächenektoderm"
+    },
+    {
+     "left": "Nebennierenmark",
+     "right": "Neuralleiste"
+    },
+    {
+     "left": "Nebennierenrinde",
+     "right": "Mesoderm"
+    },
+    {
+     "left": "Thymusepithel",
+     "right": "Endoderm"
+    },
+    {
+     "left": "Gehirn",
+     "right": "Neuralrohr"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-ekto-liste",
+   "type": "multiple",
+   "question": "Was entsteht aus dem Ektoderm (einschließlich Neuroektoderm)?",
+   "options": [
+    {
+     "text": "Hypophyse",
+     "correct": true
+    },
+    {
+     "text": "Brustdrüse",
+     "correct": true
+    },
+    {
+     "text": "Zahnschmelz",
+     "correct": true
+    },
+    {
+     "text": "Haare und Nägel",
+     "correct": true
+    },
+    {
+     "text": "Sinneszellen von Auge, Ohr und Nase",
+     "correct": true
+    },
+    {
+     "text": "Milz",
+     "explain": "Mesoderm."
+    },
+    {
+     "text": "Epithel der Harnblase"
+    },
+    {
+     "text": "Glatte Muskulatur des Darms"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-meso-liste",
+   "type": "multiple",
+   "question": "Was entsteht aus dem Mesoderm?",
+   "options": [
+    {
+     "text": "Milz",
+     "correct": true
+    },
+    {
+     "text": "Nieren",
+     "correct": true
+    },
+    {
+     "text": "Nebennierenrinde",
+     "correct": true
+    },
+    {
+     "text": "Hoden und Eierstöcke",
+     "correct": true
+    },
+    {
+     "text": "Perikard, Pleura und Peritoneum",
+     "correct": true
+    },
+    {
+     "text": "Schilddrüse",
+     "explain": "Endoderm."
+    },
+    {
+     "text": "Nebennierenmark"
+    },
+    {
+     "text": "Epithel von Leber und Pankreas"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-endo-liste",
+   "type": "multiple",
+   "question": "Was entsteht aus dem Endoderm?",
+   "options": [
+    {
+     "text": "Leber und Pankreas (Epithel)",
+     "correct": true
+    },
+    {
+     "text": "Schilddrüse und Nebenschilddrüsen",
+     "correct": true
+    },
+    {
+     "text": "Thymus und Tonsillen (Epithel)",
+     "correct": true
+    },
+    {
+     "text": "Tuba auditiva und Paukenhöhle",
+     "correct": true
+    },
+    {
+     "text": "Epithel der Harnblase",
+     "correct": true
+    },
+    {
+     "text": "Milz",
+     "explain": "Mesoderm, obwohl sie im Bauchraum liegt."
+    },
+    {
+     "text": "Nebennierenrinde"
+    },
+    {
+     "text": "Epidermis mit Haaren und Nägeln"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-milz",
+   "type": "single",
+   "question": "Aus welchem Keimblatt entsteht die Milz?",
+   "options": [
+    {
+     "text": "Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Endoderm",
+     "explain": "Häufige Falle, weil Leber und Pankreas endodermal sind."
+    },
+    {
+     "text": "Ektoderm"
+    },
+    {
+     "text": "Neuralleiste"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-nebenniere",
+   "type": "single",
+   "question": "Wie unterscheiden sich Mark und Rinde der Nebenniere in ihrer Herkunft?",
+   "options": [
+    {
+     "text": "Mark aus Neuralleiste, Rinde aus Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Mark aus Mesoderm, Rinde aus Neuralleiste"
+    },
+    {
+     "text": "Beide aus Mesoderm"
+    },
+    {
+     "text": "Beide aus Endoderm"
+    }
+   ],
+   "explanation": "Das Mark entspricht einem umgewandelten sympathischen Ganglion, deshalb bildet es Adrenalin.",
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-hirnnerven",
+   "type": "single",
+   "question": "Von welchen Hirnnerven stammen die Ganglien aus der Neuralleiste?",
+   "options": [
+    {
+     "text": "V, VII, IX und X",
+     "correct": true
+    },
+    {
+     "text": "I, II, III und IV"
+    },
+    {
+     "text": "III, IV, VI und XII"
+    },
+    {
+     "text": "II, VIII und XI"
+    }
+   ],
+   "explanation": "Es sind die Nerven der **Pharyngealbögen**.",
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-tonsillen",
+   "type": "single",
+   "question": "Aus welchem Keimblatt stammen Tonsillen, Thymus und Schilddrüse (Epithel)?",
+   "options": [
+    {
+     "text": "Endoderm",
+     "correct": true
+    },
+    {
+     "text": "Mesoderm"
+    },
+    {
+     "text": "Oberflächenektoderm"
+    },
+    {
+     "text": "Neuralleiste"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-ektoderm2",
+   "type": "multiple",
+   "question": "Was entsteht aus dem Ektoderm?",
+   "options": [
+    {
+     "text": "Hypophyse",
+     "correct": true
+    },
+    {
+     "text": "Brustdrüse",
+     "correct": true
+    },
+    {
+     "text": "Zahnschmelz",
+     "correct": true
+    },
+    {
+     "text": "Haare und Nägel",
+     "correct": true
+    },
+    {
+     "text": "Milz",
+     "explain": "Mesoderm."
+    },
+    {
+     "text": "Thymus",
+     "explain": "Endoderm."
+    },
+    {
+     "text": "Nebennierenrinde"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-neuralleiste2",
+   "type": "multiple",
+   "question": "Was entsteht aus der Neuralleiste?",
+   "options": [
+    {
+     "text": "Nebennierenmark",
+     "correct": true
+    },
+    {
+     "text": "Pigmentzellen der Haut",
+     "correct": true
+    },
+    {
+     "text": "Nervenscheiden im peripheren Nervensystem",
+     "correct": true
+    },
+    {
+     "text": "Autonome Ganglien",
+     "correct": true
+    },
+    {
+     "text": "Nebennierenrinde",
+     "explain": "Mesoderm."
+    },
+    {
+     "text": "Epithel der Trachea"
+    },
+    {
+     "text": "Skelettmuskulatur der Gliedmaßen"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  },
+  {
+   "id": "der-endoderm2",
+   "type": "multiple",
+   "question": "Was entsteht aus dem Endoderm?",
+   "options": [
+    {
+     "text": "Epithel von Paukenhöhle und Tuba auditiva",
+     "correct": true
+    },
+    {
+     "text": "Nebenschilddrüsen",
+     "correct": true
+    },
+    {
+     "text": "Thymus",
+     "correct": true
+    },
+    {
+     "text": "Epithel der Harnblase",
+     "correct": true
+    },
+    {
+     "text": "Nieren und Harnleiter"
+    },
+    {
+     "text": "Nebennierenmark"
+    },
+    {
+     "text": "Skelettmuskulatur des Rumpfs"
+    }
+   ],
+   "source": "Skript Embryologie, S. 124"
+  }
+ ]
+}

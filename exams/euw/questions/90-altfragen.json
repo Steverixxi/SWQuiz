@@ -1,0 +1,2658 @@
+{
+ "chapter": "Altfragen",
+ "source": "Altfragen",
+ "questions": [
+  {
+   "id": "af-zwillinge",
+   "type": "single",
+   "question": "Welche Aussage zu Zwillingen trifft zu?",
+   "options": [
+    {
+     "text": "Dizygote Zwillinge haben zwei Amnionhöhlen",
+     "correct": true
+    },
+    {
+     "text": "Das feto-fetale Transfusionssyndrom ist typisch für dizygote Zwillinge",
+     "explain": "Es braucht eine gemeinsame Plazenta, also monochoriale Zwillinge."
+    },
+    {
+     "text": "Monozygote Zwillinge entstehen aus zwei Eizellen"
+    },
+    {
+     "text": "Dizygote Zwillinge teilen sich immer ein Chorion"
+    },
+    {
+     "text": "Monozygote Zwillinge teilen sich meist erst nach Tag 13",
+     "explain": "Dann entstehen siamesische Zwillinge."
+    }
+   ],
+   "explanation": "Dizygote Zwillinge sind immer **dichorial und diamnial**. Monozygote teilen sich am häufigsten im **Blastozystenstadium** (monochorial, diamnial).",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-zwill-ftts",
+   "type": "single",
+   "question": "Welche Voraussetzung hat das feto-fetale Transfusionssyndrom?",
+   "options": [
+    {
+     "text": "Gefäßanastomosen in einer gemeinsamen Plazenta",
+     "correct": true
+    },
+    {
+     "text": "Zwei getrennte Plazenten"
+    },
+    {
+     "text": "Zwei verschiedene Eizellen"
+    },
+    {
+     "text": "Ein gemeinsamer Dottersack bei dizygoten Zwillingen"
+    },
+    {
+     "text": "Verschiedenes Geschlecht der Zwillinge"
+    }
+   ],
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-leibes-herz",
+   "type": "single",
+   "question": "Welche Aussage zu Leibeshöhlen und Kreislauf stimmt?",
+   "options": [
+    {
+     "text": "Das tubuläre Herz ist mit paarigen Aortenanlagen verbunden",
+     "correct": true
+    },
+    {
+     "text": "Die differenzierte Hämatopoese beginnt schon in der 2. Woche",
+     "explain": "Laut Skript erst ab der 5. Woche."
+    },
+    {
+     "text": "Das Zwerchfell entsteht ausschließlich aus dem Oberflächenektoderm"
+    },
+    {
+     "text": "Die Perikardhöhle entsteht erst nach der Geburt"
+    },
+    {
+     "text": "Das Herz entsteht aus dem Endoderm des Vorderdarms",
+     "explain": "Aus der kardiogenen Platte in der Splanchnopleura."
+    }
+   ],
+   "source": "Altfragen 2026",
+   "explanation": "**Genau:** Das tubuläre Herz ist zunächst mit den paarigen Aortenanlagen verbunden."
+  },
+  {
+   "id": "af-embryonal",
+   "type": "single",
+   "question": "Welche dieser Strukturen galt in der Prüfung als embryonale Struktur?",
+   "options": [
+    {
+     "text": "Sekundärer Dottersack",
+     "correct": true
+    },
+    {
+     "text": "Primärer Dottersack"
+    },
+    {
+     "text": "Extraembryonales Mesoderm"
+    },
+    {
+     "text": "Chorion"
+    },
+    {
+     "text": "Heuser-Membran"
+    }
+   ],
+   "explanation": "Laut Skript enthält der **sekundäre Dottersack** die ersten embryonalen Blutgefäße und die primordialen Keimzellen. Er wird später in die Nabelschnur aufgenommen.\n\n**Achtung:** Die Protokolle sind sich uneinig. 2023 galt laut Protokoll das **Amnion** als richtig. Streng genommen sind Amnion, Dottersack und Hypoblast alle extraembryonal.",
+   "source": "Altfragen 2023, 2026"
+  },
+  {
+   "id": "af-hw-150",
+   "type": "single",
+   "question": "Die Heterozygotenfrequenz einer autosomal-rezessiven Krankheit beträgt 1 : 50. Wie häufig ist die Krankheit?",
+   "options": [
+    {
+     "text": "1 : 10.000",
+     "correct": true
+    },
+    {
+     "text": "1 : 490"
+    },
+    {
+     "text": "1 : 100.000"
+    },
+    {
+     "text": "1 : 50"
+    },
+    {
+     "text": "1 : 2.500"
+    }
+   ],
+   "explanation": "1/50 × 1/50 × 1/4 = **1/10.000**. Oder über Hardy-Weinberg: 2q = 1/50, also q = 1/100 und q^2^ = 1/10.000.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-fish-nicht",
+   "type": "single",
+   "question": "Was trifft auf die FISH NICHT zu?",
+   "options": [
+    {
+     "text": "Sie ist zur Verlaufskontrolle bei Leukämien ungeeignet",
+     "correct": true
+    },
+    {
+     "text": "Sie braucht für die Auswertung ein Fluoreszenzmikroskop"
+    },
+    {
+     "text": "Für Deletionen braucht man einen Cut-off"
+    },
+    {
+     "text": "Sie kann ganze Chromosomen färben"
+    },
+    {
+     "text": "Sie kann Interphasekerne untersuchen"
+    }
+   ],
+   "explanation": "FISH eignet sich sehr wohl zur **Verlaufskontrolle**, z. B. bei BCR-ABL. Auf doppelte Verneinung achten.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-kz-kann",
+   "type": "single",
+   "question": "Was kann die konventionelle Zytogenetik nachweisen?",
+   "options": [
+    {
+     "text": "Aneuploidien",
+     "correct": true
+    },
+    {
+     "text": "Kleine Duplikationen unter 1 Mb"
+    },
+    {
+     "text": "Kleine Deletionen unter 1 Mb"
+    },
+    {
+     "text": "Regionen mit Homozygotie",
+     "explain": "Das kann der SNP-Array."
+    },
+    {
+     "text": "Punktmutationen",
+     "explain": "Dafür braucht man Sequenzierung."
+    }
+   ],
+   "explanation": "Die Auflösung liegt bei etwa **5 Mb**.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-synzytio",
+   "type": "single",
+   "question": "Aus welchem Teil der Blastozyste entsteht der Synzytiotrophoblast?",
+   "options": [
+    {
+     "text": "Polarer Trophoblast",
+     "correct": true
+    },
+    {
+     "text": "Muraler Trophoblast gegenüber dem Embryoblasten"
+    },
+    {
+     "text": "Embryoblast"
+    },
+    {
+     "text": "Blastozystenhöhle"
+    },
+    {
+     "text": "Zona pellucida"
+    }
+   ],
+   "explanation": "Die Blastozyste lagert sich mit dem **embryonalen Pol** an. Dort verschmelzen Trophoblastzellen zum Synzytium.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-blasto-foto",
+   "type": "single",
+   "question": "Welche Aussage zu diesem Stadium trifft zu?",
+   "options": [
+    {
+     "text": "Embryoblast und Trophoblast sind abgrenzbar",
+     "correct": true
+    },
+    {
+     "text": "Alle Zellen dieses Stadiums sind noch totipotent",
+     "explain": "Das gilt für die frühen Blastomeren."
+    },
+    {
+     "text": "Es entsteht typischerweise schon an Tag 2"
+    },
+    {
+     "text": "Alle drei Keimblätter sind bereits vorhanden"
+    },
+    {
+     "text": "Das Stadium liegt nach der Einnistung"
+    }
+   ],
+   "image": "images/bla-foto.jpg",
+   "explanation": "**Präparat:** Blastozysten im Schnitt.\n\n**Woran du es erkennst:** Eine flüssigkeitsgefüllte Höhle, außen eine dünne Zellschicht (**Trophoblast**), an einem Pol ein Zellhaufen (**Embryoblast**).\n\n**Hintergrund:** Blastozyste an Tag 4 bis 5. Der Embryoblast ist **pluripotent**.",
+   "source": "Altfragen 2026",
+   "blind": true
+  },
+  {
+   "id": "af-genom",
+   "type": "single",
+   "question": "Was ist das Genom?",
+   "options": [
+    {
+     "text": "Die gesamte genetische Information eines Organismus",
+     "correct": true
+    },
+    {
+     "text": "Die Gesamtheit aller Proteine in einer bestimmten Zelle",
+     "explain": "Proteom."
+    },
+    {
+     "text": "Die Gesamtheit der proteinkodierenden Gene",
+     "explain": "Exom."
+    },
+    {
+     "text": "Die Gesamtheit der RNA einer Zelle",
+     "explain": "Transkriptom."
+    },
+    {
+     "text": "Das äußere Erscheinungsbild",
+     "explain": "Phänotyp."
+    }
+   ],
+   "source": "Altfragen 2026",
+   "explanation": "**Genau:** Die Gesamtheit der genetischen Information eines Organismus."
+  },
+  {
+   "id": "af-huntington-13",
+   "type": "single",
+   "question": "Stammbaum einer Familie mit Chorea Huntington: Welchen Genotyp hat Person 13?",
+   "options": [
+    {
+     "text": "Aa",
+     "correct": true
+    },
+    {
+     "text": "AA"
+    },
+    {
+     "text": "aa"
+    },
+    {
+     "text": "Hemizygot X-chromosomal"
+    },
+    {
+     "text": "Mitochondriale Mutation"
+    }
+   ],
+   "image": "images/af-stammbaum-huntington.jpg",
+   "explanation": "Huntington ist autosomal-dominant. Person 13 ist krank, ein Elternteil ist gesund (aa). Also hat 13 von dort ein **a** und vom kranken Elternteil das **A**.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-stammbaum-ar",
+   "type": "single",
+   "question": "Welcher Erbgang liegt am ehesten vor?",
+   "options": [
+    {
+     "text": "Autosomal-rezessiv",
+     "correct": true
+    },
+    {
+     "text": "Autosomal-dominant"
+    },
+    {
+     "text": "X-chromosomal-dominant"
+    },
+    {
+     "text": "Y-chromosomal"
+    },
+    {
+     "text": "Mitochondrial"
+    }
+   ],
+   "image": "images/af-stammbaum-rot.jpg",
+   "explanation": "Gesunde Eltern haben ein krankes Kind. Das spricht für **rezessiv**.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-46xx",
+   "type": "single",
+   "question": "Was bedeutet der Befund 46,XX?",
+   "options": [
+    {
+     "text": "Unauffälliger weiblicher Karyotyp",
+     "correct": true
+    },
+    {
+     "text": "Unauffälliger männlicher Karyotyp"
+    },
+    {
+     "text": "Turner-Syndrom"
+    },
+    {
+     "text": "Klinefelter-Syndrom"
+    },
+    {
+     "text": "Trisomie X"
+    }
+   ],
+   "explanation": "Vorsicht: Punktmutationen schließt ein normales Karyogramm **nicht** aus.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-ad-50",
+   "type": "single",
+   "question": "Was gilt für einen autosomal-dominanten Erbgang mit einem heterozygot betroffenen Elternteil?",
+   "options": [
+    {
+     "text": "Jedes Kind erbt die Variante zu 50 %",
+     "correct": true
+    },
+    {
+     "text": "Jedes Kind erkrankt mit einer Penetranz von 100 %"
+    },
+    {
+     "text": "Nur die Töchter sind betroffen"
+    },
+    {
+     "text": "Betroffene Kinder müssen homozygot sein"
+    },
+    {
+     "text": "25 % der Kinder erben die Variante"
+    }
+   ],
+   "source": "Altfragen 2026",
+   "explanation": "**Genau:** Jedes Kind erbt die Variante mit 50 % Wahrscheinlichkeit."
+  },
+  {
+   "id": "af-punnett",
+   "type": "single",
+   "question": "Was entwickelte Reginald Crundall Punnett auf Grundlage der Mendel-Regeln?",
+   "options": [
+    {
+     "text": "Das Kombinationsquadrat",
+     "correct": true
+    },
+    {
+     "text": "Das Karyogramm"
+    },
+    {
+     "text": "Den Stammbaum"
+    },
+    {
+     "text": "Das Hardy-Weinberg-Gesetz"
+    },
+    {
+     "text": "Die Uniformitätsregel"
+    }
+   ],
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-aktiv-nicht",
+   "type": "single",
+   "question": "Was wird NICHT zur künstlichen Eizellaktivierung verwendet?",
+   "options": [
+    {
+     "text": "Theophyllin",
+     "correct": true
+    },
+    {
+     "text": "Ca^2+^-Ionophor"
+    },
+    {
+     "text": "Rekombinante Phospholipase C zeta"
+    },
+    {
+     "text": "Elektrische Impulse"
+    },
+    {
+     "text": "Modifizierte ICSI-Technik"
+    }
+   ],
+   "explanation": "**Theophyllin** erhöht cAMP in Spermien und macht sie beweglicher. Es aktiviert nicht die Eizelle.",
+   "source": "Altfragen 2020/21, 2026"
+  },
+  {
+   "id": "af-huellen",
+   "type": "single",
+   "question": "Was gehört NICHT zu den extraembryonalen Hüllen?",
+   "options": [
+    {
+     "text": "Heuser-Membran",
+     "correct": true
+    },
+    {
+     "text": "Amnion"
+    },
+    {
+     "text": "Chorion"
+    },
+    {
+     "text": "Allantois"
+    },
+    {
+     "text": "Dottersack"
+    }
+   ],
+   "explanation": "Die **Heuser-Membran** ist die Zellschicht, die den primären Dottersack auskleidet. Die vier klassischen Anhänge sind Amnion, Chorion, Allantois und Dottersack.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-imprinting",
+   "type": "single",
+   "question": "Was ist genomisches Imprinting?",
+   "options": [
+    {
+     "text": "Expression abhängig vom Elternteil",
+     "correct": true
+    },
+    {
+     "text": "Zufällige Inaktivierung eines X-Chromosoms",
+     "explain": "Lyonisierung."
+    },
+    {
+     "text": "Zwei Chromosomen von einem Elternteil",
+     "explain": "UPD."
+    },
+    {
+     "text": "Verlängerung einer Wiederholungssequenz"
+    },
+    {
+     "text": "Mischung mutierter und normaler mtDNA",
+     "explain": "Heteroplasmie."
+    }
+   ],
+   "source": "Altfragen 2026",
+   "explanation": "**Genau:** Monoallelische Expression abhängig vom Elternteil."
+  },
+  {
+   "id": "af-gnomad",
+   "type": "single",
+   "question": "Eine Variante hat in gnomAD eine niedrige Allelfrequenz. Was heißt das?",
+   "options": [
+    {
+     "text": "Sie ist in der Bevölkerung selten",
+     "correct": true
+    },
+    {
+     "text": "Sie ist mit Sicherheit pathogen",
+     "explain": "Selten heißt nicht krankmachend."
+    },
+    {
+     "text": "Sie ist mit Sicherheit benigne"
+    },
+    {
+     "text": "Sie liegt auf dem X-Chromosom"
+    },
+    {
+     "text": "Sie kommt ausschließlich bei Kranken vor"
+    }
+   ],
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-duct-pp",
+   "type": "single",
+   "question": "Was verbindet der Ductus pericardioperitonealis?",
+   "options": [
+    {
+     "text": "Pleuroperikardhöhle und Peritonealhöhle",
+     "correct": true
+    },
+    {
+     "text": "Mitteldarm und Dottersack",
+     "explain": "Ductus omphaloentericus."
+    },
+    {
+     "text": "Lungenarterie und Aorta descendens",
+     "explain": "Ductus arteriosus."
+    },
+    {
+     "text": "Nabelvene und untere Hohlvene",
+     "explain": "Ductus venosus."
+    },
+    {
+     "text": "Amnionhöhle und Lumen des Hinterdarms"
+    }
+   ],
+   "explanation": "Die Somatopleura bildet das **parietale** Blatt, die Splanchnopleura das **viszerale**.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-neurul",
+   "type": "single",
+   "question": "Welche Aussage zur Neuralentwicklung stimmt?",
+   "options": [
+    {
+     "text": "Die primäre Neurulation endet mit Schluss des Neuroporus posterior",
+     "correct": true
+    },
+    {
+     "text": "Das 1. Somitenpaar erscheint erst gegen Ende der 4. Woche",
+     "explain": "Ende der 3. Woche."
+    },
+    {
+     "text": "Die Chorda dorsalis entsteht durch die Bildung des Neuralrohrs",
+     "explain": "Umgekehrt: Die Chorda induziert das Neuralrohr."
+    },
+    {
+     "text": "Die primäre Neurulation beginnt mit dem Verschluss beider Neuroporen"
+    },
+    {
+     "text": "Das Neuralrohr entsteht aus dem Endoderm"
+    }
+   ],
+   "explanation": "**Genau:** Die primäre Neurulation endet mit dem Verschluss des Neuroporus posterior.\n\nLaut Skript schließt der Neuroporus **anterior** an Tag 26 (Zeittafel: Tag 24), der **posterior** an Tag 28. Danach beginnt die sekundäre Neurulation.\n\nIm Protokoll war die Frage umstritten.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-gastrul",
+   "type": "single",
+   "question": "Welche Aussage zur Gastrulation stimmt?",
+   "options": [
+    {
+     "text": "Das dritte Keimblatt entsteht durch Zellwanderung",
+     "correct": true
+    },
+    {
+     "text": "Das Mesoderm entsteht aus dem Trophoblasten"
+    },
+    {
+     "text": "Die Gastrulation findet in der 1. Woche statt"
+    },
+    {
+     "text": "Alle Keimblätter entstehen aus dem Hypoblasten",
+     "explain": "Aus dem Epiblasten."
+    },
+    {
+     "text": "Der Primitivstreifen entsteht erst nach dem Neuralrohr"
+    }
+   ],
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-omphaloent",
+   "type": "single",
+   "question": "Was verbindet der Ductus omphaloentericus?",
+   "options": [
+    {
+     "text": "Mitteldarm und Dottersack",
+     "correct": true
+    },
+    {
+     "text": "Hinterdarm und Harnblase"
+    },
+    {
+     "text": "Vorderdarm und Luftröhre"
+    },
+    {
+     "text": "Pleurahöhle und Peritonealhöhle"
+    },
+    {
+     "text": "Leber und untere Hohlvene"
+    }
+   ],
+   "explanation": "Bleibt ein Rest bestehen, entsteht ein **Meckel-Divertikel**.",
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-impl-10",
+   "type": "single",
+   "question": "An welchem Tag ist die Blastozyste vollständig im Endometrium eingebettet?",
+   "options": [
+    {
+     "text": "Tag 10",
+     "correct": true
+    },
+    {
+     "text": "Tag 3"
+    },
+    {
+     "text": "Tag 6"
+    },
+    {
+     "text": "Tag 17"
+    },
+    {
+     "text": "Tag 28"
+    }
+   ],
+   "source": "Altfragen 2026"
+  },
+  {
+   "id": "af-ad-eltern",
+   "type": "single",
+   "question": "Welche Aussage zum autosomal-dominanten Erbgang trifft zu?",
+   "options": [
+    {
+     "text": "Kranke Eltern können gesunde Kinder haben",
+     "correct": true
+    },
+    {
+     "text": "Männer erkranken immer schwerer"
+    },
+    {
+     "text": "Nur die Mutter vererbt die Krankheit"
+    },
+    {
+     "text": "Zwei kranke Eltern können kein gesundes Kind haben",
+     "explain": "Sind beide heterozygot, sind 25 % der Kinder gesund."
+    },
+    {
+     "text": "Betroffene Söhne haben nie betroffene Väter"
+    }
+   ],
+   "source": "Altfragen 2019/20, 2024"
+  },
+  {
+   "id": "af-ad-falsch",
+   "type": "single",
+   "question": "Welche Aussage zum autosomal-dominanten Erbgang ist FALSCH?",
+   "options": [
+    {
+     "text": "Gesunde Eltern haben immer gesunde Kinder",
+     "correct": true
+    },
+    {
+     "text": "Männer und Frauen sind gleich häufig betroffen"
+    },
+    {
+     "text": "Oft sind mehrere Generationen betroffen"
+    },
+    {
+     "text": "Heterozygote können erkranken"
+    },
+    {
+     "text": "Vater-Sohn-Vererbung ist möglich"
+    }
+   ],
+   "explanation": "Falsch wegen **Neumutation**, **reduzierter Penetranz** und **Keimzellmosaik**.",
+   "source": "Altfragen 2019/20, 2024"
+  },
+  {
+   "id": "af-ad-beide",
+   "type": "single",
+   "question": "Zwei Eltern sind heterozygot für dieselbe autosomal-dominante Krankheit. Was gilt grundsätzlich für diesen Erbgang?",
+   "options": [
+    {
+     "text": "Frauen und Männer sind gleichermaßen betroffen",
+     "correct": true
+    },
+    {
+     "text": "Die Eltern können kein gesundes Kind bekommen"
+    },
+    {
+     "text": "Nur die Mutter kann vererben"
+    },
+    {
+     "text": "25 % der Kinder sind krank",
+     "explain": "25 % sind gesund, 75 % tragen die Variante."
+    },
+    {
+     "text": "Nur Söhne erkranken"
+    }
+   ],
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-mendel",
+   "type": "single",
+   "question": "Welche ist eine Mendel-Regel?",
+   "options": [
+    {
+     "text": "Uniformitätsregel",
+     "correct": true
+    },
+    {
+     "text": "Geschlechtsregel"
+    },
+    {
+     "text": "Inaktivierungsregel"
+    },
+    {
+     "text": "Leserasterregel"
+    },
+    {
+     "text": "Schwellenwertregel"
+    }
+   ],
+   "explanation": "Die drei Regeln: **Uniformität, Spaltung, Unabhängigkeit**.",
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-multi",
+   "type": "single",
+   "question": "Womit schätzt man das Wiederholungsrisiko multifaktorieller Krankheiten?",
+   "options": [
+    {
+     "text": "Empirische Risikoziffern",
+     "correct": true
+    },
+    {
+     "text": "Hardy-Weinberg-Gesetz"
+    },
+    {
+     "text": "Mendel-Regeln"
+    },
+    {
+     "text": "Lod-Score-Analyse"
+    },
+    {
+     "text": "ISCN-Nomenklatur"
+    }
+   ],
+   "explanation": "Dieses Thema kam in **fünf Protokollen** vor.",
+   "source": "Altfragen 2019/20, 2020/21, 2023, 2024, 2025"
+  },
+  {
+   "id": "af-expr",
+   "type": "single",
+   "question": "Welche Krankheit hat eine stark variable Expressivität?",
+   "options": [
+    {
+     "text": "Neurofibromatose Typ 1",
+     "correct": true
+    },
+    {
+     "text": "Achondroplasie"
+    },
+    {
+     "text": "Letale Osteogenesis imperfecta"
+    },
+    {
+     "text": "Morbus Tay-Sachs"
+    },
+    {
+     "text": "Klassische Hämophilie A"
+    }
+   ],
+   "explanation": "Von wenigen Flecken bis zu Tumoren, selbst innerhalb einer Familie.",
+   "source": "Altfragen 2019/20, 2025"
+  },
+  {
+   "id": "af-symbol",
+   "type": "single",
+   "question": "Wie zeichnet man eine männliche Person im Stammbaum?",
+   "options": [
+    {
+     "text": "Quadrat",
+     "correct": true
+    },
+    {
+     "text": "Kreis"
+    },
+    {
+     "text": "Dreieck"
+    },
+    {
+     "text": "Stern"
+    },
+    {
+     "text": "Raute"
+    }
+   ],
+   "source": "Altfragen 2019/20, 2020/21, 2024"
+  },
+  {
+   "id": "af-iscn-nicht",
+   "type": "single",
+   "question": "Was steht NICHT in einer ISCN-Formel wie 46,XX,del(5)(p13)[20]?",
+   "options": [
+    {
+     "text": "Zahl oder Dauer der Zellkulturen",
+     "correct": true
+    },
+    {
+     "text": "Zahl der Chromosomen"
+    },
+    {
+     "text": "Geschlechtschromosomen"
+    },
+    {
+     "text": "Art der Aberration"
+    },
+    {
+     "text": "Zahl der untersuchten Metaphasen"
+    }
+   ],
+   "source": "Altfragen 2019/20, 2023, 2025"
+  },
+  {
+   "id": "af-chr-teilung",
+   "type": "single",
+   "question": "Welche Struktur ist nicht direkt für die Verteilung der Chromosomen bei der Zellteilung nötig?",
+   "options": [
+    {
+     "text": "Telomere",
+     "correct": true
+    },
+    {
+     "text": "Zentromer"
+    },
+    {
+     "text": "Kinetochor"
+    },
+    {
+     "text": "Cohesin"
+    },
+    {
+     "text": "Spindelmikrotubuli"
+    }
+   ],
+   "explanation": "Telomere schützen die **Enden**.",
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-upd-def",
+   "type": "single",
+   "question": "Was ist eine uniparentale Disomie?",
+   "options": [
+    {
+     "text": "Beide Homologen stammen von einem Elternteil",
+     "correct": true
+    },
+    {
+     "text": "Ein Homologes fehlt in allen Körperzellen"
+    },
+    {
+     "text": "Ein Chromosom liegt in drei Kopien vor"
+    },
+    {
+     "text": "Beide Eltern tragen dieselbe Mutation"
+    },
+    {
+     "text": "Zwei verschiedene Mutationen liegen in einem Gen",
+     "explain": "Compound-Heterozygotie."
+    }
+   ],
+   "source": "Altfragen 2019/20, 2024",
+   "explanation": "**Genau:** Beide homologen Chromosomen stammen von einem Elternteil."
+  },
+  {
+   "id": "af-upd-krank",
+   "type": "single",
+   "question": "Welcher Krankheit kann eine uniparentale Disomie zugrunde liegen?",
+   "options": [
+    {
+     "text": "Prader-Willi-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Chorea Huntington"
+    },
+    {
+     "text": "Marfan-Syndrom"
+    },
+    {
+     "text": "Achondroplasie"
+    },
+    {
+     "text": "Duchenne-Muskeldystrophie"
+    }
+   ],
+   "explanation": "Maternale UPD 15.",
+   "source": "Altfragen 2023, 2024"
+  },
+  {
+   "id": "af-upd-bws",
+   "type": "single",
+   "question": "Welches Syndrom kann durch eine paternale UPD von 11p15 entstehen?",
+   "options": [
+    {
+     "text": "Beckwith-Wiedemann-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "DiGeorge-Syndrom"
+    },
+    {
+     "text": "Wolf-Hirschhorn-Syndrom"
+    },
+    {
+     "text": "Cri-du-Chat-Syndrom"
+    },
+    {
+     "text": "Marfan-Syndrom"
+    }
+   ],
+   "source": "Altfragen 2020/21"
+  },
+  {
+   "id": "af-barr",
+   "type": "single",
+   "question": "Wie heißt das inaktivierte X-Chromosom im Zellkern?",
+   "options": [
+    {
+     "text": "Barr-Körperchen",
+     "correct": true
+    },
+    {
+     "text": "Polkörperchen"
+    },
+    {
+     "text": "Nissl-Körperchen"
+    },
+    {
+     "text": "Philadelphia-Chromosom"
+    },
+    {
+     "text": "Howell-Jolly-Körperchen"
+    }
+   ],
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-faerbung",
+   "type": "single",
+   "question": "Was ist KEINE Färbung für Chromosomen?",
+   "options": [
+    {
+     "text": "Eisenfärbung",
+     "correct": true
+    },
+    {
+     "text": "Giemsa-Bandierung"
+    },
+    {
+     "text": "Zentromerfärbung (C-Bandierung)"
+    },
+    {
+     "text": "Quinacrin-Bandierung"
+    },
+    {
+     "text": "Silberfärbung der NOR"
+    }
+   ],
+   "source": "Altfragen 2020/21"
+  },
+  {
+   "id": "af-turner-us",
+   "type": "single",
+   "question": "Schildthorax, Pterygium colli, Hygroma colli und Lymphödeme an Händen und Füßen. Welche Diagnose ist am wahrscheinlichsten?",
+   "options": [
+    {
+     "text": "Turner-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Trisomie 13"
+    },
+    {
+     "text": "Trisomie 18"
+    },
+    {
+     "text": "Trisomie 21"
+    },
+    {
+     "text": "Klinefelter-Syndrom"
+    }
+   ],
+   "source": "Altfragen 2020/21, 2025"
+  },
+  {
+   "id": "af-t21-alter",
+   "type": "single",
+   "question": "Womit steigt das Risiko für Trisomie 21?",
+   "options": [
+    {
+     "text": "Mütterliches Alter",
+     "correct": true
+    },
+    {
+     "text": "Väterlicher Alkoholkonsum"
+    },
+    {
+     "text": "Rauchen der Mutter"
+    },
+    {
+     "text": "Körpergröße der Mutter"
+    },
+    {
+     "text": "Zahl der Geschwister"
+    }
+   ],
+   "source": "Altfragen 2020/21, 2023"
+  },
+  {
+   "id": "af-mito",
+   "type": "single",
+   "question": "Wie werden Krankheiten durch Mutationen der mitochondrialen DNA vererbt?",
+   "options": [
+    {
+     "text": "Maternal",
+     "correct": true
+    },
+    {
+     "text": "Paternal"
+    },
+    {
+     "text": "Autosomal-dominant"
+    },
+    {
+     "text": "Autosomal-rezessiv"
+    },
+    {
+     "text": "Y-chromosomal"
+    }
+   ],
+   "explanation": "Achtung: Mitochondriale Krankheiten durch **Kerngene** folgen den Mendel-Regeln.",
+   "source": "Altfragen 2020/21, 2023"
+  },
+  {
+   "id": "af-penetranz-80",
+   "type": "single",
+   "question": "Eine autosomal-dominante Krankheit hat 80 % Penetranz. Wie viele Mutationsträger erkranken?",
+   "options": [
+    {
+     "text": "80 %",
+     "correct": true
+    },
+    {
+     "text": "25 %"
+    },
+    {
+     "text": "50 %"
+    },
+    {
+     "text": "75 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "explanation": "Frage genau lesen: Es geht um **Mutationsträger**, nicht um alle Kinder. Von allen Kindern eines heterozygoten Elternteils wären es 50 % × 80 % = 40 %.",
+   "source": "Altfragen 2020/21"
+  },
+  {
+   "id": "af-penetranz-50",
+   "type": "single",
+   "question": "Eine autosomal-dominante Krankheit hat 50 % Penetranz. Wie viele Mutationsträger erkranken?",
+   "options": [
+    {
+     "text": "50 %",
+     "correct": true
+    },
+    {
+     "text": "25 %"
+    },
+    {
+     "text": "75 %"
+    },
+    {
+     "text": "80 %"
+    },
+    {
+     "text": "100 %"
+    }
+   ],
+   "explanation": "Frage genau lesen: Es geht um **Mutationsträger**, nicht um alle Kinder. Von allen Kindern eines heterozygoten Elternteils wären es 50 % × 50 % = 25 %.",
+   "source": "Altfragen 2024, 2025"
+  },
+  {
+   "id": "af-penetranz-100",
+   "type": "single",
+   "question": "Eine autosomal-dominante Krankheit hat 100 % Penetranz. Wie viele Mutationsträger erkranken?",
+   "options": [
+    {
+     "text": "100 %",
+     "correct": true
+    },
+    {
+     "text": "25 %"
+    },
+    {
+     "text": "50 %"
+    },
+    {
+     "text": "75 %"
+    },
+    {
+     "text": "80 %"
+    }
+   ],
+   "source": "Altfragen 2024"
+  },
+  {
+   "id": "af-cf-25",
+   "type": "single",
+   "question": "Beide Eltern sind heterozygot für ΔF508 (Mukoviszidose). Mit welcher Wahrscheinlichkeit wird ein Kind krank?",
+   "options": [
+    {
+     "text": "25 %",
+     "correct": true
+    },
+    {
+     "text": "0 %"
+    },
+    {
+     "text": "50 %",
+     "explain": "So viele sind Überträger."
+    },
+    {
+     "text": "66 %",
+     "explain": "Risiko eines gesunden Geschwisters, Überträger zu sein."
+    },
+    {
+     "text": "75 %",
+     "explain": "So viele sind gesund."
+    }
+   ],
+   "source": "Altfragen 2020/21, 2023, 2024, 2025"
+  },
+  {
+   "id": "af-ar-krank",
+   "type": "single",
+   "question": "Welche Krankheit wird autosomal-rezessiv vererbt?",
+   "options": [
+    {
+     "text": "Adrenogenitales Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Chorea Huntington"
+    },
+    {
+     "text": "Familiäre Hypercholesterinämie"
+    },
+    {
+     "text": "Achondroplasie"
+    },
+    {
+     "text": "Neurofibromatose"
+    }
+   ],
+   "source": "Altfragen 2023, 2025"
+  },
+  {
+   "id": "af-22q11",
+   "type": "single",
+   "question": "Was trifft auf die Deletion 22q11 zu?",
+   "options": [
+    {
+     "text": "Sie heißt auch DiGeorge-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Sie ist eine Punktmutation"
+    },
+    {
+     "text": "Sie heißt auch Cri-du-Chat-Syndrom"
+    },
+    {
+     "text": "Sie verursacht nie Symptome"
+    },
+    {
+     "text": "Sie wird autosomal-rezessiv vererbt"
+    }
+   ],
+   "source": "Altfragen 2023"
+  },
+  {
+   "id": "af-pha",
+   "type": "single",
+   "question": "Womit regt man Lymphozyten zur Zellteilung an, um Metaphasen zu gewinnen?",
+   "options": [
+    {
+     "text": "Phytohämagglutinin",
+     "correct": true
+    },
+    {
+     "text": "Colchicin",
+     "explain": "Stoppt die Mitose."
+    },
+    {
+     "text": "Streptomycin"
+    },
+    {
+     "text": "Chinin"
+    },
+    {
+     "text": "Trypsin"
+    }
+   ],
+   "source": "Altfragen 2023"
+  },
+  {
+   "id": "af-robertson",
+   "type": "single",
+   "question": "Was ist eine Robertson-Translokation?",
+   "options": [
+    {
+     "text": "Fusion zweier akrozentrischer Chromosomen",
+     "correct": true
+    },
+    {
+     "text": "Verlust beider langen Arme eines Chromosoms"
+    },
+    {
+     "text": "Punktmutation im Bereich des Zentromers"
+    },
+    {
+     "text": "Austausch zwischen Chromosom 9 und 22"
+    },
+    {
+     "text": "Drehung eines Chromosomenstücks um 180 Grad"
+    }
+   ],
+   "explanation": "**Genau:** Zentrische Fusion zweier akrozentrischer Chromosomen.\n\nMeist **balanciert** mit 45 Chromosomen. Verloren gehen nur die kurzen Arme.",
+   "source": "Altfragen 2023"
+  },
+  {
+   "id": "af-kzmosaik",
+   "type": "single",
+   "question": "Was bedeutet Keimzellmosaik?",
+   "options": [
+    {
+     "text": "Nur ein Teil der Keimzellen trägt die Mutation",
+     "correct": true
+    },
+    {
+     "text": "Alle Keimzellen einer Person tragen die Mutation"
+    },
+    {
+     "text": "Keine der Keimzellen trägt die Mutation"
+    },
+    {
+     "text": "Es betrifft ausschließlich Eizellen"
+    },
+    {
+     "text": "Es betrifft ausschließlich Mitochondrien"
+    }
+   ],
+   "source": "Altfragen 2023, 2024, 2025"
+  },
+  {
+   "id": "af-karyogramm",
+   "type": "single",
+   "question": "Was ist ein Karyogramm?",
+   "options": [
+    {
+     "text": "Geordnete Darstellung aller Chromosomen einer Zelle",
+     "correct": true
+    },
+    {
+     "text": "Schreibweise eines Befunds mit Zahlen und Buchstaben",
+     "explain": "ISCN-Formel."
+    },
+    {
+     "text": "Darstellung einer Familie über Generationen",
+     "explain": "Stammbaum."
+    },
+    {
+     "text": "Basenabfolge eines Gens in Tabellenform"
+    },
+    {
+     "text": "Kurve der Kopienzahl entlang des Genoms"
+    }
+   ],
+   "source": "Altfragen 2023, 2025"
+  },
+  {
+   "id": "af-omim-zahl",
+   "type": "single",
+   "question": "Wie viele Einträge umfasst der Katalog OMIM ungefähr?",
+   "options": [
+    {
+     "text": "Mehr als 20.000",
+     "correct": true
+    },
+    {
+     "text": "Etwa 200"
+    },
+    {
+     "text": "Etwa 1.000"
+    },
+    {
+     "text": "Etwa 5.000"
+    },
+    {
+     "text": "Mehr als 1 Million"
+    }
+   ],
+   "source": "Altfragen 2022/23 (Nachklausur)"
+  },
+  {
+   "id": "af-krankh-zahl",
+   "type": "single",
+   "question": "Wie viele monogene Krankheiten sind bekannt? Wähle die am besten passende Angabe.",
+   "options": [
+    {
+     "text": "> 6.000",
+     "correct": true
+    },
+    {
+     "text": "> 4.000",
+     "explain": "Rechnerisch auch wahr, aber nicht die beste Angabe."
+    },
+    {
+     "text": "> 2.500"
+    },
+    {
+     "text": "Ca. 1.000"
+    },
+    {
+     "text": "Ca. 500"
+    }
+   ],
+   "source": "Altfragen 2024"
+  },
+  {
+   "id": "af-ad-haeuf",
+   "type": "single",
+   "question": "Welche Reihenfolge ordnet die Krankheiten von häufig zu selten?",
+   "options": [
+    {
+     "text": "Familiäre Hypercholesterinämie, Marfan-Syndrom, Osteogenesis imperfecta",
+     "correct": true
+    },
+    {
+     "text": "Osteogenesis imperfecta, Marfan-Syndrom, familiäre Hypercholesterinämie"
+    },
+    {
+     "text": "Marfan-Syndrom, familiäre Hypercholesterinämie, Osteogenesis imperfecta"
+    },
+    {
+     "text": "Osteogenesis imperfecta, familiäre Hypercholesterinämie, Marfan-Syndrom"
+    },
+    {
+     "text": "Marfan-Syndrom, Osteogenesis imperfecta, familiäre Hypercholesterinämie"
+    }
+   ],
+   "explanation": "Etwa 1 : 250, 1 : 5.000 und 1 : 10.000 bis 20.000.",
+   "source": "Altfragen 2024"
+  },
+  {
+   "id": "af-fh-nicht",
+   "type": "single",
+   "question": "Welcher Befund passt NICHT zur familiären Hypercholesterinämie?",
+   "options": [
+    {
+     "text": "Lisch-Knötchen",
+     "correct": true
+    },
+    {
+     "text": "Xanthome"
+    },
+    {
+     "text": "Arcus lipoides"
+    },
+    {
+     "text": "Frühe Atherosklerose"
+    },
+    {
+     "text": "Früher Herzinfarkt"
+    }
+   ],
+   "explanation": "**Lisch-Knötchen** der Iris gehören zur Neurofibromatose Typ 1.",
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-fbn1",
+   "type": "single",
+   "question": "Bei welcher Krankheit ist FBN1 mutiert?",
+   "options": [
+    {
+     "text": "Marfan-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Osteogenesis imperfecta",
+     "explain": "COL1A1, COL1A2."
+    },
+    {
+     "text": "Achondroplasie",
+     "explain": "FGFR3."
+    },
+    {
+     "text": "Polyzystische Nierenerkrankung",
+     "explain": "PKD1, PKD2."
+    },
+    {
+     "text": "Neurofibromatose",
+     "explain": "NF1, NF2."
+    }
+   ],
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-kz-nicht",
+   "type": "single",
+   "question": "Was kann man mit konventioneller Zytogenetik NICHT feststellen?",
+   "options": [
+    {
+     "text": "Punktmutationen",
+     "correct": true
+    },
+    {
+     "text": "Sehr große Deletionen"
+    },
+    {
+     "text": "Numerische Aberrationen"
+    },
+    {
+     "text": "Aberrationen bei Leukämie"
+    },
+    {
+     "text": "Rückfall einer Leukämie"
+    }
+   ],
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-kf-falsch",
+   "type": "single",
+   "question": "Welche Aussage zu Turner- und Klinefelter-Syndrom ist FALSCH?",
+   "options": [
+    {
+     "text": "Klinefelter-Männer brauchen Wachstumshormon",
+     "correct": true
+    },
+    {
+     "text": "Klinefelter-Männer haben typischerweise kleine Hoden"
+    },
+    {
+     "text": "Beim Turner-Syndrom liegt häufig 45,X vor"
+    },
+    {
+     "text": "Beim Turner-Syndrom kommen Mosaike vor"
+    },
+    {
+     "text": "Klinefelter-Männer sind oft unfruchtbar"
+    }
+   ],
+   "explanation": "Klinefelter-Männer sind eher **groß**. Wachstumshormon bekommen Mädchen mit **Turner-Syndrom**.",
+   "source": "Altfragen 2019/20, 2023"
+  },
+  {
+   "id": "af-turner-falsch",
+   "type": "single",
+   "question": "Welche Aussage zum Turner-Syndrom ist FALSCH?",
+   "options": [
+    {
+     "text": "Die Ovarien entwickeln sich normal, nur der Uterus fehlt",
+     "correct": true
+    },
+    {
+     "text": "Der Karyotyp ist oft 45,X"
+    },
+    {
+     "text": "Mosaike kommen vor"
+    },
+    {
+     "text": "Kleinwuchs ist typisch"
+    },
+    {
+     "text": "Eine verdickte Nackentransparenz kann pränatal auffallen"
+    }
+   ],
+   "explanation": "Umgekehrt: Der **Uterus ist angelegt**, die **Ovarien** sind meist bindegewebige Stränge (Gonadendysgenesie).",
+   "source": "Altfragen 2020/21, 2025"
+  },
+  {
+   "id": "af-plcz",
+   "type": "single",
+   "question": "Welcher Faktor des Spermiums ist für die Aktivierung der Eizelle entscheidend?",
+   "options": [
+    {
+     "text": "Phospholipase C zeta",
+     "correct": true
+    },
+    {
+     "text": "Akrosin",
+     "explain": "Hilft durch die Zona pellucida."
+    },
+    {
+     "text": "Inositoltrisphosphat",
+     "explain": "Entsteht erst durch PLC zeta."
+    },
+    {
+     "text": "Testosteron"
+    },
+    {
+     "text": "Hyaluronidase"
+    }
+   ],
+   "explanation": "PLC zeta bildet IP~3~, das **Ca^2+^** aus dem endoplasmatischen Retikulum freisetzt.",
+   "source": "Altfragen 2019/20, 2020/21, 2024"
+  },
+  {
+   "id": "af-nat-nicht",
+   "type": "single",
+   "question": "Was gehört NICHT zur natürlichen Befruchtung?",
+   "options": [
+    {
+     "text": "Die Eizelle weicht die Zona pellucida selbst auf",
+     "correct": true
+    },
+    {
+     "text": "Kapazitation"
+    },
+    {
+     "text": "Akrosomreaktion"
+    },
+    {
+     "text": "Zona-Reaktion"
+    },
+    {
+     "text": "Ca^2+^-Freisetzung aus dem endoplasmatischen Retikulum"
+    }
+   ],
+   "explanation": "Das besorgen Enzyme aus dem **Akrosom des Spermiums**.",
+   "source": "Altfragen 2019/20, 2020/21, 2024"
+  },
+  {
+   "id": "af-leydig",
+   "type": "single",
+   "question": "Welche Zellen produzieren Testosteron?",
+   "options": [
+    {
+     "text": "Leydig-Zellen",
+     "correct": true
+    },
+    {
+     "text": "Sertoli-Zellen"
+    },
+    {
+     "text": "Granulosazellen"
+    },
+    {
+     "text": "Spermatogonien"
+    },
+    {
+     "text": "Kumuluszellen"
+    }
+   ],
+   "source": "Altfragen 2020/21, 2024"
+  },
+  {
+   "id": "af-gnrh",
+   "type": "single",
+   "question": "Welche Hormone der Hypophyse stehen unter Kontrolle von GnRH?",
+   "options": [
+    {
+     "text": "LH und FSH",
+     "correct": true
+    },
+    {
+     "text": "FSH und TSH"
+    },
+    {
+     "text": "AMH und LH"
+    },
+    {
+     "text": "AMH und FSH"
+    },
+    {
+     "text": "Prolaktin und ACTH"
+    }
+   ],
+   "source": "Altfragen 2020/21, 2025"
+  },
+  {
+   "id": "af-lh-rez",
+   "type": "single",
+   "question": "Welche Schicht des Follikels trägt klassisch LH-Rezeptoren und bildet Androgene?",
+   "options": [
+    {
+     "text": "Theca interna",
+     "correct": true
+    },
+    {
+     "text": "Theca externa"
+    },
+    {
+     "text": "Zona pellucida"
+    },
+    {
+     "text": "Cumulus oophorus"
+    },
+    {
+     "text": "Oozyte"
+    }
+   ],
+   "explanation": "**LH** wirkt auf Thekazellen, **FSH** auf Granulosazellen. Erst reife Follikel haben auch auf den Granulosazellen LH-Rezeptoren.",
+   "source": "Altfragen 2023"
+  },
+  {
+   "id": "af-oat",
+   "type": "single",
+   "question": "Was bedeutet Asthenoteratozoospermie?",
+   "options": [
+    {
+     "text": "Zu wenig bewegliche und normal geformte Spermien",
+     "correct": true
+    },
+    {
+     "text": "Beimengung von Blut im sonst normalen Ejakulat",
+     "explain": "Hämospermie."
+    },
+    {
+     "text": "Vermehrt Leukozyten im Ejakulat",
+     "explain": "Leukozytospermie."
+    },
+    {
+     "text": "Fehlendes Ejakulat trotz Orgasmus",
+     "explain": "Aspermie."
+    },
+    {
+     "text": "Zu niedrige Spermienzahl bei normaler Form und Beweglichkeit",
+     "explain": "Oligozoospermie."
+    }
+   ],
+   "source": "Altfragen 2023",
+   "explanation": "**Genau:** Zu wenig bewegliche und zu viele fehlgeformte Spermien."
+  },
+  {
+   "id": "af-ooz-falsch",
+   "type": "single",
+   "question": "Welche Aussage zur Oogenese ist FALSCH?",
+   "options": [
+    {
+     "text": "Die Eizelle ist größer, weil ihre DNA in Histone verpackt ist",
+     "correct": true
+    },
+    {
+     "text": "Die Meiose I stoppt in der Prophase I"
+    },
+    {
+     "text": "Das zweite Polkörperchen entsteht erst nach dem Eindringen des Spermiums"
+    },
+    {
+     "text": "Das erste Polkörperchen enthält einen vollständigen haploiden Chromosomensatz"
+    },
+    {
+     "text": "Die Teilung des Zytoplasmas ist ungleich"
+    }
+   ],
+   "explanation": "Der Grund für die Größe ist die **asymmetrische Zytokinese**: Die Eizelle behält fast das ganze Zytoplasma. In der Einsicht wurde diese Antwort bestätigt.",
+   "source": "Altfragen 2020/21, 2023, 2025"
+  },
+  {
+   "id": "af-zentriol",
+   "type": "single",
+   "question": "Welcher Teil des Spermiums ist für die erste Mitose der Zygote wichtig?",
+   "options": [
+    {
+     "text": "Zentriol",
+     "correct": true
+    },
+    {
+     "text": "Akrosom"
+    },
+    {
+     "text": "Flagellum"
+    },
+    {
+     "text": "Mitochondrien"
+    },
+    {
+     "text": "Zellmembran"
+    }
+   ],
+   "explanation": "Das Spermium bringt das **Zentriol** mit, das die Teilungsspindel organisiert.",
+   "source": "Altfragen 2022/23 (Nachklausur)"
+  },
+  {
+   "id": "af-polyspermie",
+   "type": "single",
+   "question": "Zwei Spermien befruchten eine haploide Eizelle. Was entsteht?",
+   "options": [
+    {
+     "text": "Triploide Zygote",
+     "correct": true
+    },
+    {
+     "text": "Diploide Zygote"
+    },
+    {
+     "text": "Haploide Zygote"
+    },
+    {
+     "text": "Tetraploide Zygote"
+    },
+    {
+     "text": "Eineiige Zwillinge"
+    }
+   ],
+   "explanation": "23 + 23 + 23 = **69 Chromosomen**. Im Protokoll steht „drei Spermien dringen ein → triploid“. Streng genommen ergäben drei Spermien plus Eizelle eine **tetraploide** Zygote.",
+   "source": "Altfragen 2022/23 (Nachklausur)"
+  },
+  {
+   "id": "af-keimdruese",
+   "type": "single",
+   "question": "Aus welchem Gewebe entstehen die Keimdrüsen?",
+   "options": [
+    {
+     "text": "Intermediäres Mesoderm",
+     "correct": true
+    },
+    {
+     "text": "Paraxiales Mesoderm"
+    },
+    {
+     "text": "Ektoderm"
+    },
+    {
+     "text": "Endoderm"
+    },
+    {
+     "text": "Neuralleiste"
+    }
+   ],
+   "explanation": "Die **Urkeimzellen** wandern erst später aus dem Dottersack ein.",
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-faltung-falsch",
+   "type": "single",
+   "question": "Welche Aussage zu Entwicklungsvorgängen ist FALSCH?",
+   "options": [
+    {
+     "text": "Determination und Differenzierung bedeuten dasselbe",
+     "correct": true
+    },
+    {
+     "text": "Apoptose ist programmierter Zelltod, z. B. zwischen den Fingern"
+    },
+    {
+     "text": "Neuralfalten verschmelzen zum Neuralrohr"
+    },
+    {
+     "text": "Bei der kraniokaudalen Krümmung falten sich Kopf und Schwanz nach ventral"
+    },
+    {
+     "text": "Die laterale Faltung schließt die Leibeswand"
+    }
+   ],
+   "explanation": "**Determination** legt das Schicksal fest. **Differenzierung** ist die sichtbare Spezialisierung danach.",
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-bauch-1",
+   "type": "single",
+   "question": "Was trifft auf die Omphalozele zu?",
+   "options": [
+    {
+     "text": "Eine Hülle bedeckt die Eingeweide",
+     "correct": true
+    },
+    {
+     "text": "Die Eingeweide schwimmen frei im Fruchtwasser",
+     "explain": "Gastroschisis."
+    },
+    {
+     "text": "Sie ist dasselbe wie eine Gastroschisis"
+    },
+    {
+     "text": "Der Defekt liegt neben dem Nabel",
+     "explain": "Gastroschisis."
+    },
+    {
+     "text": "Sie kommt nie zusammen mit Trisomien vor"
+    }
+   ],
+   "explanation": "**Genau:** Die Eingeweide sind von einer Hülle aus Amnion und Peritoneum bedeckt.\n\n**Omphalozele:** im Nabel, mit Hülle, oft mit Trisomie 13 oder 18.\n**Gastroschisis:** meist rechts neben dem Nabel, ohne Hülle, selten mit Chromosomenstörung.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2020/21, 2023"
+  },
+  {
+   "id": "af-bauch-2",
+   "type": "single",
+   "question": "Was trifft auf die Gastroschisis zu?",
+   "options": [
+    {
+     "text": "Darm liegt ohne Hülle im Fruchtwasser",
+     "correct": true
+    },
+    {
+     "text": "Darm liegt in der Nabelschnur"
+    },
+    {
+     "text": "Sie besteht physiologisch bis zur Geburt"
+    },
+    {
+     "text": "Sie ist meist Folge einer Trisomie 18"
+    },
+    {
+     "text": "Sie betrifft nur die Leber"
+    }
+   ],
+   "explanation": "**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2023, 2024"
+  },
+  {
+   "id": "af-nabelbruch",
+   "type": "single",
+   "question": "Welche Aussage zum physiologischen Nabelbruch passt?",
+   "options": [
+    {
+     "text": "Der Darm kehrt um die 12. SSW in den Bauch zurück",
+     "correct": true
+    },
+    {
+     "text": "Der Darm bleibt normalerweise bis zur Geburt außerhalb"
+    },
+    {
+     "text": "Der Bruch entsteht erst im letzten Trimenon"
+    },
+    {
+     "text": "Der Bruch liegt rechts neben dem Nabel"
+    },
+    {
+     "text": "Der Bruch enthält immer die Harnblase"
+    }
+   ],
+   "explanation": "**Genau:** Die Darmschlingen kehren etwa in der 10. Entwicklungswoche (12. SSW) in den Bauch zurück.\n\nAchte auf **Entwicklungswoche** und **SSW**. Sie unterscheiden sich um zwei Wochen.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2023, 2024"
+  },
+  {
+   "id": "af-akranie",
+   "type": "single",
+   "question": "Was trifft auf die Akranie bzw. Anenzephalie am ehesten zu?",
+   "options": [
+    {
+     "text": "Das Gehirn liegt frei im Fruchtwasser",
+     "correct": true
+    },
+    {
+     "text": "Das Kleinhirn rutscht in den Wirbelkanal",
+     "explain": "Chiari-Malformation."
+    },
+    {
+     "text": "Es fehlen Ober- und Unterkiefer"
+    },
+    {
+     "text": "Ein Leben mit leichter Beeinträchtigung ist die Regel"
+    },
+    {
+     "text": "Das Fruchtwasser schützt das freie Gehirn",
+     "explain": "Es schädigt es."
+    }
+   ],
+   "explanation": "**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2022/23 (Nachklausur), 2024, 2026"
+  },
+  {
+   "id": "af-akranie-nicht",
+   "type": "single",
+   "question": "Welche Aussage zu Akranie und Anenzephalie ist FALSCH?",
+   "options": [
+    {
+     "text": "Das ventrale Neuralrohr verschließt sich nicht",
+     "correct": true
+    },
+    {
+     "text": "Die Kinder überleben höchstens Stunden bis wenige Tage"
+    },
+    {
+     "text": "Der vordere Teil des Neuralrohrs ist gestört"
+    },
+    {
+     "text": "Das Schädeldach fehlt"
+    },
+    {
+     "text": "Sie ist im Ultraschall erkennbar"
+    }
+   ],
+   "explanation": "Das Neuralrohr schließt sich **dorsal**.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2020/21, 2023"
+  },
+  {
+   "id": "af-spina-klump",
+   "type": "single",
+   "question": "Welche Aussage zur Spina bifida trifft zu?",
+   "options": [
+    {
+     "text": "Eine lumbale Myelomeningozele kann zu Klumpfüßen führen",
+     "correct": true
+    },
+    {
+     "text": "Spina bifida occulta führt immer zu Blasenlähmung"
+    },
+    {
+     "text": "Bei lumbaler Spina bifida stehen die Hände in Pfötchenstellung"
+    },
+    {
+     "text": "Bei Spina bifida cystica ist der Rücken glatt"
+    },
+    {
+     "text": "Sie ist ein ventraler Neuralrohrdefekt"
+    }
+   ],
+   "explanation": "Die Nerven zu den Beinen sind gestört. Dadurch entsteht die Fehlstellung.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2023, 2025, 2026"
+  },
+  {
+   "id": "af-spina-occulta",
+   "type": "single",
+   "question": "Was ist typisch für die Spina bifida occulta?",
+   "options": [
+    {
+     "text": "Offener Wirbelbogen unter der Haut",
+     "correct": true
+    },
+    {
+     "text": "Offen liegendes Rückenmark ohne Haut"
+    },
+    {
+     "text": "Sack mit Liquor und Rückenmark"
+    },
+    {
+     "text": "Fehlendes Schädeldach"
+    },
+    {
+     "text": "Klumpfüße und Blasenlähmung in allen Fällen"
+    }
+   ],
+   "explanation": "**Genau:** Offener Wirbelbogen unter der Haut, oft mit Haarbüschel.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2020/21, 2024"
+  },
+  {
+   "id": "af-mmc",
+   "type": "single",
+   "question": "Was wölbt sich bei einer Myelomeningozele vor?",
+   "options": [
+    {
+     "text": "Rückenmark und Hirnhäute",
+     "correct": true
+    },
+    {
+     "text": "Nur Hirnhäute mit Liquor",
+     "explain": "Meningozele."
+    },
+    {
+     "text": "Nur Haut mit Haarbüschel"
+    },
+    {
+     "text": "Darm mit Peritoneum"
+    },
+    {
+     "text": "Wirbelkörper mit Bandscheibe"
+    }
+   ],
+   "explanation": "**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-folat",
+   "type": "single",
+   "question": "Wann sollte Folsäure zur Vorbeugung von Neuralrohrdefekten beginnen?",
+   "options": [
+    {
+     "text": "Schon vor der Empfängnis",
+     "correct": true
+    },
+    {
+     "text": "Ab der 12. SSW"
+    },
+    {
+     "text": "Ab der 20. SSW"
+    },
+    {
+     "text": "Vor der 28. SSW reicht"
+    },
+    {
+     "text": "Erst nach der Geburt"
+    }
+   ],
+   "explanation": "Das Neuralrohr schließt sich in der **4. Entwicklungswoche**, das ist die **6. SSW**. In der Prüfung 2025 war „Das Neuralrohr schließt sich in der 6. Schwangerschaftswoche“ die richtige Aussage.",
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-ntschluss",
+   "type": "single",
+   "question": "In welcher Schwangerschaftswoche schließt sich das Neuralrohr?",
+   "options": [
+    {
+     "text": "6. SSW",
+     "correct": true
+    },
+    {
+     "text": "2. SSW"
+    },
+    {
+     "text": "12. SSW"
+    },
+    {
+     "text": "20. SSW"
+    },
+    {
+     "text": "27. SSW"
+    }
+   ],
+   "explanation": "Tag 26 (anterior) bis 28 (posterior) nach der Befruchtung plus 14 Tage ergibt die **6. SSW** post menstruationem.",
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-mikro",
+   "type": "single",
+   "question": "Was kann eine Mikrozephalie verursachen?",
+   "options": [
+    {
+     "text": "Alkohol in der Schwangerschaft",
+     "correct": true
+    },
+    {
+     "text": "Zu viel Folsäure in der Schwangerschaft"
+    },
+    {
+     "text": "Beckenendlage in der Schwangerschaft"
+    },
+    {
+     "text": "Eine einzelne Nabelschnurarterie allein"
+    },
+    {
+     "text": "Ein Blasensprung kurz vor der Geburt"
+    }
+   ],
+   "explanation": "Weitere Ursachen: Infektionen (Zika, CMV, Röteln, Toxoplasmose) und Genetik.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2023"
+  },
+  {
+   "id": "af-mikro-naht",
+   "type": "single",
+   "question": "Welche Aussage zur Mikrozephalie passt am besten?",
+   "options": [
+    {
+     "text": "Sie kann durch zu frühen Nahtverschluss entstehen",
+     "correct": true
+    },
+    {
+     "text": "Der Schädel ist normal groß oder sogar vergrößert"
+    },
+    {
+     "text": "Sie verläuft immer ohne Symptome"
+    },
+    {
+     "text": "Infektionen in der Schwangerschaft lösen sie nie aus"
+    },
+    {
+     "text": "Alkohol schadet nur in der Frühschwangerschaft"
+    }
+   ],
+   "explanation": "**Genau:** Sie kann durch vorzeitigen Verschluss der Schädelnähte entstehen.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2023, 2024"
+  },
+  {
+   "id": "af-resp",
+   "type": "single",
+   "question": "Was senkt das Risiko eines Atemnotsyndroms bei drohender Frühgeburt?",
+   "options": [
+    {
+     "text": "Glukokortikoide vor der Geburt",
+     "correct": true
+    },
+    {
+     "text": "Glukokortikoide erst nach der Geburt"
+    },
+    {
+     "text": "Folsäure ab der 30. SSW"
+    },
+    {
+     "text": "Entfernen von Fruchtwasser"
+    },
+    {
+     "text": "Penicillin nach der Geburt"
+    }
+   ],
+   "explanation": "Sie fördern die Bildung von **Surfactant** in den Typ-II-Pneumozyten.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2020/21, 2025"
+  },
+  {
+   "id": "af-resp-was",
+   "type": "single",
+   "question": "Was trifft auf das Atemnotsyndrom des Neugeborenen zu?",
+   "options": [
+    {
+     "text": "Es ist bei Frühgeborenen häufig",
+     "correct": true
+    },
+    {
+     "text": "Surfactant wird dabei in der Niere gebildet"
+    },
+    {
+     "text": "Es entsteht durch zu viel Surfactant"
+    },
+    {
+     "text": "Es ist die Ursache der Ösophagusatresie"
+    },
+    {
+     "text": "Es kann erst ab der 28. SSW auftreten"
+    }
+   ],
+   "explanation": "**Genau:** Es ist bei Frühgeborenen häufig und zeigt Dyspnoe und Tachypnoe.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2020/21, 2023, 2024, 2025"
+  },
+  {
+   "id": "af-fw-niere",
+   "type": "single",
+   "question": "Woher stammt das Fruchtwasser in der zweiten Schwangerschaftshälfte hauptsächlich?",
+   "options": [
+    {
+     "text": "Aus den fetalen Nieren",
+     "correct": true
+    },
+    {
+     "text": "Aus der fetalen Leber"
+    },
+    {
+     "text": "Aus dem Dottersack"
+    },
+    {
+     "text": "Aus der mütterlichen Blase"
+    },
+    {
+     "text": "Aus dem Gelbkörper"
+    }
+   ],
+   "explanation": "**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2023, 2025"
+  },
+  {
+   "id": "af-fw-poly",
+   "type": "single",
+   "question": "Was kann ein Polyhydramnion verursachen?",
+   "options": [
+    {
+     "text": "Ösophagusatresie",
+     "correct": true
+    },
+    {
+     "text": "Beidseitige Nierenagenesie",
+     "explain": "Oligo- oder Anhydramnion."
+    },
+    {
+     "text": "Vorzeitiger Blasensprung",
+     "explain": "Verlust von Fruchtwasser."
+    },
+    {
+     "text": "Verschluss der Harnröhre"
+    },
+    {
+     "text": "Plazentainsuffizienz"
+    }
+   ],
+   "explanation": "Der Fetus kann nicht schlucken. **Poly** = zu viel, **Oligo** = zu wenig.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2023, 2025"
+  },
+  {
+   "id": "af-blasensprung",
+   "type": "single",
+   "question": "Was droht bei einem vorzeitigen Blasensprung?",
+   "options": [
+    {
+     "text": "Infektion und Frühgeburt",
+     "correct": true
+    },
+    {
+     "text": "Polyhydramnion und Ösophagusatresie"
+    },
+    {
+     "text": "Zwillingsbildung und Transfusionssyndrom"
+    },
+    {
+     "text": "Placenta praevia und Übertragung"
+    },
+    {
+     "text": "Spina bifida und Klumpfüße"
+    }
+   ],
+   "explanation": "**Genau:** Infektion von Mutter und Kind und Frühgeburt.\n\nFruchtwasser wird laufend **nachgebildet**. Die Schwangerschaft kann oft fortgesetzt werden.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2023, 2024, 2025"
+  },
+  {
+   "id": "af-niere-bds",
+   "type": "single",
+   "question": "Was folgt aus einer beidseitigen Nierenagenesie?",
+   "options": [
+    {
+     "text": "Kaum oder kein Fruchtwasser",
+     "correct": true
+    },
+    {
+     "text": "Zu viel Fruchtwasser"
+    },
+    {
+     "text": "Keine Folgen vor der Geburt"
+    },
+    {
+     "text": "Verschmelzung zur Hufeisenniere"
+    },
+    {
+     "text": "Nur Bluthochdruck im Alter"
+    }
+   ],
+   "explanation": "**Genau:** Kaum oder kein Fruchtwasser, nicht mit dem Leben vereinbar.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2024, 2025"
+  },
+  {
+   "id": "af-niere-eins",
+   "type": "single",
+   "question": "Welche Aussage zu Fehlbildungen der Niere trifft zu?",
+   "options": [
+    {
+     "text": "Eine einseitige Nierenagenesie erlaubt ein normales Leben",
+     "correct": true
+    },
+    {
+     "text": "Eine beidseitige Nierenagenesie führt zu einem Polyhydramnion"
+    },
+    {
+     "text": "Eine einseitige Agenesie halbiert dauerhaft die Harnmenge"
+    },
+    {
+     "text": "Eine Beckenniere bildet grundsätzlich keinen Harn"
+    },
+    {
+     "text": "Die Hufeisenniere ist die normale Form"
+    }
+   ],
+   "explanation": "Die vorhandene Niere **vergrößert** sich und übernimmt die Arbeit.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2024, 2025"
+  },
+  {
+   "id": "af-uterus",
+   "type": "single",
+   "question": "Wie entsteht ein Uterus didelphys?",
+   "options": [
+    {
+     "text": "Die Müller-Gänge verschmelzen nicht",
+     "correct": true
+    },
+    {
+     "text": "Die Wolff-Gänge verschmelzen nicht"
+    },
+    {
+     "text": "Ein Müller-Gang fehlt",
+     "explain": "Uterus unicornis."
+    },
+    {
+     "text": "Die Vagina verschließt sich"
+    },
+    {
+     "text": "Die Ovarien fehlen"
+    }
+   ],
+   "explanation": "**Didelphys:** doppelter Uterus, oft doppelte Vagina.\n**Bicornis:** zwei Hörner, eine Vagina, unvollständige Verschmelzung.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2020/21, 2024, 2025"
+  },
+  {
+   "id": "af-hoden",
+   "type": "single",
+   "question": "Welche Aussage zum Hodenhochstand ist FALSCH?",
+   "options": [
+    {
+     "text": "Man wartet mit der Behandlung bis zur Pubertät ab",
+     "correct": true
+    },
+    {
+     "text": "Er ist bei Frühgeborenen viel häufiger als bei Reifgeborenen"
+    },
+    {
+     "text": "Bei reifen Neugeborenen betrifft er wenige Prozent"
+    },
+    {
+     "text": "Er erhöht das Risiko für Unfruchtbarkeit und Hodentumoren"
+    },
+    {
+     "text": "Der Hoden kann in der Leiste liegen"
+    }
+   ],
+   "explanation": "Behandelt wird im **1. Lebensjahr**. Frühgeborene etwa 30 %, reife Neugeborene etwa 3 %.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2020/21, 2024, 2025"
+  },
+  {
+   "id": "af-hydrocele",
+   "type": "single",
+   "question": "Wodurch entsteht eine angeborene Hydrocele testis?",
+   "options": [
+    {
+     "text": "Der Processus vaginalis bleibt offen",
+     "correct": true
+    },
+    {
+     "text": "Die Müller-Gänge bleiben bestehen"
+    },
+    {
+     "text": "Der Hoden wandert in das Becken zurück"
+    },
+    {
+     "text": "Der Ductus venosus bleibt offen"
+    },
+    {
+     "text": "Die Harnröhre mündet an der Unterseite"
+    }
+   ],
+   "explanation": "**Genau:** Der Processus vaginalis verschließt sich nicht.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2024"
+  },
+  {
+   "id": "af-vsd",
+   "type": "single",
+   "question": "Was trifft auf den Ventrikelseptumdefekt zu?",
+   "options": [
+    {
+     "text": "Kleine muskuläre Defekte schließen sich oft spontan",
+     "correct": true
+    },
+    {
+     "text": "Der Defekt betrifft immer den bindegewebigen Teil"
+    },
+    {
+     "text": "Der Defekt schließt sich immer mit dem ersten Atemzug"
+    },
+    {
+     "text": "Der Defekt stört den Fluss des Liquors"
+    },
+    {
+     "text": "Der Defekt liegt zwischen den Vorhöfen",
+     "explain": "ASD."
+    }
+   ],
+   "explanation": "**Genau:** Kleine muskuläre Defekte können sich von selbst schließen.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2023, 2025"
+  },
+  {
+   "id": "af-vsd-membran",
+   "type": "single",
+   "question": "Was liegt einem membranösen Ventrikelseptumdefekt zugrunde?",
+   "options": [
+    {
+     "text": "Fehlende Bildung des membranösen Septums",
+     "correct": true
+    },
+    {
+     "text": "Offenbleiben des Foramen ovale nach der Geburt"
+    },
+    {
+     "text": "Offenbleiben des Ductus arteriosus"
+    },
+    {
+     "text": "Ursprung der Aorta aus dem rechten Ventrikel"
+    },
+    {
+     "text": "Fehlende Bildung des Septum primum"
+    }
+   ],
+   "explanation": "**Genau:** Der membranöse Teil des Kammerseptums ist nicht ausgebildet.\n\nDer membranöse ist der **häufigste** Typ.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-foramen",
+   "type": "single",
+   "question": "Was geschieht mit dem Foramen ovale nach der Geburt?",
+   "options": [
+    {
+     "text": "Das Septum primum verschließt es als Klappe",
+     "correct": true
+    },
+    {
+     "text": "Es wird zum Ligamentum teres hepatis umgebaut"
+    },
+    {
+     "text": "Es öffnet sich erst durch den ersten Atemzug"
+    },
+    {
+     "text": "Es wird zum Ductus arteriosus"
+    },
+    {
+     "text": "Es verbindet nun die beiden Kammern"
+    }
+   ],
+   "explanation": "**Genau:** Das Septum primum legt sich als Klappe an und verschließt es.\n\nMit dem ersten Atemzug steigt der Druck im **linken Vorhof**.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-tga",
+   "type": "single",
+   "question": "Was ist bei der Transposition der großen Arterien nach der Geburt lebensgefährlich?",
+   "options": [
+    {
+     "text": "Der Verschluss des Ductus arteriosus",
+     "correct": true
+    },
+    {
+     "text": "Der Verschluss des Ductus omphaloentericus"
+    },
+    {
+     "text": "Das Offenbleiben des Foramen ovale",
+     "explain": "Das hilft, weil sich Blut mischt."
+    },
+    {
+     "text": "Der Verschluss der Nabelarterien"
+    },
+    {
+     "text": "Der Verschluss des Ductus venosus"
+    }
+   ],
+   "explanation": "Körper- und Lungenkreislauf laufen **parallel**. Ohne Verbindung kommt kein sauerstoffreiches Blut in den Körper. Prostaglandin hält den Ductus offen.\n\nFalle: In den Protokollen steht als falsche Option oft Ductus **venosus**.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2020/21, 2023"
+  },
+  {
+   "id": "af-tga-blut",
+   "type": "single",
+   "question": "Wohin fließt bei der Transposition der großen Arterien das sauerstoffreiche Blut aus der Lunge?",
+   "options": [
+    {
+     "text": "Zurück in die Lunge",
+     "correct": true
+    },
+    {
+     "text": "In die Aorta"
+    },
+    {
+     "text": "In die Nabelvene"
+    },
+    {
+     "text": "In die untere Hohlvene"
+    },
+    {
+     "text": "In den Ductus venosus"
+    }
+   ],
+   "explanation": "**Genau:** Über den linken Ventrikel zurück in die Lunge.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-lkg",
+   "type": "single",
+   "question": "Welche Aussage zu Lippen-Kiefer-Gaumen-Spalten ist FALSCH?",
+   "options": [
+    {
+     "text": "Eine mediane Spalte der Unterlippe ist häufig",
+     "correct": true
+    },
+    {
+     "text": "Sie sind oft im Ultraschall erkennbar"
+    },
+    {
+     "text": "Unbehandelt machen sie Probleme beim Trinken und Sprechen"
+    },
+    {
+     "text": "Die Ursache ist meist multifaktoriell"
+    },
+    {
+     "text": "Sie können Teil eines Syndroms sein"
+    }
+   ],
+   "explanation": "Typisch ist die **seitliche** Spalte der Oberlippe.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20, 2020/21"
+  },
+  {
+   "id": "af-ns-knoten",
+   "type": "single",
+   "question": "Was kann ein echter Nabelschnurknoten verursachen?",
+   "options": [
+    {
+     "text": "Den plötzlichen Tod des Fetus",
+     "correct": true
+    },
+    {
+     "text": "Eine Omphalozele beim Fetus"
+    },
+    {
+     "text": "Eine Trisomie des Fetus"
+    },
+    {
+     "text": "Eine Spina bifida beim Fetus"
+    },
+    {
+     "text": "Nichts, er ist immer harmlos"
+    }
+   ],
+   "explanation": "**Genau:** Innerhalb von Minuten den Tod des Fetus.\n\nEr kann sich zuziehen und die Durchblutung unterbrechen. **Falsche** Knoten sind harmlose Gefäßschlingen.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2019/20"
+  },
+  {
+   "id": "af-ns-hals",
+   "type": "single",
+   "question": "Welche Aussage zur Nabelschnur trifft zu?",
+   "options": [
+    {
+     "text": "Eine Umschlingung um den Hals kann bei der Geburt gefährden",
+     "correct": true
+    },
+    {
+     "text": "Ein echter Knoten ist erst nach der Geburt besonders gefährlich"
+    },
+    {
+     "text": "Eine einzelne Nabelarterie schließt weitere Fehlbildungen aus"
+    },
+    {
+     "text": "Eine einzelne Nabelarterie lässt die Schnur reißen"
+    },
+    {
+     "text": "Die Nabelarterien führen sauerstoffreiches Blut"
+    }
+   ],
+   "explanation": "**Genau:** Eine Umschlingung um den Hals kann unter der Geburt gefährlich werden.\n\nBei **singulärer Nabelarterie** sucht man gezielt nach weiteren Fehlbildungen.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-nv-blut",
+   "type": "single",
+   "question": "Welches Gefäß bringt sauerstoffreiches Blut von der Plazenta zum Fetus?",
+   "options": [
+    {
+     "text": "Vena umbilicalis",
+     "correct": true
+    },
+    {
+     "text": "Arteria umbilicalis"
+    },
+    {
+     "text": "Vena cava superior"
+    },
+    {
+     "text": "Ductus arteriosus"
+    },
+    {
+     "text": "Truncus pulmonalis"
+    }
+   ],
+   "explanation": "Weiter über den **Ductus venosus** und die untere Hohlvene in den rechten Vorhof.",
+   "source": "Altfragen 2024"
+  },
+  {
+   "id": "af-plz-kreis",
+   "type": "single",
+   "question": "Welche Aussage zur Plazenta trifft zu?",
+   "options": [
+    {
+     "text": "Sie trennt mütterlichen und kindlichen Kreislauf",
+     "correct": true
+    },
+    {
+     "text": "Sie leitet mütterliches Blut direkt in den Fetus"
+    },
+    {
+     "text": "Placenta praevia heißt zweigeteilte Plazenta"
+    },
+    {
+     "text": "Mütterliches und kindliches Blut mischen sich normalerweise"
+    },
+    {
+     "text": "Sie bildet sich nur aus mütterlichem Gewebe"
+    }
+   ],
+   "explanation": "Eine **Placenta praevia** liegt vor dem Muttermund und kann stark bluten.",
+   "source": "Altfragen 2024"
+  },
+  {
+   "id": "af-plz-ort",
+   "type": "single",
+   "question": "Welche Aussage zum Sitz der Plazenta ist FALSCH?",
+   "options": [
+    {
+     "text": "Sie nistet sich immer im Fundus ein",
+     "correct": true
+    },
+    {
+     "text": "Sie liegt oft an der Hinterwand oben"
+    },
+    {
+     "text": "Sie kann vor dem Muttermund liegen"
+    },
+    {
+     "text": "Eine Implantation außerhalb des Uterus ist möglich"
+    },
+    {
+     "text": "Ein tiefer Sitz kann bluten"
+    }
+   ],
+   "source": "Altfragen 2025"
+  },
+  {
+   "id": "af-medis",
+   "type": "single",
+   "question": "Welche Aussage zu Medikamenten in der Schwangerschaft trifft zu?",
+   "options": [
+    {
+     "text": "Penicillin ist bei Indikation gut verträglich",
+     "correct": true
+    },
+    {
+     "text": "Alle Medikamente sind im ersten Trimenon verboten"
+    },
+    {
+     "text": "Penicillin führt zu Fehlbildungen der Beine"
+    },
+    {
+     "text": "Alle Medikamente sind ab der 12. SSW harmlos"
+    },
+    {
+     "text": "Medikamente passieren die Plazenta nie"
+    }
+   ],
+   "explanation": "**Genau:** Manche, z. B. Penicillin, sind bei Indikation gut verträglich.\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2023, 2024"
+  },
+  {
+   "id": "af-contergan",
+   "type": "single",
+   "question": "Welches Medikament führte zu schweren Fehlbildungen der Extremitäten?",
+   "options": [
+    {
+     "text": "Thalidomid",
+     "correct": true
+    },
+    {
+     "text": "Penicillin"
+    },
+    {
+     "text": "Folsäure"
+    },
+    {
+     "text": "Paracetamol"
+    },
+    {
+     "text": "Insulin"
+    }
+   ],
+   "explanation": "**Genau:** Thalidomid (Contergan).\n\n**In den Folien 2026/27 kaum oder gar nicht behandelt**, kam aber in Altfragen vor.",
+   "source": "Altfragen 2023"
+  }
+ ]
+}

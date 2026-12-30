@@ -1,0 +1,42 @@
+{
+  "stains": {
+    "he": {
+      "name": "Hämatoxylin-Eosin (HE)",
+      "text": "Die Standard-Übersichtsfärbung mit zwei Farbstoffen. **Hämatoxylin** (als Hämalaun) ist positiv geladen und bindet an saure, negativ geladene Strukturen: Zellkerne (DNA) und ribosomenreiches Zytoplasma (RNA, raues ER) werden **blauviolett**. Solche Strukturen heißen basophil. **Eosin** ist negativ geladen und bindet an basische Proteine: Zytoplasma, Kollagenfasern und Muskulatur werden **rosa bis rot** (azidophil bzw. eosinophil). Fett wird bei der Einbettung herausgelöst und Schleim kaum angefärbt, beides bleibt hell."
+    },
+    "sw": {
+      "name": "Schwarz-Weiß- bzw. einfarbige Aufnahme (Färbung im Skript nicht angegeben)",
+      "text": "Bei einer Schwarz-Weiß-Aufnahme helfen die Farben nicht. Achte auf **Helligkeit und Struktur**: Zellkerne und dicht gepackte Zellen erscheinen **dunkel**, lockeres Gewebe **hell**, flüssigkeitsgefüllte Hohlräume fast **weiß**."
+    }
+  },
+  "images": {
+    "images/ut-wand.jpg": {
+      "stain": "he",
+      "note": "Das Endometrium ist kernreich und deshalb **violett**. Die glatte Muskulatur ist proteinreich und **rosa**."
+    },
+    "images/ut-deziduazellen.jpg": {
+      "stain": "he",
+      "note": "Die Kerne sind **violett**. Das Zytoplasma der Deziduazellen wirkt **hell**, weil Glykogen und Lipide bei der Einbettung verloren gehen."
+    },
+    "images/imp-schnitt.jpg": {
+      "stain": "sw",
+      "note": "Drüsenepithel und Trophoblast sind kernreich und **dunkel**, die Lumina **weiß**."
+    },
+    "images/ks-schnitt.jpg": {
+      "stain": "sw",
+      "note": "Die Keimscheibe ist **dunkel**, weil die Zellen dicht stehen. Dottersack und Zölom sind **hell**."
+    },
+    "images/ks-foto.jpg": {
+      "stain": "sw",
+      "note": "Der Epiblast ist als dichtes Zellband am **dunkelsten**."
+    },
+    "images/t14-foto.jpg": {
+      "stain": "sw",
+      "note": "Einfarbig **rotbraun**. Dicht gepackte Zellen (Keimscheibe, Haftstiel, Zotten) sind dunkel, die Höhlen hell."
+    },
+    "images/bla-foto.jpg": {
+      "stain": "sw",
+      "note": "Gut sichtbar sind die Zellkerne mit dunklen **Nukleolen**. Die Höhle ist weiß."
+    }
+  }
+}

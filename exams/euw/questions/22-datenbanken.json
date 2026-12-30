@@ -1,0 +1,1251 @@
+{
+ "chapter": "Genetik VL 3 – Testsysteme und Datenbanken",
+ "source": "Genetische Datenbanken (Tauer)",
+ "questions": [
+  {
+   "id": "dat-landkarte",
+   "type": "matching",
+   "question": "Wie groß ist die Veränderung und welcher Test passt?",
+   "pairs": [
+    {
+     "left": "Trisomie",
+     "right": "Karyotyp, QF-PCR"
+    },
+    {
+     "left": "Große Translokation",
+     "right": "Karyotyp, FISH"
+    },
+    {
+     "left": "Mikrodeletion",
+     "right": "Array (CGH/SNP)"
+    },
+    {
+     "left": "Missense-Variante",
+     "right": "Sequenzierung (NGS)"
+    },
+    {
+     "left": "Repeat-Expansion",
+     "right": "Spezialtest"
+    }
+   ],
+   "explanation": "Faustregel: Erst die **Größe** überlegen, dann den Test wählen. Je kleiner die Veränderung, desto feiner muss er auflösen.",
+   "source": "Genetische Datenbanken, S. 4"
+  },
+  {
+   "id": "dat-nondis",
+   "type": "single",
+   "question": "Wie entsteht die häufigste Form der Trisomie 21?",
+   "options": [
+    {
+     "text": "Non-Disjunction",
+     "correct": true
+    },
+    {
+     "text": "Robertson-Translokation",
+     "explain": "Ca. 4 %."
+    },
+    {
+     "text": "Mosaikbildung",
+     "explain": "Ca. 1–2 %."
+    },
+    {
+     "text": "Uniparentale Disomie"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 5",
+   "explanation": "**Genau:** Non-Disjunction in der Meiose."
+  },
+  {
+   "id": "dat-t21",
+   "type": "matching",
+   "question": "Trisomie 21: Ordne die Anteile zu.",
+   "pairs": [
+    {
+     "left": "Freie Trisomie",
+     "right": "Ca. 95 %"
+    },
+    {
+     "left": "Robertson-Translokation",
+     "right": "Ca. 4 %"
+    },
+    {
+     "left": "Mosaik",
+     "right": "Ca. 1–2 %"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 5"
+  },
+  {
+   "id": "dat-t21-haeuf",
+   "type": "single",
+   "question": "Wie häufig ist Trisomie 21 bei Lebendgeborenen?",
+   "options": [
+    {
+     "text": "Ca. 1 : 700",
+     "correct": true
+    },
+    {
+     "text": "Ca. 1 : 70"
+    },
+    {
+     "text": "Ca. 1 : 7.000"
+    },
+    {
+     "text": "Ca. 1 : 70.000"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 5"
+  },
+  {
+   "id": "dat-t21-alter",
+   "type": "single",
+   "question": "Welcher Faktor erhöht das Risiko einer freien Trisomie 21?",
+   "options": [
+    {
+     "text": "Höheres Alter der Mutter",
+     "correct": true
+    },
+    {
+     "text": "Höheres Alter des Vaters allein"
+    },
+    {
+     "text": "Rauchen des Vaters"
+    },
+    {
+     "text": "Mehrere Schwangerschaften"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 5"
+  },
+  {
+   "id": "dat-lebensfaehig",
+   "type": "multiple",
+   "question": "Welche Aneuploidien sind laut Vorlesung mit dem Leben vereinbar?",
+   "options": [
+    {
+     "text": "Trisomie 21",
+     "correct": true
+    },
+    {
+     "text": "Trisomie 18",
+     "correct": true
+    },
+    {
+     "text": "Trisomie 13",
+     "correct": true
+    },
+    {
+     "text": "45,X",
+     "correct": true
+    },
+    {
+     "text": "Monosomie 21"
+    },
+    {
+     "text": "Trisomie 16"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 5"
+  },
+  {
+   "id": "dat-robertson",
+   "type": "single",
+   "question": "Was geschieht bei einer Robertson-Translokation?",
+   "options": [
+    {
+     "text": "Zwei akrozentrische Chromosomen verschmelzen",
+     "correct": true
+    },
+    {
+     "text": "Zwei Chromosomen tauschen gleich große Endstücke aus"
+    },
+    {
+     "text": "Ein Abschnitt dreht sich innerhalb des Chromosoms um"
+    },
+    {
+     "text": "Ein Chromosom verdoppelt sich"
+    }
+   ],
+   "explanation": "**Genau:** Die langen Arme zweier akrozentrischer Chromosomen verschmelzen, die kurzen gehen verloren.\n\nZum Beispiel 14 und 21. Träger:innen sind **gesund** (45 Chromosomen), können aber Kinder mit Trisomie 21 bekommen.",
+   "source": "Genetische Datenbanken, S. 5"
+  },
+  {
+   "id": "dat-robertson-eltern",
+   "type": "single",
+   "question": "Bei einem Kind mit Trisomie 21 findet man eine Robertson-Translokation. Was ist der nächste Schritt?",
+   "options": [
+    {
+     "text": "Karyotyp beider Eltern",
+     "correct": true
+    },
+    {
+     "text": "Sequenzierung von CFTR beim Kind"
+    },
+    {
+     "text": "Exom-Sequenzierung des Kindes"
+    },
+    {
+     "text": "Keine, denn sie entsteht immer neu"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 5, 10"
+  },
+  {
+   "id": "dat-balanciert",
+   "type": "matching",
+   "question": "Ordne balancierte und unbalancierte Umbauten zu.",
+   "pairs": [
+    {
+     "left": "Balanciert",
+     "right": "Nichts fehlt, meist gesund, Risiko für Fehlgeburten"
+    },
+    {
+     "left": "Unbalanciert",
+     "right": "Zu viel oder zu wenig Material, klinische Folgen"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 6"
+  },
+  {
+   "id": "dat-balanciert-haeuf",
+   "type": "single",
+   "question": "Wie viele Menschen tragen etwa eine balancierte Chromosomenveränderung?",
+   "options": [
+    {
+     "text": "1 : 500",
+     "correct": true
+    },
+    {
+     "text": "1 : 50"
+    },
+    {
+     "text": "1 : 50.000"
+    },
+    {
+     "text": "1 : 5 Millionen"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 6"
+  },
+  {
+   "id": "dat-aberr-bild",
+   "type": "image",
+   "question": "Strukturelle Chromosomenveränderungen: Ordne zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.3,
+     "y": 4.9,
+     "answer": "Deletion"
+    },
+    {
+     "n": 2,
+     "x": 46.4,
+     "y": 5.1,
+     "answer": "Duplikation"
+    },
+    {
+     "n": 3,
+     "x": 79.6,
+     "y": 5.1,
+     "answer": "Inversion"
+    },
+    {
+     "n": 4,
+     "x": 19.5,
+     "y": 50.6,
+     "answer": "Insertion"
+    },
+    {
+     "n": 5,
+     "x": 75.6,
+     "y": 51.4,
+     "answer": "Translokation"
+    }
+   ],
+   "image": "images/gen-aberr.jpg",
+   "source": "Genetische Datenbanken, S. 6"
+  },
+  {
+   "id": "dat-phila",
+   "type": "single",
+   "question": "Was entsteht durch t(9;22)?",
+   "options": [
+    {
+     "text": "Das Fusionsgen BCR-ABL1",
+     "correct": true
+    },
+    {
+     "text": "Das Fusionsgen EWSR1-FLI1"
+    },
+    {
+     "text": "Eine Trisomie 22"
+    },
+    {
+     "text": "Eine Deletion 22q11.2"
+    }
+   ],
+   "explanation": "**Genau:** Philadelphia-Chromosom mit BCR-ABL1.\n\nFolge: **chronische myeloische Leukämie**, seit 2001 mit **Imatinib** gezielt behandelbar.",
+   "source": "Genetische Datenbanken, S. 6"
+  },
+  {
+   "id": "dat-imatinib",
+   "type": "single",
+   "question": "Welches Medikament wirkt gezielt gegen BCR-ABL1?",
+   "options": [
+    {
+     "text": "Imatinib",
+     "correct": true
+    },
+    {
+     "text": "Selumetinib",
+     "explain": "NF1."
+    },
+    {
+     "text": "Vosoritid",
+     "explain": "Achondroplasie."
+    },
+    {
+     "text": "Emicizumab",
+     "explain": "Hämophilie A."
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 6"
+  },
+  {
+   "id": "dat-cnv",
+   "type": "single",
+   "question": "Was ist eine CNV?",
+   "options": [
+    {
+     "text": "Abschnitt in abweichender Kopienzahl",
+     "correct": true
+    },
+    {
+     "text": "Austausch einer einzelnen Base"
+    },
+    {
+     "text": "Ganzes überzähliges Chromosom"
+    },
+    {
+     "text": "Verlängerung eines Tripletts über einen Schwellenwert"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 7",
+   "explanation": "**Genau:** Abschnitt in abweichender Kopienzahl, ca. 1 kb bis einige Mb."
+  },
+  {
+   "id": "dat-22q11",
+   "type": "multiple",
+   "question": "Welche Zeichen passen zur 22q11.2-Deletion?",
+   "options": [
+    {
+     "text": "Herzfehler",
+     "correct": true
+    },
+    {
+     "text": "Gaumenspalte",
+     "correct": true
+    },
+    {
+     "text": "Hypokalzämie",
+     "correct": true
+    },
+    {
+     "text": "Makroorchidie",
+     "explain": "Fragiles-X."
+    },
+    {
+     "text": "Linsenluxation",
+     "explain": "Marfan."
+    }
+   ],
+   "explanation": "Im Karyotyp **unsichtbar**, deshalb Array oder FISH.",
+   "source": "Genetische Datenbanken, S. 7"
+  },
+  {
+   "id": "dat-repeat-zahl",
+   "type": "matching",
+   "question": "Ordne die Repeat-Grenzen zu.",
+   "pairs": [
+    {
+     "left": "Huntington",
+     "right": "≥ 40 CAG"
+    },
+    {
+     "left": "Fragiles-X-Syndrom",
+     "right": "> 200 CGG"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 8"
+  },
+  {
+   "id": "dat-antizipation",
+   "type": "single",
+   "question": "Was bedeutet Antizipation?",
+   "options": [
+    {
+     "text": "Die nächste Generation erkrankt früher und schwerer",
+     "correct": true
+    },
+    {
+     "text": "Die nächste Generation erkrankt später und milder"
+    },
+    {
+     "text": "Die Krankheit überspringt immer genau eine Generation"
+    },
+    {
+     "text": "Die Anlage wird schon vor der Geburt erkannt"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 8"
+  },
+  {
+   "id": "dat-upd",
+   "type": "matching",
+   "question": "Ordne die Begriffe zur uniparentalen Disomie zu.",
+   "pairs": [
+    {
+     "left": "Heterodisomie",
+     "right": "Zwei verschiedene Homologe eines Elternteils"
+    },
+    {
+     "left": "Isodisomie",
+     "right": "Zwei identische Kopien"
+    },
+    {
+     "left": "Maternale UPD",
+     "right": "Väterliches Chromosom fehlt"
+    },
+    {
+     "left": "Paternale UPD",
+     "right": "Mütterliches Chromosom fehlt"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 8"
+  },
+  {
+   "id": "dat-keimzellmosaik",
+   "type": "single",
+   "question": "Gesunde Eltern haben zwei Kinder mit derselben dominanten De-novo-Erkrankung. Was erklärt das?",
+   "options": [
+    {
+     "text": "Keimzellmosaik",
+     "correct": true
+    },
+    {
+     "text": "Kopplung"
+    },
+    {
+     "text": "Heteroplasmie"
+    },
+    {
+     "text": "Kodominanz"
+    }
+   ],
+   "explanation": "Deshalb ist das Wiederholungsrisiko bei De-novo-Mutationen **nie 0 %**.",
+   "source": "Genetische Datenbanken, S. 8"
+  },
+  {
+   "id": "dat-tests-bild",
+   "type": "image",
+   "question": "Ordne die Testsysteme ihren Abbildungen zu.",
+   "labels": [
+    {
+     "n": 1,
+     "x": 13.3,
+     "y": 21.2,
+     "answer": "Karyotypisierung"
+    },
+    {
+     "n": 2,
+     "x": 31.9,
+     "y": 21.2,
+     "answer": "FISH"
+    },
+    {
+     "n": 3,
+     "x": 50.0,
+     "y": 21.2,
+     "answer": "QF-PCR"
+    },
+    {
+     "n": 4,
+     "x": 68.1,
+     "y": 21.2,
+     "answer": "Array (CGH/SNP)"
+    },
+    {
+     "n": 5,
+     "x": 87.2,
+     "y": 21.2,
+     "answer": "Sequenzierung (NGS)"
+    }
+   ],
+   "image": "images/gen-tests.jpg",
+   "source": "Genetische Datenbanken, S. 9"
+  },
+  {
+   "id": "dat-test-findet",
+   "type": "matching",
+   "question": "Was findet welcher Test?",
+   "pairs": [
+    {
+     "left": "Karyotyp",
+     "right": "Ganze Chromosomen, Umbauten ab 5–10 Mb"
+    },
+    {
+     "left": "FISH",
+     "right": "Gezielte Region, z. B. 22q11.2"
+    },
+    {
+     "left": "QF-PCR",
+     "right": "Schnell Trisomie 13, 18, 21"
+    },
+    {
+     "left": "Array",
+     "right": "CNVs ab ca. 50–200 kb"
+    },
+    {
+     "left": "NGS",
+     "right": "Punktmutationen, kleine Indels"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 9"
+  },
+  {
+   "id": "dat-test-nicht",
+   "type": "matching",
+   "question": "Was findet welcher Test **nicht**?",
+   "pairs": [
+    {
+     "left": "Karyotyp",
+     "right": "Mikrodeletionen und Punktmutationen"
+    },
+    {
+     "left": "FISH",
+     "right": "Alles außerhalb der Sonde"
+    },
+    {
+     "left": "Array",
+     "right": "Balancierte Umbauten und Punktmutationen"
+    },
+    {
+     "left": "NGS",
+     "right": "Lange Repeats und Methylierung (eingeschränkt)"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 9"
+  },
+  {
+   "id": "dat-test-dauer",
+   "type": "matching",
+   "question": "Ordne die Dauer zu.",
+   "pairs": [
+    {
+     "left": "QF-PCR",
+     "right": "1–2 Tage"
+    },
+    {
+     "left": "FISH",
+     "right": "1–3 Tage"
+    },
+    {
+     "left": "Karyotyp und Array",
+     "right": "1–3 Wochen"
+    },
+    {
+     "left": "NGS",
+     "right": "Wochen, Schnell-Genom Tage"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 9"
+  },
+  {
+   "id": "dat-array-balanciert",
+   "type": "single",
+   "question": "Warum übersieht ein Array eine balancierte Translokation?",
+   "options": [
+    {
+     "text": "Die Menge an DNA ist unverändert",
+     "correct": true
+    },
+    {
+     "text": "Die Sonden binden nur an Zentromere"
+    },
+    {
+     "text": "Es untersucht nur die mRNA der Zelle"
+    },
+    {
+     "text": "Es kann nur Autosomen darstellen"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 9"
+  },
+  {
+   "id": "dat-situation",
+   "type": "matching",
+   "question": "Welcher Test zuerst?",
+   "pairs": [
+    {
+     "left": "Neugeborenes mit Verdacht auf Down-Syndrom",
+     "right": "QF-PCR, dann Karyotyp"
+    },
+    {
+     "left": "Wiederholte Fehlgeburten",
+     "right": "Karyotyp beider Partner"
+    },
+    {
+     "left": "Entwicklungsstörung, Autismus",
+     "right": "Array, zunehmend Exom"
+    },
+    {
+     "left": "Prader-Willi oder Angelman",
+     "right": "Methylierungsanalyse"
+    },
+    {
+     "left": "Huntington oder Fragiles-X",
+     "right": "Repeat-Analyse"
+    },
+    {
+     "left": "Schwer krankes Neugeborenes, unklar",
+     "right": "Trio-Exom oder -Genom"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 10"
+  },
+  {
+   "id": "dat-trio",
+   "type": "single",
+   "question": "Was ist der Vorteil eines Trio-Exoms (Kind und beide Eltern)?",
+   "options": [
+    {
+     "text": "De-novo-Varianten sind direkt erkennbar",
+     "correct": true
+    },
+    {
+     "text": "Repeat-Expansionen sind sicher messbar"
+    },
+    {
+     "text": "Balancierte Translokationen sind sicher erkennbar"
+    },
+    {
+     "text": "Varianten unklarer Signifikanz gibt es nicht mehr"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 10"
+  },
+  {
+   "id": "dat-nipt",
+   "type": "single",
+   "question": "Ein NIPT ist auffällig. Was folgt?",
+   "options": [
+    {
+     "text": "Invasive Diagnostik zur Bestätigung",
+     "correct": true
+    },
+    {
+     "text": "Keine weitere Untersuchung, die Diagnose steht fest"
+    },
+    {
+     "text": "Wiederholung des NIPT nach der Geburt"
+    },
+    {
+     "text": "Karyotyp aus dem Blut der Mutter"
+    }
+   ],
+   "explanation": "NIPT ist ein **Screening**, kein Befund.",
+   "source": "Genetische Datenbanken, S. 10"
+  },
+  {
+   "id": "dat-acmg",
+   "type": "order",
+   "question": "Ordne die fünf ACMG-Klassen von harmlos bis krankheitsverursachend.",
+   "items": [
+    "Benigne",
+    "Wahrscheinlich benigne",
+    "VUS (unklar)",
+    "Wahrscheinlich pathogen",
+    "Pathogen"
+   ],
+   "source": "Genetische Datenbanken, S. 11"
+  },
+  {
+   "id": "dat-vus",
+   "type": "single",
+   "question": "Wie geht man mit einer VUS um?",
+   "options": [
+    {
+     "text": "Keine Entscheidung darauf stützen, neu bewerten",
+     "correct": true
+    },
+    {
+     "text": "Wie eine sicher pathogene Variante behandeln, operieren"
+    },
+    {
+     "text": "Als Beweis für Gesundheit mitteilen"
+    },
+    {
+     "text": "Aus dem Befund löschen, nicht berichten"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 11"
+  },
+  {
+   "id": "dat-db",
+   "type": "matching",
+   "question": "Ordne die Datenbanken zu.",
+   "pairs": [
+    {
+     "left": "OMIM",
+     "right": "Gene, Erkrankungen, Erbgang"
+    },
+    {
+     "left": "ClinVar",
+     "right": "Klinische Bewertung von Varianten"
+    },
+    {
+     "left": "gnomAD",
+     "right": "Häufigkeit in der Bevölkerung"
+    },
+    {
+     "left": "Orphanet",
+     "right": "Europäisches Portal für seltene Erkrankungen"
+    },
+    {
+     "left": "HGMD",
+     "right": "Krankheitsvarianten aus der Literatur"
+    },
+    {
+     "left": "GeneCards",
+     "right": "Gen-Kompendium"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 14"
+  },
+  {
+   "id": "dat-gnomad-tief",
+   "type": "single",
+   "question": "Eine Variante ist in gnomAD sehr selten. Was bedeutet das?",
+   "options": [
+    {
+     "text": "Sie passt zu einer seltenen Krankheit, beweist sie nicht",
+     "correct": true
+    },
+    {
+     "text": "Sie ist sicher pathogen, weil häufige Varianten harmlos sind"
+    },
+    {
+     "text": "Sie ist sicher benigne, weil kaum jemand sie trägt"
+    },
+    {
+     "text": "Sie wurde wahrscheinlich falsch gemessen"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 11, 14, 25",
+   "explanation": "**Genau:** Sie ist mit einer seltenen Krankheit vereinbar, beweist sie aber nicht."
+  },
+  {
+   "id": "dat-hgvs",
+   "type": "matching",
+   "question": "Zerlege NM_000492.3(CFTR):c.1521_1523del (p.Phe508del).",
+   "pairs": [
+    {
+     "left": "NM_000492.3",
+     "right": "Transkript (Referenzsequenz)"
+    },
+    {
+     "left": "CFTR",
+     "right": "Gen"
+    },
+    {
+     "left": "c.",
+     "right": "Kodierende DNA"
+    },
+    {
+     "left": "1521_1523",
+     "right": "Position"
+    },
+    {
+     "left": "del",
+     "right": "Deletion"
+    },
+    {
+     "left": "p.",
+     "right": "Protein"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 15"
+  },
+  {
+   "id": "dat-hgvs-zeichen",
+   "type": "matching",
+   "question": "Ordne die HGVS-Zeichen zu.",
+   "pairs": [
+    {
+     "left": ">",
+     "right": "Substitution"
+    },
+    {
+     "left": "dup",
+     "right": "Duplikation"
+    },
+    {
+     "left": "ins",
+     "right": "Insertion"
+    },
+    {
+     "left": "fs",
+     "right": "Frameshift"
+    },
+    {
+     "left": "* oder Ter",
+     "right": "Stoppcodon"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 15"
+  },
+  {
+   "id": "dat-hgvs-achon",
+   "type": "single",
+   "question": "Was bedeutet FGFR3 c.1138G>A p.(Gly380Arg)?",
+   "options": [
+    {
+     "text": "G wird an Position 1138 zu A, Glycin 380 zu Arginin",
+     "correct": true
+    },
+    {
+     "text": "A wird an Position 1138 zu G, Arginin 380 zu Glycin"
+    },
+    {
+     "text": "G wird an Position 380 zu A, Glycin 1138 zu Arginin"
+    },
+    {
+     "text": "An Position 1138 ist ein G deletiert, Codon 380 ist ein Stopp"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 15"
+  },
+  {
+   "id": "dat-omim-sym",
+   "type": "matching",
+   "question": "Ordne die OMIM-Symbole zu.",
+   "pairs": [
+    {
+     "left": "*",
+     "right": "Gen"
+    },
+    {
+     "left": "#",
+     "right": "Phänotyp, molekulare Ursache bekannt"
+    },
+    {
+     "left": "%",
+     "right": "Phänotyp, Ursache unbekannt"
+    },
+    {
+     "left": "+",
+     "right": "Gen und Phänotyp"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 16"
+  },
+  {
+   "id": "dat-omim-synopsis",
+   "type": "single",
+   "question": "Wo findet man in OMIM Symptome nach Organsystemen?",
+   "options": [
+    {
+     "text": "Clinical Synopsis",
+     "correct": true
+    },
+    {
+     "text": "Review-Status"
+    },
+    {
+     "text": "Constraint-Tabelle"
+    },
+    {
+     "text": "Karyogramm"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 16"
+  },
+  {
+   "id": "dat-clinvar-sterne",
+   "type": "single",
+   "question": "Was zeigen die Sterne in ClinVar?",
+   "options": [
+    {
+     "text": "Den Review-Status",
+     "correct": true
+    },
+    {
+     "text": "Die Schwere der Krankheit"
+    },
+    {
+     "text": "Die Häufigkeit der Variante"
+    },
+    {
+     "text": "Die Zahl der Patient:innen"
+    }
+   ],
+   "explanation": "**Genau:** Den Review-Status, 4 = Leitlinie.\n\n3 Sterne = Expertengremium. „Conflicting classifications“ heißt, dass sich Labore uneinig sind.",
+   "source": "Genetische Datenbanken, S. 17"
+  },
+  {
+   "id": "dat-kennz",
+   "type": "matching",
+   "question": "Ordne die gnomAD-Kennzahlen zu.",
+   "pairs": [
+    {
+     "left": "o/e",
+     "right": "Gefunden geteilt durch erwartet"
+    },
+    {
+     "left": "pLI",
+     "right": "Wahrscheinlichkeit für Intoleranz gegen Funktionsverlust"
+    },
+    {
+     "left": "LOEUF",
+     "right": "Obere Grenze von o/e"
+    },
+    {
+     "left": "Missense-Z",
+     "right": "Abweichung bei Missense-Varianten"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 18–19, 24"
+  },
+  {
+   "id": "dat-grenzen",
+   "type": "matching",
+   "question": "Ordne die Grenzwerte zu.",
+   "pairs": [
+    {
+     "left": "pLI > 0,9",
+     "right": "Intolerant gegenüber Funktionsverlust"
+    },
+    {
+     "left": "pLoF o/e ≈ 1",
+     "right": "Tolerant"
+    },
+    {
+     "left": "LOEUF < 0,45",
+     "right": "Eingeschränkt"
+    },
+    {
+     "left": "Missense-Z > 3",
+     "right": "Missense-intolerant"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 18–19"
+  },
+  {
+   "id": "dat-oe-rechnen",
+   "type": "single",
+   "question": "FBN1: 353 Funktionsverlust-Varianten erwartet, 27 gefunden. Was folgt?",
+   "options": [
+    {
+     "text": "o/e = 0,08, das Gen ist intolerant",
+     "correct": true
+    },
+    {
+     "text": "o/e = 13, das Gen ist tolerant"
+    },
+    {
+     "text": "o/e = 1, das Gen ist tolerant"
+    },
+    {
+     "text": "o/e = 0,8, das Gen ist tolerant"
+    }
+   ],
+   "explanation": "27 ÷ 353 = 0,08. Nur 8 % sind da, der Rest macht krank (Marfan, dominant) und verschwindet durch Selektion.",
+   "source": "Genetische Datenbanken, S. 18, 23"
+  },
+  {
+   "id": "dat-cftr-fbn1",
+   "type": "matching",
+   "question": "Vergleiche die Gene.",
+   "pairs": [
+    {
+     "left": "CFTR",
+     "right": "o/e 1,05, tolerant, rezessiv"
+    },
+    {
+     "left": "FBN1",
+     "right": "o/e 0,08, pLI 1, dominant"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 19, 23"
+  },
+  {
+   "id": "dat-cftr-tolerant",
+   "type": "single",
+   "question": "Warum gilt CFTR als tolerant, obwohl Mutationen Mukoviszidose auslösen?",
+   "options": [
+    {
+     "text": "Überträger sind gesund und geben die Variante weiter",
+     "correct": true
+    },
+    {
+     "text": "Mukoviszidose verläuft bei fast allen Erkrankten harmlos"
+    },
+    {
+     "text": "CFTR hat in den meisten Geweben keine Funktion"
+    },
+    {
+     "text": "Verluste von CFTR kommen beim Menschen nicht vor"
+    }
+   ],
+   "explanation": "**Genau:** Überträger mit einer defekten Kopie sind gesund und geben sie weiter.\n\n**Tolerant heißt nicht harmlos**, sondern: Eine Kopie zu verlieren ist verkraftbar.",
+   "source": "Genetische Datenbanken, S. 19, 23, 25"
+  },
+  {
+   "id": "dat-schritte",
+   "type": "order",
+   "question": "Bringe die vier Schritte der gnomAD-Berechnung in die Reihenfolge.",
+   "items": [
+    "Erwartete Varianten berechnen",
+    "Gefundene Varianten zählen",
+    "Vergleich o/e",
+    "Kennzahlen ableiten"
+   ],
+   "source": "Genetische Datenbanken, S. 20–24"
+  },
+  {
+   "id": "dat-eichung",
+   "type": "single",
+   "question": "An welchen Varianten wird das Mutationsmodell geeicht?",
+   "options": [
+    {
+     "text": "An synonymen Varianten",
+     "correct": true
+    },
+    {
+     "text": "An Nonsense-Varianten"
+    },
+    {
+     "text": "An Trisomien"
+    },
+    {
+     "text": "An mtDNA-Varianten"
+    }
+   ],
+   "explanation": "Synonyme Varianten ändern das Protein nicht, unterliegen also kaum Selektion.",
+   "source": "Genetische Datenbanken, S. 21"
+  },
+  {
+   "id": "dat-cpg",
+   "type": "single",
+   "question": "Welche Basenfolge mutiert besonders häufig?",
+   "options": [
+    {
+     "text": "CpG",
+     "correct": true
+    },
+    {
+     "text": "ATG"
+    },
+    {
+     "text": "TTT"
+    },
+    {
+     "text": "GGC"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 21"
+  },
+  {
+   "id": "dat-plof",
+   "type": "multiple",
+   "question": "Welche Varianten zählen als pLoF?",
+   "options": [
+    {
+     "text": "Nonsense",
+     "correct": true
+    },
+    {
+     "text": "Frameshift",
+     "correct": true
+    },
+    {
+     "text": "Spleißstelle",
+     "correct": true
+    },
+    {
+     "text": "Synonyme Variante"
+    },
+    {
+     "text": "Missense",
+     "explain": "Wird getrennt mit dem Z-Wert erfasst."
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 22"
+  },
+  {
+   "id": "dat-vorsicht",
+   "type": "multiple",
+   "question": "Wann ist die Toleranz eines Gens mit Vorsicht zu bewerten?",
+   "options": [
+    {
+     "text": "Bei spät beginnenden Erkrankungen",
+     "correct": true
+    },
+    {
+     "text": "Bei kurzen Genen",
+     "correct": true
+    },
+    {
+     "text": "Bei rezessiven Erkrankungen",
+     "correct": true
+    },
+    {
+     "text": "Bei Genen auf Autosomen generell"
+    },
+    {
+     "text": "Bei früh tödlichen dominanten Erkrankungen"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 25"
+  },
+  {
+   "id": "dat-tools",
+   "type": "matching",
+   "question": "Ordne die Werkzeuge zu.",
+   "pairs": [
+    {
+     "left": "SIFT, PolyPhen-2, CADD",
+     "right": "Vorhersage der Pathogenität"
+    },
+    {
+     "left": "UniProt",
+     "right": "Proteinfunktion und Domänen"
+    },
+    {
+     "left": "STRING",
+     "right": "Protein-Interaktionen"
+    },
+    {
+     "left": "GeneReviews",
+     "right": "Klinische Übersichten"
+    },
+    {
+     "left": "VEP",
+     "right": "Annotiert Varianten"
+    },
+    {
+     "left": "AlphaMissense",
+     "right": "KI-Vorhersage für Missense"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 26"
+  },
+  {
+   "id": "dat-vorhersage",
+   "type": "single",
+   "question": "Welchen Stellenwert haben Computer-Vorhersagen?",
+   "options": [
+    {
+     "text": "Hinweise, keine Beweise",
+     "correct": true
+    },
+    {
+     "text": "Sicherer Beweis für Pathogenität"
+    },
+    {
+     "text": "Voller Ersatz für den Gentest"
+    },
+    {
+     "text": "Beweis, wenn zwei übereinstimmen"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 26"
+  },
+  {
+   "id": "dat-schweiss",
+   "type": "single",
+   "question": "2-jähriges Kind: Gedeihstörung, häufige Infekte, Chlorid im Schweiß 65 mmol/l. Verdacht?",
+   "options": [
+    {
+     "text": "Mukoviszidose",
+     "correct": true
+    },
+    {
+     "text": "Phenylketonurie"
+    },
+    {
+     "text": "Dravet-Syndrom"
+    },
+    {
+     "text": "Duchenne-Muskeldystrophie"
+    }
+   ],
+   "explanation": "Grenzwert: Chlorid **≥ 60 mmol/l**.",
+   "source": "Genetische Datenbanken, S. 27"
+  },
+  {
+   "id": "dat-fall-cf",
+   "type": "matching",
+   "question": "Fall Mukoviszidose: Welche Datenbank liefert welche Antwort?",
+   "pairs": [
+    {
+     "left": "OMIM",
+     "right": "CFTR, 7q31.2, autosomal-rezessiv"
+    },
+    {
+     "left": "ClinVar",
+     "right": "p.Phe508del ist pathogen, 4 Sterne"
+    },
+    {
+     "left": "gnomAD",
+     "right": "Ca. 1,5 % der Allele in Europa"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 28–30"
+  },
+  {
+   "id": "dat-dravet",
+   "type": "single",
+   "question": "6 Monate alter Junge: langer Fieberkrampf, danach weitere Anfälle, heterozygote De-novo-Nonsense-Variante in SCN1A. Welche Diagnose?",
+   "options": [
+    {
+     "text": "Dravet-Syndrom",
+     "correct": true
+    },
+    {
+     "text": "Angelman-Syndrom"
+    },
+    {
+     "text": "Rett-Syndrom"
+    },
+    {
+     "text": "Fragiles-X-Syndrom"
+    }
+   ],
+   "explanation": "**Autosomal-dominant**, meist **de novo**, Mechanismus: Haploinsuffizienz des Natriumkanals Nav1.1. SCN1A ist stark intolerant (pLI nahe 1).",
+   "source": "Genetische Datenbanken, S. 31"
+  },
+  {
+   "id": "dat-dravet-erbgang",
+   "type": "single",
+   "question": "Warum sind die Eltern eines Kindes mit Dravet-Syndrom meist gesund?",
+   "options": [
+    {
+     "text": "Die Variante ist meist de novo entstanden",
+     "correct": true
+    },
+    {
+     "text": "Der Erbgang ist autosomal-rezessiv"
+    },
+    {
+     "text": "Die Variante liegt auf der mtDNA"
+    },
+    {
+     "text": "Die Variante ist beim Vater geprägt"
+    }
+   ],
+   "source": "Genetische Datenbanken, S. 31"
+  }
+ ]
+}
