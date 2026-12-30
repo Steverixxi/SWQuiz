@@ -314,3 +314,6 @@ code.path { font-size: 12.5px; background: var(--sunk); padding: 2px 6px; border
   .summary { padding: 18px; }
   .kbd { display: none; }
 }
+
+/* category on the dashboard, e.g. "SAP" with its modules */
+.exam-category { margin: 18px 2px 8px; font-weight: 600; color: var(--text-2); }

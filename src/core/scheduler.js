@@ -94,6 +94,18 @@ export function daysUntilExam(now, examDate, s = DEFAULT_SETTINGS) {
   return Math.round((exam - today.getTime()) / DAY);
 }
 
+/**
+ * Exam date a review at time `t` was timed for. When an exam comes back later under
+ * a new date (e.g. a module in the semester final), `formerDates` keeps the old ones:
+ * answers given up to an old exam day keep the intervals they had then. Without this,
+ * replaying the log would turn the dense repetitions before the old exam into far too
+ * long intervals.
+ */
+export function examDateAt(t, { date = null, formerDates = [] } = {}, s = DEFAULT_SETTINGS) {
+  for (const d of [...(formerDates ?? [])].sort()) if (daysUntilExam(t, d, s) >= 0) return d;
+  return date;
+}
+
 /** Predicted recall after `elapsedDays` for a card whose interval is `intervalDays`. */
 export function predictedRecall(elapsedDays, intervalDays) {
   if (elapsedDays <= 0) return 1;

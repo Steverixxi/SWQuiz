@@ -13,7 +13,7 @@ export async function examView(id) {
     h('div', {},
       e.exam !== e.topic ? h('div', { class: 'eyebrow' }, e.exam) : null,
       h('h1', {}, e.topic),
-      h('div', { class: 'muted', style: { marginTop: '4px' } }, `Prüfung am ${formatDate(e.date)} · ${daysText(e.daysLeft)}`)),
+      h('div', { class: 'muted', style: { marginTop: '4px' } }, e.date ? `Prüfung am ${formatDate(e.date)} · ${daysText(e.daysLeft)}` : 'Prüfungstag noch offen')),
     e.openToday > 0
       ? h('a', { class: 'btn primary lg', href: `#/study/${e.id}` }, `Lernen`, h('span', { class: 'faint', style: { color: 'inherit', opacity: 0.7 } }, String(e.openToday)))
       : h('span', { class: 'muted' }, 'Für heute erledigt')));

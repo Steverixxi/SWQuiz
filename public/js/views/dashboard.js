@@ -66,7 +66,7 @@ export async function dashboardView() {
   el.append(h('div', { class: 'section' },
     h('div', { class: 'section-head' }, h('h2', {}, 'Prüfungen')),
     d.exams.length
-      ? h('div', { class: 'panel rows' }, [...active].sort((a, b) => (a.daysLeft ?? 9999) - (b.daysLeft ?? 9999)).map(examRow))
+      ? examGroups([...active].sort((a, b) => (a.daysLeft ?? 9999) - (b.daysLeft ?? 9999)))
       : h('div', { class: 'panel empty' }, icon('folder-open'), h('div', {}, 'Noch keine Prüfungen. Lege einen Ordner in exams/ an (siehe AGENTS.md).'))));
 
   el.append(h('div', { class: 'section' },
@@ -83,12 +83,25 @@ export async function dashboardView() {
   return { el, cleanup: () => window.removeEventListener('keydown', onKey) };
 }
 
+/** Single exams in one panel, then one labelled panel per category (exam with topics, e.g. "SAP"). */
+function examGroups(list) {
+  const groups = new Map([[null, []]]);
+  for (const e of list) {
+    const k = e.exam === e.topic ? null : e.exam;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(e);
+  }
+  return [...groups].filter(([, l]) => l.length).flatMap(([name, l]) => [
+    name ? h('div', { class: 'exam-category' }, name) : null,
+    h('div', { class: 'panel rows' }, l.map(examRow))]);
+}
+
 function examRow(e) {
   const name = e.exam === e.topic ? e.topic : `${e.topic}`;
   return h('a', { class: 'row', href: `#/exam/${e.id}` },
     h('div', { class: 'grow' },
       h('div', { class: 'title ellipsis' }, name),
-      h('div', { class: 'sub' }, `${formatDate(e.date)} · ${daysText(e.daysLeft)} · ${Math.round(e.progress * 100)} % gelernt`),
+      h('div', { class: 'sub' }, `${e.date ? `${formatDate(e.date)} · ` : ''}${daysText(e.daysLeft)} · ${Math.round(e.progress * 100)} % gelernt`),
       progressBar(e.counts)),
     h('div', { class: 'right' }, e.openToday ? `${e.openToday} offen` : h('span', { class: 'faint' }, 'erledigt')),
     h('span', { class: 'chev' }, icon('chevron-right')),
