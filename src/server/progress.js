@@ -81,7 +81,7 @@ export class ProgressStore {
 
   /**
    * Replay all logs into card states.
-   * @param {(cardId: string) => {examDate: string|null} | null} contextFor
+   * @param {(cardId: string, t: number) => {examDate: string|null} | null} contextFor
    * @param {object} settings
    */
   states(contextFor, settings, resolve = (id) => id) {
@@ -92,7 +92,7 @@ export class ProgressStore {
     for (const e of entries) {
       if (!e.r || undone.has(`${e.dev}:${e.t}`)) continue;
       const card = resolve(e.card);
-      const ctx = contextFor(card);
+      const ctx = contextFor(card, e.t);
       if (!ctx) continue; // card was deleted
       const before = states.get(card) ?? newCardState();
       states.set(card, review(before, e.r, e.t, ctx, settings));

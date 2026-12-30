@@ -155,7 +155,7 @@ export async function studyView({ exam, chapter, onChange }) {
   };
   window.addEventListener('keydown', onKey);
   if (exam !== 'all') {
-    try { examTitle = (await api.exam(exam)).exam ?? examTitle; } catch { /* keep fallback */ }
+    try { const e = await api.exam(exam); examTitle = e.exam === e.topic ? e.topic : `${e.exam} · ${e.topic}`; } catch { /* keep fallback */ }
   }
   renderTop(null);
   await load();

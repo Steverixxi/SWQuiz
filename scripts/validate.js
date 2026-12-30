@@ -33,7 +33,7 @@ for (const name of dirs) {
     for (const e of exam.errors) console.log(`    - ${e}`);
     errors += exam.errors.length;
   } else {
-    console.log(`✓ ${name}: ${exam.exam} / ${exam.topic}, ${exam.date ?? 'ohne Datum'}, ${summary}`);
+    console.log(`✓ ${name}: ${exam.exam} / ${exam.topic}, ${exam.date ?? 'Datum offen'}, ${summary}${exam.meta.hidden === true ? ' (ausgeblendet)' : ''}`);
   }
 }
 if (!dirs.length) console.log('Keine Prüfungsordner gefunden.');

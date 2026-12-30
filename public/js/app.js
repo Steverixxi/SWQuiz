@@ -38,8 +38,8 @@ function renderSidebar() {
   nav.append(item('#/', 'house', 'Übersicht'));
   nav.append(item('#/study/all', 'layer-group', 'Alles Fällige', d.totals.openToday));
 
-  // One "Prüfungen" header for all exams. An exam with several topic folders gets a
-  // small group label; archived topics go under a separate "Archiv" header.
+  // One "Prüfungen" header for all exams. An exam made of topics (e.g. "SAP" with its
+  // modules) gets a small group label; archived topics go under a separate "Archiv" header.
   const groups = new Map();
   const archived = [];
   for (const e of d.exams) {
@@ -51,7 +51,7 @@ function renderSidebar() {
     item(`#/exam/${e.id}`, 'book-open', label, e.openToday, { sub: dayText(e.daysLeft), prefix: `#/exam/${e.id}` });
   if (groups.size) nav.append(h('div', { class: 'nav-section' }, 'Prüfungen'));
   for (const [name, list] of groups) {
-    if (list.length === 1) { nav.append(examItem(list[0], list[0].topic === name ? name : `${name}: ${list[0].topic}`)); continue; }
+    if (list.length === 1 && list[0].topic === name) { nav.append(examItem(list[0], name)); continue; }
     nav.append(h('div', { class: 'nav-group' }, name));
     for (const e of list) nav.append(examItem(e, e.topic));
   }
