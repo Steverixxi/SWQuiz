@@ -27,10 +27,11 @@
       ], "explanation": "Aufgenommene Bakterien verloren die Fähigkeit zum eigenständigen Überleben; Genom und Syntheseapparat wurden abgebaut bzw. zusammengeschlossen.", "source": "VL-Skript ZUG Teil 2, S. 7" },
     { "id": "pv-nukleoid", "type": "multiple", "question": "Welche Aussagen zum **Nukleoid** stimmen?",
       "options": [
-        { "text": "Ein einzelnes, geschlossenes, ringförmiges DNA-Molekül", "correct": true },
-        { "text": "Füllt etwa 50 % des Zelllumens", "correct": true },
-        { "text": "In Schleifen organisiert (Supercoils)", "correct": true },
-        { "text": "Von einer Kernmembran umgeben", "explain": "Prokaryoten haben keinen Zellkern; das Nukleoid ist nur ein Kernäquivalent." }
+        { "text": "Es ist ein einzelnes, ringförmiges DNA-Molekül", "correct": true },
+        { "text": "Es füllt etwa 50 % des Zelllumens", "correct": true },
+        { "text": "Es ist in Schleifen organisiert", "correct": true },
+        { "text": "Es ist von einer Kernmembran umgeben", "explain": "Prokaryoten haben keinen Zellkern; das Nukleoid ist nur ein Kernäquivalent." },
+        { "text": "Es besteht aus mehreren linearen Chromosomen" }
       ], "explanation": "Größe 500–10.000 kbp; hoch angepasste Spezialisten haben meist ein kleines Genom.", "source": "VL-Skript ZUG Teil 2, S. 12" },
     { "id": "pv-binaer", "type": "multiple", "question": "Welche Aussagen zur **binären Zellteilung** von Bakterien stimmen?",
       "options": [
@@ -48,11 +49,13 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 11" },
     { "id": "pv-flagelle", "type": "multiple", "question": "Welche Aussagen zu bakteriellen **Flagellen** stimmen?",
       "options": [
-        { "text": "Bestehen aus Basalkörper, Haken und Filament", "correct": true },
-        { "text": "Rotieren mit bis zu 100 Umdrehungen/s (≈ 60 Zelllängen/s)", "correct": true },
-        { "text": "Meist ein Vielfaches der Zelllänge (5–20 µm)", "correct": true },
-        { "text": "Kommen ausschließlich bei Prokaryoten vor", "explain": "Flagellen gibt es auch bei Eukaryonten." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 11" },
+        { "text": "Sie bestehen aus Basalkörper, Haken und Filament", "correct": true },
+        { "text": "Sie rotieren mit bis zu 100 Umdrehungen/s", "correct": true },
+        { "text": "Sie sind meist viel länger als die Zelle", "correct": true },
+        { "text": "Sie kommen ausschließlich bei Prokaryoten vor", "explain": "Flagellen gibt es auch bei Eukaryonten." },
+        { "text": "Sie schlagen peitschenartig durch Dynein" }
+      ],
+      "explanation": "Genauer: Rotieren mit bis zu 100 Umdrehungen/s (≈ 60 Zelllängen/s) • Meist ein Vielfaches der Zelllänge (5–20 µm).", "source": "VL-Skript ZUG Teil 2, S. 11" },
     { "id": "pv-gentransfer", "type": "matching", "question": "Ordne die Formen des bakteriellen Gentransfers zu.",
       "pairs": [
         { "left": "Transformation", "right": "Aufnahme freier DNA, Einbau durch homologe Rekombination" },
@@ -60,16 +63,18 @@
         { "left": "Transduktion", "right": "Übertragung durch einen Bakteriophagen" }
       ], "source": "VL-Skript ZUG Teil 2, S. 13" },
     { "id": "pv-zellwand-funktion", "type": "single", "question": "Warum benötigt eine Bakterienzelle eine **Zellwand**?",
-      "options": [ { "text": "Gelöste Stoffe erzeugen einen Turgordruck; ohne Zellwand würde die Zelle platzen", "correct": true }, { "text": "Für die Proteinsynthese" }, { "text": "Zur Speicherung der DNA" }, { "text": "Für die Fortbewegung" } ],
-      "explanation": "Ausnahme: Mykoplasmen besitzen keine Zellwand; im Wirt leben sie in isotoner Umgebung.", "source": "VL-Skript ZUG Teil 2, S. 14" },
+      "options": [ { "text": "Sie hält dem Turgordruck stand, sonst platzt die Zelle", "correct": true }, { "text": "Sie trägt die Ribosomen, sonst fehlt die Proteinsynthese" }, { "text": "Sie speichert die DNA, sonst geht das Erbgut verloren" }, { "text": "Sie bewegt die Zelle, sonst ist keine Nahrungssuche möglich" } ],
+      "explanation": "Ausnahme: Mykoplasmen besitzen keine Zellwand; im Wirt leben sie in isotoner Umgebung. Genauer: Gelöste Stoffe erzeugen einen Turgordruck; ohne Zellwand würde die Zelle platzen.", "source": "VL-Skript ZUG Teil 2, S. 14" },
     { "id": "pv-murein", "type": "multiple", "question": "Welche Aussagen zum **Peptidoglykan (Murein)** stimmen?",
       "options": [
-        { "text": "Heteropolymer aus N-Acetylglucosamin und N-Acetylmuraminsäure", "correct": true },
-        { "text": "Zucker sind 1,4-β-glykosidisch verknüpft", "correct": true },
-        { "text": "Quervernetzung durch die Transpeptidase", "correct": true },
-        { "text": "Die Transpeptidase ist Angriffsstelle der β-Lactam-Antibiotika (Penicillin)", "correct": true },
-        { "text": "Kommt auch in der Zellwand der Archaeen vor", "explain": "Archaeen haben Pseudopeptidoglykan." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 14, 18" },
+        { "text": "Es enthält N-Acetylglucosamin und N-Acetylmuraminsäure", "correct": true },
+        { "text": "Seine Zucker sind 1,4-β-glykosidisch verknüpft", "correct": true },
+        { "text": "Es wird durch die Transpeptidase quervernetzt", "correct": true },
+        { "text": "Seine Bildung wird durch Penicillin gehemmt", "correct": true },
+        { "text": "Es kommt in gleicher Form in der Zellwand der Archaeen vor", "explain": "Archaeen haben Pseudopeptidoglykan." },
+        { "text": "Es ist bei gramnegativen Bakterien besonders dick" }
+      ],
+      "explanation": "Genauer: Die Transpeptidase ist Angriffsstelle der β-Lactam-Antibiotika (Penicillin).", "source": "VL-Skript ZUG Teil 2, S. 14, 18" },
     { "id": "pv-grampos-neg", "type": "matching", "question": "Ordne den Zellwandaufbau zu.",
       "pairs": [
         { "left": "Grampositiv", "right": "Bis zu 25 Mureinschichten, Teichon- und Lipoteichonsäure" },
@@ -79,18 +84,22 @@
       "items": [ "Färbung mit Kristallviolett", "Behandlung mit Lugolscher Lösung (Iod-Kaliumiodid)", "Entfärben mit 96 % Ethanol", "Gegenfärbung mit Fuchsin oder Safranin" ], "source": "VL-Skript ZUG Teil 2, S. 15" },
     { "id": "pv-lps", "type": "multiple", "question": "Welche Aussagen zur **äußeren Membran** gramnegativer Bakterien stimmen?",
       "options": [
-        { "text": "Asymmetrische Lipiddoppelschicht mit außen Lipopolysaccharid (LPS)", "correct": true },
-        { "text": "Permeabilitätsbarriere und Schutz vor Antibiotika", "correct": true },
-        { "text": "LPS wirkt als Endotoxin", "correct": true },
-        { "text": "Sie enthält Teichonsäure", "explain": "Teichonsäure ist typisch für Grampositive." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 16" },
+        { "text": "Sie trägt außen Lipopolysaccharid", "correct": true },
+        { "text": "Sie ist eine Barriere und schützt vor Antibiotika", "correct": true },
+        { "text": "Ihr LPS wirkt als Endotoxin", "correct": true },
+        { "text": "Sie enthält reichlich Teichonsäure", "explain": "Teichonsäure ist typisch für Grampositive." },
+        { "text": "Sie ist der Ort der bakteriellen Atmungskette" }
+      ],
+      "explanation": "Genauer: Asymmetrische Lipiddoppelschicht mit außen Lipopolysaccharid (LPS) • Permeabilitätsbarriere und Schutz vor Antibiotika.", "source": "VL-Skript ZUG Teil 2, S. 16" },
     { "id": "pv-endotoxinschock", "type": "multiple", "question": "Was gehört laut Skript zum **Endotoxinschock**?",
       "options": [
-        { "text": "LPS bindet an Makrophagen, Zytokine (IL-1, IL-6, IL-8, TNF-α) werden freigesetzt", "correct": true },
+        { "text": "Freisetzung von Zytokinen durch Makrophagen", "correct": true },
         { "text": "Verbrauchskoagulopathie", "correct": true },
         { "text": "Schock durch Vasodilatation", "correct": true },
-        { "text": "Organversagen", "correct": true }
-      ], "explanation": "Menschen sind ca. 1000-mal empfindlicher als Mäuse.", "source": "VL-Skript ZUG Teil 2, S. 16" },
+        { "text": "Organversagen", "correct": true },
+        { "text": "Autoantikörper gegen Acetylcholin-Rezeptoren" },
+        { "text": "Anstieg des Blutdrucks durch Vasokonstriktion" }
+      ], "explanation": "Menschen sind ca. 1000-mal empfindlicher als Mäuse. Genauer: LPS bindet an Makrophagen, Zytokine (IL-1, IL-6, IL-8, TNF-α) werden freigesetzt.", "source": "VL-Skript ZUG Teil 2, S. 16" },
     { "id": "pv-endo-exo", "type": "matching", "question": "Ordne die Merkmale den bakteriellen Toxinen zu.",
       "pairs": [
         { "left": "Endotoxine", "right": "LPS, bei Lyse frei, unspezifisch, schlechte Antigene" },
@@ -104,12 +113,14 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 17" },
     { "id": "pv-endosporen", "type": "multiple", "question": "Welche Aussagen zu **Endosporen** stimmen?",
       "options": [
-        { "text": "Überdauerungsform, keine Vermehrung (1 Zelle → 1 Spore)", "correct": true },
-        { "text": "Werden bei Nährstoffmangel gebildet", "correct": true },
-        { "text": "Hohe Resistenz gegen Hitze, UV und Chemikalien", "correct": true },
-        { "text": "Typisch für Bacillus und Clostridium", "correct": true },
-        { "text": "Besonders hoher Wassergehalt", "explain": "Der Wasseranteil ist gering (10–30 %)." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 17" },
+        { "text": "Sie sind eine Überdauerungsform", "correct": true },
+        { "text": "Sie werden bei Nährstoffmangel gebildet", "correct": true },
+        { "text": "Sie sind sehr resistent gegen Hitze und UV", "correct": true },
+        { "text": "Sie sind typisch für Bacillus und Clostridium", "correct": true },
+        { "text": "Sie haben einen besonders hohen Wassergehalt", "explain": "Der Wasseranteil ist gering (10–30 %)." },
+        { "text": "Sie dienen der schnellen Vermehrung" }
+      ],
+      "explanation": "Genauer: Überdauerungsform, keine Vermehrung (1 Zelle → 1 Spore) • Hohe Resistenz gegen Hitze, UV und Chemikalien.", "source": "VL-Skript ZUG Teil 2, S. 17" },
     { "id": "pv-archaea", "type": "multiple", "question": "Welche Aussagen zu **Archaebakterien** stimmen?",
       "options": [
         { "text": "Oft extremophil: hyperthermophil, halophil, methanogen", "correct": true },
@@ -119,7 +130,7 @@
         { "text": "Proteinsynthese beginnt mit N-Formylmethionin", "explain": "Das gilt für Eubakterien." }
       ], "source": "VL-Skript ZUG Teil 2, S. 18" },
     { "id": "pv-mikrobiom", "type": "single", "question": "Wo befinden sich laut Skript ca. 99 % der Bakterien des Menschen?",
-      "options": [ { "text": "Im Verdauungstrakt", "correct": true }, { "text": "Auf der Haut" }, { "text": "In der Lunge" }, { "text": "Im Mund" } ],
+      "options": [ { "text": "Im Verdauungstrakt", "correct": true }, { "text": "Auf der Hautoberfläche" }, { "text": "In den Atemwegen" }, { "text": "In der Mundhöhle" } ],
       "explanation": "Das Verhältnis menschliche Zellen zu Bakterienzellen liegt bei etwa 1 : 1,3.", "source": "VL-Skript ZUG Teil 2, S. 18" },
     { "id": "pv-toxo", "type": "multiple", "question": "Welche Aussagen zur **Toxoplasmose** stimmen?",
       "options": [
@@ -140,21 +151,24 @@
       "options": [ { "text": "Kein rohes Fleisch", "correct": true }, { "text": "Fleisch auf über 70 °C erhitzen", "correct": true }, { "text": "Katzen und Katzenkot meiden", "correct": true }, { "text": "Antibiotika vorbeugend über die ganze Schwangerschaft" } ], "source": "VL-Skript ZUG Teil 2, S. 19" },
     { "id": "pv-viren-merkmale", "type": "multiple", "question": "Welche Aussagen zu **Viren** stimmen?",
       "options": [
-        { "text": "Obligat intrazelluläre Parasiten ohne eigene metabolische Aktivität", "correct": true },
-        { "text": "Proteinmantel (Kapsid) und inneres Genom", "correct": true },
-        { "text": "Enthalten nur eine Form von Nukleinsäure: DNA oder RNA", "correct": true },
+        { "text": "Sie sind obligat intrazelluläre Parasiten", "correct": true },
+        { "text": "Sie haben ein Kapsid und ein inneres Genom", "correct": true },
+        { "text": "Sie enthalten entweder DNA oder RNA", "correct": true },
         { "text": "Manche haben eine Phospholipidhülle", "correct": true },
-        { "text": "Sie sind im Lichtmikroskop meist gut sichtbar", "explain": "Meist unsichtbar im Lichtmikroskop." }
-      ], "explanation": "Virionen sind einzelne Viruspartikel außerhalb des Wirts.", "source": "VL-Skript ZUG Teil 2, S. 21" },
+        { "text": "Sie sind im Lichtmikroskop meist gut sichtbar", "explain": "Meist unsichtbar im Lichtmikroskop." },
+        { "text": "Sie vermehren sich durch Zweiteilung" }
+      ], "explanation": "Virionen sind einzelne Viruspartikel außerhalb des Wirts. Genauer: Obligat intrazelluläre Parasiten ohne eigene metabolische Aktivität • Enthalten nur eine Form von Nukleinsäure: DNA oder RNA.", "source": "VL-Skript ZUG Teil 2, S. 21" },
     { "id": "pv-vermehrung", "type": "order", "question": "Bringe den Vermehrungszyklus von Viren in die richtige Reihenfolge.",
       "items": [ "Adsorption", "Penetration", "Uncoating", "Reifung", "Zusammenbau", "Freisetzung (Budding)" ], "source": "VL-Skript ZUG Teil 2, S. 22" },
     { "id": "pv-hiv", "type": "multiple", "question": "Welche Aussagen zu **HIV** stimmen?",
       "options": [
-        { "text": "Retrovirus (Gattung Lentiviren), behülltes ss(+)RNA-Virus", "correct": true },
-        { "text": "Benötigt den CD4-Rezeptor und den Korezeptor CCR5", "correct": true },
-        { "text": "AIDS tritt ca. 9–11 Jahre nach Infektion auf (< 200 CD4^+^-Zellen/µl)", "correct": true },
-        { "text": "Doppelsträngiges DNA-Virus", "explain": "HIV hat ein lineares einzelsträngiges RNA-Genom." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 22–23" },
+        { "text": "Es ist ein behülltes Retrovirus", "correct": true },
+        { "text": "Es benötigt den CD4-Rezeptor und CCR5", "correct": true },
+        { "text": "AIDS tritt ca. 9–11 Jahre nach Infektion auf", "correct": true },
+        { "text": "Es hat ein doppelsträngiges DNA-Genom", "explain": "HIV hat ein lineares einzelsträngiges RNA-Genom." },
+        { "text": "Es befällt vor allem B-Lymphozyten" }
+      ],
+      "explanation": "Genauer: Retrovirus (Gattung Lentiviren), behülltes ss(+)RNA-Virus • AIDS tritt ca. 9–11 Jahre nach Infektion auf (< 200 CD4^+^-Zellen/µl).", "source": "VL-Skript ZUG Teil 2, S. 22–23" },
     { "id": "pv-hiv-enzyme", "type": "matching", "question": "Ordne die HIV-Enzyme ihrer Funktion zu.",
       "pairs": [
         { "left": "Reverse Transkriptase", "right": "Schreibt RNA in DNA um" },
@@ -168,18 +182,22 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 22" },
     { "id": "pv-crispr", "type": "multiple", "question": "Welche Aussagen zu **CRISPR-Cas** stimmen?",
       "options": [
-        { "text": "Abwehrsystem von Bakterien und Archaeen gegen Bakteriophagen", "correct": true },
-        { "text": "Virale DNA wird als Spacer zwischen palindromische Repeats eingebaut", "correct": true },
-        { "text": "Cas erkennt das PAM-Motiv und schneidet passende virale DNA", "correct": true },
-        { "text": "Etwa 50 % der Bakterienarten und fast alle Archaeen besitzen es", "correct": true },
-        { "text": "Es ist ein Teil des menschlichen Immunsystems", "explain": "Es ist ein bakterielles System, wird aber biotechnologisch als „Genschere“ genutzt." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 24" },
+        { "text": "Es ist ein Abwehrsystem gegen Bakteriophagen", "correct": true },
+        { "text": "Virale DNA wird als Spacer eingebaut", "correct": true },
+        { "text": "Cas erkennt das PAM-Motiv und schneidet die DNA", "correct": true },
+        { "text": "Fast alle Archaeen besitzen es", "correct": true },
+        { "text": "Es ist ein Teil des menschlichen Immunsystems", "explain": "Es ist ein bakterielles System, wird aber biotechnologisch als „Genschere“ genutzt." },
+        { "text": "Es schützt Bakterien vor der Wirkung von Penicillin" }
+      ],
+      "explanation": "Genauer: Virale DNA wird als Spacer zwischen palindromische Repeats eingebaut • Etwa 50 % der Bakterienarten und fast alle Archaeen besitzen es.", "source": "VL-Skript ZUG Teil 2, S. 24" },
     { "id": "pv-phagen", "type": "multiple", "question": "Welche Aussagen zu **Bakteriophagen** stimmen?",
       "options": [
-        { "text": "Spezialisiert auf Bakterien und Archaeen", "correct": true },
-        { "text": "Polyedrischer Kopf (Kapsid) mit DNA", "correct": true },
-        { "text": "Injizieren ihre DNA und lysieren die Wirtszelle", "correct": true },
-        { "text": "Werden in der Gentechnik als Vektoren genutzt", "correct": true }
+        { "text": "Sie sind auf Bakterien und Archaeen spezialisiert", "correct": true },
+        { "text": "Ihr polyedrischer Kopf enthält DNA", "correct": true },
+        { "text": "Sie injizieren ihre DNA in die Wirtszelle", "correct": true },
+        { "text": "Sie dienen in der Gentechnik als Vektoren", "correct": true },
+        { "text": "Sie befallen bevorzugt menschliche T-Zellen" },
+        { "text": "Sie vermehren sich außerhalb der Wirtszelle" }
       ], "source": "VL-Skript ZUG Teil 2, S. 24" },
     { "id": "pv-viroid-prion", "type": "matching", "question": "Ordne die Merkmale zu.",
       "pairs": [
@@ -195,7 +213,8 @@
         { "left": "Bakterizid", "right": "Tötet ab, z. B. β-Lactame (Zellwandsynthese)" }
       ], "source": "VL-Skript ZUG Teil 2, S. 26" },
     { "id": "pv-antibiotika-viren", "type": "single", "question": "Warum ist eine Antibiotikagabe bei den meisten Bronchitiden laut Skript unkritisch und falsch?",
-      "options": [ { "text": "Nur ca. 5 % sind bakteriell; gegen Viren wirken Antibiotika nicht", "correct": true }, { "text": "Bronchitis wird immer durch Pilze verursacht" }, { "text": "Antibiotika wirken nur in der Haut" }, { "text": "Bronchitis-Bakterien haben keine Zellwand" } ], "source": "VL-Skript ZUG Teil 2, S. 26" },
+      "options": [ { "text": "Die meisten sind viral, dagegen wirken Antibiotika nicht", "correct": true }, { "text": "Die meisten entstehen durch Pilze, dagegen wirken sie nicht" }, { "text": "Antibiotika wirken in der Haut, aber nicht in den Bronchien" }, { "text": "Die meisten Erreger sind Bakterien ohne jede Zellwand" } ],
+      "explanation": "Genauer: Nur ca. 5 % sind bakteriell; gegen Viren wirken Antibiotika nicht.", "source": "VL-Skript ZUG Teil 2, S. 26" },
     { "id": "pv-tierhaltung", "type": "single", "question": "Welcher Anteil aller Antibiotika wird laut Skript in der **Tierhaltung** eingesetzt?",
       "options": [ { "text": "ca. 75 %", "correct": true }, { "text": "ca. 25 %" }, { "text": "ca. 5 %" }, { "text": "ca. 50 %" } ], "source": "VL-Skript ZUG Teil 2, S. 26" },
     { "id": "pv-resistenz", "type": "matching", "question": "Ordne den Resistenzmechanismus seinem Beispiel zu.",
@@ -208,10 +227,11 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 27" },
     { "id": "pv-neuentwicklung", "type": "single", "question": "Warum gibt es laut Skript wenig Anreiz zur Entwicklung neuer Antibiotika?",
       "options": [
-        { "text": "10–14 Jahre Entwicklung, nur 1 von ca. 10.000 Wirkstoffen zugelassen, nur ~7 Jahre Patentschutz zum Verdienen", "correct": true },
-        { "text": "Es gibt keine resistenten Erreger mehr" },
-        { "text": "Antibiotika dürfen nicht patentiert werden" },
-        { "text": "Die Entwicklung dauert nur wenige Monate" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 27" }
+        { "text": "Die Entwicklung ist lang und teuer, der Patentschutz danach kurz", "correct": true },
+        { "text": "Es gibt kaum noch resistente Erreger und damit keinen Bedarf" },
+        { "text": "Wirkstoffe gegen Bakterien dürfen nicht patentiert werden" },
+        { "text": "Die Entwicklung ist so schnell, dass sich Forschung nicht lohnt" }
+      ],
+      "explanation": "Genauer: 10–14 Jahre Entwicklung, nur 1 von ca. 10.000 Wirkstoffen zugelassen, nur ~7 Jahre Patentschutz zum Verdienen.", "source": "VL-Skript ZUG Teil 2, S. 27" }
   ]
 }

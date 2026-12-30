@@ -45,21 +45,22 @@
       "question": "Welche Rolle spielt der Transkriptionsfaktor **c-Myc** bei Krebs?",
       "options": [
         {
-          "text": "Proto-Onkogen, oft hochreguliert; verstärkt die Transkription wachstumsfördernder Gene",
+          "text": "Proto-Onkogen, das wachstumsfördernde Gene verstärkt",
           "correct": true
         },
         {
-          "text": "Tumorsuppressor, der Apoptose auslöst",
+          "text": "Tumorsuppressor, der bei DNA-Schäden Apoptose auslöst",
           "explain": "Das ist eher p53."
         },
         {
-          "text": "Spleißfaktor, der bei MDS mutiert ist",
+          "text": "Spleißfaktor, der bei MDS durch Punktmutation verändert ist",
           "explain": "Das ist SRSF2."
         },
         {
-          "text": "Bestandteil des Spleißosoms"
+          "text": "Bestandteil des Spleißosoms, der snRNAs bindet"
         }
       ],
+      "explanation": "Genauer: Proto-Onkogen, oft hochreguliert; verstärkt die Transkription wachstumsfördernder Gene.",
       "source": "VL 14 Folien Mairhofer, Transkription"
     },
     {
@@ -96,11 +97,14 @@
           "correct": true
         },
         {
-          "text": "snRNPs spielen eine Rolle bei bestimmten Autoimmunerkrankungen.",
+          "text": "snRNPs spielen bei Autoimmunerkrankungen eine Rolle.",
           "correct": true
         },
         {
-          "text": "Es besteht nur aus Proteinen."
+          "text": "Es besteht ausschließlich aus Proteinen ohne snRNA."
+        },
+        {
+          "text": "Die Katalyse erfolgt durch die RNA-Polymerase II."
         }
       ],
       "source": "VL 14 Folien Mairhofer, Splicing"
@@ -111,20 +115,20 @@
       "question": "Was sind **ESE, ISE, ESS und ISS**?",
       "options": [
         {
-          "text": "Kurze exonische bzw. intronische Splice-Enhancer- und Silencer-Motive, erkannt von SR-Proteinen oder hnRNPs",
+          "text": "Kurze Splice-Enhancer- und Silencer-Motive in Exons und Introns",
           "correct": true
         },
         {
-          "text": "Untereinheiten der RNA-Polymerase II"
+          "text": "Kleine Untereinheiten der RNA-Polymerase II am Transkriptionsstart"
         },
         {
-          "text": "Polyadenylierungssignale"
+          "text": "Kurze Signalsequenzen für die Polyadenylierung am 3′-Ende"
         },
         {
-          "text": "Transkriptionsfaktoren am Promotor"
+          "text": "Allgemeine Transkriptionsfaktoren am Promotor und an der TATA-Box"
         }
       ],
-      "explanation": "Sie beeinflussen, ob ein Exon eingeschlossen oder ausgelassen wird.",
+      "explanation": "Sie beeinflussen, ob ein Exon eingeschlossen oder ausgelassen wird. Genauer: Kurze exonische bzw. intronische Splice-Enhancer- und Silencer-Motive, erkannt von SR-Proteinen oder hnRNPs.",
       "source": "VL 14 Folien Mairhofer, Splicing"
     },
     {
@@ -153,20 +157,20 @@
       "question": "Wie löst eine Punktmutation in **SRSF2** laut Folien ein MDS aus?",
       "options": [
         {
-          "text": "Veränderte ESE-Bindung führt zu Missplicing und Abbau der EZH2-mRNA, die für die Blutbildung essentiell ist",
+          "text": "Verändertes Spleißen führt zum Abbau der EZH2-mRNA",
           "correct": true
         },
         {
-          "text": "SRSF2 blockiert die TATA-Box"
+          "text": "Eine blockierte TATA-Box verhindert die EZH2-Transkription"
         },
         {
-          "text": "SRSF2 verhindert das Capping"
+          "text": "Ein fehlendes 5′-Cap verhindert den Export der EZH2-mRNA"
         },
         {
-          "text": "SRSF2 bindet an den CD4-Rezeptor"
+          "text": "Eine Bindung an den CD4-Rezeptor zerstört die Stammzellen"
         }
       ],
-      "explanation": "Mutationen in Spleißosom-Komponenten sind bei MDS sehr häufig. EZH2 ist Teil des Polycomb-Repressor-Komplexes.",
+      "explanation": "Mutationen in Spleißosom-Komponenten sind bei MDS sehr häufig. EZH2 ist Teil des Polycomb-Repressor-Komplexes. Genauer: Veränderte ESE-Bindung führt zu Missplicing und Abbau der EZH2-mRNA, die für die Blutbildung essentiell ist.",
       "source": "VL 14 Folien Mairhofer, RNA-Splicing & pathologische Prozesse"
     },
     {
@@ -179,13 +183,13 @@
           "correct": true
         },
         {
-          "text": "Es wird bevorzugt exportiert"
+          "text": "Es wird bevorzugt exportiert und oft translatiert"
         },
         {
-          "text": "Es wird zu rRNA umgebaut"
+          "text": "Es wird im Nucleolus zu ribosomaler RNA umgebaut"
         },
         {
-          "text": "Es wird zurück in DNA geschrieben"
+          "text": "Es wird durch Reverse Transkriptase zu DNA"
         }
       ],
       "source": "VL 14 Folien Mairhofer, RNA-Prozessierung"
@@ -196,20 +200,21 @@
       "question": "Wofür erhielten Katalin Karikó und Drew Weissman 2023 den Nobelpreis?",
       "options": [
         {
-          "text": "Für Nukleosid-Basenmodifikationen, die wirksame mRNA-Impfstoffe gegen COVID-19 ermöglichten",
+          "text": "Für modifizierte Nukleoside, die mRNA-Impfstoffe ermöglichten",
           "correct": true
         },
         {
-          "text": "Für die Entdeckung der Autophagie",
+          "text": "Für die Aufklärung der Autophagie und ihrer Gene in Hefezellen",
           "explain": "Das war Yoshinori Ohsumi (2016)."
         },
         {
-          "text": "Für die Entdeckung von CRISPR-Cas"
+          "text": "Für die Entwicklung der Genschere CRISPR-Cas zum Genome Editing"
         },
         {
-          "text": "Für die Erfindung der PCR"
+          "text": "Für die Erfindung der PCR zur Vervielfältigung von DNA"
         }
       ],
+      "explanation": "Genauer: Für Nukleosid-Basenmodifikationen, die wirksame mRNA-Impfstoffe gegen COVID-19 ermöglichten.",
       "source": "VL 14 Folien Mairhofer, Exkurs mRNA-Impfstoffe"
     },
     {
@@ -250,10 +255,10 @@
           "correct": true
         },
         {
-          "text": "Startsignal der Transkription"
+          "text": "Startsignal für die Transkription"
         },
         {
-          "text": "Bindung des Sigma-Faktors"
+          "text": "Bindungsstelle für den Sigma-Faktor"
         },
         {
           "text": "Bestandteil der TATA-Box"
@@ -267,17 +272,17 @@
       "question": "Was war nötig, damit in vitro hergestellte mRNA in Zellen effizient translatiert wird?",
       "options": [
         {
-          "text": "Eine vollständige mRNA mit 5′-Cap und Poly(A)-Schwanz",
+          "text": "Ein 5′-Cap und ein Poly(A)-Schwanz",
           "correct": true
         },
         {
-          "text": "Introns in der mRNA"
+          "text": "Mehrere Introns und ein 3′-Spleißsignal"
         },
         {
-          "text": "Thymin statt Uracil"
+          "text": "Thymin statt Uracil im ganzen Strang"
         },
         {
-          "text": "Ein bakterieller Promotor"
+          "text": "Ein bakterieller Promotor am 5′-Ende"
         }
       ],
       "source": "VL 14 Folien Mairhofer, Exkurs mRNA-Impfstoffe"
@@ -311,17 +316,17 @@
       "question": "Welche Gewebe sind laut Folien bei verringerter **Translationseffizienz** besonders anfällig?",
       "options": [
         {
-          "text": "Neuronen, Muskel, Niere, Blutbildung/Knochenmark",
+          "text": "Neuronen, Muskel, Niere und Knochenmark",
           "correct": true
         },
         {
-          "text": "Nur die Haut"
+          "text": "Haut, Fettgewebe, Lunge und Knorpel"
         },
         {
-          "text": "Nur das Fettgewebe"
+          "text": "Leber, Milz, Schilddrüse und Haut"
         },
         {
-          "text": "Keine; Translationsdefekte zeigen sich in allen Geweben gleich"
+          "text": "Knochen, Sehnen, Bänder und Knorpel"
         }
       ],
       "source": "VL 14 Folien Mairhofer, Translation – erbliche pathologische Prozesse"
@@ -357,18 +362,25 @@
           "correct": true
         },
         {
-          "text": "Wichtigste: Phosphorylierung, Acetylierung, Glykosylierung, Ubiquitinylierung/SUMOylierung",
+          "text": "Zu den wichtigsten zählen Phosphorylierung und Acetylierung.",
           "correct": true
         },
         {
-          "text": "Erforschbar mit Massenspektrometrie und modifikationsspezifischen Antikörpern",
+          "text": "Sie sind mit Massenspektrometrie erforschbar.",
           "correct": true
         },
         {
-          "text": "Bei c-Myc und p53 regulieren sie Aktivität, Stabilität und Abbau.",
+          "text": "Bei c-Myc und p53 regulieren sie Aktivität und Abbau.",
           "correct": true
+        },
+        {
+          "text": "Sie verändern die Basenfolge des zugehörigen Gens."
+        },
+        {
+          "text": "Sie werden am Spleißosom an die prä-mRNA angehängt."
         }
       ],
+      "explanation": "Genauer: Wichtigste: Phosphorylierung, Acetylierung, Glykosylierung, Ubiquitinylierung/SUMOylierung.",
       "source": "VL 14 Folien Mairhofer, posttranslationale Modifikationen"
     },
     {
@@ -377,19 +389,20 @@
       "question": "Wie ist ein eukaryotisches Ribosom laut Folien zusammengesetzt?",
       "options": [
         {
-          "text": "4 rRNAs und ca. 80 Proteine, Masse ca. 4,2 Millionen Dalton",
+          "text": "4 rRNAs und ca. 80 Proteine",
           "correct": true
         },
         {
-          "text": "1 rRNA und 20 Proteine"
+          "text": "1 rRNA und ca. 20 Proteine"
         },
         {
-          "text": "Nur Proteine, keine RNA"
+          "text": "0 rRNAs und ca. 100 Proteine"
         },
         {
-          "text": "2 rRNAs und 500 Proteine"
+          "text": "2 rRNAs und ca. 500 Proteine"
         }
       ],
+      "explanation": "Genauer: 4 rRNAs und ca. 80 Proteine, Masse ca. 4,2 Millionen Dalton.",
       "source": "VL 14 Folien Mairhofer, Translation"
     }
   ]

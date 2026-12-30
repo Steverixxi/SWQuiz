@@ -9,11 +9,13 @@
       ], "distractors": ["Doppelhelix, Ribose, Uracil"], "source": "VL-Skript ZUG Teil 1, S. 221" },
     { "id": "tlz-expression-effizienz", "type": "multiple", "question": "Warum können Gene laut Skript mit **unterschiedlicher Effizienz** exprimiert werden?",
       "options": [
-        { "text": "Von demselben Gen können viele identische RNA-Kopien angefertigt werden.", "correct": true },
-        { "text": "Jedes RNA-Molekül kann die Synthese vieler identischer Proteinmoleküle steuern.", "correct": true },
-        { "text": "Die Zelle kann die Expression an ihre Bedürfnisse zu einem bestimmten Zeitpunkt anpassen.", "correct": true },
-        { "text": "Jede Zelle besitzt Tausende Kopien jedes Gens.", "explain": "Pro Zelle gibt es ein oder zwei Kopien eines Gens." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 221" },
+        { "text": "Von einem Gen können viele identische RNA-Kopien entstehen.", "correct": true },
+        { "text": "Jede RNA kann die Synthese vieler Proteinmoleküle steuern.", "correct": true },
+        { "text": "Die Zelle kann die Expression ihren Bedürfnissen anpassen.", "correct": true },
+        { "text": "Jede Zelle besitzt Tausende Kopien von jedem einzelnen Gen.", "explain": "Pro Zelle gibt es ein oder zwei Kopien eines Gens." },
+        { "text": "Jede RNA kann nur ein einziges Mal translatiert werden." }
+      ],
+      "explanation": "Genauer: Von demselben Gen können viele identische RNA-Kopien angefertigt werden • Jedes RNA-Molekül kann die Synthese vieler identischer Proteinmoleküle steuern • Die Zelle kann die Expression an ihre Bedürfnisse zu einem bestimmten Zeitpunkt anpassen.", "source": "VL-Skript ZUG Teil 1, S. 221" },
     { "id": "tlz-rna-arten", "type": "matching", "question": "Ordne die RNA-Art ihrer Funktion laut VL 14 zu.",
       "pairs": [
         { "left": "mRNA", "right": "Informationsüberträger, codiert für Proteine" },
@@ -36,18 +38,20 @@
       ], "explanation": "RNA ist komplementär zum Matrizenstrang: G paart mit C, A in RNA mit U.", "source": "VL-Skript ZUG Teil 1, S. 222–223" },
     { "id": "tlz-replikation-transkription", "type": "single", "question": "Was unterscheidet laut Skript **Replikation** und **Transkription** im Ergebnis?",
       "options": [
-        { "text": "Replikation verdoppelt die DNA identisch; Transkription liefert eine einzelsträngige RNA, die DNA bleibt erhalten.", "correct": true },
-        { "text": "Beide erzeugen doppelsträngige RNA." },
-        { "text": "Transkription verdoppelt die DNA, Replikation erzeugt mRNA." },
-        { "text": "Es gibt keinen Unterschied." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 223" },
+        { "text": "Replikation verdoppelt die DNA; Transkription liefert eine einzelsträngige RNA.", "correct": true },
+        { "text": "Replikation und Transkription liefern beide eine doppelsträngige RNA." },
+        { "text": "Replikation liefert eine einzelsträngige RNA; Transkription verdoppelt die DNA." },
+        { "text": "Replikation verdoppelt die DNA; Transkription verbraucht dabei die DNA-Vorlage." }
+      ],
+      "explanation": "Genauer: Replikation verdoppelt die DNA identisch; Transkription liefert eine einzelsträngige RNA, die DNA bleibt erhalten.", "source": "VL-Skript ZUG Teil 1, S. 223" },
     { "id": "tlz-polymerasen-zahl", "type": "single", "question": "Was gilt laut Skript für die **RNA-Polymerasen** von Bakterien und Eukaryoten?",
       "options": [
-        { "text": "Bakterien besitzen eine Polymerase; Eukaryoten mehrere, zuständig für verschiedene Gentypen.", "correct": true },
-        { "text": "Bakterien besitzen drei, Eukaryoten nur eine Polymerase." },
-        { "text": "Beide nutzen eine RNA-abhängige RNA-Polymerase.", "explain": "Es sind DNA-abhängige RNA-Polymerasen." },
-        { "text": "Eukaryoten transkribieren ohne Polymerase." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 223–224" },
+        { "text": "Bakterien besitzen eine Polymerase, Eukaryoten mehrere.", "correct": true },
+        { "text": "Bakterien besitzen drei Polymerasen, Eukaryoten nur eine." },
+        { "text": "Beide besitzen dieselbe RNA-abhängige RNA-Polymerase.", "explain": "Es sind DNA-abhängige RNA-Polymerasen." },
+        { "text": "Bakterien besitzen eine Polymerase, Eukaryoten gar keine." }
+      ],
+      "explanation": "Genauer: Bakterien besitzen eine Polymerase; Eukaryoten mehrere, zuständig für verschiedene Gentypen.", "source": "VL-Skript ZUG Teil 1, S. 223–224" },
     { "id": "tlz-promotor-terminator", "type": "matching", "question": "Ordne den Genabschnitt seiner Funktion zu.",
       "pairs": [
         { "left": "Promotor", "right": "Bindungsstelle der RNA-Polymerase, Startpunkt der RNA-Synthese" },
@@ -59,15 +63,16 @@
         { "text": "60 bis 100 Nukleotide vor dem Startcodon", "correct": true },
         { "text": "25 Nukleotide stromaufwärts der Transkriptionsstartstelle", "explain": "Das ist die TATA-Box." },
         { "text": "Bis zu 1.000.000 bp entfernt", "explain": "So weit entfernt können Enhancer und Silencer liegen." },
-        { "text": "Im Poly(A)-Schwanz" }
+        { "text": "25 Nukleotide hinter dem Stoppcodon" }
       ], "source": "VL-Skript ZUG Teil 1, S. 225" },
     { "id": "tlz-utr-eigenschaft", "type": "single", "question": "Was gilt für die **5′- und 3′-UTR**?",
       "options": [
-        { "text": "Sie werden transkribiert, aber nicht translatiert, und haben regulatorische Funktion (Proteinbindestellen).", "correct": true },
+        { "text": "Sie werden transkribiert, aber nicht translatiert.", "correct": true },
         { "text": "Sie werden weder transkribiert noch translatiert.", "explain": "Das gilt z. B. für Enhancer." },
-        { "text": "Sie werden translatiert und bilden den Proteinanfang bzw. das Proteinende." },
-        { "text": "Sie werden beim Spleißen immer entfernt.", "explain": "Beim Spleißen werden Introns entfernt." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 225" },
+        { "text": "Sie werden transkribiert und vollständig translatiert." },
+        { "text": "Sie werden transkribiert und beim Spleißen entfernt.", "explain": "Beim Spleißen werden Introns entfernt." }
+      ],
+      "explanation": "Genauer: Sie werden transkribiert, aber nicht translatiert, und haben regulatorische Funktion (Proteinbindestellen).", "source": "VL-Skript ZUG Teil 1, S. 225" },
     { "id": "tlz-tf-arten", "type": "matching", "question": "Ordne die Transkriptionsfaktoren ihrem Bindungsort zu.",
       "pairs": [
         { "left": "Allgemeine Transkriptionsfaktoren", "right": "Proximale Promotorelemente" },
@@ -85,19 +90,23 @@
     { "id": "tlz-cap-pol2", "type": "multiple", "question": "Welche Aussagen zum **Capping** stimmen laut Skript?",
       "options": [
         { "text": "Es ist der erste Schritt der RNA-Prozessierung.", "correct": true },
-        { "text": "Ein modifiziertes Guanosin wird an die 5′-Phosphatgruppe des ersten Nukleotids gebunden.", "correct": true },
+        { "text": "Ein modifiziertes Guanosin wird an das 5′-Ende gebunden.", "correct": true },
         { "text": "Nur Transkripte der RNA-Polymerase II erhalten eine Cap.", "correct": true },
-        { "text": "Die CTD (C-terminale Domäne) spielt dabei wie bei der Polyadenylierung eine zentrale Rolle.", "correct": true },
-        { "text": "Die Cap wird am 3′-Ende angebracht.", "explain": "Am 3′-Ende hängt der Poly(A)-Schwanz." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 229–230" },
+        { "text": "Die CTD der Polymerase spielt dabei eine zentrale Rolle.", "correct": true },
+        { "text": "Die Cap wird am 3′-Ende nach dem Poly(A)-Schwanz angebracht.", "explain": "Am 3′-Ende hängt der Poly(A)-Schwanz." },
+        { "text": "Alle Transkripte, auch rRNA und tRNA, erhalten eine Cap." }
+      ],
+      "explanation": "Genauer: Ein modifiziertes Guanosin wird an die 5′-Phosphatgruppe des ersten Nukleotids gebunden • Die CTD (C-terminale Domäne) spielt dabei wie bei der Polyadenylierung eine zentrale Rolle.", "source": "VL-Skript ZUG Teil 1, S. 229–230" },
     { "id": "tlz-polya-proteine", "type": "multiple", "question": "Welche Proteine sind laut Skript an der **Polyadenylierung** beteiligt?",
       "options": [
         { "text": "Poly(A)-Polymerase", "correct": true },
-        { "text": "CPSF (Cleavage and Polyadenylation Specificity Factor)", "correct": true },
-        { "text": "CstF (Cleavage stimulation Factor)", "correct": true },
+        { "text": "CPSF", "correct": true },
+        { "text": "CstF", "correct": true },
         { "text": "Poly(A)-Bindeprotein", "correct": true },
-        { "text": "TFIIH", "explain": "Ein allgemeiner Transkriptionsfaktor mit Helicasefunktion." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 230" },
+        { "text": "TFIIH", "explain": "Ein allgemeiner Transkriptionsfaktor mit Helicasefunktion." },
+        { "text": "TBP" }
+      ],
+      "explanation": "Genauer: CPSF (Cleavage and Polyadenylation Specificity Factor) • CstF (Cleavage stimulation Factor).", "source": "VL-Skript ZUG Teil 1, S. 230" },
     { "id": "tlz-pro-eu-prozessierung", "type": "matching", "question": "Ordne die Eigenschaft Prokaryoten oder Eukaryoten zu.",
       "pairs": [
         { "left": "Prokaryoten", "right": "Translation beginnt, bevor die Transkription abgeschlossen ist" },
@@ -117,25 +126,28 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 232" },
     { "id": "tlz-snrnp-autoimmun", "type": "single", "question": "Welche klinische Bedeutung nennt das Skript für **snRNPs**?",
       "options": [
-        { "text": "Sie spielen eine noch nicht vollständig verstandene Rolle bei bestimmten Autoimmunerkrankungen.", "correct": true },
-        { "text": "Ihr Fehlen verursacht die Zystische Fibrose.", "explain": "Ursache ist ein CFTR-Defekt." },
-        { "text": "Sie sind die Ursache der β-Thalassämie.", "explain": "Diese wird im Skript als Beispiel für Spleißfehler genannt, nicht für snRNPs." },
-        { "text": "Keine" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 232" },
+        { "text": "Sie spielen eine Rolle bei bestimmten Autoimmunerkrankungen.", "correct": true },
+        { "text": "Ihr Fehlen verursacht in der Lunge die Zystische Fibrose.", "explain": "Ursache ist ein CFTR-Defekt." },
+        { "text": "Ihr Fehlen ist die Ursache aller Formen der β-Thalassämie.", "explain": "Diese wird im Skript als Beispiel für Spleißfehler genannt, nicht für snRNPs." },
+        { "text": "Ihre Überproduktion führt zu bakteriellen Infektionen." }
+      ],
+      "explanation": "Genauer: Sie spielen eine noch nicht vollständig verstandene Rolle bei bestimmten Autoimmunerkrankungen.", "source": "VL-Skript ZUG Teil 1, S. 232" },
     { "id": "tlz-tropomyosin", "type": "single", "question": "Welches Protein dient im Skript als Beispiel für **alternatives Spleißen**?",
       "options": [
-        { "text": "α-Tropomyosin, das die Kontraktion von Muskelzellen reguliert", "correct": true },
+        { "text": "α-Tropomyosin", "correct": true },
         { "text": "Insulin", "explain": "Das Insulin-Gen wird bei fehlerhafter Polyadenylierung genannt (neonataler Diabetes)." },
         { "text": "PABPN1", "explain": "Das Gen wird bei der okulopharyngealen Muskeldystrophie genannt." },
-        { "text": "Hämoglobin β", "explain": "Die β-Thalassämie ist das Beispiel für Spleißfehler." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 233" },
+        { "text": "β-Globin", "explain": "Die β-Thalassämie ist das Beispiel für Spleißfehler." }
+      ],
+      "explanation": "Genauer: α-Tropomyosin, das die Kontraktion von Muskelzellen reguliert.", "source": "VL-Skript ZUG Teil 1, S. 233" },
     { "id": "tlz-rnasen", "type": "single", "question": "Warum bauen **RNAsen** einen großen Teil der RNA im Kern ab?",
       "options": [
-        { "text": "Nur ein Bruchteil ist nützlich; Introns, gebrochene RNA und falsch gespleißte Transkripte werden abgebaut.", "correct": true },
-        { "text": "Weil jede mRNA nach dem Export sofort zerstört werden muss." },
-        { "text": "Um ribosomale Proteine herzustellen." },
-        { "text": "RNAsen kommen im Zellkern nicht vor." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 234" },
+        { "text": "Nur ein Bruchteil ist nützlich, etwa Introns werden abgebaut.", "correct": true },
+        { "text": "Jede mRNA muss nach dem Export sofort zerstört werden." },
+        { "text": "Aus den Nukleotiden werden ribosomale Proteine gebildet." },
+        { "text": "Nur so kann die DNA im Zellkern repliziert werden." }
+      ],
+      "explanation": "Genauer: Nur ein Bruchteil ist nützlich; Introns, gebrochene RNA und falsch gespleißte Transkripte werden abgebaut.", "source": "VL-Skript ZUG Teil 1, S. 234" },
     { "id": "tlz-umschreibung-uebersetzung", "type": "matching", "question": "Ordne den Vorgang seiner Charakterisierung im Skript zu.",
       "pairs": [
         { "left": "Transkription", "right": "Umschreibung: DNA in RNA, gleiche „Sprache“ (Nukleotide)" },
@@ -143,24 +155,26 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 235" },
     { "id": "tlz-orf", "type": "single", "question": "Wofür stehen **ORF** und **CDS**?",
       "options": [
-        { "text": "Open reading frame und coding sequence, der proteincodierende Leserahmen", "correct": true },
-        { "text": "Origin of replication factor und cap-dependent sequence" },
-        { "text": "Bezeichnungen für die 5′- und 3′-UTR", "explain": "Die UTRs liegen vor bzw. hinter dem codierenden Bereich." },
-        { "text": "Zwei Untereinheiten des Ribosoms" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 235" },
+        { "text": "Open reading frame und coding sequence", "correct": true },
+        { "text": "Origin replication factor und cap-dependent sequence" },
+        { "text": "Outer RNA fragment und C-terminal domain sequence", "explain": "Diese Begriffe gibt es so nicht. Die UTRs liegen vor bzw. hinter dem codierenden Bereich (CDS)." },
+        { "text": "Organelle ribosome factor und codon detection site" }
+      ],
+      "explanation": "Genauer: Open reading frame und coding sequence, der proteincodierende Leserahmen.", "source": "VL-Skript ZUG Teil 1, S. 235" },
     { "id": "tlz-ribosom-zahlen", "type": "multiple", "question": "Welche Zahlen zum eukaryotischen **Ribosom** nennt VL 14?",
       "options": [
-        { "text": "Großer Komplex aus 4 RNAs und mehr als 80 Proteinen", "correct": true },
-        { "text": "Masse ca. 4,2 Millionen Dalton", "correct": true },
-        { "text": "Tausende Ribosomen pro Zelle", "correct": true },
-        { "text": "Durchmesser ca. 200–300 nm", "explain": "Laut Skript 20–30 nm." }
-      ], "explanation": "rRNA ist der häufigste RNA-Typ der Zelle.", "source": "VL-Skript ZUG Teil 1, S. 237–238" },
+        { "text": "Es besteht aus 4 RNAs und mehr als 80 Proteinen", "correct": true },
+        { "text": "Seine Masse beträgt ca. 4,2 Millionen Dalton", "correct": true },
+        { "text": "Pro Zelle gibt es Tausende Ribosomen", "correct": true },
+        { "text": "Sein Durchmesser beträgt ca. 200–300 nm", "explain": "Laut Skript 20–30 nm." },
+        { "text": "Es besteht aus 80 RNAs und 4 Proteinen" }
+      ], "explanation": "rRNA ist der häufigste RNA-Typ der Zelle. Genauer: Großer Komplex aus 4 RNAs und mehr als 80 Proteinen.", "source": "VL-Skript ZUG Teil 1, S. 237–238" },
     { "id": "tlz-synthetase-haushalt", "type": "single", "question": "Wie charakterisiert das Skript die Gene der **Aminoacyl-tRNA-Synthetasen**?",
       "options": [
         { "text": "Als Haushaltsgene", "correct": true },
         { "text": "Als Onkogene" },
-        { "text": "Als gewebespezifisch nur im Muskel exprimierte Gene" },
-        { "text": "Als Pseudogene ohne Funktion" }
+        { "text": "Als muskelspezifische Gene" },
+        { "text": "Als Pseudogene" }
       ], "source": "VL-Skript ZUG Teil 1, S. 238" },
     { "id": "tlz-biogenese", "type": "order", "question": "Bringe die **Ribosomenbiogenese** in die richtige Reihenfolge.",
       "items": ["Ribosomale Proteine werden im Cytoplasma synthetisiert", "Import der Proteine in den Kern", "rRNA-Synthese im Nucleolus (RNA-Polymerase I)", "Zusammenführung von Proteinen und rRNAs im Nucleoplasma", "Transport als Pre-40S- und Pre-60S-Komplexe ins Cytoplasma"],
@@ -189,7 +203,7 @@
         { "text": "An die P-Stelle der kleinen Untereinheit", "correct": true },
         { "text": "An die A-Stelle der großen Untereinheit", "explain": "An die A-Stelle binden die folgenden beladenen tRNAs." },
         { "text": "An die E-Stelle", "explain": "Über die E-Stelle verlassen entladene tRNAs das Ribosom." },
-        { "text": "Direkt an den Poly(A)-Schwanz" }
+        { "text": "An die A-Stelle der kleinen Untereinheit" }
       ], "explanation": "Mit Translationsinitiationsfaktoren sucht der Komplex das erste AUG, dann bindet die große Untereinheit.", "source": "VL-Skript ZUG Teil 1, S. 240" },
     { "id": "tlz-release-factor", "type": "multiple", "question": "Was geschieht laut Skript bei der **Termination** der Translation?",
       "options": [
@@ -200,18 +214,18 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 241" },
     { "id": "tlz-synthesedauer", "type": "single", "question": "Wie lange dauert laut Skript die Synthese der **meisten Proteine**?",
       "options": [
-        { "text": "Zwischen 20 Sekunden und einigen Minuten", "correct": true },
-        { "text": "Unter 1 Millisekunde" },
-        { "text": "Mehrere Tage" },
-        { "text": "Genau 3 Minuten", "explain": "3 min ist die Lebensdauer bakterieller mRNA." }
+        { "text": "20 Sekunden bis einige Minuten", "correct": true },
+        { "text": "1 bis 20 Millisekunden" },
+        { "text": "Mehrere Stunden bis Tage" },
+        { "text": "Genau 3 Minuten für jedes Protein", "explain": "3 min ist die Lebensdauer bakterieller mRNA." }
       ], "source": "VL-Skript ZUG Teil 1, S. 241" },
     { "id": "tlz-3utr-lebensdauer", "type": "single", "question": "Welcher Bereich der mRNA ist laut Skript für ihre unterschiedliche **Lebensdauer** verantwortlich?",
       "options": [
-        { "text": "Der 3′-untranslatierte Bereich zwischen codierender Sequenz und Poly(A)-Schwanz", "correct": true },
-        { "text": "Die 5′-Cap allein" },
-        { "text": "Das Startcodon AUG" },
-        { "text": "Die Introns", "explain": "Introns sind in der reifen mRNA nicht mehr vorhanden." }
-      ], "explanation": "Je länger eine mRNA existiert, desto öfter kann sie translatiert werden. Abgebaute mRNA liefert Nukleotide für neue Transkription.", "source": "VL-Skript ZUG Teil 1, S. 242" },
+        { "text": "Der 3′-untranslatierte Bereich", "correct": true },
+        { "text": "Die Kappe am 5′-Ende" },
+        { "text": "Das Startcodon AUG mit seiner Umgebung" },
+        { "text": "Die Introns zwischen den Exons", "explain": "Introns sind in der reifen mRNA nicht mehr vorhanden." }
+      ], "explanation": "Je länger eine mRNA existiert, desto öfter kann sie translatiert werden. Abgebaute mRNA liefert Nukleotide für neue Transkription. Genauer: Der 3′-untranslatierte Bereich zwischen codierender Sequenz und Poly(A)-Schwanz.", "source": "VL-Skript ZUG Teil 1, S. 242" },
     { "id": "tlz-protein-lebensdauer", "type": "matching", "question": "Ordne die Proteinklasse ihrer Lebensdauer zu.",
       "pairs": [
         { "left": "Strukturproteine", "right": "Monate bis Jahre" },
@@ -232,10 +246,11 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 242–243" },
     { "id": "tlz-sortierung", "type": "single", "question": "Wie gelangen fertige Proteine laut Skript an ihren **Einsatzort**?",
       "options": [
-        { "text": "Anhand spezifischer Markierungen werden sie zu Organellen bzw. Einsatzorten transportiert.", "correct": true },
-        { "text": "Durch zufällige Diffusion ohne Signale" },
-        { "text": "Alle Proteine bleiben am Ribosom." },
-        { "text": "Durch erneute Transkription am Zielort" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 243" }
+        { "text": "Durch spezifische Markierungen, die den Zielort angeben", "correct": true },
+        { "text": "Durch zufällige Diffusion ohne jede Art von Signal" },
+        { "text": "Durch das Ribosom, das sie zum Zielort begleitet" },
+        { "text": "Durch erneute Transkription und Translation am Zielort" }
+      ],
+      "explanation": "Genauer: Anhand spezifischer Markierungen werden sie zu Organellen bzw. Einsatzorten transportiert.", "source": "VL-Skript ZUG Teil 1, S. 243" }
   ]
 }

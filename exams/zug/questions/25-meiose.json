@@ -13,7 +13,7 @@
         { "left": "Meiose", "right": "4 haploide, genetisch verschiedene Tochterzellen; 2 Teilungen" }
       ], "explanation": "Beiden geht nur eine DNA-Replikation voraus.", "source": "VL-Skript ZUG Teil 2, S. 92, 100" },
     { "id": "mei-schwester-homolog", "type": "single", "question": "Was wird in der **Meiose I** voneinander getrennt?",
-      "options": [ { "text": "Die homologen Chromosomen", "correct": true }, { "text": "Die Schwesterchromatiden", "explain": "Sie werden in der Meiose II getrennt, wie in der Mitose." }, { "text": "Die Centromere" }, { "text": "Nichts, die Zelle teilt sich nicht" } ],
+      "options": [ { "text": "Die homologen Chromosomen", "correct": true }, { "text": "Die Schwesterchromatiden", "explain": "Sie werden in der Meiose II getrennt, wie in der Mitose." }, { "text": "Die Centromere" }, { "text": "Die Centrosomen" } ],
       "explanation": "Meiose I heißt deshalb Reduktionsteilung (2n → n), Meiose II Äquationsteilung.", "source": "VL-Skript ZUG Teil 2, S. 94, 97" },
     { "id": "mei-reduktion", "type": "matching", "question": "Ordne die Bezeichnungen zu.",
       "pairs": [ { "left": "Meiose I", "right": "Reduktionsteilung" }, { "left": "Meiose II", "right": "Äquationsteilung" } ], "source": "VL-Skript ZUG Teil 2, S. 94" },
@@ -27,7 +27,7 @@
         { "left": "Chiasma", "right": "Sichtbare Folge eines Crossing-over" }
       ], "source": "VL-Skript ZUG Teil 2, S. 95" },
     { "id": "mei-crossing-zahl", "type": "single", "question": "Wie viele Crossing-over finden laut Skript pro homologem Chromosomenpaar statt?",
-      "options": [ { "text": "1–3", "correct": true }, { "text": "Keines" }, { "text": "Genau 23" }, { "text": "Hunderte" } ], "source": "VL-Skript ZUG Teil 2, S. 95" },
+      "options": [ { "text": "1–3", "correct": true }, { "text": "Keines" }, { "text": "23" }, { "text": "50–100" } ], "source": "VL-Skript ZUG Teil 2, S. 95" },
     { "id": "mei-metaphase1", "type": "multiple", "question": "Was ist in der **Metaphase I** anders als in der Metaphase der Mitose?",
       "options": [
         { "text": "Die Chromosomen ordnen sich paarweise in der Äquatorialebene an.", "correct": true },
@@ -45,12 +45,15 @@
         { "text": "Die Chiasmata werden aufgelöst.", "correct": true },
         { "text": "Die homologen Chromosomen wandern zu entgegengesetzten Polen.", "correct": true },
         { "text": "Die Schwesterchromatiden bleiben am Centromer verbunden.", "correct": true },
-        { "text": "Es entstehen zwei haploide Zellen, deren Chromosomen noch aus 2 Chromatiden bestehen.", "correct": true }
-      ], "source": "VL-Skript ZUG Teil 2, S. 97" },
+        { "text": "Es entstehen zwei Zellen mit je 23 Zwei-Chromatid-Chromosomen.", "correct": true },
+        { "text": "Die Schwesterchromatiden trennen sich am Centromer." },
+        { "text": "Es entstehen vier haploide Zellen mit Ein-Chromatid-Chromosomen." }
+      ],
+      "explanation": "Genauer: Es entstehen zwei haploide Zellen, deren Chromosomen noch aus 2 Chromatiden bestehen.", "source": "VL-Skript ZUG Teil 2, S. 97" },
     { "id": "mei-meiose2", "type": "order", "question": "Bringe die Ereignisse der **Meiose II** in die richtige Reihenfolge.",
       "items": [ "Prophase II: Spindelapparat bildet sich", "Metaphase II: Chromosomen ordnen sich unabhängig voneinander an", "Anaphase II: Schwesterchromatiden wandern zu entgegengesetzten Polen", "Telophase II: Kerne bilden sich, Chromosomen dekondensieren, Cytokinese" ], "source": "VL-Skript ZUG Teil 2, S. 99" },
     { "id": "mei-rekombinant", "type": "single", "question": "Warum spricht man in der Meiose II eigentlich von **rekombinanten Chromatiden**?",
-      "options": [ { "text": "Durch das Crossing-over in Meiose I sind die Schwesterchromatiden nicht mehr genetisch identisch", "correct": true }, { "text": "Weil in Meiose II erneut repliziert wird" }, { "text": "Weil die Homologen in Meiose II fusionieren" }, { "text": "Weil Meiose II nur in Eizellen stattfindet" } ], "source": "VL-Skript ZUG Teil 2, S. 99" },
+      "options": [ { "text": "Durch Crossing-over sind sie nicht mehr genetisch identisch", "correct": true }, { "text": "Durch erneute Replikation werden sie in Meiose II verdoppelt" }, { "text": "Durch Fusion der Homologen entstehen in Meiose II neue Paare" }, { "text": "Durch Befruchtung werden sie mit väterlicher DNA vermischt" } ], "source": "VL-Skript ZUG Teil 2, S. 99" },
     { "id": "mei-spermatogenese", "type": "order", "question": "Bringe die Stadien der **Spermatogenese** in die richtige Reihenfolge.",
       "items": [ "Urkeimzellen (mitotisch)", "Spermatogonien", "Primäre Spermatozyten (Meiose I)", "Sekundäre Spermatozyten (Meiose II)", "Spermatiden", "Spermien" ], "source": "VL-Skript ZUG Teil 2, S. 102" },
     { "id": "mei-sperma-oo", "type": "matching", "question": "Ordne die Merkmale der Gametogenese zu.",
@@ -70,10 +73,12 @@
       ], "explanation": "Die Rolle des Retinsäure-Signalwegs ist nicht abschließend geklärt.", "source": "VL-Skript ZUG Teil 2, S. 103" },
     { "id": "mei-nondisjunction", "type": "multiple", "question": "Welche Aussagen zur **Nondisjunction** stimmen?",
       "options": [
-        { "text": "Chromosomen trennen sich in der Meiose nicht korrekt.", "correct": true },
+        { "text": "Chromosomen trennen sich nicht korrekt.", "correct": true },
         { "text": "In Meiose I trennen sich die Homologen nicht.", "correct": true },
         { "text": "In Meiose II trennen sich die Schwesterchromatiden nicht.", "correct": true },
-        { "text": "Folge ist eine abweichende Chromosomenzahl (Aneuploidie).", "correct": true }
+        { "text": "Folge ist eine Aneuploidie.", "correct": true },
+        { "text": "Zwei Chromosomen tauschen Bruchstücke aus." },
+        { "text": "Folge ist eine Punktmutation in jeder Tochterzelle." }
       ], "source": "VL-Skript ZUG Teil 2, S. 103" }
   ]
 }

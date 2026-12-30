@@ -109,24 +109,24 @@
       "question": "Welche Aussage zum **Nukleolus** trifft zu?",
       "options": [
         {
-          "text": "Er hat keine eigene Membran, hier wird rRNA gebildet und die Ribosomen-Untereinheiten werden zusammengesetzt",
+          "text": "Er hat keine Membran und ist der Ort der rRNA-Bildung",
           "correct": true
         },
         {
-          "text": "Er ist von einer Doppelmembran umgeben und enthält eigene DNA"
+          "text": "Er hat eine Doppelmembran und enthält eigene DNA"
         },
         {
-          "text": "Er ist der Ort der Translation im Zellkern"
+          "text": "Er ist der Ort der Translation innerhalb des Zellkerns"
         },
         {
-          "text": "Er speichert Calcium für die Muskelkontraktion"
+          "text": "Er speichert Calcium für die Kontraktion des Muskels"
         },
         {
-          "text": "Er ist das größte Organell der Zelle",
+          "text": "Er ist das größte Organell der eukaryotischen Zelle",
           "explain": "Das größte Organell ist der Zellkern."
         }
       ],
-      "explanation": "Der Nukleolus ist ein membranloser Bereich im Zellkern. Dort wird rRNA (durch RNA-Polymerase I) transkribiert und mit den importierten ribosomalen Proteinen zu den Vorstufen der Untereinheiten (prä-60S und prä-40S) zusammengebaut.",
+      "explanation": "Der Nukleolus ist ein membranloser Bereich im Zellkern. Dort wird rRNA (durch RNA-Polymerase I) transkribiert und mit den importierten ribosomalen Proteinen zu den Vorstufen der Untereinheiten (prä-60S und prä-40S) zusammengebaut. Genauer: Er hat keine eigene Membran, hier wird rRNA gebildet und die Ribosomen-Untereinheiten werden zusammengesetzt.",
       "source": "Altfragen 2018/19, 2019/20"
     },
     {
@@ -135,24 +135,24 @@
       "question": "Wie entstehen **eukaryotische Ribosomen**?",
       "options": [
         {
-          "text": "Ribosomale Proteine werden in den Kern importiert, im Nukleolus mit rRNA zu prä-60S und prä-40S zusammengebaut und getrennt ins Zytoplasma exportiert",
+          "text": "Im Nukleolus entstehen prä-60S und prä-40S, die getrennt exportiert werden",
           "correct": true
         },
         {
-          "text": "Beide Untereinheiten werden im Kern zum fertigen 80S-Ribosom zusammengesetzt und dann exportiert"
+          "text": "Im Nukleolus entsteht das fertige 80S-Ribosom, das als Ganzes exportiert wird"
         },
         {
-          "text": "Die Untereinheiten werden am rauen ER aus ribosomalen Proteinen und rRNA gebaut"
+          "text": "Am rauen ER werden die Untereinheiten aus Proteinen und rRNA gebaut"
         },
         {
-          "text": "Die 50S- und 30S-Untereinheit werden im Zellkern gebildet und ins Zytoplasma exportiert",
+          "text": "Im Nukleolus entstehen 50S und 30S, die getrennt exportiert werden",
           "explain": "50S und 30S sind die Untereinheiten der prokaryotischen 70S-Ribosomen."
         },
         {
-          "text": "Ribosomen teilen sich wie Mitochondrien selbstständig im Zytoplasma"
+          "text": "Im Zytoplasma teilen sich Ribosomen selbstständig wie Mitochondrien"
         }
       ],
-      "explanation": "Ribosomale Proteine werden im Zytoplasma synthetisiert und in den Kern importiert. Im **Nukleolus** entstehen mit der rRNA die Vorstufen **prä-60S** und **prä-40S**. Sie werden getrennt exportiert und erst bei der Translation an der mRNA zum **80S-Ribosom** zusammengesetzt.",
+      "explanation": "Ribosomale Proteine werden im Zytoplasma synthetisiert und in den Kern importiert. Im **Nukleolus** entstehen mit der rRNA die Vorstufen **prä-60S** und **prä-40S**. Sie werden getrennt exportiert und erst bei der Translation an der mRNA zum **80S-Ribosom** zusammengesetzt. Genauer: Ribosomale Proteine werden in den Kern importiert, im Nukleolus mit rRNA zu prä-60S und prä-40S zusammengebaut und getrennt ins Zytoplasma exportiert.",
       "source": "Altfragen 2023, 2024, 2025"
     },
     {
@@ -236,7 +236,7 @@
       "question": "In welchem Organell findet die **Core-Glykosylierung** (N-Glykosylierung) von Proteinen statt?",
       "options": [
         {
-          "text": "Im rauen endoplasmatischen Retikulum",
+          "text": "Im rauen ER",
           "correct": true
         },
         {
@@ -253,7 +253,7 @@
           "text": "In den Peroxisomen"
         }
       ],
-      "explanation": "Im **rauen ER** wird ein vorgefertigtes Oligosaccharid co-translational auf Asparagin übertragen (Core-Glykosylierung). Im **Golgi-Apparat** folgt die periphere (terminale) Glykosylierung und O-Glykosylierung.",
+      "explanation": "Im **rauen ER** wird ein vorgefertigtes Oligosaccharid co-translational auf Asparagin übertragen (Core-Glykosylierung). Im **Golgi-Apparat** folgt die periphere (terminale) Glykosylierung und O-Glykosylierung. Genauer: Im rauen endoplasmatischen Retikulum.",
       "source": "Altfragen 2019/20, 2022/23"
     },
     {
@@ -337,23 +337,23 @@
       "question": "Welche Aussage zum **endoplasmatischen Retikulum** trifft zu?",
       "options": [
         {
-          "text": "Das raue ER dient der Proteinsynthese, das glatte ER der Lipidsynthese, Entgiftung und Calciumspeicherung",
+          "text": "Das glatte ER dient der Lipidsynthese und Entgiftung",
           "correct": true
         },
         {
-          "text": "Das glatte ER trägt Ribosomen und ist der Hauptort der Proteinsynthese"
+          "text": "Das glatte ER ist der Hauptort der Proteinsynthese"
         },
         {
-          "text": "Ribosomen werden am ER durch RNA-Polymerase III hergestellt"
+          "text": "Das raue ER stellt mit RNA-Polymerase III Ribosomen her"
         },
         {
-          "text": "Das raue ER ist der Hauptort des Abbaus von Fettsäuren"
+          "text": "Das raue ER ist der Hauptort des Fettsäureabbaus"
         },
         {
-          "text": "Das ER ist vom Golgi-Apparat durch eine Doppelmembran getrennt und hat keine Verbindung zur Kernhülle"
+          "text": "Das raue ER hat keine Verbindung zur Kernhülle"
         }
       ],
-      "explanation": "**Raues ER:** Ribosomen auf der Oberfläche, Synthese von Membran- und Sekretproteinen. **Glattes ER:** Lipid- und Steroidsynthese, Entgiftung (Cytochrom P450), Ca^2+^-Speicher. Das ER-Lumen geht in den perinukleären Spalt der Kernhülle über.",
+      "explanation": "**Raues ER:** Ribosomen auf der Oberfläche, Synthese von Membran- und Sekretproteinen. **Glattes ER:** Lipid- und Steroidsynthese, Entgiftung (Cytochrom P450), Ca^2+^-Speicher. Das ER-Lumen geht in den perinukleären Spalt der Kernhülle über. Genauer: Das raue ER dient der Proteinsynthese, das glatte ER der Lipidsynthese, Entgiftung und Calciumspeicherung.",
       "source": "Altfragen 2022/23, 2025"
     },
     {
@@ -413,23 +413,23 @@
       "question": "Warum arbeiten die Enzyme der Lysosomen nur im **sauren pH**?",
       "options": [
         {
-          "text": "Schutz vor Selbstverdau: Gelangen die Enzyme ins neutrale Zytosol, sind sie kaum aktiv",
+          "text": "Weil austretende Enzyme im Zytosol so kaum aktiv sind",
           "correct": true
         },
         {
-          "text": "Weil Protonen als Cofaktor für die Peptidbindung gebraucht werden"
+          "text": "Weil Protonen als Cofaktor für die Peptidbindung nötig sind"
         },
         {
-          "text": "Weil der saure pH die Lysosomenmembran für Enzyme durchlässig macht"
+          "text": "Weil der saure pH die Lysosomenmembran durchlässig macht"
         },
         {
-          "text": "Weil die Enzyme im Golgi-Apparat sonst nicht sortiert werden könnten"
+          "text": "Weil die Enzyme im Golgi-Apparat sonst nicht sortiert würden"
         },
         {
-          "text": "Weil bei neutralem pH die Enzyme an Mannose-6-Phosphat-Rezeptoren gebunden bleiben"
+          "text": "Weil sie bei neutralem pH an M6P-Rezeptoren gebunden bleiben"
         }
       ],
-      "explanation": "Die sauren Hydrolasen haben ihr Optimum bei pH ~5, den die V-ATPase im Lysosom aufrechterhält. Tritt Inhalt ins Zytosol (pH ~7,2) aus, sind die Enzyme weitgehend inaktiv, die Zelle verdaut sich nicht selbst.",
+      "explanation": "Die sauren Hydrolasen haben ihr Optimum bei pH ~5, den die V-ATPase im Lysosom aufrechterhält. Tritt Inhalt ins Zytosol (pH ~7,2) aus, sind die Enzyme weitgehend inaktiv, die Zelle verdaut sich nicht selbst. Genauer: Schutz vor Selbstverdau: Gelangen die Enzyme ins neutrale Zytosol, sind sie kaum aktiv.",
       "source": "Altfragen 2019/20"
     },
     {
@@ -492,7 +492,7 @@
           "correct": true
         },
         {
-          "text": "Sie sind vollständig autonom, alle ihre Proteine sind in der mtDNA codiert"
+          "text": "Sie sind vollständig autonom"
         },
         {
           "text": "Sie sind von einer einfachen Membran umgeben"
@@ -513,18 +513,18 @@
       "question": "Welche Aufgabe hat das **sarkoplasmatische Retikulum**?",
       "options": [
         {
-          "text": "Speicherung und Freisetzung von Ca^2+^ für die Muskelkontraktion",
+          "text": "Speicherung und Freisetzung von Ca^2+^",
           "correct": true
         },
         {
-          "text": "Synthese der Myosinfilamente"
+          "text": "Synthese der dicken Myosinfilamente"
         },
         {
-          "text": "Weiterleitung des Aktionspotenzials in die Tiefe der Faser",
+          "text": "Weiterleitung des Aktionspotenzials in die Tiefe",
           "explain": "Das machen die T-Tubuli (Einstülpungen des Sarkolemms)."
         },
         {
-          "text": "Speicherung von Glykogen"
+          "text": "Speicherung und Abbau von Glykogen"
         },
         {
           "text": "Verankerung der Aktinfilamente an der Z-Scheibe"
@@ -539,7 +539,7 @@
       "question": "Welches Protein ist beim **Hutchinson-Gilford-Progerie-Syndrom** verändert, und was sieht man in der Zelle?",
       "options": [
         {
-          "text": "Lamin A (nukleäres Lamin), deformierter Zellkern",
+          "text": "Lamin A, deformierter Zellkern",
           "correct": true
         },
         {
@@ -565,17 +565,17 @@
       "question": "Welche Gruppe des Zytoskeletts ist bei der **Epidermolysis bullosa simplex** („Schmetterlingskinder“) betroffen?",
       "options": [
         {
-          "text": "Intermediärfilamente (Keratine)",
+          "text": "Intermediärfilamente",
           "correct": true
         },
         {
-          "text": "Mikrofilamente (Aktin)"
+          "text": "Mikrofilamente"
         },
         {
           "text": "Mikrotubuli"
         },
         {
-          "text": "Nukleäres Lamin",
+          "text": "Nukleäre Lamine",
           "explain": "Lamine sind zwar auch Intermediärfilamente, betroffen ist aber die Kernlamina, nicht die Haut (Progerie)."
         },
         {
@@ -601,7 +601,7 @@
           "text": "Mikrotubuli"
         },
         {
-          "text": "Motorproteine"
+          "text": "Mikrotubuli-assoziierte Proteine"
         },
         {
           "text": "Makrofilamente"
@@ -616,7 +616,7 @@
       "question": "Welches Intermediärfilament ist typisch für **Epithelgewebe**?",
       "options": [
         {
-          "text": "Keratin (Zytokeratin)",
+          "text": "Keratin",
           "correct": true
         },
         {
@@ -641,25 +641,25 @@
       "question": "Wie sind **Intermediärfilamente** aufgebaut?",
       "options": [
         {
-          "text": "Zwei Monomere bilden ein Coiled-Coil-Dimer, zwei antiparallele Dimere ein unpolares Tetramer, daraus entsteht ohne Nukleotid-Hydrolyse ein etwa 10 nm dickes, apolares Filament",
+          "text": "Antiparallele Dimere bilden unpolare Tetramere, das Filament ist apolar und etwa 10 nm dick",
           "correct": true
         },
         {
-          "text": "Globuläre Monomere polymerisieren unter ATP-Hydrolyse zu einem polaren, etwa 7 nm dicken Filament",
+          "text": "Globuläre Monomere bilden unter ATP-Hydrolyse ein polares, etwa 7 nm dickes Filament",
           "explain": "Das beschreibt Aktinfilamente."
         },
         {
-          "text": "Dimere lagern sich parallel zu polaren Tetrameren zusammen, das Filament hat ein Plus- und ein Minus-Ende"
+          "text": "Parallele Dimere bilden polare Tetramere, das Filament hat ein Plus- und ein Minus-Ende"
         },
         {
-          "text": "13 Protofilamente bilden unter GTP-Hydrolyse ein 25 nm dickes, polares Röhrchen",
+          "text": "13 Protofilamente bilden unter GTP-Hydrolyse ein polares, etwa 25 nm dickes Röhrchen",
           "explain": "Das beschreibt Mikrotubuli."
         },
         {
-          "text": "Die Monomere sind über kovalente Disulfidbrücken zu einem 10 nm dicken, polaren Filament verknüpft"
+          "text": "Monomere bilden über Disulfidbrücken ein polares, etwa 10 nm dickes Filament"
         }
       ],
-      "explanation": "Wegen der **antiparallelen** Anlagerung der Dimere sind Tetramer und Filament **unpolar**, deshalb gibt es keine Motorproteine für Intermediärfilamente. Der Zusammenhalt ist nicht kovalent. Durchmesser ~10 nm, zwischen Aktin (7 nm) und Mikrotubuli (25 nm).",
+      "explanation": "Wegen der **antiparallelen** Anlagerung der Dimere sind Tetramer und Filament **unpolar**, deshalb gibt es keine Motorproteine für Intermediärfilamente. Der Zusammenhalt ist nicht kovalent. Durchmesser ~10 nm, zwischen Aktin (7 nm) und Mikrotubuli (25 nm). Genauer: Zwei Monomere bilden ein Coiled-Coil-Dimer, zwei antiparallele Dimere ein unpolares Tetramer, daraus entsteht ohne Nukleotid-Hydrolyse ein etwa 10 nm dickes, apolares Filament.",
       "source": "Altfragen 2025"
     },
     {
@@ -668,20 +668,20 @@
       "question": "Woraus bestehen **Mikrotubuli**?",
       "options": [
         {
-          "text": "Aus 13 Protofilamenten aus α- und β-Tubulin-Dimeren",
+          "text": "Aus α- und β-Tubulin-Dimeren",
           "correct": true
         },
         {
-          "text": "Aus Tubulin und Kinesin"
+          "text": "Aus Tubulin- und Kinesin-Dimeren"
         },
         {
-          "text": "Aus Aktin und Tubulin"
+          "text": "Aus Aktin- und Tubulin-Dimeren"
         },
         {
-          "text": "Aus Dynein"
+          "text": "Aus Dynein- und Dynaktin-Ketten"
         },
         {
-          "text": "Aus 13 Protofilamenten aus Aktin"
+          "text": "Aus Protofilamenten aus Aktin"
         }
       ],
       "explanation": "Mikrotubuli sind Hohlzylinder (25 nm) aus **13 Protofilamenten**, die aus α/β-Tubulin-Heterodimeren bestehen. Kinesin und Dynein sind Motorproteine, die an Mikrotubuli entlanglaufen, aber keine Bausteine.",
@@ -719,11 +719,11 @@
       "question": "Wie sind **Kinozilien und Geißeln** eukaryotischer Zellen im Inneren aufgebaut?",
       "options": [
         {
-          "text": "9 × 2 + 2 Mikrotubuli (Axonem)",
+          "text": "9 × 2 + 2 Mikrotubuli mit Dyneinarmen",
           "correct": true
         },
         {
-          "text": "9 × 3 + 0 Mikrotubuli",
+          "text": "9 × 3 + 0 Mikrotubuli ohne Dyneinarme",
           "explain": "So sind Zentriolen und Basalkörper aufgebaut."
         },
         {
@@ -772,14 +772,14 @@
       "question": "Welche Aussage zum **axonalen Transport** trifft zu?",
       "options": [
         {
-          "text": "Der retrograde Transport läuft mit Dynein vom Plus- zum Minus-Ende der Mikrotubuli",
+          "text": "Der retrograde Transport läuft mit Dynein zum Minus-Ende",
           "correct": true
         },
         {
           "text": "Der retrograde Transport läuft vom Soma zur Axonendigung"
         },
         {
-          "text": "Der retrograde Transport erfolgt mit Kinesin"
+          "text": "Der retrograde Transport läuft mit Kinesin zum Plus-Ende"
         },
         {
           "text": "Der schnelle Transport läuft entlang der Neurofilamente"
@@ -830,7 +830,7 @@
           "text": "Colchicin"
         },
         {
-          "text": "Taxol (Paclitaxel)"
+          "text": "Taxol"
         },
         {
           "text": "Vinblastin"
@@ -873,7 +873,7 @@
       "question": "Welche Aussage zu **Stereozilien** trifft zu?",
       "options": [
         {
-          "text": "Es sind lange, aktinhaltige Mikrovilli an der apikalen Oberfläche, z. B. im Nebenhoden zur Resorption",
+          "text": "Es sind lange, unbewegliche Mikrovilli mit Aktinfilamenten",
           "correct": true
         },
         {
@@ -883,14 +883,14 @@
           "text": "Sie liegen basal und apikal und enthalten Mikrotubuli"
         },
         {
-          "text": "Sie kommen nur im respiratorischen Epithel vor"
+          "text": "Sie kommen ausschließlich im respiratorischen Epithel vor"
         },
         {
-          "text": "Sie sind basolaterale Einfaltungen mit vielen Mitochondrien",
+          "text": "Es sind basolaterale Einfaltungen mit vielen Mitochondrien",
           "explain": "Das beschreibt das basale Labyrinth."
         }
       ],
-      "explanation": "Stereozilien sind trotz des Namens keine Zilien, sondern lange, unbewegliche Mikrovilli mit Aktingerüst (Nebenhoden, Ductus deferens, Haarzellen des Innenohrs).",
+      "explanation": "Stereozilien sind trotz des Namens keine Zilien, sondern lange, unbewegliche Mikrovilli mit Aktingerüst (Nebenhoden, Ductus deferens, Haarzellen des Innenohrs). Genauer: Es sind lange, aktinhaltige Mikrovilli an der apikalen Oberfläche, z. B. im Nebenhoden zur Resorption.",
       "source": "Altfragen Haupttermin 2018/19"
     },
     {
@@ -899,23 +899,23 @@
       "question": "Wozu dienen **basolaterale Einfaltungen** der Zellmembran (basales Labyrinth)?",
       "options": [
         {
-          "text": "Sie vergrößern die Oberfläche für Ionenpumpen, dazwischen liegen viele Mitochondrien für deren Energiebedarf",
+          "text": "Sie vergrößern die Oberfläche für Ionenpumpen",
           "correct": true
         },
         {
           "text": "Sie dienen der Phagozytose von Bakterien"
         },
         {
-          "text": "Sie verankern die Zelle über Hemidesmosomen an der Basalmembran"
+          "text": "Sie verankern die Zelle über Hemidesmosomen"
         },
         {
-          "text": "Sie bilden die Schlussleisten zwischen benachbarten Zellen"
+          "text": "Sie bilden die Schlussleisten zwischen den Zellen"
         },
         {
-          "text": "Sie sind Speicherorte für Glykogen"
+          "text": "Sie dienen als Speicherorte für Glykogen"
         }
       ],
-      "explanation": "Das basale Labyrinth findet man in Zellen mit starkem Ionentransport (Nierentubuli, Streifenstücke der Speicheldrüsen). Die längs ausgerichteten Mitochondrien liefern ATP für die Na^+^/K^+^-ATPase.",
+      "explanation": "Das basale Labyrinth findet man in Zellen mit starkem Ionentransport (Nierentubuli, Streifenstücke der Speicheldrüsen). Die längs ausgerichteten Mitochondrien liefern ATP für die Na^+^/K^+^-ATPase. Genauer: Sie vergrößern die Oberfläche für Ionenpumpen, dazwischen liegen viele Mitochondrien für deren Energiebedarf.",
       "source": "Altfragen Haupttermin 2018/19"
     }
   ]

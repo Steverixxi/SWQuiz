@@ -333,19 +333,19 @@
       "question": "Diese Fibrillen zeigen im Elektronenmikroskop eine periodische Querstreifung. Wodurch entsteht sie?",
       "options": [
         {
-          "text": "Das Kontrastmittel bindet an geladene Aminosäuren der gestaffelt gelagerten Tropokollagen-Moleküle",
+          "text": "Kontrastmittel bindet an gestaffelt gelagerte Tropokollagen-Moleküle",
           "correct": true
         },
         {
-          "text": "Durch regelmäßig eingelagerte Proteoglykane",
+          "text": "Kontrastmittel bindet an regelmäßig eingelagerte Proteoglykane",
           "explain": "Proteoglykane liegen zwischen den Fibrillen, nicht als Streifen in ihnen."
         },
         {
-          "text": "Durch Überlappung von Aktin- und Myosinfilamenten",
+          "text": "Aktin- und Myosinfilamente überlappen in regelmäßigen Abständen",
           "explain": "Das erklärt die Querstreifung der Muskulatur, nicht die der Kollagenfibrille."
         },
         {
-          "text": "Durch Mikrotubuli-Dubletten",
+          "text": "Mikrotubuli-Dubletten liegen in regelmäßigen Abständen quer",
           "explain": "Mikrotubuli gibt es in Zilien, nicht in Kollagenfibrillen."
         }
       ],
@@ -480,7 +480,7 @@
       "question": "Welche Färbung stellt die dunklen, feinen Fasern in diesem Präparat selektiv dar?",
       "options": [
         {
-          "text": "Resorcinfuchsin (Elastika-Färbung)",
+          "text": "Resorcinfuchsin",
           "correct": true
         },
         {
@@ -492,7 +492,7 @@
           "explain": "Azan färbt Kollagen leuchtend blau."
         },
         {
-          "text": "Methylenblau am Semidünnschnitt",
+          "text": "Methylenblau",
           "explain": "Das ergäbe ein einfarbig blaues Bild."
         },
         {
@@ -975,7 +975,7 @@
       "question": "Wo kommt elastischer Knorpel vor?",
       "options": [
         {
-          "text": "Ohrmuschel (Auricula)",
+          "text": "Ohrmuschel",
           "correct": true
         },
         {
@@ -987,7 +987,7 @@
           "correct": true
         },
         {
-          "text": "Lokal im Larynx (u. a. Proc. vocalis im Stellknorpel)",
+          "text": "Teile des Stellknorpels im Larynx",
           "correct": true
         },
         {
@@ -999,7 +999,7 @@
           "explain": "Faserknorpel."
         },
         {
-          "text": "Gelenkflächen",
+          "text": "Gelenkflächen der Röhrenknochen",
           "explain": "In der Regel hyaliner Knorpel."
         }
       ],
@@ -1020,7 +1020,7 @@
           "correct": true
         },
         {
-          "text": "Ansatz der Rippen und am Sternum",
+          "text": "Ansatz der Rippen",
           "correct": true
         },
         {
@@ -1032,7 +1032,7 @@
           "explain": "Elastischer Knorpel."
         },
         {
-          "text": "Menisci",
+          "text": "Menisci des Kniegelenks",
           "explain": "Faserknorpel."
         },
         {
@@ -1049,7 +1049,7 @@
       "question": "Wo kommt Faserknorpel vor?",
       "options": [
         {
-          "text": "Innere Anteile des Anulus fibrosus der Zwischenwirbelscheiben",
+          "text": "Innerer Anulus fibrosus",
           "correct": true
         },
         {
@@ -1057,15 +1057,15 @@
           "correct": true
         },
         {
-          "text": "Menisci und Disci von Gelenken",
+          "text": "Menisci und Disci",
           "correct": true
         },
         {
-          "text": "Gelenkknorpel des Kiefergelenks",
+          "text": "Knorpel des Kiefergelenks",
           "correct": true
         },
         {
-          "text": "Bereich der Sehnenansätze am Knochen",
+          "text": "Sehnenansätze am Knochen",
           "correct": true
         },
         {
@@ -1073,7 +1073,7 @@
           "explain": "Elastischer Knorpel."
         },
         {
-          "text": "Trachealspangen",
+          "text": "Trachealspangen der Atemwege",
           "explain": "Hyaliner Knorpel (Atemwege)."
         }
       ],
@@ -1219,7 +1219,7 @@
       "question": "Welche Aussagen zur Reservezone der Epiphysenfuge treffen zu?",
       "options": [
         {
-          "text": "Sie liegt zwischen Epiphyse und Epiphysenfuge",
+          "text": "Sie liegt nahe der Epiphyse",
           "correct": true
         },
         {
@@ -1227,15 +1227,15 @@
           "correct": true
         },
         {
-          "text": "Die Chondrozyten liegen hauptsächlich einzeln",
+          "text": "Ihre Chondrozyten liegen hauptsächlich einzeln",
           "correct": true
         },
         {
-          "text": "Die Zellen sind blasig aufgetrieben",
+          "text": "Ihre Zellen sind blasig aufgetrieben",
           "explain": "Das gilt für die Hypertrophiezone."
         },
         {
-          "text": "Die Zellen stehen in Säulen",
+          "text": "Ihre Zellen stehen in langen Säulen",
           "explain": "Das gilt für die Proliferationszone."
         }
       ],
@@ -1252,27 +1252,27 @@
           "correct": true
         },
         {
-          "text": "Die Zellen werden durch Wachstumsfaktoren stimuliert",
+          "text": "Ihre Zellen werden durch Wachstumsfaktoren stimuliert",
           "correct": true
         },
         {
-          "text": "Die Zellteilung erfolgt hauptsächlich in der Längsachse",
+          "text": "Ihre Zellen teilen sich hauptsächlich in der Längsachse",
           "correct": true
         },
         {
-          "text": "Die Zellen sind säulenförmig angeordnet und abgeflacht",
+          "text": "Ihre Zellen sind säulenförmig angeordnet",
           "correct": true
         },
         {
-          "text": "Die Epiphysen werden von den Diaphysen entfernt",
+          "text": "Sie schiebt Epiphyse und Diaphyse auseinander",
           "correct": true
         },
         {
-          "text": "Die Chondrozyten gehen durch Apoptose zugrunde",
+          "text": "Ihre Chondrozyten gehen durch Apoptose zugrunde",
           "explain": "Das geschieht in der Resorptionszone."
         },
         {
-          "text": "Kapillaren sprossen ein",
+          "text": "In sie sprossen Kapillaren mit Osteoblasten ein",
           "explain": "Das geschieht in der Ossifikationszone."
         }
       ],
@@ -1285,17 +1285,17 @@
       "question": "Was ist die Maturationszone („Reifungszone“) der Epiphysenfuge?",
       "options": [
         {
-          "text": "Die Übergangszone zwischen Proliferations- und Hypertrophiezone",
+          "text": "Der Übergang zwischen Proliferations- und Hypertrophiezone",
           "correct": true
         },
         {
-          "text": "Die Zone zwischen Reserve- und Proliferationszone"
+          "text": "Der Übergang zwischen Reserve- und Proliferationszone"
         },
         {
-          "text": "Ein anderer Name für die Ossifikationszone"
+          "text": "Der Übergang zwischen Resorptions- und Ossifikationszone"
         },
         {
-          "text": "Die Zone, in der Osteoklasten die Markhöhle erweitern",
+          "text": "Der Bereich, in dem Osteoklasten die Markhöhle erweitern",
           "explain": "Das geschieht in der Ossifikationszone."
         }
       ],
@@ -1308,22 +1308,22 @@
       "question": "Wie nennt man die Hypertrophiezone der Epiphysenfuge auch, und warum?",
       "options": [
         {
-          "text": "Blasenknorpel: Die Knorpelzellen nehmen an Dicke zu und erscheinen blasig aufgetrieben",
+          "text": "Blasenknorpel: Die Zellen sind blasig aufgetrieben",
           "correct": true
         },
         {
-          "text": "Säulenknorpel: Die Zellen stehen in Säulen",
+          "text": "Säulenknorpel: Die Zellen stehen in langen Säulen",
           "explain": "Säulenknorpel ist die Proliferationszone."
         },
         {
-          "text": "Geflechtknochen: Hier entsteht der erste Knochen",
+          "text": "Geflechtknochen: Die Zellen bilden ersten Knochen",
           "explain": "Geflechtknochen entsteht in der Ossifikationszone."
         },
         {
-          "text": "Reserveknorpel: Die Zellen ruhen"
+          "text": "Reserveknorpel: Die Zellen ruhen und liegen einzeln"
         }
       ],
-      "explanation": "Hypertrophiezone = „**Blasenknorpel**“: Dickenzunahme der Knorpelzellen, sie erscheinen blasig aufgetrieben und sind besonders stoffwechselaktiv.",
+      "explanation": "Hypertrophiezone = „**Blasenknorpel**“: Dickenzunahme der Knorpelzellen, sie erscheinen blasig aufgetrieben und sind besonders stoffwechselaktiv. Genauer: Blasenknorpel: Die Knorpelzellen nehmen an Dicke zu und erscheinen blasig aufgetrieben.",
       "source": "Übungen zu VL + KS 2 Binde- und Stützgewebe (mit Lösungen), Chondrale Osteogenese"
     },
     {
@@ -1336,7 +1336,7 @@
           "correct": true
         },
         {
-          "text": "Die verkalkten Wände umgeben die Zellsäulen rohrförmig",
+          "text": "Verkalkte Wände umgeben die Zellsäulen",
           "correct": true
         },
         {
@@ -1348,7 +1348,7 @@
           "explain": "Das ist die Proliferationszone."
         },
         {
-          "text": "Es bilden sich Osteone",
+          "text": "Es bilden sich Osteone mit Lamellen",
           "explain": "Das geschieht in der Ossifikationszone."
         }
       ],
@@ -1369,7 +1369,7 @@
           "correct": true
         },
         {
-          "text": "Es bilden sich Osteone und damit Lamellenknochen",
+          "text": "Es bilden sich Osteone",
           "correct": true
         },
         {
@@ -1377,8 +1377,11 @@
           "correct": true
         },
         {
-          "text": "Chondrozyten hypertrophieren",
+          "text": "Chondrozyten schwellen blasig an",
           "explain": "Das geschieht in der Hypertrophiezone."
+        },
+        {
+          "text": "Chondroblasten teilen sich in Säulen"
         }
       ],
       "explanation": "Ossifikationszone: Osteoblasten bilden zunächst Geflechtknochen, Kapillaren sprossen ein, es bilden sich Osteone und damit Lamellenknochen, Osteoklasten erweitern die Markhöhle.",
@@ -1431,7 +1434,7 @@
       "question": "Wie heißen die feinen, dunklen Linien, die in diesem Präparat von der Zellhöhle ausstrahlen?",
       "options": [
         {
-          "text": "Canaliculi (Knochenkanälchen)",
+          "text": "Canaliculi",
           "correct": true
         },
         {
@@ -1460,7 +1463,7 @@
       "question": "Wie stehen die Osteozyten untereinander in Verbindung?",
       "options": [
         {
-          "text": "Über Nexus (Gap Junctions)",
+          "text": "Über Nexus",
           "correct": true
         },
         {
@@ -1473,7 +1476,7 @@
           "text": "Über Synapsen"
         },
         {
-          "text": "Gar nicht, sie sind in der Matrix isoliert",
+          "text": "Gar nicht",
           "explain": "Ihre Fortsätze berühren sich in den Canaliculi."
         }
       ],
@@ -1486,19 +1489,19 @@
       "question": "Was sind Volkmann-Kanäle?",
       "options": [
         {
-          "text": "Querverbindungen zwischen den längs verlaufenden Gefäßen der Havers-Kanäle",
+          "text": "Querverbindungen zwischen den Havers-Kanälen",
           "correct": true
         },
         {
-          "text": "Die Kanälchen mit den Fortsätzen der Osteozyten",
+          "text": "Kanälchen mit den Fortsätzen der Osteozyten",
           "explain": "Das sind die Canaliculi."
         },
         {
-          "text": "Die Höhlen, in denen die Osteozyten liegen",
+          "text": "Höhlen, in denen die Osteozyten liegen",
           "explain": "Das sind die Lakunen."
         },
         {
-          "text": "Die zentralen Kanäle der Osteone",
+          "text": "Zentrale Längskanäle der Osteone",
           "explain": "Das sind die Havers-Kanäle."
         }
       ],

@@ -32,7 +32,7 @@
       "question": "Welche Bindegewebshülle umgibt in diesem Gewebe jedes **einzelne Axon**?",
       "image": "images/ds-nerv-laengs-fasern.jpg",
       "options": [
-        { "text": "Endoneurium (retikuläres Bindegewebe)", "correct": true },
+        { "text": "Endoneurium", "correct": true },
         { "text": "Perineurium", "explain": "Das Perineurium bündelt die Nervenfasern zu Faszikeln." },
         { "text": "Epineurium", "explain": "Das Epineurium ist die äußere Hülle und fasst mehrere Faszikel zusammen." },
         { "text": "Dura mater", "explain": "Das Epineurium setzt die Dura mater fort, umhüllt aber nicht einzelne Axone." }
@@ -42,12 +42,12 @@
     { "id": "ds2-nerv-perineuralscheide", "type": "single",
       "question": "Woraus besteht die **Perineuralscheide**, die den Endoneuralraum eines Faszikels umgibt?",
       "options": [
-        { "text": "Aus ca. 20 Lagen flacher Perineuralzellen im Wechsel mit Kollagenfasern, verbunden durch Tight Junctions", "correct": true },
-        { "text": "Aus Fettzellen und größeren Blutgefäßen", "explain": "Das beschreibt das Epineurium." },
-        { "text": "Aus retikulärem Bindegewebe um jedes Axon", "explain": "Das ist das Endoneurium." },
-        { "text": "Aus Myelinscheiden der Schwann-Zellen" }
+        { "text": "Aus ca. 20 Lagen flacher Perineuralzellen mit Kollagenfasern", "correct": true },
+        { "text": "Aus lockerem Gewebe mit Fettzellen und größeren Blutgefäßen", "explain": "Das beschreibt das Epineurium." },
+        { "text": "Aus retikulärem Bindegewebe, das jedes einzelne Axon umhüllt", "explain": "Das ist das Endoneurium." },
+        { "text": "Aus ca. 20 Lagen Myelin, gebildet von den Schwann-Zellen" }
       ],
-      "explanation": "Sie entspricht der Pars epitheloidea des Perineuriums und bleibt bis in die Faserenden erhalten. Jede Lage ist außen und innen von einer Basallamina bedeckt.",
+      "explanation": "Sie entspricht der Pars epitheloidea des Perineuriums und bleibt bis in die Faserenden erhalten. Jede Lage ist außen und innen von einer Basallamina bedeckt. Genauer: Aus ca. 20 Lagen flacher Perineuralzellen im Wechsel mit Kollagenfasern, verbunden durch Tight Junctions.",
       "source": "VL-Skript ZUG Teil 2, S. 133" },
 
     { "id": "ds2-spinalganglion-erkennen", "type": "single", "blind": true,
@@ -66,12 +66,12 @@
       "question": "Welcher Neurontyp hat hier seine Somata?",
       "image": "images/ds-spinalganglion-uebersicht.jpg",
       "options": [
-        { "text": "Pseudounipolare, primär sensorische Neurone ohne Synapsen im Ganglion", "correct": true },
-        { "text": "Multipolare Motoneurone", "explain": "Diese liegen in der grauen Substanz des Rückenmarks." },
-        { "text": "Multipolare vegetative Neurone mit synaptischer Verschaltung", "explain": "Das beschreibt vegetative Ganglien." },
-        { "text": "Purkinje-Zellen", "explain": "Purkinje-Zellen liegen im Kleinhirn." }
+        { "text": "Pseudounipolare, sensorische Neurone", "correct": true },
+        { "text": "Multipolare, somatische Motoneurone", "explain": "Diese liegen in der grauen Substanz des Rückenmarks." },
+        { "text": "Multipolare, vegetative Neurone", "explain": "Das beschreibt vegetative Ganglien." },
+        { "text": "Purkinje-Zellen mit Dendritenbaum", "explain": "Purkinje-Zellen liegen im Kleinhirn." }
       ],
-      "explanation": "**Präparat:** Spinalganglion (Etikett ohne Färbung, vermutlich Osmierung), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicht nebeneinander liegen **große, runde Zellkörper** unterschiedlicher Größe, jeder mit einem zentralen, runden Kern und deutlichem Nukleolus. Fortsätze sieht man an den Zellkörpern nicht (pseudounipolare Neurone). Zwischen den Zellen ziehen dunkle Bündel myelinisierter Nervenfasern. Runde Somata ohne sichtbare Fortsätze, dicht gedrängt: Spinalganglion.\n\n**Hintergrund:** Ein Zweig läuft nach peripher zu einer rezeptorischen Endigung, der andere nach zentral ins ZNS. Weil die Erregung zum Soma läuft, ist der periphere Zweig eigentlich ein Dendrit, wird aber wegen gemeinsamer Eigenschaften als (dendritisches) Axon bezeichnet.",
+      "explanation": "**Präparat:** Spinalganglion (Etikett ohne Färbung, vermutlich Osmierung), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Dicht nebeneinander liegen **große, runde Zellkörper** unterschiedlicher Größe, jeder mit einem zentralen, runden Kern und deutlichem Nukleolus. Fortsätze sieht man an den Zellkörpern nicht (pseudounipolare Neurone). Zwischen den Zellen ziehen dunkle Bündel myelinisierter Nervenfasern. Runde Somata ohne sichtbare Fortsätze, dicht gedrängt: Spinalganglion.\n\n**Hintergrund:** Ein Zweig läuft nach peripher zu einer rezeptorischen Endigung, der andere nach zentral ins ZNS. Weil die Erregung zum Soma läuft, ist der periphere Zweig eigentlich ein Dendrit, wird aber wegen gemeinsamer Eigenschaften als (dendritisches) Axon bezeichnet.\n\nGenauer: Pseudounipolare, primär sensorische Neurone ohne Synapsen im Ganglion.",
       "source": "Digitaler Schnitt Spinalganglion; VL-Skript ZUG Teil 2, S. 141" },
     { "id": "ds2-spinalganglion-neurone", "type": "image",
       "blind": true,
@@ -87,7 +87,7 @@
     { "id": "ds2-spinalganglion-satelliten", "type": "single",
       "question": "Welche Gliazellen umgeben die Somata der pseudounipolaren Neurone im Spinalganglion?",
       "options": [
-        { "text": "Satellitenzellen (Mantelzellen)", "correct": true },
+        { "text": "Satellitenzellen", "correct": true },
         { "text": "Astrozyten", "explain": "Astrozyten gehören zur zentralen Glia." },
         { "text": "Oligodendrozyten", "explain": "Sie myelinisieren im ZNS." },
         { "text": "Ependymzellen", "explain": "Sie kleiden die Liquorräume des ZNS aus." }
@@ -111,12 +111,12 @@
       "question": "Welches Bindegewebe ist hier zu sehen, und was kennzeichnet es?",
       "image": "images/ds-nabelschnur-gallertig.jpg",
       "options": [
-        { "text": "Gallertiges BGW: verzweigte Fibrozyten, hyaluronan- und wasserreiche Grundsubstanz, einzelne Kollagenfasern", "correct": true },
-        { "text": "Straffes geflechtartiges BGW mit dicht gepackten Kollagenfasern", "explain": "Hier liegen nur einzelne Kollagenfasern locker in viel Grundsubstanz." },
-        { "text": "Retikuläres BGW aus Retikulumzellen und Typ-III-Kollagen" },
-        { "text": "Univakuoläres Fettgewebe" }
+        { "text": "Gallertiges Bindegewebe mit viel wasserreicher Grundsubstanz", "correct": true },
+        { "text": "Straffes geflechtartiges Bindegewebe mit dicht gepackten Fasern", "explain": "Hier liegen nur einzelne Kollagenfasern locker in viel Grundsubstanz." },
+        { "text": "Retikuläres Bindegewebe mit einem Netz aus Typ-III-Kollagen" },
+        { "text": "Univakuoläres Fettgewebe mit großen, leer wirkenden Zellen" }
       ],
-      "explanation": "**Präparat:** Nabelschnur, Bindegewebe (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Wenige, **verzweigte Zellen** liegen weit auseinander in viel blass blauer Grundsubstanz mit feinen Fasern. Es gibt keine dicken Faserbündel und keine Fettzellen. Das ist gallertiges Bindegewebe, typisch für die Nabelschnur.\n\n**Hintergrund:** Die verzweigten Fibrozyten erinnern noch an Mesenchym. Weitere Vorkommen laut Skript: Zahnpulpa. Funktion: prall-elastisch, verhindert ein Abknicken.",
+      "explanation": "**Präparat:** Nabelschnur, Bindegewebe (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Wenige, **verzweigte Zellen** liegen weit auseinander in viel blass blauer Grundsubstanz mit feinen Fasern. Es gibt keine dicken Faserbündel und keine Fettzellen. Das ist gallertiges Bindegewebe, typisch für die Nabelschnur.\n\n**Hintergrund:** Die verzweigten Fibrozyten erinnern noch an Mesenchym. Weitere Vorkommen laut Skript: Zahnpulpa. Funktion: prall-elastisch, verhindert ein Abknicken.\n\nGenauer: Gallertiges BGW: verzweigte Fibrozyten, hyaluronan- und wasserreiche Grundsubstanz, einzelne Kollagenfasern.",
       "source": "Digitaler Schnitt Nabelschnur; VL-Skript ZUG Teil 1, S. 175" },
 
     { "id": "ds2-hyalin-perichondrium", "type": "image",
@@ -210,12 +210,12 @@
       "question": "Wozu dient der ausgedehnte, verzweigte Baum aus Fortsätzen der gezeigten Zelle laut Skript?",
       "image": "images/ds-kleinhirn-purkinje-detail.jpg",
       "options": [
-        { "text": "Oberflächenvergrößerung für mehr Synapsen (ca. 250.000 pro Neuron)", "correct": true },
-        { "text": "Schnelle Weiterleitung der Erregung vom Soma weg", "explain": "Das ist die Aufgabe des Axons." },
-        { "text": "Bildung von Myelin" },
-        { "text": "Speicherung von Glykogen" }
+        { "text": "Er bietet mehr Oberfläche für Synapsen", "correct": true },
+        { "text": "Er leitet Erregung schnell vom Soma weg", "explain": "Das ist die Aufgabe des Axons." },
+        { "text": "Er bildet Myelin für benachbarte Axone" },
+        { "text": "Er speichert Glykogen für das Soma" }
       ],
-      "explanation": "**Präparat:** Kleinhirnrinde, Purkinje-Zelle (Versilberung nach Golgi), starke Vergrößerung.\n\n**Woran du es erkennst:** Gelbbrauner Hintergrund mit dunkel imprägnierten Zellen (Versilberung). An der Grenze zweier Schichten liegen **große, rundliche Zellkörper in einer Reihe**. Von ihnen steigt ein reich verzweigter Dendritenbaum zur Oberfläche auf: Purkinje-Zellen der Kleinhirnrinde.\n\n**Hintergrund:** Dendriten nehmen Erregungen von anderen Zellen auf und leiten sie zum Soma.",
+      "explanation": "**Präparat:** Kleinhirnrinde, Purkinje-Zelle (Versilberung nach Golgi), starke Vergrößerung.\n\n**Woran du es erkennst:** Gelbbrauner Hintergrund mit dunkel imprägnierten Zellen (Versilberung). An der Grenze zweier Schichten liegen **große, rundliche Zellkörper in einer Reihe**. Von ihnen steigt ein reich verzweigter Dendritenbaum zur Oberfläche auf: Purkinje-Zellen der Kleinhirnrinde.\n\n**Hintergrund:** Dendriten nehmen Erregungen von anderen Zellen auf und leiten sie zum Soma.\n\nGenauer: Oberflächenvergrößerung für mehr Synapsen (ca. 250.000 pro Neuron).",
       "source": "Digitaler Schnitt Kleinhirn (Golgi); VL-Skript ZUG Teil 2, S. 112" },
 
     { "id": "ds2-rm-nissl-neuron", "type": "image",
@@ -259,12 +259,13 @@
       "question": "Welche Merkmale des **verhornten Plattenepithels** (Präparat Fingerbeere) nennt das Skript?",
       "options": [
         { "text": "5–6 bis zu 20 Zellschichten", "correct": true },
-        { "text": "Basal kubische bis prismatische, apikal abgeflachte Zellen", "correct": true },
-        { "text": "Zellen der obersten Schicht ohne Zellkern (Hornhaut)", "correct": true },
-        { "text": "Zellen der Intermediärzone durch besonders viele Desmosomen verbunden", "correct": true },
-        { "text": "Alle Zellen in allen Schichten haben erkennbare Kerne", "explain": "Das gilt für unverhorntes Plattenepithel." }
+        { "text": "Basal kubische bis prismatische Zellen", "correct": true },
+        { "text": "Oberste Schicht ohne Zellkerne", "correct": true },
+        { "text": "Intermediärzone mit besonders vielen Desmosomen", "correct": true },
+        { "text": "Erkennbare Zellkerne in allen Schichten", "explain": "Das gilt für unverhorntes Plattenepithel." },
+        { "text": "Kinozilien auf der obersten Schicht" }
       ],
-      "explanation": "Nur die Basalzellen erreichen die Basalmembran. Sie bilden die Proliferationszone, die Zellen wandern nach superfizial und reifen dabei aus.",
+      "explanation": "Nur die Basalzellen erreichen die Basalmembran. Sie bilden die Proliferationszone, die Zellen wandern nach superfizial und reifen dabei aus. Genauer: Basal kubische bis prismatische, apikal abgeflachte Zellen.",
       "source": "VL-Skript ZUG Teil 1, S. 97" }
   ]
 }

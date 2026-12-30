@@ -43,7 +43,7 @@
           "correct": true
         },
         {
-          "text": "20"
+          "text": "20 (4 × 5)"
         },
         {
           "text": "12 (4 × 3)"
@@ -60,17 +60,17 @@
       "question": "Zwischen welchen Gruppen zweier Aminosäuren entsteht die Peptidbindung?",
       "options": [
         {
-          "text": "Zwischen der Carboxylgruppe der einen und der Aminogruppe der anderen",
+          "text": "Zwischen Carboxylgruppe der einen und Aminogruppe der anderen",
           "correct": true
         },
         {
-          "text": "Zwischen den beiden Seitenketten"
+          "text": "Zwischen den Seitenketten (R-Gruppen) der beiden Aminosäuren"
         },
         {
-          "text": "Zwischen zwei Aminogruppen"
+          "text": "Zwischen Aminogruppe der einen und Aminogruppe der anderen"
         },
         {
-          "text": "Zwischen einer Phosphatgruppe und einer Hydroxylgruppe"
+          "text": "Zwischen Phosphatgruppe der einen und Hydroxylgruppe der anderen"
         }
       ],
       "explanation": "Die Peptidbindung ist eine kovalente Bindung."
@@ -153,11 +153,11 @@
           "correct": true
         },
         {
-          "text": "Ihre DNA ist an Histone gebunden und linear",
+          "text": "Ihre DNA ist linear und an Histone gebunden",
           "explain": "Das trifft auf Eukaryonten zu."
         },
         {
-          "text": "Sie haben 80S-Ribosomen",
+          "text": "Sie besitzen im Zytoplasma 80S-Ribosomen",
           "explain": "Bakterien haben 70S-Ribosomen."
         }
       ]
@@ -168,19 +168,20 @@
       "question": "Wo leben Archaebakterien typischerweise?",
       "options": [
         {
-          "text": "In Lebensräumen, die den Bedingungen der frühen Erde ähneln (Salzlaken, saure, sauerstofffreie Milieus, extreme Temperaturen)",
+          "text": "In extremen Milieus wie Salzlaken oder sauren, sauerstofffreien Quellen",
           "correct": true
         },
         {
-          "text": "Ausschließlich im menschlichen Darm"
+          "text": "Im menschlichen Darm als Teil der normalen, sauerstoffarmen Flora"
         },
         {
-          "text": "Nur in Süßwasser bei 20 °C"
+          "text": "In Süßwasser bei rund 20 °C und neutralem, sauerstoffreichem Milieu"
         },
         {
-          "text": "Nur intrazellulär in Eukaryontenzellen"
+          "text": "Intrazellulär in Eukaryontenzellen, vor allem in deren Lysosomen"
         }
-      ]
+      ],
+      "explanation": "Genauer: In Lebensräumen, die den Bedingungen der frühen Erde ähneln (Salzlaken, saure, sauerstofffreie Milieus, extreme Temperaturen)."
     },
     {
       "id": "ze-miller-urey",
@@ -188,20 +189,20 @@
       "question": "Was zeigte das „Ursuppen-Experiment“ von Miller und Urey (1953)?",
       "options": [
         {
-          "text": "Einfache organische Verbindungen wie Glycin, Alanin, Milchsäure und Harnstoff können präbiotisch entstehen",
+          "text": "Einfache organische Verbindungen können präbiotisch entstehen",
           "correct": true
         },
         {
-          "text": "Mitochondrien stammen von Bakterien ab"
+          "text": "Mitochondrien stammen von aufgenommenen Bakterien ab"
         },
         {
-          "text": "DNA ist die Erbsubstanz"
+          "text": "DNA und nicht Protein ist der Träger der Erbinformation"
         },
         {
-          "text": "Zellen entstehen nur aus Zellen"
+          "text": "Zellen können nur durch Teilung aus anderen Zellen entstehen"
         }
       ],
-      "explanation": "Stichwort Abiogenese: präbiotische Entstehung organischer Moleküle."
+      "explanation": "Stichwort Abiogenese: präbiotische Entstehung organischer Moleküle. Genauer: Einfache organische Verbindungen wie Glycin, Alanin, Milchsäure und Harnstoff können präbiotisch entstehen."
     },
     {
       "id": "ze-endosymbiont-pro",
@@ -236,17 +237,17 @@
       "question": "Welches Argument nennt das Skript gegen die Endosymbiontenhypothese?",
       "options": [
         {
-          "text": "Der größte Teil der organellspezifischen Proteine ist im Zellkern codiert",
+          "text": "Der größte Teil der Organellproteine ist im Zellkern codiert",
           "correct": true
         },
         {
-          "text": "Mitochondrien besitzen eine Doppelmembran"
+          "text": "Mitochondrien sind von einer doppelten Membran umgeben"
         },
         {
-          "text": "Mitochondrien vermehren sich durch Zweiteilung"
+          "text": "Mitochondrien vermehren sich unabhängig durch Zweiteilung"
         },
         {
-          "text": "Mitochondrien haben 70S-ähnliche Ribosomen"
+          "text": "Mitochondrien besitzen Ribosomen, die den bakteriellen ähneln"
         }
       ]
     },
@@ -286,17 +287,17 @@
       "question": "Welches Signal lenkt neu synthetisierte lysosomale Proteine in Richtung Lysosom?",
       "options": [
         {
-          "text": "Phosphorylierte Mannose-Reste (Mannose-6-Phosphat)",
+          "text": "Phosphorylierte Mannose-Reste (M6P)",
           "correct": true
         },
         {
-          "text": "Die KDEL-Sequenz"
+          "text": "Die C-terminale Sequenz KDEL (Lys-Asp-Glu-Leu)"
         },
         {
-          "text": "Eine Kernlokalisationssequenz"
+          "text": "Eine basische Kernlokalisationssequenz (NLS)"
         },
         {
-          "text": "Ein GPI-Anker"
+          "text": "Ein Glykolipid-Anker am C-Terminus (GPI)"
         }
       ],
       "explanation": "Mannose-6-Phosphat-Rezeptoren erkennen die M6P-Reste und lenken die Proteine ins lytische Kompartiment. KDEL hält Proteine im ER zurück."
@@ -307,11 +308,11 @@
       "question": "Welchen pH-Wert hat das Zytoplasma ungefähr?",
       "options": [
         {
-          "text": "ca. 7 (gepuffert)",
+          "text": "ca. 7",
           "correct": true
         },
         {
-          "text": "ca. 4,5–5"
+          "text": "ca. 5"
         },
         {
           "text": "ca. 2"
@@ -332,13 +333,13 @@
           "correct": true
         },
         {
-          "text": "Im Golgi-Apparat"
+          "text": "An Zisternen des Golgi-Apparats"
         },
         {
-          "text": "Im Nukleolus"
+          "text": "An Ribosomen im Nukleolus"
         },
         {
-          "text": "In den Lysosomen"
+          "text": "An der Membran der Lysosomen"
         }
       ],
       "explanation": "Ausnahme: einige Proteine der Mitochondrien (und Chloroplasten). Proteine ohne Sortierungssignal bleiben im Zytoplasma."
@@ -456,7 +457,7 @@
           "correct": true
         },
         {
-          "text": "GFAP (saures Gliafaserprotein)",
+          "text": "GFAP",
           "correct": true
         },
         {
@@ -467,7 +468,8 @@
           "text": "Aktin",
           "explain": "Aktin bildet die Mikrofilamente."
         }
-      ]
+      ],
+      "explanation": "Genauer: GFAP (saures Gliafaserprotein)."
     },
     {
       "id": "ze-flagellen-cilien",

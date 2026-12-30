@@ -22,7 +22,8 @@
         { "text": "Die meisten Neumutationen stammen von der Mutter.", "explain": "Die Mehrheit kommt vom Vater und steigt mit seinem Alter." }
       ], "source": "VL-Skript ZUG Teil 2, S. 80" },
     { "id": "mut-endogen-haeufig", "type": "single", "question": "Welcher endogene DNA-Schaden ist laut Skript pro Tag und Zelle am **häufigsten**?",
-      "options": [ { "text": "Apurinstellen durch hydrolytische Depurinierung (ca. 9000)", "correct": true }, { "text": "7-Methylguanin (ca. 4000)" }, { "text": "8-Oxoguanin (ca. 1000)" }, { "text": "Uracil durch Desaminierung von Cytosin (ca. 400)" } ], "source": "VL-Skript ZUG Teil 2, S. 81" },
+      "options": [ { "text": "Apurinstellen durch hydrolytische Depurinierung", "correct": true }, { "text": "7-Methylguanin durch nicht-enzymatische Methylierung" }, { "text": "8-Oxoguanin durch Oxidation der Base Guanin" }, { "text": "Uracil durch hydrolytische Desaminierung von Cytosin" } ],
+      "explanation": "Genauer: Apurinstellen durch hydrolytische Depurinierung (ca. 9000).", "source": "VL-Skript ZUG Teil 2, S. 81" },
     { "id": "mut-endogen-entstehung", "type": "matching", "question": "Ordne den endogenen Schaden seiner Entstehung zu.",
       "pairs": [
         { "left": "Apurinstelle", "right": "Hydrolytische Depurinierung" },
@@ -40,7 +41,7 @@
         { "left": "Genmutation", "right": "z. B. Punktmutation" }
       ], "source": "VL-Skript ZUG Teil 2, S. 81" },
     { "id": "mut-keimbahn", "type": "single", "question": "Welche Genmutationen kann ein Mensch an seine **Nachkommen** weitergeben?",
-      "options": [ { "text": "Keimbahnmutationen", "correct": true }, { "text": "Somatische Mutationen", "explain": "Sie betreffen nur Körperzellen des Individuums." }, { "text": "Beide gleichermaßen" }, { "text": "Keine von beiden" } ], "source": "VL-Skript ZUG Teil 2, S. 81" },
+      "options": [ { "text": "Keimbahnmutationen", "correct": true }, { "text": "Somatische Mutationen", "explain": "Sie betreffen nur Körperzellen des Individuums." }, { "text": "Mitochondriale Mutationen des Vaters" }, { "text": "Mutationen in Hautzellen" } ], "source": "VL-Skript ZUG Teil 2, S. 81" },
     { "id": "mut-reparatur", "type": "matching", "question": "Ordne den DNA-Schaden dem Reparaturmechanismus laut Skript zu.",
       "pairs": [
         { "left": "Mismatch (Fehlpaarung)", "right": "MMR" },
@@ -49,6 +50,6 @@
         { "left": "Doppelstrangbruch", "right": "DSB-Reparatur" }
       ], "source": "VL-Skript ZUG Teil 2, S. 81" },
     { "id": "mut-uv", "type": "single", "question": "Welcher Reparaturmechanismus behebt laut Skript **UV-Schäden**?",
-      "options": [ { "text": "NER (Nukleotid-Exzisionsreparatur)", "correct": true }, { "text": "MMR" }, { "text": "BER", "explain": "BER repariert laut Skript AP-Stellen und alkylierte Basen." }, { "text": "Keiner, UV-Schäden sind irreparabel" } ], "source": "VL-Skript ZUG Teil 2, S. 81" }
+      "options": [ { "text": "Nukleotid-Exzisionsreparatur", "correct": true }, { "text": "Mismatch-Reparatur" }, { "text": "Basen-Exzisionsreparatur", "explain": "BER repariert laut Skript AP-Stellen und alkylierte Basen." }, { "text": "Homologe Rekombination" } ], "source": "VL-Skript ZUG Teil 2, S. 81" }
   ]
 }

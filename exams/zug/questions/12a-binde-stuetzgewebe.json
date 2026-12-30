@@ -7,10 +7,10 @@
       "type": "single",
       "question": "Woraus leitet sich das Bindegewebe ab?",
       "options": [
-        { "text": "Aus dem Mesenchym, das überwiegend aus dem Mesoderm stammt", "correct": true },
-        { "text": "Ausschließlich aus dem Ektoderm" },
-        { "text": "Aus dem Entoderm" },
-        { "text": "Aus der Neuralleiste, ohne Ausnahme" }
+        { "text": "Aus dem Mesenchym, das überwiegend vom Mesoderm stammt", "correct": true },
+        { "text": "Aus dem Oberflächenepithel, das vom Ektoderm stammt" },
+        { "text": "Aus dem Epithel des Darmrohrs, das vom Entoderm stammt" },
+        { "text": "Aus dem Neuralrohr, das vollständig vom Ektoderm stammt" }
       ],
       "explanation": "Ausnahme: Das Kopfmesenchym ist ektodermalen Ursprungs."
     },
@@ -19,11 +19,12 @@
       "type": "single",
       "question": "Welche Aussage zum Bindegewebe im ZNS ist laut Skript richtig?",
       "options": [
-        { "text": "Bindegewebe kommt so gut wie nicht im ZNS vor; EZM-Moleküle sind vorhanden, faserige Bestandteile wie Kollagen fehlen", "correct": true },
-        { "text": "Das ZNS ist besonders reich an straffem kollagenem Bindegewebe" },
-        { "text": "Das ZNS besteht überwiegend aus retikulärem Bindegewebe" },
-        { "text": "Im ZNS fehlt jegliche Extrazellulärmatrix" }
-      ]
+        { "text": "Bindegewebe kommt dort kaum vor, faserige Bestandteile wie Kollagen fehlen", "correct": true },
+        { "text": "Straffes kollagenes Bindegewebe ist dort besonders reichlich vorhanden" },
+        { "text": "Retikuläres Bindegewebe bildet dort den Großteil des gesamten Gewebes" },
+        { "text": "Extrazelluläre Matrix fehlt dort vollständig, auch Glykosaminoglykane" }
+      ],
+      "explanation": "Genauer: Bindegewebe kommt so gut wie nicht im ZNS vor; EZM-Moleküle sind vorhanden, faserige Bestandteile wie Kollagen fehlen."
     },
     {
       "id": "bgw-fibroblast-fibrozyt",
@@ -43,11 +44,12 @@
       "question": "Welche Merkmale passen zu aktiven Fibroblasten?",
       "options": [
         { "text": "Viel raues ER", "correct": true },
-        { "text": "Über Integrine mit Matrixkomponenten verbunden", "correct": true },
-        { "text": "Beweglich (bis zu 1 µm/min) dank Zytoskelett mit Myosin II", "correct": true },
+        { "text": "Über Integrine mit der Matrix verbunden", "correct": true },
+        { "text": "Beweglich dank Zytoskelett mit Myosin II", "correct": true },
         { "text": "Bilden Melanin in Melanosomen" },
         { "text": "Besitzen hochaffine IgE-Rezeptoren" }
-      ]
+      ],
+      "explanation": "Genauer: Beweglich (bis zu 1 µm/min) dank Zytoskelett mit Myosin II."
     },
     {
       "id": "bgw-zellen-zuordnung",
@@ -99,12 +101,12 @@
       "type": "single",
       "question": "Welcher Bestandteil der Extrazellulärmatrix ist im Lichtmikroskop sichtbar?",
       "options": [
-        { "text": "Die Fasern (kollagene, retikuläre und elastische)", "correct": true },
+        { "text": "Die Fasern", "correct": true },
         { "text": "Die Glykosaminoglykane" },
         { "text": "Die Proteoglykane" },
-        { "text": "Die Adhäsionsproteine" }
+        { "text": "Die Integrine" }
       ],
-      "explanation": "Die Grundsubstanz (GAG, Proteoglykane, Glykoproteine, Flüssigkeit) ist lichtmikroskopisch amorph und kontrastlos."
+      "explanation": "Die Grundsubstanz (GAG, Proteoglykane, Glykoproteine, Flüssigkeit) ist lichtmikroskopisch amorph und kontrastlos. Genauer: Die Fasern (kollagene, retikuläre und elastische)."
     },
     {
       "id": "bgw-elastische-fasern",
@@ -123,11 +125,12 @@
       "type": "single",
       "question": "Was ist das Besondere an Hyaluronan unter den Glykosaminoglykanen?",
       "options": [
-        { "text": "Es ist als einziges GAG unsulfatiert und nicht an ein Core-Protein gebunden", "correct": true },
-        { "text": "Es ist das einzige GAG mit positiver Ladung" },
-        { "text": "Es kommt nur im Knorpel vor" },
-        { "text": "Es ist ein Kollagen" }
-      ]
+        { "text": "Es ist unsulfatiert und nicht an ein Core-Protein gebunden", "correct": true },
+        { "text": "Es ist positiv geladen und an ein Core-Protein gebunden" },
+        { "text": "Es ist stark sulfatiert und kommt nur im Knorpel vor" },
+        { "text": "Es ist ein Protein und bildet eine Tripelhelix wie Kollagen" }
+      ],
+      "explanation": "Genauer: Es ist als einziges GAG unsulfatiert und nicht an ein Core-Protein gebunden."
     },
     {
       "id": "bgw-proteoglykane",

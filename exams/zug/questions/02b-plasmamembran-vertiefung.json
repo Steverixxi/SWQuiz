@@ -13,23 +13,24 @@
       "options": [
         { "text": "Phosphatidylserin", "correct": true },
         { "text": "Phosphatidylethanolamin", "correct": true },
-        { "text": "Glykolipide", "explain": "Glykolipide liegen hauptsächlich außen (Glykokalyx)." },
+        { "text": "Zuckerhaltige Glykolipide", "explain": "Glykolipide liegen hauptsächlich außen (Glykokalyx)." },
         { "text": "Galactocerebrosid", "explain": "Glykolipid mit Zucker, außen." }
       ], "source": "VL-Skript ZUG Teil 1, S. 12" },
     { "id": "pmv-cholesterol", "type": "single", "question": "Welchen Einfluss hat **Cholesterol** laut Skript auf die Membran?",
       "options": [
-        { "text": "Die kurzen, starren Moleküle beeinflussen die Stabilität der Membran", "correct": true },
-        { "text": "Es ist das häufigste Membranlipid" , "explain": "Phospholipide sind die vorherrschende Gruppe." },
-        { "text": "Es macht die Membran für Ionen durchlässig" },
-        { "text": "Es bildet die Glykokalyx" }
+        { "text": "Es beeinflusst mit seinen starren Molekülen die Stabilität", "correct": true },
+        { "text": "Es stellt als häufigstes Membranlipid die Grundstruktur" , "explain": "Phospholipide sind die vorherrschende Gruppe." },
+        { "text": "Es macht die Membran als Kanal für Ionen durchlässig" },
+        { "text": "Es bildet mit seinen Zuckerketten außen die Glykokalyx" }
       ], "source": "VL-Skript ZUG Teil 1, S. 12" },
     { "id": "pmv-verankerung", "type": "multiple", "question": "Wie können Membranproteine laut Skript mit der Lipiddoppelschicht interagieren?",
       "options": [
-        { "text": "Als Transmembranproteine über α-Helix- oder β-Faltblattstrukturen", "correct": true },
+        { "text": "Als Transmembranproteine mit α-Helices oder β-Faltblatt", "correct": true },
         { "text": "Über amphipathische α-Helices", "correct": true },
-        { "text": "Über kovalente Verknüpfung mit einem Lipid (z. B. GPI)", "correct": true },
-        { "text": "Über nicht-kovalente Wechselwirkungen mit anderen Membranproteinen", "correct": true },
-        { "text": "Über Peptidbindungen mit Cholesterin" }
+        { "text": "Über kovalente Verknüpfung mit einem Lipid", "correct": true },
+        { "text": "Über nicht-kovalente Wechselwirkungen mit Membranproteinen", "correct": true },
+        { "text": "Über Peptidbindungen mit dem Cholesterin der Membran" },
+        { "text": "Über kovalente Verknüpfung mit den Fettsäuren von Clathrin" }
       ], "source": "VL-Skript ZUG Teil 1, S. 12" },
     { "id": "pmv-semifluid", "type": "multiple", "question": "Welche Funktionen der Plasmamembran nennt das Skript neben der Barrierefunktion?",
       "options": [
@@ -46,11 +47,12 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 14" },
     { "id": "pmv-druecke", "type": "single", "question": "Wie verhalten sich **hydrostatischer und onkotischer Druck** in der Kapillare normalerweise?",
       "options": [
-        { "text": "Sie wirken gegensinnig und sind im Gleichgewicht, nur wenig Flüssigkeit tritt ins Interstitium und wird von Lymphgefäßen eingesammelt", "correct": true },
-        { "text": "Beide drücken Flüssigkeit aus dem Gefäß" },
-        { "text": "Der onkotische Druck entsteht durch Natrium" },
-        { "text": "Sie haben nichts mit Ödemen zu tun" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 14" },
+        { "text": "Sie wirken gegensinnig und halten sich annähernd im Gleichgewicht", "correct": true },
+        { "text": "Sie wirken gleichsinnig und drücken beide Flüssigkeit aus dem Gefäß" },
+        { "text": "Sie wirken gleichsinnig und ziehen beide Flüssigkeit ins Gefäß" },
+        { "text": "Sie wirken gegensinnig, der onkotische Druck stammt vom Natrium" }
+      ],
+      "explanation": "Genauer: Sie wirken gegensinnig und sind im Gleichgewicht, nur wenig Flüssigkeit tritt ins Interstitium und wird von Lymphgefäßen eingesammelt.", "source": "VL-Skript ZUG Teil 1, S. 14" },
     { "id": "pmv-hydropisch", "type": "multiple", "question": "Welche Ursachen nennt das Skript für eine **hydropische Schwellung** (erhöhter intrazellulärer Wasseranteil)?",
       "options": [
         { "text": "Energiemangel", "correct": true },
@@ -60,11 +62,12 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 14" },
     { "id": "pmv-oedem-fall", "type": "single", "question": "Ein Patient mit Leberzirrhose entwickelt Aszites. Welche Ödemform liegt laut Skript zugrunde?",
       "options": [
-        { "text": "Onkotisches Ödem durch Proteinmangel (niedriger kolloidosmotischer Druck)", "correct": true },
-        { "text": "Kapillartoxisches Ödem" },
+        { "text": "Onkotisches Ödem durch Proteinmangel", "correct": true },
+        { "text": "Kapillartoxisches Ödem durch Entzündung" },
         { "text": "Osmotisches Ödem durch Niereninsuffizienz" },
-        { "text": "Hydropische Schwellung" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 14" },
+        { "text": "Hydropische Schwellung durch ATP-Mangel" }
+      ],
+      "explanation": "Genauer: Onkotisches Ödem durch Proteinmangel (niedriger kolloidosmotischer Druck).", "source": "VL-Skript ZUG Teil 1, S. 14" },
     { "id": "pmv-kdel-zyklus", "type": "order", "question": "Bringe den Rücktransport ER-residenter Proteine in die richtige Reihenfolge.",
       "items": [
         "ER-Protein mit KDEL-Sequenz gelangt in den Golgi",
@@ -82,26 +85,30 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 14" },
     { "id": "pmv-golgi-oligo", "type": "single", "question": "Was geschieht laut VL 2 im Golgi mit den Oligosacchariden, die im ER an Proteine angebracht wurden?",
       "options": [
-        { "text": "Sie werden modifiziert und in ihre endgültige Form gebracht", "correct": true },
-        { "text": "Sie werden vollständig entfernt" },
-        { "text": "Sie werden ins Zytosol abgegeben" },
-        { "text": "Sie bleiben unverändert" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 14" },
+        { "text": "Sie werden modifiziert und in ihre Endform gebracht", "correct": true },
+        { "text": "Sie werden abgespalten und vollständig entfernt" },
+        { "text": "Sie werden abgespalten und ins Zytosol abgegeben" },
+        { "text": "Sie werden unverändert zur Zielmembran weitergeleitet" }
+      ],
+      "explanation": "Genauer: Sie werden modifiziert und in ihre endgültige Form gebracht.", "source": "VL-Skript ZUG Teil 1, S. 14" },
     { "id": "pmv-transmitter-beladung", "type": "single", "question": "Wie werden Neurotransmitter in **synaptische Vesikel** aufgenommen?",
       "options": [
-        { "text": "Aktiv über einen Transmitter-Protonen-Antiport, der Protonengradient stammt von einer V-Typ-ATPase", "correct": true },
-        { "text": "Durch passive Diffusion" },
-        { "text": "Über den Na^+^-Glukose-Symport" },
-        { "text": "Durch Gap junctions" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 15" },
+        { "text": "Aktiv über einen Antiport mit Protonen", "correct": true },
+        { "text": "Passiv durch Diffusion über die Vesikelmembran" },
+        { "text": "Aktiv über einen Symport mit Na^+^ und Glukose" },
+        { "text": "Passiv durch Gap junctions zum Zytosol" }
+      ],
+      "explanation": "Genauer: Aktiv über einen Transmitter-Protonen-Antiport, der Protonengradient stammt von einer V-Typ-ATPase.", "source": "VL-Skript ZUG Teil 1, S. 15" },
     { "id": "pmv-vesikel-recycling", "type": "multiple", "question": "Was passiert laut Skript nach der Transmitterfreisetzung mit dem synaptischen Vesikel?",
       "options": [
-        { "text": "Es wird innerhalb von Sekunden durch clathrinvermittelte Endozytose zurückgewonnen", "correct": true },
+        { "text": "Es wird durch clathrinvermittelte Endozytose zurückgewonnen", "correct": true },
         { "text": "Der Clathrinbesatz wird unter ATP-Verbrauch entfernt", "correct": true },
         { "text": "Es fusioniert mit frühen Endosomen", "correct": true },
         { "text": "Es wird wieder mit Transmitter befüllt", "correct": true },
-        { "text": "Es wird im Lysosom vollständig abgebaut" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 15" },
+        { "text": "Es wird sofort im Lysosom vollständig abgebaut" },
+        { "text": "Es bleibt dauerhaft Teil der präsynaptischen Membran" }
+      ],
+      "explanation": "Genauer: Es wird innerhalb von Sekunden durch clathrinvermittelte Endozytose zurückgewonnen.", "source": "VL-Skript ZUG Teil 1, S. 15" },
     { "id": "pmv-exo-kontinuierlich", "type": "matching", "question": "Ordne die Exozytoseform ihrem Beispiel zu.",
       "pairs": [
         { "left": "Kontinuierliche Exozytose", "right": "Lipide, Hydrolasen" },
@@ -109,10 +116,11 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 15" },
     { "id": "pmv-osmose-def", "type": "single", "question": "Wie definiert das Skript **Osmose**?",
       "options": [
-        { "text": "Bewegung von Wasser durch eine semipermeable Membran von niedriger zu höherer Konzentration gelöster Stoffe", "correct": true },
-        { "text": "Bewegung gelöster Stoffe von höherer zu niedrigerer Konzentration", "explain": "Das ist Diffusion." },
-        { "text": "Aktiver Transport von Wasser unter ATP-Verbrauch" },
-        { "text": "Bewegung von Wasser von höherer zu niedrigerer Konzentration gelöster Stoffe" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 13" }
+        { "text": "Bewegung von Wasser durch eine semipermeable Membran zur höheren Teilchenkonzentration", "correct": true },
+        { "text": "Bewegung gelöster Stoffe durch eine Membran zur niedrigeren Teilchenkonzentration", "explain": "Das ist Diffusion." },
+        { "text": "Aktiver Transport von Wasser durch eine semipermeable Membran unter Verbrauch von ATP" },
+        { "text": "Bewegung von Wasser durch eine semipermeable Membran zur niedrigeren Teilchenkonzentration" }
+      ],
+      "explanation": "Genauer: Bewegung von Wasser durch eine semipermeable Membran von niedriger zu höherer Konzentration gelöster Stoffe.", "source": "VL-Skript ZUG Teil 1, S. 13" }
   ]
 }

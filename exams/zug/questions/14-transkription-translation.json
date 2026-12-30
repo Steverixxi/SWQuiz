@@ -7,11 +7,13 @@
       "source": "VL-Skript ZUG Teil 1, S. 220, 239" },
     { "id": "tl-promotor", "type": "multiple", "question": "Welche Aussagen zum **Promotor** stimmen?",
       "options": [
-        { "text": "Er ist die Bindungsstelle der RNA-Polymerase und Startpunkt der RNA-Synthese.", "correct": true },
+        { "text": "Er ist die Bindungsstelle der RNA-Polymerase.", "correct": true },
         { "text": "Er ist ein essenzieller Bestandteil eines Gens.", "correct": true },
         { "text": "Er tritt mit Transkriptionsfaktoren in Wechselwirkung.", "correct": true },
-        { "text": "Er ist das Stoppsignal der Transkription.", "explain": "Das ist der Terminator." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 223–224" },
+        { "text": "Er ist das Stoppsignal am Ende der Transkription.", "explain": "Das ist der Terminator." },
+        { "text": "Er wird als erstes Exon in Protein übersetzt." }
+      ],
+      "explanation": "Genauer: Er ist die Bindungsstelle der RNA-Polymerase und Startpunkt der RNA-Synthese.", "source": "VL-Skript ZUG Teil 1, S. 223–224" },
     { "id": "tl-elemente", "type": "matching", "question": "Ordne die regulatorischen Elemente zu.",
       "pairs": [
         { "left": "TATA-Box", "right": "ca. 25 Nukleotide stromaufwärts vom Transkriptionsstart, Bindung von TBP" },
@@ -21,7 +23,8 @@
         { "left": "Silencer", "right": "Setzt die Transkriptionsaktivität herab" }
       ], "source": "VL-Skript ZUG Teil 1, S. 225, 228" },
     { "id": "tl-enhancer-lage", "type": "single", "question": "Wo können **Enhancer und Silencer** liegen?",
-      "options": [ { "text": "Nah oder sehr weit (bis 1.000.000 bp) vom Gen entfernt, stromaufwärts oder stromabwärts", "correct": true }, { "text": "Nur direkt an der TATA-Box" }, { "text": "Nur im 3′-UTR" }, { "text": "Nur im ersten Exon" } ], "source": "VL-Skript ZUG Teil 1, S. 225" },
+      "options": [ { "text": "Nah oder sehr weit vom Gen entfernt", "correct": true }, { "text": "Nur direkt neben der TATA-Box" }, { "text": "Nur im 3′-UTR des regulierten Gens" }, { "text": "Nur im ersten Exon des Gens" } ],
+      "explanation": "Genauer: Nah oder sehr weit (bis 1.000.000 bp) vom Gen entfernt, stromaufwärts oder stromabwärts.", "source": "VL-Skript ZUG Teil 1, S. 225" },
     { "id": "tl-utr", "type": "matching", "question": "Ordne die untranslatierten Regionen zu.",
       "pairs": [
         { "left": "5′-UTR", "right": "Von TSS+1 bis vor das Startcodon" },
@@ -34,16 +37,17 @@
     { "id": "tl-pic", "type": "order", "question": "Bringe die Initiation der **eukaryotischen** Transkription in die richtige Reihenfolge.",
       "items": [ "TBP bindet an die TATA-Box", "TFIID, TFIIB, TFIIE, TFIIH und RNA-Polymerase II bilden den Präinitiationskomplex", "TFIIH entwindet die DNA-Doppelhelix (Helicase)", "RNA-Synthese beginnt (Elongation)" ], "source": "VL-Skript ZUG Teil 1, S. 228" },
     { "id": "tl-tfiih", "type": "single", "question": "Welcher allgemeine Transkriptionsfaktor entwindet die DNA-Doppelhelix?",
-      "options": [ { "text": "TFIIH (Helicasefunktion)", "correct": true }, { "text": "TFIIB" }, { "text": "TBP" }, { "text": "Sigma-Faktor" } ], "source": "VL-Skript ZUG Teil 1, S. 228" },
+      "options": [ { "text": "TFIIH", "correct": true }, { "text": "TFIIB" }, { "text": "TBP" }, { "text": "TFIID" } ], "source": "VL-Skript ZUG Teil 1, S. 228" },
     { "id": "tl-prae-mrna", "type": "single", "question": "Wie heißt die mRNA unmittelbar nach der Transkription, vor der Prozessierung?",
-      "options": [ { "text": "prä-mRNA (Primärtranskript)", "correct": true }, { "text": "snRNA" }, { "text": "45S-Precursor-RNA", "explain": "Das ist der Vorläufer der rRNAs." }, { "text": "cDNA" } ], "source": "VL-Skript ZUG Teil 1, S. 228" },
+      "options": [ { "text": "prä-mRNA", "correct": true }, { "text": "snRNA" }, { "text": "45S-RNA", "explain": "Das ist der Vorläufer der rRNAs." }, { "text": "cDNA" } ], "source": "VL-Skript ZUG Teil 1, S. 228" },
     { "id": "tl-pro-kopplung", "type": "single", "question": "Was ist bei **Prokaryoten** anders als bei Eukaryoten?",
       "options": [
-        { "text": "Die Translation beginnt, bevor die Transkription abgeschlossen ist", "correct": true },
-        { "text": "Die mRNA muss durch Kernporen exportiert werden" },
-        { "text": "Die Transkription findet im Zellkern statt" },
-        { "text": "Die mRNA erhält eine 5′-Cap" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 229" },
+        { "text": "Die Translation beginnt schon während der Transkription", "correct": true },
+        { "text": "Die mRNA wird vor der Translation durch Poren exportiert" },
+        { "text": "Die Transkription läuft getrennt davon im Zellkern ab" },
+        { "text": "Die mRNA erhält vor der Translation eine 5′-Cap" }
+      ],
+      "explanation": "Genauer: Die Translation beginnt, bevor die Transkription abgeschlossen ist.", "source": "VL-Skript ZUG Teil 1, S. 229" },
     { "id": "tl-capping", "type": "multiple", "question": "Welche Funktionen hat die **7-Methylguanosin-Kappe (m^7^G)**?",
       "options": [
         { "text": "Erhöht die Stabilität und schützt vor enzymatischem Abbau", "correct": true },
@@ -56,48 +60,59 @@
       "explanation": "Weitere: AUUAAA, UAUAAA. Beteiligt sind u. a. Poly-A-Polymerase, CPSF und CstF.", "source": "VL-Skript ZUG Teil 1, S. 229–230" },
     { "id": "tl-polya-krankheit", "type": "multiple", "question": "Welche Erkrankungen nennt das Skript als Folge fehlerhafter **Polyadenylierung**?",
       "options": [
-        { "text": "Okulopharyngeale Muskeldystrophie (PABPN1)", "correct": true },
-        { "text": "Neonataler Diabetes (Insulin-Gen)", "correct": true },
+        { "text": "Okulopharyngeale Muskeldystrophie", "correct": true },
+        { "text": "Neonataler Diabetes", "correct": true },
         { "text": "Fragiles-X-Syndrom", "correct": true },
-        { "text": "β-Thalassämie", "explain": "Wird im Skript als Beispiel für Spleißfehler genannt." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 230" },
+        { "text": "β-Thalassämie", "explain": "Wird im Skript als Beispiel für Spleißfehler genannt." },
+        { "text": "Sichelzellanämie" }
+      ],
+      "explanation": "Genauer: Neonataler Diabetes (Insulin-Gen).", "source": "VL-Skript ZUG Teil 1, S. 230" },
     { "id": "tl-spleissosom", "type": "multiple", "question": "Welche Aussagen zum **Spleißosom** stimmen?",
       "options": [
         { "text": "Es ist ein Komplex aus RNA- und Proteinmolekülen.", "correct": true },
-        { "text": "Fünf snRNAs (U1, U2, U4, U5, U6) bilden mit Proteinen die snRNPs.", "correct": true },
-        { "text": "Der Zyklus besteht aus Aufbau, Spleiß-Reaktion und snRNP-Recycling.", "correct": true },
-        { "text": "Es arbeitet im Zytoplasma.", "explain": "Spleißen findet posttranskriptionell im Zellkern statt." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 231–232" },
+        { "text": "Fünf snRNAs bilden mit Proteinen die snRNPs.", "correct": true },
+        { "text": "Der Zyklus endet mit dem Recycling der snRNPs.", "correct": true },
+        { "text": "Es arbeitet im Zytoplasma an der reifen mRNA.", "explain": "Spleißen findet posttranskriptionell im Zellkern statt." },
+        { "text": "Es enthält die 18S- und die 28S-rRNA." }
+      ],
+      "explanation": "Genauer: Fünf snRNAs (U1, U2, U4, U5, U6) bilden mit Proteinen die snRNPs • Der Zyklus besteht aus Aufbau, Spleiß-Reaktion und snRNP-Recycling.", "source": "VL-Skript ZUG Teil 1, S. 231–232" },
     { "id": "tl-exon-intron", "type": "single", "question": "Welche Aussage zu Exons und Introns stimmt?",
       "options": [
-        { "text": "Exons sind meist kürzer als Introns; der codierende Bereich ist nur ein Bruchteil des Gens", "correct": true },
-        { "text": "Introns codieren für Proteine" },
+        { "text": "Exons sind meist kürzer als Introns", "correct": true },
+        { "text": "Introns codieren für die Proteine" },
         { "text": "Alle Gene haben gleich viele Exons" },
-        { "text": "Prokaryoten haben besonders viele Introns" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 231" },
+        { "text": "Exons fehlen in der reifen mRNA" }
+      ],
+      "explanation": "Genauer: Exons sind meist kürzer als Introns; der codierende Bereich ist nur ein Bruchteil des Gens.", "source": "VL-Skript ZUG Teil 1, S. 231" },
     { "id": "tl-alt-spleissen", "type": "single", "question": "Was bewirkt **alternatives Spleißen**?",
       "options": [
-        { "text": "Aus einem Gen können viele verschiedene Proteine entstehen", "correct": true },
-        { "text": "Introns werden in Protein übersetzt" },
-        { "text": "Die mRNA wird stabiler" },
-        { "text": "Mehrere Gene werden in eine mRNA transkribiert" }
+        { "text": "Aus einem Gen können verschiedene Proteine entstehen", "correct": true },
+        { "text": "Aus Introns können zusätzliche Proteine entstehen" },
+        { "text": "Aus mehreren Genen kann eine gemeinsame mRNA entstehen" },
+        { "text": "Aus einer reifen mRNA kann wieder DNA entstehen" }
       ], "explanation": "Laut VL 14 durchlaufen 30–60 % der menschlichen Gene alternatives Spleißen, z. B. α-Tropomyosin. Die Proteinvielfalt wird vor allem dadurch bestimmt, nicht durch die Zahl der Gene.", "source": "VL-Skript ZUG Teil 1, S. 233" },
     { "id": "tl-spleissfehler", "type": "multiple", "question": "Welche Folgen können **Spleißfehler** haben?",
       "options": [
         { "text": "Essentielle Exons werden übersprungen", "correct": true },
-        { "text": "Kryptische Spleißstellen werden aktiviert, nicht-codierende Sequenzen werden translatiert", "correct": true },
-        { "text": "Funktion oder Stabilität von Protein oder RNA sinkt", "correct": true },
-        { "text": "Beispiel: β-Thalassämie", "correct": true }
-      ], "source": "VL-Skript ZUG Teil 1, S. 233" },
+        { "text": "Kryptische Spleißstellen werden aktiviert", "correct": true },
+        { "text": "Die Stabilität von Protein oder RNA sinkt", "correct": true },
+        { "text": "Es entsteht eine β-Thalassämie", "correct": true },
+        { "text": "Das Genom verliert ein ganzes Chromosom" },
+        { "text": "Es entsteht eine Phenylketonurie durch fehlende Ribosomen" }
+      ],
+      "explanation": "Genauer: Kryptische Spleißstellen werden aktiviert, nicht-codierende Sequenzen werden translatiert.", "source": "VL-Skript ZUG Teil 1, S. 233" },
     { "id": "tl-rrna-45s", "type": "single", "question": "Wie entstehen die reifen 18S-, 5.8S- und 28S-rRNAs?",
       "options": [
-        { "text": "Aus einer 45S-Vorläufer-RNA (RNA-Pol I), die im Nucleolus modifiziert und gespalten wird", "correct": true },
-        { "text": "Jede wird getrennt von RNA-Pol II im Zytoplasma transkribiert" },
-        { "text": "Durch Spleißen der mRNA" },
-        { "text": "Durch Translation am Ribosom" }
+        { "text": "Aus einer 45S-Vorläufer-RNA, die im Nucleolus gespalten wird", "correct": true },
+        { "text": "Aus drei getrennten Genen, die RNA-Pol II im Zytoplasma abliest" },
+        { "text": "Aus einer mRNA, deren Introns im Spleißosom entfernt werden" },
+        { "text": "Aus einem Vorläuferprotein, das am Ribosom gebildet wird" }
       ], "explanation": "snoRNAs spielen bei den Modifikationen (z. B. U zu Pseudouridin, 2′-O-Methylierung) eine entscheidende Rolle.", "source": "VL-Skript ZUG Teil 1, S. 234" },
     { "id": "tl-export", "type": "multiple", "question": "Welche Proteine müssen laut Skript für den Export durch den Kernporenkomplex an die mRNA gebunden sein?",
-      "options": [ { "text": "Poly(A)-Bindeprotein", "correct": true }, { "text": "Cap-Bindekomplex", "correct": true }, { "text": "Exon-junction-complex (EJC)", "correct": true }, { "text": "Sigma-Faktor" } ], "source": "VL-Skript ZUG Teil 1, S. 234" },
+      "options": [ { "text": "Poly(A)-Bindeprotein", "correct": true }, { "text": "Cap-Bindekomplex", "correct": true }, { "text": "Exon-junction-complex", "correct": true }, { "text": "Sigma-Faktor" },
+      {
+        "text": "Release-Faktor"
+      } ], "source": "VL-Skript ZUG Teil 1, S. 234" },
     { "id": "tl-ribosom", "type": "multiple", "question": "Welche Aussagen zum **Ribosom** stimmen laut VL 14?",
       "options": [
         { "text": "20–30 nm groß", "correct": true },
@@ -106,16 +121,17 @@
         { "text": "Die ribosomalen Proteine werden im Nucleolus synthetisiert.", "explain": "Sie werden im Cytoplasma synthetisiert und in den Kern importiert; im Nucleolus entstehen die meisten rRNAs." }
       ], "source": "VL-Skript ZUG Teil 1, S. 237, 239" },
     { "id": "tl-wobble", "type": "single", "question": "Was besagt die **Wobble-Hypothese**?",
-      "options": [ { "text": "Eine Fehlpaarung an der 3. Position des Codons wird toleriert", "correct": true }, { "text": "Das Startcodon kann beliebig sein" }, { "text": "tRNAs können zwei Aminosäuren tragen" }, { "text": "Ribosomen können rückwärts lesen" } ], "source": "VL-Skript ZUG Teil 1, S. 237" },
+      "options": [ { "text": "Fehlpaarungen an der 3. Position des Codons sind toleriert", "correct": true }, { "text": "Fehlpaarungen an der 1. Position des Codons sind toleriert" }, { "text": "Eine tRNA kann zwei verschiedene Aminosäuren zugleich tragen" }, { "text": "Ein Ribosom kann dieselbe mRNA auch rückwärts ablesen" } ], "source": "VL-Skript ZUG Teil 1, S. 237" },
     { "id": "tl-synthetase", "type": "single", "question": "Welche Aussage zu **Aminoacyl-tRNA-Synthetasen** stimmt?",
-      "options": [ { "text": "Für jede Aminosäure gibt es eine eigene Synthetase", "correct": true }, { "text": "Eine Synthetase belädt alle tRNAs" }, { "text": "Sie sitzen an der A-Stelle des Ribosoms" }, { "text": "Sie erkennen Stoppcodons" } ], "source": "VL-Skript ZUG Teil 1, S. 238" },
+      "options": [ { "text": "Für jede Aminosäure gibt es eine eigene Synthetase", "correct": true }, { "text": "Für alle Aminosäuren gibt es eine gemeinsame Synthetase" }, { "text": "Sie sitzen an der A-Stelle des Ribosoms und binden mRNA" }, { "text": "Sie erkennen Stoppcodons und lösen die Peptidkette" } ], "source": "VL-Skript ZUG Teil 1, S. 238" },
     { "id": "tl-antibiotika", "type": "single", "question": "Warum eignen sich Hemmstoffe der **prokaryotischen** Proteinsynthese als Antibiotika?",
       "options": [
-        { "text": "Prokaryotische Ribosomen (70S) unterscheiden sich von eukaryotischen (80S)", "correct": true },
-        { "text": "Bakterien haben keine Ribosomen" },
-        { "text": "Bakterien nutzen einen anderen genetischen Code" },
-        { "text": "Bakterien brauchen keine tRNA" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 239" },
+        { "text": "Prokaryotische Ribosomen unterscheiden sich von eukaryotischen", "correct": true },
+        { "text": "Prokaryoten bilden Proteine ganz ohne Beteiligung von Ribosomen" },
+        { "text": "Prokaryoten nutzen einen völlig anderen genetischen Code" },
+        { "text": "Prokaryoten brauchen für die Translation keine beladene tRNA" }
+      ],
+      "explanation": "Genauer: Prokaryotische Ribosomen (70S) unterscheiden sich von eukaryotischen (80S).", "source": "VL-Skript ZUG Teil 1, S. 239" },
     { "id": "tl-ape", "type": "matching", "question": "Ordne die tRNA-Bindungsstellen des Ribosoms zu.",
       "pairs": [ { "left": "A-Stelle", "right": "Aminoacyl-tRNA" }, { "left": "P-Stelle", "right": "Peptidyl-tRNA" }, { "left": "E-Stelle", "right": "Exit" } ], "source": "VL-Skript ZUG Teil 1, S. 240" },
     { "id": "tl-initiation", "type": "order", "question": "Bringe die Initiation der Translation in die richtige Reihenfolge.",
@@ -125,10 +141,10 @@
     { "id": "tl-elongation", "type": "order", "question": "Bringe den Zyklus der **Elongation** in die richtige Reihenfolge.",
       "items": [ "Beladene tRNA bindet an die A-Stelle", "Die Polypeptidkette wird von der tRNA der P-Stelle gelöst und an die Aminosäure der A-Stelle gekoppelt", "Die tRNAs werden zur P- und E-Stelle verschoben", "Die A-Stelle ist wieder frei" ], "source": "VL-Skript ZUG Teil 1, S. 241" },
     { "id": "tl-termination", "type": "single", "question": "Was erkennt die **Stoppcodons** bei der Translation?",
-      "options": [ { "text": "Release-Faktoren, die an die A-Stelle binden", "correct": true }, { "text": "Eine spezielle Stopp-tRNA" }, { "text": "Der Sigma-Faktor" }, { "text": "Die Poly-A-Polymerase" } ],
+      "options": [ { "text": "Release-Faktoren an der A-Stelle", "correct": true }, { "text": "Eine unbeladene Stopp-tRNA an der A-Stelle" }, { "text": "Der Sigma-Faktor an der P-Stelle" }, { "text": "Die Poly-A-Polymerase am 3′-Ende" } ],
       "explanation": "Die Bindung zwischen Peptidkette und tRNA wird hydrolysiert, das Protein freigesetzt und der Komplex zerfällt.", "source": "VL-Skript ZUG Teil 1, S. 241" },
     { "id": "tl-polyribosom", "type": "single", "question": "Was sind **Polyribosomen**?",
-      "options": [ { "text": "Mehrere Ribosomen, die gleichzeitig dieselbe mRNA translatieren", "correct": true }, { "text": "Ribosomen mit mehreren kleinen Untereinheiten" }, { "text": "Ribosomen im Zellkern" }, { "text": "Abgebaute Ribosomen im Lysosom" } ],
+      "options": [ { "text": "Mehrere Ribosomen, die dieselbe mRNA translatieren", "correct": true }, { "text": "Einzelne Ribosomen mit mehreren kleinen Untereinheiten" }, { "text": "Mehrere Ribosomen, die sich im Zellkern sammeln" }, { "text": "Abgebaute Ribosomen, die in Lysosomen lagern" } ],
       "explanation": "Die Synthese der meisten Proteine dauert zwischen 20 Sekunden und einigen Minuten.", "source": "VL-Skript ZUG Teil 1, S. 241" },
     { "id": "tl-mrna-lebensdauer", "type": "matching", "question": "Ordne die Lebensdauer zu.",
       "pairs": [
@@ -138,13 +154,14 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 242" },
     { "id": "tl-proteasom", "type": "single", "question": "Welche Aufgabe haben **Proteasomen**?",
       "options": [
-        { "text": "Abbau kurzlebiger sowie beschädigter und fehlgefalteter Proteine", "correct": true },
-        { "text": "Synthese von Proteinen" },
-        { "text": "Spleißen der prä-mRNA" },
-        { "text": "Abbau von mRNA zu Nukleotiden", "explain": "Das machen RNasen." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 242" },
+        { "text": "Abbau beschädigter und fehlgefalteter Proteine", "correct": true },
+        { "text": "Synthese kurzlebiger und regulatorischer Proteine" },
+        { "text": "Spleißen der prä-mRNA zur reifen mRNA" },
+        { "text": "Abbau von mRNA zu einzelnen Nukleotiden", "explain": "Das machen RNasen." }
+      ],
+      "explanation": "Genauer: Abbau kurzlebiger sowie beschädigter und fehlgefalteter Proteine.", "source": "VL-Skript ZUG Teil 1, S. 242" },
     { "id": "tl-ptm", "type": "single", "question": "Wo können **posttranslationale Modifikationen** laut Skript stattfinden?",
-      "options": [ { "text": "Schon während der Translation, in Organellen wie dem Golgi-Apparat oder erst extrazellulär", "correct": true }, { "text": "Ausschließlich im Zellkern" }, { "text": "Nur im Nucleolus" }, { "text": "Nur an der DNA" } ],
-      "explanation": "Zuvor muss sich die Polypeptidkette in ihre korrekte 3D-Konformation falten; das Gen bestimmt die Primärstruktur.", "source": "VL-Skript ZUG Teil 1, S. 243" }
+      "options": [ { "text": "Während der Translation, in Organellen oder extrazellulär", "correct": true }, { "text": "Vor der Translation, ausschließlich im Zellkern an der mRNA" }, { "text": "Nach der Translation, ausschließlich im Nucleolus" }, { "text": "Vor der Transkription, ausschließlich an der DNA" } ],
+      "explanation": "Zuvor muss sich die Polypeptidkette in ihre korrekte 3D-Konformation falten; das Gen bestimmt die Primärstruktur. Genauer: Schon während der Translation, in Organellen wie dem Golgi-Apparat oder erst extrazellulär.", "source": "VL-Skript ZUG Teil 1, S. 243" }
   ]
 }

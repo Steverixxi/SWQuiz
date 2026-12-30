@@ -11,17 +11,17 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 30–31" },
     { "id": "orv-synthesegeschw", "type": "single", "question": "Was gilt laut Skript für die **Synthesegeschwindigkeit** der Ribosomen?",
       "options": [
-        { "text": "Sie variiert zwischen den Gewebetypen und nimmt mit zunehmendem Alter ab", "correct": true },
-        { "text": "Sie ist in allen Geweben gleich" },
-        { "text": "Sie nimmt mit dem Alter zu" },
-        { "text": "Sie hängt nur von der Zahl der Mitochondrien ab" }
+        { "text": "Sie variiert zwischen Geweben und nimmt im Alter ab", "correct": true },
+        { "text": "Sie ist in allen Geweben gleich und bleibt konstant" },
+        { "text": "Sie variiert zwischen Geweben und nimmt im Alter zu" },
+        { "text": "Sie ist in allen Geweben gleich und nimmt im Alter ab" }
       ], "source": "VL-Skript ZUG Teil 1, S. 30" },
     { "id": "orv-mitoribosom-funktion", "type": "single", "question": "Was synthetisiert das **Mitoribosom** laut Skript?",
       "options": [
-        { "text": "Proteine, die in der mtDNA codiert sind", "correct": true },
+        { "text": "Die in der mtDNA codierten Proteine", "correct": true },
         { "text": "Alle Proteine des Mitochondriums" , "explain": "Der größte Teil der Organell-Proteine ist kerncodiert (VL 1)." },
-        { "text": "Die rRNA des Zellkerns" },
-        { "text": "Die Lipide der inneren Mitochondrienmembran" }
+        { "text": "Die rRNA der zytosolischen Ribosomen" },
+        { "text": "Die Lipide der inneren Membran" }
       ], "source": "VL-Skript ZUG Teil 1, S. 31" },
     { "id": "orv-leigh-klinik", "type": "multiple", "question": "Welche Aussagen zum **Morbus Leigh** treffen laut Skript zu?",
       "options": [
@@ -36,48 +36,50 @@
         { "text": "Für den Export aus der Zelle", "correct": true },
         { "text": "Für die Membranen", "correct": true },
         { "text": "Für die Lysosomen", "correct": true },
-        { "text": "Für das Zytosol", "explain": "Zytosolische Proteine entstehen an freien Ribosomen." }
+        { "text": "Für das Zytosol", "explain": "Zytosolische Proteine entstehen an freien Ribosomen." },
+        { "text": "Für den Zellkern" }
       ], "source": "VL-Skript ZUG Teil 1, S. 32" },
     { "id": "orv-ser-aufgaben", "type": "multiple", "question": "Welche Aufgaben hat das **glatte ER** laut Skript?",
       "options": [
-        { "text": "Synthese von Lipiden (Phospholipide, Steroide, Fettsäuren)", "correct": true },
+        { "text": "Synthese von Phospholipiden und Fettsäuren", "correct": true },
         { "text": "Synthese von Steroidhormonen", "correct": true },
         { "text": "Entgiftung schädlicher Substanzen", "correct": true },
         { "text": "Speicherung und Freisetzung von Ca^2+^", "correct": true },
-        { "text": "Abbau bzw. Speicherung von Glykogen (Muskelzellen)", "correct": true },
-        { "text": "Synthese sezernierter Proteine", "explain": "Das ist die Aufgabe des rauen ER." }
+        { "text": "Abbau bzw. Speicherung von Glykogen", "correct": true },
+        { "text": "Synthese von Proteinen für die Sekretion", "explain": "Das ist die Aufgabe des rauen ER." }
       ], "source": "VL-Skript ZUG Teil 1, S. 32, 35" },
     { "id": "orv-ser-organe", "type": "single", "question": "Welche Organe enthalten laut Skript **besonders viel glattes ER**?",
       "options": [
         { "text": "Hoden und Eierstöcke", "correct": true },
         { "text": "Pankreas und Parotis" },
-        { "text": "Haut und Haare" },
-        { "text": "Erythrozyten" }
+        { "text": "Haut und Speicheldrüsen" },
+        { "text": "Lunge und Herzklappen" }
       ], "explanation": "Dort werden Steroidhormone synthetisiert.", "source": "VL-Skript ZUG Teil 1, S. 35" },
     { "id": "orv-p450-reaktion", "type": "single", "question": "Welche Reaktion katalysieren **Cytochrom-P450**-Enzyme im glatten ER?",
       "options": [
         { "text": "R-H + O~2~ + NADPH/H^+^ → R-OH + H~2~O + NADP^+^", "correct": true },
         { "text": "2 H~2~O~2~ → 2 H~2~O + O~2~", "explain": "Das ist die Reaktion der Katalase in Peroxisomen." },
-        { "text": "Glucose → 2 Pyruvat", "explain": "Glykolyse im Zytosol." },
-        { "text": "ADP + P~i~ → ATP" }
+        { "text": "Glucose + 2 NAD^+^ + 2 ADP + 2 P~i~ → 2 Pyruvat + 2 NADH + 2 ATP", "explain": "Glykolyse im Zytosol." },
+        { "text": "ADP + P~i~ + H^+^ (Gradient) → ATP + H~2~O" }
       ], "explanation": "Lipophile Pharmaka werden hydroxyliert und dadurch hydrophil.", "source": "VL-Skript ZUG Teil 1, S. 35" },
     { "id": "orv-ca-second-messenger", "type": "single", "question": "Warum ist der **Ca^2+^-Speicher** des ER wichtig?",
       "options": [
-        { "text": "Ca^2+^-Ionen im Zytosol sind ein wichtiger Second Messenger", "correct": true },
-        { "text": "Ca^2+^ ist der wichtigste Baustein der Ribosomen" },
-        { "text": "Ca^2+^ säuert das ER-Lumen an" },
-        { "text": "Ca^2+^ wird zur Glykosylierung benötigt" }
+        { "text": "Ca^2+^ im Zytosol ist ein wichtiger Second Messenger", "correct": true },
+        { "text": "Ca^2+^ im Zytosol ist der wichtigste Baustein der Ribosomen" },
+        { "text": "Ca^2+^ im ER säuert das Lumen für den Proteinabbau an" },
+        { "text": "Ca^2+^ im ER liefert die Energie für die Glykosylierung" }
       ], "source": "VL-Skript ZUG Teil 1, S. 35" },
     { "id": "orv-qualitaet-glykos", "type": "single", "question": "Welche Rolle spielt laut Skript die **Glykosylierung** in der Qualitätskontrolle des rauen ER?",
       "options": [
-        { "text": "Korrekt gefaltete Proteine erhalten die notwendigen Zuckergruppen, fehlgefaltete nicht", "correct": true },
-        { "text": "Fehlgefaltete Proteine werden durch Glykosylierung repariert" },
-        { "text": "Glykosylierung markiert Proteine für das Proteasom" , "explain": "Die Markierung für den proteasomalen Abbau ist die Ubiquitinierung." },
-        { "text": "Glykosylierung findet ausschließlich im Zytosol statt" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 33" },
+        { "text": "Nur korrekt gefaltete Proteine erhalten die nötigen Zuckergruppen", "correct": true },
+        { "text": "Nur fehlgefaltete Proteine erhalten Zuckergruppen zur Reparatur" },
+        { "text": "Die Zuckergruppen markieren Proteine für den Abbau im Proteasom" , "explain": "Die Markierung für den proteasomalen Abbau ist die Ubiquitinierung." },
+        { "text": "Die Zuckergruppen werden erst nach dem Export im Zytosol angehängt" }
+      ],
+      "explanation": "Genauer: Korrekt gefaltete Proteine erhalten die notwendigen Zuckergruppen, fehlgefaltete nicht.", "source": "VL-Skript ZUG Teil 1, S. 33" },
     { "id": "orv-chaperone-familie", "type": "single", "question": "Zu welcher Proteinfamilie zählen die im Skript genannten Chaperone?",
       "options": [
-        { "text": "Hsp-Familie (Hitzeschockproteine)", "correct": true },
+        { "text": "Hsp-Familie", "correct": true },
         { "text": "SNARE-Familie" },
         { "text": "Connexin-Familie" },
         { "text": "Cadherin-Familie" }
@@ -86,10 +88,12 @@
       "options": [
         { "text": "Beide sind autosomal-dominant", "correct": true },
         { "text": "PrP^C^ wird zu PrP^Sc^ umgewandelt", "correct": true },
-        { "text": "Beide tragen dieselbe Missense-Mutation in Codon 178 (Genort 20p13)", "correct": true },
-        { "text": "Methionin an Codon 129 → TFS, Valin an Codon 129 → CJK", "correct": true },
-        { "text": "Beide sind autosomal-rezessiv" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 33" },
+        { "text": "Beide tragen dieselbe Mutation in Codon 178", "correct": true },
+        { "text": "Methionin an Codon 129 → TFS, Valin → CJK", "correct": true },
+        { "text": "Beide werden autosomal-rezessiv vererbt" },
+        { "text": "Beide entstehen durch Viren im Liquor" }
+      ],
+      "explanation": "Genauer: Beide tragen dieselbe Missense-Mutation in Codon 178 (Genort 20p13).", "source": "VL-Skript ZUG Teil 1, S. 33" },
     { "id": "orv-tfs-verlauf", "type": "multiple", "question": "Welche Aussagen zur **tödlichen familiären Schlaflosigkeit** treffen laut Skript zu?",
       "options": [
         { "text": "Symptome: Ein- und Durchschlafstörungen, Halluzinationen, Aufmerksamkeits- und Gedächtnisstörungen", "correct": true },
@@ -106,19 +110,21 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 33" },
     { "id": "orv-cf-symptome", "type": "multiple", "question": "Welche Symptome bzw. Befunde der **zystischen Fibrose** nennt das Skript?",
       "options": [
-        { "text": "Keuchhustenähnlicher Reizhusten, rezidivierende Bronchitis, Pneumonie", "correct": true },
+        { "text": "Reizhusten, rezidivierende Bronchitis, Pneumonie", "correct": true },
         { "text": "Pankreasfibrose und Pankreasinsuffizienz", "correct": true },
         { "text": "Tachykardie, Tachypnoe, Bronchospasmen", "correct": true },
         { "text": "Generalisierte Dysfunktion exokriner Drüsen", "correct": true },
-        { "text": "Spongiforme Degeneration des Cortex", "explain": "Das ist typisch für Prionerkrankungen." }
+        { "text": "Spongiforme Degeneration des Cortex", "explain": "Das ist typisch für Prionerkrankungen." },
+        { "text": "Ragged-Red-Fibers im Skelettmuskel" }
       ], "explanation": "Prognose laut Skript: weltweit erreichen ca. 50 % der Patienten das 18. Lebensjahr.", "source": "VL-Skript ZUG Teil 1, S. 34" },
     { "id": "orv-cf-zuordnung", "type": "single", "question": "In welche Kategorie ordnet das Skript die **zystische Fibrose** ein?",
       "options": [
-        { "text": "Pathologie der Proteinbiosynthese (fehlerhafte Faltung des CFTR-Chloridkanals)", "correct": true },
+        { "text": "Pathologie der Proteinbiosynthese", "correct": true },
         { "text": "Lysosomale Speicherkrankheit" },
-        { "text": "Peroxisomale Erkrankung" },
-        { "text": "Mitochondriopathie" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 34" },
+        { "text": "Peroxisomale Stoffwechselerkrankung" },
+        { "text": "Primäre Mitochondriopathie" }
+      ],
+      "explanation": "Genauer: Pathologie der Proteinbiosynthese (fehlerhafte Faltung des CFTR-Chloridkanals).", "source": "VL-Skript ZUG Teil 1, S. 34" },
     { "id": "orv-glykogenosen", "type": "multiple", "question": "Welche Aussagen zu den **Glykogenosen** treffen laut Skript zu?",
       "options": [
         { "text": "Es sind Stoffwechselkrankheiten durch angeborene Enzymdefekte", "correct": true },
@@ -137,11 +143,13 @@
       ], "explanation": "Durch den Defekt der Glucose-6-Phosphatase häuft sich Glucose-6-Phosphat in den Hepatozyten an, in der Folge kommt es zu übermäßiger Glykogensynthese.", "source": "VL-Skript ZUG Teil 1, S. 35" },
     { "id": "orv-golgi-funktion", "type": "multiple", "question": "Welche **Funktionen** des Golgi-Apparats nennt das Skript?",
       "options": [
-        { "text": "Bildung und Speicherung sekretorischer Vesikel (EZM, Transmitter, Hormone)", "correct": true },
-        { "text": "Synthese und Modifizierung von Elementen der Plasmamembran", "correct": true },
+        { "text": "Bildung und Speicherung sekretorischer Vesikel", "correct": true },
+        { "text": "Synthese von Elementen der Plasmamembran", "correct": true },
         { "text": "Bildung primärer Lysosomen", "correct": true },
-        { "text": "Beta-Oxidation langkettiger Fettsäuren", "explain": "Peroxisomen." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 36" },
+        { "text": "Beta-Oxidation langkettiger Fettsäuren", "explain": "Peroxisomen." },
+        { "text": "Synthese ribosomaler RNA und Proteine" }
+      ],
+      "explanation": "Genauer: Bildung und Speicherung sekretorischer Vesikel (EZM, Transmitter, Hormone).", "source": "VL-Skript ZUG Teil 1, S. 36" },
     { "id": "orv-golgi-polaritaet", "type": "matching", "question": "Ordne die Seiten des Golgi-Apparats zu.",
       "pairs": [
         { "left": "cis-Golgi-Netzwerk", "right": "Dem ER zugewandt" },
@@ -155,12 +163,14 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 37" },
     { "id": "orv-o-glykosylierung", "type": "multiple", "question": "Welche Aussagen zur **O-Glykosylierung** treffen laut Skript zu?",
       "options": [
-        { "text": "Kohlenhydrate werden an OH-Gruppen gehängt, es entsteht eine Etherbindung", "correct": true },
+        { "text": "Kohlenhydrate werden an OH-Gruppen gehängt", "correct": true },
         { "text": "Sie erfolgt an Serin oder Threonin", "correct": true },
-        { "text": "O-Glykane versteifen membrannahe Proteine, z. B. LDL-Rezeptor oder PSGL-1", "correct": true },
-        { "text": "Veränderungen spielen bei Krebs, Diabetes und Alzheimer eine Rolle", "correct": true },
-        { "text": "Sie erfolgt an Asparagin", "explain": "Das ist die N-Glykosylierung." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 37" },
+        { "text": "O-Glykane versteifen membrannahe Proteine wie den LDL-Rezeptor", "correct": true },
+        { "text": "Veränderungen spielen bei Krebs und Diabetes eine Rolle", "correct": true },
+        { "text": "Sie erfolgt an der Aminogruppe von Asparagin", "explain": "Das ist die N-Glykosylierung." },
+        { "text": "Sie beginnt bereits während der Translation im Zellkern" }
+      ],
+      "explanation": "Genauer: Kohlenhydrate werden an OH-Gruppen gehängt, es entsteht eine Etherbindung • O-Glykane versteifen membrannahe Proteine, z. B. LDL-Rezeptor oder PSGL-1.", "source": "VL-Skript ZUG Teil 1, S. 37" },
     { "id": "orv-o-glykane-funktion", "type": "multiple", "question": "Welche Funktionen von **O-Glykanen** nennt das Skript?",
       "options": [
         { "text": "Transport von Zellen im Immunsystem", "correct": true },
@@ -177,19 +187,21 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 38" },
     { "id": "orv-tetanus", "type": "single", "question": "Unter welchem Thema behandelt das Skript den Klinikbezug **Tetanus**?",
       "options": [
-        { "text": "Vesikeltransport und Fusion (synaptischer Vesikel-Andockungskomplex)", "correct": true },
+        { "text": "Vesikeltransport und Fusion", "correct": true },
         { "text": "Lysosomale Speicherkrankheiten" },
         { "text": "Peroxisomale Erkrankungen" },
         { "text": "Qualitätskontrolle im rauen ER" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 38–39" },
+      ],
+      "explanation": "Genauer: Vesikeltransport und Fusion (synaptischer Vesikel-Andockungskomplex).", "source": "VL-Skript ZUG Teil 1, S. 38–39" },
     { "id": "orv-lysosom-enzyme", "type": "multiple", "question": "Welche Aussagen zum Aufbau der **Lysosomen** treffen laut VL 4 zu?",
       "options": [
         { "text": "Sie sind von einer einfachen Membran umgeben", "correct": true },
-        { "text": "Sie enthalten spezifische Transportproteine für den Austausch von Ionen und Molekülen", "correct": true },
-        { "text": "Sie enthalten Dutzende hydrolytische Enzyme, darunter Proteasen, Lipasen und Glykosidasen", "correct": true },
-        { "text": "Unverdauliche Reste häufen sich mit dem Alter als „Alterspigment“ an", "correct": true },
+        { "text": "Sie enthalten Transportproteine für Ionen und Moleküle", "correct": true },
+        { "text": "Sie enthalten Dutzende hydrolytische Enzyme", "correct": true },
+        { "text": "Unverdauliche Reste häufen sich als „Alterspigment“ an", "correct": true },
         { "text": "Ihre Enzyme sind bei neutralem pH am aktivsten", "explain": "Lysosomale Enzyme sind nur im sauren pH aktiv." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 40" },
+      ],
+      "explanation": "Genauer: Sie enthalten spezifische Transportproteine für den Austausch von Ionen und Molekülen • Sie enthalten Dutzende hydrolytische Enzyme, darunter Proteasen, Lipasen und Glykosidasen.", "source": "VL-Skript ZUG Teil 1, S. 40" },
     { "id": "orv-lysosom-biogenese", "type": "order", "question": "Bringe die Biogenese eines Lysosoms in die richtige Reihenfolge.",
       "items": [
         "Synthese der Enzyme im rauen ER",
@@ -201,27 +213,30 @@
       ], "explanation": "Fehler im Man-6-P oder im Rezeptor führen zu lysosomalen Erkrankungen.", "source": "VL-Skript ZUG Teil 1, S. 41" },
     { "id": "orv-sekundaer-lysosom", "type": "single", "question": "Wie entsteht laut Skript ein **sekundäres Lysosom**?",
       "options": [
-        { "text": "Durch Endozytose entstandene Endosomen verschmelzen mit primären Lysosomen", "correct": true },
-        { "text": "Durch Knospung aus Peroxisomen" },
-        { "text": "Durch Teilung eines Mitochondriums" },
-        { "text": "Direkt aus dem cis-Golgi-Netzwerk" }
+        { "text": "Durch Verschmelzung von Endosomen mit primären Lysosomen", "correct": true },
+        { "text": "Durch Verschmelzung von Peroxisomen mit Mitochondrien" },
+        { "text": "Durch Teilung und Ansäuerung eines Mitochondriums" },
+        { "text": "Durch direkte Knospung aus dem cis-Golgi-Netzwerk" }
       ], "explanation": "Beispiel: Makrophagen.", "source": "VL-Skript ZUG Teil 1, S. 42" },
     { "id": "orv-sarkoidose", "type": "multiple", "question": "Welche Aussagen zur **sarkoidalen Granulomatose** treffen laut Skript zu?",
       "options": [
-        { "text": "Chronische Entzündungskrankheit, die verschiedene Organe befallen kann", "correct": true },
+        { "text": "Chronische Entzündung, die verschiedene Organe befallen kann", "correct": true },
         { "text": "Überreaktion des Immunsystems mit Bildung von Granulomen", "correct": true },
-        { "text": "Ursache: kontinuierliche T-Zell-Reaktion oder nicht beseitigbares Fremdmaterial bzw. Erreger", "correct": true },
+        { "text": "Ursache ist eine anhaltende T-Zell-Reaktion oder ein Fremdkörper", "correct": true },
         { "text": "Folge können Nekrose und Fibrose sein", "correct": true },
-        { "text": "Ursache ist ein Defekt der Katalase" }
-      ], "source": "VL-Skript ZUG Teil 1, S. 41" },
+        { "text": "Ursache ist ein Defekt der peroxisomalen Katalase" },
+        { "text": "Folge ist die Speicherung von Sphingomyelin in Neuronen" }
+      ],
+      "explanation": "Genauer: Ursache: kontinuierliche T-Zell-Reaktion oder nicht beseitigbares Fremdmaterial bzw. Erreger.", "source": "VL-Skript ZUG Teil 1, S. 41" },
     { "id": "orv-gaucher", "type": "multiple", "question": "Welche Aussagen zum **Morbus Gaucher** treffen laut Skript zu?",
       "options": [
         { "text": "Autosomal-rezessiv, Prävalenz ca. 1:57.000", "correct": true },
-        { "text": "Glukozerebroside reichern sich in Makrophagen und Monozyten an", "correct": true },
-        { "text": "Es gibt akute und chronische Formen (Typ 1, 2, 3)", "correct": true },
-        { "text": "Symptome: Erschöpfung, Blutarmut, Raumforderungen v. a. in Milz, Leber, Lunge", "correct": true },
-        { "text": "Defekt der Sphingomyelinase", "explain": "Das ist Niemann-Pick. Bei Gaucher ist die Beta-Glukozerebrosidase defekt." }
-      ], "source": "VL-Skript ZUG Teil 1, S. 42" },
+        { "text": "Glukozerebroside reichern sich in Makrophagen an", "correct": true },
+        { "text": "Es gibt akute und chronische Formen", "correct": true },
+        { "text": "Symptome sind Erschöpfung, Blutarmut, große Milz und Leber", "correct": true },
+        { "text": "Ursache ist ein Defekt der sauren Sphingomyelinase", "explain": "Das ist Niemann-Pick. Bei Gaucher ist die Beta-Glukozerebrosidase defekt." }
+      ],
+      "explanation": "Genauer: Es gibt akute und chronische Formen (Typ 1, 2, 3) • Symptome: Erschöpfung, Blutarmut, Raumforderungen v. a. in Milz, Leber, Lunge.", "source": "VL-Skript ZUG Teil 1, S. 42" },
     { "id": "orv-niemann-pick", "type": "multiple", "question": "Welche Aussagen zur **Niemann-Pick-Krankheit** treffen laut Skript zu?",
       "options": [
         { "text": "Autosomal-rezessiv, Prävalenz ca. 1:218.000", "correct": true },
@@ -248,11 +263,11 @@
       ], "explanation": "Die Rezeptoren werden zur Plasmamembran recycelt.", "source": "VL-Skript ZUG Teil 1, S. 43" },
     { "id": "orv-rezeptor-entkopplung", "type": "single", "question": "Wodurch werden Ligand und Rezeptor im Endosom laut Skript **entkoppelt**?",
       "options": [
-        { "text": "Durch spontanen Einbau von H^+^-Pumpen, der pH sinkt", "correct": true },
-        { "text": "Durch einen Anstieg des pH auf 9" },
+        { "text": "Durch Einbau von H^+^-Pumpen und sinkenden pH", "correct": true },
+        { "text": "Durch Einbau von OH^−^-Pumpen und steigenden pH" },
         { "text": "Durch Bindung von Ca^2+^ an Synaptotagmin" },
-        { "text": "Durch Ubiquitinierung des Liganden" }
-      ], "explanation": "Beispiel Transferrin: Im sauren Milieu früher Endosomen löst sich Fe^3+^ vom Transferrin.", "source": "VL-Skript ZUG Teil 1, S. 44" },
+        { "text": "Durch Ubiquitinierung des gebundenen Liganden" }
+      ], "explanation": "Beispiel Transferrin: Im sauren Milieu früher Endosomen löst sich Fe^3+^ vom Transferrin. Genauer: Durch spontanen Einbau von H^+^-Pumpen, der pH sinkt.", "source": "VL-Skript ZUG Teil 1, S. 44" },
     { "id": "orv-fh-klassen", "type": "matching", "question": "Ordne die Klassen der **familiären Hypercholesterinämie** ihrem Defekt zu.",
       "pairs": [
         { "left": "Klasse 1", "right": "Wenig LDL-Rezeptoren verfügbar" },
@@ -280,11 +295,11 @@
       ], "source": "VL-Skript ZUG Teil 1, S. 46" },
     { "id": "orv-d-aminosaeure", "type": "single", "question": "Wofür ist die **D-Aminosäure-Oxidase** laut Skript ein Indiz?",
       "options": [
-        { "text": "Für die frühe Evolution der Peroxisomen als Schutz vor hohen Sauerstoffradikal-Konzentrationen", "correct": true },
-        { "text": "Für die Endosymbiontenhypothese der Mitochondrien" },
-        { "text": "Für die Herkunft der Lysosomen aus dem Golgi" },
-        { "text": "Für eine bakterielle Infektion der Zelle" }
-      ], "explanation": "Beim Menschen kommen fast ausschließlich L-Aminosäuren vor.", "source": "VL-Skript ZUG Teil 1, S. 46" },
+        { "text": "Für die frühe Evolution der Peroxisomen als Schutz vor Radikalen", "correct": true },
+        { "text": "Für die Abstammung der Mitochondrien von aeroben Bakterien" },
+        { "text": "Für die Entstehung der Lysosomen aus Vesikeln des Golgi" },
+        { "text": "Für eine bakterielle Infektion der Zelle mit Abwehrreaktion" }
+      ], "explanation": "Beim Menschen kommen fast ausschließlich L-Aminosäuren vor. Genauer: Für die frühe Evolution der Peroxisomen als Schutz vor hohen Sauerstoffradikal-Konzentrationen.", "source": "VL-Skript ZUG Teil 1, S. 46" },
     { "id": "orv-zellweger-details", "type": "multiple", "question": "Welche Aussagen zum **Zellweger-Syndrom** treffen laut Skript zu?",
       "options": [
         { "text": "Prävalenz ca. 1:100.000", "correct": true },
@@ -300,10 +315,10 @@
       ], "explanation": "Gemeinsam: kongenitale Knochenverkalkungen in Gelenknähe. RCDP: Wirbelveränderungen, Hautläsionen, schwere geistige Retardierung. N-RCDP: Kleinwuchs, Ichthyosen.", "source": "VL-Skript ZUG Teil 1, S. 48" },
     { "id": "orv-pex7", "type": "single", "question": "Was kodiert das bei RCDP betroffene **PEX7**-Gen?",
       "options": [
-        { "text": "Einen Rezeptor für den Proteintransport aus dem Zytoplasma in die Peroxisomen", "correct": true },
-        { "text": "Die lysosomale Sphingomyelinase" },
-        { "text": "Einen Chloridkanal" },
-        { "text": "Den LDL-Rezeptor" }
+        { "text": "Einen Rezeptor für den Proteinimport in Peroxisomen", "correct": true },
+        { "text": "Ein saures Enzym für den Lipidabbau in Lysosomen" },
+        { "text": "Einen Kanal für den Chloridtransport in Drüsenzellen" },
+        { "text": "Einen Rezeptor für die Aufnahme von LDL ins Zytosol" }
       ], "source": "VL-Skript ZUG Teil 1, S. 48" },
     { "id": "orv-cytosol-prozesse", "type": "multiple", "question": "Welche Prozesse laufen laut Skript hauptsächlich im **Cytosol** ab?",
       "options": [

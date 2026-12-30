@@ -116,7 +116,7 @@
       "image": "images/ds-rm-neurone.jpg",
       "options": [
         {
-          "text": "Raues ER (Nissl-Schollen)",
+          "text": "Raues ER",
           "correct": true
         },
         {
@@ -128,7 +128,7 @@
           "explain": "Lipofuszin ist bräunliches Abnutzungspigment, keine basophile Scholle."
         },
         {
-          "text": "Zellkerne von Gliazellen",
+          "text": "Gliakerne",
           "explain": "Gliakerne liegen außerhalb der Neurone im Neuropil."
         }
       ],
@@ -143,7 +143,7 @@
       "image": "images/ds-rm-neurone.jpg",
       "options": [
         {
-          "text": "Das Axon enthält kein raues ER (keine Nissl-Substanz).",
+          "text": "Das Axon enthält kein raues ER.",
           "correct": true
         },
         {
@@ -240,19 +240,19 @@
       "image": "images/ds-rm-weisse-substanz.jpg",
       "options": [
         {
-          "text": "Quer getroffene Axone mit Myelinscheiden",
+          "text": "Axone mit Myelinscheiden",
           "correct": true
         },
         {
-          "text": "Perikarya von Neuronen",
+          "text": "Perikarya kleiner Neurone",
           "explain": "Perikarya liegen in der grauen Substanz und sind viel größer."
         },
         {
-          "text": "Kapillaren",
+          "text": "Kapillaren mit Endothel",
           "explain": "Kapillaren gibt es, aber die vielen gleichförmigen Ringe sind Nervenfasern."
         },
         {
-          "text": "Fettzellen",
+          "text": "Fettzellen mit Septen",
           "explain": "Im ZNS gibt es kein Fettgewebe."
         }
       ],
@@ -267,24 +267,27 @@
       "image": "images/ds-rm-weisse-substanz.jpg",
       "options": [
         {
-          "text": "Es wird von Fortsätzen der Oligodendrozyten gebildet.",
+          "text": "Fortsätze der Oligodendrozyten bilden es.",
           "correct": true
         },
         {
-          "text": "Ein Oligodendrozyt kann Internodien von bis zu 50 Axonen bilden.",
+          "text": "Eine Gliazelle kann viele Axone umhüllen.",
           "correct": true
         },
         {
-          "text": "Es ist nicht von einer Basallamina umgeben.",
+          "text": "Eine Basallamina fehlt außen.",
           "correct": true
         },
         {
-          "text": "Es hat keine Schmidt-Lantermann-Inzisuren.",
+          "text": "Schmidt-Lantermann-Inzisuren fehlen.",
           "correct": true
         },
         {
-          "text": "Es wird von Schwann-Zellen gebildet.",
+          "text": "Schwann-Zellen bilden es um je ein Axon.",
           "explain": "Schwann-Zellen myelinisieren im PNS."
+        },
+        {
+          "text": "Remak-Zellen bilden es um mehrere Axone."
         }
       ],
       "explanation": "**Präparat:** Weiße Substanz des Rückenmarks (Klüver-Barrera), starke Vergrößerung.\n\n**Woran du es erkennst:** Dicht an dicht liegen kleine Ringe: in der Mitte jeweils ein helles Axon, darum ein blauer Ring aus Myelin. Das sind quer getroffene, myelinisierte Nervenfasern, also weiße Substanz. Große Nervenzellkörper fehlen.\n\n**Hintergrund:** Myelin im ZNS: von Fortsätzen der Oligodendrozyten gebildet, ein Oligodendrozyt bildet Internodien an bis zu 50 Axonen, keine Basallamina, keine Schmidt-Lantermann-Inzisuren.",

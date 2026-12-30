@@ -4,27 +4,31 @@
   "questions": [
     { "id": "tbv-tumor-begriff", "type": "single", "question": "Was bezeichnet der Begriff **Tumor** laut Skript?",
       "options": [
-        { "text": "Körpereigene Zellen, die sich selbstständig vermehren können (Geschwulst, Volumenzunahme)", "correct": true },
-        { "text": "Ausschließlich bösartige Neubildungen" },
-        { "text": "Eine Infektion mit Viren" },
-        { "text": "Jede Entzündung" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 152" },
+        { "text": "Eine Volumenzunahme durch selbstständig wachsende Körperzellen", "correct": true },
+        { "text": "Eine Neubildung, die in jedem Fall bösartig ist und streut" },
+        { "text": "Eine Infektion mit Viren, die Körperzellen zerstören" },
+        { "text": "Eine Entzündung, bei der Immunzellen ins Gewebe einwandern" }
+      ],
+      "explanation": "Genauer: Körpereigene Zellen, die sich selbstständig vermehren können (Geschwulst, Volumenzunahme).", "source": "VL-Skript ZUG Teil 2, S. 152" },
     { "id": "tbv-boesartig", "type": "multiple", "question": "Welche Merkmale haben **bösartige** Tumore laut Skript?",
       "options": [
-        { "text": "Meist schnelles Wachstum mit Infiltration bzw. Invasion", "correct": true },
-        { "text": "Keine oder nur unvollständige Kapsel", "correct": true },
-        { "text": "Ausbreitung entlang von Nerven und in Lymph- und Blutgefäßen (Metastasen)", "correct": true },
-        { "text": "Sie können nach Entfernung wiederkehren (Rezidiv)", "correct": true },
-        { "text": "Sie sind immer gut vom umliegenden Gewebe abgrenzbar", "explain": "Das gilt für gutartige Tumore." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 152" },
+        { "text": "Meist wachsen sie schnell und infiltrierend", "correct": true },
+        { "text": "Sie haben keine oder nur eine unvollständige Kapsel", "correct": true },
+        { "text": "Sie breiten sich in Lymph- und Blutgefäßen aus", "correct": true },
+        { "text": "Sie können nach der Entfernung wiederkehren", "correct": true },
+        { "text": "Sie sind immer gut vom umliegenden Gewebe abgrenzbar", "explain": "Das gilt für gutartige Tumore." },
+        { "text": "Sie bestehen immer aus hoch differenzierten Zellen" }
+      ],
+      "explanation": "Genauer: Meist schnelles Wachstum mit Infiltration bzw. Invasion • Ausbreitung entlang von Nerven und in Lymph- und Blutgefäßen (Metastasen).", "source": "VL-Skript ZUG Teil 2, S. 152" },
     { "id": "tbv-dignitaet-kriterien", "type": "multiple", "question": "Nach welchen Kriterien beurteilt man laut Skript die **Dignität**?",
       "options": [
         { "text": "Wachstumsrate", "correct": true },
         { "text": "Ausbreitung", "correct": true },
-        { "text": "Histologie (differenziert vs. undifferenziert)", "correct": true },
+        { "text": "Histologie", "correct": true },
         { "text": "Kompression vs. Invasion", "correct": true },
-        { "text": "Blutgruppe des Patienten" }
-      ], "explanation": "Klassifikation: UICC-Stadien und TNM-Klassifikation.", "source": "VL-Skript ZUG Teil 2, S. 152" },
+        { "text": "Blutgruppe" },
+        { "text": "Körpergröße" }
+      ], "explanation": "Klassifikation: UICC-Stadien und TNM-Klassifikation. Genauer: Histologie (differenziert vs. undifferenziert).", "source": "VL-Skript ZUG Teil 2, S. 152" },
     { "id": "tbv-etymologie", "type": "matching", "question": "Ordne die Wortherkunft zu.",
       "pairs": [
         { "left": "Karzinom", "right": "Griech. „karkinos“ = Krebs" },
@@ -33,11 +37,11 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 152" },
     { "id": "tbv-ebv", "type": "single", "question": "Welche Erkrankung löst das **Epstein-Barr-Virus** u. a. aus?",
       "options": [
-        { "text": "Das Pfeiffersche Drüsenfieber, im weiteren Verlauf Lymphknotenkrebs v. a. bei geschwächtem Immunsystem", "correct": true },
+        { "text": "Pfeiffersches Drüsenfieber", "correct": true },
         { "text": "Gebärmutterhalskrebs" },
-        { "text": "Hepatitis B" },
-        { "text": "Kaposi-Sarkom bei Gesunden" }
-      ], "explanation": "EBV gehört zur Gruppe der Herpesviren.", "source": "VL-Skript ZUG Teil 2, S. 153" },
+        { "text": "Chronische Hepatitis B" },
+        { "text": "Erworbene Immunschwäche" }
+      ], "explanation": "EBV gehört zur Gruppe der Herpesviren. Genauer: Das Pfeiffersche Drüsenfieber, im weiteren Verlauf Lymphknotenkrebs v. a. bei geschwächtem Immunsystem.", "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tbv-viren-uebertragung", "type": "matching", "question": "Ordne die Viren ihrer im Skript genannten Eigenschaft zu.",
       "pairs": [
         { "left": "HBV", "right": "Häufigste Infektionskrankheit weltweit, Impfung verfügbar" },
@@ -47,49 +51,59 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tbv-mutationsrate", "type": "multiple", "question": "Warum haben Krebszellen laut Skript eine **erhöhte Mutationsrate**?",
       "options": [
-        { "text": "Erhöhte Empfindlichkeit gegenüber mutagenen Agenzien", "correct": true },
-        { "text": "Reduzierte genomische Reparaturmechanismen", "correct": true },
-        { "text": "Beeinträchtigte Systeme, die geschädigte Zellen zur Seneszenz oder Apoptose zwingen", "correct": true },
-        { "text": "Weil sie sich nie teilen" }
-      ], "explanation": "Mehrstufige Tumorprogression ist eine Reihe klonaler Erweiterungen.", "source": "VL-Skript ZUG Teil 2, S. 153" },
+        { "text": "Sie sind empfindlicher gegenüber mutagenen Stoffen", "correct": true },
+        { "text": "Ihre Reparaturmechanismen sind reduziert", "correct": true },
+        { "text": "Ihre Systeme für Seneszenz und Apoptose sind gestört", "correct": true },
+        { "text": "Sie replizieren ihre DNA vor der Teilung nicht mehr" },
+        { "text": "Sie besitzen zusätzliche Kopien aktiver Tumorsuppressoren" }
+      ], "explanation": "Mehrstufige Tumorprogression ist eine Reihe klonaler Erweiterungen. Genauer: Beeinträchtigte Systeme, die geschädigte Zellen zur Seneszenz oder Apoptose zwingen.", "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tbv-onko-suppressor", "type": "single", "question": "Was sagt das Skript über **Onkogene und Tumorsuppressorgene**?",
       "options": [
-        { "text": "Sie kommen häufig innerhalb der gleichen Hauptsignalwege vor", "correct": true },
+        { "text": "Sie liegen häufig im selben Hauptsignalweg", "correct": true },
         { "text": "Sie liegen immer auf demselben Chromosom" },
-        { "text": "Sie kommen nur in Viren vor" },
-        { "text": "Sie haben nichts mit Signalwegen zu tun" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 153" },
+        { "text": "Sie kommen nur im Genom von Viren vor" },
+        { "text": "Sie sind an keinem Signalweg beteiligt" }
+      ],
+      "explanation": "Genauer: Sie kommen häufig innerhalb der gleichen Hauptsignalwege vor.", "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tbv-lokal", "type": "multiple", "question": "Welche **lokalen Komplikationen** von Tumoren nennt das Skript?",
       "options": [
-        { "text": "Kompression von Gefäßen oder Darmabschnitten, Nekrose, Ileus", "correct": true },
+        { "text": "Kompression von Darmabschnitten mit Ileus", "correct": true },
         { "text": "Gallerückstau mit Ikterus", "correct": true },
         { "text": "Harnstauungsniere", "correct": true },
         { "text": "Peritonitis nach Durchbruch der Darmwand", "correct": true },
-        { "text": "Tumorkachexie", "explain": "Systemische Komplikation." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 154" },
+        { "text": "Tumorkachexie mit Gewichtsverlust", "explain": "Systemische Komplikation." },
+        { "text": "Fieber durch Zytokine des Tumors" }
+      ],
+      "explanation": "Genauer: Kompression von Gefäßen oder Darmabschnitten, Nekrose, Ileus.", "source": "VL-Skript ZUG Teil 2, S. 154" },
     { "id": "tbv-systemisch", "type": "multiple", "question": "Welche **systemischen Komplikationen** nennt das Skript?",
       "options": [
-        { "text": "Anämie durch Blutung oder Verdrängung blutbildender Knochenmarkszellen", "correct": true },
+        { "text": "Anämie", "correct": true },
         { "text": "Erhöhtes Infektionsrisiko", "correct": true },
-        { "text": "Fieber durch fieberauslösende Substanzen des Tumors (z. B. Zytokine)", "correct": true },
-        { "text": "Tumorkachexie (Gewichtsverlust)", "correct": true },
-        { "text": "Fistelbildung zwischen Darm und Harnblase", "explain": "Lokale Komplikation." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 154" },
+        { "text": "Fieber durch Zytokine", "correct": true },
+        { "text": "Tumorkachexie", "correct": true },
+        { "text": "Fistelbildung zwischen Darm und Harnblase", "explain": "Lokale Komplikation." },
+        { "text": "Harnstauungsniere" }
+      ],
+      "explanation": "Genauer: Anämie durch Blutung oder Verdrängung blutbildender Knochenmarkszellen.", "source": "VL-Skript ZUG Teil 2, S. 154" },
     { "id": "tbv-behandlung", "type": "multiple", "question": "Welche **Behandlungsstrategien** nennt das Skript?",
       "options": [
         { "text": "Operation", "correct": true },
         { "text": "Strahlen- und Chemotherapie", "correct": true },
-        { "text": "Knochenmarks- und Stammzelltherapie", "correct": true },
-        { "text": "Zielgerichtete Therapien, z. B. Iressa bei Lungenkrebs", "correct": true },
-        { "text": "Palliativ- und Schmerztherapie", "correct": true }
+        { "text": "Stammzelltherapie", "correct": true },
+        { "text": "Zielgerichtete Therapien, z. B. Iressa", "correct": true },
+        { "text": "Palliativtherapie", "correct": true },
+        { "text": "Regelmäßige Antibiotikagabe" },
+        { "text": "Gabe von Wachstumsfaktoren wie EGF" }
       ], "explanation": "Die Strategie richtet sich nach Art, Lage, Größe des Tumors sowie Alter und Allgemeinzustand.", "source": "VL-Skript ZUG Teil 2, S. 154" },
     { "id": "tbv-gewebe-normal", "type": "multiple", "question": "Wie verhalten sich **normale Zellen im Gewebeverband** laut Skript?",
       "options": [
-        { "text": "Sie teilen sich, wenn es benötigt wird (z. B. Darmepithel)", "correct": true },
+        { "text": "Sie teilen sich, wenn es benötigt wird", "correct": true },
         { "text": "Sie teilen sich nicht, wenn es nicht notwendig ist", "correct": true },
-        { "text": "Sie sterben, wenn es erforderlich ist (z. B. in der Embryonalentwicklung)", "correct": true },
-        { "text": "Sie teilen sich unbegrenzt mit Telomerase" , "explain": "Unbegrenzte Selbstreplikation ist ein Merkmal von Krebszellen." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 155" },
+        { "text": "Sie sterben, wenn es erforderlich ist", "correct": true },
+        { "text": "Sie teilen sich unbegrenzt mithilfe von Telomerase" , "explain": "Unbegrenzte Selbstreplikation ist ein Merkmal von Krebszellen." },
+        { "text": "Sie wandern in Blutgefäße und fremde Organe ein" }
+      ],
+      "explanation": "Genauer: Sie sterben, wenn es erforderlich ist (z. B. in der Embryonalentwicklung).", "source": "VL-Skript ZUG Teil 2, S. 155" },
     { "id": "tbv-nischen", "type": "matching", "question": "Ordne die Stammzellen ihrer geschützten Nische zu.",
       "pairs": [
         { "left": "Hämatopoetische Stammzellen", "right": "Im Knochen, Schutz vor ionisierender Strahlung" },
@@ -97,17 +111,18 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 155" },
     { "id": "tbv-membranpumpen", "type": "single", "question": "Warum machen **Membranpumpen** Tumorstammzellen beinahe unverwundbar?",
       "options": [
-        { "text": "Sie transportieren potenzielle Mutagene und damit auch Chemotherapeutika effizient aus der Zelle", "correct": true },
+        { "text": "Sie schaffen Chemotherapeutika aus der Zelle", "correct": true },
         { "text": "Sie pumpen Sauerstoff in die Zelle" },
-        { "text": "Sie verhindern die Angiogenese" },
-        { "text": "Sie aktivieren das Immunsystem" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 155" },
+        { "text": "Sie verhindern die Bildung neuer Gefäße" },
+        { "text": "Sie locken Immunzellen als Schutz an" }
+      ],
+      "explanation": "Genauer: Sie transportieren potenzielle Mutagene und damit auch Chemotherapeutika effizient aus der Zelle.", "source": "VL-Skript ZUG Teil 2, S. 155" },
     { "id": "tbv-fehlerrate", "type": "single", "question": "Wie hoch ist laut Skript die **Fehlerrate** von DNA-Replikation und Reparatur?",
       "options": [
-        { "text": "Ca. 1 Fehler pro 10^9^ bis 10^10^ kopierten Nukleotiden", "correct": true },
-        { "text": "Ca. 1 Fehler pro 1000 Nukleotiden" },
-        { "text": "Ca. 1 Fehler pro Gen und Zellteilung" },
-        { "text": "Die Replikation ist fehlerfrei" }
+        { "text": "Ca. 1 Fehler pro 10^9^ bis 10^10^ Nukleotiden", "correct": true },
+        { "text": "Ca. 1 Fehler pro 10^3^ bis 10^4^ Nukleotiden" },
+        { "text": "Ca. 1 Fehler pro 10^5^ bis 10^6^ Nukleotiden" },
+        { "text": "Ca. 1 Fehler pro 10^15^ bis 10^16^ Nukleotiden" }
       ], "explanation": "Das entspricht etwa 10^-6^ bis 10^-7^ Mutationen pro Gen und Zellteilung.", "source": "VL-Skript ZUG Teil 2, S. 156" },
     { "id": "tbv-groesse", "type": "multiple", "question": "Welche Aussagen zu Körpergröße, Lebensstil und Krebsrisiko macht das Skript?",
       "options": [

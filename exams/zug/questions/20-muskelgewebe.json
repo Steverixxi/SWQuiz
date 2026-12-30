@@ -17,11 +17,12 @@
       "type": "single",
       "question": "Wie heißen die Zellverbindungen zwischen Herzmuskelzellen?",
       "options": [
-        { "text": "Glanzstreifen (Disci intercalares)", "correct": true },
+        { "text": "Glanzstreifen", "correct": true },
         { "text": "Z-Scheiben" },
         { "text": "Triaden" },
         { "text": "Sarkolemmfalten" }
-      ]
+      ],
+      "explanation": "Genauer: Glanzstreifen (Disci intercalares)."
     },
     {
       "id": "mu-huellen",
@@ -35,9 +36,9 @@
       "question": "Was ist ein Sarkomer?",
       "options": [
         { "text": "Der Abschnitt einer Myofibrille zwischen zwei Z-Linien", "correct": true },
-        { "text": "Der Abschnitt zwischen zwei M-Linien" },
-        { "text": "Eine ganze Muskelfaser" },
-        { "text": "Ein Bündel aus mehreren Muskelfasern" }
+        { "text": "Der Abschnitt einer Myofibrille zwischen zwei M-Linien" },
+        { "text": "Der Abschnitt einer Muskelfaser zwischen zwei Triaden" },
+        { "text": "Ein Bündel aus Muskelfasern zwischen zwei Septen" }
       ],
       "explanation": "Ruhelänge ca. 2,2 µm."
     },
@@ -71,12 +72,12 @@
       "type": "single",
       "question": "Welche Funktion hat Titin im Sarkomer?",
       "options": [
-        { "text": "Es reicht von der M- zur Z-Linie und wirkt in der I-Bande als elastische Feder", "correct": true },
-        { "text": "Es verhindert die Depolymerisation der Aktinfilamente am Plus-Ende" },
-        { "text": "Es ist das Motorprotein der dicken Filamente" },
-        { "text": "Es speichert Calcium" }
+        { "text": "Es wirkt in der I-Bande als elastische Feder", "correct": true },
+        { "text": "Es verhindert den Abbau der Aktinfilamente am Plus-Ende" },
+        { "text": "Es wirkt in der A-Bande als Motorprotein" },
+        { "text": "Es bindet und speichert Calcium in der H-Zone" }
       ],
-      "explanation": "Am Plus-Ende verhindert Cap-Z die Depolymerisation. Motorprotein der dicken Filamente ist Myosin II."
+      "explanation": "Am Plus-Ende verhindert Cap-Z die Depolymerisation. Motorprotein der dicken Filamente ist Myosin II. Genauer: Es reicht von der M- zur Z-Linie und wirkt in der I-Bande als elastische Feder."
     },
     {
       "id": "mu-filamente",

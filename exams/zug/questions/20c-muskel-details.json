@@ -12,11 +12,12 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 60–61" },
     { "id": "muz-sarkoplasma", "type": "single", "question": "Woraus besteht das **Sarkoplasma** der Skelettmuskelfaser vor allem, und wie färbt es sich?",
       "options": [
-        { "text": "Vor allem aus Mitochondrien und Myofibrillen, eosinophil, enthält Myoglobin", "correct": true },
-        { "text": "Vor allem aus rER, stark basophil" },
-        { "text": "Aus Fetttropfen, ungefärbt" },
-        { "text": "Aus Kollagen, blau" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 61" },
+        { "text": "Vor allem aus Mitochondrien und Myofibrillen, eosinophil", "correct": true },
+        { "text": "Vor allem aus rauem ER und Ribosomen, stark basophil" },
+        { "text": "Vor allem aus Fetttropfen und Glykogen, ungefärbt" },
+        { "text": "Vor allem aus Kollagen und Elastin, in HE blau" }
+      ],
+      "explanation": "Genauer: Vor allem aus Mitochondrien und Myofibrillen, eosinophil, enthält Myoglobin.", "source": "VL-Skript ZUG Teil 2, S. 61" },
     { "id": "muz-er-skm", "type": "matching", "question": "Ordne die Ausprägung der Organellen in der Skelettmuskelfaser zu.",
       "pairs": [
         { "left": "Glattes ER", "right": "Hochentwickelt (Ca^2+^-Speicher)" },
@@ -53,18 +54,21 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 68" },
     { "id": "muz-regeneration", "type": "multiple", "question": "Welche Aussagen zur **Regeneration der Skelettmuskulatur** treffen laut Skript zu?",
       "options": [
-        { "text": "Leicht geschädigte Fasern regenerieren, wenn Zellmembran, Basallamina sowie Blut- und Nervenversorgung intakt sind", "correct": true },
-        { "text": "Stark geschädigtes Muskelgewebe wird meist durch bindegewebiges Narbengewebe ersetzt", "correct": true },
-        { "text": "Satellitenzellen liegen innerhalb der Basallamina der Muskelfaser", "correct": true },
-        { "text": "Skelettmuskulatur regeneriert generell sehr gut und vollständig" }
-      ], "explanation": "Forschung an Satellitenzellen dient neuen Therapien der Muskeldystrophien.", "source": "VL-Skript ZUG Teil 2, S. 69" },
+        { "text": "Leicht geschädigte Fasern regenerieren bei intakter Basallamina", "correct": true },
+        { "text": "Stark geschädigtes Gewebe wird meist durch Narben ersetzt", "correct": true },
+        { "text": "Satellitenzellen liegen innerhalb der Basallamina", "correct": true },
+        { "text": "Auch stark geschädigtes Gewebe regeneriert meist vollständig" },
+        { "text": "Neue Fasern entstehen durch Teilung der reifen Muskelfasern" }
+      ], "explanation": "Forschung an Satellitenzellen dient neuen Therapien der Muskeldystrophien. Genauer: Leicht geschädigte Fasern regenerieren, wenn Zellmembran, Basallamina sowie Blut- und Nervenversorgung intakt sind.", "source": "VL-Skript ZUG Teil 2, S. 69" },
     { "id": "muz-herz-masse", "type": "multiple", "question": "Welche Maße der **Herzmuskulatur** nennt das Skript?",
       "options": [
-        { "text": "Kardiomyozyten 50–120 µm lang und 15–20 µm dick", "correct": true },
-        { "text": "Sarkomere bis ca. 2,5 µm lang", "correct": true },
-        { "text": "Mitochondrien bis ca. 8 µm lang (bis 3-mal so lang wie ein Sarkomer)", "correct": true },
-        { "text": "Kardiomyozyten mehrere cm lang" , "explain": "Das gilt für Skelettmuskelfasern." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 70" },
+        { "text": "Kardiomyozyten sind 50–120 µm lang", "correct": true },
+        { "text": "Sarkomere sind bis ca. 2,5 µm lang", "correct": true },
+        { "text": "Mitochondrien sind bis ca. 8 µm lang", "correct": true },
+        { "text": "Kardiomyozyten sind mehrere cm lang" , "explain": "Das gilt für Skelettmuskelfasern." },
+        { "text": "Sarkomere sind bis ca. 25 µm lang" }
+      ],
+      "explanation": "Genauer: Kardiomyozyten 50–120 µm lang und 15–20 µm dick • Mitochondrien bis ca. 8 µm lang (bis 3-mal so lang wie ein Sarkomer).", "source": "VL-Skript ZUG Teil 2, S. 70" },
     { "id": "muz-herz-kern", "type": "multiple", "question": "Welche Aussagen zum **Kern der Herzmuskelzelle** treffen laut Skript zu?",
       "options": [
         { "text": "Kissenförmig, im Zentrum, selten 2 Kerne", "correct": true },
@@ -75,17 +79,18 @@
     { "id": "muz-glanzstreifen-lage", "type": "single", "question": "In welchem Abschnitt des **Glanzstreifens** liegen die großen Nexus (Connexin 43)?",
       "options": [
         { "text": "In den longitudinalen Anteilen", "correct": true },
-        { "text": "In den transversalen Anteilen zusammen mit den Fasciae adhaerentes", "explain": "Dort liegen Fasciae adhaerentes und Desmosomen." },
-        { "text": "Im Zellkern" },
+        { "text": "In den transversalen Anteilen", "explain": "Dort liegen Fasciae adhaerentes und Desmosomen." },
+        { "text": "In den Desmosomen" },
         { "text": "An den T-Tubuli" }
       ], "explanation": "So breitet sich die elektrische Erregung verzögerungsfrei aus.", "source": "VL-Skript ZUG Teil 2, S. 71" },
     { "id": "muz-fascia-adhaerens", "type": "single", "question": "Welcher Struktur der Skelettmuskelfaser entspricht die **Fascia adhaerens** im Glanzstreifen?",
       "options": [
-        { "text": "Praktisch einem Z-Streifen (Verankerung der Aktinfilamente, Verbindung über Cadherine)", "correct": true },
+        { "text": "Einem Z-Streifen", "correct": true },
         { "text": "Einer M-Linie" },
         { "text": "Einer Triade" },
-        { "text": "Einem Costamer" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 71" },
+        { "text": "Einer H-Zone" }
+      ],
+      "explanation": "Genauer: Praktisch einem Z-Streifen (Verankerung der Aktinfilamente, Verbindung über Cadherine).", "source": "VL-Skript ZUG Teil 2, S. 71" },
     { "id": "muz-herz-ttubuli", "type": "multiple", "question": "Welche Aussagen zum **T-System des Herzmuskels** treffen laut Skript zu?",
       "options": [
         { "text": "T-Tubuli sind relativ weit und von der Basallamina ausgekleidet", "correct": true },
@@ -110,35 +115,37 @@
       ], "explanation": "Es besteht aus fibrillenarmen, glykogenreichen Herzmuskelzellen mit autonomer (myogener) Erregungsbildung.", "source": "VL-Skript ZUG Teil 2, S. 73" },
     { "id": "muz-glatt-masse", "type": "multiple", "question": "Welche Aussagen zur **glatten Muskelzelle** treffen laut Skript zu?",
       "options": [
-        { "text": "Meist ca. 20–200 µm lang und 3–10 µm dick", "correct": true },
-        { "text": "In kontrahierten Zellen ist der Kern korkenzieherartig verformt", "correct": true },
-        { "text": "Der Kern ist relativ hell mit deutlichem Nukleolus und randständigen Heterochromatinschollen", "correct": true },
-        { "text": "Organellen liegen an den beiden Kernpolen", "correct": true },
-        { "text": "Sie ist ein vielkerniges Synzytium" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 74–75" },
+        { "text": "Sie ist meist ca. 20–200 µm lang und 3–10 µm dick", "correct": true },
+        { "text": "Kontrahiert ist der Kern korkenzieherartig verformt", "correct": true },
+        { "text": "Der Kern ist relativ hell mit deutlichem Nukleolus", "correct": true },
+        { "text": "Die Organellen liegen an den beiden Kernpolen", "correct": true },
+        { "text": "Sie ist ein vielkerniges Synzytium mit randständigen Kernen" }
+      ],
+      "explanation": "Genauer: In kontrahierten Zellen ist der Kern korkenzieherartig verformt • Der Kern ist relativ hell mit deutlichem Nukleolus und randständigen Heterochromatinschollen.", "source": "VL-Skript ZUG Teil 2, S. 74–75" },
     { "id": "muz-glatt-verbindung", "type": "multiple", "question": "Wie sind glatte Muskelzellen laut Skript mit ihrer Umgebung verbunden?",
       "options": [
-        { "text": "Mechanisch v. a. über die EZM einschließlich der Basallamina", "correct": true },
-        { "text": "Mit retikulären Kollagenfasern und Mikrofibrillen elastischer Fasern", "correct": true },
+        { "text": "Vor allem über die EZM und die Basallamina", "correct": true },
+        { "text": "Mit retikulären Fasern und Mikrofibrillen", "correct": true },
         { "text": "In Gefäßwänden mit elastischen Lamellen", "correct": true },
-        { "text": "In Mamille und Haarbalgmuskeln mit kleinen elastischen Sehnen", "correct": true },
-        { "text": "Über Glanzstreifen", "explain": "Glanzstreifen gibt es nur im Herzmuskel." }
-      ], "explanation": "Funktionell können sie über Gap junctions elektromechanisch gekoppelt sein.", "source": "VL-Skript ZUG Teil 2, S. 74" },
+        { "text": "In Haarbalgmuskeln mit kleinen elastischen Sehnen", "correct": true },
+        { "text": "Über Glanzstreifen mit Fascia adhaerens und Desmosomen", "explain": "Glanzstreifen gibt es nur im Herzmuskel." }
+      ], "explanation": "Funktionell können sie über Gap junctions elektromechanisch gekoppelt sein. Genauer: Mechanisch v. a. über die EZM einschließlich der Basallamina.", "source": "VL-Skript ZUG Teil 2, S. 74" },
     { "id": "muz-caldesmon", "type": "single", "question": "Welches Protein fehlt laut Skript am Aktin der glatten Muskulatur, und welches ist dafür besonders?",
       "options": [
-        { "text": "Troponin fehlt, besonderes aktinassoziiertes Protein ist Caldesmon", "correct": true },
+        { "text": "Troponin fehlt, besonders ist Caldesmon", "correct": true },
         { "text": "Tropomyosin fehlt, besonders ist Titin" },
         { "text": "Myosin fehlt, besonders ist Dystrophin" },
         { "text": "Aktin fehlt, besonders ist Desmin" }
       ], "source": "VL-Skript ZUG Teil 2, S. 76" },
     { "id": "muz-glatt-anordnung", "type": "multiple", "question": "Welche Besonderheiten hat der **kontraktile Apparat** der glatten Muskulatur?",
       "options": [
-        { "text": "13–14 Aktinfilamente sind einem Myosinfilament zugeordnet", "correct": true },
-        { "text": "Seitenpolare Myosinfilamente: Köpfe auf beiden Seiten in entgegengesetzte Richtung", "correct": true },
-        { "text": "Die Anordnung erlaubt eine stärkere Verkürzung als im quergestreiften Muskel", "correct": true },
-        { "text": "Glatte Muskelzellen enthalten mehr Aktin als quergestreifte", "correct": true },
-        { "text": "Je 6 Aktinfilamente umgeben ein Myosinfilament", "explain": "Das ist die Anordnung in der A-Bande des Skelettmuskels." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 76" },
+        { "text": "13–14 Aktinfilamente kommen auf ein Myosinfilament", "correct": true },
+        { "text": "Myosinköpfe zeigen seitenpolar in Gegenrichtungen", "correct": true },
+        { "text": "Eine stärkere Verkürzung als im Skelettmuskel ist möglich", "correct": true },
+        { "text": "Sie enthält mehr Aktin als quergestreifte Muskulatur", "correct": true },
+        { "text": "Je 6 Aktinfilamente umgeben regelmäßig ein Myosinfilament", "explain": "Das ist die Anordnung in der A-Bande des Skelettmuskels." }
+      ],
+      "explanation": "Genauer: Seitenpolare Myosinfilamente: Köpfe auf beiden Seiten in entgegengesetzte Richtung • Die Anordnung erlaubt eine stärkere Verkürzung als im quergestreiften Muskel • Glatte Muskelzellen enthalten mehr Aktin als quergestreifte.", "source": "VL-Skript ZUG Teil 2, S. 76" },
     { "id": "muz-glatt-filamente", "type": "matching", "question": "Ordne die Filamente der glatten Muskelzelle ihrer Dicke zu.",
       "pairs": [
         { "left": "Aktinfilamente", "right": "4–8 nm" },
@@ -147,18 +154,19 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 76" },
     { "id": "muz-hormone", "type": "multiple", "question": "Welche **Hormone bzw. Botenstoffe** regulieren laut Skript den Tonus glatter Muskulatur?",
       "options": [
-        { "text": "Oxytocin (Uterus)", "correct": true },
+        { "text": "Oxytocin", "correct": true },
         { "text": "Adrenalin", "correct": true },
         { "text": "Histamin", "correct": true },
         { "text": "Stickstoffmonoxid", "correct": true },
-        { "text": "Insulin" }
+        { "text": "Insulin" },
+        { "text": "Leptin" }
       ], "source": "VL-Skript ZUG Teil 2, S. 77" },
     { "id": "muz-neurogen-nexus", "type": "single", "question": "Warum haben **neurogen regulierte** glatte Muskeln laut Skript kaum Nexus?",
       "options": [
         { "text": "Weil fast jede Zelle selbst innerviert ist", "correct": true },
-        { "text": "Weil sie keine Basallamina besitzen" },
-        { "text": "Weil sie Glanzstreifen besitzen" },
-        { "text": "Weil sie nur hormonell reguliert werden" }
+        { "text": "Weil keine der Zellen eine Basallamina besitzt" },
+        { "text": "Weil die Zellen über Glanzstreifen verbunden sind" },
+        { "text": "Weil die Zellen nur hormonell reguliert werden" }
       ], "explanation": "Bei myogener Regulation lösen Schrittmacherzellen über Gap junctions Kontraktionswellen aus.", "source": "VL-Skript ZUG Teil 2, S. 77" },
     { "id": "muz-veg-transmitter", "type": "matching", "question": "Ordne den Transmitter der vegetativen Innervation glatter Muskulatur zu.",
       "pairs": [

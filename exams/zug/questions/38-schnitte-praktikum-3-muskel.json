@@ -51,11 +51,11 @@
       "question": "Dieses Gewebe zeigt eine regelmäßige Querstreifung aus dunklen und hellen Banden. Woraus bestehen die dunklen Banden?",
       "options": [
         {
-          "text": "A-Banden: Bereich der Myosinfilamente, in dem Myosin und Aktin überlappen",
+          "text": "A-Banden: Bereich der Myosinfilamente",
           "correct": true
         },
         {
-          "text": "I-Banden: hier liegen nur Aktinfilamente",
+          "text": "I-Banden: Bereich nur mit Aktinfilamenten",
           "explain": "Die I-Banden sind die hellen Streifen."
         },
         {
@@ -63,11 +63,11 @@
           "explain": "Die Z-Linie ist nur eine sehr feine Linie in der Mitte der hellen I-Bande."
         },
         {
-          "text": "Glanzstreifen",
+          "text": "Glanzstreifen: Grenzen zwischen den Zellen",
           "explain": "Glanzstreifen gibt es nur in der Herzmuskulatur, als einzelne Querlinien an den Zellgrenzen."
         },
         {
-          "text": "T-Tubuli",
+          "text": "T-Tubuli: Einstülpungen des Sarkolemms",
           "explain": "T-Tubuli sind lichtmikroskopisch nicht sichtbar."
         }
       ],
@@ -115,15 +115,15 @@
       "question": "Was ist der Unterschied zwischen Z-Linie und Z-Scheibe?",
       "options": [
         {
-          "text": "Es ist dieselbe Struktur: „Scheibe“ beschreibt sie in dreidimensionaler Ansicht",
+          "text": "Keiner, „Scheibe“ meint dieselbe Struktur räumlich",
           "correct": true
         },
         {
-          "text": "Die Z-Scheibe liegt in der Mitte der A-Bande",
+          "text": "Die Z-Scheibe liegt dagegen in der Mitte der A-Bande",
           "explain": "Dort liegt die M-Linie."
         },
         {
-          "text": "Die Z-Linie gibt es nur im Herzmuskel"
+          "text": "Die Z-Linie gibt es nur im Herzmuskel, nicht im Skelettmuskel"
         },
         {
           "text": "Die Z-Scheibe besteht aus Myosin, die Z-Linie aus Aktin"
@@ -165,15 +165,15 @@
       "question": "Welche Funktion hat das Makromolekül Titin?",
       "options": [
         {
-          "text": "Es zentriert die Myosinfilamente elastisch zwischen den Aktinfilamenten",
+          "text": "Es zentriert die Myosinfilamente im Sarkomer",
           "correct": true
         },
         {
-          "text": "Es sorgt für Ruhespannung, Elastizität und Stabilität des Sarkomers",
+          "text": "Es sorgt für Ruhespannung und Elastizität",
           "correct": true
         },
         {
-          "text": "Es wirkt durch seine Rückstellkraft einer übermäßigen Dehnung des Sarkomers entgegen",
+          "text": "Es wirkt einer übermäßigen Dehnung entgegen",
           "correct": true
         },
         {
@@ -181,7 +181,7 @@
           "explain": "Die ATPase sitzt im Myosinkopf."
         },
         {
-          "text": "Es bindet Ca^2+^ und gibt die Myosinbindungsstellen frei",
+          "text": "Es bindet Ca^2+^ und gibt die Bindungsstellen frei",
           "explain": "Das ist die Aufgabe von Troponin."
         }
       ],
@@ -194,7 +194,7 @@
       "question": "Was passiert im Sarkomer bei der Kontraktion?",
       "options": [
         {
-          "text": "Der Abstand zwischen zwei Z-Streifen (Sarkomerlänge) wird kürzer",
+          "text": "Der Abstand zwischen zwei Z-Streifen wird kürzer",
           "correct": true
         },
         {
@@ -210,7 +210,7 @@
           "correct": true
         },
         {
-          "text": "Die Aktin- und Myosinfilamente selbst verkürzen sich",
+          "text": "Die Aktin- und Myosinfilamente werden kürzer",
           "explain": "Die Länge der Filamente ändert sich nicht, sie gleiten nur ineinander."
         },
         {
@@ -330,17 +330,17 @@
       "question": "Woraus besteht eine Triade der Skelettmuskulatur?",
       "options": [
         {
-          "text": "Ein T-Tubulus und zwei anliegende terminale Zisternen des SR",
+          "text": "Ein T-Tubulus und zwei terminale Zisternen",
           "correct": true
         },
         {
           "text": "Zwei T-Tubuli und eine terminale Zisterne"
         },
         {
-          "text": "Z-Linie, I-Bande und A-Bande"
+          "text": "Eine Z-Linie und zwei halbe I-Banden"
         },
         {
-          "text": "Aktin, Myosin und Titin"
+          "text": "Ein Myosin- und zwei Aktinfilamente"
         }
       ],
       "explanation": "Eine Triade besteht aus einem **T-Tubulus** und den **zwei terminalen Zisternen** des sarkoplasmatischen Retikulums, die ihm anliegen.",
@@ -658,10 +658,10 @@
           "explain": "Genau umgekehrt."
         },
         {
-          "text": "Beide: Skelettmuskulatur"
+          "text": "Innere: glatte Muskulatur. Äußere: Herzmuskulatur"
         },
         {
-          "text": "Beide: glatte Muskulatur"
+          "text": "Innere: Skelettmuskulatur. Äußere: Skelettmuskulatur"
         }
       ],
       "explanation": "Die innere Augenmuskulatur ist glatte Muskulatur, die äußeren Augenmuskeln sind Skelettmuskulatur.",
@@ -731,7 +731,7 @@
       "question": "Wie heißen die dunklen, treppenförmigen Bänder, die in der unteren Aufnahme quer durch die Myofibrillen ziehen?",
       "options": [
         {
-          "text": "Glanzstreifen (Disci intercalares)",
+          "text": "Glanzstreifen",
           "correct": true
         },
         {
@@ -748,7 +748,7 @@
           "text": "M-Linien"
         }
       ],
-      "explanation": "**Präparat:** Herzmuskulatur im Elektronenmikroskop, Übersicht mit Kern (oben) und Glanzstreifen (unten).\n\n**Woran du es erkennst:** Quer gestreifte Myofibrillen, dazwischen sehr viele Mitochondrien, ein zentral liegender Kern. Die Zellgrenzen verlaufen als dunkle, gezackte Stufen.\n\n**Hintergrund:** Glanzstreifen sind im Längsschnitt durch die Herzmuskulatur **treppenförmig** strukturiert.",
+      "explanation": "**Präparat:** Herzmuskulatur im Elektronenmikroskop, Übersicht mit Kern (oben) und Glanzstreifen (unten).\n\n**Woran du es erkennst:** Quer gestreifte Myofibrillen, dazwischen sehr viele Mitochondrien, ein zentral liegender Kern. Die Zellgrenzen verlaufen als dunkle, gezackte Stufen.\n\n**Hintergrund:** Glanzstreifen sind im Längsschnitt durch die Herzmuskulatur **treppenförmig** strukturiert.\n\nGenauer: Glanzstreifen (Disci intercalares).",
       "source": "Übungen zu VL + KS 3 Muskelgewebe (mit Lösungen), EM 30",
       "image": "images/ps-em-herz-uebersicht.jpg",
       "blind": true
@@ -759,19 +759,22 @@
       "question": "Was liegt in den transversal verlaufenden Abschnitten eines Glanzstreifens?",
       "options": [
         {
-          "text": "Fasciae adhaerentes, in denen die Aktinfilamente verankert sind",
+          "text": "Fasciae adhaerentes",
           "correct": true
         },
         {
-          "text": "Desmosomen zur festen mechanischen Verbindung",
+          "text": "Desmosomen",
           "correct": true
         },
         {
-          "text": "Große Nexus (Gap Junctions)",
+          "text": "Große Nexus",
           "explain": "Die größeren Nexus liegen in den longitudinalen Abschnitten."
         },
         {
           "text": "Triaden"
+        },
+        {
+          "text": "Tight Junctions"
         }
       ],
       "explanation": "**Transversale Abschnitte:** Hier enden die halben I-Streifen der letzten Sarkomere. Die Aktinfilamente sind in **Fasciae adhaerentes** verankert, die praktisch einem Z-Streifen entsprechen. Hier liegen auch **Desmosomen**, die zusätzlich der festen mechanischen Verbindung der Herzmuskelzellen dienen.",
@@ -783,11 +786,11 @@
       "question": "Was liegt in den longitudinal verlaufenden Abschnitten eines Glanzstreifens, und wozu dient es?",
       "options": [
         {
-          "text": "Größere Nexus (Gap Junctions, überwiegend Connexin 43) zur elektrischen Kopplung",
+          "text": "Größere Nexus zur elektrischen Kopplung",
           "correct": true
         },
         {
-          "text": "Fasciae adhaerentes zur Verankerung der Aktinfilamente",
+          "text": "Fasciae adhaerentes zur Verankerung des Aktins",
           "explain": "Sie liegen in den transversalen Abschnitten."
         },
         {
@@ -795,7 +798,7 @@
           "explain": "Sie liegen in den transversalen Abschnitten."
         },
         {
-          "text": "Tight Junctions zur Abdichtung"
+          "text": "Tight Junctions zur Abdichtung des Spalts"
         }
       ],
       "explanation": "**Longitudinale Abschnitte:** Hier sind größere **Nexus** (Gap Junctions, überwiegend aus **Connexin 43**) ausgebildet, über die die Herzmuskelzellen elektrisch gekoppelt sind, sodass sich die elektrische Erregung verzögerungsfrei in der Herzmuskulatur ausbreiten kann.",
@@ -983,7 +986,7 @@
       "question": "Welche zwei Strukturen der glatten Muskelzelle sind im Elektronenmikroskop als dunkle Verdichtungen zu erkennen?",
       "options": [
         {
-          "text": "Verdichtungszonen (dense bodies) im Zytoplasma",
+          "text": "Verdichtungszonen im Zytoplasma",
           "correct": true
         },
         {
@@ -991,14 +994,14 @@
           "correct": true
         },
         {
-          "text": "Z-Scheiben",
+          "text": "Z-Scheiben an den Sarkomergrenzen",
           "explain": "Z-Scheiben gibt es nur in quergestreifter Muskulatur."
         },
         {
-          "text": "Triaden"
+          "text": "Triaden aus T-Tubulus und Zisternen"
         },
         {
-          "text": "Glanzstreifen"
+          "text": "Glanzstreifen an den Zellgrenzen"
         }
       ],
       "explanation": "In den EM-Bildern der glatten Muskulatur (EM 25, EM 26) sind **Verdichtungszonen (dense bodies)** und **Anheftungsplaques** markiert.",

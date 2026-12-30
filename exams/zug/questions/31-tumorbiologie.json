@@ -14,10 +14,10 @@
         { "left": "Sarkom", "right": "Bösartig, aus Muskel-/Bindegewebe (griech. sarx = Fleisch)" }
       ], "source": "VL-Skript ZUG Teil 2, S. 152" },
     { "id": "tb-dignitaet", "type": "single", "question": "Was bedeutet **Dignität** eines Tumors?",
-      "options": [ { "text": "Sein biologisches Wachstumsverhalten: gutartig oder bösartig", "correct": true }, { "text": "Seine Größe in Zentimetern" }, { "text": "Das Stadium nach UICC" }, { "text": "Die Zahl der Metastasen" } ],
+      "options": [ { "text": "Sein Verhalten: gutartig oder bösartig", "correct": true }, { "text": "Seine Größe: Durchmesser in Zentimetern" }, { "text": "Sein Stadium: Einteilung nach UICC" }, { "text": "Seine Ausbreitung: Zahl der Metastasen" } ],
       "explanation": "Kriterien: Wachstumsrate, Ausbreitung, Histologie (differenziert/undifferenziert), Kompression oder Invasion. Klassifikation über UICC-Stadien bzw. TNM.", "source": "VL-Skript ZUG Teil 2, S. 152" },
     { "id": "tb-differenzierung", "type": "single", "question": "Wie hängen Differenzierung und Aggressivität eines Tumors laut Skript in der Regel zusammen?",
-      "options": [ { "text": "Je weniger differenziert, desto aggressiver und bösartiger", "correct": true }, { "text": "Je besser differenziert, desto aggressiver" }, { "text": "Gar nicht" }, { "text": "Nur gutartige Tumore sind undifferenziert" } ], "source": "VL-Skript ZUG Teil 2, S. 152" },
+      "options": [ { "text": "Je weniger differenziert, desto bösartiger", "correct": true }, { "text": "Je besser differenziert, desto bösartiger" }, { "text": "Differenzierung und Bösartigkeit sind unabhängig" }, { "text": "Nur gutartige Tumore sind undifferenziert" } ], "source": "VL-Skript ZUG Teil 2, S. 152" },
     { "id": "tb-viren", "type": "matching", "question": "Ordne das Virus dem Tumor zu, an dessen Entstehung es beteiligt ist.",
       "pairs": [
         { "left": "HPV 16 und 18", "right": "Gebärmutterhalskrebs" },
@@ -31,34 +31,41 @@
       "options": [ { "text": "Über 70 %", "correct": true }, { "text": "ca. 5 %" }, { "text": "ca. 25 %" }, { "text": "100 %" } ], "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tb-hiv", "type": "single", "question": "Wie hängt **HIV** laut Skript mit Krebs zusammen?",
       "options": [
-        { "text": "Es verursacht selbst keinen Krebs, aber die Immunschwäche erhöht das Risiko z. B. für Lymphome und Kaposi-Sarkome", "correct": true },
-        { "text": "Es baut Onkogene direkt in das Genom ein und verursacht so Leberkrebs" },
-        { "text": "Es ist der Hauptauslöser von Gebärmutterhalskrebs" },
-        { "text": "Es hat keinerlei Zusammenhang" }
-      ], "source": "VL-Skript ZUG Teil 2, S. 153" },
+        { "text": "Die Immunschwäche erhöht das Risiko z. B. für Lymphome", "correct": true },
+        { "text": "Das Virus baut Onkogene ein und verursacht so Leberkrebs" },
+        { "text": "Das Virus ist der Hauptauslöser von Gebärmutterhalskrebs" },
+        { "text": "Die Immunschwäche senkt das Risiko z. B. für Lymphome" }
+      ],
+      "explanation": "Genauer: Es verursacht selbst keinen Krebs, aber die Immunschwäche erhöht das Risiko z. B. für Lymphome und Kaposi-Sarkome.", "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tb-hpv-impfung", "type": "single", "question": "Um wie viel senkt die HPV-Impfung von Mädchen vor dem ersten Geschlechtsverkehr laut Skript das Risiko für Gebärmutterhalskrebs?",
       "options": [ { "text": "um 70 %", "correct": true }, { "text": "um 10 %" }, { "text": "um 100 %" }, { "text": "um 30 %" } ], "source": "VL-Skript ZUG Teil 2, S. 154" },
     { "id": "tb-mutation-klon", "type": "multiple", "question": "Welche Aussagen zur Tumorentstehung durch Mutationen stimmen?",
       "options": [
-        { "text": "Bestimmte Mutationen geben einen Selektionsvorteil, ein dominanter Klon wächst aus.", "correct": true },
-        { "text": "Die mehrstufige Tumorprogression ist eine Reihe klonaler Expansionen.", "correct": true },
-        { "text": "Krebszellen haben eine erhöhte Mutationsrate durch reduzierte Reparatur.", "correct": true },
-        { "text": "Onkogene und Tumorsuppressorgene liegen häufig in denselben Signalwegen.", "correct": true }
-      ], "source": "VL-Skript ZUG Teil 2, S. 153" },
+        { "text": "Bestimmte Mutationen geben einen Selektionsvorteil.", "correct": true },
+        { "text": "Tumorprogression ist eine Reihe klonaler Expansionen.", "correct": true },
+        { "text": "Krebszellen haben eine erhöhte Mutationsrate.", "correct": true },
+        { "text": "Onkogene und Tumorsuppressorgene liegen oft im selben Signalweg.", "correct": true },
+        { "text": "Eine einzige Mutation genügt in der Regel für ein Karzinom." },
+        { "text": "Krebszellen reparieren ihre DNA besser als normale Zellen." }
+      ],
+      "explanation": "Genauer: Bestimmte Mutationen geben einen Selektionsvorteil, ein dominanter Klon wächst aus • Krebszellen haben eine erhöhte Mutationsrate durch reduzierte Reparatur • Onkogene und Tumorsuppressorgene liegen häufig in denselben Signalwegen.", "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tb-entzuendung", "type": "multiple", "question": "Wie fördern **Entzündungszellen** einen Tumor?",
       "options": [
         { "text": "Sie liefern Wachstums- und Überlebensfaktoren.", "correct": true },
-        { "text": "Sie liefern pro-angiogene Faktoren und matrixmodifizierende Enzyme.", "correct": true },
+        { "text": "Sie liefern pro-angiogene Faktoren.", "correct": true },
         { "text": "Sie fördern Invasion und Metastasierung.", "correct": true },
-        { "text": "Sie fördern frühe Stadien über reaktive Sauerstoffspezies.", "correct": true }
-      ], "source": "VL-Skript ZUG Teil 2, S. 153" },
+        { "text": "Sie fördern frühe Stadien über Sauerstoffradikale.", "correct": true },
+        { "text": "Sie reparieren die DNA der Tumorzellen." },
+        { "text": "Sie verschließen die Blutgefäße im Tumor." }
+      ],
+      "explanation": "Genauer: Sie liefern pro-angiogene Faktoren und matrixmodifizierende Enzyme.", "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tb-lokal-systemisch", "type": "matching", "question": "Ordne die Komplikation zu.",
       "pairs": [
         { "left": "Ileus, Ikterus, Harnstau, Fistel", "right": "Lokale Komplikationen" },
         { "left": "Anämie, Infekte, Fieber, Tumorkachexie", "right": "Systemische Komplikationen" }
       ], "source": "VL-Skript ZUG Teil 2, S. 154" },
     { "id": "tb-fistel", "type": "single", "question": "Was ist eine **Fistel**?",
-      "options": [ { "text": "Eine Verbindung zwischen zwei Hohlorganen", "correct": true }, { "text": "Ein Darmverschluss" }, { "text": "Ein Gallerückstau" }, { "text": "Eine Entzündung des Bauchfells", "explain": "Das ist die Peritonitis." } ], "source": "VL-Skript ZUG Teil 2, S. 154" },
+      "options": [ { "text": "Eine Verbindung zwischen zwei Hohlorganen", "correct": true }, { "text": "Ein Verschluss des Darms durch einen Tumor" }, { "text": "Ein Rückstau von Galle in die Leber" }, { "text": "Eine Entzündung des Bauchfells", "explain": "Das ist die Peritonitis." } ], "source": "VL-Skript ZUG Teil 2, S. 154" },
     { "id": "tb-hallmarks", "type": "matching", "question": "Ordne der erworbenen Fähigkeit der Krebszelle das Beispiel aus dem Skript zu.",
       "pairs": [
         { "left": "Unbegrenzte Selbstreplikation", "right": "Expression von Telomerase" },
@@ -77,27 +84,33 @@
       ], "source": "VL-Skript ZUG Teil 2, S. 155" },
     { "id": "tb-stammzellen", "type": "multiple", "question": "Welche Aussagen zu **konventionellen Stammzellen** stimmen?",
       "options": [
-        { "text": "Ohne Beschränkung teilungsfähig, aber teilen sich so selten wie möglich", "correct": true },
-        { "text": "In kleiner Zahl, morphologisch unauffällig", "correct": true },
-        { "text": "Sitzen in geschützten Nischen, z. B. HSC im Knochen, Darmstammzellen am Kryptenboden", "correct": true },
-        { "text": "Haben erhöhte Aktivität von Membranpumpen", "correct": true }
-      ], "source": "VL-Skript ZUG Teil 2, S. 155" },
+        { "text": "Sie sind ohne Beschränkung teilungsfähig", "correct": true },
+        { "text": "Sie sind morphologisch unauffällig und selten", "correct": true },
+        { "text": "Sie sitzen in geschützten Nischen", "correct": true },
+        { "text": "Sie haben eine erhöhte Aktivität von Membranpumpen", "correct": true },
+        { "text": "Sie teilen sich so oft und schnell wie möglich" },
+        { "text": "Sie bilden den größten Teil jedes Gewebes" }
+      ],
+      "explanation": "Genauer: Ohne Beschränkung teilungsfähig, aber teilen sich so selten wie möglich • In kleiner Zahl, morphologisch unauffällig • Sitzen in geschützten Nischen, z. B. HSC im Knochen, Darmstammzellen am Kryptenboden.", "source": "VL-Skript ZUG Teil 2, S. 155" },
     { "id": "tb-tumorstammzellen", "type": "multiple", "question": "Warum sind **Tumorstammzellen** schwer zu vernichten?",
       "options": [
-        { "text": "Klassische Chemotherapie wirkt vor allem in aktiv proliferierenden Zellen.", "correct": true },
-        { "text": "Ihre Membranpumpen transportieren Chemotherapeutika effizient aus der Zelle.", "correct": true },
-        { "text": "Sie teilen sich ständig sehr schnell.", "explain": "Stammzellen teilen sich gerade selten." },
-        { "text": "Sie haben keine DNA." }
-      ], "source": "VL-Skript ZUG Teil 2, S. 155" },
+        { "text": "Chemotherapie wirkt vor allem auf proliferierende Zellen.", "correct": true },
+        { "text": "Ihre Membranpumpen schaffen Medikamente aus der Zelle.", "correct": true },
+        { "text": "Sie teilen sich ständig und viel schneller als andere Zellen.", "explain": "Stammzellen teilen sich gerade selten." },
+        { "text": "Sie besitzen keine DNA, die ein Medikament schädigen könnte." }
+      ],
+      "explanation": "Genauer: Klassische Chemotherapie wirkt vor allem in aktiv proliferierenden Zellen • Ihre Membranpumpen transportieren Chemotherapeutika effizient aus der Zelle.", "source": "VL-Skript ZUG Teil 2, S. 155" },
     { "id": "tb-mutrate", "type": "multiple", "question": "Welche Zahlen zu Mutationen und Krebsrisiko nennt das Skript?",
       "options": [
         { "text": "~1 Fehler pro 10^9^–10^10^ kopierten Nukleotiden", "correct": true },
         { "text": "10^−6^–10^−7^ Mutationen pro Gen und Zellteilung", "correct": true },
-        { "text": "Pro 10 cm Körpergröße steigt das Krebsrisiko um ca. 10 %", "correct": true },
-        { "text": "30–60 % der Krebserkrankungen gehen auf den Lebensstil zurück", "correct": true }
+        { "text": "Pro 10 cm Körpergröße steigt das Risiko um ca. 10 %", "correct": true },
+        { "text": "30–60 % der Krebserkrankungen gehen auf den Lebensstil zurück", "correct": true },
+        { "text": "~1 Fehler pro 10^3^–10^4^ kopierten Nukleotiden" },
+        { "text": "Pro 10 cm Körpergröße sinkt das Risiko um ca. 10 %" }
       ], "source": "VL-Skript ZUG Teil 2, S. 156" },
     { "id": "tb-elefant", "type": "single", "question": "Welche Gegenstrategie gegen Krebs besitzen **Elefanten** laut Skript?",
-      "options": [ { "text": "Mindestens 20 Kopien des Tumorsuppressorgens p53", "correct": true }, { "text": "Keine Telomerase" }, { "text": "Doppelt so viele Ribosomen" }, { "text": "Keine Stammzellen" } ], "source": "VL-Skript ZUG Teil 2, S. 156" },
+      "options": [ { "text": "Mindestens 20 Kopien des Gens p53", "correct": true }, { "text": "Vollständiges Fehlen der Telomerase" }, { "text": "Doppelt so viele Ribosomen pro Zelle" }, { "text": "Vollständiges Fehlen von Stammzellen" } ], "source": "VL-Skript ZUG Teil 2, S. 156" },
     { "id": "tb-therapie", "type": "matching", "question": "Ordne die neuen Behandlungswege zu.",
       "pairs": [
         { "left": "Hemmung der Neovaskularisation", "right": "Endostatin, Neovastat, Thalidomid" },
@@ -105,8 +118,18 @@
         { "left": "Zielgerichtete Therapie", "right": "Iressa (Tyrosinkinase-Inhibitor) bei Lungenkrebs" }
       ], "source": "VL-Skript ZUG Teil 2, S. 154, 156" },
     { "id": "tb-risiko", "type": "multiple", "question": "Welche **Risikofaktoren** für Krebs nennt das Skript?",
-      "options": [ { "text": "Rauchen", "correct": true }, { "text": "Exzessive Sonneneinstrahlung", "correct": true }, { "text": "Falsche Ernährung mit Übergewicht", "correct": true }, { "text": "Steigendes Alter", "correct": true } ], "source": "VL-Skript ZUG Teil 2, S. 153" },
+      "options": [ { "text": "Rauchen", "correct": true }, { "text": "Exzessive Sonneneinstrahlung", "correct": true }, { "text": "Übergewicht durch falsche Ernährung", "correct": true }, { "text": "Steigendes Alter", "correct": true },
+      {
+        "text": "Impfung gegen Hepatitis B"
+      },
+      {
+        "text": "Regelmäßiger Ausdauersport"
+      } ], "source": "VL-Skript ZUG Teil 2, S. 153" },
     { "id": "tb-vorsorge", "type": "multiple", "question": "Welche Maßnahmen zur Vorsorge und Früherkennung nennt das Skript?",
-      "options": [ { "text": "Darm-, Brust- und Gebärmuttervorsorge, Prostata, Melanomscreening", "correct": true }, { "text": "Ausdauersport und ausgewogene Ernährung", "correct": true }, { "text": "Impfungen gegen HPV und Hepatitis B", "correct": true }, { "text": "Regelmäßige Antibiotikagabe" } ], "source": "VL-Skript ZUG Teil 2, S. 154" }
+      "options": [ { "text": "Darm-, Brust- und Gebärmuttervorsorge", "correct": true }, { "text": "Ausdauersport und ausgewogene Ernährung", "correct": true }, { "text": "Impfungen gegen HPV und Hepatitis B", "correct": true }, { "text": "Regelmäßige Einnahme von Antibiotika" },
+      {
+        "text": "Jährliche Strahlentherapie ohne Befund"
+      } ],
+      "explanation": "Genauer: Darm-, Brust- und Gebärmuttervorsorge, Prostata, Melanomscreening.", "source": "VL-Skript ZUG Teil 2, S. 154" }
   ]
 }

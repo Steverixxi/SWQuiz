@@ -8,7 +8,7 @@
       "question": "Welche Aussagen treffen auf **Primärkulturen** zu?",
       "options": [
         {
-          "text": "Sie behalten ihre physiologischen Eigenschaften (Morphologie, Metabolismus).",
+          "text": "Sie behalten ihre physiologischen Eigenschaften.",
           "correct": true
         },
         {
@@ -28,7 +28,7 @@
           "explain": "Das ist ein Vorteil von Zelllinien."
         }
       ],
-      "explanation": "Primärkulturen sind direkt aus Gewebe gewonnen: physiologisch, aber begrenzt teilungsfähig, kontaktinhibiert und sehr sensibel.",
+      "explanation": "Primärkulturen sind direkt aus Gewebe gewonnen: physiologisch, aber begrenzt teilungsfähig, kontaktinhibiert und sehr sensibel. Genauer: Sie behalten ihre physiologischen Eigenschaften (Morphologie, Metabolismus).",
       "source": "VL-Skript ZUG Teil 1, S. 104"
     },
     {
@@ -37,7 +37,7 @@
       "question": "Wie viele Teilungen sind bei Zelllinien laut Skript möglich?",
       "options": [
         {
-          "text": "Unbegrenzt (> 300)",
+          "text": "Unbegrenzt",
           "correct": true
         },
         {
@@ -49,7 +49,7 @@
           "explain": "Das Hayflick-Limit gilt für nicht immortalisierte Zellen."
         },
         {
-          "text": "genau 1"
+          "text": "ca. 100"
         }
       ],
       "explanation": "Zelllinien gelten als „unsterblich“ mit unbegrenzter Teilungsrate (> 300).",
@@ -89,21 +89,22 @@
       "question": "Mit welchen Methoden werden Zellen für eine Primärkultur isoliert?",
       "options": [
         {
-          "text": "Mechanische Separation (Zellen wandern in die Flasche aus)",
+          "text": "Mechanische Separation des Gewebes",
           "correct": true
         },
         {
-          "text": "Enzymatischer Verdau, z. B. mit Collagenase/Elastase",
+          "text": "Enzymatischer Verdau, z. B. mit Collagenase",
           "correct": true
         },
         {
-          "text": "Immortalisierung durch Telomerase",
+          "text": "Immortalisierung durch Expression von Telomerase",
           "explain": "Damit entsteht eine Zelllinie, keine Primärkultur."
         },
         {
-          "text": "Gram-Färbung"
+          "text": "Gram-Färbung und Ausstrich auf Agarplatten"
         }
       ],
+      "explanation": "Genauer: Mechanische Separation (Zellen wandern in die Flasche aus).",
       "source": "VL-Skript ZUG Teil 1, S. 105"
     },
     {
@@ -205,13 +206,13 @@
           "correct": true
         },
         {
-          "text": "Stündlich"
+          "text": "Alle 2–3 Stunden"
         },
         {
-          "text": "Einmal pro Monat"
+          "text": "Alle 2–3 Wochen"
         },
         {
-          "text": "Nie, nur beim Passagieren"
+          "text": "Nur beim Passagieren"
         }
       ],
       "source": "VL-Skript ZUG Teil 1, S. 108"
@@ -238,8 +239,11 @@
           "correct": true
         },
         {
-          "text": "Trypsin",
+          "text": "Trypsin und Collagenase",
           "explain": "Trypsin wird nur zum Ablösen adhärenter Zellen beim Passagieren verwendet."
+        },
+        {
+          "text": "Coomassie G-250"
         }
       ],
       "source": "VL-Skript ZUG Teil 1, S. 108"
@@ -323,20 +327,20 @@
       "question": "Wie werden Zellen für die Langzeitlagerung kryokonserviert?",
       "options": [
         {
-          "text": "Bei −196 °C in Flüssigstickstoff mit DMSO, kontrolliert langsam eingefroren (−1 °C/min)",
+          "text": "Bei −196 °C in Flüssigstickstoff mit DMSO, langsam eingefroren",
           "correct": true
         },
         {
-          "text": "Bei −20 °C im Gefrierschrank ohne Zusatz"
+          "text": "Bei −20 °C im Gefrierschrank ohne Zusatz, langsam eingefroren"
         },
         {
-          "text": "Bei −80 °C, möglichst schnell schockgefroren in PBS"
+          "text": "Bei −80 °C in PBS ohne Zusatz, möglichst schnell schockgefroren"
         },
         {
-          "text": "Bei 4 °C im Kühlschrank in frischem Medium"
+          "text": "Bei 4 °C im Kühlschrank in frischem Medium, ohne Einfrieren"
         }
       ],
-      "explanation": "Über −70 °C verlieren Zellen schnell an Vitalität, unter −120 °C kommen alle biochemischen Reaktionen zum Stillstand. DMSO schützt vor Eiskristallbildung und Dehydratation.",
+      "explanation": "Über −70 °C verlieren Zellen schnell an Vitalität, unter −120 °C kommen alle biochemischen Reaktionen zum Stillstand. DMSO schützt vor Eiskristallbildung und Dehydratation. Genauer: Bei −196 °C in Flüssigstickstoff mit DMSO, kontrolliert langsam eingefroren (−1 °C/min).",
       "source": "VL-Skript ZUG Teil 1, S. 111"
     },
     {
@@ -345,17 +349,17 @@
       "question": "Wozu dient **DMSO** beim Einfrieren von Zellen?",
       "options": [
         {
-          "text": "Schutz vor Schäden durch Eiskristallbildung und Dehydratation",
+          "text": "Schutz vor Schäden durch Eiskristalle",
           "correct": true
         },
         {
-          "text": "Als Nährstoff während der Lagerung"
+          "text": "Versorgung mit Nährstoffen beim Lagern"
         },
         {
-          "text": "Zum Ablösen adhärenter Zellen"
+          "text": "Ablösung adhärenter Zellen vom Boden"
         },
         {
-          "text": "Als pH-Indikator"
+          "text": "Anzeige des pH-Werts im Medium"
         }
       ],
       "source": "VL-Skript ZUG Teil 1, S. 111"
@@ -420,11 +424,11 @@
           "correct": true
         },
         {
-          "text": "Nachweis durch PCR oder Hoechst-/DAPI-Färbung",
+          "text": "Sie werden durch PCR oder DAPI-Färbung nachgewiesen.",
           "correct": true
         },
         {
-          "text": "Zelllinien sind viel häufiger befallen (60–90 %) als Primärkulturen (0–4 %).",
+          "text": "Sie befallen Zelllinien viel häufiger als Primärkulturen.",
           "correct": true
         },
         {
@@ -432,7 +436,7 @@
           "explain": "Mycoplasmen sind sehr kleine Bakterien und im Durchlichtmikroskop nicht sichtbar."
         }
       ],
-      "explanation": "Insgesamt sind 5–90 % aller Zellkulturen befallen (Deutschland 40 %). Jede neue Zelllinie sollte getestet werden.",
+      "explanation": "Insgesamt sind 5–90 % aller Zellkulturen befallen (Deutschland 40 %). Jede neue Zelllinie sollte getestet werden. Genauer: Nachweis durch PCR oder Hoechst-/DAPI-Färbung • Zelllinien sind viel häufiger befallen (60–90 %) als Primärkulturen (0–4 %).",
       "source": "VL-Skript ZUG Teil 1, S. 112"
     },
     {
@@ -469,17 +473,17 @@
       "question": "Welche Zelllinie macht laut Skript (ICLAC 2016) rund ein Viertel der „falschen Zellen“ bei Kreuzkontaminationen aus?",
       "options": [
         {
-          "text": "HeLa-Zellen (24 %)",
+          "text": "HeLa-Zellen",
           "correct": true
         },
         {
-          "text": "Fibroblasten"
+          "text": "HEK-Zellen"
         },
         {
-          "text": "Lymphozyten"
+          "text": "CHO-Zellen"
         },
         {
-          "text": "Keratinozyten"
+          "text": "Hep-2-Zellen"
         }
       ],
       "explanation": "Bis zu 20 % aller Zellkulturen weltweit sind „falsche Zellen“, davon 24 % HeLa-Zellen. Das gefährdet Validität und Reproduzierbarkeit.",
@@ -491,19 +495,20 @@
       "question": "Wie gelangen laut Skript z. B. **Pestiviren** in Zellkulturen?",
       "options": [
         {
-          "text": "Über Rinderserum (wird vom Hersteller getestet)",
+          "text": "Über Rinderserum im Medium",
           "correct": true
         },
         {
-          "text": "Über das Wasserbad"
+          "text": "Über Wasser aus dem Wasserbad"
         },
         {
-          "text": "Über die UV-Lampe"
+          "text": "Über Aerosole aus der Raumluft"
         },
         {
-          "text": "Über DMSO"
+          "text": "Über DMSO beim Einfrieren"
         }
       ],
+      "explanation": "Genauer: Über Rinderserum (wird vom Hersteller getestet).",
       "source": "VL-Skript ZUG Teil 1, S. 113"
     },
     {
@@ -516,14 +521,14 @@
           "correct": true
         },
         {
-          "text": "Einige Tage bis Wochen",
+          "text": "Einige Tage bis wenige Wochen",
           "explain": "So lange brauchen langsam wachsende Erreger wie Legionellen oder Mykobakterien."
         },
         {
-          "text": "Wenige Sekunden"
+          "text": "Wenige Sekunden bis 1 Minute"
         },
         {
-          "text": "Etwa 24 Stunden"
+          "text": "Etwa 24 bis 48 Stunden"
         }
       ],
       "source": "VL-Skript ZUG Teil 1, S. 117"
@@ -556,21 +561,21 @@
       "question": "Wozu dient der **Bakterienausstrich** mit einer Impföse?",
       "options": [
         {
-          "text": "Durch wiederholtes Ausstreichen sinkt die Bakteriendichte, sodass Einzelkolonien für eine Reinkultur entstehen",
+          "text": "Zur Vereinzelung, sodass Einzelkolonien für eine Reinkultur entstehen",
           "correct": true
         },
         {
-          "text": "Zur Bestimmung der Antibiotikaempfindlichkeit",
+          "text": "Zur Resistenzprüfung, sodass um Antibiotika Hemmhöfe entstehen",
           "explain": "Dafür dient der Agardiffusionstest."
         },
         {
-          "text": "Zum Anfärben der Zellwand"
+          "text": "Zum Anfärben, sodass die Dicke der Zellwand sichtbar wird"
         },
         {
-          "text": "Zur Abtötung der Bakterien"
+          "text": "Zur Abtötung, sodass nur widerstandsfähige Sporen übrig bleiben"
         }
       ],
-      "explanation": "Die Reinkultur (Klone der ursprünglichen Zelle) ist zur korrekten Erregeridentifikation notwendig. Ausplattieren mit Drigalskispatel dient u. a. der Lebendzellzahl.",
+      "explanation": "Die Reinkultur (Klone der ursprünglichen Zelle) ist zur korrekten Erregeridentifikation notwendig. Ausplattieren mit Drigalskispatel dient u. a. der Lebendzellzahl. Genauer: Durch wiederholtes Ausstreichen sinkt die Bakteriendichte, sodass Einzelkolonien für eine Reinkultur entstehen.",
       "source": "VL-Skript ZUG Teil 1, S. 117"
     },
     {
@@ -603,10 +608,10 @@
           "text": "Staphylokokken: gramnegative Kettenkokken, rot; E. coli: grampositive Stäbchen, blau"
         },
         {
-          "text": "Beide grampositiv"
+          "text": "Staphylokokken: grampositive Haufenkokken, rot; E. coli: gramnegative Stäbchen, blau-violett"
         },
         {
-          "text": "Beide gramnegativ"
+          "text": "Staphylokokken: gramnegative Haufenkokken, blau-violett; E. coli: grampositive Stäbchen, rot"
         }
       ],
       "source": "VL-Skript ZUG Teil 1, S. 118"
@@ -617,19 +622,20 @@
       "question": "Warum erscheinen gramnegative Bakterien in der Gram-Färbung rot?",
       "options": [
         {
-          "text": "Der Farbstoff-Jod-Komplex wird wegen der dünnen Peptidoglykanschicht durch Alkohol herausgelöst",
+          "text": "Alkohol löst den Farbstoff aus der dünnen Peptidoglykanschicht",
           "correct": true
         },
         {
-          "text": "Sie haben eine besonders dicke Peptidoglykanschicht"
+          "text": "Alkohol fixiert den Farbstoff in der dicken Peptidoglykanschicht"
         },
         {
-          "text": "Sie bilden das Pigment Pyoverdin"
+          "text": "Sie bilden in Gegenwart von Alkohol das Pigment Pyoverdin"
         },
         {
-          "text": "Sie fermentieren Laktose"
+          "text": "Sie vergären Laktose und senken damit den pH-Wert der Färbung"
         }
       ],
+      "explanation": "Genauer: Der Farbstoff-Jod-Komplex wird wegen der dünnen Peptidoglykanschicht durch Alkohol herausgelöst.",
       "source": "VL-Skript ZUG Teil 1, S. 118"
     },
     {
@@ -659,11 +665,11 @@
           "correct": true
         },
         {
-          "text": "Laktose-positive Bakterien (z. B. E. coli) bilden rote Kolonien.",
+          "text": "Laktose-positive Bakterien bilden rote Kolonien.",
           "correct": true
         },
         {
-          "text": "Laktose-negative Bakterien (z. B. Salmonella, Pseudomonas) bilden farblose Kolonien.",
+          "text": "Laktose-negative Bakterien bilden farblose Kolonien.",
           "correct": true
         },
         {
@@ -671,6 +677,7 @@
           "explain": "Er ist zugleich Selektiv- und Differentialmedium (Laktosefermentation)."
         }
       ],
+      "explanation": "Genauer: Laktose-negative Bakterien (z. B. Salmonella, Pseudomonas) bilden farblose Kolonien.",
       "source": "VL-Skript ZUG Teil 1, S. 119–121"
     },
     {
@@ -679,17 +686,17 @@
       "question": "Warum sind Laktose-positive Kolonien auf MacConkey-Agar rot?",
       "options": [
         {
-          "text": "Die Laktosevergärung senkt den pH-Wert",
+          "text": "Sie senken durch Gärung den pH-Wert",
           "correct": true
         },
         {
-          "text": "Sie bauen Erythrozyten ab"
+          "text": "Sie setzen durch Hämolyse Hämoglobin frei"
         },
         {
-          "text": "Sie binden Kristallviolett"
+          "text": "Sie lagern Kristallviolett in die Zellwand ein"
         },
         {
-          "text": "Sie bilden Pyoverdin"
+          "text": "Sie bilden das fluoreszierende Pyoverdin"
         }
       ],
       "source": "VL-Skript ZUG Teil 1, S. 121"
@@ -721,19 +728,20 @@
       "question": "Welche Art von Medium ist **Blutagar** laut Skript, und was unterscheidet er?",
       "options": [
         {
-          "text": "Differentialmedium; unterscheidet Bakterien nach ihrer Hämolysefähigkeit (Hämolysine)",
+          "text": "Differentialmedium; unterscheidet nach Hämolysefähigkeit",
           "correct": true
         },
         {
-          "text": "Selektivmedium; hemmt grampositive Bakterien"
+          "text": "Selektivmedium; hemmt das Wachstum grampositiver Bakterien"
         },
         {
-          "text": "Anreicherungsmedium ohne Geliermittel"
+          "text": "Anreicherungsmedium; fördert alle Bakterien ohne Geliermittel"
         },
         {
           "text": "Differentialmedium; unterscheidet nach Mannitol-Verwertung"
         }
       ],
+      "explanation": "Genauer: Differentialmedium; unterscheidet Bakterien nach ihrer Hämolysefähigkeit (Hämolysine).",
       "source": "VL-Skript ZUG Teil 1, S. 122"
     },
     {
@@ -746,15 +754,15 @@
           "correct": true
         },
         {
-          "text": "Staphylococcus aureus fermentiert Mannitol, das Medium wird gelb.",
+          "text": "Staphylococcus aureus färbt das Medium gelb.",
           "correct": true
         },
         {
-          "text": "Staphylococcus epidermidis fermentiert kein Mannitol (bleibt rot).",
+          "text": "Staphylococcus epidermidis fermentiert kein Mannitol.",
           "correct": true
         },
         {
-          "text": "E. coli wächst darauf gut.",
+          "text": "Escherichia coli wächst darauf gut und färbt es gelb.",
           "explain": "E. coli wächst auf Mannit-Kochsalz-Agar nicht."
         }
       ],
@@ -767,11 +775,11 @@
       "question": "Welche Aussagen zum **Oxidase-Test** stimmen?",
       "options": [
         {
-          "text": "Er weist qualitativ die Cytochrom-c-Oxidase der aeroben Atmungskette nach.",
+          "text": "Er weist die Cytochrom-c-Oxidase der Atmungskette nach.",
           "correct": true
         },
         {
-          "text": "Das Reagenz TMPD wird oxidiert und färbt sich schnell blau (Indophenol).",
+          "text": "Das Reagenz TMPD wird oxidiert und färbt sich blau.",
           "correct": true
         },
         {
@@ -779,10 +787,11 @@
           "explain": "Das ist der Agardiffusionstest (Hemmhoftest)."
         },
         {
-          "text": "Ein positiver Test zeigt eine rote Kolonie.",
+          "text": "Ein positiver Test zeigt nach 24 Stunden rote Kolonien.",
           "explain": "Positiv = schnelle Blaufärbung."
         }
       ],
+      "explanation": "Genauer: Er weist qualitativ die Cytochrom-c-Oxidase der aeroben Atmungskette nach • Das Reagenz TMPD wird oxidiert und färbt sich schnell blau (Indophenol).",
       "source": "VL-Skript ZUG Teil 1, S. 124"
     },
     {
@@ -832,20 +841,20 @@
       "question": "Welcher Test weist **Pyoverdin** nach, und welche Bakterien bilden es?",
       "options": [
         {
-          "text": "Fluoreszenztest: grüne Fluoreszenz unter UV-Licht, z. B. Pseudomonas fluorescens/putida",
+          "text": "Fluoreszenztest: grüne Fluoreszenz, z. B. Pseudomonas putida",
           "correct": true
         },
         {
-          "text": "Oxidase-Test: Blaufärbung, z. B. E. coli"
+          "text": "Oxidase-Test: schnelle Blaufärbung, z. B. Escherichia coli"
         },
         {
-          "text": "Blutagar: β-Hämolyse, z. B. Streptococcus pyogenes"
+          "text": "Blutagar: vollständige Hämolyse, z. B. Streptococcus pyogenes"
         },
         {
-          "text": "Gram-Färbung: Rotfärbung, z. B. Salmonella"
+          "text": "Gram-Färbung: deutliche Rotfärbung, z. B. Salmonella enterica"
         }
       ],
-      "explanation": "Pyoverdin (Fluorescin) ist wasserlöslich, bindet Eisen und unterstützt die Eisenaufnahme der Bakterien.",
+      "explanation": "Pyoverdin (Fluorescin) ist wasserlöslich, bindet Eisen und unterstützt die Eisenaufnahme der Bakterien. Genauer: Fluoreszenztest: grüne Fluoreszenz unter UV-Licht, z. B. Pseudomonas fluorescens/putida.",
       "source": "VL-Skript ZUG Teil 1, S. 125"
     },
     {
@@ -854,22 +863,29 @@
       "question": "Welche Stoffwechselleistungen werden in der bakteriellen Diagnostik geprüft?",
       "options": [
         {
-          "text": "Enzyme der Atmungskette: Oxidase, Katalase",
+          "text": "Enzyme der Atmungskette",
           "correct": true
         },
         {
-          "text": "Abbau von Kohlenhydraten (pH-Indikatormedien)",
+          "text": "Abbau von Kohlenhydraten",
           "correct": true
         },
         {
-          "text": "Urease (Aminosäurenstoffwechsel)",
+          "text": "Harnstoffspaltung durch Urease",
           "correct": true
         },
         {
           "text": "Hämolysine, DNase, Lipase",
           "correct": true
+        },
+        {
+          "text": "Photosynthese in Chloroplasten"
+        },
+        {
+          "text": "Bildung von Kollagen Typ I"
         }
       ],
+      "explanation": "Genauer: Enzyme der Atmungskette: Oxidase, Katalase • Abbau von Kohlenhydraten (pH-Indikatormedien).",
       "source": "VL-Skript ZUG Teil 1, S. 115"
     },
     {
@@ -882,14 +898,14 @@
           "correct": true
         },
         {
-          "text": "Lactobacillen",
+          "text": "Lactobacillen und Hefen",
           "explain": "Einige Lactobacillus-Stämme wachsen noch bei 45 °C."
         },
         {
-          "text": "Mykobakterien"
+          "text": "Mykobakterien und Legionellen"
         },
         {
-          "text": "Staphylokokken"
+          "text": "Staphylokokken und Neisserien"
         }
       ],
       "explanation": "Die meisten Stämme wachsen bei Körpertemperatur (37 °C).",

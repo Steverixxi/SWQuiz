@@ -84,7 +84,7 @@
       "image": "images/ds-skm-laengs-streifung.jpg",
       "options": [
         {
-          "text": "Die auf gleicher Höhe liegenden Sarkomere der Myofibrillen (A- und I-Banden)",
+          "text": "Die auf gleicher Höhe liegenden Sarkomere",
           "correct": true
         },
         {
@@ -92,11 +92,11 @@
           "explain": "Glanzstreifen gibt es nur im Herzmuskel."
         },
         {
-          "text": "Kollagenfasern des Endomysiums",
+          "text": "Die Kollagenfasern des Endomysiums",
           "explain": "Das Endomysium umgibt die Faser außen und erzeugt keine Querstreifung."
         },
         {
-          "text": "Reihen von Zellkernen",
+          "text": "Die randständigen Reihen von Zellkernen",
           "explain": "Die Kerne liegen randständig und sind länglich, sie bilden keine Querbänder."
         }
       ],
@@ -270,7 +270,7 @@
       "image": "images/ds-skm-quer-uebersicht.jpg",
       "options": [
         {
-          "text": "Quer: polygonale Faserprofile mit Kernen am Rand, keine Querstreifung sichtbar",
+          "text": "Quer: polygonale Faserprofile mit Kernen am Rand",
           "correct": true
         },
         {
@@ -278,8 +278,11 @@
           "explain": "Das wäre der Längsschnitt (Präparat 1)."
         },
         {
-          "text": "Quer: runde Zellen mit zentralem Kern",
+          "text": "Quer: runde Zellprofile mit Kernen in der Mitte",
           "explain": "So sieht glatte Muskulatur im Querschnitt aus."
+        },
+        {
+          "text": "Längs: spindelförmige Zellen ohne Querstreifung"
         }
       ],
       "explanation": "**Präparat:** Skelettmuskel, Querschnitt (HE), Übersicht.\n\n**Woran du es erkennst:** Dicht gepackte, **polygonale** Felder von ähnlicher Größe. Die Kerne sitzen **am Rand** jedes Feldes, nie in der Mitte. Zwischen Gruppen von Fasern ziehen schmale Bindegewebssepten. Das ist Skelettmuskulatur im Querschnitt.\n\n**Hintergrund:** Im **Querschnitt** sieht man die Fasern als polygonale Felder mit randständigen Kernen. Die Querstreifung ist nur im **Längsschnitt** sichtbar.",
@@ -388,19 +391,19 @@
       "image": "images/ds-herz-quer.jpg",
       "options": [
         {
-          "text": "Myofilamentfreie Zytoplasmafelder mit Organellen, Glykogen und im Alter Lipofuszin",
+          "text": "Zytoplasmafelder ohne Myofilamente",
           "correct": true
         },
         {
-          "text": "Die Glanzstreifen",
+          "text": "Glanzstreifen mit Zellkontakten",
           "explain": "Glanzstreifen liegen an den Zellenden, nicht am Kern."
         },
         {
-          "text": "Satellitenzellen",
+          "text": "Satellitenzellen unter der Basallamina",
           "explain": "Satellitenzellen gehören zur Skelettmuskulatur."
         },
         {
-          "text": "Weitere Kerne in einer Reihe",
+          "text": "Weitere Zellkerne in einer Reihe",
           "explain": "Kardiomyozyten sind meist einkernig, selten zweikernig."
         }
       ],
@@ -441,7 +444,7 @@
       "image": "images/ds-herz-uebersicht.jpg",
       "options": [
         {
-          "text": "Weil sich die Herzmuskelzellen dreidimensional verzweigen und eine komplexe räumliche Struktur bilden",
+          "text": "Weil sich die Zellen verzweigen und ein räumliches Netz bilden",
           "correct": true
         },
         {
@@ -449,7 +452,7 @@
           "explain": "Alle Anteile sind Myokard."
         },
         {
-          "text": "Weil Herzmuskelzellen kugelförmig sind",
+          "text": "Weil die Zellen kugelförmig sind und zufällig getroffen werden",
           "explain": "Kardiomyozyten sind 50–120 µm lang und 15–20 µm dick."
         }
       ],
@@ -464,23 +467,23 @@
       "image": "images/ds-herz-uebersicht.jpg",
       "options": [
         {
-          "text": "Über Nexus in den longitudinalen Anteilen der Glanzstreifen",
+          "text": "Über Nexus in den Glanzstreifen",
           "correct": true
         },
         {
-          "text": "Über eine motorische Endplatte an jeder Zelle",
+          "text": "Über motorische Endplatten an jeder Zelle",
           "explain": "Motorische Endplatten gibt es an Skelettmuskelfasern."
         },
         {
-          "text": "Über Desmosomen",
+          "text": "Über Desmosomen in den Glanzstreifen",
           "explain": "Desmosomen dienen der mechanischen Verbindung."
         },
         {
-          "text": "Über T-Tubuli zwischen benachbarten Zellen",
+          "text": "Über T-Tubuli zwischen den Zellen",
           "explain": "T-Tubuli sind Einstülpungen der eigenen Zellmembran."
         }
       ],
-      "explanation": "**Präparat:** Herzmuskel (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rote Muskelzellen, die im selben Schnitt längs, schräg und quer getroffen sind, weil sie sich räumlich verzweigen. Längs sieht man Querstreifung und zentrale Kerne, quer unregelmäßige Profile mit Kern in der Mitte. Dazwischen liegt feines, blaues Bindegewebe. Das ist Herzmuskulatur.\n\n**Hintergrund:** Die Herzmuskelzellen sind über **Nexus** (v. a. Connexin 43) elektrisch gekoppelt. Die Erregung entsteht myogen im Erregungsleitungssystem.",
+      "explanation": "**Präparat:** Herzmuskel (Azan), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rote Muskelzellen, die im selben Schnitt längs, schräg und quer getroffen sind, weil sie sich räumlich verzweigen. Längs sieht man Querstreifung und zentrale Kerne, quer unregelmäßige Profile mit Kern in der Mitte. Dazwischen liegt feines, blaues Bindegewebe. Das ist Herzmuskulatur.\n\n**Hintergrund:** Die Herzmuskelzellen sind über **Nexus** (v. a. Connexin 43) elektrisch gekoppelt. Die Erregung entsteht myogen im Erregungsleitungssystem.\n\nGenauer: Über Nexus in den longitudinalen Anteilen der Glanzstreifen.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 70–71"
     },
     {
@@ -491,7 +494,7 @@
       "image": "images/ds-herz-laengs.jpg",
       "options": [
         {
-          "text": "Sie sind kürzer und dicker, glykogenreich, fibrillenarm und haben keine Glanzstreifen.",
+          "text": "Sie sind kürzer und dicker, glykogenreich und fibrillenarm.",
           "correct": true
         },
         {
@@ -501,9 +504,12 @@
         {
           "text": "Sie haben keine Querstreifung und einen zigarrenförmigen Kern.",
           "explain": "Das beschreibt glatte Muskelzellen."
+        },
+        {
+          "text": "Sie sind länger und dünner, fibrillenreich und glykogenarm."
         }
       ],
-      "explanation": "**Präparat:** Herzmuskel, längs getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote, **quergestreifte** Zellen, die sich **verzweigen** und miteinander verbinden. Die Kerne liegen **zentral** in der Zelle. Zwischen den Zellen ziehen schmale Spalten mit blauem Bindegewebe. Querstreifung plus Verzweigung plus zentrale Kerne: Herzmuskulatur.\n\n**Hintergrund:** Purkinje-Myozyten: ca. 50 µm lang und 30 µm dick, glykogenreiches Zytoplasma, Myofibrillen v. a. in der Peripherie, **ohne Glanzstreifen**. Sie übertragen die Erregung auf das Myokard.",
+      "explanation": "**Präparat:** Herzmuskel, längs getroffen (Azan), starke Vergrößerung.\n\n**Woran du es erkennst:** Rote, **quergestreifte** Zellen, die sich **verzweigen** und miteinander verbinden. Die Kerne liegen **zentral** in der Zelle. Zwischen den Zellen ziehen schmale Spalten mit blauem Bindegewebe. Querstreifung plus Verzweigung plus zentrale Kerne: Herzmuskulatur.\n\n**Hintergrund:** Purkinje-Myozyten: ca. 50 µm lang und 30 µm dick, glykogenreiches Zytoplasma, Myofibrillen v. a. in der Peripherie, **ohne Glanzstreifen**. Sie übertragen die Erregung auf das Myokard.\n\nGenauer: Sie sind kürzer und dicker, glykogenreich, fibrillenarm und haben keine Glanzstreifen.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 73"
     },
     {
@@ -660,19 +666,19 @@
       "image": "images/ds-glatte-muskulatur-laengs.jpg",
       "options": [
         {
-          "text": "Keine Querstreifung, zentraler zigarrenförmiger Kern in spindelförmigen Zellen",
+          "text": "Spindelförmige Zellen mit zentralem Kern, keine Querstreifung",
           "correct": true
         },
         {
-          "text": "Randständige Kerne und Querstreifung",
+          "text": "Lange Fasern mit randständigen Kernen und Querstreifung",
           "explain": "Das ist Skelettmuskulatur."
         },
         {
-          "text": "Verzweigte Zellen mit Glanzstreifen",
+          "text": "Verzweigte Zellen mit zentralem Kern und Glanzstreifen",
           "explain": "Das ist Herzmuskulatur."
         },
         {
-          "text": "Großer Abstand der Zellen durch viel Grundsubstanz",
+          "text": "Einzeln liegende Zellen mit viel Grundsubstanz dazwischen",
           "explain": "Das passt eher zu Bindegewebe oder Knorpel."
         }
       ],
@@ -710,19 +716,19 @@
       "image": "images/ds-blase-muskulatur.jpg",
       "options": [
         {
-          "text": "Sie wird vom vegetativen Nervensystem innerviert.",
+          "text": "Sie wird vegetativ innerviert.",
           "correct": true
         },
         {
-          "text": "Sie vermittelt langsame Bewegungen und ermüdet nicht rasch.",
+          "text": "Sie arbeitet langsam und ermüdet nicht rasch.",
           "correct": true
         },
         {
-          "text": "Die Aktinfilamente enden in Verdichtungszonen (dense bodies).",
+          "text": "Ihre Aktinfilamente enden in dense bodies.",
           "correct": true
         },
         {
-          "text": "Die Zellen sind etwa 20–200 µm lang und von einer Basallamina umgeben.",
+          "text": "Ihre Zellen sind von einer Basallamina umgeben.",
           "correct": true
         },
         {
@@ -734,7 +740,7 @@
           "explain": "Aktin der glatten Muskulatur ist ohne Troponin, typisch ist Caldesmon."
         }
       ],
-      "explanation": "**Präparat:** Harnblase, Muskelwand (JKU 80, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rosa Zellen **ohne Querstreifung**. Sie sind schlank und spindelförmig und haben **einen zentralen, länglichen Kern**. Die Bündel laufen in verschiedene Richtungen, deshalb sind sie im selben Schnitt quer und längs getroffen. Keine Querstreifung, keine randständigen Kerne, keine Verzweigungen: glatte Muskulatur.\n\n**Hintergrund:** Glatte Muskulatur: vegetativ innerviert, langsam, ausdauernd, Zellen 20–200 µm lang, 3–10 µm dick. Dense bodies entsprechen den Z-Linien. Aktin ohne Troponin.",
+      "explanation": "**Präparat:** Harnblase, Muskelwand (JKU 80, HE), mittlere Vergrößerung.\n\n**Woran du es erkennst:** Rosa Zellen **ohne Querstreifung**. Sie sind schlank und spindelförmig und haben **einen zentralen, länglichen Kern**. Die Bündel laufen in verschiedene Richtungen, deshalb sind sie im selben Schnitt quer und längs getroffen. Keine Querstreifung, keine randständigen Kerne, keine Verzweigungen: glatte Muskulatur.\n\n**Hintergrund:** Glatte Muskulatur: vegetativ innerviert, langsam, ausdauernd, Zellen 20–200 µm lang, 3–10 µm dick. Dense bodies entsprechen den Z-Linien. Aktin ohne Troponin.\n\nGenauer: Sie vermittelt langsame Bewegungen und ermüdet nicht rasch.",
       "source": "VL-Skript ZUG Teil 2, VL 20, S. 74, 76–77"
     },
     {

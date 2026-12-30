@@ -7,10 +7,10 @@
       "type": "single",
       "question": "Wie werden die Chondrozyten im ausgereiften Gelenkknorpel versorgt?",
       "options": [
-        { "text": "Durch Diffusion, gefördert durch intermittierende Druckbelastung", "correct": true },
-        { "text": "Über Kapillaren in den Interterritorien" },
+        { "text": "Durch Diffusion, gefördert durch wechselnden Druck", "correct": true },
+        { "text": "Über Kapillaren, die in den Interterritorien liegen" },
         { "text": "Über das Perichondrium, das den Gelenkknorpel bedeckt" },
-        { "text": "Über Havers-Kanäle" }
+        { "text": "Über Gefäße, die in Havers-Kanälen verlaufen" }
       ],
       "explanation": "Gelenkknorpel ist gefäßfrei und hat kein Perichondrium. Maximale Diffusionsstrecke 3–4 mm. Wegen schlechter O~2~-Versorgung arbeiten Chondrozyten überwiegend mit anaerober Glykolyse."
     },
@@ -41,10 +41,10 @@
       "type": "single",
       "question": "Wie heilen Defekte im hyalinen und elastischen Knorpel?",
       "options": [
-        { "text": "Kaum, sie werden evtl. durch bindegewebige Narben verschlossen", "correct": true },
-        { "text": "Vollständig durch Teilung der Chondrozyten" },
-        { "text": "Durch Einwanderung von Osteoblasten" },
-        { "text": "Durch Umwandlung von Fettgewebe" }
+        { "text": "Kaum, sie werden evtl. durch Narben verschlossen", "correct": true },
+        { "text": "Vollständig, durch Teilung der Chondrozyten" },
+        { "text": "Langsam, durch Einwanderung von Osteoblasten" },
+        { "text": "Rasch, durch Umwandlung von Fettgewebe" }
       ]
     },
     {
@@ -52,10 +52,10 @@
       "type": "single",
       "question": "Wie ist die Matrix des hyalinen Knorpels ungefähr zusammengesetzt?",
       "options": [
-        { "text": "ca. 80 % Wasser, ca. 20 % organische Matrixmoleküle", "correct": true },
+        { "text": "ca. 80 % Wasser, ca. 20 % organische Moleküle", "correct": true },
         { "text": "ca. 20 % Wasser, ca. 80 % Hydroxylapatit" },
-        { "text": "ca. 50 % Kollagen Typ I, 50 % Elastin" },
-        { "text": "ca. 70 % anorganisch, 30 % organisch" }
+        { "text": "ca. 50 % Kollagen Typ I, ca. 50 % Elastin" },
+        { "text": "ca. 70 % Mineralien, ca. 30 % organische Moleküle" }
       ]
     },
     {
@@ -64,34 +64,36 @@
       "question": "Welche Aussagen zu Aggrecan treffen zu?",
       "options": [
         { "text": "Es ist an Hyaluronsäure-Molekülen aufgereiht", "correct": true },
-        { "text": "Es trägt viele Chondroitinsulfat- und Keratansulfat-Ketten", "correct": true },
-        { "text": "Es kann ein Vielfaches seines Volumens an Wasser binden und erzeugt so Quelldruck", "correct": true },
-        { "text": "Es ist positiv geladen" },
+        { "text": "Es trägt viele Chondroitinsulfat-Ketten", "correct": true },
+        { "text": "Es bindet Wasser und erzeugt so Quelldruck", "correct": true },
+        { "text": "Es ist durch seine Ketten stark positiv geladen" },
         { "text": "Es ist das Hauptprotein der Knochenmatrix" }
-      ]
+      ],
+      "explanation": "Genauer: Es kann ein Vielfaches seines Volumens an Wasser binden und erzeugt so Quelldruck."
     },
     {
       "id": "kn-kollagen-lm",
       "type": "single",
       "question": "Warum sieht man die Kollagenfasern im hyalinen Knorpel im Lichtmikroskop nicht?",
       "options": [
-        { "text": "Sie haben einen ähnlichen Brechungsindex wie die Grundsubstanz (maskiert)", "correct": true },
-        { "text": "Hyaliner Knorpel enthält kein Kollagen" },
+        { "text": "Ihr Brechungsindex ähnelt dem der Grundsubstanz", "correct": true },
+        { "text": "Hyaliner Knorpel enthält kein Kollagen, nur Elastin" },
         { "text": "Sie werden bei der Präparation immer herausgelöst" },
-        { "text": "Sie sind kleiner als 1 nm" }
-      ]
+        { "text": "Ihr Durchmesser ist immer kleiner als 1 nm" }
+      ],
+      "explanation": "Genauer: Sie haben einen ähnlichen Brechungsindex wie die Grundsubstanz (maskiert)."
     },
     {
       "id": "kn-territorien",
       "type": "single",
       "question": "Was versteht man unter einem Territorium im hyalinen Knorpel?",
       "options": [
-        { "text": "Ein Chondron (isogene Zellgruppe) zusammen mit seinem territorialen Matrixsaum", "correct": true },
-        { "text": "Den Bereich zwischen zwei Osteonen" },
-        { "text": "Die äußere Schicht des Perichondriums" },
-        { "text": "Einen Bereich ohne Zellen zwischen den Chondronen" }
+        { "text": "Eine isogene Zellgruppe mit ihrem Matrixsaum", "correct": true },
+        { "text": "Einen Bereich zwischen zwei Osteonen mit Resten" },
+        { "text": "Die äußere, faserreiche Schicht des Perichondriums" },
+        { "text": "Einen zellfreien Bereich zwischen den Zellgruppen" }
       ],
-      "explanation": "Zwischen den Territorien liegen die Interterritorien, die am wenigsten basophil sind."
+      "explanation": "Zwischen den Territorien liegen die Interterritorien, die am wenigsten basophil sind. Genauer: Ein Chondron (isogene Zellgruppe) zusammen mit seinem territorialen Matrixsaum."
     },
     {
       "id": "kn-wachstum",
@@ -121,10 +123,10 @@
       "type": "single",
       "question": "Wie setzt sich die wasserfreie Knochenmatrix zusammen?",
       "options": [
-        { "text": "ca. 70 % anorganisch (Mineralien), ca. 30 % organisch", "correct": true },
+        { "text": "ca. 70 % anorganisch, ca. 30 % organisch", "correct": true },
         { "text": "ca. 30 % anorganisch, ca. 70 % organisch" },
-        { "text": "ca. 90 % Kollagen Typ II" },
-        { "text": "ca. 50 % Calciumcarbonat, 50 % Elastin" }
+        { "text": "ca. 90 % Kollagen Typ II, ca. 10 % Mineral" },
+        { "text": "ca. 50 % Calciumcarbonat, ca. 50 % Elastin" }
       ],
       "explanation": "Hauptmineral: Hydroxylapatit-Kristalle aus Calciumphosphat. Wichtigste organische Komponente: Kollagen Typ I."
     },
@@ -167,11 +169,12 @@
       "question": "Knochenschliff: Was ist mit den Ziffern 1 und 2 markiert?",
       "image": "images/osteone.jpg",
       "options": [
-        { "text": "Osteone (Havers-Systeme) mit zentralem Havers-Kanal", "correct": true },
+        { "text": "Osteone", "correct": true },
         { "text": "Chondrone" },
-        { "text": "Trabekel der Spongiosa" },
+        { "text": "Trabekel" },
         { "text": "Generallamellen" }
       ],
+      "explanation": "Genauer: Osteone (Havers-Systeme) mit zentralem Havers-Kanal.",
       "source": "VL-Skript ZUG Teil 1, S. 190"
     },
     {

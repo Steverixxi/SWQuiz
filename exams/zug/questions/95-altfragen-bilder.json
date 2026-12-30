@@ -9,20 +9,20 @@
       "image": "images/af-osteon.jpg",
       "options": [
         {
-          "text": "A: endostale Saumzellen, die den Havers-Kanal auskleiden",
+          "text": "A: endostale Saumzellen",
           "correct": true
         },
         {
-          "text": "B: Blutgefäß"
+          "text": "B: Blutgefäß im Havers-Kanal"
         },
         {
-          "text": "C: Axon"
+          "text": "C: Axon eines Nervs"
         },
         {
           "text": "D: Volkmann-Kanal"
         },
         {
-          "text": "Das Bild zeigt ein Osteon eines Geflechtknochens"
+          "text": "A–D: Osteon eines Geflechtknochens"
         }
       ],
       "explanation": "**Präparat:** Lamellenknochen, Knochenschliff (Thionin-Pikrinsäure nach Schmorl), Osteon im Querschnitt.\n\n**Woran du es erkennst:** Gelbe Matrix mit konzentrischen Lamellen um einen zentralen Kanal, darin dunkle, linsenförmige Lakunen mit feinen, strahlenförmigen Canaliculi.\n\n**Woran du die markierten Strukturen erkennst:**\n**A Endostale Saumzellen:** Flache Zellen an der Wand des zentralen Havers-Kanals.\n**B und C Osteozyten:** Dunkle, linsenförmige Lakunen zwischen den Lamellen, nicht Blutgefäß oder Axon.\n**D Lamellen mit Canaliculi:** Feine Linien in der Matrix. Ein Volkmann-Kanal wäre ein breiter, quer oder schräg verlaufender Kanal, der Havers-Kanäle verbindet.\n\n**Hintergrund:** Konzentrische Speziallamellen um einen Havers-Kanal sind typisch für **Lamellenknochen**. Geflechtknochen hat ungeordnete Kollagenfasern und keine Osteone.",
@@ -145,11 +145,11 @@
       "image": "images/af-nerv-em-remak.jpg",
       "options": [
         {
-          "text": "Ein Remak-Bündel: mehrere marklose Axone, eingebettet in eine Schwann-Zelle",
+          "text": "Mehrere marklose Axone in einer Schwann-Zelle",
           "correct": true
         },
         {
-          "text": "Ein myelinisiertes Axon im Bereich eines Ranvier-Schnürrings"
+          "text": "Ein myelinisiertes Axon an einem Ranvier-Schnürring"
         },
         {
           "text": "Der Zellkern eines Oligodendrozyten"
@@ -158,10 +158,10 @@
           "text": "Eine Perineuralzelle mit ihren Fortsätzen"
         },
         {
-          "text": "Kollagenfibrillen des Epineuriums"
+          "text": "Kollagenfibrillen des Epineuriums im Querschnitt"
         }
       ],
-      "explanation": "**Präparat:** Peripherer Nerv im Elektronenmikroskop, Querschnitt.\n\n**Woran du es erkennst:** Neben Axonen mit dickem, dunklem Myelinring liegen Gruppen kleiner, heller Axonanschnitte ohne Myelin.\n\n**Woran du die markierte Struktur erkennst:** Mehrere kleine, rundliche Axonanschnitte mit Mikrotubuli liegen gemeinsam in Einbuchtungen **einer** Schwann-Zelle, eine dunkle Myelinscheide fehlt.\n\n**Hintergrund:** Marklose (unmyelinisierte) Fasern sind dünne C-Fasern, z. B. postganglionär vegetativ oder für Schmerz und Temperatur. Eine Schwann-Zelle umhüllt dabei viele Axone, ohne Myelin zu wickeln.",
+      "explanation": "**Präparat:** Peripherer Nerv im Elektronenmikroskop, Querschnitt.\n\n**Woran du es erkennst:** Neben Axonen mit dickem, dunklem Myelinring liegen Gruppen kleiner, heller Axonanschnitte ohne Myelin.\n\n**Woran du die markierte Struktur erkennst:** Mehrere kleine, rundliche Axonanschnitte mit Mikrotubuli liegen gemeinsam in Einbuchtungen **einer** Schwann-Zelle, eine dunkle Myelinscheide fehlt.\n\n**Hintergrund:** Marklose (unmyelinisierte) Fasern sind dünne C-Fasern, z. B. postganglionär vegetativ oder für Schmerz und Temperatur. Eine Schwann-Zelle umhüllt dabei viele Axone, ohne Myelin zu wickeln.\n\nGenauer: Ein Remak-Bündel: mehrere marklose Axone, eingebettet in eine Schwann-Zelle.",
       "source": "Altfragen 2024, 2025 (Prüfungsbild aus dem Gedächtnisprotokoll)"
     },
     {
@@ -237,23 +237,23 @@
       ],
       "options": [
         {
-          "text": "Aus hyalinem Knorpel, dessen Matrix vor allem Kollagen Typ II enthält",
+          "text": "Aus hyalinem Knorpel mit Kollagen Typ II",
           "correct": true
         },
         {
-          "text": "Aus elastischem Knorpel mit vielen elastischen Fasern"
+          "text": "Aus elastischem Knorpel mit Kollagen Typ II"
         },
         {
           "text": "Aus Faserknorpel mit viel Kollagen Typ I"
         },
         {
-          "text": "Aus glatter Muskulatur"
+          "text": "Aus glatter Muskulatur mit elastischen Fasern"
         },
         {
-          "text": "Aus Geflechtknochen"
+          "text": "Aus Geflechtknochen mit Kollagen Typ I"
         }
       ],
-      "explanation": "**Präparat:** Halsquerschnitt, Semidünnschnitt (Methylenblau/Toluidinblau), mit Trachea und Ösophagus.\n\n**Woran du es erkennst:** In der Mitte ein großes, rundes Lumen, umgeben von einem dunkelblauen Ring. Oben ein Organ mit sternförmigem Lumen und dicker Wand, ringsum Anschnitte von Skelettmuskulatur.\n\n**Woran du die markierte Struktur erkennst:** Homogene, kräftig blaue Matrix mit rundlichen Zellen in Höfen: die **Knorpelspange** der Trachea.\n\n**Hintergrund:** Trachealknorpel ist **hyaliner Knorpel** (Kollagen Typ II, Proteoglykane wie Aggrecan). Elastischer Knorpel liegt z. B. in Ohrmuschel und Epiglottis, Faserknorpel in Bandscheiben und Symphyse.",
+      "explanation": "**Präparat:** Halsquerschnitt, Semidünnschnitt (Methylenblau/Toluidinblau), mit Trachea und Ösophagus.\n\n**Woran du es erkennst:** In der Mitte ein großes, rundes Lumen, umgeben von einem dunkelblauen Ring. Oben ein Organ mit sternförmigem Lumen und dicker Wand, ringsum Anschnitte von Skelettmuskulatur.\n\n**Woran du die markierte Struktur erkennst:** Homogene, kräftig blaue Matrix mit rundlichen Zellen in Höfen: die **Knorpelspange** der Trachea.\n\n**Hintergrund:** Trachealknorpel ist **hyaliner Knorpel** (Kollagen Typ II, Proteoglykane wie Aggrecan). Elastischer Knorpel liegt z. B. in Ohrmuschel und Epiglottis, Faserknorpel in Bandscheiben und Symphyse.\n\nGenauer: Aus hyalinem Knorpel, dessen Matrix vor allem Kollagen Typ II enthält.",
       "source": "Altfragen 2025 (Prüfungsbild aus dem Gedächtnisprotokoll)"
     }
   ]

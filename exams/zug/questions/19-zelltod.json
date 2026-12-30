@@ -30,9 +30,9 @@
       "question": "Wofür steht der Name „Caspase“?",
       "options": [
         { "text": "Cystein im aktiven Zentrum, Spaltung nach Aspartat", "correct": true },
-        { "text": "Calcium-abhängige Serin-Protease" },
-        { "text": "Cytochrom-aktivierte Spaltase" },
-        { "text": "Caspar-Protein, benannt nach dem Entdecker" }
+        { "text": "Calcium im aktiven Zentrum, Spaltung nach Serin" },
+        { "text": "Cytochrom als Aktivator, Spaltung nach Asparagin" },
+        { "text": "Cystein als Schnittstelle, Spaltung durch Serin" }
       ],
       "explanation": "Caspasen liegen als inaktive Procaspasen vor und werden von Initiator-Caspasen proteolytisch aktiviert. So entsteht eine Kaskade."
     },
@@ -41,11 +41,13 @@
       "type": "multiple",
       "question": "Welche Ziele spalten bzw. aktivieren Exekutor-Caspasen?",
       "options": [
-        { "text": "Nukleäre Lamine (die Kernhülle bricht zusammen)", "correct": true },
-        { "text": "Die Endonuklease CAD wird aktiviert (DNA-Abbau)", "correct": true },
-        { "text": "Zytoskelett-Proteine und Adhäsionsmoleküle", "correct": true },
-        { "text": "Ribosomale RNA wird gezielt neu synthetisiert" }
-      ]
+        { "text": "Nukleäre Lamine werden gespalten", "correct": true },
+        { "text": "Die Endonuklease CAD wird aktiviert", "correct": true },
+        { "text": "Proteine des Zytoskeletts werden gespalten", "correct": true },
+        { "text": "Ribosomale RNA wird neu synthetisiert" },
+        { "text": "Telomerase wird aktiviert und verlängert die DNA" }
+      ],
+      "explanation": "Genauer: Nukleäre Lamine (die Kernhülle bricht zusammen) • Die Endonuklease CAD wird aktiviert (DNA-Abbau)."
     },
     {
       "id": "zt-intrinsisch-extrinsisch",
@@ -71,11 +73,12 @@
       "type": "single",
       "question": "Was passiert bei einer Überexpression anti-apoptotischer Bcl-2-Proteine?",
       "options": [
-        { "text": "Die Apoptose wird zu stark gehemmt, was die Krebsentstehung fördert", "correct": true },
-        { "text": "Es kommt zu vermehrter Apoptose und Neurodegeneration" },
-        { "text": "Die Zelle geht in Nekroptose" },
-        { "text": "Es hat keine Auswirkung" }
-      ]
+        { "text": "Zu wenig Apoptose, das fördert die Krebsentstehung", "correct": true },
+        { "text": "Zu viel Apoptose, das fördert die Neurodegeneration" },
+        { "text": "Zu viel Nekroptose, das fördert Entzündungen" },
+        { "text": "Unveränderte Apoptose, da andere Proteine ausgleichen" }
+      ],
+      "explanation": "Genauer: Die Apoptose wird zu stark gehemmt, was die Krebsentstehung fördert."
     },
     {
       "id": "zt-p53",
@@ -93,11 +96,12 @@
       "type": "multiple",
       "question": "Was können Überlebensfaktoren für Zellen sein?",
       "options": [
-        { "text": "Wachstumsfaktoren (z. B. EGF)", "correct": true },
-        { "text": "Morphogene (z. B. Wnt)", "correct": true },
+        { "text": "Wachstumsfaktoren", "correct": true },
+        { "text": "Morphogene", "correct": true },
         { "text": "Zytokine", "correct": true },
         { "text": "Neurotransmitter", "correct": true },
-        { "text": "Cytochrom c im Zytoplasma", "explain": "Freies Cytochrom c treibt die Apoptose an." }
+        { "text": "Freies Cytochrom c", "explain": "Freies Cytochrom c treibt die Apoptose an." },
+        { "text": "Aktive Caspasen" }
       ]
     },
     {

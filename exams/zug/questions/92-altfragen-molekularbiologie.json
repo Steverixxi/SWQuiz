@@ -86,16 +86,16 @@
           "correct": true
         },
         {
-          "text": "snRNA und snoRNA"
+          "text": "mRNA, snRNA und snoRNA"
         },
         {
-          "text": "lncRNA und miRNA"
+          "text": "tRNA, lncRNA und miRNA"
         },
         {
-          "text": "hnRNA und snRNA"
+          "text": "rRNA, hnRNA und snRNA"
         },
         {
-          "text": "Nur mRNA"
+          "text": "mRNA, miRNA und siRNA"
         }
       ],
       "explanation": "An der Translation sind beteiligt: **mRNA** (Matrize), **tRNA** (Adapter, bringt die Aminosäure) und **rRNA** (Gerüst und katalytisches Zentrum des Ribosoms).",
@@ -132,7 +132,7 @@
       "question": "Woraus besteht das **Spleißosom**?",
       "options": [
         {
-          "text": "Aus snRNA und Proteinen (snRNPs)",
+          "text": "Aus snRNA und Proteinen",
           "correct": true
         },
         {
@@ -157,7 +157,7 @@
       "question": "Welche Aussage zur **tRNA** trifft zu?",
       "options": [
         {
-          "text": "Sie trägt ein Anticodon, das mit dem Codon der mRNA paart, und am 3'-Ende die passende Aminosäure",
+          "text": "Sie trägt am 3'-Ende die passende Aminosäure",
           "correct": true
         },
         {
@@ -167,13 +167,13 @@
           "text": "Sie ist die Matrize für die Transkription"
         },
         {
-          "text": "Sie lädt sich ohne Enzym selbst mit der richtigen Aminosäure"
+          "text": "Sie lädt sich ohne Enzym mit ihrer Aminosäure"
         },
         {
           "text": "Sie ist die häufigste RNA der Zelle"
         }
       ],
-      "explanation": "Die tRNA (Transfer-RNA, ca. 70–90 Nukleotide, Kleeblattstruktur) ist der **Adapter** der Translation. Die **Aminoacyl-tRNA-Synthetase** belädt sie mit der passenden Aminosäure.",
+      "explanation": "Die tRNA (Transfer-RNA, ca. 70–90 Nukleotide, Kleeblattstruktur) ist der **Adapter** der Translation. Die **Aminoacyl-tRNA-Synthetase** belädt sie mit der passenden Aminosäure. Genauer: Sie trägt ein Anticodon, das mit dem Codon der mRNA paart, und am 3'-Ende die passende Aminosäure.",
       "source": "Altfragen 2022/23, 2024"
     },
     {
@@ -357,23 +357,23 @@
       "question": "Welche Aussage zur **Translation** trifft zu?",
       "options": [
         {
-          "text": "Die kleine Untereinheit bindet mit der Initiator-tRNA (Methionin) am 5'-Cap und wandert in 5'→3'-Richtung zum ersten Startcodon",
+          "text": "Die kleine Untereinheit bindet am 5'-Cap und sucht das Startcodon",
           "correct": true
         },
         {
-          "text": "Die beladene tRNA tritt an der E-Stelle ein und gibt die Aminosäure an der P-Stelle weiter"
+          "text": "Die beladene tRNA tritt an der E-Stelle in das Ribosom ein"
         },
         {
-          "text": "Die Translation endet mithilfe von Release-Faktoren am Stoppcodon AUG"
+          "text": "Die Translation endet mit Release-Faktoren am Stoppcodon AUG"
         },
         {
-          "text": "Das Ribosom liest die mRNA in 3'→5'-Richtung"
+          "text": "Das Ribosom liest die mRNA vom 3'-Ende zum 5'-Ende"
         },
         {
-          "text": "Die tRNA muss vor jeder Benutzung gespleißt werden"
+          "text": "Die tRNA muss vor jeder Benutzung erneut gespleißt werden"
         }
       ],
-      "explanation": "Ablauf: Initiation (Scanning ab dem Cap bis AUG) → Elongation (Aminoacyl-tRNA an **A**, Peptidkette an **P**, leere tRNA verlässt das Ribosom über **E**) → Termination an UAA/UAG/UGA mit Release-Faktoren.",
+      "explanation": "Ablauf: Initiation (Scanning ab dem Cap bis AUG) → Elongation (Aminoacyl-tRNA an **A**, Peptidkette an **P**, leere tRNA verlässt das Ribosom über **E**) → Termination an UAA/UAG/UGA mit Release-Faktoren. Genauer: Die kleine Untereinheit bindet mit der Initiator-tRNA (Methionin) am 5'-Cap und wandert in 5'→3'-Richtung zum ersten Startcodon.",
       "source": "Altfragen 2024"
     },
     {
@@ -382,23 +382,23 @@
       "question": "Welche Aussage zur **Transkription** trifft zu?",
       "options": [
         {
-          "text": "Die Initiation ist der geschwindigkeitsbestimmende, am stärksten regulierte Schritt",
+          "text": "Die Initiation ist der geschwindigkeitsbestimmende Schritt",
           "correct": true
         },
         {
-          "text": "Alle Gene werden gleich stark transkribiert"
+          "text": "Alle Gene einer Zelle werden gleich stark transkribiert"
         },
         {
-          "text": "Die RNA-Polymerase II transkribiert die rRNA-Gene im Nukleolus"
+          "text": "Die RNA-Polymerase II transkribiert die großen rRNA-Gene"
         },
         {
-          "text": "Die Elongation benötigt einen Primer"
+          "text": "Die Elongation benötigt einen Primer mit freiem 3'-Ende"
         },
         {
           "text": "Bei Eukaryoten erkennt der Sigma-Faktor den Promotor"
         }
       ],
-      "explanation": "Die Häufigkeit, mit der Transkriptionskomplexe am Promotor starten, bestimmt vor allem die Expressionsstärke eines Gens. rRNA (außer 5S) transkribiert Pol I, mRNA Pol II. RNA-Polymerasen brauchen keinen Primer. Den **Sigma-Faktor** gibt es nur bei Prokaryoten.",
+      "explanation": "Die Häufigkeit, mit der Transkriptionskomplexe am Promotor starten, bestimmt vor allem die Expressionsstärke eines Gens. rRNA (außer 5S) transkribiert Pol I, mRNA Pol II. RNA-Polymerasen brauchen keinen Primer. Den **Sigma-Faktor** gibt es nur bei Prokaryoten. Genauer: Die Initiation ist der geschwindigkeitsbestimmende, am stärksten regulierte Schritt.",
       "source": "Altfragen 2023"
     },
     {
@@ -407,23 +407,23 @@
       "question": "Welche Aufgabe hat der **Sigma-Faktor** (z. B. σ^70^)?",
       "options": [
         {
-          "text": "Er erkennt bei Prokaryoten die Promotorsequenz und ermöglicht den Transkriptionsstart",
+          "text": "Er erkennt bei Prokaryoten die Promotorsequenz",
           "correct": true
         },
         {
           "text": "Er beendet bei Eukaryoten die Translation am Stoppcodon"
         },
         {
-          "text": "Er entwindet bei Eukaryoten die DNA als Helikase (TFIIH)"
+          "text": "Er entwindet bei Eukaryoten die DNA als Helikase"
         },
         {
-          "text": "Er hängt die 5'-Cap an"
+          "text": "Er hängt bei Eukaryoten die 5'-Cap an die mRNA"
         },
         {
-          "text": "Er ist die katalytische Untereinheit der eukaryotischen RNA-Polymerase II"
+          "text": "Er knüpft bei Prokaryoten die Bindungen der RNA-Kette"
         }
       ],
-      "explanation": "Das prokaryotische RNA-Polymerase-Holoenzym besteht aus Core-Enzym + **σ-Faktor**. σ^70^ ist der Haushalts-Sigma-Faktor von *E. coli*. Er erkennt die −10- und −35-Region und löst sich nach dem Start ab.",
+      "explanation": "Das prokaryotische RNA-Polymerase-Holoenzym besteht aus Core-Enzym + **σ-Faktor**. σ^70^ ist der Haushalts-Sigma-Faktor von *E. coli*. Er erkennt die −10- und −35-Region und löst sich nach dem Start ab. Genauer: Er erkennt bei Prokaryoten die Promotorsequenz und ermöglicht den Transkriptionsstart.",
       "source": "Altfragen 2022/23"
     },
     {
@@ -482,17 +482,17 @@
       "question": "Was beschreibt **Epigenetik**?",
       "options": [
         {
-          "text": "Vererbbare Veränderungen der Genexpression, ohne dass sich die DNA-Sequenz ändert",
+          "text": "Vererbbare Änderungen der Genexpression bei gleicher DNA-Sequenz",
           "correct": true
         },
         {
-          "text": "Veränderungen der DNA-Sequenz durch Punktmutationen"
+          "text": "Vererbbare Änderungen der DNA-Sequenz durch Punktmutationen"
         },
         {
-          "text": "Die Lehre von den Mendelschen Regeln"
+          "text": "Die Verteilung der Allele nach den Mendelschen Regeln"
         },
         {
-          "text": "Die Übertragung von Genen zwischen Bakterien"
+          "text": "Die Übertragung von Genen zwischen verschiedenen Bakterien"
         },
         {
           "text": "Den Abbau von mRNA im Zytoplasma ohne Einfluss auf die Expression"
@@ -557,7 +557,7 @@
       "question": "Besitzen **Menschen** eine Photolyase, die mithilfe von Licht UV-induzierte DNA-Schäden direkt repariert?",
       "options": [
         {
-          "text": "Nein, plazentale Säugetiere einschließlich des Menschen besitzen keine Photolyase",
+          "text": "Nein, plazentale Säugetiere besitzen keine",
           "correct": true
         },
         {
@@ -567,7 +567,7 @@
           "text": "Ja, wie manche Wirbeltiere"
         },
         {
-          "text": "Ja, glücklicherweise wie alle höher entwickelten Wirbeltiere"
+          "text": "Ja, wie alle höher entwickelten Wirbeltiere"
         },
         {
           "text": "Ja, wie Prokaryoten und Archaeen"
@@ -582,7 +582,7 @@
       "question": "Welche **Cofaktoren** nutzt die Photolyase zur Reparatur von UV-Schäden?",
       "options": [
         {
-          "text": "FAD und 5,10-Methenyltetrahydrofolat (MTHF)",
+          "text": "FAD und MTHF",
           "correct": true
         },
         {
@@ -598,7 +598,7 @@
           "text": "NADP^+^ und Liponsäure"
         }
       ],
-      "explanation": "MTHF (oder bei manchen Arten 8-HDF) wirkt als **Antennenpigment** und sammelt Licht, das reduzierte **FADH^−^** überträgt ein Elektron auf das Pyrimidindimer und spaltet es.",
+      "explanation": "MTHF (oder bei manchen Arten 8-HDF) wirkt als **Antennenpigment** und sammelt Licht, das reduzierte **FADH^−^** überträgt ein Elektron auf das Pyrimidindimer und spaltet es. Genauer: FAD und 5,10-Methenyltetrahydrofolat (MTHF).",
       "source": "Altfragen 2025"
     },
     {
@@ -682,11 +682,11 @@
       "question": "Welche Aussage zum **Zellzyklus** trifft zu?",
       "options": [
         {
-          "text": "Die G~1~-Phase ist die Hauptwachstumsphase nach der Teilung",
+          "text": "Die G~1~-Phase ist die Hauptwachstumsphase",
           "correct": true
         },
         {
-          "text": "Die G~1~-Phase ist die Ruhephase"
+          "text": "Die G~1~-Phase ist die Ruhephase der Zelle"
         },
         {
           "text": "In der G~2~-Phase kondensieren die Chromosomen"
@@ -698,7 +698,7 @@
           "text": "In der G~1~-Phase wird die DNA verdoppelt"
         }
       ],
-      "explanation": "G~1~: Zellwachstum, Organellen- und Proteinsynthese. Die Ruhephase heißt **G~0~**. Die Chromosomen kondensieren erst in der **Prophase** der Mitose. In der S-Phase wird die DNA repliziert.",
+      "explanation": "G~1~: Zellwachstum, Organellen- und Proteinsynthese. Die Ruhephase heißt **G~0~**. Die Chromosomen kondensieren erst in der **Prophase** der Mitose. In der S-Phase wird die DNA repliziert. Genauer: Die G~1~-Phase ist die Hauptwachstumsphase nach der Teilung.",
       "source": "Altfragen 2024"
     },
     {
@@ -707,7 +707,7 @@
       "question": "Welche Aussage zu **Cyclin-abhängigen Kinasen (CDKs)** trifft **nicht** zu?",
       "options": [
         {
-          "text": "Ihre Konzentration schwankt periodisch im Verlauf des Zellzyklus",
+          "text": "Ihre Konzentration schwankt periodisch im Zellzyklus",
           "correct": true
         },
         {
@@ -732,17 +732,17 @@
       "question": "Wie verhindert **p53** nach einem DNA-Schaden den Eintritt in die S-Phase?",
       "options": [
         {
-          "text": "p53 steigert die Expression von p21, das als CDK-Inhibitor die G~1~/S-Cyclin-CDK-Komplexe hemmt",
+          "text": "p53 steigert die Expression des CDK-Inhibitors p21",
           "correct": true
         },
         {
-          "text": "p53 phosphoryliert direkt die DNA-Polymerase und hemmt sie"
+          "text": "p53 phosphoryliert die DNA-Polymerase und hemmt sie"
         },
         {
           "text": "p21 aktiviert p53, das dann die CDKs abbaut"
         },
         {
-          "text": "p53 bindet an Cyclin B und blockiert die Mitose"
+          "text": "p53 bindet an Cyclin B und blockiert so die Mitose"
         },
         {
           "text": "p53 aktiviert mTOR und stoppt so das Zellwachstum"
@@ -757,7 +757,7 @@
       "question": "Was ist **kein** Regulator des Zellzyklus?",
       "options": [
         {
-          "text": "Matrix-Metalloproteinase (MMP)",
+          "text": "MMP-9",
           "correct": true
         },
         {
@@ -767,7 +767,7 @@
           "text": "p21"
         },
         {
-          "text": "p27 (Kip1)"
+          "text": "p27"
         },
         {
           "text": "Cyclin D"
@@ -832,7 +832,7 @@
       "question": "Auf welcher Insel wurde **Rapamycin** entdeckt (daher der Name)?",
       "options": [
         {
-          "text": "Osterinsel (Rapa Nui)",
+          "text": "Osterinsel",
           "correct": true
         },
         {
@@ -857,7 +857,7 @@
       "question": "Was geschieht in der **Anaphase** der Mitose?",
       "options": [
         {
-          "text": "Die Schwesterchromatiden werden getrennt und zu den Spindelpolen gezogen",
+          "text": "Die Schwesterchromatiden werden zu den Spindelpolen gezogen",
           "correct": true
         },
         {
@@ -867,10 +867,10 @@
           "text": "Die Kernhülle zerfällt und die Chromosomen kondensieren"
         },
         {
-          "text": "Die homologen Chromosomen paaren sich"
+          "text": "Die homologen Chromosomen paaren sich und bilden Chiasmata"
         },
         {
-          "text": "Um die Chromosomen bilden sich neue Kernhüllen"
+          "text": "Um die Chromosomen bilden sich zwei neue Kernhüllen"
         }
       ],
       "explanation": "Separase spaltet Cohesin, die Schwesterchromatiden wandern auseinander. Metaphase: Anordnung in der Äquatorialebene. Prophase/Prometaphase: Kondensation, Zerfall der Kernhülle. Telophase: neue Kernhüllen.",
@@ -932,23 +932,23 @@
       "question": "Was besagt die **1. Mendelsche Regel** (Uniformitätsregel)?",
       "options": [
         {
-          "text": "Kreuzt man zwei reinerbige Individuen, die sich in einem Merkmal unterscheiden, sind alle Nachkommen der F~1~-Generation genotypisch und phänotypisch gleich",
+          "text": "Die F~1~ aus zwei reinerbigen Eltern ist in diesem Merkmal gleich",
           "correct": true
         },
         {
-          "text": "In der F~2~-Generation spalten die Merkmale im Verhältnis 3:1 auf"
+          "text": "In der F~2~ spalten sich die Merkmale im Verhältnis 3:1 auf"
         },
         {
           "text": "Verschiedene Merkmale werden unabhängig voneinander vererbt"
         },
         {
-          "text": "Die Allelfrequenzen in einer großen Population bleiben ohne Evolutionsfaktoren konstant"
+          "text": "Die Allelfrequenzen einer großen Population bleiben konstant"
         },
         {
           "text": "Heterozygote prägen beide Merkmale nebeneinander aus"
         }
       ],
-      "explanation": "1. Regel: **Uniformität** der F~1~. 2. Regel: **Spaltung** in der F~2~ (3:1 bzw. 1:2:1). 3. Regel: **Unabhängigkeit** (Neukombination). Konstante Allelfrequenzen beschreibt das Hardy-Weinberg-Gesetz.",
+      "explanation": "1. Regel: **Uniformität** der F~1~. 2. Regel: **Spaltung** in der F~2~ (3:1 bzw. 1:2:1). 3. Regel: **Unabhängigkeit** (Neukombination). Konstante Allelfrequenzen beschreibt das Hardy-Weinberg-Gesetz. Genauer: Kreuzt man zwei reinerbige Individuen, die sich in einem Merkmal unterscheiden, sind alle Nachkommen der F~1~-Generation genotypisch und phänotypisch gleich.",
       "source": "Altfragen 2025, Haupttermin 2018/19"
     },
     {
@@ -957,23 +957,23 @@
       "question": "Was ist eine **Population** im Sinne der Populationsgenetik?",
       "options": [
         {
-          "text": "Eine Fortpflanzungsgemeinschaft von Individuen einer Art in einem Gebiet, die einen gemeinsamen Genpool teilt",
+          "text": "Eine Fortpflanzungsgemeinschaft einer Art in einem Gebiet",
           "correct": true
         },
         {
-          "text": "Alle Individuen einer Art weltweit, unabhängig davon, ob sie sich fortpflanzen können"
+          "text": "Alle Individuen einer Art auf der ganzen Welt"
         },
         {
           "text": "Alle Arten, die gemeinsam in einem Lebensraum leben"
         },
         {
-          "text": "Eine Gruppe genetisch identischer Klone"
+          "text": "Eine Gruppe genetisch identischer Klone einer Art"
         },
         {
-          "text": "Eine Gruppe von Individuen, deren Allele nicht nachverfolgt werden können"
+          "text": "Alle Nachkommen eines einzigen Elternpaares einer Art"
         }
       ],
-      "explanation": "Population = Fortpflanzungsgemeinschaft mit gemeinsamem **Genpool**, zwischen der Genfluss besteht. Evolution ist die Änderung der Allelfrequenzen in diesem Genpool. Alle Arten eines Lebensraums bilden eine Lebensgemeinschaft (Biozönose).",
+      "explanation": "Population = Fortpflanzungsgemeinschaft mit gemeinsamem **Genpool**, zwischen der Genfluss besteht. Evolution ist die Änderung der Allelfrequenzen in diesem Genpool. Alle Arten eines Lebensraums bilden eine Lebensgemeinschaft (Biozönose). Genauer: Eine Fortpflanzungsgemeinschaft von Individuen einer Art in einem Gebiet, die einen gemeinsamen Genpool teilt.",
       "source": "Altfragen 2025"
     },
     {
