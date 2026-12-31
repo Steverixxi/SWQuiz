@@ -83,7 +83,7 @@ export async function dashboardView() {
   return { el, cleanup: () => window.removeEventListener('keydown', onKey) };
 }
 
-/** Single exams in one panel, then one labelled panel per category (exam with topics, e.g. "SAP"). */
+/** Single exams in one panel, then one labelled panel per category (exam with topics, e.g. "SAP 1"). */
 function examGroups(list) {
   const groups = new Map([[null, []]]);
   for (const e of list) {
@@ -92,7 +92,7 @@ function examGroups(list) {
     groups.get(k).push(e);
   }
   return [...groups].filter(([, l]) => l.length).flatMap(([name, l]) => [
-    name ? h('div', { class: 'exam-category' }, name) : null,
+    name ? h('div', { class: 'exam-category' }, name, l[0].examName ? h('span', {}, l[0].examName) : null) : null,
     h('div', { class: 'panel rows' }, l.map(examRow))]);
 }
 

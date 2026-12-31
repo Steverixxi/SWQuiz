@@ -20,6 +20,7 @@ export function validateMeta(meta, where = 'meta.json') {
   if (meta.formerDates != null && !(Array.isArray(meta.formerDates) && meta.formerDates.every((d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)))) {
     errors.push(`${where}: "formerDates" muss eine Liste von Tagen im Format JJJJ-MM-TT sein`);
   }
+  if (meta.examName != null && !isStr(meta.examName)) errors.push(`${where}: "examName" (voller Name der Prüfung) muss Text sein`);
   if (meta.hidden != null && typeof meta.hidden !== 'boolean') errors.push(`${where}: "hidden" muss true oder false sein`);
   if (meta.color != null && !/^#[0-9a-fA-F]{6}$/.test(meta.color)) {
     errors.push(`${where}: "color" muss eine Hex-Farbe wie "#4f7cff" sein`);
