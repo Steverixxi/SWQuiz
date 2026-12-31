@@ -11,7 +11,7 @@ export async function examView(id) {
   el.append(h('a', { class: 'back', href: '#/' }, icon('arrow-left'), 'Übersicht'));
   el.append(h('div', { class: 'page-head' },
     h('div', {},
-      e.exam !== e.topic ? h('div', { class: 'eyebrow' }, e.exam) : null,
+      e.exam !== e.topic ? h('div', { class: 'eyebrow' }, [e.exam, e.examName].filter(Boolean).join(' · ')) : null,
       h('h1', {}, e.topic),
       h('div', { class: 'muted', style: { marginTop: '4px' } }, e.date ? `Prüfung am ${formatDate(e.date)} · ${daysText(e.daysLeft)}` : 'Prüfungstag noch offen')),
     e.openToday > 0

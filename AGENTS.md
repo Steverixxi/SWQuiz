@@ -46,14 +46,24 @@ jedes Themas ausrichten. Inhalte sind reine JSON-Dateien. **Du musst keinen Code
 5. **Immer prüfen:** `npm run validate` (oder `npm run validate -- <ordner>`).
    Fehlerhafte Fragen werden in der App übersprungen und im Thema angezeigt.
 
-### SAP (Semesterabschlussprüfung)
+### SAPs (Semesterabschlussprüfungen)
 
-In der SAP kommen alle Module des Semesters wieder. Sie ist eine Kategorie mit den
-Modulen als Unterkategorien: `"exam": "SAP"`, `"topic": "<Modul>"`, `date` = SAP-Tag
-(bei allen Modulen gleich). Ein Modul ist zuerst eine normale Prüfung (`exam` = `topic`).
-Ist sie geschrieben, wandert es in die SAP: `exam` auf `"SAP"`, `date` auf den SAP-Tag,
-alten Tag in `formerDates`. Ändert sich nur der noch bevorstehende SAP-Tag, bei allen Modulen
-nur `date` anpassen (derzeit 2027-02-08, vorläufig). Ordnername und Fragen-`id`s bleiben, damit der Fortschritt bleibt.
+Es gibt mehrere SAPs. In jeder kommen bestimmte Module wieder. Eine SAP ist eine Kategorie
+mit ihren Modulen als Unterkategorien, jede mit eigenem Tag:
+
+| `exam` | `examName` | `date` | Module |
+| --- | --- | --- | --- |
+| `SAP 1` | Gesamtprüfung Naturwissenschaftliche Grundlagen | 2027-02-08 (vorläufig) | `zug` |
+
+In der `meta.json` jedes Moduls: `"exam": "SAP 1"`, `"examName": "<voller Name>"`,
+`"topic": "<Modul>"`, `date` = Tag dieser SAP. `exam`, `examName` und `date` sind bei allen
+Modulen derselben SAP gleich. Eine neue SAP (z. B. `SAP 2`) entsteht einfach dadurch, dass
+ein Modul sie als `exam` einträgt; dann hier in der Tabelle ergänzen.
+
+Ein Modul ist zuerst eine normale Prüfung (`exam` = `topic`). Ist sie geschrieben, wandert es
+in seine SAP (im Zweifel fragen, in welche): `exam`, `examName` und `date` setzen, den alten
+Tag in `formerDates`. Ändert sich nur der noch bevorstehende SAP-Tag, bei allen Modulen dieser
+SAP nur `date` anpassen. Ordnername und Fragen-`id`s bleiben, damit der Fortschritt bleibt.
 
 Dateien und Ordner, die mit `_` oder `.` beginnen, werden ignoriert (gut für Entwürfe).
 

@@ -107,6 +107,7 @@ export class StudyService {
     return {
       id: exam.id,
       exam: exam.exam,
+      examName: exam.meta.examName ?? null,
       topic: exam.topic,
       date: exam.date,
       color: exam.color,
